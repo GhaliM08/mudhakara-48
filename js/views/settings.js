@@ -37,17 +37,17 @@ export function renderSettings(container, onThemeChange, onLogout) {
       <div class="card">
         <div class="card-title">${icon('user')} ${t('account')}</div>
         <div class="setting-row">
-          <div><div class="t">${esc(store.user?.name || '')}</div><div class="d ltr" style="text-align:start">${esc(store.user?.email || '')} · ${auth.mode === 'cloud' ? 'مزامنة سحابية (Firebase)' : 'حساب محلي'}</div></div>
+          <div><div class="t">${esc(store.user?.name || '')}</div><div class="d">${store.user?.direct ? 'حفظ تلقائي محلي على هذا الجهاز (بدون تسجيل دخول)' : `${esc(store.user?.email || '')} · ${auth.mode === 'cloud' ? 'مزامنة سحابية (Firebase)' : 'حساب محلي'}`}</div></div>
           <button type="button" class="btn btn-ghost btn-sm" id="st-name">${icon('edit')} تعديل الاسم</button>
         </div>
-        ${auth.mode === 'local' ? `<div class="setting-row">
+        ${!store.user?.direct && auth.mode === 'local' ? `<div class="setting-row">
           <div><div class="t">كلمة المرور</div><div class="d">تُحفظ مشفّرة بخوارزمية PBKDF2-SHA256.</div></div>
           <button type="button" class="btn btn-ghost btn-sm" id="st-pw">${icon('lock')} تغيير كلمة المرور</button>
         </div>` : ''}
-        <div class="setting-row">
+        ${!store.user?.direct ? `<div class="setting-row">
           <div><div class="t">${t('logout')}</div><div class="d">يمكنك تسجيل الدخول مجدداً في أي وقت.</div></div>
           <button type="button" class="btn btn-danger btn-sm" id="st-logout">${icon('logout')} ${t('logout')}</button>
-        </div>
+        </div>` : ''}
       </div>
 
       <div class="card">
@@ -92,7 +92,12 @@ export function renderSettings(container, onThemeChange, onLogout) {
           { label: t('save'), cls: 'btn-primary', onClick: async (m) => {
             const name = m.querySelector('#rn-in').value.trim();
             if (name.length < 2) return true;
-            await auth.updateName(store.user, name);
+            if (store.user?.direct) {
+              store.user.name = name;
+              localStorage.setItem('mudhakara:profile', JSON.stringify({ name }));
+            } else {
+              await auth.updateName(store.user, name);
+            }
             toast('تم تحديث الاسم', 'success');
             draw();
           } },
@@ -122,7 +127,7 @@ export function renderSettings(container, onThemeChange, onLogout) {
       });
     });
 
-    container.querySelector('#st-logout').addEventListener('click', onLogout);
+    container.querySelector('#st-logout')?.addEventListener('click', onLogout);
 
     container.querySelector('#st-export').addEventListener('click', () => {
       const blob = new Blob([store.exportJSON()], { type: 'application/json' });

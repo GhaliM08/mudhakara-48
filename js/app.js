@@ -235,18 +235,18 @@ onBadgeEarned((b) => {
   confetti(90);
 });
 
-// Boot
+// Boot: open straight into the dashboard with automatic local saving (no login wall).
 async function boot() {
   try {
     await loadSubjects();
   } catch (e) {
     console.error('Failed to load subjects:', e);
   }
-  const user = await auth.current();
-  if (user) await onSignedIn(user);
-  else {
-    setLang('ar');
-    renderAuth(appEl, onSignedIn);
+  let user = await auth.current();
+  if (!user) {
+    const saved = JSON.parse(localStorage.getItem('mudhakara:profile') || '{}');
+    user = { uid: 'local_student', name: saved.name || 'طالب دفعة 48', email: '', cloud: false, direct: true };
   }
+  await onSignedIn(user);
 }
 boot();
