@@ -1,0 +1,531 @@
+{
+  "id": "l06",
+  "subjectId": "evolve2",
+  "title": "Units 11–12: Internet, Social Media, Weather & Landscapes",
+  "titleAr": "الوحدتان 11–12: الإنترنت، التواصل الاجتماعي، الطقس، والمناظر الطبيعية",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Units 11 and 12** of Evolve 2. In Unit 11, you learn **verb-noun internet phrases** and **social media verbs**, along with the **present perfect for experience** and how to contrast it with the **simple past**. In Unit 12, you master vocabulary for **describing weather** and **landscapes/cityscapes**, **questions with be like**, and **relative pronouns** (`who`, `which`, `that`).",
+      "ar": "يغطي هذا الدرس **الوحدتين الحادية عشرة والثانية عشرة** من كتاب Evolve 2. في الوحدة الحادية عشرة تتعلم **عبارات الإنترنت** و**أفعال مواقع التواصل الاجتماعي**، مع **المضارع التام للتجارب** والفرق بينه وبين **الماضي البسيط**. وفي الوحدة الثانية عشرة تتقن مفردات **وصف الطقس** و**المناظر الطبيعية والمدن**، والأسئلة بـ **be like**، وضمائر الوصل (**who, which, that**).",
+      "src": [
+        { "file": "evolve2-f03", "page": "46-53" },
+        { "file": "evolve2-f04", "page": 2 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Unit 11 Vocabulary: Internet Phrases & Social Media Verbs",
+      "titleAr": "مفردات الوحدة 11: عبارات الإنترنت وأفعال التواصل الاجتماعي",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "**Verb-Noun Internet Phrases (Unit 11.1):** `open a social media account` (فتح حساب تواصل اجتماعي), `join groups` (الانضمام إلى المجموعات), `make a video` (عمل فيديو), `message someone` (مراسلة أحدهم), `add someone as a friend` (إضافة شخص كصديق), `check your messages` (تفقد رسائلك), plus `swipe right`, `click a link`, `change passwords` (from Vocabulary Practice 11.1).",
+            "**Social Media Verbs (Unit 11.2):** `log in` (تسجيل دخول), `follow` (يتابع), `like` (إعجاب), `share` (يشارك), `bookmark` (إشارة مرجعية), `search for` (يبحث عن), `download` (تنزيل), `upload` (رفع), `block` (حظر / بلوك), `go viral` (ينتشر بسرعة)."
+          ],
+          "itemsAr": [
+            "**عبارات الإنترنت (الوحدة 11.1):** فتح حساب، الانضمام لمجموعات، عمل فيديو، مراسلة شخص، إضافة صديق، تفقد الرسائل، التمرير لليمين، النقر على رابط، تغيير كلمة المرور.",
+            "**أفعال التواصل الاجتماعي (الوحدة 11.2):** تسجيل دخول، متابعة، إعجاب، مشاركة، إشارة مرجعية، بحث، تنزيل، رفع، حظر، ينتشر بسرعة."
+          ],
+          "src": [
+            { "file": "evolve2-f03", "page": "46-48" },
+            { "file": "evolve2-f04", "page": 7 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which social media verb in Unit 11.2 means 'to spread rapidly across the internet' (ينتشر)?",
+          "qAr": "أي فعل تواصل اجتماعي في الوحدة 11.2 يعني «ينتشر بسرعة»؟",
+          "options": ["go viral", "bookmark", "log in", "block"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'bookmark' means حفظ كإشارة مرجعية.",
+            "2": "'log in' means تسجيل دخول.",
+            "3": "'block' means حظر / بلوك."
+          },
+          "explain": "Unit 11.2 translates 'go viral' as يصبح منتشراً / ينتشر.",
+          "explainAr": "عبارة go viral تعني يصبح منتشراً بسرعة في الوحدة 11.2.",
+          "src": { "file": "evolve2-f03", "page": 48 }
+        },
+        {
+          "id": "c2",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The opposite of 'download' (putting a file from your device onto the internet) is ____.",
+          "qAr": "عكس كلمة download (رفع ملف إلى الإنترنت) هو ____.",
+          "answers": ["upload"],
+          "explain": "Unit 11.2 lists 'download' (تنزيل) and 'upload' (رفع).",
+          "explainAr": "تذكر الوحدة 11.2 الفعل download (تنزيل) وعكسه upload (رفع).",
+          "src": { "file": "evolve2-f03", "page": "47-48" }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Unit 11 Grammar: Present Perfect vs. Simple Past",
+      "titleAr": "قواعد الوحدة 11: المضارع التام مقابل الماضي البسيط",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Present Perfect for Experience (11.1)",
+          "text": "Formed with `have / has + past participle` (e.g., `'ve added`, `'ve built`, `'ve changed`, `'s uploaded`, `'ve never done`, `'ve never made`). Use it for life experiences without saying *when* they happened, often with `ever` (in questions) and `never` (in statements).",
+          "ar": "يتكون من `have / has + التصريف الثالث للفعل` (مثل `'ve added, 've built, 've changed`). يُستخدم للحديث عن التجارب الحياتية دون تحديد وقت وقوعها، وغالباً مع `ever` في السؤال و `never` في النفي.",
+          "src": { "file": "evolve2-f04", "page": 2, "unit": "Grammar 11.1–11.2" }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Present Perfect vs. Simple Past (Unit 11.2)",
+          "columns": ["Present Perfect (Life Experience)", "Simple Past (Specific Past Event)"],
+          "rows": [
+            { "label": "Focus", "cells": ["Has it happened at any time in your life? (no specific time)", "Details about a specific finished past event"] },
+            { "label": "Grammar 11.2 Examples", "cells": ["'ve never done, 's uploaded, 've never made, Have you ever felt, Have you seen, Have you (ever) eaten", "made, missed, called, went, searched"] }
+          ],
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct present perfect question from Grammar 11.2:",
+          "qAr": "اختر سؤال المضارع التام الصحيح من القاعدة 11.2:",
+          "options": ["Have you ever felt ...?", "Did you ever felt ...?", "Have you ever feel ...?", "Has you ever felt ...?"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'Did' requires base verb 'feel', not past participle 'felt'.",
+            "2": "Present perfect requires the past participle 'felt', not base 'feel'.",
+            "3": "'you' takes 'Have', not 'Has'."
+          },
+          "explain": "Present perfect questions use 'Have/Has + subject + (ever) + past participle': 'Have you ever felt...?'",
+          "explainAr": "يتكون سؤال المضارع التام من Have + الفاعل + ever + التصريف الثالث (felt).",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "id": "c4",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "What is the past participle of 'build' used in Grammar 11.1 ('Have you ____ ...?')?",
+          "qAr": "ما التصريف الثالث للفعل build المستخدم في القاعدة 11.1؟ ____",
+          "answers": ["built"],
+          "explain": "Grammar 11.1 practices 'Have ... built' and `'ve / have built`.",
+          "explainAr": "التصريف الثالث من build هو built كما في القاعدة 11.1.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Unit 12 Vocabulary: Describing Weather & Landscapes/Cityscapes",
+      "titleAr": "مفردات الوحدة 12: وصف الطقس والمناظر الطبيعية والمدن",
+      "blocks": [
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "Weather Categories (Unit 12.1)",
+          "items": [
+            { "label": "DARK / WET", "detail": "cloudy (غائم), foggy (ضبابي), humid (رطب), rainy (ممطر)" },
+            { "label": "COLD", "detail": "freezing (شديد البرودة / متجمد), snowy (ثلجي)" },
+            { "label": "HOT", "detail": "boiling (شديد الحرارة / غليان), sunny (مشمس), dry (جاف)" },
+            { "label": "STORMY", "detail": "blizzard (عاصفة ثلجية عنيفة), snowstorm (عاصفة ثلجية), thunder (رعد), lightning (برق), windy (عاصف)" },
+            { "label": "EXTREME", "detail": "drought (جفاف), flood (فيضان), hurricane (إعصار)" }
+          ],
+          "src": [
+            { "file": "evolve2-f03", "page": "49-51" },
+            { "file": "evolve2-f04", "page": 7 }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Unit 12.2 — Landscapes vs. Cityscapes",
+          "headers": ["Type", "Words (Unit 12.2)", "Arabic Meanings"],
+          "rows": [
+            ["Natural Landscapes", "cave, rainforest, cliff, rocks, valley, coast, waterfall, glacier, stream", "كهف، غابات مطيرة، جرف، صخور، وادي، ساحل، شلال، نهر جليدي، مجرى/سيل"],
+            ["Cityscapes (Man-made)", "tower, skyscraper, fountain, stadium", "برج، ناطحة سحاب، نافورة، ملعب"]
+          ],
+          "rowsAr": [
+            ["مناظر طبيعية", "كهف، غابات مطيرة، جرف، صخور، وادي، ساحل، شلال، نهر جليدي، مجرى", "الوحدة 12.2"],
+            ["معالم المدن", "برج، ناطحة سحاب، نافورة، ملعب", "الوحدة 12.2"]
+          ],
+          "src": { "file": "evolve2-f03", "page": "52-53", "unit": "Unit 12.2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which extreme weather word in Unit 12.1 means 'جفاف' (a long period without rain)?",
+          "qAr": "أي كلمة طقس قاسٍ في الوحدة 12.1 تعني «جفاف»؟",
+          "options": ["drought", "flood", "hurricane", "blizzard"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'flood' means فيضان.",
+            "2": "'hurricane' means إعصار.",
+            "3": "'blizzard' means عاصفة ثلجية عنيفة."
+          },
+          "explain": "Unit 12.1 lists 'drought' (جفاف), 'flood' (فيضان), and 'hurricane' (إعصار) under EXTREME weather.",
+          "explainAr": "كلمة drought تعني جفاف في فئة الطقس القاسي بالوحدة 12.1.",
+          "src": { "file": "evolve2-f03", "page": 51 }
+        },
+        {
+          "id": "c6",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The cityscape word in Unit 12.2 that means 'ناطحة سحاب' is ____.",
+          "qAr": "كلمة معالم المدن في الوحدة 12.2 التي تعني «ناطحة سحاب» هي ____.",
+          "answers": ["skyscraper"],
+          "explain": "Unit 12.2 translates 'skyscraper' as ناطحة سحاب.",
+          "explainAr": "كلمة skyscraper تعني ناطحة سحاب في الوحدة 12.2.",
+          "src": { "file": "evolve2-f03", "page": 52 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Unit 12 Grammar: Questions with Be Like & Relative Pronouns",
+      "titleAr": "قواعد الوحدة 12: الأسئلة بـ Be Like وضمائر الوصل (Who, Which, That)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Questions with Be Like (12.1)",
+          "text": "Use `What + be + subject + like?` to ask for a description of a person, place, or thing across **present** (`What's ... like?`), **past** (`What was ... like?`), and **future** (`What will ... be like?`).",
+          "ar": "نستخدم `What + be + الفاعل + like?` لطلب وصف شخص أو مكان أو شيء في **المضارع** (`What's ... like?`)، أو **الماضي** (`What was ... like?`)، أو **المستقبل** (`What will ... be like?`).",
+          "src": { "file": "evolve2-f04", "page": 2, "unit": "Grammar 12.1" }
+        },
+        {
+          "type": "example",
+          "title": "Questions with Be Like (Grammar 12.1)",
+          "text": "• **Present:** *What's their new house like?*\n• **Past:** *What was the place like?* / *What was his father like?* / *What was the movie like?*\n• **Future:** *What will the food be like?* / *What will the test be like?*",
+          "ar": "• **المضارع:** كيف يبدو منزلهم الجديد؟\n• **الماضي:** كيف كان المكان؟ / كيف كان والده؟ / كيف كان الفيلم؟\n• **المستقبل:** كيف سيكون الطعام؟ / كيف سيكون الاختبار؟",
+          "explain": "Here `like` is a preposition meaning 'similar to / what description', NOT the verb 'like' (enjoy).",
+          "explainAr": "كلمة `like` هنا للسؤال عن الوصف والصفات وليست بمعنى فعل الإعجاب.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "type": "def",
+          "term": "Relative Pronouns: Who, Which, That (12.2)",
+          "text": "Use **who** or **that** for **people**, and **which** or **that** for **things and places** to join two ideas into one clear sentence.",
+          "ar": "نستخدم **who** أو **that** مع **الأشخاص**، و **which** أو **that** مع **الأشياء والأماكن** لربط جملتين في جملة واحدة واضحة.",
+          "src": { "file": "evolve2-f04", "page": 2, "unit": "Grammar 12.2" }
+        },
+        {
+          "type": "example",
+          "title": "Relative Pronoun Sentences from Grammar 12.2",
+          "text": "• **People (`who / that`):** *Those are my neighbors **who / that** live in the house next door to us.* / *These are my friends from college **who / that** came with us to the movies.*\n• **Things & Places (`which / that`):** *I live in an apartment **that** is near the park.* / *There are mountains in the north **that / which** have snow on them all year.* / *This is the house on the coast **that / which** we rented last year.*",
+          "ar": "• **الأشخاص (`who / that`):** هؤلاء جيراني الذين يسكنون في المنزل المجاور لنا. / هؤلاء أصدقائي من الجامعة الذين جاءوا معنا إلى السينما.\n• **الأشياء والأماكن (`which / that`):** أعيش في شقة قريبة من الحديقة. / هناك جبال في الشمال يغطيها الثلج طوال العام. / هذا هو المنزل على الساحل الذي استأجرناه العام الماضي.",
+          "explain": "`that` works for both people and things/places, `who` is only for people, and `which` is only for things/places.",
+          "explainAr": "تصلح `that` للأشخاص والأشياء معاً، بينما `who` للأشخاص فقط و `which` للأشياء والأماكن فقط.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Which relative pronoun CANNOT be used in 'Those are my neighbors ____ live next door'?",
+          "qAr": "أي ضمير وصل لا يمكن استخدامه في الجملة: 'Those are my neighbors ____ live next door'؟",
+          "options": ["which", "who", "that", "Both who and that are allowed"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'who' is used for people ('neighbors').",
+            "2": "'that' can be used for people ('neighbors').",
+            "3": "The question asks which pronoun CANNOT be used — that is 'which'."
+          },
+          "explain": "'neighbors' are people, so use 'who' or 'that' — never 'which'.",
+          "explainAr": "الجيران أشخاص، لذلك نستخدم who أو that ولا نستخدم which أبداً مع الأشخاص.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "id": "c8",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Complete the future 'be like' question from Grammar 12.1: 'What ____ the test be like?'",
+          "qAr": "أكمل السؤال المستقبلي من القاعدة 12.1: 'What ____ the test be like?'",
+          "answers": ["will"],
+          "explain": "Grammar 12.1 uses 'What will the test be like?' and 'What will the food be like?' for future descriptions.",
+          "explainAr": "للسؤال عن الوصف في المستقبل نستخدم What will ... be like?",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Unit 11 Vocabulary:** Internet verb-noun phrases (open a social media account, join groups, make a video, message someone, add someone as a friend, check your messages) and 10 social media verbs (block, like, bookmark, log in, download, search for, follow, share, go viral, upload).",
+        "**Unit 11 Grammar:** Present perfect (`have/has + past participle`) for life experience vs. simple past for specific past events.",
+        "**Unit 12 Vocabulary:** Weather in 5 groups (Dark/Wet, Cold, Hot, Stormy, Extreme) and 13 landscape/cityscape words (cave, rainforest, cliff, rocks, valley, coast, waterfall, glacier, stream, tower, skyscraper, fountain, stadium).",
+        "**Unit 12 Grammar:** `What + be + subject + like?` (present/past/future) and relative pronouns (`who/that` for people, `which/that` for things/places)."
+      ],
+      "itemsAr": [
+        "**مفردات الوحدة 11:** عبارات الإنترنت وأفعال مواقع التواصل الاجتماعي.",
+        "**قواعد الوحدة 11:** المضارع التام للتجارب مقابل الماضي البسيط للأحداث المحددة.",
+        "**مفردات الوحدة 12:** وصف الطقس (5 مجموعات) والمناظر الطبيعية ومعالم المدن.",
+        "**قواعد الوحدة 12:** الأسئلة بـ `be like` وضمائر الوصل `who / which / that`."
+      ],
+      "src": [
+        { "file": "evolve2-f03", "page": "46-53" },
+        { "file": "evolve2-f04", "page": 2 }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "bookmark", "def": "To save a web page link so you can return to it easily.", "ar": "إشارة مرجعية", "src": { "file": "evolve2-f03", "page": 47 } },
+    { "term": "go viral", "def": "To become extremely popular and spread quickly online.", "ar": "ينتشر بسرعة", "src": { "file": "evolve2-f03", "page": 48 } },
+    { "term": "upload", "def": "To transfer a file from your device to the internet.", "ar": "رفع", "src": { "file": "evolve2-f03", "page": 48 } },
+    { "term": "humid", "def": "Warm and damp with a lot of moisture in the air.", "ar": "رطب", "src": { "file": "evolve2-f03", "page": 49 } },
+    { "term": "freezing", "def": "Extremely cold (at or below 0°C).", "ar": "متجمد / شديد البرودة", "src": { "file": "evolve2-f03", "page": 49 } },
+    { "term": "boiling", "def": "Extremely hot.", "ar": "شديد الحرارة / غليان", "src": { "file": "evolve2-f03", "page": 50 } },
+    { "term": "blizzard", "def": "A severe snowstorm with very strong winds.", "ar": "عاصفة ثلجية عنيفة", "src": { "file": "evolve2-f03", "page": 50 } },
+    { "term": "drought", "def": "A long period of little or no rain.", "ar": "جفاف", "src": { "file": "evolve2-f03", "page": 51 } },
+    { "term": "flood", "def": "A large amount of water covering normally dry land.", "ar": "فيضان", "src": { "file": "evolve2-f03", "page": 51 } },
+    { "term": "hurricane", "def": "A violent tropical storm with very strong winds.", "ar": "إعصار", "src": { "file": "evolve2-f03", "page": 51 } },
+    { "term": "cliff", "def": "A high, steep face of rock, often by the sea.", "ar": "جرف", "src": { "file": "evolve2-f03", "page": 52 } },
+    { "term": "coast", "def": "The area of land next to the sea or ocean.", "ar": "الساحل", "src": { "file": "evolve2-f03", "page": 52 } },
+    { "term": "glacier", "def": "A huge, slow-moving mass of ice.", "ar": "نهر جليدي", "src": { "file": "evolve2-f03", "page": 53 } },
+    { "term": "fountain", "def": "A structure in a city or park that sends water into the air.", "ar": "نافورة", "src": { "file": "evolve2-f03", "page": 53 } }
+  ],
+  "dontForget": [
+    { "text": "Use **present perfect** (`Have you ever...?`) for general life experiences, and switch to **simple past** (`went`, `missed`, `called`) for specific past details.", "ar": "استخدم المضارع التام للتجارب العامة، وانتقل إلى الماضي البسيط عند ذكر تفاصيل محددة في الماضي.", "src": { "file": "evolve2-f04", "page": 2 } },
+    { "text": "In `What + be + subject + like?`, change `be` for tense: `What's ... like?` (present), `What was ... like?` (past), `What will ... be like?` (future).", "ar": "في سؤال الوصف بـ be like يتغير فعل الكينونة حسب الزمن: مضارع (What's)، ماضٍ (What was)، ومستقبل (What will ... be).", "src": { "file": "evolve2-f04", "page": 2 } },
+    { "text": "Use `who / that` for people and `which / that` for things and places.", "ar": "استخدم `who / that` للأشخاص و `which / that` للأشياء والأماكن.", "src": { "file": "evolve2-f04", "page": 2 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which Unit 11.2 verb means 'تسجيل دخول'?",
+      "qAr": "أي فعل في الوحدة 11.2 يعني «تسجيل دخول»؟",
+      "options": ["log in", "follow", "share", "block"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'follow' means تابع.",
+        "2": "'share' means يشارك.",
+        "3": "'block' means حظر / بلوك."
+      },
+      "explain": "Unit 11.2 translates 'log in' as تسجيل دخول.",
+      "explainAr": "عبارة log in تعني تسجيل دخول في الوحدة 11.2.",
+      "src": { "file": "evolve2-f03", "page": 47 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which form correctly completes the present perfect negative in Grammar 11.2: 'I ____ never made a video.'?",
+      "qAr": "أي صيغة تكمل المضارع التام بشكل صحيح في القاعدة 11.2: 'I ____ never made a video.'؟",
+      "options": ["'ve", "was", "did", "am"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'was' is past of 'be', not present perfect.",
+        "2": "'did' is simple past auxiliary, not used with 'made'.",
+        "3": "'am' is not used to form present perfect."
+      },
+      "explain": "Grammar 11.2 gives `'ve / have never made`.",
+      "explainAr": "المضارع التام مع I يأخذ have أو اختصارها 've قبل التصريف الثالث.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which weather word in Unit 12.1 belongs to the 'DARK/WET' category?",
+      "qAr": "أي كلمة طقس في الوحدة 12.1 تنتمي إلى فئة «DARK/WET»؟",
+      "options": ["foggy", "boiling", "freezing", "blizzard"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'boiling' is under HOT.",
+        "2": "'freezing' is under COLD.",
+        "3": "'blizzard' is under STORMY."
+      },
+      "explain": "Unit 12.1 places 'cloudy', 'foggy', 'humid', and 'rainy' under DARK/WET.",
+      "explainAr": "تندرج كلمة foggy (ضبابي) تحت فئة DARK/WET في الوحدة 12.1.",
+      "src": { "file": "evolve2-f03", "page": 49 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which Unit 12.2 word is a natural landscape (NOT a cityscape)?",
+      "qAr": "أي كلمة في الوحدة 12.2 تمثل منظراً طبيعياً وليست من معالم المدينة؟",
+      "options": ["waterfall", "skyscraper", "fountain", "stadium"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'skyscraper' is a tall city building.",
+        "2": "'fountain' is a man-made city/park feature.",
+        "3": "'stadium' is a man-made sports arena."
+      },
+      "explain": "'waterfall' (شلال) is a natural landscape feature in Unit 12.2.",
+      "explainAr": "كلمة waterfall (شلال) من المناظر الطبيعية في الوحدة 12.2.",
+      "src": { "file": "evolve2-f03", "page": 53 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Choose the correct relative-clause sentence from Grammar 12.2:",
+      "qAr": "اختر الجملة الصحيحة من القاعدة 12.2:",
+      "options": [
+        "This is the house on the coast that we rented last year.",
+        "This is the house on the coast who we rented last year.",
+        "Those are my neighbors which live next door.",
+        "These are my friends which came with us."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'house' is a thing/place, so 'who' is incorrect.",
+        "2": "'neighbors' are people, so 'which' is incorrect.",
+        "3": "'friends' are people, so 'which' is incorrect."
+      },
+      "explain": "Grammar 12.2 uses 'that / which' for 'the house on the coast'.",
+      "explainAr": "المنزل شيء/مكان لذا نستخدم معه that أو which وليس who.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'thunder' means 'برق' and 'lightning' means 'رعد'.",
+      "qAr": "تعني كلمة thunder «برق» وتعني lightning «رعد».",
+      "answer": false,
+      "whyWrong": "It is the opposite: 'thunder' = رعد and 'lightning' = برق.",
+      "explain": "Unit 12.1 translates 'thunder' as رعد and 'lightning' as برق.",
+      "explainAr": "العكس هو الصحيح: thunder تعني رعد و lightning تعني برق.",
+      "src": { "file": "evolve2-f03", "page": 50 }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "The question 'What was the movie like?' asks for a description of a movie seen in the past.",
+      "qAr": "السؤال 'What was the movie like?' يطلب وصفاً لفيلم تمت مشاهدته في الماضي.",
+      "answer": true,
+      "whyWrong": "'was ... like' asks for a past description.",
+      "explain": "Grammar 12.1 lists 'What was the movie like?' as a past-tense 'be like' question.",
+      "explainAr": "هذا السؤال وارد في القاعدة 12.1 للسؤال عن وصف شيء في الماضي.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "The relative pronoun 'that' can be used for both people and things in Grammar 12.2.",
+      "qAr": "يمكن استخدام ضمير الوصل that مع الأشخاص والأشياء معاً في القاعدة 12.2.",
+      "answer": true,
+      "whyWrong": "Grammar 12.2 shows 'who / that' for people and 'that / which' for things/places.",
+      "explain": "'that' is accepted for both people (neighbors, friends) and things/places (apartment, mountains, house) in Grammar 12.2.",
+      "explainAr": "تُستخدم that مع الأشخاص والأشياء والأماكن في القاعدة 12.2.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Complete the Unit 11.1 phrase: '____ a social media account' (فتح حساب على مواقع التواصل الاجتماعي).",
+      "qAr": "أكمل العبارة من الوحدة 11.1 التي تعني «فتح حساب تواصل اجتماعي»: '____ a social media account'.",
+      "answers": ["open"],
+      "explain": "Unit 11.1 lists 'open a social media account'.",
+      "explainAr": "العبارة الصحيحة هي open a social media account.",
+      "src": { "file": "evolve2-f03", "page": 46 }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the Grammar 12.1 present-tense question: 'What's their new house ____?'",
+      "qAr": "أكمل السؤال من القاعدة 12.1: 'What's their new house ____?'",
+      "answers": ["like"],
+      "explain": "Grammar 12.1 uses 'What's their new house like?' to ask for a description.",
+      "explainAr": "السؤال الصحيح هو What's their new house like?",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q11",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 12.2 landscape/cityscape word with its Arabic meaning:",
+      "qAr": "طابق كل كلمة من الوحدة 12.2 بمعناها العربي:",
+      "pairs": [
+        { "left": "cave", "right": "الكهف" },
+        { "left": "rainforest", "right": "الغابات المطيرة" },
+        { "left": "valley", "right": "الوادي" },
+        { "left": "stream", "right": "مجرى / سيل" }
+      ],
+      "explain": "All four landscape words are listed on pages 52–53 of vocabulary.pdf.",
+      "explainAr": "تظهر هذه الكلمات الأربع في الصفحتين 52 و53 من ملف المفردات.",
+      "src": { "file": "evolve2-f03", "page": "52-53" }
+    },
+    {
+      "id": "q12",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 11.1 internet phrase with its Arabic meaning:",
+      "qAr": "طابق كل عبارة إنترنت من الوحدة 11.1 بمعناها العربي:",
+      "pairs": [
+        { "left": "join groups", "right": "الانضمام إلى المجموعات" },
+        { "left": "make a video", "right": "عمل فيديو" },
+        { "left": "add someone as a friend", "right": "إضافة شخص ما كصديق" },
+        { "left": "check your messages", "right": "تفقد رسائلك" }
+      ],
+      "explain": "These verb-noun internet phrases are listed on page 46 of vocabulary.pdf.",
+      "explainAr": "هذه العبارات مذكورة في الصفحة 46 من ملف المفردات.",
+      "src": { "file": "evolve2-f03", "page": 46 }
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Put the parts in order to form the Grammar 12.2 sentence:",
+      "qAr": "رتّب الأجزاء لتكوين الجملة الصحيحة من القاعدة 12.2:",
+      "items": ["I live in", "an apartment", "that is", "near the park."],
+      "explain": "Grammar 12.2 gives 'I live in an apartment that is near the park.'",
+      "explainAr": "الترتيب الصحيح هو I live in an apartment that is near the park.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q14",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain when to use 'who', 'which', and 'that' as relative pronouns, and give one example sentence from Grammar 12.2.",
+      "qAr": "اشرح متى نستخدم who و which و that كضمائر وصل، مع ذكر جملة مثال من القاعدة 12.2.",
+      "answer": "Use 'who' or 'that' for people (e.g., 'Those are my neighbors who live in the house next door to us'), and use 'which' or 'that' for things and places (e.g., 'There are mountains in the north that/which have snow on them all year').",
+      "keywords": ["who", "people", "which", "things", "places", "that"],
+      "explain": "Grammar 12.2 demonstrates 'who/that' for people and 'which/that' for things and places.",
+      "explainAr": "توضح القاعدة 12.2 استخدام who/that للأشخاص و which/that للأشياء والأماكن.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    }
+  ]
+}

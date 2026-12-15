@@ -1,0 +1,141 @@
+{
+  "id": "calculus1",
+  "title": "تفاضل وتكامل 1",
+  "lang": "ar",
+  "icon": "sigma",
+  "color": "#10b981",
+  "description": "منهج تفاضل وتكامل 1 المبني على ملفات المقرر: التمهيدات الجبرية والهندسة التحليلية، الدوال والدوال المثلثية، النهايات وخطوط التقارب والاتصال، قواعد الاشتقاق وقاعدة السلسلة والاشتقاق الضمني، تطبيقات الاشتقاق (القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة)، والدوال الأصلية والتكامل غير المحدود والمحدود والتعويض.",
+  "driveFolder": "تفاضل وتكامل 1",
+  "sources": [
+    {
+      "id": "calculus1-f01",
+      "name": "اهم كلمات التفاضل.pdf",
+      "path": "تفاضل وتكامل 1/اهم كلمات التفاضل.pdf",
+      "url": "https://drive.google.com/file/d/1lWgCaop-NU-1zOj4I11axno65VT110dt/view",
+      "kind": "other"
+    },
+    {
+      "id": "calculus1-f02",
+      "name": "تجميعات (1).pdf",
+      "path": "تفاضل وتكامل 1/تجميعات (1).pdf",
+      "url": "https://drive.google.com/file/d/1xJohbW3cIALjwMBiFTSpBOSYbb9OlOT2/view",
+      "kind": "exam"
+    },
+    {
+      "id": "calculus1-f03",
+      "name": "حل مذكرة التفاضل والتكامل.pdf",
+      "path": "تفاضل وتكامل 1/حل مذكرة التفاضل والتكامل.pdf",
+      "url": "https://drive.google.com/file/d/1J3odUz2rbnLuzQS1Oe_eDzsNb2K5Y77p/view",
+      "kind": "solutions"
+    },
+    {
+      "id": "calculus1-f04",
+      "name": "ملخص تفاضل مابعد الميد.pdf",
+      "path": "تفاضل وتكامل 1/ملخص تفاضل مابعد الميد.pdf",
+      "url": "https://drive.google.com/file/d/17ghtcjFpF9G3R7qlZFuG2kE89oFqgg16/view",
+      "kind": "exam"
+    },
+    {
+      "id": "calculus1-f05",
+      "name": "ملخص لبعض القوانين.pdf",
+      "path": "تفاضل وتكامل 1/ملخص لبعض القوانين.pdf",
+      "url": "https://drive.google.com/file/d/1XliWurKmlERAljUxlXb2Sk5iRTeBwNCh/view",
+      "kind": "summary"
+    },
+    {
+      "id": "calculus1-f06",
+      "name": "ملخص لبعض دروس التفاضل.pdf",
+      "path": "تفاضل وتكامل 1/ملخص لبعض دروس التفاضل.pdf",
+      "url": "https://drive.google.com/file/d/1n8l_dv4HDLGgz9ezhsxODXoNQCZFZ4-k/view",
+      "kind": "summary"
+    }
+  ],
+  "units": [
+    {
+      "id": "u1",
+      "title": "الوحدة 1: التمهيدات والدوال والنهايات",
+      "lessons": ["l01", "l02", "l03"]
+    },
+    {
+      "id": "u2",
+      "title": "الوحدة 2: الاشتقاق وقواعده",
+      "lessons": ["l04", "l05"]
+    },
+    {
+      "id": "u3",
+      "title": "الوحدة 3: تطبيقات الاشتقاق والتكامل",
+      "lessons": ["l06", "l07"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l01",
+      "unitId": "u1",
+      "title": "الأسس والجذور والمعادلات والمتباينات والهندسة التحليلية",
+      "status": "ready",
+      "estimatedMinutes": 35
+    },
+    {
+      "id": "l02",
+      "unitId": "u1",
+      "title": "الدوال والمجال والتركيب والدوال المثلثية",
+      "status": "ready",
+      "estimatedMinutes": 35
+    },
+    {
+      "id": "l03",
+      "unitId": "u1",
+      "title": "النهايات وخطوط التقارب واتصال الدوال",
+      "status": "ready",
+      "estimatedMinutes": 40
+    },
+    {
+      "id": "l04",
+      "unitId": "u2",
+      "title": "قواعد الاشتقاق الأساسية ومشتقات الدوال المثلثية",
+      "status": "ready",
+      "estimatedMinutes": 35
+    },
+    {
+      "id": "l05",
+      "unitId": "u2",
+      "title": "قاعدة السلسلة والمشتقات العليا والاشتقاق الضمني",
+      "status": "ready",
+      "estimatedMinutes": 40
+    },
+    {
+      "id": "l06",
+      "unitId": "u3",
+      "title": "تطبيقات الاشتقاق: القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة",
+      "status": "ready",
+      "estimatedMinutes": 40
+    },
+    {
+      "id": "l07",
+      "unitId": "u3",
+      "title": "الدوال الأصلية والتكامل غير المحدود والمحدود والتعويض",
+      "status": "ready",
+      "estimatedMinutes": 40
+    }
+  ],
+  "conflicts": [
+    {
+      "topic": "مشتقة الدالة sec(u) بقاعدة السلسلة",
+      "detail": "ورد في ملخص لبعض القوانين (ص3) كتابة مشتقة sec(u) كـ sec(u)·u' · tan(u)·u' بتكرار العامل u' مرتين، بينما الصحيح وفق ملخص تفاضل ما بعد الميد (ص8) وملخص لبعض دروس التفاضل (ص4) هو sec(u)·tan(u)·u' بضرب المشتقة الداخلية مرة واحدة فقط.",
+      "sources": [
+        { "file": "calculus1-f05", "page": 3 },
+        { "file": "calculus1-f04", "page": 8 },
+        { "file": "calculus1-f06", "page": 4 }
+      ]
+    },
+    {
+      "topic": "إشارة تكامل الدالة cos(u)·u'",
+      "detail": "ورد في ملخص لبعض القوانين (ص1) أن ∫ cos(u)·u' dx = -sin(u) + C بإشارة سالبة، بينما الصحيح في حل مذكرة التفاضل والتكامل (ص227 وص271) هو ∫ cos(u)·u' dx = +sin(u) + C لأن مشتقة sin(u) هي +cos(u)·u'.",
+      "sources": [
+        { "file": "calculus1-f05", "page": 1 },
+        { "file": "calculus1-f03", "page": 227 },
+        { "file": "calculus1-f03", "page": 271 }
+      ]
+    }
+  ]
+}

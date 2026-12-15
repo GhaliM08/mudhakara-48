@@ -1,0 +1,587 @@
+{
+  "id": "l01",
+  "subjectId": "evolve2",
+  "title": "Units 1–2: People, Everyday Things, Routines & Work/Study",
+  "titleAr": "الوحدتان 1–2: الأشخاص، الأشياء اليومية، الروتين، والعمل والدراسة",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Units 1 and 2** of Evolve 2. In Unit 1, you learn vocabulary for describing people you know and naming everyday things, along with the verb **be**, **possessive adjectives**, and **possession**. In Unit 2, you master expressions with **do, have, and make**, **personality adjectives**, **work and study items**, **apps for life**, **simple present** for habits and routines, and **this/that one; these/those ones**.",
+      "ar": "يغطي هذا الدرس **الوحدتين الأولى والثانية** من كتاب Evolve 2. في الوحدة الأولى تتعلم مفردات وصف الأشخاص الذين تعرفهم وتسمية الأشياء اليومية، بالإضافة إلى فعل **be** و**صفات الملكية** و**التعبير عن الملكية**. وفي الوحدة الثانية تتقن التعابير مع **do و have و make**، و**صفات الشخصية**، و**أدوات العمل والدراسة**، و**تطبيقات الحياة**، و**المضارع البسيط** للعادات والروتين، وأسماء الإشارة **this/that one; these/those ones**.",
+      "src": [
+        { "file": "evolve2-f03", "page": "3-14" },
+        { "file": "evolve2-f04", "page": 1 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Unit 1 Vocabulary: People You Know & Everyday Things",
+      "titleAr": "مفردات الوحدة 1: الأشخاص الذين تعرفهم والأشياء اليومية",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Unit 1 organizes the people in your life into four clear categories: **Family**, **Work or school**, **Social**, and **Where you live**.",
+          "ar": "تصنف الوحدة الأولى الأشخاص في حياتك إلى أربع فئات واضحة: **العائلة**، **العمل أو الدراسة**، **العلاقات الاجتماعية**، و**مكان السكن**.",
+          "src": { "file": "evolve2-f04", "page": 5, "unit": "Unit 1.1" }
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "Categories of People You Know (Unit 1.1)",
+          "items": [
+            { "label": "Family", "detail": "couple (زوجان), grandchildren (الأحفاد), granddaughter (حفيدة), grandson (حفيد), husband (زوج), wife (زوجة)" },
+            { "label": "Work or School", "detail": "boss (رئيس العمل), classmates (زملاء الفصل)" },
+            { "label": "Social", "detail": "close friend (الصديق المقرب)" },
+            { "label": "Where You Live", "detail": "neighbors (جيران), roommates (زملاء السكن)" }
+          ],
+          "src": [
+            { "file": "evolve2-f03", "page": "3-4" },
+            { "file": "evolve2-f04", "page": 5 }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Unit 1.2 — Naming Everyday Things",
+          "headers": ["Everyday Item", "Article / Quantifier Used", "Arabic Meaning"],
+          "rows": [
+            ["some gum", "some (uncountable)", "بعض العلكة"],
+            ["a candy bar", "a (singular countable)", "قطعة حلوى"],
+            ["a water bottle", "a (singular countable)", "زجاجة مياه"],
+            ["some hand lotion", "some (uncountable)", "بعض مرطب اليد"],
+            ["an umbrella", "an (before vowel sound)", "مظلة"],
+            ["some tissues", "some (plural countable)", "بعض المناديل"],
+            ["a hairbrush", "a (singular countable)", "فرشاة الشعر"],
+            ["a mirror", "a (singular countable)", "مرآة"],
+            ["a receipt", "a (singular countable)", "إيصال / فاتورة"],
+            ["some cash", "some (uncountable)", "بعض النقود"],
+            ["a driver's license", "a (singular countable)", "رخصة القيادة"],
+            ["a keychain", "a (singular countable)", "سلسلة المفاتيح"]
+          ],
+          "rowsAr": [
+            ["علكة", "تُستخدم مع some", "بعض العلكة"],
+            ["قطعة حلوى", "تُستخدم مع a", "قطعة حلوى"],
+            ["زجاجة مياه", "تُستخدم مع a", "زجاجة مياه"],
+            ["مرطب يد", "تُستخدم مع some", "بعض مرطب اليد"],
+            ["مظلة", "تُستخدم مع an", "مظلة"],
+            ["مناديل", "تُستخدم مع some للجمع", "بعض المناديل"],
+            ["فرشاة شعر", "تُستخدم مع a", "فرشاة الشعر"],
+            ["مرآة", "تُستخدم مع a", "مرآة"],
+            ["فاتورة / إيصال", "تُستخدم مع a", "إيصال / فاتورة"],
+            ["نقود", "تُستخدم مع some", "بعض النقود"],
+            ["رخصة قيادة", "تُستخدم مع a", "رخصة القيادة"],
+            ["سلسلة مفاتيح", "تُستخدم مع a", "سلسلة المفاتيح"]
+          ],
+          "src": { "file": "evolve2-f03", "page": "5-6", "unit": "Unit 1.2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which word belongs to the 'Where you live' category in Unit 1.1?",
+          "qAr": "أي كلمة تنتمي إلى فئة «مكان السكن» في الوحدة 1.1؟",
+          "options": ["roommates", "boss", "granddaughter", "classmates"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'boss' belongs to Work or school.",
+            "2": "'granddaughter' belongs to Family.",
+            "3": "'classmates' belongs to Work or school."
+          },
+          "explain": "In Unit 1.1, 'neighbors' and 'roommates' are listed under 'Where you live'.",
+          "explainAr": "في الوحدة 1.1 تندرج كلمتا neighbors (جيران) و roommates (زملاء السكن) تحت فئة مكان السكن.",
+          "src": { "file": "evolve2-f04", "page": 5 }
+        },
+        {
+          "id": "c2",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The everyday item used to prove you paid at a store is a ____.",
+          "qAr": "الشيء اليومي الذي يثبت أنك دفعت في المتجر هو ____ (إيصال / فاتورة).",
+          "answers": ["receipt"],
+          "explain": "A receipt (إيصال / فاتورة) is one of the 12 everyday items in Unit 1.2.",
+          "explainAr": "كلمة receipt تعني إيصال أو فاتورة وهي من مفردات الأشياء اليومية في الوحدة 1.2.",
+          "src": { "file": "evolve2-f03", "page": 6 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Unit 1 Grammar: Be, Possessive Adjectives & Possession",
+      "titleAr": "قواعد الوحدة 1: فعل الكينونة، صفات الملكية، والملكية",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Be & Possessive Adjectives (1.1)",
+          "text": "Forms of **be** (`'m / am`, `'s / is`, `'re / are`) pair with possessive adjectives (`my`, `your`, `his`, `her`, `its`, `our`, `their`) placed directly before a noun.",
+          "ar": "صيغ فعل الكينونة **be** (`am / is / are`) تقترن بصفات الملكية (`my, your, his, her, its, our, their`) التي توضع مباشرة قبل الاسم.",
+          "src": { "file": "evolve2-f04", "page": 1, "unit": "Grammar 1.1" }
+        },
+        {
+          "type": "example",
+          "title": "Grammar 1.1 & 1.2 Practice Patterns",
+          "text": "• **Be + Possessive Adjectives**: `'re / Our`, `'s (is) / His`, `'m (am) / my`, `'re (are) / Their`, `is / its`.\n• **Possession**: `Whose ...?` → `ours`, `yours`, `mine`, `my sister's`, `my mother's`, `Donna's`, and `belongs` (e.g., *It belongs to...*).",
+          "ar": "• **فعل الكينونة مع صفات الملكية**: `we're / Our`، `he's / His`، `I'm / my`، `they're / Their`، `is / its`.\n• **الملكية**: السؤال بـ `Whose` والإجابة بضمائر الملكية (`ours, yours, mine`) أو `s'` الملكية (`my sister's, my mother's, Donna's`) أو الفعل `belongs`.",
+          "explain": "Possessive adjectives (`my`, `your`, `our`) must be followed by a noun, whereas possessive pronouns (`mine`, `yours`, `ours`) stand alone without a noun.",
+          "explainAr": "صفات الملكية (`my, your, our`) يتبعها اسم دائماً، بينما ضمائر الملكية (`mine, yours, ours`) تأتي بمفردها دون اسم بعدها.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Possessive Adjectives vs. Possessive Pronouns",
+          "columns": ["Possessive Adjective (+ Noun)", "Possessive Pronoun (No Noun)"],
+          "rows": [
+            { "label": "I", "cells": ["my (e.g., my mother's)", "mine"] },
+            { "label": "You", "cells": ["your", "yours"] },
+            { "label": "We", "cells": ["our", "ours"] },
+            { "label": "He / It / They", "cells": ["his / its / their", "Name + 's (e.g., Donna's)"] }
+          ],
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "Which question word is used to ask about possession in Grammar 1.2?",
+          "qAr": "أي أداة استفهام تُستخدم للسؤال عن الملكية في القاعدة 1.2؟",
+          "options": ["Whose", "Who", "What", "When"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'Who' asks about a person's identity, not ownership.",
+            "2": "'What' asks about a thing or action.",
+            "3": "'When' asks about time."
+          },
+          "explain": "Grammar 1.2 uses 'Whose' to ask who owns something (e.g., 'Whose ...? It's ours.').",
+          "explainAr": "تستخدم القاعدة 1.2 أداة الاستفهام Whose للسؤال عن مالك الشيء.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "id": "c4",
+          "type": "tf",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "In English possession, 'mine' and 'ours' are followed directly by a noun.",
+          "qAr": "في الملكية بالإنجليزية، تأتي كلمتا mine و ours متبوعتين باسم مباشرة.",
+          "answer": false,
+          "whyWrong": "Possessive pronouns like 'mine', 'yours', and 'ours' replace the noun and stand alone.",
+          "explain": "'my' and 'our' are possessive adjectives before a noun, while 'mine' and 'ours' are possessive pronouns that stand alone.",
+          "explainAr": "كلمتا my و our صفات ملكية تأتي قبل الاسم، أما mine و ours فضمائر ملكية تأتي بمفردها دون اسم.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Unit 2 Vocabulary: Do/Have/Make, Personality, Work/Study & Apps",
+      "titleAr": "مفردات الوحدة 2: تعابير Do/Have/Make، الشخصية، العمل والدراسة، والتطبيقات",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 2.1 — Expressions with Do, Have, and Make",
+          "headers": ["Verb", "Expressions from Unit 2.1", "Arabic Meaning"],
+          "rows": [
+            ["Do", "do the dishes, do the laundry, do the housework, do some work", "يغسل الأطباق، يغسل الملابس، يعمل أعمال المنزل، يعمل بعض الأعمال"],
+            ["Have", "have a party, have (some) free time, have a snack, have something to drink, have a meeting", "لديه حفلة، لديه وقت فراغ، يتناول وجبة خفيفة، لديه شيء للشرب، لديه اجتماع"],
+            ["Make", "make the bed, make a plan", "يرتب السرير، يصنع خطة"]
+          ],
+          "rowsAr": [
+            ["Do", "أعمال منزلية ومهام روتينية", "يغسل الأطباق / الملابس / أعمال المنزل / بعض الأعمال"],
+            ["Have", "أحداث ووجبات ووقت واجتماعات", "حفلة / وقت فراغ / وجبة خفيفة / مشروب / اجتماع"],
+            ["Make", "ترتيب وإنشاء خطط", "يرتب السرير / يصنع خطة"]
+          ],
+          "src": [
+            { "file": "evolve2-f03", "page": "7-8" },
+            { "file": "evolve2-f04", "page": 5 }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Personality adjectives (pp. 9–10):** `interesting` (مثير للاهتمام) / `boring` (ممل), `kind` (لطيف/طيب) / `unkind` (غير لطيف), `friendly` (ودود) / `unfriendly` (غير ودود), `happy` (سعيد) / `sad` (حزين), `loud` (صاخب) / `quiet` (هادئ), `calm` (هادئ) / `worried` (قلق).",
+            "**Work and study items (pp. 11–12):** `calendar` (تقويم), `document` (مستند), `files` (ملفات), `headphones` (سماعات), `keyboard` (لوحة مفاتيح), `mouse` (فأرة), `notes` (ملاحظات), `outlet` (منفذ كهرباء), `screen` (شاشة), `textbook` (كتاب مدرسي), `Wi-Fi` (واي فاي).",
+            "**Apps for life (pp. 13–14):** `Social media` (مواقع التواصل), `Communication` (التواصل), `Calendar` (التقويم), `Games` (ألعاب), `Education` (تعليم), `Sports and leisure` (رياضة وترفيه), `News` (أخبار), `Audio books` (كتب صوتية), `Podcasts` (بودكاست), `Photos and videos` (صور ومقاطع فيديو), `Health and fitness` (صحة ولياقة)."
+          ],
+          "itemsAr": [
+            "**صفات الشخصية (ص 9–10):** مثير للاهتمام/ممل، لطيف/غير لطيف، ودود/غير ودود، سعيد/حزين، صاخب/هادئ، هادئ/قلق.",
+            "**أدوات العمل والدراسة (ص 11–12):** التقويم، مستند، ملفات، سماعات، لوحة مفاتيح، فأرة، ملاحظات، منفذ كهرباء، شاشة، كتاب مدرسي، واي فاي.",
+            "**تطبيقات الحياة (ص 13–14):** التواصل الاجتماعي، التواصل، التقويم، الألعاب، التعليم، الرياضة والترفيه، الأخبار، الكتب الصوتية، البودكاست، الصور والفيديو، الصحة واللياقة."
+          ],
+          "src": { "file": "evolve2-f03", "page": "9-14" }
+        },
+        {
+          "type": "note",
+          "variant": "tip",
+          "title": "Common Collocation Trap",
+          "text": "Notice we say **make** the bed (NOT *do* the bed), and **do** the dishes / laundry / housework (NOT *make* the dishes).",
+          "ar": "انتبه: نقول **make** the bed (يرتب السرير) وليس do، ونقول **do** the dishes / laundry / housework وليس make.",
+          "src": { "file": "evolve2-f04", "page": 5 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which verb correctly completes the phrase '____ the bed'?",
+          "qAr": "أي فعل يكمل العبارة '____ the bed' بشكل صحيح؟",
+          "options": ["Make", "Do", "Have", "Take"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'Do' is used with housework, dishes, laundry, and work — not 'the bed'.",
+            "2": "'Have' is used with a party, snack, meeting, or free time.",
+            "3": "'Take' is not used in Unit 2.1 expressions with do/have/make."
+          },
+          "explain": "Unit 2.1 lists 'make the bed' and 'make a plan' with the verb 'make'.",
+          "explainAr": "تأتي عبارتا make the bed و make a plan مع الفعل make في الوحدة 2.1.",
+          "src": { "file": "evolve2-f03", "page": 8 }
+        },
+        {
+          "id": "c6",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The opposite of 'friendly' in Unit 2 personality adjectives is ____.",
+          "qAr": "عكس كلمة friendly (ودود) في صفات الشخصية بالوحدة 2 هو ____.",
+          "answers": ["unfriendly"],
+          "explain": "Unit 2 lists 'friendly' (ودود) and its opposite 'unfriendly' (غير ودود).",
+          "explainAr": "تذكر الوحدة 2 الصفة friendly وعكسها unfriendly (غير ودود).",
+          "src": { "file": "evolve2-f03", "page": 9 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Unit 2 Grammar: Simple Present & This/That One; These/Those Ones",
+      "titleAr": "قواعد الوحدة 2: المضارع البسيط وأسماء الإشارة مع one/ones",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Simple Present for Habits and Routines (2.1)",
+          "text": "Use the **simple present** with frequency adverbs (`always`, `usually`) and time expressions (`every evening`, `on the weekend`) to describe regular habits and routines. Use `do/don't` with `I/you/we/they` and `does/doesn't` with `he/she/it`.",
+          "ar": "نستخدم **المضارع البسيط** مع ظروف التكرار (`always, usually`) وتعابير الوقت (`every evening, on the weekend`) لوصف العادات والروتين. نستخدم `do/don't` مع `I/you/we/they` و`does/doesn't` مع `he/she/it`.",
+          "src": { "file": "evolve2-f04", "page": 1, "unit": "Grammar 2.1" }
+        },
+        {
+          "type": "example",
+          "title": "Simple Present Questions & Answers (Unit 2.1)",
+          "text": "1. A: *What time **does** your daughter **get up** on the weekend?*\n   B: *She usually **gets up** very late.*\n2. A: *How often **do** you **ride** to work together?*\n   B: *We always **ride** to work together, but Menna **doesn't drive**.*\n3. A: *How often **do** you **watch** TV on the weekend?*\n   B: *I **don't watch** TV on the weekend. I **watch** TV every evening after work.*",
+          "ar": "1. متى تستيقظ ابنتك في عطلة نهاية الأسبوع؟ عادة ما تستيقظ متأخراً جداً.\n2. كم مرة تذهبان إلى العمل معاً؟ دائماً نذهب معاً، لكن منة لا تقود.\n3. كم مرة تشاهد التلفاز في عطلة نهاية الأسبوع؟ لا أشاهد التلفاز في عطلة نهاية الأسبوع؛ أشاهده كل مساء بعد العمل.",
+          "explain": "In questions and negatives with 'does/doesn't', the main verb stays in the base form (`get up`, `drive`). In affirmative he/she/it sentences, add `-s` (`gets up`).",
+          "explainAr": "في السؤال والنفي مع does/doesn't يبقى الفعل الرئيسي في صيغته الأساسية، بينما في الإثبات مع المفرد الغائب نضيف `-s` مثل `gets up`.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "type": "def",
+          "term": "This/That One; These/Those Ones (2.2)",
+          "text": "Use **this** (near, singular) and **that** (far, singular) with **one** to avoid repeating a singular noun. Use **these** (near, plural) and **those** (far, plural) with **ones** to avoid repeating a plural noun.",
+          "ar": "نستخدم **this** (للمفرد القريب) و **that** (للمفرد البعيد) مع **one** لتجنب تكرار الاسم المفرد، ونستخدم **these** (للجمع القريب) و **those** (للجمع البعيد) مع **ones** لتجنب تكرار الاسم الجمع.",
+          "src": { "file": "evolve2-f04", "page": 1, "unit": "Grammar 2.2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct sentence from Unit 2.1:",
+          "qAr": "اختر الجملة الصحيحة من الوحدة 2.1:",
+          "options": [
+            "What time does your daughter get up on the weekend?",
+            "What time does your daughter gets up on the weekend?",
+            "What time do your daughter get up on the weekend?",
+            "What time is your daughter get up on the weekend?"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "After 'does', use the base verb 'get up', not 'gets up'.",
+            "2": "'your daughter' is singular (she), so it requires 'does', not 'do'.",
+            "3": "Simple present questions with main verbs use 'do/does', not 'is'."
+          },
+          "explain": "With singular third-person subjects ('your daughter'), use 'does' + base verb ('get up').",
+          "explainAr": "مع الفاعل المفرد الغائب (your daughter) نستخدم does متبوعة بالفعل المجرد get up.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "id": "c8",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "To avoid repeating a plural noun with 'these' or 'those', we use the word ____.",
+          "qAr": "لتجنب تكرار اسم جمع مع these أو those نستخدم كلمة ____.",
+          "answers": ["ones"],
+          "explain": "Use 'one' for singular nouns (this/that one) and 'ones' for plural nouns (these/those ones).",
+          "explainAr": "نستخدم one مع المفرد و ones مع الجمع.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Unit 1 Vocabulary:** People you know (family, work/school, social, where you live) and 12 everyday things with `a / an / some`.",
+        "**Unit 1 Grammar:** `be` + possessive adjectives (`my, your, his, her, its, our, their`) vs. possessive pronouns (`mine, yours, ours`), `Whose`, `'s`, and `belongs`.",
+        "**Unit 2 Vocabulary:** Collocations with `do / have / make`, 12 personality adjectives, 11 work/study items, and 11 apps for life.",
+        "**Unit 2 Grammar:** Simple present for habits and routines (`do/does`, `always/usually`) and demonstratives `this/that one`, `these/those ones`."
+      ],
+      "itemsAr": [
+        "**مفردات الوحدة 1:** الأشخاص الذين تعرفهم و12 شيئاً يومياً مع `a / an / some`.",
+        "**قواعد الوحدة 1:** فعل `be` وصفات الملكية مقابل ضمائر الملكية و`Whose` و`'s` و`belongs`.",
+        "**مفردات الوحدة 2:** تعابير `do / have / make`، 12 صفة للشخصية، 11 أداة عمل ودراسة، و11 فئة تطبيقات.",
+        "**قواعد الوحدة 2:** المضارع البسيط للعادات والروتين، وأسماء الإشارة `this/that one` و `these/those ones`."
+      ],
+      "src": [
+        { "file": "evolve2-f03", "page": "3-14" },
+        { "file": "evolve2-f04", "page": 1 }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "neighbors", "def": "People who live near your house or apartment.", "ar": "جيران", "src": { "file": "evolve2-f03", "page": 3 } },
+    { "term": "roommates", "def": "People who share the same room or apartment with you.", "ar": "زملاء السكن", "src": { "file": "evolve2-f03", "page": 4 } },
+    { "term": "classmates", "def": "People in the same class at school or college.", "ar": "زملاء الفصل", "src": { "file": "evolve2-f03", "page": 3 } },
+    { "term": "close friend", "def": "A very good friend you know well and trust.", "ar": "الصديق المقرب", "src": { "file": "evolve2-f03", "page": 3 } },
+    { "term": "receipt", "def": "A piece of paper showing what you bought and paid for.", "ar": "إيصال / فاتورة", "src": { "file": "evolve2-f03", "page": 6 } },
+    { "term": "driver's license", "def": "An official card showing you are allowed to drive.", "ar": "رخصة القيادة", "src": { "file": "evolve2-f03", "page": 6 } },
+    { "term": "keychain", "def": "A small ring or chain that holds your keys together.", "ar": "سلسلة المفاتيح", "src": { "file": "evolve2-f03", "page": 6 } },
+    { "term": "do the laundry", "def": "To wash dirty clothes.", "ar": "يغسل الملابس", "src": { "file": "evolve2-f03", "page": 7 } },
+    { "term": "do the dishes", "def": "To wash plates, cups, and kitchen utensils.", "ar": "يغسل الأطباق", "src": { "file": "evolve2-f03", "page": 7 } },
+    { "term": "make the bed", "def": "To tidy the sheets and blankets on a bed.", "ar": "يرتب السرير", "src": { "file": "evolve2-f03", "page": 8 } },
+    { "term": "have a snack", "def": "To eat a small amount of food between meals.", "ar": "يتناول وجبة خفيفة", "src": { "file": "evolve2-f03", "page": 7 } },
+    { "term": "calm", "def": "Peaceful and not nervous or upset.", "ar": "هادئ", "src": { "file": "evolve2-f03", "page": 10 } },
+    { "term": "worried", "def": "Feeling anxious or troubled about something.", "ar": "قلق", "src": { "file": "evolve2-f03", "page": 10 } },
+    { "term": "outlet", "def": "A wall socket where you plug in an electronic device.", "ar": "منفذ كهرباء", "src": { "file": "evolve2-f03", "page": 11 } },
+    { "term": "headphones", "def": "A device worn over or in the ears to listen to audio.", "ar": "سماعات", "src": { "file": "evolve2-f03", "page": 11 } }
+  ],
+  "dontForget": [
+    { "text": "Use **an** before vowel sounds (`an umbrella`), **a** before singular consonant nouns (`a mirror`), and **some** with uncountable or plural everyday items (`some gum`, `some cash`, `some tissues`).", "ar": "استخدم an قبل الأصوات المتحركة (an umbrella) و a قبل المفرد الساكن و some مع غير المعدود والجمع (some gum, some cash, some tissues).", "src": { "file": "evolve2-f03", "page": "5-6" } },
+    { "text": "Never add `-s` to the main verb after `does` or `doesn't` (e.g., *Menna doesn't drive*, NOT *doesn't drives*).", "ar": "لا تضف `-s` إلى الفعل الرئيسي بعد `does` أو `doesn't` (مثل: Menna doesn't drive).", "src": { "file": "evolve2-f04", "page": 1 } },
+    { "text": "Distinguish **make** (`make the bed`, `make a plan`) from **do** (`do the dishes`, `do the laundry`, `do the housework`, `do some work`).", "ar": "ميّز بين تعابير make (يرتب السرير، يصنع خطة) وتعابير do (يغسل الأطباق، يغسل الملابس، أعمال المنزل).", "src": { "file": "evolve2-f03", "page": "7-8" } },
+    { "text": "Use `this/that one` for singular items and `these/those ones` for plural items.", "ar": "استخدم `this/that one` للمفرد و `these/those ones` للجمع.", "src": { "file": "evolve2-f04", "page": 1 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which word means 'رئيس العمل' in Unit 1.1?",
+      "qAr": "أي كلمة تعني «رئيس العمل» في الوحدة 1.1؟",
+      "options": ["boss", "husband", "neighbor", "couple"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'husband' means زوج.",
+        "2": "'neighbor' means جار.",
+        "3": "'couple' means زوجان."
+      },
+      "explain": "'boss' means رئيس العمل and belongs to the 'Work or school' category.",
+      "explainAr": "كلمة boss تعني رئيس العمل وتندرج ضمن فئة العمل أو الدراسة.",
+      "src": { "file": "evolve2-f03", "page": 4 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which everyday item takes the article 'an'?",
+      "qAr": "أي شيء يومي يأخذ أداة النكرة 'an'؟",
+      "options": ["umbrella", "water bottle", "hairbrush", "mirror"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'water bottle' starts with a consonant sound → a water bottle.",
+        "2": "'hairbrush' starts with a consonant sound → a hairbrush.",
+        "3": "'mirror' starts with a consonant sound → a mirror."
+      },
+      "explain": "Unit 1.2 lists 'an umbrella' because 'umbrella' begins with a vowel sound.",
+      "explainAr": "تأتي كلمة umbrella مع الأداة an لأنها تبدأ بصوت متحرك.",
+      "src": { "file": "evolve2-f03", "page": 5 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the dialogue from Grammar 1.2: 'Whose bag is this?' — 'It's ____.'",
+      "qAr": "أكمل الحوار من القاعدة 1.2: 'Whose bag is this?' — 'It's ____.'",
+      "options": ["ours", "our", "we", "us"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'our' is a possessive adjective and needs a noun after it.",
+        "2": "'we' is a subject pronoun.",
+        "3": "'us' is an object pronoun."
+      },
+      "explain": "'ours' is a possessive pronoun that stands alone without repeating the noun.",
+      "explainAr": "كلمة ours ضمير ملكية يأتي بمفرده دون الحاجة لتكرار الاسم.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which work/study item do you need when your laptop battery is low?",
+      "qAr": "أي أداة عمل ودراسة تحتاجها عندما تنخفض بطارية حاسوبك؟",
+      "options": ["outlet", "textbook", "calendar", "notes"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'textbook' is a book for studying.",
+        "2": "'calendar' is used for dates and schedules.",
+        "3": "'notes' are written study points."
+      },
+      "explain": "An 'outlet' (منفذ كهرباء) is where you plug in chargers and devices.",
+      "explainAr": "كلمة outlet تعني منفذ كهرباء لتوصيل الشاحن.",
+      "src": { "file": "evolve2-f03", "page": 11 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Complete the sentence from Unit 2.1: 'We always ride to work together, but Menna ____ drive.'",
+      "qAr": "أكمل الجملة من الوحدة 2.1: 'We always ride to work together, but Menna ____ drive.'",
+      "options": ["doesn't", "don't", "isn't", "aren't"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'don't' is used with I/you/we/they, not singular 'Menna'.",
+        "2": "'isn't' is not used with a base verb in simple present negatives.",
+        "3": "'aren't' is plural and not used with base verbs in simple present."
+      },
+      "explain": "With third-person singular subjects like 'Menna', simple present negative uses 'doesn't' + base verb.",
+      "explainAr": "مع الفاعل المفرد الغائب (Menna) نستخدم doesn't متبوعة بالفعل المجرد في المضارع البسيط.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'grandchildren' refers to both 'grandson' and 'granddaughter'.",
+      "qAr": "تشير كلمة grandchildren (الأحفاد) إلى كل من grandson و granddaughter.",
+      "answer": true,
+      "whyWrong": "In Unit 1.1, grandson (حفيد), granddaughter (حفيدة), and grandchildren (الأحفاد) are all family words.",
+      "explain": "'grandchildren' is the plural family term covering both grandsons and granddaughters.",
+      "explainAr": "كلمة grandchildren هي الجمع الذي يشمل الحفيد والحفيدة.",
+      "src": { "file": "evolve2-f03", "page": "3-4" }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "In Unit 2.1, 'have' is the correct verb for 'the housework' and 'the laundry'.",
+      "qAr": "في الوحدة 2.1، الفعل have هو الفعل الصحيح مع the housework و the laundry.",
+      "answer": false,
+      "whyWrong": "We use 'do' (not 'have') with housework, laundry, dishes, and work.",
+      "explain": "Unit 2.1 pairs 'do' with 'the dishes', 'the laundry', 'the housework', and 'some work'.",
+      "explainAr": "تستخدم الوحدة 2.1 الفعل do مع housework و laundry و dishes.",
+      "src": { "file": "evolve2-f03", "page": 7 }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "In 'I watch TV every evening after work', the simple present is used to describe a routine.",
+      "qAr": "في جملة 'I watch TV every evening after work'، يُستخدم المضارع البسيط لوصف روتين متكرر.",
+      "answer": true,
+      "whyWrong": "'every evening' indicates a regular habit/routine, which is the exact function of Simple Present in Unit 2.1.",
+      "explain": "Grammar 2.1 teaches Simple Present for habits and routines, as in 'I watch TV every evening after work.'",
+      "explainAr": "تشرح القاعدة 2.1 استخدام المضارع البسيط للعادات والروتين كما في هذا المثال.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Complete the expression from Unit 2.1: '____ a plan' (يصنع خطة).",
+      "qAr": "أكمل التعبير من الوحدة 2.1: '____ a plan' (يصنع خطة).",
+      "answers": ["make"],
+      "explain": "Unit 2.1 lists 'Make a plan' (يصنع خطة).",
+      "explainAr": "التعبير الصحيح في الوحدة 2.1 هو Make a plan.",
+      "src": { "file": "evolve2-f03", "page": 8 }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the sentence from Grammar 2.1: 'She usually ____ up very late.'",
+      "qAr": "أكمل الجملة من القاعدة 2.1: 'She usually ____ up very late.'",
+      "answers": ["gets"],
+      "explain": "In the simple present affirmative with 'She', add '-s' to the verb: 'gets up'.",
+      "explainAr": "في المضارع البسيط المثبت مع She نضيف -s للفعل ليصبح gets up.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q11",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each personality adjective from Unit 2 with its Arabic meaning:",
+      "qAr": "طابق كل صفة شخصية من الوحدة 2 بمعناها العربي:",
+      "pairs": [
+        { "left": "interesting", "right": "مثير للاهتمام" },
+        { "left": "boring", "right": "ممل" },
+        { "left": "loud", "right": "صاخب / عالٍ" },
+        { "left": "worried", "right": "قلق" }
+      ],
+      "explain": "These personality adjectives are listed on pages 9–10 of vocabulary.pdf.",
+      "explainAr": "هذه الصفات الشخصية مذكورة في الصفحتين 9 و10 من ملف المفردات.",
+      "src": { "file": "evolve2-f03", "page": "9-10" }
+    },
+    {
+      "id": "q12",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Match each verb with the correct Unit 2.1 expression:",
+      "qAr": "طابق كل فعل مع التعبير الصحيح من الوحدة 2.1:",
+      "pairs": [
+        { "left": "do", "right": "the dishes" },
+        { "left": "have", "right": "a meeting" },
+        { "left": "make", "right": "the bed" },
+        { "left": "have", "right": "some free time" }
+      ],
+      "explain": "Unit 2.1 distinguishes collocations with do (dishes), have (a meeting, free time), and make (the bed).",
+      "explainAr": "تفرق الوحدة 2.1 بين تراكيب do و have و make.",
+      "src": { "file": "evolve2-f04", "page": 5 }
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Put the words in the correct order to form the Unit 2.1 question:",
+      "qAr": "رتّب الكلمات لتكوين السؤال الصحيح من الوحدة 2.1:",
+      "items": ["How often", "do you", "watch TV", "on the weekend?"],
+      "explain": "Simple present Wh-questions follow the pattern: Question phrase (How often) + do/does + subject (you) + base verb (watch TV) + time expression (on the weekend?).",
+      "explainAr": "تتبع أسئلة المضارع البسيط الترتيب: أداة الاستفهام + do/does + الفاعل + الفعل المجرد + ظرف الوقت.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q14",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain the difference between possessive adjectives and possessive pronouns using examples from Unit 1.",
+      "qAr": "اشرح الفرق بين صفات الملكية وضمائر الملكية مستخدماً أمثلة من الوحدة 1.",
+      "answer": "Possessive adjectives (my, your, his, our, their, its) come before a noun (e.g., my mother's, your bag), whereas possessive pronouns (mine, yours, ours) replace the noun and stand alone.",
+      "keywords": ["noun", "my", "mine", "our", "ours", "stand alone"],
+      "explain": "Grammar 1.1 and 1.2 contrast possessive adjectives before nouns with standalone possessive pronouns like mine, yours, and ours.",
+      "explainAr": "توضح القاعدتان 1.1 و1.2 الفرق بين صفات الملكية قبل الاسم وضمائر الملكية المستقلة مثل mine و yours و ours.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    }
+  ]
+}

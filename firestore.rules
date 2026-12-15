@@ -1,0 +1,49 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ---------- Helpers ----------
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isOwner(uid) {
+      return isSignedIn() && request.auth.uid == uid;
+    }
+
+    // Domain validator: exact schema, strict types, size bounds.
+    function isValidUserDoc(data) {
+      return data.keys().hasOnly(['state', 'updatedAt'])
+          && data.keys().hasAll(['state', 'updatedAt'])
+          && data.state is string
+          && data.state.size() < 900000
+          && data.updatedAt is number
+          && data.updatedAt >= 0;
+    }
+
+    // ---------- users/{uid} ----------
+    match /users/{uid} {
+      // Single-document reads only (getDoc / onSnapshot on a doc ref).
+      // No list/collection queries across users.
+      allow get: if isOwner(uid);
+      allow list: if false;
+
+      // Validator applied on BOTH create and update (no update bypass).
+      allow create: if isOwner(uid) && isValidUserDoc(request.resource.data);
+      allow update: if isOwner(uid) && isValidUserDoc(request.resource.data);
+
+      allow delete: if isOwner(uid);
+
+      // No subcollections are used; deny anything nested.
+      match /{document=**} {
+        allow read, write: if false;
+      }
+    }
+
+    // ---------- Default deny ----------
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

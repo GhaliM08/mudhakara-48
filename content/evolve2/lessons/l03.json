@@ -1,0 +1,537 @@
+{
+  "id": "l03",
+  "subjectId": "evolve2",
+  "title": "Units 5–6: Opinions, Life Events, Money & Shopping",
+  "titleAr": "الوحدتان 5–6: الآراء والمشاعر، أحداث الحياة، المال والتسوق",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Units 5 and 6** of Evolve 2. In Unit 5, you learn adjectives for **opinions and feelings**, phrases for **life events**, and the **simple past** (affirmative, negative, and questions). In Unit 6, you master vocabulary for **using money** and **shopping**, along with **be going to** for future intentions and **determiners** (`all`, `most`, `many of`, `some`).",
+      "ar": "يغطي هذا الدرس **الوحدتين الخامسة والسادسة** من كتاب Evolve 2. في الوحدة الخامسة تتعلم صفات **الآراء والمشاعر** وعبارات **أحداث الحياة** وزمن **الماضي البسيط** (الإثبات والنفي والسؤال). وفي الوحدة السادسة تتقن مفردات **استخدام المال** و**التسوق**، إلى جانب صيغة **be going to** للخطط المستقبلية و**المحددات** (`all, most, many of, some`).",
+      "src": [
+        { "file": "evolve2-f03", "page": "23-30" },
+        { "file": "evolve2-f04", "page": 1 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Unit 5 Vocabulary: Opinions, Feelings & Life Events",
+      "titleAr": "مفردات الوحدة 5: الآراء والمشاعر وأحداث الحياة",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 5.1 — Describing Opinions and Feelings",
+          "headers": ["Positive / Neutral", "Negative / Intense", "Arabic Meanings"],
+          "rows": [
+            ["cool, fun, proud", "strange, horrible, dangerous", "رائع، مرح، فخور / غريب، فظيع، خطير"],
+            ["amazing, perfect", "loud, crazy, tired, angry", "مذهل، مثالي / بصوت عالٍ، مجنون، متعب، غاضب"]
+          ],
+          "rowsAr": [
+            ["إيجابية: رائع، مرح، فخور", "سلبية: غريب، فظيع، خطير", "صفات وصف الآراء والمشاعر"],
+            ["إيجابية: مذهل، مثالي", "أخرى: صاخب، مجنون، متعب، غاضب", "صفات وصف الآراء والمشاعر"]
+          ],
+          "src": { "file": "evolve2-f03", "page": "23-24", "unit": "Unit 5.1" }
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "Typical Timeline of Life Events (Unit 5.2)",
+          "steps": [
+            { "label": "Early Life", "detail": "be born (يولد) → start school (يبدأ الدراسة) → learn to drive (يتعلم القيادة)" },
+            { "label": "Education & Career", "detail": "graduate from high school (يتخرج من الثانوية) → graduate from college (يتخرج من الكلية) → get a job (يحصل على وظيفة)" },
+            { "label": "Independence & Family", "detail": "buy a car (يشتري سيارة) → buy a house or apartment (يشتري منزلاً أو شقة) → get married (يتزوج) → have a baby (يرزق بطفل)" },
+            { "label": "Later Life", "detail": "become a grandparent (يصبح جداً) → retire / stop working (يتقاعد)" }
+          ],
+          "src": { "file": "evolve2-f03", "page": "25-26" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which life event phrase in Unit 5.2 means 'stop working'?",
+          "qAr": "أي عبارة من أحداث الحياة في الوحدة 5.2 تعني «يتوقف عن العمل / يتقاعد»؟",
+          "options": ["retire", "get a job", "graduate from college", "start school"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'get a job' means يحصل على وظيفة.",
+            "2": "'graduate from college' means يتخرج من الكلية.",
+            "3": "'start school' means يبدأ الدراسة."
+          },
+          "explain": "Unit 5.2 explicitly defines 'retire (stop working)' as متقاعد / متوقف عن العمل.",
+          "explainAr": "تعرّف الوحدة 5.2 كلمة retire صراحة بأنها التوقف عن العمل (التقاعد).",
+          "src": { "file": "evolve2-f03", "page": 26 }
+        },
+        {
+          "id": "c2",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The adjective in Unit 5.1 that means 'فخور' is ____.",
+          "qAr": "الصفة التي تعني «فخور» في الوحدة 5.1 هي ____.",
+          "answers": ["proud"],
+          "explain": "'proud' (فخور) is listed in Unit 5.1 Describing opinions and feelings.",
+          "explainAr": "كلمة proud تعني فخور في الوحدة 5.1.",
+          "src": { "file": "evolve2-f03", "page": 23 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Unit 5 Grammar: Simple Past (Affirmative, Negative & Questions)",
+      "titleAr": "قواعد الوحدة 5: الماضي البسيط (الإثبات، النفي، والأسئلة)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Simple Past (5.1 & 5.2)",
+          "text": "Use the **simple past** for completed actions in the past. Regular verbs add `-ed` (`hated`, `walked`, `arrived`, `missed`, `wanted`), while irregular verbs change form (`be → was/were`). For negatives, use `didn't + base verb` (`didn't remember`). For Wh-questions, use `Wh-word + did + subject + base verb`.",
+          "ar": "نستخدم **الماضي البسيط** للأحداث المكتملة في الماضي. الأفعال المنتظمة تأخذ `-ed` (`hated, walked, arrived, missed, wanted`)، بينما الأفعال الشاذة تتغير صيغتها (`was`). في النفي نستخدم `didn't + الفعل المجرد`، وفي السؤال نستخدم `أداة الاستفهام + did + الفاعل + الفعل المجرد`.",
+          "src": { "file": "evolve2-f04", "page": 1, "unit": "Grammar 5.1–5.2" }
+        },
+        {
+          "type": "example",
+          "title": "Simple Past Questions from Grammar 5.2",
+          "text": "1. *What **did** you **eat**?*\n2. *Where **did** you **live**?*\n3. *When **did** you **start** school?*\n4. *What **did** you **watch** on TV?*\n5. *What games **did** you **play**?*",
+          "ar": "1. ماذا أكلت؟\n2. أين عشت؟\n3. متى بدأت المدرسة؟\n4. ماذا شاهدت على التلفاز؟\n5. ما الألعاب التي لعبتها؟",
+          "explain": "Notice that after `did` (in questions) and `didn't` (in negatives like `didn't remember`), the main verb ALWAYS returns to its base form (no `-ed`).",
+          "explainAr": "لاحظ أنه بعد `did` في السؤال و `didn't` في النفي يعود الفعل الرئيسي دائماً إلى صيغته المجردة بدون `-ed`.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct simple past negative from Grammar 5.1:",
+          "qAr": "اختر صيغة النفي الصحيحة في الماضي البسيط من القاعدة 5.1:",
+          "options": ["didn't remember", "didn't remembered", "wasn't remember", "don't remembered"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Do not add '-ed' after 'didn't'.",
+            "2": "'wasn't' is not used before base verbs like 'remember'.",
+            "3": "'don't' is present tense, and '-ed' cannot follow it."
+          },
+          "explain": "Simple past negative uses 'didn't' + base verb: 'didn't remember'.",
+          "explainAr": "يتكون نفي الماضي البسيط من didn't متبوعة بالفعل المجرد: didn't remember.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "id": "c4",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Complete the Grammar 5.2 question: 'When ____ you start school?'",
+          "qAr": "أكمل السؤال من القاعدة 5.2: 'When ____ you start school?'",
+          "answers": ["did"],
+          "explain": "Past simple questions with main verbs use the auxiliary 'did'.",
+          "explainAr": "تستخدم أسئلة الماضي البسيط الفعل المساعد did.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Unit 6 Vocabulary: Using Money & Shopping",
+      "titleAr": "مفردات الوحدة 6: استخدام المال والتسوق",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 6.1 — Using Money",
+          "headers": ["Verb / Phrase", "Meaning & Contrast", "Arabic Meaning"],
+          "rows": [
+            ["borrow / lend", "take temporarily vs. give temporarily", "يستعير / يُقرض"],
+            ["save / spend / waste", "keep money vs. use money vs. use carelessly", "يوفر المال / ينفق / يضيع المال"],
+            ["cost / pay back", "have a price / return borrowed money", "يكلف / يسدد"],
+            ["sell / return / online shopping", "exchange for money / bring back / buy on the internet", "يبيع / يُرجع / تسوق عبر الإنترنت"]
+          ],
+          "rowsAr": [
+            ["borrow / lend", "الاستعارة مقابل الإقراض", "استعارة / إقراض"],
+            ["save / spend / waste", "التوفير مقابل الإنفاق والإهدار", "توفير / إنفاق / إضاعة المال"],
+            ["cost / pay back", "التكلفة والتسديد", "التكلفة / تسديد"],
+            ["sell / return / online shopping", "البيع والإرجاع والتسوق الإلكتروني", "بيع / إرجاع / تسوق عبر الإنترنت"]
+          ],
+          "src": { "file": "evolve2-f03", "page": "27-28", "unit": "Unit 6.1" }
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Stores (Unit 6.2):** `grocery store` (متجر البقالة), `department store` (متجر متعدد الأقسام).",
+            "**Inside the Store (Unit 6.2):** `shopping cart` (عربة التسوق), `shelf` (رف / أرفف), `price` (السعر), `sale` (تخفيض السعر), `checkout` (الدفع / الكاشير), `cash register` (جهاز الكاشير).",
+            "**People (Unit 6.2):** `customers` (العملاء), `salesperson` (مندوب مبيعات)."
+          ],
+          "itemsAr": [
+            "**المتاجر (الوحدة 6.2):** متجر البقالة، متجر متعدد الأقسام.",
+            "**داخل المتجر (الوحدة 6.2):** عربة التسوق، رف، السعر، تخفيض السعر، الدفع، جهاز الكاشير.",
+            "**الأشخاص (الوحدة 6.2):** العملاء، مندوب مبيعات."
+          ],
+          "src": { "file": "evolve2-f03", "page": "29-30", "unit": "Unit 6.2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "Which verb means 'إقراض' (giving money to someone temporarily)?",
+          "qAr": "أي فعل يعني «إقراض» (إعطاء المال لشخص مؤقتاً)؟",
+          "options": ["lend", "borrow", "waste", "return"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'borrow' means استعارة (taking money temporarily).",
+            "2": "'waste' means إضاعة المال.",
+            "3": "'return' means إرجاع."
+          },
+          "explain": "Unit 6.1 distinguishes 'borrow' (استعارة) from 'lend' (إقراض).",
+          "explainAr": "تفرق الوحدة 6.1 بين borrow (يستعير) و lend (يُقرض).",
+          "src": { "file": "evolve2-f03", "page": 27 }
+        },
+        {
+          "id": "c6",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The person who helps customers buy things in a store is a ____.",
+          "qAr": "الشخص الذي يساعد العملاء في المتجر (مندوب مبيعات) هو ____.",
+          "answers": ["salesperson"],
+          "explain": "Unit 6.2 lists 'salesperson' (مندوب مبيعات) and 'customers' (العملاء).",
+          "explainAr": "كلمة salesperson تعني مندوب مبيعات في الوحدة 6.2.",
+          "src": { "file": "evolve2-f03", "page": 29 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Unit 6 Grammar: Be Going To & Determiners",
+      "titleAr": "قواعد الوحدة 6: صيغة Be Going To والمحددات",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Be Going To (6.1)",
+          "text": "Use `am / is / are + (not) going to + base verb` to talk about future plans and intentions.",
+          "ar": "نستخدم `am / is / are + (not) going to + الفعل المجرد` للحديث عن الخطط والنوايا المستقبلية.",
+          "src": { "file": "evolve2-f04", "page": 1, "unit": "Grammar 6.1" }
+        },
+        {
+          "type": "example",
+          "title": "Be Going To Patterns (Grammar 6.1)",
+          "text": "• **Questions:** *Are [you] going to come?* / *What are [you] going to buy?*\n• **Affirmative:** *'m going to lie down*, *'s going to retire*, *is going to have*.\n• **Negative:** *'m not going to have*.",
+          "ar": "• **السؤال:** `Are ... going to come?` / `are ... going to buy?`\n• **الإثبات:** `'m going to lie down`، `'s going to retire`، `is going to have`.\n• **النفي:** `'m not going to have`.",
+          "explain": "Always use the base form of the verb after `going to` (`come`, `lie down`, `retire`, `have`, `buy`).",
+          "explainAr": "استخدم دائماً الفعل المجرد بعد `going to`.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "type": "def",
+          "term": "Determiners (6.2)",
+          "text": "Determiners show how much or how many of a group we are talking about. Grammar 6.2 practices: **all**, **most**, **many of**, and **some**.",
+          "ar": "توضح المحددات نسبة أو كمية المجموعة التي نتحدث عنها. تغطي القاعدة 6.2: **all** (الكل)، **most** (معظم)، **many of** (كثير من)، و**some** (بعض).",
+          "src": { "file": "evolve2-f04", "page": 1, "unit": "Grammar 6.2" }
+        },
+        {
+          "type": "note",
+          "variant": "tip",
+          "title": "Determiner + 'of'",
+          "text": "Use `Many of` before a specific determiner/pronoun (e.g., *Many of my friends / Many of them*), whereas `Most`, `All`, and `Some` can be used directly before plural nouns in general statements.",
+          "ar": "نستخدم `Many of` قبل محدد معرّف أو ضمير (مثل Many of my friends)، بينما يمكن استخدام `Most` و `All` و `Some` مباشرة قبل الأسماء الجمع العامة.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Choose the correct 'be going to' form from Grammar 6.1:",
+          "qAr": "اختر صيغة be going to الصحيحة من القاعدة 6.1:",
+          "options": ["'s going to retire", "'s going retire", "going to retire", "'s going to retiring"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Missing 'to' before 'retire'.",
+            "2": "Missing the verb 'be' ('s / is).",
+            "3": "Use the base verb 'retire', not '-ing', after 'going to'."
+          },
+          "explain": "The structure is be + going to + base verb: 's going to retire.",
+          "explainAr": "التركيب الصحيح هو فعل الكينونة + going to + الفعل المجرد.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "id": "c8",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "'Most', 'all', 'some', and 'many of' are all determiners practiced in Grammar 6.2.",
+          "qAr": "تعد كلمات Most و all و some و many of من المحددات التي تتدرب عليها القاعدة 6.2.",
+          "answer": true,
+          "whyWrong": "Grammar 6.2 answer key lists exactly: Many of, Most, all, Some, Many of.",
+          "explain": "All four determiners appear directly in Grammar 6.2 practice answers.",
+          "explainAr": "جميع هذه المحددات الأربعة واردة مباشرة في تدريبات القاعدة 6.2.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Unit 5 Vocabulary:** 12 opinions/feelings adjectives (cool, fun, strange, horrible, proud, amazing, dangerous, perfect, loud, crazy, tired, angry) and 12 life events (be born to retire).",
+        "**Unit 5 Grammar:** Simple past regular (`-ed`) and irregular (`was`) forms, negatives (`didn't + base verb`), and questions (`Wh- + did + subject + base verb`).",
+        "**Unit 6 Vocabulary:** 10 money verbs/phrases (borrow, lend, save, spend, waste, cost, sell, pay back, return, online shopping) and 10 shopping words (shopping cart, grocery store, department store, cash register, checkout, price, sale, customers, salesperson, shelf).",
+        "**Unit 6 Grammar:** `be going to + base verb` for future intentions and determiners (`all`, `most`, `many of`, `some`)."
+      ],
+      "itemsAr": [
+        "**مفردات الوحدة 5:** 12 صفة للآراء والمشاعر و12 حدثاً من أحداث الحياة.",
+        "**قواعد الوحدة 5:** الماضي البسيط في الإثبات والنفي (`didn't`) والسؤال (`did`).",
+        "**مفردات الوحدة 6:** 10 كلمات لاستخدام المال و10 كلمات للتسوق.",
+        "**قواعد الوحدة 6:** صيغة `be going to` للمستقبل والمحددات (`all, most, many of, some`)."
+      ],
+      "src": [
+        { "file": "evolve2-f03", "page": "23-30" },
+        { "file": "evolve2-f04", "page": 1 }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "horrible", "def": "Very bad or unpleasant.", "ar": "رهيب / فظيع", "src": { "file": "evolve2-f03", "page": 23 } },
+    { "term": "amazing", "def": "Very surprising and wonderful.", "ar": "مذهل", "src": { "file": "evolve2-f03", "page": 23 } },
+    { "term": "dangerous", "def": "Able to cause harm or injury.", "ar": "خطير", "src": { "file": "evolve2-f03", "page": 23 } },
+    { "term": "be born", "def": "To come into the world at the start of life.", "ar": "يولد", "src": { "file": "evolve2-f03", "page": 25 } },
+    { "term": "graduate from college", "def": "To finish your university degree.", "ar": "يتخرج من الكلية", "src": { "file": "evolve2-f03", "page": 25 } },
+    { "term": "retire", "def": "To stop working permanently, usually due to age.", "ar": "يتقاعد (يتوقف عن العمل)", "src": { "file": "evolve2-f03", "page": 26 } },
+    { "term": "borrow", "def": "To take and use something that belongs to someone else and return it later.", "ar": "يستعير", "src": { "file": "evolve2-f03", "page": 27 } },
+    { "term": "lend", "def": "To give something to someone temporarily, expecting it back.", "ar": "يُقرض", "src": { "file": "evolve2-f03", "page": 27 } },
+    { "term": "pay back", "def": "To return money that you borrowed.", "ar": "يسدد / يدفع مؤخراً", "src": { "file": "evolve2-f03", "page": 27 } },
+    { "term": "waste", "def": "To spend money carelessly or unnecessarily.", "ar": "يضيع المال", "src": { "file": "evolve2-f03", "page": 28 } },
+    { "term": "grocery store", "def": "A store that sells food and household supplies.", "ar": "متجر البقالة", "src": { "file": "evolve2-f03", "page": 29 } },
+    { "term": "department store", "def": "A large store divided into sections selling clothes, home goods, etc.", "ar": "متجر متعدد الأقسام", "src": { "file": "evolve2-f03", "page": 30 } },
+    { "term": "checkout", "def": "The place in a store where you pay for your items.", "ar": "الدفع (الكاشير)", "src": { "file": "evolve2-f03", "page": 29 } },
+    { "term": "cash register", "def": "The machine used to calculate and store money at checkout.", "ar": "جهاز الكاشير", "src": { "file": "evolve2-f03", "page": 29 } }
+  ],
+  "dontForget": [
+    { "text": "In Simple Past negatives and questions, use `didn't / did` + **base verb** (e.g., *didn't remember*, *What did you eat?*).", "ar": "في نفي وأسئلة الماضي البسيط استخدم `didn't / did` متبوعة بالفعل المجرد دائماً.", "src": { "file": "evolve2-f04", "page": 1 } },
+    { "text": "Do not confuse **borrow** (take from someone) with **lend** (give to someone).", "ar": "لا تخلط بين borrow (يستعير) و lend (يُقرض).", "src": { "file": "evolve2-f03", "page": 27 } },
+    { "text": "In `be going to`, never drop the verb `be` or the word `to` (e.g., *I'm going to lie down*).", "ar": "في صيغة `be going to` لا تحذف فعل الكينونة `be` ولا كلمة `to`.", "src": { "file": "evolve2-f04", "page": 1 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which Unit 5.1 adjective means 'غريب'?",
+      "qAr": "أي صفة في الوحدة 5.1 تعني «غريب»؟",
+      "options": ["strange", "cool", "perfect", "tired"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'cool' means رائع.",
+        "2": "'perfect' means مثالي.",
+        "3": "'tired' means متعب."
+      },
+      "explain": "Unit 5.1 lists 'strange' = غريب.",
+      "explainAr": "كلمة strange تعني غريب في الوحدة 5.1.",
+      "src": { "file": "evolve2-f03", "page": 23 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which Unit 5.2 phrase means 'يتعلم القيادة'?",
+      "qAr": "أي عبارة في الوحدة 5.2 تعني «يتعلم القيادة»؟",
+      "options": ["learn to drive", "buy a car", "get a job", "start school"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'buy a car' means شراء سيارة.",
+        "2": "'get a job' means احصل على وظيفة.",
+        "3": "'start school' means بدأ الدراسة."
+      },
+      "explain": "Unit 5.2 lists 'learn to drive' = تعلم القيادة.",
+      "explainAr": "عبارة learn to drive تعني تعلم القيادة في الوحدة 5.2.",
+      "src": { "file": "evolve2-f03", "page": 26 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which verb form from Grammar 5.1 is an irregular simple past verb?",
+      "qAr": "أي صيغة فعل من القاعدة 5.1 هي فعل ماضٍ شاذ؟",
+      "options": ["was", "walked", "arrived", "missed"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'walked' is a regular verb (+ed).",
+        "2": "'arrived' is a regular verb (+d).",
+        "3": "'missed' is a regular verb (+ed)."
+      },
+      "explain": "'was' is the irregular simple past of 'be', whereas 'walked', 'arrived', and 'missed' are regular '-ed' verbs.",
+      "explainAr": "الفعل was هو الماضي الشاذ للفعل be، بينما بقية الأفعال منتظمة وتنتهي بـ -ed.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Where do you push your groceries around inside a supermarket?",
+      "qAr": "في ماذا تضع مشترياتك وتدفعها داخل المتجر (عربة التسوق)؟",
+      "options": ["shopping cart", "cash register", "shelf", "sale"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'cash register' is جهاز الكاشير.",
+        "2": "'shelf' is رف.",
+        "3": "'sale' is تخفيض السعر."
+      },
+      "explain": "Unit 6.2 defines 'shopping cart' as عربة التسوق.",
+      "explainAr": "عربة التسوق هي shopping cart في الوحدة 6.2.",
+      "src": { "file": "evolve2-f03", "page": 29 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the sentence from Grammar 6.1: 'I ____ going to have a party this year.' (negative)",
+      "qAr": "أكمل الجملة من القاعدة 6.1 بصيغة النفي: 'I ____ going to have a party this year.'",
+      "options": ["'m not", "don't", "isn't", "not"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'be going to' uses 'be', not 'don't'.",
+        "2": "'isn't' is for he/she/it, not 'I'.",
+        "3": "Missing the verb 'am' ('m)."
+      },
+      "explain": "Grammar 6.1 shows the negative form with 'I' is `'m not going to have`.",
+      "explainAr": "صيغة النفي مع الضمير I هي `'m not going to`.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'department store' in Unit 6.2 means 'متجر البقالة'.",
+      "qAr": "تعني عبارة department store في الوحدة 6.2 «متجر البقالة».",
+      "answer": false,
+      "whyWrong": "'grocery store' means متجر البقالة; 'department store' means متجر متعدد الأقسام.",
+      "explain": "Unit 6.2 translates 'grocery store' as متجر البقالة and 'department store' as متجر متعدد الأقسام.",
+      "explainAr": "متجر البقالة هو grocery store، أما department store فهو متجر متعدد الأقسام.",
+      "src": { "file": "evolve2-f03", "page": "29-30" }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "The question 'What games did you play?' is grammatically correct in the simple past.",
+      "qAr": "السؤال 'What games did you play?' صحيح نحوياً في زمن الماضي البسيط.",
+      "answer": true,
+      "whyWrong": "It uses 'did' + subject ('you') + base verb ('play'), matching Grammar 5.2.",
+      "explain": "This exact question appears in Grammar 5.2 Simple Past Negative and Questions.",
+      "explainAr": "هذا السؤال وارد بنصه في القاعدة 5.2 للماضي البسيط.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'pay back' means to return money that you borrowed.",
+      "qAr": "يعني التعبير pay back تسديد المال الذي استعرته.",
+      "answer": true,
+      "whyWrong": "Unit 6.1 translates 'pay back' as تسديد / دفع مؤخر.",
+      "explain": "'pay back' is one of the 10 money verbs/phrases in Unit 6.1.",
+      "explainAr": "تعبير pay back يعني تسديد المال في الوحدة 6.1.",
+      "src": { "file": "evolve2-f03", "page": 27 }
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Complete the money verb in Unit 6.1: '____' means توفير المال.",
+      "qAr": "أكمل فعل المال في الوحدة 6.1 الذي يعني «توفير المال»: ____.",
+      "answers": ["save"],
+      "explain": "Unit 6.1 translates 'save' as توفير المال.",
+      "explainAr": "الفعل save يعني توفير المال في الوحدة 6.1.",
+      "src": { "file": "evolve2-f03", "page": 27 }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the simple past question from Grammar 5.2: 'Where did you ____?' (verb: live)",
+      "qAr": "أكمل سؤال الماضي البسيط من القاعدة 5.2: 'Where did you ____?' (الفعل: live)",
+      "answers": ["live"],
+      "explain": "After 'did', keep the verb in its base form: 'Where did you live?'",
+      "explainAr": "بعد did يبقى الفعل مجرداً: Where did you live?",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q11",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 5.1 opinion/feeling adjective with its Arabic meaning:",
+      "qAr": "طابق كل صفة من الوحدة 5.1 بمعناها العربي:",
+      "pairs": [
+        { "left": "angry", "right": "غاضب" },
+        { "left": "crazy", "right": "مجنون" },
+        { "left": "fun", "right": "مرح" },
+        { "left": "dangerous", "right": "خطير" }
+      ],
+      "explain": "These adjectives appear on pages 23–24 of vocabulary.pdf.",
+      "explainAr": "هذه الصفات مذكورة في الصفحتين 23 و24 من ملف المفردات.",
+      "src": { "file": "evolve2-f03", "page": "23-24" }
+    },
+    {
+      "id": "q12",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 6.2 shopping word with its Arabic meaning:",
+      "qAr": "طابق كل كلمة تسوق من الوحدة 6.2 بمعناها العربي:",
+      "pairs": [
+        { "left": "price", "right": "السعر" },
+        { "left": "sale", "right": "تخفيض السعر" },
+        { "left": "customers", "right": "العملاء" },
+        { "left": "shelf", "right": "أرفف / رف" }
+      ],
+      "explain": "These shopping words appear in Unit 6.2 on pages 29–30 of vocabulary.pdf.",
+      "explainAr": "تظهر هذه الكلمات في الوحدة 6.2 من ملف المفردات.",
+      "src": { "file": "evolve2-f03", "page": "29-30" }
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Order these Unit 5.2 life events in a typical chronological sequence:",
+      "qAr": "رتّب أحداث الحياة التالية من الوحدة 5.2 ترتيباً زمنياً منطقياً:",
+      "items": ["be born", "start school", "graduate from high school", "get a job", "retire"],
+      "explain": "A typical life timeline progresses from being born → starting school → graduating from high school → getting a job → retiring.",
+      "explainAr": "التسلسل الزمني المعتاد هو: الولادة ← بدء الدراسة ← التخرج من الثانوية ← الحصول على وظيفة ← التقاعد.",
+      "src": { "file": "evolve2-f03", "page": "25-26" }
+    },
+    {
+      "id": "q14",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "applied",
+      "q": "Write two Simple Past questions using 'did' from Grammar 5.2 and explain what form the main verb must take.",
+      "qAr": "اكتب سؤالين في الماضي البسيط باستخدام did من القاعدة 5.2 واشرح الصيغة التي يجب أن يكون عليها الفعل الرئيسي.",
+      "answer": "Examples: 'What did you eat?' and 'Where did you live?' (or 'When did you start school?'). Because 'did' already shows the past tense, the main verb must stay in its base form.",
+      "keywords": ["did", "base", "eat", "live", "start"],
+      "explain": "In simple past questions, 'did' carries the past tense marker so the main verb remains in the base form.",
+      "explainAr": "في أسئلة الماضي البسيط يحمل الفعل المساعد did علامة الماضي، لذلك يبقى الفعل الرئيسي مجرداً.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    }
+  ]
+}

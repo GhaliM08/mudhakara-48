@@ -1,0 +1,549 @@
+{
+  "id": "l05",
+  "subjectId": "evolve2",
+  "title": "Units 9–10: Accessories, Appearance, Jobs & Health",
+  "titleAr": "الوحدتان 9–10: الإكسسوارات، المظهر، الوظائف، والمشاكل الصحية",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Units 9 and 10** of Evolve 2. In Unit 9, you learn vocabulary for **naming accessories** and **describing appearance**, along with **comparative** and **superlative adjectives**. In Unit 10, you master vocabulary for **describing jobs** and **health problems**, plus **have to** for obligation and **making predictions** with `will`, `won't`, `might`, `probably`, and `maybe`.",
+      "ar": "يغطي هذا الدرس **الوحدتين التاسعة والعاشرة** من كتاب Evolve 2. في الوحدة التاسعة تتعلم مفردات **تسمية الإكسسوارات** و**وصف المظهر**، مع **صفات المقارنة والتفضيل**. وفي الوحدة العاشرة تتقن مفردات **وصف الوظائف** و**المشاكل الصحية**، بالإضافة إلى **have to** للإلزام و**التوقعات المستقبلية** باستخدام `will / won't / might / probably / maybe`.",
+      "src": [
+        { "file": "evolve2-f03", "page": "39-45" },
+        { "file": "evolve2-f04", "page": 2 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Unit 9 Vocabulary: Accessories & Appearance",
+      "titleAr": "مفردات الوحدة 9: الإكسسوارات ووصف المظهر",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 9.1 — Naming Accessories",
+          "headers": ["Category", "Items (Unit 9.1)", "Arabic Meaning"],
+          "rows": [
+            ["Clothing Accessories", "tie, belt, sunglasses, gloves, scarf", "ربطة عنق، حزام، نظارة شمسية، قفازات، وشاح"],
+            ["Footwear", "sneakers, socks", "أحذية رياضية، جوارب"],
+            ["Jewelry", "bracelets, necklace, earrings", "أساور، قلادة، حلق"]
+          ],
+          "rowsAr": [
+            ["ملحقات الملابس", "ربطة عنق، حزام، نظارة شمسية، قفازات، وشاح", "الوحدة 9.1"],
+            ["الأحذية والجوارب", "أحذية رياضية، جوارب", "الوحدة 9.1"],
+            ["المجوهرات", "أساور، قلادة، حلق", "الوحدة 9.1"]
+          ],
+          "src": { "file": "evolve2-f03", "page": "39-40", "unit": "Unit 9.1" }
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Hair Color & Texture (Unit 9.2):** `light hair` (شعر فاتح), `dark, straight hair` (شعر داكن مفرود), `curly gray hair` (شعر رمادي مجعد), `bald` (أصلع).",
+            "**Facial Hair & Features (Unit 9.2):** `beard` (لحية), `mustache` (شارب), `pierced ear` / `pierced ears` (الأذن المثقوبة)."
+          ],
+          "itemsAr": [
+            "**لون وملمس الشعر (الوحدة 9.2):** شعر فاتح، شعر داكن مفرود، شعر رمادي مجعد، أصلع.",
+            "**الوجه والملامح (الوحدة 9.2):** لحية، شارب، أذن مثقوبة."
+          ],
+          "src": [
+            { "file": "evolve2-f03", "page": 41 },
+            { "file": "evolve2-f04", "page": 7 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which accessory in Unit 9.1 is worn around the neck in cold weather?",
+          "qAr": "أي ملحق في الوحدة 9.1 يُرتدى حول الرقبة (وشاح)؟",
+          "options": ["scarf", "belt", "gloves", "sneakers"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'belt' means حزام (around the waist).",
+            "2": "'gloves' means قفازات (on the hands).",
+            "3": "'sneakers' means أحذية رياضية (on the feet)."
+          },
+          "explain": "Unit 9.1 translates 'scarf' as وشاح.",
+          "explainAr": "كلمة scarf تعني وشاح في الوحدة 9.1.",
+          "src": { "file": "evolve2-f03", "page": 39 }
+        },
+        {
+          "id": "c2",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The appearance word in Unit 9.2 that means 'أصلع' (having no hair on the head) is ____.",
+          "qAr": "كلمة وصف المظهر في الوحدة 9.2 التي تعني «أصلع» هي ____.",
+          "answers": ["bald"],
+          "explain": "Unit 9.2 lists 'bald' = أصلع.",
+          "explainAr": "كلمة bald تعني أصلع في الوحدة 9.2.",
+          "src": { "file": "evolve2-f03", "page": 41 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Unit 9 Grammar: Comparative & Superlative Adjectives",
+      "titleAr": "قواعد الوحدة 9: صفات المقارنة والتفضيل",
+      "blocks": [
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Comparative (9.1) vs. Superlative (9.2) Adjectives",
+          "columns": ["Comparative (2 things + than)", "Superlative (3+ things, with the)"],
+          "rows": [
+            { "label": "Short adjectives", "cells": ["taller than, nicer than", "longest"] },
+            { "label": "CVC doubling", "cells": ["bigger than", "biggest"] },
+            { "label": "Ending in -y → -ier / -iest", "cells": ["happier ... than, dirtier than", "heaviest"] },
+            { "label": "Long adjectives", "cells": ["more interesting than", "most expensive"] },
+            { "label": "Irregular", "cells": ["(better than)", "best"] }
+          ],
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "type": "example",
+          "title": "Comparative Sentences from Grammar 9.1",
+          "text": "• *She's **happier** in her new job **than** her old one.*\n• *These earrings are **more interesting than** those.*\n• *Your new scarf is **nicer than** my old one.*\n• *I need a belt that is **bigger than** this.*\n• *My shoes are **dirtier than** your shirt.*\n• *He is **taller than** his father now!*",
+          "ar": "• هي أسعد في وظيفتها الجديدة من وظيفتها القديمة.\n• هذه الأقراط أكثر إثارة للاهتمام من تلك.\n• وشاحك الجديد أجمل من وشاحي القديم.\n• أحتاج حزاماً أكبر من هذا.\n• حذائي أكثر اتساخاً من قميصك.\n• إنه أطول من والده الآن!",
+          "explain": "Remember spelling changes: `happy → happier`, `dirty → dirtier`, `heavy → heaviest`, `big → bigger / biggest`, `nice → nicer`, and `good → best`.",
+          "explainAr": "تذكر قواعد الإملاء: تحويل y إلى ier/iest (`happier, dirtier, heaviest`)، ومضاعفة الحرف الأخير (`bigger, biggest`)، والشاذ (`good → best`).",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "What is the superlative form of 'expensive' in Grammar 9.2?",
+          "qAr": "ما صيغة التفضيل من الصفة expensive في القاعدة 9.2؟",
+          "options": ["most expensive", "expensivest", "more expensive", "most expensivest"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Long adjectives do not take '-est'.",
+            "2": "'more expensive' is comparative, not superlative.",
+            "3": "Never combine 'most' with '-est'."
+          },
+          "explain": "Grammar 9.2 lists 'most expensive' as the superlative of the long adjective 'expensive'.",
+          "explainAr": "الصفات الطويلة تأخذ most في التفضيل فتصبح most expensive.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "id": "c4",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Complete the Grammar 9.1 sentence: 'My shoes are ____ than your shirt.' (adjective: dirty)",
+          "qAr": "أكمل الجملة من القاعدة 9.1: 'My shoes are ____ than your shirt.' (الصفة: dirty)",
+          "answers": ["dirtier"],
+          "explain": "Change '-y' to '-ier': 'dirty' → 'dirtier'.",
+          "explainAr": "نحول حرف y إلى ier فتصبح dirtier.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Unit 10 Vocabulary: Jobs & Health Problems",
+      "titleAr": "مفردات الوحدة 10: وصف الوظائف والمشاكل الصحية",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "**Healthcare Jobs (Unit 10.1):** `dentist` (طبيب أسنان), `nurse` (ممرضة), `paramedic` (مسعف), `physical therapist` (معالج فيزيائي).",
+            "**Office, Tech & Business Jobs (Unit 10.1):** `accountant` (محاسب), `IT specialist` (أخصائي تكنولوجيا المعلومات), `lawyer` (محامي), `project manager` (مدير المشروع), `call center worker` (عامل مركز الاتصال), `receptionist` (موظف استقبال).",
+            "**Design, Creative, Technical & Public Safety (Unit 10.1):** `architect` (مهندس معماري), `engineer` (مهندس), `mechanic` (ميكانيكي), `photographer` (مصور), `police officer` (ضابط شرطة)."
+          ],
+          "itemsAr": [
+            "**وظائف الرعاية الصحية:** طبيب أسنان، ممرضة، مسعف، معالج فيزيائي.",
+            "**وظائف المكاتب والتقنية والأعمال:** محاسب، أخصائي تقنية معلومات، محامي، مدير مشروع، عامل مركز اتصال، موظف استقبال.",
+            "**التصميم والتقنية والأمن:** مهندس معماري، مهندس، ميكانيكي، مصور، ضابط شرطة."
+          ],
+          "src": { "file": "evolve2-f03", "page": "42-43", "unit": "Unit 10.1" }
+        },
+        {
+          "type": "table",
+          "caption": "Unit 10.2 — Health Problems & Verb Collocations",
+          "headers": ["Verb", "Health Problem Phrases", "Arabic Meaning"],
+          "rows": [
+            ["have", "have a headache, have a fever, have a toothache, have a stomachache, have a sore throat", "صداع، حمى، وجع أسنان، ألم معدة، التهاب حلق"],
+            ["catch", "catch a cold, catch the flu", "يصاب بنزلة برد، يصاب بالإنفلونزا"],
+            ["Action Injuries", "break your leg, cut your finger / cut yourself shaving, hurt your back, bang your head, twist your ankle", "يكسر ساقه، يجرح إصبعه / نفسه أثناء الحلاقة، يؤذي ظهره، يصطدم رأسه، يلوي كاحله"]
+          ],
+          "rowsAr": [
+            ["have", "صداع، حمى، وجع أسنان، ألم معدة، التهاب حلق", "أعراض مع الفعل have"],
+            ["catch", "نزلة برد، إنفلونزا", "عدوى مع الفعل catch"],
+            ["إصابات", "كسر الساق، جرح الإصبع، أذى الظهر، ضرب الرأس، التواء الكاحل", "إصابات جسدية (الوحدة 10.2)"]
+          ],
+          "src": [
+            { "file": "evolve2-f03", "page": "44-45" },
+            { "file": "evolve2-f04", "page": 7 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which job in Unit 10.1 means 'مهندس معماري'?",
+          "qAr": "أي وظيفة في الوحدة 10.1 تعني «مهندس معماري»؟",
+          "options": ["architect", "accountant", "mechanic", "paramedic"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'accountant' means محاسب.",
+            "2": "'mechanic' means ميكانيكي.",
+            "3": "'paramedic' means مسعف."
+          },
+          "explain": "Unit 10.1 translates 'architect' as مهندس معماري.",
+          "explainAr": "كلمة architect تعني مهندس معماري في الوحدة 10.1.",
+          "src": { "file": "evolve2-f03", "page": 42 }
+        },
+        {
+          "id": "c6",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Complete the injury phrase from Unit 10.2: '____ your ankle' (لف / التواء كاحلك).",
+          "qAr": "أكمل عبارة الإصابة من الوحدة 10.2 التي تعني «لف كاحلك»: '____ your ankle'.",
+          "answers": ["twist"],
+          "explain": "Unit 10.2 lists 'twist your ankle' (لف كاحلك).",
+          "explainAr": "الفعل الصحيح مع الكاحل هو twist your ankle.",
+          "src": { "file": "evolve2-f03", "page": 45 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Unit 10 Grammar: Have To & Making Predictions",
+      "titleAr": "قواعد الوحدة 10: الإلزام بـ Have To والتوقعات المستقبلية",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Have To (10.1)",
+          "text": "Use `have to / has to + base verb` for obligations and necessities. In questions and negatives, use `do/does`: *Do you have to work? — No, I don't. I have to study.* / *Does your teacher have to correct...? — Yes, he/she does. He/She has to do...*",
+          "ar": "نستخدم `have to / has to + الفعل المجرد` للتعبير عن الإلزام والضرورة. في السؤال والنفي نستخدم `do / does`: مثل `Do you have to work?` و `Does your teacher have to correct...?`.",
+          "src": { "file": "evolve2-f04", "page": 2, "unit": "Grammar 10.1" }
+        },
+        {
+          "type": "example",
+          "title": "Making Predictions (Grammar 10.2)",
+          "text": "1. *Will you finish college soon? — I **might** finish this year.*\n2. *What will you do after you graduate? — **I'll probably** become an engineer.*\n3. *Will you buy a new phone? — **Maybe I'll** buy one in a few weeks.*\n4. *When do you think you'll retire? — It **won't** be before I'm 65.*",
+          "ar": "1. هل ستنهي الجامعة قريباً؟ — ربما أنهيها هذا العام.\n2. ماذا ستفعل بعد التخرج؟ — من المحتمل أن أصبح مهندساً.\n3. هل ستشتري هاتفاً جديداً؟ — ربما أشتري واحداً خلال بضعة أسابيع.\n4. متى تعتقد أنك ستتقاعد؟ — لن يكون قبل أن أبلغ 65 عاماً.",
+          "explain": "Use `will / 'll` and `won't` for strong predictions, `I'll probably` or `Maybe I'll` for likely predictions, and `might + base verb` for uncertain possibilities.",
+          "explainAr": "نستخدم `will / won't` للتوقعات القوية، و `probably / maybe` للاحتمال المرجّح، و `might` للاحتمال غير المؤكد.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct question form from Grammar 10.1:",
+          "qAr": "اختر صيغة السؤال الصحيحة من القاعدة 10.1:",
+          "options": [
+            "Does your teacher have to correct it?",
+            "Does your teacher has to correct it?",
+            "Do your teacher have to correct it?",
+            "Has your teacher to correct it?"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "After 'Does', use base 'have to', not 'has to'.",
+            "2": "'your teacher' is singular, so use 'Does', not 'Do'.",
+            "3": "'have to' questions require auxiliary 'Do/Does'."
+          },
+          "explain": "Grammar 10.1 uses 'Does your teacher have to correct...?' (and 'has to' only in the affirmative answer).",
+          "explainAr": "بعد Does نستخدم الصيغة المجردة have to، أما has to فتأتي في الجملة المثبتة فقط.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "id": "c8",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Complete the negative prediction from Grammar 10.2: 'It ____ be before I'm 65.' (will + not)",
+          "qAr": "أكمل التوقع المنفي من القاعدة 10.2: 'It ____ be before I'm 65.' (نفي will)",
+          "answers": ["won't", "will not"],
+          "explain": "The negative contraction of 'will not' is 'won't'.",
+          "explainAr": "اختصار نفي will هو won't.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Unit 9 Vocabulary:** 10 accessories (tie, belt, sunglasses, gloves, scarf, sneakers, socks, bracelets, necklace, earrings) and 7 appearance descriptions (light hair, dark straight hair, curly gray hair, bald, beard, mustache, pierced ear).",
+        "**Unit 9 Grammar:** Comparative adjectives (`-er / more ... than`) and superlative adjectives (`-est / most ...`, irregular `best`).",
+        "**Unit 10 Vocabulary:** 15 jobs (accountant, IT specialist, photographer, architect, lawyer, physical therapist, call center worker, mechanic, police officer, dentist, nurse, project manager, engineer, paramedic, receptionist) and 13 health problems.",
+        "**Unit 10 Grammar:** `have to / has to` for obligation and predictions with `will / won't / might / probably / maybe`."
+      ],
+      "itemsAr": [
+        "**مفردات الوحدة 9:** 10 إكسسوارات و7 عبارات لوصف المظهر.",
+        "**قواعد الوحدة 9:** صفات المقارنة والتفضيل.",
+        "**مفردات الوحدة 10:** 15 وظيفة و13 مشكلة صحية.",
+        "**قواعد الوحدة 10:** الإلزام بـ `have to` والتوقعات بـ `will / won't / might`."
+      ],
+      "src": [
+        { "file": "evolve2-f03", "page": "39-45" },
+        { "file": "evolve2-f04", "page": 2 }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "bracelets", "def": "Jewelry worn around the wrist.", "ar": "أساور", "src": { "file": "evolve2-f03", "page": 40 } },
+    { "term": "necklace", "def": "A piece of jewelry worn around the neck.", "ar": "قلادة", "src": { "file": "evolve2-f03", "page": 40 } },
+    { "term": "earrings", "def": "Jewelry worn on the ears.", "ar": "حلق", "src": { "file": "evolve2-f03", "page": 40 } },
+    { "term": "mustache", "def": "Hair growing on the upper lip.", "ar": "شارب", "src": { "file": "evolve2-f03", "page": 41 } },
+    { "term": "beard", "def": "Hair growing on the chin and lower cheeks.", "ar": "لحية", "src": { "file": "evolve2-f03", "page": 41 } },
+    { "term": "bald", "def": "Having little or no hair on the head.", "ar": "أصلع", "src": { "file": "evolve2-f03", "page": 41 } },
+    { "term": "accountant", "def": "A person who manages financial records and accounts.", "ar": "محاسب", "src": { "file": "evolve2-f03", "page": 42 } },
+    { "term": "physical therapist", "def": "A specialist who helps patients recover movement and strength.", "ar": "معالج فيزيائي", "src": { "file": "evolve2-f03", "page": 42 } },
+    { "term": "paramedic", "def": "A trained medical professional who gives emergency care.", "ar": "مسعف", "src": { "file": "evolve2-f03", "page": 43 } },
+    { "term": "receptionist", "def": "A person who greets visitors and answers calls at a front desk.", "ar": "موظف استقبال", "src": { "file": "evolve2-f03", "page": 43 } },
+    { "term": "toothache", "def": "Pain in or around a tooth.", "ar": "وجع الأسنان", "src": { "file": "evolve2-f03", "page": 44 } },
+    { "term": "stomachache", "def": "Pain in the stomach or abdomen.", "ar": "آلام في المعدة", "src": { "file": "evolve2-f03", "page": 44 } },
+    { "term": "sore throat", "def": "Pain or irritation in the throat.", "ar": "التهاب الحلق", "src": { "file": "evolve2-f03", "page": 45 } },
+    { "term": "twist your ankle", "def": "To injure your ankle by turning it suddenly.", "ar": "لف كاحلك", "src": { "file": "evolve2-f03", "page": 45 } }
+  ],
+  "dontForget": [
+    { "text": "Comparative adjectives use `-er / more ... than` (for 2 things); superlative adjectives use `-est / most` (for 3+ things).", "ar": "المقارنة بين شيئين تستخدم `-er / more ... than`، والتفضيل بين 3 أو أكثر يستخدم `-est / most`.", "src": { "file": "evolve2-f04", "page": 2 } },
+    { "text": "Use `catch` with `a cold / the flu`, and `have` with `a headache / a fever / a toothache / a stomachache / a sore throat`.", "ar": "استخدم `catch` مع نزلة البرد والإنفلونزا، و `have` مع الصداع والحمى ووجع الأسنان والمعدة والتهاب الحلق.", "src": { "file": "evolve2-f04", "page": 7 } },
+    { "text": "After `Does`, always use `have to` (not `has to`); after `will`, `won't`, and `might`, always use the **base verb**.", "ar": "بعد `Does` استخدم `have to` (وليس `has to`)، وبعد `will / won't / might` استخدم الفعل المجرد دائماً.", "src": { "file": "evolve2-f04", "page": 2 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which Unit 9.1 accessory means 'أحذية رياضية'?",
+      "qAr": "أي كلمة في الوحدة 9.1 تعني «أحذية رياضية»؟",
+      "options": ["sneakers", "socks", "gloves", "tie"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'socks' means الجوارب.",
+        "2": "'gloves' means قفازات.",
+        "3": "'tie' means ربطة عنق."
+      },
+      "explain": "Unit 9.1 translates 'sneakers' as أحذية رياضية.",
+      "explainAr": "كلمة sneakers تعني أحذية رياضية في الوحدة 9.1.",
+      "src": { "file": "evolve2-f03", "page": 39 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Choose the correct comparative sentence from Grammar 9.1:",
+      "qAr": "اختر جملة المقارنة الصحيحة من القاعدة 9.1:",
+      "options": [
+        "These earrings are more interesting than those.",
+        "These earrings are interestinger than those.",
+        "These earrings are most interesting than those.",
+        "These earrings are more interesting that those."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Long adjectives like 'interesting' take 'more', not '-er'.",
+        "2": "'most' is superlative, not used with 'than'.",
+        "3": "Use 'than' (not 'that') in comparisons."
+      },
+      "explain": "Grammar 9.1 lists 'These earrings are more interesting than those.'",
+      "explainAr": "الصفات الطويلة تأخذ more ... than في المقارنة.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which Unit 10.1 job means 'محامي'?",
+      "qAr": "أي وظيفة في الوحدة 10.1 تعني «محامي»؟",
+      "options": ["lawyer", "dentist", "engineer", "nurse"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'dentist' means طبيب أسنان.",
+        "2": "'engineer' means مهندس.",
+        "3": "'nurse' means ممرضة."
+      },
+      "explain": "Unit 10.1 translates 'lawyer' as محامي.",
+      "explainAr": "كلمة lawyer تعني محامي في الوحدة 10.1.",
+      "src": { "file": "evolve2-f03", "page": 42 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Which verb collocates with 'a cold' and 'the flu' in Unit 10.2?",
+      "qAr": "أي فعل يقترن بـ a cold و the flu في الوحدة 10.2؟",
+      "options": ["catch", "break", "twist", "bang"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'break' is used with 'your leg'.",
+        "2": "'twist' is used with 'your ankle'.",
+        "3": "'bang' is used with 'your head'."
+      },
+      "explain": "Unit 10.2 pairs 'catch' with 'a cold' and 'the flu'.",
+      "explainAr": "تستخدم الوحدة 10.2 الفعل catch مع نزلة البرد والإنفلونزا.",
+      "src": { "file": "evolve2-f04", "page": 7 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which reply from Grammar 10.2 expresses an uncertain prediction?",
+      "qAr": "أي إجابة من القاعدة 10.2 تعبر عن توقع غير مؤكد (احتمال)؟",
+      "options": [
+        "I might finish this year.",
+        "I have to finish this year.",
+        "I finished this year.",
+        "I am taller than him."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'have to' expresses obligation, not a prediction.",
+        "2": "'finished' is simple past.",
+        "3": "'taller than' is a comparative adjective."
+      },
+      "explain": "Grammar 10.2 uses 'I might finish this year' to express an uncertain future prediction.",
+      "explainAr": "تستخدم القاعدة 10.2 الفعل الناقص might للتعبير عن احتمال مستقبلي غير مؤكد.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'best' is an irregular superlative adjective in Grammar 9.2.",
+      "qAr": "كلمة best هي صيغة تفضيل شاذة في القاعدة 9.2.",
+      "answer": true,
+      "whyWrong": "Grammar 9.2 lists 'best' (the superlative of 'good').",
+      "explain": "'good → better → best' is irregular, and 'best' is tested in Grammar 9.2.",
+      "explainAr": "كلمة best هي صيغة التفضيل الشاذة للصفة good.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'curly gray hair' means 'شعر داكن مفرود'.",
+      "qAr": "تعني عبارة curly gray hair «شعر داكن مفرود».",
+      "answer": false,
+      "whyWrong": "'curly gray hair' means شعر رمادي مجعد; 'dark, straight hair' means شعر داكن مفرود.",
+      "explain": "Unit 9.2 distinguishes 'dark, straight hair' (شعر داكن مفرود) from 'curly gray hair' (شعر رمادي مجعد).",
+      "explainAr": "الشعر الداكن المفرود هو dark, straight hair، أما curly gray hair فيعني شعر رمادي مجعد.",
+      "src": { "file": "evolve2-f03", "page": 41 }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "In Grammar 10.1, 'I don't have to work' means there is no obligation to work.",
+      "qAr": "في القاعدة 10.1، تعني جملة 'I don't have to work' أنه لا يوجد إلزام بالعمل.",
+      "answer": true,
+      "whyWrong": "'don't have to' expresses lack of necessity/obligation.",
+      "explain": "Grammar 10.1 practices 'Do you have to work? — No, I don't. I have to study.'",
+      "explainAr": "تستخدم القاعدة 10.1 النفي بـ don't للتعبير عن عدم وجود إلزام.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Write the superlative form of 'heavy' from Grammar 9.2: ____.",
+      "qAr": "اكتب صيغة التفضيل من الصفة heavy في القاعدة 9.2: ____.",
+      "answers": ["heaviest"],
+      "explain": "For adjectives ending in consonant + '-y', change '-y' to '-iest': 'heavy' → 'heaviest'.",
+      "explainAr": "نحول حرف y إلى iest فتصبح heaviest.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the Grammar 10.2 sentence: 'I'll ____ become an engineer.' (من المحتمل)",
+      "qAr": "أكمل الجملة من القاعدة 10.2: 'I'll ____ become an engineer.' (من المحتمل)",
+      "answers": ["probably"],
+      "explain": "Grammar 10.2 uses 'I'll probably become an engineer.'",
+      "explainAr": "الكلمة المستخدمة في القاعدة 10.2 هي probably.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q11",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 10.1 job with its Arabic meaning:",
+      "qAr": "طابق كل وظيفة من الوحدة 10.1 بمعناها العربي:",
+      "pairs": [
+        { "left": "photographer", "right": "مصور" },
+        { "left": "mechanic", "right": "ميكانيكي" },
+        { "left": "project manager", "right": "مدير المشروع" },
+        { "left": "IT specialist", "right": "أخصائي تكنولوجيا المعلومات" }
+      ],
+      "explain": "All four jobs appear in Unit 10.1 on pages 42–43 of vocabulary.pdf.",
+      "explainAr": "تظهر هذه الوظائف الأربع في الوحدة 10.1 من ملف المفردات.",
+      "src": { "file": "evolve2-f03", "page": "42-43" }
+    },
+    {
+      "id": "q12",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 10.2 health problem with its Arabic meaning:",
+      "qAr": "طابق كل مشكلة صحية من الوحدة 10.2 بمعناها العربي:",
+      "pairs": [
+        { "left": "have a fever", "right": "الحمى" },
+        { "left": "hurt your back", "right": "تؤذي ظهرك" },
+        { "left": "bang your head", "right": "تضرب رأسك" },
+        { "left": "break your leg", "right": "تكسر ساقك" }
+      ],
+      "explain": "These health problems are listed in Unit 10.2 on pages 44–45 of vocabulary.pdf.",
+      "explainAr": "هذه المشاكل الصحية مذكورة في الوحدة 10.2.",
+      "src": { "file": "evolve2-f03", "page": "44-45" }
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Order the parts to form the Grammar 9.1 comparative sentence:",
+      "qAr": "رتّب الأجزاء لتكوين جملة المقارنة من القاعدة 9.1:",
+      "items": ["Your new scarf", "is", "nicer than", "my old one."],
+      "explain": "The comparative structure is Subject + be + comparative adjective + than + second item.",
+      "explainAr": "الترتيب الصحيح هو الفاعل + فعل الكينونة + صفة المقارنة + than + الطرف الثاني.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q14",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Give the comparative and superlative rules for short adjectives, '-y' adjectives, and long adjectives with examples from Unit 9.",
+      "qAr": "اذكر قواعد المقارنة والتفضيل للصفات القصيرة والصفات المنتهية بـ y والصفات الطويلة مع أمثلة من الوحدة 9.",
+      "answer": "Short adjectives add -er/-est (taller, longest; CVC doubles: bigger/biggest); adjectives ending in -y change to -ier/-iest (happier, dirtier, heaviest); long adjectives use more/most (more interesting, most expensive).",
+      "keywords": ["-er", "-est", "-ier", "-iest", "more", "most"],
+      "explain": "All these patterns are directly demonstrated in Grammar 9.1 and 9.2.",
+      "explainAr": "جميع هذه القواعد والأمثلة مأخوذة مباشرة من القاعدتين 9.1 و9.2.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    }
+  ]
+}

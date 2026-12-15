@@ -1,0 +1,546 @@
+{
+  "id": "l04",
+  "subjectId": "evolve2",
+  "title": "Units 7–8: Food, Taste, Traveling & Transportation",
+  "titleAr": "الوحدتان 7–8: الطعام، وصف المذاق، السفر ووسائل النقل",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Units 7 and 8** of Evolve 2. In Unit 7, you learn vocabulary for **naming food** and **describing food**, along with **quantifiers** (`a little`, `much`, `some`, `many`, `a lot of`) and **verb patterns** (`-ing` vs. `to + verb`). In Unit 8, you master **traveling** and **using transportation** vocabulary, **if and when** clauses, and **giving reasons using to and for**.",
+      "ar": "يغطي هذا الدرس **الوحدتين السابعة والثامنة** من كتاب Evolve 2. في الوحدة السابعة تتعلم مفردات **تسمية الطعام** و**وصف الطعام**، إلى جانب **محددات الكمية** و**أنماط الأفعال** (`-ing` مقابل `to + verb`). وفي الوحدة الثامنة تتقن مفردات **السفر** و**استخدام وسائل النقل**، وجمل **if و when**، وإعطاء الأسباب باستخدام **to و for**.",
+      "src": [
+        { "file": "evolve2-f03", "page": "31-38" },
+        { "file": "evolve2-f04", "page": 2 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Unit 7 Vocabulary: Naming Food & Describing Food",
+      "titleAr": "مفردات الوحدة 7: تسمية الطعام ووصفه",
+      "blocks": [
+        {
+          "type": "list",
+          "items": [
+            "**Fruits & Vegetables (Unit 7.1):** `avocado` (أفوكادو), `chili / chili pepper` (فلفل حار), `corn` (ذرة), `lettuce` (خس), `onion` (بصل), `strawberry` (فراولة).",
+            "**Grains, Meals & Protein (Unit 7.1):** `burger` (برغر), `cereal` (حبوب إفطار), `noodles` (نودلز), `pasta` (باستا), `salmon` (سلمون), `yogurt` (زبادي).",
+            "**Spreads & Seasonings (Unit 7.1):** `jam` (مربى), `peanut butter` (زبدة فول سوداني), `pepper` (فلفل), `salt` (ملح)."
+          ],
+          "itemsAr": [
+            "**الفواكه والخضروات (الوحدة 7.1):** أفوكادو، فلفل حار، ذرة، خس، بصل، فراولة.",
+            "**الحبوب والوجبات والبروتين (الوحدة 7.1):** برغر، حبوب، نودلز، باستا، سلمون، زبادي.",
+            "**الإضافات والتوابل (الوحدة 7.1):** مربى، زبدة فول سوداني، فلفل، ملح."
+          ],
+          "src": { "file": "evolve2-f03", "page": "31-32", "unit": "Unit 7.1" }
+        },
+        {
+          "type": "table",
+          "caption": "Unit 7.2 — Describing Food (Taste & Preparation)",
+          "headers": ["Category", "Adjectives", "Arabic Meanings"],
+          "rows": [
+            ["Taste & Quality", "bitter, delicious, fresh, sour, spicy", "مُر، لذيذ، طازج، حامض، حار"],
+            ["How It Is Cooked", "boiled, fried, grilled, raw, roasted", "مسلوق، مقلي، مشوي، نيء / غير مستوي، محمص"]
+          ],
+          "rowsAr": [
+            ["المذاق والجودة", "مُر، لذيذ، طازج، حامض، حار", "صفات المذاق في الوحدة 7.2"],
+            ["طريقة التحضير", "مسلوق، مقلي، مشوي، نيء، محمص", "صفات الطهي في الوحدة 7.2"]
+          ],
+          "src": { "file": "evolve2-f03", "page": "33-34", "unit": "Unit 7.2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which Unit 7.2 adjective describes food that has NOT been cooked?",
+          "qAr": "أي صفة في الوحدة 7.2 تصف الطعام غير المطبوخ (النيء)؟",
+          "options": ["raw", "boiled", "grilled", "roasted"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'boiled' means مسلوق.",
+            "2": "'grilled' means مشوي.",
+            "3": "'roasted' means محمص."
+          },
+          "explain": "Unit 7.2 defines 'raw' as ني / غير مستوي (uncooked).",
+          "explainAr": "كلمة raw تعني نيء أو غير مطبوخ في الوحدة 7.2.",
+          "src": { "file": "evolve2-f03", "page": 33 }
+        },
+        {
+          "id": "c2",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The taste adjective in Unit 7.2 that means 'حامض' is ____.",
+          "qAr": "صفة المذاق التي تعني «حامض» في الوحدة 7.2 هي ____.",
+          "answers": ["sour"],
+          "explain": "Unit 7.2 translates 'sour' as حامض and 'bitter' as مُر.",
+          "explainAr": "كلمة sour تعني حامض في الوحدة 7.2.",
+          "src": { "file": "evolve2-f03", "page": 34 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Unit 7 Grammar: Quantifiers & Verb Patterns",
+      "titleAr": "قواعد الوحدة 7: محددات الكمية وأنماط الأفعال",
+      "blocks": [
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Quantifiers (Grammar 7.1)",
+          "columns": ["Countable Plural Nouns", "Uncountable Nouns", "Both Countable & Uncountable"],
+          "rows": [
+            { "label": "Small amount", "cells": ["(a few)", "a little", "some"] },
+            { "label": "Large amount / Questions", "cells": ["many", "much", "a lot of"] }
+          ],
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "type": "def",
+          "term": "Verb Patterns (7.2)",
+          "text": "Some verbs are followed by **verb-ing** (gerund), while other verbs are followed by **to + base verb** (infinitive). Grammar 7.2 practices both patterns: `being`, `going out`, `cooking` (`-ing`) vs. `to open`, `to give` (`to + verb`).",
+          "ar": "بعض الأفعال يتبعها **الفعل + ing**، بينما أفعال أخرى يتبعها **to + الفعل المجرد**. تتدرب القاعدة 7.2 على النمطين: `being, going out, cooking` مقابل `to open, to give`.",
+          "src": { "file": "evolve2-f04", "page": 2, "unit": "Grammar 7.2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "Which quantifier from Grammar 7.1 is used ONLY with uncountable nouns?",
+          "qAr": "أي محدد كمية من القاعدة 7.1 يُستخدم فقط مع الأسماء غير المعدودة؟",
+          "options": ["a little", "many", "some", "a lot of"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'many' is used with plural countable nouns.",
+            "2": "'some' is used with both countable plural and uncountable nouns.",
+            "3": "'a lot of' is used with both countable plural and uncountable nouns."
+          },
+          "explain": "'a little' and 'much' are used with uncountable nouns, whereas 'many' is used with plural countable nouns.",
+          "explainAr": "يُستخدم a little (و much) مع الأسماء غير المعدودة فقط.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "id": "c4",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Grammar 7.2 practices both '-ing' verb forms (e.g., cooking, going out) and 'to + verb' forms (e.g., to open, to give).",
+          "qAr": "تغطي القاعدة 7.2 كلا النمطين: الأفعال المنتهية بـ -ing والأفعال المسبوقة بـ to.",
+          "answer": true,
+          "whyWrong": "Grammar 7.2 answer key lists: 1 being, 2 going out, 3 to open, 4 cooking, 5 to give.",
+          "explain": "Grammar 7.2 focuses on choosing between gerund (`-ing`) and infinitive (`to + verb`) verb patterns.",
+          "explainAr": "تركز القاعدة 7.2 على اختيار النمط الصحيح للفعل سواء بـ -ing أو بـ to.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Unit 8 Vocabulary: Traveling & Using Transportation",
+      "titleAr": "مفردات الوحدة 8: السفر واستخدام وسائل النقل",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 8.1 — Traveling Vocabulary",
+          "headers": ["Category", "Words (Unit 8.1)", "Arabic Meaning"],
+          "rows": [
+            ["Transport & Places", "airplane, check-in counter, tour bus, bus station", "طائرة، كاونتر تسجيل الدخول، حافلة جولات سياحية، محطة حافلات"],
+            ["Bags", "suitcase, backpack", "حقيبة سفر، حقيبة ظهر"],
+            ["People & Guides", "tourists, tour guide, maps, guidebooks", "سياح، مرشد سياحي، خرائط، كتيبات إرشادية"]
+          ],
+          "rowsAr": [
+            ["النقل والأماكن", "طائرة، كاونتر تسجيل الدخول، حافلة جولات، محطة حافلات", "مفردات السفر (الوحدة 8.1)"],
+            ["الحقائب", "حقيبة سفر، حقيبة ظهر", "مفردات السفر (الوحدة 8.1)"],
+            ["الأشخاص والأدلة", "سياح، مرشد سياحي، خرائط، كتيبات إرشادية", "مفردات السفر (الوحدة 8.1)"]
+          ],
+          "src": { "file": "evolve2-f03", "page": "35-36", "unit": "Unit 8.1" }
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Cars & Taxis (small vehicles — in/out):** `get into a taxi` (يركب سيارة أجرة), `get out of the car` (يخرج من السيارة), `drop off` (إنزال راكب), `pick up more passengers` (التقاط المزيد من الركاب).",
+            "**Trains & Buses (public transit — on/off):** `get on the train` (يصعد على متن القطار), `get off the bus` (ينزل من الحافلة), `take the bus` (يستقل الحافلة), `catch the bus` (يلحق بالحافلة), `miss the train` (يفوّت القطار), `change buses` (يغيّر الحافلات)."
+          ],
+          "itemsAr": [
+            "**السيارات وسيارات الأجرة:** يركب سيارة أجرة، يخرج من السيارة، يُنزل راكباً، يلتقط المزيد من الركاب.",
+            "**القطارات والحافلات:** يصعد إلى القطار، ينزل من الحافلة، يستقل الحافلة، يلحق بالحافلة، يفوّت القطار، يغيّر الحافلات."
+          ],
+          "src": { "file": "evolve2-f03", "page": "37-38", "unit": "Unit 8.2" }
+        },
+        {
+          "type": "note",
+          "variant": "tip",
+          "title": "Preposition Rule: get into/out of vs. get on/off",
+          "text": "Use **get into / get out of** for cars and taxis, and **get on / get off** for buses and trains.",
+          "ar": "استخدم **get into / get out of** مع السيارات وسيارات الأجرة، و **get on / get off** مع الحافلات والقطارات.",
+          "src": [
+            { "file": "evolve2-f03", "page": "37-38" },
+            { "file": "evolve2-f04", "page": 6 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Which phrase correctly completes: 'I need to ____ a taxi to the airport.'?",
+          "qAr": "أي عبارة تكمل الجملة بشكل صحيح: 'I need to ____ a taxi to the airport.'؟",
+          "options": ["get into", "get on", "get off", "change"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'get on' is used for trains and buses, not taxis.",
+            "2": "'get off' means exiting a bus or train.",
+            "3": "'change' is used with plural buses/trains (change buses)."
+          },
+          "explain": "Unit 8.2 pairs 'get into' with 'a taxi' and 'get out of' with 'the car'.",
+          "explainAr": "تستخدم الوحدة 8.2 عبارة get into مع taxi (سيارة الأجرة).",
+          "src": { "file": "evolve2-f03", "page": 37 }
+        },
+        {
+          "id": "c6",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The opposite of 'catch the train' (when you arrive too late) is '____ the train'.",
+          "qAr": "عكس اللحاق بالقطار (تفويت الرحلة) هو '____ the train'.",
+          "answers": ["miss"],
+          "explain": "Unit 8.2 lists 'miss the train' (تفويت الرحلة) and 'catch the bus' (اللحاق بالحافلة).",
+          "explainAr": "تذكر الوحدة 8.2 عبارة miss the train بمعنى تفويت القطار.",
+          "src": { "file": "evolve2-f03", "page": 37 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Unit 8 Grammar: If and When & Giving Reasons Using To and For",
+      "titleAr": "قواعد الوحدة 8: جمل If و When وإعطاء الأسباب باستخدام To و For",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "If and When Clauses (8.1)",
+          "text": "Use **when** for situations that are certain or regular, and **if** for possible conditions. Both clauses use the **simple present**. Put a comma after the `if/when` clause when it comes first, and no comma when it comes second.",
+          "ar": "نستخدم **when** للمواقف المؤكدة أو المعتادة، و **if** للشروط المحتملة. تُستخدم صيغة **المضارع البسيط** في كلا الجزأين. نضع فاصلة بعد جملة `if/when` إذا جاءت في البداية، ولا نضع فاصلة إذا جاءت في النهاية.",
+          "src": { "file": "evolve2-f04", "page": 2, "unit": "Grammar 8.1" }
+        },
+        {
+          "type": "example",
+          "title": "If and When Sentences from Grammar 8.1",
+          "text": "1. ***When** I'm on vacation, I love to go to the beach.*\n2. *We often go to the park **if** the weather is nice.*\n3. *I'm always nervous **when** I travel by plane.*\n4. ***If** I can, I always prefer to stay in a modern hotel.*",
+          "ar": "1. عندما أكون في إجازة، أحب الذهاب إلى الشاطئ.\n2. غالباً ما نذهب إلى الحديقة إذا كان الطقس لطيفاً.\n3. أكون متوتراً دائماً عندما أسافر بالطائرة.\n4. إذا استطعت، أفضل دائماً الإقامة في فندق حديث.",
+          "explain": "Notice the comma in sentences 1 and 4 (where `When`/`If` starts the sentence) and no comma in sentences 2 and 3 (where `if`/`when` is in the middle).",
+          "explainAr": "لاحظ وجود الفاصلة في الجملتين 1 و4 عندما تبدأ الجملة بـ When أو If، وغيابها في الجملتين 2 و3.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "type": "def",
+          "term": "Giving Reasons Using To and For (8.2)",
+          "text": "Use **to + base verb** (`to buy`) to explain why you do an action, and **for + noun** (`for`) to name the thing or purpose.",
+          "ar": "نستخدم **to + الفعل المجرد** (`to buy`) لبيان سبب القيام بفعل ما، ونستخدم **for + الاسم** لبيان الغرض أو الشيء المقصود.",
+          "src": { "file": "evolve2-f04", "page": 2, "unit": "Grammar 8.2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Which word correctly precedes a base verb like 'buy' to give a reason in Grammar 8.2?",
+          "qAr": "أي كلمة تسبق الفعل المجرد مثل buy لإعطاء السبب في القاعدة 8.2؟",
+          "options": ["to", "for", "if", "when"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'for' is followed by a noun, not a base verb.",
+            "2": "'if' introduces a condition, not a purpose infinitive.",
+            "3": "'when' introduces a time clause."
+          },
+          "explain": "Grammar 8.2 contrasts 'for' (+ noun) with 'to' (+ base verb, e.g., 'to buy').",
+          "explainAr": "تستخدم القاعدة 8.2 حرف الجر to قبل الفعل المجرد (to buy) و for قبل الاسم.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        },
+        {
+          "id": "c8",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "In 'When I'm on vacation, I love to go to the beach', a comma is used because the 'when' clause comes first.",
+          "qAr": "في جملة 'When I'm on vacation, I love to go to the beach'، استُخدمت الفاصلة لأن جملة when جاءت أولاً.",
+          "answer": true,
+          "whyWrong": "When an if/when clause starts the sentence, a comma separates it from the main clause.",
+          "explain": "Grammar 8.1 shows commas after leading 'When'/'If' clauses and no comma when they follow the main clause.",
+          "explainAr": "توضح أمثلة القاعدة 8.1 وضع فاصلة بعد جملة If/When عندما تأتي في بداية الجملة.",
+          "src": { "file": "evolve2-f04", "page": 2 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Unit 7 Vocabulary:** 16 food items (avocado, burger, cereal, chili pepper, corn, jam, lettuce, noodles, onion, pasta, peanut butter, pepper, salmon, salt, strawberry, yogurt) and 10 food adjectives (bitter, boiled, delicious, fresh, fried, grilled, raw, roasted, sour, spicy).",
+        "**Unit 7 Grammar:** Quantifiers (`a little`, `much`, `some`, `many`, `a lot of`) and verb patterns (`-ing` vs. `to + verb`).",
+        "**Unit 8 Vocabulary:** Traveling (airplane, check-in counter, suitcase, backpack, tour bus, tourists, tour guide, maps, guidebooks, bus station) and transportation phrases (`get into/out of`, `get on/off`, `drop off`, `pick up`, `catch`, `miss`, `take`, `change`).",
+        "**Unit 8 Grammar:** `If` and `when` clauses in simple present, and giving reasons with `to + verb` vs. `for + noun`."
+      ],
+      "itemsAr": [
+        "**مفردات الوحدة 7:** 16 نوعاً من الطعام و10 صفات لوصف المذاق وطريقة الطهي.",
+        "**قواعد الوحدة 7:** محددات الكمية وأنماط الأفعال (`-ing` مقابل `to + verb`).",
+        "**مفردات الوحدة 8:** السفر واستخدام وسائل النقل (`get into/out of`, `get on/off`, `catch`, `miss`).",
+        "**قواعد الوحدة 8:** جمل `if` و `when`، وإعطاء الأسباب باستخدام `to` و `for`."
+      ],
+      "src": [
+        { "file": "evolve2-f03", "page": "31-38" },
+        { "file": "evolve2-f04", "page": 2 }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "lettuce", "def": "A leafy green vegetable often used in salads and burgers.", "ar": "خس", "src": { "file": "evolve2-f03", "page": 31 } },
+    { "term": "peanut butter", "def": "A thick paste made from ground roasted peanuts.", "ar": "زبدة فول سوداني", "src": { "file": "evolve2-f03", "page": 32 } },
+    { "term": "bitter", "def": "Having a sharp, unsweetened taste like dark coffee.", "ar": "مُر", "src": { "file": "evolve2-f03", "page": 33 } },
+    { "term": "boiled", "def": "Cooked in very hot bubbling water.", "ar": "مسلوق", "src": { "file": "evolve2-f03", "page": 33 } },
+    { "term": "grilled", "def": "Cooked over direct heat on a metal grate.", "ar": "مشوي", "src": { "file": "evolve2-f03", "page": 33 } },
+    { "term": "raw", "def": "Uncooked; in its natural state.", "ar": "نيء / غير مستوي", "src": { "file": "evolve2-f03", "page": 33 } },
+    { "term": "roasted", "def": "Cooked in an oven or over an open fire.", "ar": "محمص", "src": { "file": "evolve2-f03", "page": 33 } },
+    { "term": "spicy", "def": "Having a strong, hot flavor from chili or spices.", "ar": "حار", "src": { "file": "evolve2-f03", "page": 34 } },
+    { "term": "check-in counter", "def": "The desk at an airport where passengers register and drop bags.", "ar": "كاونتر تسجيل الدخول", "src": { "file": "evolve2-f03", "page": 35 } },
+    { "term": "suitcase", "def": "A large rectangular bag for carrying clothes on a trip.", "ar": "حقيبة سفر", "src": { "file": "evolve2-f03", "page": 35 } },
+    { "term": "guidebooks", "def": "Books with information for tourists about a place.", "ar": "كتيبات إرشادية", "src": { "file": "evolve2-f03", "page": 36 } },
+    { "term": "drop off", "def": "To take someone to a place by vehicle and leave them there.", "ar": "إنزال (راكب)", "src": { "file": "evolve2-f03", "page": 37 } },
+    { "term": "pick up", "def": "To stop and let passengers get into a vehicle.", "ar": "التقاط (ركاب)", "src": { "file": "evolve2-f03", "page": 37 } },
+    { "term": "change buses", "def": "To get off one bus and board another to continue a trip.", "ar": "تغيير الحافلات", "src": { "file": "evolve2-f03", "page": 37 } }
+  ],
+  "dontForget": [
+    { "text": "Use `many` with plural countable nouns, `much / a little` with uncountable nouns, and `some / a lot of` with both.", "ar": "استخدم `many` مع الجمع المعدود، و `much / a little` مع غير المعدود، و `some / a lot of` مع كليهما.", "src": { "file": "evolve2-f04", "page": 2 } },
+    { "text": "Use `get into / get out of` for cars and taxis, and `get on / get off` for buses and trains.", "ar": "استخدم `get into / get out of` للسيارات والتاكسي، و `get on / get off` للحافلات والقطارات.", "src": { "file": "evolve2-f03", "page": "37-38" } },
+    { "text": "Give reasons with `to + base verb` (e.g., *to buy*) and `for + noun`.", "ar": "أعطِ الأسباب باستخدام `to + الفعل المجرد` أو `for + الاسم`.", "src": { "file": "evolve2-f04", "page": 2 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which food item in Unit 7.1 is a type of fish?",
+      "qAr": "أي نوع طعام في الوحدة 7.1 هو نوع من الأسماك؟",
+      "options": ["salmon", "cereal", "lettuce", "corn"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'cereal' is حبوب.",
+        "2": "'lettuce' is خس.",
+        "3": "'corn' is ذرة."
+      },
+      "explain": "Unit 7.1 lists 'salmon' (سلمون) among the 16 food vocabulary items.",
+      "explainAr": "كلمة salmon (سلمون) هي نوع السمك المذكور في الوحدة 7.1.",
+      "src": { "file": "evolve2-f03", "page": 32 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which Unit 7.2 adjective means 'مقلي'?",
+      "qAr": "أي صفة في الوحدة 7.2 تعني «مقلي»؟",
+      "options": ["fried", "boiled", "grilled", "roasted"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'boiled' means مسلوق.",
+        "2": "'grilled' means مشوي.",
+        "3": "'roasted' means محمص."
+      },
+      "explain": "Unit 7.2 translates 'fried' as مقلي.",
+      "explainAr": "كلمة fried تعني مقلي في الوحدة 7.2.",
+      "src": { "file": "evolve2-f03", "page": 33 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which quantifier from Grammar 7.1 goes with plural countable nouns like 'strawberries'?",
+      "qAr": "أي محدد كمية من القاعدة 7.1 يُستخدم مع الأسماء المعدودة الجمع مثل strawberries؟",
+      "options": ["many", "much", "a little", "little"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'much' is used with uncountable nouns.",
+        "2": "'a little' is used with uncountable nouns.",
+        "3": "'little' is used with uncountable nouns."
+      },
+      "explain": "'many' is used with plural countable nouns.",
+      "explainAr": "تُستخدم many مع الأسماء المعدودة الجمع.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Who leads a group of tourists and explains places to them in Unit 8.1?",
+      "qAr": "من الذي يقود مجموعة السياح ويشرح لهم الأماكن في الوحدة 8.1؟",
+      "options": ["tour guide", "tour bus", "guidebooks", "check-in counter"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'tour bus' is the vehicle.",
+        "2": "'guidebooks' are books, not a person.",
+        "3": "'check-in counter' is a desk at the airport."
+      },
+      "explain": "Unit 8.1 defines 'tour guide' as مرشد سياحي.",
+      "explainAr": "المرشد السياحي هو tour guide في الوحدة 8.1.",
+      "src": { "file": "evolve2-f03", "page": 35 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Choose the correct sentence from Grammar 8.1:",
+      "qAr": "اختر الجملة الصحيحة من القاعدة 8.1:",
+      "options": [
+        "We often go to the park if the weather is nice.",
+        "We often go to the park, if the weather is nice.",
+        "We often going to the park if the weather is nice.",
+        "We often go to the park if the weather will nice."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Do not put a comma when the 'if' clause comes second.",
+        "2": "'going' is missing 'are' and simple present is used for routines.",
+        "3": "Use simple present ('is') in the 'if' clause."
+      },
+      "explain": "Grammar 8.1 gives this exact sentence: 'We often go to the park if the weather is nice.'",
+      "explainAr": "هذه الجملة مطابقة لنص القاعدة 8.1 باستخدام المضارع البسيط وبدون فاصلة.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'backpack' in Unit 8.1 means 'حقيبة ظهر'.",
+      "qAr": "تعني كلمة backpack في الوحدة 8.1 «حقيبة ظهر».",
+      "answer": true,
+      "whyWrong": "Unit 8.1 translates 'backpack' as حقيبة ظهر and 'suitcase' as حقيبة سفر.",
+      "explain": "'backpack' is listed on page 36 of vocabulary.pdf.",
+      "explainAr": "كلمة backpack تعني حقيبة ظهر في الوحدة 8.1.",
+      "src": { "file": "evolve2-f03", "page": 36 }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "We say 'get on a car' and 'get into a bus'.",
+      "qAr": "نقول 'get on a car' و 'get into a bus'.",
+      "answer": false,
+      "whyWrong": "It is the opposite: 'get into / get out of' a car or taxi, and 'get on / get off' a bus or train.",
+      "explain": "Unit 8.2 uses 'get out of the car', 'get into a taxi', 'get on the train', and 'get off the bus'.",
+      "explainAr": "العكس هو الصحيح: get into للسيارة والتاكسي، و get on للحافلة والقطار.",
+      "src": { "file": "evolve2-f03", "page": "37-38" }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'delicious' and 'fresh' are both Unit 7.2 food description words.",
+      "qAr": "كلمتا delicious و fresh من صفات وصف الطعام في الوحدة 7.2.",
+      "answer": true,
+      "whyWrong": "Both 'delicious' (لذيذ) and 'fresh' (طازج) are listed on page 33 of vocabulary.pdf.",
+      "explain": "Unit 7.2 includes 'delicious' (لذيذ) and 'fresh' (طازج).",
+      "explainAr": "كلتا الصفتين مذكورتان في قسم وصف الطعام بالوحدة 7.2.",
+      "src": { "file": "evolve2-f03", "page": 33 }
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Complete the transportation phrase from Unit 8.2: '____ the bus' (اللحاق بالحافلة).",
+      "qAr": "أكمل عبارة النقل من الوحدة 8.2 التي تعني «اللحاق بالحافلة»: '____ the bus'.",
+      "answers": ["catch"],
+      "explain": "Unit 8.2 translates 'catch the bus' as اللحاق بالحافلة.",
+      "explainAr": "العبارة الصحيحة هي catch the bus.",
+      "src": { "file": "evolve2-f03", "page": 37 }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the Grammar 8.1 sentence: 'I'm always nervous ____ I travel by plane.'",
+      "qAr": "أكمل الجملة من القاعدة 8.1: 'I'm always nervous ____ I travel by plane.'",
+      "answers": ["when"],
+      "explain": "Grammar 8.1 uses 'when' for a regular experience: 'I'm always nervous when I travel by plane.'",
+      "explainAr": "نستخدم when لأن السفر بالطائرة موقف متكرر يسبب التوتر دائماً.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q11",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 7.1 food item with its Arabic meaning:",
+      "qAr": "طابق كل طعام من الوحدة 7.1 بمعناه العربي:",
+      "pairs": [
+        { "left": "onion", "right": "بصل" },
+        { "left": "jam", "right": "مربى" },
+        { "left": "yogurt", "right": "زبادي" },
+        { "left": "chili pepper", "right": "فلفل حار" }
+      ],
+      "explain": "These food items are listed on pages 31–32 of vocabulary.pdf.",
+      "explainAr": "هذه المفردات مذكورة في الصفحتين 31 و32 من ملف المفردات.",
+      "src": { "file": "evolve2-f03", "page": "31-32" }
+    },
+    {
+      "id": "q12",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 8.2 transportation phrase with its Arabic meaning:",
+      "qAr": "طابق كل عبارة نقل من الوحدة 8.2 بمعناها العربي:",
+      "pairs": [
+        { "left": "get on the train", "right": "يصعد على متن القطار" },
+        { "left": "get off the bus", "right": "ينزل من الحافلة" },
+        { "left": "drop off", "right": "إنزال" },
+        { "left": "change buses", "right": "تغيير الحافلات" }
+      ],
+      "explain": "These transportation phrases are listed on pages 37–38 of vocabulary.pdf.",
+      "explainAr": "تظهر هذه العبارات في الصفحتين 37 و38 من ملف المفردات.",
+      "src": { "file": "evolve2-f03", "page": "37-38" }
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Put the parts in the correct order to form the Grammar 8.1 sentence:",
+      "qAr": "رتّب الأجزاء لتكوين الجملة الصحيحة من القاعدة 8.1:",
+      "items": ["If I can,", "I always prefer", "to stay", "in a modern hotel."],
+      "explain": "The 'If' clause comes first with a comma, followed by the main clause 'I always prefer to stay in a modern hotel.'",
+      "explainAr": "تأتي جملة الشرط If I can أولاً متبوعة بفاصلة ثم الجملة الرئيسية.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    },
+    {
+      "id": "q14",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain the difference between 'to' and 'for' when giving reasons in Grammar 8.2.",
+      "qAr": "اشرح الفرق بين to و for عند إعطاء الأسباب في القاعدة 8.2.",
+      "answer": "Use 'to' followed by a base verb (e.g., 'to buy') to state an action reason, and use 'for' followed by a noun to state a thing or purpose.",
+      "keywords": ["to", "verb", "for", "noun"],
+      "explain": "Grammar 8.2 distinguishes 'to' + verb from 'for' + noun.",
+      "explainAr": "تُستخدم to قبل الفعل المجرد وتُستخدم for قبل الاسم.",
+      "src": { "file": "evolve2-f04", "page": 2 }
+    }
+  ]
+}

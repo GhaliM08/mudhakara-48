@@ -1,0 +1,706 @@
+{
+  "id": "l11",
+  "subjectId": "datascience",
+  "title": "منصات علم البيانات - الجزء 2 - المحاضرة 11",
+  "intro": [
+    {
+      "type": "p",
+      "text": "يستكمل هذا الجزء الثاني استعراض **أدوات ومنصات علم البيانات** عبر أربع فئات رئيسية: أداة الحوسبة العددية **ماتلاب (MATLAB)**، و**أدوات التصوير البياني (Visualization Tools)**، و**الأدوات السحابية (Cloud Tools)**، و**أدوات البيانات الضخمة (Big Data Tools)**.",
+      "src": [
+        { "file": "datascience-f06", "page": 3 },
+        { "file": "datascience-f06", "page": 4 }
+      ]
+    },
+    {
+      "type": "p",
+      "text": "مع التزايد اليومي في حجم البيانات، لم تعد الحلول التقليدية المحلية (`On-premise`) كافية وحدها، مما يبرز أهمية فهم دور كل فئة من هذه الأدوات وميزتها التنافسية في دورة علم البيانات الحديثة.",
+      "src": [
+        { "file": "datascience-f06", "page": 19 },
+        { "file": "datascience-f27", "page": 11 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "أداة علم البيانات: ماتلاب (MATLAB) وصناديق الأدوات (Toolboxes)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "ماتلاب (MATLAB)",
+          "text": "أداة قوية لعلم البيانات توفر **بيئة شاملة (Comprehensive environment)** للحسابات العددية (`Numerical computation`) والتصوير البياني (`Visualization`) والبرمجة (`Programming`).",
+          "src": [
+            { "file": "datascience-f06", "page": 5 },
+            { "file": "datascience-f06", "page": 6 }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**أدوات مدمجة (Built-in functions and tools):** تشمل تحليل البيانات، والتعلم الآلي، و**معالجة الإشارات (Signal processing)**، و**معالجة الصور (Image processing)**.",
+            "**سهولة الاستخدام (Ease of use):** بفضل صيغته البديهية (`Intuitive syntax`) وبيئته التفاعلية (`Interactive environment`) التي تسهل الاستكشاف والتحليل حتى للمستخدمين ذوي الخبرة البرمجية القليلة أو المعدومة.",
+            "**صناديق الأدوات (Toolboxes):** إحدى أهم نقاط قوة ماتلاب، إذ توفر دوالًا وخوارزميات جاهزة (`Pre-built functions and algorithms`) تسهل البدء بمشاريع علم البيانات."
+          ],
+          "src": [
+            { "file": "datascience-f06", "page": 5 },
+            { "file": "datascience-f06", "page": 7 }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "أشهر صناديق الأدوات (Toolboxes) في MATLAB المذكورة في المحاضرة",
+          "headers": ["صندوق الأدوات (Toolbox)", "الوظيفة والمجال"],
+          "rows": [
+            [
+              "**Statistics and Machine Learning Toolbox**",
+              "يوفر مجموعة واسعة من أدوات التحليل الإحصائي والتعلم الآلي."
+            ],
+            [
+              "**Signal Processing Toolbox**",
+              "يُستخدم لتحليل ومعالجة الإشارات و**بيانات السلاسل الزمنية (Time-series data)**."
+            ]
+          ],
+          "src": [
+            { "file": "datascience-f06", "page": 7 },
+            { "file": "datascience-f27", "page": 2 }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "فخ اختباري شائع",
+          "text": "1. ماتلاب يوفر بيئة **شاملة (Comprehensive)** وليست محدودة (وردت في الاختبار النهائي بصيغة خطأ).\n2. بيانات **السلاسل الزمنية (Time-series)** ترتبط بصندوق **Signal Processing Toolbox** وليس بصندوق الإحصاء والتعلم الآلي.",
+          "src": [
+            { "file": "datascience-f15", "page": 1 },
+            { "file": "datascience-f27", "page": 2 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "أي صندوق أدوات (Toolbox) في MATLAB يُستخدم لتحليل الإشارات وبيانات السلاسل الزمنية؟",
+          "options": [
+            "Signal Processing Toolbox",
+            "Statistics and Machine Learning Toolbox",
+            "Cloud Toolbox",
+            "Visualization Toolbox"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "صندوق الإحصاء والتعلم الآلي مخصص للتحليل الإحصائي والتعلم الآلي، بينما السلاسل الزمنية ذُكرت مع Signal Processing.",
+            "2": "غير مذكور في المحاضرة.",
+            "3": "غير مذكور في المحاضرة."
+          },
+          "explain": "تنص الشريحة 7 على أن Signal Processing Toolbox يُستخدم لتحليل ومعالجة الإشارات وبيانات السلاسل الزمنية.",
+          "src": { "file": "datascience-f06", "page": 7 }
+        },
+        {
+          "id": "c2",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "origin": "exam",
+          "q": "يوفر MATLAB بيئة محدودة (Limited environment) للحسابات العددية والتصوير البياني والبرمجة.",
+          "answer": false,
+          "whyWrong": "العبارة خاطئة؛ MATLAB يوفر بيئة شاملة (Comprehensive environment) وليست محدودة.",
+          "explain": "ورد هذا السؤال في الاختبار النهائي؛ الشريحة 5 تصف MATLAB بأنه يوفر بيئة شاملة (comprehensive environment).",
+          "src": { "file": "datascience-f15", "page": 1 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "أدوات التصوير البياني: Tableau و Power BI",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "يُعد **التصوير البياني (Visualization)** من أهم جوانب علم البيانات، إذ تمكّن أدواته من تحويل مجموعات البيانات المعقدة إلى **تمثيلات بصرية (Visual representations)** يسهل فهمها واتخاذ القرار بناءً عليها.",
+          "src": [
+            { "file": "datascience-f06", "page": 9 },
+            { "file": "datascience-f06", "page": 10 }
+          ]
+        },
+        {
+          "type": "def",
+          "term": "تابلوه (Tableau)",
+          "text": "أداة تصوير بياني قوية تساعد على تحويل البيانات إلى **رؤى قابلة للتنفيذ (Actionable insights)** عبر إنشاء لوحات معلومات تفاعلية (`Interactive dashboards`) تكشف الأنماط الخفية. ميزتها الأساسية **سهولة الاستخدام** بفضل واجهة **السحب والإفلات (Drag-and-drop)** وأدوات التحليل المدمجة دون الحاجة لكتابة أي كود أو أن يكون المستخدم مبرمجًا.",
+          "src": [
+            { "file": "datascience-f06", "page": 11 },
+            { "file": "datascience-f06", "page": 12 }
+          ]
+        },
+        {
+          "type": "def",
+          "term": "باور بي آي (Power BI)",
+          "text": "أداة تصوير بياني قوية تتيح إنشاء تصورات تفاعلية وجذابة بصريًا لتحليل وتفسير مجموعات البيانات الكبيرة. ميزتها الأساسية القدرة على **الاتصال بمصادر بيانات متنوعة** (مثل جداول **Excel**، والخدمات السحابية مثل **Azure**، وحتى **منصات التواصل الاجتماعي**) وجمعها وتحويلها في **لوحة معلومات واحدة (Single dashboard)** لتوليد الرؤى والتنبؤات.",
+          "src": [
+            { "file": "datascience-f06", "page": 15 },
+            { "file": "datascience-f06", "page": 16 }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "من لقطات الشاشة العملية في المحاضرة (Tableau و Power BI)",
+          "text": "- في لقطة **Tableau** (شريحة 13): تظهر لوحة `Analytics` التي توفر أدوات تحليل مدمجة بدون كود مثل خط الاتجاه (`Trend Line`) والتنبؤ (`Forecast`) والتجميع (`Cluster`) على مخطط تشتت.\n- في لقطة **Power BI** (شريحة 17): يظهر شريط `Get data` (الاتصال بـ Excel و SQL Server و Dataverse) وتحويل البيانات (`Transform data`) وعرض عدة مخططات وفلاتر تفاعلية في صفحة لوحة واحدة.",
+          "explain": "تؤكد لقطات الشاشة عمليًا الميزة المميزة لكل أداة: التحليل بدون كود بالسحب والإفلات في Tableau، وتعدد مصادر البيانات في لوحة واحدة في Power BI.",
+          "src": [
+            { "file": "datascience-f27", "page": 3 },
+            { "file": "datascience-f27", "page": 5 }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "مقارنة بين Tableau و Power BI",
+          "columns": ["Tableau", "Power BI"],
+          "rows": [
+            {
+              "label": "الميزة الرئيسية المذكورة",
+              "cells": [
+                "سهولة الاستخدام بواجهة السحب والإفلات (Drag-and-drop) بدون كتابة كود.",
+                "الاتصال بمصادر بيانات متنوعة ودمجها في لوحة تحكم واحدة (Single dashboard)."
+              ]
+            },
+            {
+              "label": "المصادر والتكامل المذكور",
+              "cells": [
+                "أدوات تحليل مدمجة (Trend Line, Forecast, Cluster) لاكتشاف الأنماط الخفية.",
+                "يتصل بجداول Excel، وخدمات سحابية مثل Azure، ومنصات التواصل الاجتماعي."
+              ]
+            }
+          ],
+          "src": [
+            { "file": "datascience-f27", "page": 4 },
+            { "file": "datascience-f27", "page": 11 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "ما الميزة الرئيسية المذكورة لـ Power BI في المحاضرة؟",
+          "options": [
+            "القدرة على الاتصال بمصادر بيانات متنوعة مثل Excel و Azure والتواصل الاجتماعي",
+            "المعالجة داخل الذاكرة (In-memory processing)",
+            "تحمل الأعطال عبر تكرار البيانات على عقد",
+            "معالجة الإشارات والسلاسل الزمنية"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "المعالجة داخل الذاكرة ميزة Apache Spark.",
+            "2": "تحمل الأعطال عبر العقد ميزة Hadoop.",
+            "3": "معالجة الإشارات ميزة MATLAB."
+          },
+          "explain": "ميزت المحاضرة Power BI بقدرته على الاتصال بمصادر متنوعة (Excel, Azure, social media) ودمجها في لوحة واحدة.",
+          "src": { "file": "datascience-f06", "page": 15 }
+        },
+        {
+          "id": "c4",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "يشترط أن تكون مبرمجًا أو عالم بيانات محترفًا لاستخدام Tableau بفعالية.",
+          "answer": false,
+          "whyWrong": "تنص الشريحة 11 صراحةً على أنك لا تحتاج لأن تكون عالم بيانات أو مبرمجًا لاستخدام Tableau بفعالية.",
+          "explain": "واجهة السحب والإفلات وأدوات التحليل المدمجة في Tableau تتيح تحليل البيانات دون كتابة أي كود.",
+          "src": { "file": "datascience-f06", "page": 11 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "أدوات الحوسبة السحابية: AWS و Google Cloud و Microsoft Azure",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "مع ازدياد كمية البيانات المنتجة يوميًا، لم تعد **الحلول المحلية التقليدية (On-premise solutions)** كافية لتلبية متطلبات علم البيانات الحديث؛ لذلك توفر **الأدوات السحابية (Cloud-based tools)** حلًا **قابلًا للتوسع (Scalable)** و**فعّالًا من حيث التكلفة (Cost-effective)** لإدارة وتحليل مجموعات البيانات الكبيرة.",
+          "src": [
+            { "file": "datascience-f06", "page": 19 },
+            { "file": "datascience-f06", "page": 20 }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "منصات الحوسبة السحابية الثلاث (كلها تشترك في القابلية للتوسع Scalability)",
+          "items": [
+            {
+              "label": "Amazon Web Services (AWS)",
+              "detail": "تتيح التوسع صعودًا وهبوطًا دون القلق بشأن قيود الأجهزة، وتتكامل مع أدوات مثل Apache Spark و Hadoop لبناء بيئة كاملة من استيعاب البيانات (Data ingestion) حتى التحليل والتصوير. يشمل مخططها: Computing، Database، Analytics، Storage، Security، Application."
+            },
+            {
+              "label": "Google Cloud",
+              "detail": "خيار جذاب للشركات والأفراد؛ يجمع بين القابلية للتوسع (Scalability) وسهولة الاستخدام (Ease of use / User-friendly) بواجهات بديهية وقوائم سهلة التنقل تناسب حتى المستخدمين المبتدئين (Novice users)."
+            },
+            {
+              "label": "Microsoft Azure",
+              "detail": "تتميز بالقابلية للتوسع في الموارد الحاسوبية، والتكامل مع أدوات مايكروسوفت مثل Power BI و Excel (استيراد وتصدير سلس)، بالإضافة إلى توفير أدوات تعلم آلي تشمل خوارزميات وأطر عمل جاهزة (Pre-built algorithms and frameworks)."
+            }
+          ],
+          "src": [
+            { "file": "datascience-f06", "page": "21-26" },
+            { "file": "datascience-f27", "page": "6-7" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "important",
+          "title": "كيف تميّزين بين المنصات السحابية الثلاث في الاختبار؟",
+          "text": "تشترك المنصات الثلاث في **القابلية للتوسع (Scalability)**، ولكن لكل منصة ميزة ثانية تميّزها في الشرائح:\n- **AWS:** التكامل مع **Apache Spark و Hadoop**.\n- **Google Cloud:** **سهولة الاستخدام (User-friendly)** حتى للمبتدئين.\n- **Microsoft Azure:** التكامل مع **Power BI و Excel** + **أدوات تعلم آلي جاهزة (Pre-built ML algorithms)**.",
+          "src": { "file": "datascience-f27", "page": 7 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "recall",
+          "q": "مع أي أدوات يتكامل Microsoft Azure بحسب المحاضرة؟",
+          "options": [
+            "Power BI و Excel",
+            "ggplot2 و tidyr",
+            "Apache Spark و Hadoop فقط",
+            "MATLAB و R فقط"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "هذه مكتبات لغة R ولم تُذكر مع Azure.",
+            "2": "التكامل مع Spark و Hadoop ذُكر كميزة لمنصة AWS.",
+            "3": "لم يُذكر تكامل Azure مع MATLAB و R في الشريحة."
+          },
+          "explain": "يتكامل Microsoft Azure مع أدوات مايكروسوفت الأخرى مثل Power BI و Excel لسهولة استيراد وتصدير البيانات.",
+          "src": { "file": "datascience-f06", "page": 25 }
+        },
+        {
+          "id": "c6",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "تُلزم منصة AWS المستخدمين بالقلق الدائم بشأن قيود الأجهزة (Hardware limitations) عند تحليل البيانات الكبيرة.",
+          "answer": false,
+          "whyWrong": "العكس صحيح: تتيح AWS التوسع صعودًا أو هبوطًا لتحليل البيانات الكبيرة دون القلق بشأن قيود الأجهزة.",
+          "explain": "توضح الشريحة 21 أن AWS تتيح تحليل مجموعات البيانات الكبيرة بسرعة دون القلق بشأن قيود الأجهزة.",
+          "src": { "file": "datascience-f06", "page": 21 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "أدوات البيانات الضخمة: Hadoop و Apache Spark و Hive",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "هادوب (Hadoop)",
+          "text": "**إطار برمجي مفتوح المصدر (Open-source software framework)** يسمح بـ **المعالجة الموزعة (Distributed processing)** لمجموعات البيانات الضخمة عبر عناقيد من الحواسيب (`Clusters of computers`) بطريقة قابلة للتوسع وفعالة التكلفة. ميزته الجوهرية **تحمل الأعطال (Fault tolerance)** لأن البيانات تُخزن بشكل مكرر (`Redundantly`) عبر عدة عقد (`Nodes`)، فإذا تعطلت عقدة تبقى البيانات متاحة من العقد الأخرى.",
+          "src": [
+            { "file": "datascience-f06", "page": 27 },
+            { "file": "datascience-f06", "page": 28 }
+          ]
+        },
+        {
+          "type": "def",
+          "term": "أباتشي سبارك (Apache Spark)",
+          "text": "أداة قوية لمعالجة البيانات الضخمة تتيح تحليل البيانات **بسرعة فائقة (Lightning-fast)** وتوفر مكتبات للتعلم الآلي والتصوير البياني. يرجع سبب سرعتها إلى **المعالجة داخل الذاكرة (In-memory processing)**، مما يجعلها ممتازة لـ **معالجة البيانات في الوقت الحقيقي (Real-time processing)** و**الخوارزميات التكرارية (Iterative algorithms)** لتحسين دقة النماذج.",
+          "src": [
+            { "file": "datascience-f06", "page": 29 },
+            { "file": "datascience-f06", "page": 30 }
+          ]
+        },
+        {
+          "type": "def",
+          "term": "هايف (Hive)",
+          "text": "**بنية تحتية لمستودع بيانات (Data warehouse infrastructure)** **مبنية فوق Hadoop**، توفر **تلخيص البيانات (Data summarization)** و**الاستعلامات المخصصة عند الحاجة (Ad hoc querying)** للبيانات المنظمة (`Structured data`) في بيئة موزعة. تتميز بـ **التوافق مع لغة SQL** ودعمها لصيغ ملفات متعددة منها **CSV و JSON و Parquet**.",
+          "src": [
+            { "file": "datascience-f06", "page": 31 },
+            { "file": "datascience-f06", "page": 32 }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "مقارنة بين أدوات البيانات الضخمة الثلاث",
+          "headers": ["الأداة", "التصنيف / البنية", "أبرز ميزة", "حالات الاستخدام / التفاصيل"],
+          "rows": [
+            [
+              "**Hadoop**",
+              "إطار برمجي مفتوح المصدر",
+              "المعالجة الموزعة + تحمل الأعطال (`Fault tolerance`)",
+              "تخزين البيانات بتكرار عبر عدة عقد (`Nodes`) لتقليل خطر فقدانها."
+            ],
+            [
+              "**Apache Spark**",
+              "أداة معالجة بيانات ضخمة",
+              "السرعة الفائقة عبر المعالجة في الذاكرة (`In-memory`)",
+              "المعالجة في الوقت الحقيقي (`Real-time`) والخوارزميات التكرارية (`Iterative`) والتعلم الآلي."
+            ],
+            [
+              "**Hive**",
+              "بنية مستودع بيانات فوق Hadoop",
+              "التوافق مع `SQL` + البيانات المنظمة الموزعة",
+              "تلخيص البيانات والاستعلامات العشوائية (`Ad hoc`)، ويدعم `CSV` و `JSON` و `Parquet`."
+            ]
+          ],
+          "src": [
+            { "file": "datascience-f06", "page": "27-32" },
+            { "file": "datascience-f27", "page": 11 }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "تنبيهات اختبارية حاسمة في أدوات البيانات الضخمة",
+          "text": "- **Hadoop و Spark و Hive** هي أدوات **بيانات ضخمة (Big Data Tools)** وليست منصات سحابية.\n- **Hive** مبني فوق **Hadoop** (وليس Spark) ويتعامل مع **البيانات المنظمة (Structured data)**.\n- **Spark** يدعم المعالجة اللحظية (`Real-time`) بفضل **المعالجة في الذاكرة (`In-memory`)** (سؤال فاينل مباشر).",
+          "src": [
+            { "file": "datascience-f15", "page": 4 },
+            { "file": "datascience-f27", "page": 12 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "origin": "exam",
+          "q": "بالاعتماد على المعالجة داخل الذاكرة (In-memory processing)، أي أداة تدعم معالجة البيانات في الوقت الحقيقي؟",
+          "options": ["Hadoop", "Spark", "Hive", "Azure"],
+          "answer": 1,
+          "whyWrong": {
+            "0": "Hadoop يتميز بالمعالجة الموزعة وتحمل الأعطال وليس المعالجة داخل الذاكرة.",
+            "2": "Hive مستودع بيانات فوق Hadoop للاستعلام بـ SQL.",
+            "3": "Azure منصة حوسبة سحابية."
+          },
+          "explain": "سؤال مباشر من الاختبار النهائي: Apache Spark يستغل المعالجة في الذاكرة (in-memory) لدعم المعالجة اللحظية والخوارزميات التكرارية.",
+          "src": { "file": "datascience-f15", "page": 4 }
+        },
+        {
+          "id": "c8",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "يُعد Hadoop إطارًا برمجيًا مملوكًا ومغلق المصدر (Proprietary framework).",
+          "answer": false,
+          "whyWrong": "Hadoop إطار برمجي مفتوح المصدر (Open-source software framework).",
+          "explain": "تنص الشريحة 27 على أن Hadoop إطار برمجي مفتوح المصدر (open-source).",
+          "src": { "file": "datascience-f06", "page": 27 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "p",
+      "text": "غطت المحاضرة الحادية عشرة أربع فئات رئيسية من منصات وأدوات علم البيانات الحديثة لتكمل ما بدأ في المحاضرة العاشرة.",
+      "src": { "file": "datascience-f27", "page": 11 }
+    },
+    {
+      "type": "list",
+      "items": [
+        "**MATLAB:** بيئة شاملة للحساب العددي والتصوير والبرمجة، سهلة الاستخدام وتضم صناديق أدوات جاهزة (`Statistics & ML` و `Signal Processing`).",
+        "**التصوير البياني:** `Tableau` (سحب وإفلات بدون كود) و `Power BI` (الاتصال بمصادر متنوعة في لوحة واحدة).",
+        "**الحوسبة السحابية:** `AWS` (تكامل Spark/Hadoop)، و `Google Cloud` (سهولة للمبتدئين)، و `Azure` (تكامل Power BI/Excel وأدوات ML)، وجميعها قابلة للتوسع وموفرة للتكلفة.",
+        "**البيانات الضخمة:** `Hadoop` (معالجة موزعة وتحمل أعطال)، و `Spark` (سرعة in-memory للوقت الحقيقي والخوارزميات التكرارية)، و `Hive` (مستودع بيانات فوق Hadoop متوافق مع SQL ويدعم CSV/JSON/Parquet)."
+      ],
+      "src": { "file": "datascience-f27", "page": 11 }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "MATLAB",
+      "def": "بيئة شاملة للحسابات العددية والتصوير البياني والبرمجة، تدعم تحليل البيانات والتعلم الآلي ومعالجة الإشارات والصور عبر صناديق أدوات جاهزة.",
+      "src": { "file": "datascience-f06", "page": 5 }
+    },
+    {
+      "term": "صناديق الأدوات (Toolboxes)",
+      "def": "مجموعات في MATLAB توفر دوالًا وخوارزميات معدة مسبقًا لتسهيل البدء في مشاريع علم البيانات.",
+      "src": { "file": "datascience-f06", "page": 7 }
+    },
+    {
+      "term": "Tableau",
+      "def": "أداة تصوير بياني تحول البيانات إلى رؤى قابلة للتنفيذ عبر لوحات تفاعلية وواجهة سحب وإفلات دون الحاجة للبرمجة.",
+      "src": { "file": "datascience-f06", "page": 11 }
+    },
+    {
+      "term": "Power BI",
+      "def": "أداة تصوير بياني تتصل بمصادر بيانات متنوعة (Excel، Azure، وسائل التواصل) وتجمعها في لوحة معلومات واحدة.",
+      "src": { "file": "datascience-f06", "page": 15 }
+    },
+    {
+      "term": "الأدوات السحابية (Cloud-based Tools)",
+      "def": "حلول قابلة للتوسع وفعالة من حيث التكلفة لإدارة وتحليل البيانات الكبيرة بدلًا من الحلول المحلية التقليدية (On-premise).",
+      "src": { "file": "datascience-f06", "page": 19 }
+    },
+    {
+      "term": "تحمل الأعطال (Fault Tolerance)",
+      "def": "ميزة في Hadoop تضمن بقاء البيانات متاحة وتقليل خطر فقدانها عبر تخزينها بشكل مكرر على عدة عقد في العنقود.",
+      "src": { "file": "datascience-f06", "page": 27 }
+    },
+    {
+      "term": "المعالجة داخل الذاكرة (In-memory Processing)",
+      "def": "تقنية يعتمدها Apache Spark لتحليل البيانات بسرعة فائقة مما يجعله مثاليًا للمعالجة اللحظية والخوارزميات التكرارية.",
+      "src": { "file": "datascience-f06", "page": 29 }
+    },
+    {
+      "term": "Hive",
+      "def": "بنية تحتية لمستودع بيانات مبنية فوق Hadoop لتلخيص البيانات المنظمة والاستعلام العشوائي بلغة SQL مع دعم CSV و JSON و Parquet.",
+      "src": { "file": "datascience-f06", "page": 31 }
+    }
+  ],
+  "dontForget": [
+    {
+      "text": "بيانات السلاسل الزمنية (`Time-series`) ترتبط بـ **Signal Processing Toolbox** في MATLAB وليس صندوق الإحصاء.",
+      "src": { "file": "datascience-f27", "page": 2 }
+    },
+    {
+      "text": "الميزة الأبرز لـ **Tableau** هي السهولة بواجهة السحب والإفلات بدون كود، بينما الميزة الأبرز لـ **Power BI** هي الاتصال بمصادر متنوعة في لوحة واحدة.",
+      "src": { "file": "datascience-f27", "page": 4 }
+    },
+    {
+      "text": "الأدوات السحابية تحل محل الحلول المحلية (`On-premise`) لأنها **قابلة للتوسع (Scalable)** و**فعالة التكلفة (Cost-effective)**.",
+      "src": { "file": "datascience-f06", "page": 19 }
+    },
+    {
+      "text": "**AWS** يتكامل مع Spark و Hadoop، و **Azure** يتكامل مع Power BI و Excel ويوفر أدوات ML، و **Google Cloud** يتميز بسهولة الاستخدام للمبتدئين.",
+      "src": { "file": "datascience-f27", "page": 7 }
+    },
+    {
+      "text": "**Fault tolerance** ميزة **Hadoop** (بسبب التكرار على العقد)، و **In-memory speed** ميزة **Spark** (للوقت الحقيقي والخوارزميات التكرارية).",
+      "src": { "file": "datascience-f27", "page": 9 }
+    },
+    {
+      "text": "**Hive** مبني فوق **Hadoop** (وليس Spark)، متوافق مع **SQL**، ويدعم صيغ الملفات **CSV و JSON و Parquet**.",
+      "src": { "file": "datascience-f06", "page": 31 }
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "exam",
+      "q": "تُصنّف خدمات أمازون ويب (Amazon Web Services - AWS) ضمن:",
+      "options": [
+        "أدوات التصوير البياني",
+        "أدوات البيانات الضخمة",
+        "منصات الحوسبة السحابية (Cloud Computing Platform)",
+        "لغات البرمجة"
+      ],
+      "answer": 2,
+      "whyWrong": {
+        "0": "أدوات التصوير البياني هي Tableau و Power BI.",
+        "1": "أدوات البيانات الضخمة هي Hadoop و Spark و Hive.",
+        "3": "لغات البرمجة هي Python و R."
+      },
+      "explain": "سؤال مباشر من الاختبار النهائي: AWS هي منصة حوسبة سحابية تقدم خدمات واسعة لعلم البيانات.",
+      "src": { "file": "datascience-f15", "page": 4 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "exam",
+      "q": "أي مما يلي يُعد من أدوات البيانات الضخمة (Big Data Tools)؟",
+      "options": ["Hadoop", "Spark", "Hive", "جميع ما سبق"],
+      "answer": 3,
+      "whyWrong": {
+        "0": "Hadoop صحيح لكنه ليس الأداة الوحيدة في الخيارات.",
+        "1": "Spark صحيح لكنه ليس الأداة الوحيدة في الخيارات.",
+        "2": "Hive صحيح لكنه ليس الأداة الوحيدة في الخيارات."
+      },
+      "explain": "سؤال من الاختبار النهائي: Hadoop و Spark و Hive جميعها من أدوات البيانات الضخمة المشروحة في المحاضرة 11.",
+      "src": { "file": "datascience-f15", "page": 4 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "exam",
+      "q": "ما الغرض الرئيسي من أدوات التصوير البياني للبيانات (Data Visualization Tools)؟",
+      "options": [
+        "تخزين البيانات",
+        "تنظيف البيانات",
+        "التمثيل البصري للبيانات المعقدة (Visual representation)",
+        "الحسابات العددية فقط"
+      ],
+      "answer": 2,
+      "whyWrong": {
+        "0": "التخزين وظيفة قواعد البيانات والمستودعات والسحابة.",
+        "1": "التنظيف وظيفة أدوات مثل Pandas و tidyr.",
+        "3": "الحسابات العددية وظيفة أدوات مثل MATLAB و NumPy."
+      },
+      "explain": "سؤال من الاختبار النهائي: أدوات التصوير البياني تحول مجموعات البيانات المعقدة إلى تمثيلات بصرية.",
+      "src": { "file": "datascience-f15", "page": 4 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "exam",
+      "q": "أي أداة مما يلي تُستخدم بشكل شائع للتصوير البياني للبيانات؟",
+      "options": ["Apache Hadoop", "Tableau", "لغة R", "لغة Python"],
+      "answer": 1,
+      "whyWrong": {
+        "0": "Hadoop إطار لمعالجة البيانات الضخمة.",
+        "2": "R لغة برمجة عامة للتحليل والإحصاء.",
+        "3": "Python لغة برمجة عامة الاستخدام."
+      },
+      "explain": "سؤال من الاختبار النهائي: Tableau هي أداة متخصصة وشائعة في التصوير البياني.",
+      "src": { "file": "datascience-f15", "page": 3 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "origin": "quiz",
+      "q": "ماذا يعني تحمل الأعطال (Fault Tolerance) في إطار Hadoop؟",
+      "options": [
+        "تخزين البيانات على عقدة واحدة فقط",
+        "حذف البيانات فور حدوث أي عطل",
+        "أنه لا يتعطل أبدًا",
+        "تخزين البيانات بشكل مكرر على عدة عقد بحيث تظل متاحة إذا تعطلت إحدى العقد"
+      ],
+      "answer": 3,
+      "whyWrong": {
+        "0": "التخزين على عقدة واحدة يعرض البيانات للفقدان عند العطل.",
+        "1": "الهدف هو منع فقدان البيانات لا حذفها.",
+        "2": "العقد قد تتعطل، لكن النظام يتحمل العطل بفضل النسخ المكررة."
+      },
+      "explain": "في Hadoop تُخزن البيانات بشكل مكرر (redundantly) عبر عدة عقد في العنقود لضمان توافرها وتقليل خطر فقدانها.",
+      "src": { "file": "datascience-f20", "page": 6 }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "recall",
+      "origin": "quiz",
+      "q": "ما صيغ الملفات التي يدعمها Hive بحسب المحاضرة؟",
+      "options": [
+        "MP3 و MP4",
+        "PSD و AI",
+        "EXE و DLL",
+        "CSV و JSON و Parquet"
+      ],
+      "answer": 3,
+      "whyWrong": {
+        "0": "هذه صيغ وسائط صوتية ومرئية غير مذكورة.",
+        "1": "هذه صيغ برامج تصميم رسومي.",
+        "2": "هذه ملفات تنفيذية لأنظمة التشغيل."
+      },
+      "explain": "يدعم Hive مجموعة واسعة من صيغ الملفات مثل CSV و JSON و Parquet، مما يجعله أداة متعددة الاستخدامات.",
+      "src": { "file": "datascience-f20", "page": 6 }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "exam",
+      "q": "تُعد Power BI و Tableau من أدوات التصوير البياني القوية للبيانات.",
+      "answer": true,
+      "whyWrong": "العبارة صحيحة؛ كلتا الأداتين هما أبرز أدوات التصوير البياني المشروحة في المحاضرة 11.",
+      "explain": "سؤال مباشر من الاختبار النهائي: Power BI و Tableau أداتان قويتان لتصوير البيانات.",
+      "src": { "file": "datascience-f15", "page": 1 }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "quiz",
+      "q": "يُعد Apache Spark بطيئًا لأنه يعالج جميع البيانات على القرص الصلب فقط.",
+      "answer": false,
+      "whyWrong": "العكس صحيح: Spark سريع جدًا (lightning-fast) لأنه يعتمد على المعالجة داخل الذاكرة (in-memory processing).",
+      "explain": "تؤكد الشريحة 29 والكويز أن ميزة Spark الكبرى هي سرعته الفائقة بفضل المعالجة في الذاكرة.",
+      "src": { "file": "datascience-f20", "page": 7 }
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "quiz",
+      "q": "يمكن للمستخدمين الملمين بلغة SQL استخدام Hive بسهولة للاستعلام عن البيانات.",
+      "answer": true,
+      "whyWrong": "العبارة صحيحة؛ التوافق مع SQL هو إحدى الفوائد الرئيسية لـ Hive.",
+      "explain": "من مزايا Hive توافقه مع لغة SQL، مما يسهل على الملمين بها الاستعلام عن البيانات الضخمة.",
+      "src": { "file": "datascience-f20", "page": 7 }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "recall",
+      "origin": "quiz",
+      "q": "تُعد Hive بنية تحتية لمستودع بيانات مبنية فوق إطار ____ .",
+      "answers": ["Hadoop", "hadoop", "هادوب"],
+      "explain": "بُنيت Hive فوق Hadoop وصُممت للعمل مع مجموعات البيانات الكبيرة والمنظمة في بيئة موزعة.",
+      "src": { "file": "datascience-f20", "page": 6 }
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "recall",
+      "origin": "quiz",
+      "q": "تجعل سرعة Apache Spark منه أداة ممتازة لـ ____ ومعالجة البيانات في الوقت الحقيقي.",
+      "answers": ["الخوارزميات التكرارية", "iterative algorithms", "Iterative algorithms"],
+      "explain": "سرعة Spark الناتجة عن المعالجة في الذاكرة تجعله ممتازًا للوقت الحقيقي والخوارزميات التكرارية (iterative algorithms).",
+      "src": { "file": "datascience-f20", "page": 6 }
+    },
+    {
+      "id": "q12",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "طابقي كل أداة أو منصة بميزتها الأبرز المذكورة في المحاضرة 11:",
+      "pairs": [
+        { "left": "Tableau", "right": "واجهة سحب وإفلات بديهية دون كتابة كود" },
+        { "left": "AWS", "right": "تكامل مع Apache Spark و Hadoop وتوسع دون قيود أجهزة" },
+        { "left": "Google Cloud", "right": "سهولة الاستخدام وواجهات ودية تناسب المبتدئين" },
+        { "left": "Microsoft Azure", "right": "تكامل مع Power BI و Excel وتوفير أدوات تعلم آلي جاهزة" },
+        { "left": "Hadoop", "right": "معالجة موزعة وتحمل للأعطال عبر تكرار البيانات" }
+      ],
+      "explain": "لكل أداة ومنصة سمة مميزة أوضحتها الشرائح في المحاضرة 11.",
+      "src": { "file": "datascience-f27", "page": 11 }
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "رتّبي مراحل بيئة علم البيانات المتكاملة على AWS كما وردت في الشريحة 21:",
+      "items": [
+        "استيعاب البيانات (Data Ingestion)",
+        "تحليل البيانات (Analysis)",
+        "التصوير البياني (Visualization)"
+      ],
+      "explain": "تنص الشريحة 21 على أن تكامل AWS مع Spark و Hadoop يسهل إعداد بيئة كاملة من استيعاب البيانات إلى التحليل والتصوير البياني.",
+      "src": { "file": "datascience-f06", "page": 21 }
+    },
+    {
+      "id": "q14",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "applied",
+      "q": "لماذا لم تعد الحلول المحلية التقليدية (On-premise) كافية لعلم البيانات الحديث، وما الميزتان الرئيسيتان للأدوات السحابية؟",
+      "answer": "لم تعد الحلول المحلية التقليدية كافية بسبب التزايد اليومي المستمر في كمية البيانات المنتجة. وتوفر الأدوات السحابية حلًا يتميز بميزتين رئيسيتين: القابلية للتوسع (Scalable) والفعالية من حيث التكلفة (Cost-effective).",
+      "keywords": ["تزايد", "البيانات", "قابل للتوسع", "Scalable", "التكلفة", "Cost-effective"],
+      "explain": "توضح الشريحة 19 أن نمو البيانات اليومي يفرض الانتقال لحلول سحابية قابلة للتوسع وفعالة التكلفة.",
+      "src": { "file": "datascience-f06", "page": 19 }
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "mudhakara-study-platform",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "sync": "node scripts/sync-drive.mjs",
+    "extract": "node scripts/extract-pdfs.mjs",
+    "validate": "node scripts/validate-content.mjs",
+    "serve": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "pdfjs-dist": "^4.10.38"
+  }
+}

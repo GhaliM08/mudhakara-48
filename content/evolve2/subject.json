@@ -1,0 +1,123 @@
+{
+  "id": "evolve2",
+  "title": "English — Evolve 2",
+  "lang": "en",
+  "icon": "globe",
+  "color": "#f59e0b",
+  "description": "Complete vocabulary and grammar reference for Cambridge Evolve Level 2 (Units 1–12), covering everyday communication, tenses, comparisons, travel, health, social media, and nature.",
+  "descriptionAr": "مرجع شامل لمفردات وقواعد كتاب Cambridge Evolve المستوى الثاني (الوحدات 1–12)، يغطي التواصل اليومي، الأزمنة، المقارنة والتفضيل، السفر، الصحة، التواصل الاجتماعي، والطبيعة.",
+  "driveFolder": "Evolve2",
+  "sources": [
+    {
+      "id": "evolve2-f01",
+      "name": "EVOLVE 2.كتاب الطالب.pdf",
+      "path": "Evolve2/EVOLVE 2.كتاب الطالب.pdf",
+      "url": "https://drive.google.com/file/d/1m_Dz4RUwF_9UDEb72xtYcBnAo1q63VJx/view",
+      "kind": "book"
+    },
+    {
+      "id": "evolve2-f02",
+      "name": "great-writing-5th-2-pdf جديد.pdf",
+      "path": "Evolve2/great-writing-5th-2-pdf جديد.pdf",
+      "url": "https://drive.google.com/file/d/1UisTW4wcmU6KNE60dpOUeNX3Ae0bZC9_/view",
+      "kind": "other"
+    },
+    {
+      "id": "evolve2-f03",
+      "name": "vocabulary.pdf",
+      "path": "Evolve2/vocabulary.pdf",
+      "url": "https://drive.google.com/file/d/1EGaFWea37yrN6LGbrLdnvRifZS7b-kXh/view",
+      "kind": "other"
+    },
+    {
+      "id": "evolve2-f04",
+      "name": "حلول اخر الكتاب ايفولف 2.pdf",
+      "path": "Evolve2/حلول اخر الكتاب ايفولف 2.pdf",
+      "url": "https://drive.google.com/file/d/1dCf4HXzdr_DfIt0eziNnqxlOSW30vKXW/view",
+      "kind": "solutions"
+    }
+  ],
+  "units": [
+    {
+      "id": "u1",
+      "title": "Units 1–4: People, Routines, Sports & Pop Culture",
+      "titleAr": "الوحدات 1–4: الأشخاص، الروتين اليومي، الرياضة والثقافة الشعبية",
+      "lessons": ["l01", "l02"]
+    },
+    {
+      "id": "u2",
+      "title": "Units 5–8: Life Events, Money, Food & Travel",
+      "titleAr": "الوحدات 5–8: أحداث الحياة، المال، الطعام والسفر",
+      "lessons": ["l03", "l04"]
+    },
+    {
+      "id": "u3",
+      "title": "Units 9–12: Appearance, Work, Health, Social Media & Nature",
+      "titleAr": "الوحدات 9–12: المظهر، العمل، الصحة، التواصل الاجتماعي والطبيعة",
+      "lessons": ["l05", "l06"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l01",
+      "unitId": "u1",
+      "title": "Units 1–2: People, Everyday Things, Routines & Work/Study",
+      "titleAr": "الوحدتان 1–2: الأشخاص، الأشياء اليومية، الروتين، والعمل والدراسة",
+      "minutes": 30,
+      "summary": "Describing people and everyday items, be & possession, do/have/make expressions, personality, work/study items, apps, simple present, and demonstratives.",
+      "summaryAr": "وصف الأشخاص والأشياء اليومية، فعل الكينونة والملكية، تعابير do/have/make، صفات الشخصية، أدوات العمل والدراسة والتطبيقات، المضارع البسيط، وأسماء الإشارة.",
+      "status": "ready"
+    },
+    {
+      "id": "l02",
+      "unitId": "u1",
+      "title": "Units 3–4: Sports, Exercising, Pop Culture & Gift Items",
+      "titleAr": "الوحدتان 3–4: الرياضة، التمارين، الثقافة الشعبية، والهدايا",
+      "minutes": 30,
+      "summary": "Sports and exercise verbs, present continuous vs. simple present, pop culture and gift items, present continuous for future plans, and object pronouns.",
+      "summaryAr": "مفردات الرياضة وأفعال التمارين، المضارع المستمر مقابل المضارع البسيط، الثقافة الشعبية وعناصر الهدايا، المضارع المستمر للخطط المستقبلية، وضمائر المفعول به.",
+      "status": "ready"
+    },
+    {
+      "id": "l03",
+      "unitId": "u2",
+      "title": "Units 5–6: Opinions, Life Events, Money & Shopping",
+      "titleAr": "الوحدتان 5–6: الآراء والمشاعر، أحداث الحياة، المال والتسوق",
+      "minutes": 30,
+      "summary": "Opinions and feelings, life events, simple past statements/negatives/questions, money verbs, shopping vocabulary, be going to, and determiners.",
+      "summaryAr": "وصف الآراء والمشاعر، أحداث الحياة، الماضي البسيط في الإثبات والنفي والسؤال، أفعال المال ومفردات التسوق، صيغة be going to، والمحددات.",
+      "status": "ready"
+    },
+    {
+      "id": "l04",
+      "unitId": "u2",
+      "title": "Units 7–8: Food, Taste, Traveling & Transportation",
+      "titleAr": "الوحدتان 7–8: الطعام، وصف المذاق، السفر ووسائل النقل",
+      "minutes": 30,
+      "summary": "Food items and food descriptions, quantifiers, verb patterns (-ing vs. to), traveling and transportation phrases, if/when clauses, and giving reasons with to and for.",
+      "summaryAr": "تسمية الطعام ووصفه، محددات الكمية، أنماط الأفعال (-ing و to)، مفردات السفر واستخدام وسائل النقل، جمل if و when، وإعطاء الأسباب باستخدام to و for.",
+      "status": "ready"
+    },
+    {
+      "id": "l05",
+      "unitId": "u3",
+      "title": "Units 9–10: Accessories, Appearance, Jobs & Health",
+      "titleAr": "الوحدتان 9–10: الإكسسوارات، المظهر، الوظائف، والمشاكل الصحية",
+      "minutes": 30,
+      "summary": "Accessories and appearance, comparative and superlative adjectives, jobs and health problems, obligation with have to, and making predictions with will/might.",
+      "summaryAr": "تسمية الإكسسوارات ووصف المظهر، صفات المقارنة والتفضيل، وصف الوظائف والمشاكل الصحية، الإلزام بـ have to، والتوقعات باستخدام will و might.",
+      "status": "ready"
+    },
+    {
+      "id": "l06",
+      "unitId": "u3",
+      "title": "Units 11–12: Internet, Social Media, Weather & Landscapes",
+      "titleAr": "الوحدتان 11–12: الإنترنت، التواصل الاجتماعي، الطقس، والمناظر الطبيعية",
+      "minutes": 30,
+      "summary": "Internet verb-noun phrases and social media verbs, present perfect vs. simple past, weather and landscapes/cityscapes, questions with be like, and relative pronouns who/which/that.",
+      "summaryAr": "عبارات الإنترنت وأفعال التواصل الاجتماعي، المضارع التام مقابل الماضي البسيط، وصف الطقس والمناظر الطبيعية والمدن، الأسئلة بـ be like، وضمائر الوصل who/which/that.",
+      "status": "ready"
+    }
+  ],
+  "conflicts": []
+}

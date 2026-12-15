@@ -1,0 +1,421 @@
+{
+  "id": "datascience",
+  "title": "مقدمة في علم البيانات",
+  "lang": "ar",
+  "icon": "database",
+  "color": "#06b6d4",
+  "description": "مقرر شامل في أساسيات علم البيانات يغطي التفكير التحليلي ودورة حياة علم البيانات، وهندسة وبنية البيانات، وتقنيات التحليل والتعلم الآلي ومهام علم البيانات، وصولاً إلى منصات علم البيانات والاستراتيجية وأمن البيانات.",
+  "driveFolder": "مقدمة في علم البيانات",
+  "sources": [
+    {
+      "id": "datascience-f01",
+      "name": "_⁨ميد_مقدمة_علوم_بيانات_شطر_الطالبات_.pdf",
+      "path": "مقدمة في علم البيانات/_⁨ميد_مقدمة_علوم_بيانات_شطر_الطالبات_.pdf",
+      "url": "https://drive.google.com/file/d/1ODGG3NA1UGFMmYHQDteRiw0F2Tf5DFoD/view",
+      "kind": "exam"
+    },
+    {
+      "id": "datascience-f02",
+      "name": "الشباتر كاملة مجمعة.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر كاملة مجمعة.pdf",
+      "url": "https://drive.google.com/file/d/13lc2ylXa-6cPTNuFmeByWqlIu2a0Lxn7/view",
+      "kind": "other"
+    },
+    {
+      "id": "datascience-f03",
+      "name": "ds 7.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/ds 7.pdf",
+      "url": "https://drive.google.com/file/d/1dW6h6Lj3WF4GXMwAeA3dgDdf5M7YoPlx/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f04",
+      "name": "ds intro chapter 1.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/ds intro chapter 1.pdf",
+      "url": "https://drive.google.com/file/d/18gyD9Fg2MP8TEt_mGSKIwMI0OsA7kCp0/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f05",
+      "name": "ds10.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/ds10.pdf",
+      "url": "https://drive.google.com/file/d/1pnJ2rM9qkU1Wv2j7ksXpR2iCYXKRqJZM/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f06",
+      "name": "ds11.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/ds11.pdf",
+      "url": "https://drive.google.com/file/d/1St6RLaUe4dShYwi-bqhCAgRGIDBCsO0R/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f07",
+      "name": "ds12.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/ds12.pdf",
+      "url": "https://drive.google.com/file/d/1GOXnsBgYf6gcg2NsiDGycCHidI-zL3f3/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f08",
+      "name": "ds13.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/ds13.pdf",
+      "url": "https://drive.google.com/file/d/1dqNVdq8VXFuCgDtThR7mY83quvrAeZF5/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f09",
+      "name": "ds14.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/ds14.pdf",
+      "url": "https://drive.google.com/file/d/1LI_xCvote844VRWtELnaJ_a7iWfX0UDI/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f10",
+      "name": "ds8.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/ds8.pdf",
+      "url": "https://drive.google.com/file/d/1lws1seemg0Eb2GHgLRVsnvZY-6scOtpA/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f11",
+      "name": "ds9.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/ds9.pdf",
+      "url": "https://drive.google.com/file/d/1Gxuo28T2V_NwR5Nto_xjZl9le4nh1WkY/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f12",
+      "name": "الشابتر الرابع مترجم مقدمة لعلم البيانات.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/الشابتر الرابع مترجم مقدمة لعلم البيانات.pdf",
+      "url": "https://drive.google.com/file/d/1iWPncdEClCTQHBmjur2-vE7ZTqtAllZN/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f13",
+      "name": "علم البيانات الشابتر الثالث.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/علم البيانات الشابتر الثالث.pdf",
+      "url": "https://drive.google.com/file/d/1Nwr1PuCtZtXN3sbFgHDcYuLJztlIckE_/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f14",
+      "name": "علم البيانات الشابتر الثاني.pdf",
+      "path": "مقدمة في علم البيانات/الشباتر مترجمة/علم البيانات الشابتر الثاني.pdf",
+      "url": "https://drive.google.com/file/d/1l0DnfOoO7fMiDCXaU7EqPhVv7lfbewvA/view",
+      "kind": "book"
+    },
+    {
+      "id": "datascience-f15",
+      "name": "فاينل_مقدمة_علم_البيانات_شطر_الطالبات_.pdf",
+      "path": "مقدمة في علم البيانات/فاينل_مقدمة_علم_البيانات_شطر_الطالبات_.pdf",
+      "url": "https://drive.google.com/file/d/1s-txSOa11knMd14EnIQFsqYnn1q0-jeI/view",
+      "kind": "exam"
+    },
+    {
+      "id": "datascience-f16",
+      "name": "Quiz-Chapters-Separate.zip",
+      "path": "مقدمة في علم البيانات/كويزات/Quiz-Chapters-Separate.zip",
+      "url": "https://drive.google.com/file/d/1WWu9OQTrw4EpRANbSGaPpNlZKGyzs9l9/view",
+      "kind": "quiz"
+    },
+    {
+      "id": "datascience-f17",
+      "name": "Quiz-Lectures-01-03 (1).pdf",
+      "path": "مقدمة في علم البيانات/كويزات/Quiz-Lectures-01-03 (1).pdf",
+      "url": "https://drive.google.com/file/d/1o8I1490XXapyG-H_gWkYfSGXyrkzXjPm/view",
+      "kind": "quiz"
+    },
+    {
+      "id": "datascience-f18",
+      "name": "Quiz-Lectures-04-06 (1).pdf",
+      "path": "مقدمة في علم البيانات/كويزات/Quiz-Lectures-04-06 (1).pdf",
+      "url": "https://drive.google.com/file/d/1MrZ8lXUev3YLPDh6J2CyVHLx-jgqQTaO/view",
+      "kind": "quiz"
+    },
+    {
+      "id": "datascience-f19",
+      "name": "Quiz-Lectures-07-09 (1).pdf",
+      "path": "مقدمة في علم البيانات/كويزات/Quiz-Lectures-07-09 (1).pdf",
+      "url": "https://drive.google.com/file/d/1u1p8LshbE7a6mwTBMpOIQc5_mJw8R7TA/view",
+      "kind": "quiz"
+    },
+    {
+      "id": "datascience-f20",
+      "name": "Quiz-Lectures-10-12 (1).pdf",
+      "path": "مقدمة في علم البيانات/كويزات/Quiz-Lectures-10-12 (1).pdf",
+      "url": "https://drive.google.com/file/d/102NG73y1fY1X3tbDhdrFF9reRu4wghzt/view",
+      "kind": "quiz"
+    },
+    {
+      "id": "datascience-f21",
+      "name": "Quiz-Lectures-13-14 (1).pdf",
+      "path": "مقدمة في علم البيانات/كويزات/Quiz-Lectures-13-14 (1).pdf",
+      "url": "https://drive.google.com/file/d/1yfBWq291WzFjdCWQvZm1lrO0dzr89nGp/view",
+      "kind": "quiz"
+    },
+    {
+      "id": "datascience-f22",
+      "name": "كويزات لأول أربعة شباتر.pdf",
+      "path": "مقدمة في علم البيانات/كويزات لأول أربعة شباتر.pdf",
+      "url": "https://drive.google.com/file/d/17DiyD61oUHD92Hb1h5Hq9qIP7YWf6Qrf/view",
+      "kind": "quiz"
+    },
+    {
+      "id": "datascience-f23",
+      "name": "ملخص لميد مقدمة علوم .pdf",
+      "path": "مقدمة في علم البيانات/ملخص لميد مقدمة علوم .pdf",
+      "url": "https://drive.google.com/file/d/1Oifk6f0nEmnUnE62mCwXE9FUppvkyWih/view",
+      "kind": "exam"
+    },
+    {
+      "id": "datascience-f24",
+      "name": "ملخص مقدمة علوم بيانات.pdf",
+      "path": "مقدمة في علم البيانات/ملخص مقدمة علوم بيانات.pdf",
+      "url": "https://drive.google.com/file/d/1cZ_higs3APMQNjzz_FAqhEqIx_Iph2Hi/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f25",
+      "name": "Lecture1-Data-Analytic-Thinking-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture1-Data-Analytic-Thinking-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/11Syo9RZLi4h_e_lNIvuwy7FTRAnP_qGr/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f26",
+      "name": "Lecture10-Platforms-for-Data-Science-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture10-Platforms-for-Data-Science-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1QsA9ynoOoF_iNapbf4ZZcHSEPwg0dk67/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f27",
+      "name": "Lecture11-Platforms-for-Data-Science-Part2-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture11-Platforms-for-Data-Science-Part2-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1RSy9iqQQG6BJb5HYTcEBaa3d2ROYUNBL/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f28",
+      "name": "Lecture12-Data-Science-Strategy-Human-Factors-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture12-Data-Science-Strategy-Human-Factors-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/17OwyFLDlVNbWar4tpudgSIhwYeGo_Lxt/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f29",
+      "name": "Lecture13-Data-Security-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture13-Data-Security-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1e4jpq2olr7MU9v1dlCN5FhUppGkZdjfw/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f30",
+      "name": "Lecture14-Securing-Data-Science-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture14-Securing-Data-Science-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1KtVcIvvO96Lz9_BhGAvFs5e4ahPJ5G2r/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f31",
+      "name": "Lecture2-Introduction-to-Data-Science-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture2-Introduction-to-Data-Science-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1oxnO7HGYE1VVgwBc2s4Lf_8J_nHC-fel/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f32",
+      "name": "Lecture3-Data-Science-Life-Cycle-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture3-Data-Science-Life-Cycle-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1qmUNegonLkrHIedPt-REGvtRNJI9t0VY/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f33",
+      "name": "Lecture4-Data-Engineering-for-Data-Science-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture4-Data-Engineering-for-Data-Science-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/17lsncejNceAndHPKu4lZb-HialbWmHcm/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f34",
+      "name": "Lecture5-Major-Architecture-Concepts-and-Components-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture5-Major-Architecture-Concepts-and-Components-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1B5FmEVQB1q0G_EZEas_F9zdrcg3Y-a_X/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f35",
+      "name": "Lecture6-Designing-Good-Data-Architecture-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture6-Designing-Good-Data-Architecture-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1qSYpeYvSt8PXtDdX_S941n0-a43Vf_BO/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f36",
+      "name": "Lecture7-Data-Analytics-Techniques-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture7-Data-Analytics-Techniques-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1buFPcOnIiFhRKrMhPG-y1c74xVekMrr_/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f37",
+      "name": "Lecture8-Data-Science-Technologies-ML-Mining-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture8-Data-Science-Technologies-ML-Mining-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1l9BgKVeGTXpxpCyOhVn4fpA72QLX9nTO/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f38",
+      "name": "Lecture9-Data-Science-Tasks-Study-Guide.pdf",
+      "path": "مقدمة في علم البيانات/ملخصات للشباتر/Lecture9-Data-Science-Tasks-Study-Guide.pdf",
+      "url": "https://drive.google.com/file/d/1Pi1CnMRWUdUkcFC6s_k9hwo8qzIlpuBz/view",
+      "kind": "summary"
+    },
+    {
+      "id": "datascience-f39",
+      "name": "ميد مقدمة علوم بيانات شطر الطلاب.pdf",
+      "path": "مقدمة في علم البيانات/ميد مقدمة علوم بيانات شطر الطلاب.pdf",
+      "url": "https://drive.google.com/file/d/1JpE8lheGNDRIHokzkX5bInuOj7uIj2_V/view",
+      "kind": "exam"
+    }
+  ],
+  "units": [
+    {
+      "id": "u1",
+      "title": "الوحدة 1: التفكير التحليلي ودورة حياة علم البيانات",
+      "lessons": ["l01", "l02", "l03"]
+    },
+    {
+      "id": "u2",
+      "title": "الوحدة 2: هندسة وبنية البيانات",
+      "lessons": ["l04", "l05", "l06"]
+    },
+    {
+      "id": "u3",
+      "title": "الوحدة 3: تقنيات التعلم الآلي ومهام علم البيانات",
+      "lessons": ["l07", "l08", "l09"]
+    },
+    {
+      "id": "u4",
+      "title": "الوحدة 4: المنصات والاستراتيجية وأمن البيانات",
+      "lessons": ["l10", "l11", "l12", "l13", "l14"]
+    }
+  ],
+  "lessons": [
+    {
+      "id": "l01",
+      "unitId": "u1",
+      "title": "التفكير التحليلي للبيانات - المحاضرة 1",
+      "minutes": 25,
+      "summary": "انتشار فرص البيانات، اتخاذ القرار المبني على البيانات، البيانات الضخمة، والبيانات كأصل استراتيجي.",
+      "status": "ready"
+    },
+    {
+      "id": "l02",
+      "unitId": "u1",
+      "title": "مقدمة في علم البيانات - المحاضرة 2",
+      "minutes": 25,
+      "summary": "تعريف علم البيانات ومكوناته الثلاثة، أهميته وتطبيقاته، وتكامل الأدوار والمهارات في علم البيانات.",
+      "status": "ready"
+    },
+    {
+      "id": "l03",
+      "unitId": "u1",
+      "title": "دورة حياة علم البيانات - المحاضرة 3",
+      "minutes": 30,
+      "summary": "المراحل السبع لدورة حياة علم البيانات من تحديد المشكلة وجمع البيانات حتى النشر والمراقبة.",
+      "status": "ready"
+    },
+    {
+      "id": "l04",
+      "unitId": "u2",
+      "title": "هندسة البيانات لعلم البيانات - المحاضرة 4",
+      "minutes": 30,
+      "summary": "دور هندسة البيانات ودورة حياتها، مصادر البيانات واستيعابها وتحويلها وتقديمها لفرق علم البيانات.",
+      "status": "ready"
+    },
+    {
+      "id": "l05",
+      "unitId": "u2",
+      "title": "المفاهيم والمكونات الرئيسية لبنية البيانات - المحاضرة 5",
+      "minutes": 30,
+      "summary": "مفهوم بنية البيانات ومكوناتها: نمذجة البيانات، التكامل، التخزين، الحوكمة، الجودة، والأمن.",
+      "status": "ready"
+    },
+    {
+      "id": "l06",
+      "unitId": "u2",
+      "title": "تصميم بنية بيانات جيدة - المحاضرة 6",
+      "minutes": 30,
+      "summary": "فوائد البنية الجيدة، مناهج بنية البيانات، مبادئ التصميم الجيد، والتقنيات الناشئة في البنية.",
+      "status": "ready"
+    },
+    {
+      "id": "l07",
+      "unitId": "u3",
+      "title": "تقنيات تحليل البيانات - المحاضرة 7",
+      "minutes": 30,
+      "summary": "الإحصاء الوصفي والاستدلالي، اختبار الفرضيات، الانحدار، تحليل السلاسل الزمنية، والنمذجة التنبؤية.",
+      "status": "ready"
+    },
+    {
+      "id": "l08",
+      "unitId": "u3",
+      "title": "تقنيات علم البيانات والتعلم الآلي والتنقيب - المحاضرة 8",
+      "minutes": 30,
+      "summary": "التعلم الخاضع وغير الخاضع للإشراف، التعلم المعزز، التنقيب في البيانات، ومعالجة اللغات الطبيعية.",
+      "status": "ready"
+    },
+    {
+      "id": "l09",
+      "unitId": "u3",
+      "title": "مهام علم البيانات - المحاضرة 9",
+      "minutes": 30,
+      "summary": "التصنيف، التنبؤ، العنقَدة، كشف الشذوذ، التوصية، تقليل الأبعاد، والتفسير السببي المبني على البيانات.",
+      "status": "ready"
+    },
+    {
+      "id": "l10",
+      "unitId": "u4",
+      "title": "منصات علم البيانات - الجزء 1 - المحاضرة 10",
+      "minutes": 25,
+      "summary": "لغات البرمجة (Python و R و SQL)، المكتبات الأساسية، وأدوات المعالجة والتصور البياني.",
+      "status": "ready"
+    },
+    {
+      "id": "l11",
+      "unitId": "u4",
+      "title": "منصات علم البيانات - الجزء 2 - المحاضرة 11",
+      "minutes": 25,
+      "summary": "البيئات السحابية، أطر البيانات الضخمة (Hadoop و Spark)، ومنصات التعلم الآلي والـ MLOps.",
+      "status": "ready"
+    },
+    {
+      "id": "l12",
+      "unitId": "u4",
+      "title": "استراتيجية علم البيانات والعوامل البشرية - المحاضرة 12",
+      "minutes": 25,
+      "summary": "مواءمة علم البيانات مع استراتيجية الأعمال، بناء الفرق والثقافة التحليلية، والتحديات البشرية والتنظيمية.",
+      "status": "ready"
+    },
+    {
+      "id": "l13",
+      "unitId": "u4",
+      "title": "أمن البيانات - المحاضرة 13",
+      "minutes": 25,
+      "summary": "أساسيات أمن البيانات، ثالوث CIA، التشفير وضوابط الوصول، وأمن البيانات في دورة حياة علم البيانات.",
+      "status": "ready"
+    },
+    {
+      "id": "l14",
+      "unitId": "u4",
+      "title": "تأمين علم البيانات - المحاضرة 14",
+      "minutes": 30,
+      "summary": "مخاطر وتهديدات نماذج علم البيانات، خصوصية البيانات والحوكمة، المسؤوليات، والتحديات المستقبلية.",
+      "status": "ready"
+    }
+  ],
+  "conflicts": []
+}

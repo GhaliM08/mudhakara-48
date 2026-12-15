@@ -1,0 +1,575 @@
+{
+  "id": "l02",
+  "subjectId": "evolve2",
+  "title": "Units 3–4: Sports, Exercising, Pop Culture & Gift Items",
+  "titleAr": "الوحدتان 3–4: الرياضة، التمارين، الثقافة الشعبية، والهدايا",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Units 3 and 4** of Evolve 2. In Unit 3, you study vocabulary for **sports** and **exercising**, along with the **present continuous** and how to contrast it with the **simple present**. In Unit 4, you learn vocabulary for **pop culture** and **gift items**, plus **present continuous for future plans** and **object pronouns**.",
+      "ar": "يغطي هذا الدرس **الوحدتين الثالثة والرابعة** من كتاب Evolve 2. في الوحدة الثالثة تدرس مفردات **الرياضة** و**التمارين**، بالإضافة إلى زمن **المضارع المستمر** والفرق بينه وبين **المضارع البسيط**. وفي الوحدة الرابعة تتعلم مفردات **الثقافة الشعبية** و**عناصر الهدايا**، بالإضافة إلى استخدام **المضارع المستمر للخطط المستقبلية** و**ضمائر المفعول به**.",
+      "src": [
+        { "file": "evolve2-f03", "page": "15-22" },
+        { "file": "evolve2-f04", "page": 1 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Unit 3 Vocabulary: Sports & Exercising",
+      "titleAr": "مفردات الوحدة 3: الرياضة والتمارين",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 3.1 — Sports Vocabulary",
+          "headers": ["Category", "Words (Unit 3.1)", "Arabic Meaning"],
+          "rows": [
+            ["People", "athlete, player, fans, coach, team", "رياضي، لاعب، المشجعون، مدرب، فريق"],
+            ["Places", "court, pool, field, gym", "ملعب تنس/كرة سلة، مسبح، ملعب كرة قدم، صالة رياضية"],
+            ["Actions & Events", "win, lose, race, goal", "يفوز، يخسر، سباق، هدف"]
+          ],
+          "rowsAr": [
+            ["الأشخاص", "رياضي، لاعب، مشجعون، مدرب، فريق", "رياضي، لاعب، المشجعون، مدرب، فريق"],
+            ["الأماكن", "ملعب (court)، مسبح، ملعب (field)، صالة رياضية", "ملعب تنس، مسبح، ملعب كرة قدم، صالة رياضية"],
+            ["الأفعال والأحداث", "فوز، خسارة، سباق، هدف", "يفوز، يخسر، سباق، هدف"]
+          ],
+          "src": [
+            { "file": "evolve2-f03", "page": "15-16" },
+            { "file": "evolve2-f04", "page": 5 }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Movement & Gym Verbs (Unit 3.2):** `climb` (يتسلق), `jump` (يقفز), `lift` (يرفع), `push` (يدفع), `throw` (يرمي), `turn` (يدور / ينعطف), `stretch` (يتمدد).",
+            "**Position Phrases (Unit 3.2):** `sit down` (يجلس), `stand up` (يقف), `lie down` (يستلقي), `down` (أسفل)."
+          ],
+          "itemsAr": [
+            "**أفعال الحركة والتمارين (الوحدة 3.2):** يتسلق، يقفز، يرفع، يدفع، يرمي، يدور، يتمدد.",
+            "**عبارات الوضعيات (الوحدة 3.2):** يجلس، يقف، يستلقي، أسفل."
+          ],
+          "src": { "file": "evolve2-f03", "page": "17-18" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which place word in Unit 3.1 refers to a tennis or basketball playing area?",
+          "qAr": "أي كلمة مكان في الوحدة 3.1 تشير إلى ملعب التنس؟",
+          "options": ["court", "pool", "race", "goal"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'pool' means مسبح (swimming pool).",
+            "2": "'race' means سباق.",
+            "3": "'goal' means هدف."
+          },
+          "explain": "Unit 3.1 translates 'court' as ملعب تنس and 'field' as ملعب كرة قدم.",
+          "explainAr": "تترجم الوحدة 3.1 كلمة court بملعب تنس وكلمة field بملعب كرة قدم.",
+          "src": { "file": "evolve2-f03", "page": 15 }
+        },
+        {
+          "id": "c2",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The exercise verb that means 'يتمدد' in Unit 3.2 is ____.",
+          "qAr": "فعل التمرين الذي يعني «يتمدد» في الوحدة 3.2 هو ____.",
+          "answers": ["stretch"],
+          "explain": "'stretch' (يتمدد) is listed in Unit 3.2 Exercising.",
+          "explainAr": "كلمة stretch تعني يتمدد وهي من مفردات التمارين في الوحدة 3.2.",
+          "src": { "file": "evolve2-f03", "page": 17 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Unit 3 Grammar: Present Continuous vs. Simple Present",
+      "titleAr": "قواعد الوحدة 3: المضارع المستمر مقابل المضارع البسيط",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Present Continuous (3.1)",
+          "text": "Formed with `am / is / are + verb-ing` (negatives: `'m not / isn't / aren't + verb-ing`). Used for actions happening **now / at the moment**.",
+          "ar": "يتكون من `am / is / are + الفعل + ing` (وفي النفي `'m not / isn't / aren't + verb-ing`). يُستخدم للأحداث الجارية **الآن / في هذه اللحظة**.",
+          "src": { "file": "evolve2-f04", "page": 1, "unit": "Grammar 3.1" }
+        },
+        {
+          "type": "example",
+          "title": "Present Continuous Sentences from Grammar 3.1",
+          "text": "• *The people **are leaving** the stadium.*\n• *The drivers **are starting** their engines.*\n• *What **is** the coach **doing**?*\n• *It**'s raining**, but the runners **aren't stopping**.*\n• *The winner **is smiling** and **crying**.*\n• *My favorite player **isn't winning** any games at the moment.*\n• *He**'s running** with the ball. The fans **are wearing** team hats.*",
+          "ar": "• الناس يغادرون الملعب.\n• السائقون يشغلون محركاتهم.\n• ماذا يفعل المدرب؟\n• إنها تمطر، لكن العدائين لا يتوقفون.\n• الفائز يبتسم ويبكي.\n• لاعبي المفضل لا يفوز بأي مباريات في هذه اللحظة.\n• إنه يركض بالكرة. المشجعون يرتدون قبعات الفريق.",
+          "explain": "Notice spelling changes before `-ing`: `leave → leaving`, `stop → stopping`, `run → running`, `win → winning`, `lie → lying`.",
+          "explainAr": "لاحظ تغييرات الإملاء قبل `-ing`: حذف e في `leaving`، ومضاعفة الحرف الأخير في `stopping, running, winning`، وتحويل `ie` إلى `y` في `lying`.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Simple Present vs. Present Continuous (Unit 3.2)",
+          "columns": ["Simple Present", "Present Continuous"],
+          "rows": [
+            { "label": "Use", "cells": ["Habits, routines, general facts", "Actions happening right now / at the moment"] },
+            { "label": "Form", "cells": ["base verb / verb + -s (do/does)", "am / is / are + verb-ing"] },
+            { "label": "Unit 3.2 Examples", "cells": ["he does", "are you doing, 'm driving, aren't listening, 'm watching, are you reading, is kicking, are you lying down, 'm coming"] }
+          ],
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct present continuous sentence from Grammar 3.1:",
+          "qAr": "اختر جملة المضارع المستمر الصحيحة من القاعدة 3.1:",
+          "options": [
+            "It's raining, but the runners aren't stopping.",
+            "It's raining, but the runners don't stopping.",
+            "It raining, but the runners aren't stopping.",
+            "It's rain, but the runners aren't stop."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Present continuous negative uses 'aren't', not 'don't'.",
+            "2": "Missing the auxiliary verb 'is' ('It's').",
+            "3": "Both verbs must take '-ing' after 'is/are'."
+          },
+          "explain": "Present continuous requires 'be' ('s / aren't) + verb-ing ('raining' / 'stopping').",
+          "explainAr": "يتطلب المضارع المستمر فعل الكينونة (is/are) متبوعاً بالفعل مضافاً إليه -ing.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "id": "c4",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Complete the question from Grammar 3.2: 'Why are you ____ down?' (verb: lie)",
+          "qAr": "أكمل السؤال من القاعدة 3.2: 'Why are you ____ down?' (الفعل: lie)",
+          "answers": ["lying"],
+          "explain": "When adding '-ing' to 'lie', change '-ie' to '-y': 'lying down'.",
+          "explainAr": "عند إضافة -ing للفعل lie نحول ie إلى y فتصبح lying down.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Unit 4 Vocabulary: Pop Culture & Gift Items",
+      "titleAr": "مفردات الوحدة 4: الثقافة الشعبية وعناصر الهدايا",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 4.1 — Pop Culture & Events",
+          "headers": ["English Term", "Arabic Meaning"],
+          "rows": [
+            ["actor", "ممثل"],
+            ["director", "مخرج / مدير"],
+            ["a TV show", "برنامج تلفزيوني"],
+            ["fans playing video games", "المشجعون يلعبون ألعاب الفيديو"],
+            ["facilitator", "منسّق / يساعد في ترتيب الأمور"],
+            ["a workshop", "ورشة عمل"],
+            ["artist", "فنان"],
+            ["an arts festival", "مهرجان فنون"]
+          ],
+          "rowsAr": [
+            ["actor", "ممثل"],
+            ["director", "مخرج / مدير"],
+            ["a TV show", "برنامج تلفزيوني"],
+            ["fans playing video games", "المشجعون يلعبون ألعاب الفيديو"],
+            ["facilitator", "منسّق / يساعد في ترتيب الأمور"],
+            ["a workshop", "ورشة عمل"],
+            ["artist", "فنان"],
+            ["an arts festival", "مهرجان فنون"]
+          ],
+          "src": { "file": "evolve2-f03", "page": "19-20", "unit": "Unit 4.1" }
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Singular Gift Items (`a`):** `a bouquet of flowers` (باقة زهور), `a candle` (شمعة), `a gift card` (بطاقة هدايا), `a phone charger` (شاحن هاتف), `a purse` (حقيبة يد), `a sweatshirt` (قميص بأكمام طويلة).",
+            "**Uncountable / Plural Gift Items (`some`):** `some candy` (بعض الحلوى), `some jewelry` (بعض المجوهرات), `some perfume` (بعض العطور), `some speakers` (بعض مكبرات الصوت)."
+          ],
+          "itemsAr": [
+            "**هدايا مفردة مع `a`:** باقة زهور، شمعة، بطاقة هدايا، شاحن هاتف، حقيبة يد، سويت شيرت.",
+            "**هدايا غير معدودة أو جمع مع `some`:** بعض الحلوى، بعض المجوهرات، بعض العطور، بعض مكبرات الصوت."
+          ],
+          "src": { "file": "evolve2-f03", "page": "21-22", "unit": "Unit 4.2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which word in Unit 4.1 means 'a person who helps organize/arrange a workshop or event'?",
+          "qAr": "أي كلمة في الوحدة 4.1 تعني «شخص يساعد في ترتيب الأمور»؟",
+          "options": ["facilitator", "actor", "artist", "director"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'actor' means ممثل.",
+            "2": "'artist' means فنان.",
+            "3": "'director' means مخرج / مدير."
+          },
+          "explain": "Unit 4.1 defines 'facilitator' as 'يساعد في ترتيب الأمور'.",
+          "explainAr": "تعرّف الوحدة 4.1 كلمة facilitator بأنها من يساعد في ترتيب الأمور.",
+          "src": { "file": "evolve2-f03", "page": 19 }
+        },
+        {
+          "id": "c6",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The gift item that means 'باقة زهور' is a ____ of flowers.",
+          "qAr": "عنصر الهدية الذي يعني «باقة زهور» هو a ____ of flowers.",
+          "answers": ["bouquet"],
+          "explain": "Unit 4.2 lists 'bouquet of flowers' (باقة زهور).",
+          "explainAr": "تذكر الوحدة 4.2 عبارة bouquet of flowers بمعنى باقة زهور.",
+          "src": { "file": "evolve2-f03", "page": 21 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Unit 4 Grammar: Present Continuous for Future Plans & Object Pronouns",
+      "titleAr": "قواعد الوحدة 4: المضارع المستمر للخطط المستقبلية وضمائر المفعول به",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Present Continuous for Future Plans (4.1)",
+          "text": "We also use `am / is / are + verb-ing` with future time expressions (`tonight`, `later`, `today`, `on Friday`, `next Friday`, `this weekend`) to talk about **fixed future plans and arrangements**.",
+          "ar": "نستخدم أيضاً `am / is / are + verb-ing` مع تعابير الوقت المستقبلية (`tonight, later, today, on Friday, next Friday, this weekend`) للحديث عن **الخطط والترتيبات المستقبلية المؤكدة**.",
+          "src": { "file": "evolve2-f04", "page": 1, "unit": "Grammar 4.1" }
+        },
+        {
+          "type": "example",
+          "title": "Future Plans in Grammar 4.1",
+          "text": "• *My cousin**'s playing** video games **next Friday**.*\n• *I**'m going** to an arts festival with my parents **tonight**.*\n• ***Are** you **playing** soccer with your friends **later**?*\n• *We**'re watching** our team at the stadium **on Friday**.*\n• *We**'re not going** to the pool **today**.*\n• *She**'s not going** to the game **this weekend**.*",
+          "ar": "• ابن عمي سيلعب ألعاب الفيديو الجمعة القادمة.\n• سأذهب إلى مهرجان فنون مع والديّ الليلة.\n• هل ستلعب كرة القدم مع أصدقائك لاحقاً؟\n• سنشاهد فريقنا في الملعب يوم الجمعة.\n• لن نذهب إلى المسبح اليوم.\n• لن تذهب إلى المباراة في عطلة نهاية الأسبوع هذه.",
+          "explain": "The future time expression (`next Friday`, `tonight`, `later`, `this weekend`) clarifies that the present continuous refers to a future arrangement rather than right now.",
+          "explainAr": "تعبير الوقت المستقبلي يوضح أن المضارع المستمر هنا يشير إلى خطة مستقبلية وليس إلى اللحظة الحالية.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "type": "table",
+          "caption": "Unit 4.2 — Subject Pronouns vs. Object Pronouns",
+          "headers": ["Subject Pronoun", "Object Pronoun (after verb/preposition)", "Arabic Equivalent"],
+          "rows": [
+            ["he", "him", "ـه (للمذكر)"],
+            ["she", "her", "ـها (للمؤنث)"],
+            ["it", "it", "ـه / ـها (لغير العاقل)"],
+            ["you", "you", "ـك / ـكم"],
+            ["they", "them", "ـهم / ـهن"]
+          ],
+          "rowsAr": [
+            ["هو (فاعل)", "him (مفعول به)", "ـه"],
+            ["هي (فاعل)", "her (مفعول به)", "ـها"],
+            ["هو/هي لغير العاقل", "it (مفعول به)", "ـه / ـها"],
+            ["أنت/أنتم (فاعل)", "you (مفعول به)", "ـك / ـكم"],
+            ["هم (فاعل)", "them (مفعول به)", "ـهم"]
+          ],
+          "src": { "file": "evolve2-f04", "page": 1, "unit": "Grammar 4.2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "The sentence 'I'm going to an arts festival with my parents tonight' uses the present continuous to describe a future plan.",
+          "qAr": "تستخدم جملة 'I'm going to an arts festival with my parents tonight' المضارع المستمر لوصف خطة مستقبلية.",
+          "answer": true,
+          "whyWrong": "'tonight' is a future time expression paired with 'I'm going' to express a planned future event.",
+          "explain": "Grammar 4.1 explicitly uses this sentence as a model of present continuous for future plans.",
+          "explainAr": "تستخدم القاعدة 4.1 هذه الجملة مثالاً مباشراً على المضارع المستمر للخطط المستقبلية.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Which object pronoun replaces a plural group of people ('my friends') after a verb?",
+          "qAr": "أي ضمير مفعول به يحل محل جمع من الأشخاص بعد الفعل؟",
+          "options": ["them", "him", "her", "it"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'him' is singular masculine.",
+            "2": "'her' is singular feminine.",
+            "3": "'it' is singular non-human."
+          },
+          "explain": "Unit 4.2 lists 'them' as the plural object pronoun for 'they'.",
+          "explainAr": "ضمير المفعول به للجمع هو them في القاعدة 4.2.",
+          "src": { "file": "evolve2-f04", "page": 1 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Unit 3 Vocabulary:** Sports (athlete, player, coach, fans, team, court, field, pool, gym, race, goal, win, lose) and exercising verbs (climb, jump, lift, push, throw, turn, stretch, sit down, stand up, lie down).",
+        "**Unit 3 Grammar:** Present continuous (`be + verb-ing`) for actions happening now vs. simple present for routines.",
+        "**Unit 4 Vocabulary:** Pop culture (actor, director, TV show, video games, facilitator, workshop, artist, arts festival) and gift items (bouquet of flowers, candle, candy, gift card, jewelry, perfume, phone charger, purse, speakers, sweatshirt).",
+        "**Unit 4 Grammar:** Present continuous for fixed future plans (`tonight`, `next Friday`, `this weekend`) and object pronouns (`him`, `her`, `it`, `you`, `them`)."
+      ],
+      "itemsAr": [
+        "**مفردات الوحدة 3:** الرياضة وأفعال التمارين والحركة.",
+        "**قواعد الوحدة 3:** المضارع المستمر للحدث الجاري الآن مقابل المضارع البسيط للروتين.",
+        "**مفردات الوحدة 4:** الثقافة الشعبية وعناصر الهدايا.",
+        "**قواعد الوحدة 4:** المضارع المستمر للخطط المستقبلية وضمائر المفعول به (`him, her, it, you, them`)."
+      ],
+      "src": [
+        { "file": "evolve2-f03", "page": "15-22" },
+        { "file": "evolve2-f04", "page": 1 }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "athlete", "def": "A person who is trained in or good at sports.", "ar": "رياضي", "src": { "file": "evolve2-f03", "page": 15 } },
+    { "term": "court", "def": "A marked area for playing sports like tennis or basketball.", "ar": "ملعب تنس", "src": { "file": "evolve2-f03", "page": 15 } },
+    { "term": "field", "def": "A large grassy area for playing sports like soccer.", "ar": "ملعب كرة قدم", "src": { "file": "evolve2-f03", "page": 15 } },
+    { "term": "fans", "def": "People who enthusiastically support a team, player, or activity.", "ar": "المشجعون", "src": { "file": "evolve2-f03", "page": 15 } },
+    { "term": "climb", "def": "To move upward using your hands and feet.", "ar": "يتسلق", "src": { "file": "evolve2-f03", "page": 17 } },
+    { "term": "lift", "def": "To raise something heavy upward.", "ar": "يرفع", "src": { "file": "evolve2-f03", "page": 17 } },
+    { "term": "stretch", "def": "To extend your arms, legs, or body muscles.", "ar": "يتمدد", "src": { "file": "evolve2-f03", "page": 17 } },
+    { "term": "lie down", "def": "To move into a flat resting position on a bed or floor.", "ar": "يستلقي", "src": { "file": "evolve2-f03", "page": 18 } },
+    { "term": "director", "def": "A person who directs a movie, TV show, or play.", "ar": "مخرج / مدير", "src": { "file": "evolve2-f03", "page": 19 } },
+    { "term": "workshop", "def": "A class or session where people practice a practical skill.", "ar": "ورشة عمل", "src": { "file": "evolve2-f03", "page": 19 } },
+    { "term": "arts festival", "def": "A public event celebrating music, painting, and creative arts.", "ar": "مهرجان فنون", "src": { "file": "evolve2-f03", "page": 20 } },
+    { "term": "bouquet of flowers", "def": "An arranged bunch of flowers given as a gift.", "ar": "باقة زهور", "src": { "file": "evolve2-f03", "page": 21 } },
+    { "term": "gift card", "def": "A prepaid card that can be spent at a specific store.", "ar": "بطاقة هدايا", "src": { "file": "evolve2-f03", "page": 21 } },
+    { "term": "sweatshirt", "def": "A casual long-sleeved cotton top.", "ar": "قميص بأكمام طويلة", "src": { "file": "evolve2-f03", "page": 22 } }
+  ],
+  "dontForget": [
+    { "text": "Always include **am / is / are** before `verb-ing` in the present continuous (e.g., *He's running*, NOT *He running*).", "ar": "ضع دائماً `am / is / are` قبل الفعل المنتهي بـ `ing` في المضارع المستمر.", "src": { "file": "evolve2-f04", "page": 1 } },
+    { "text": "Present continuous can describe **right now** (*at the moment*) OR **future plans** (*tonight, next Friday, this weekend*).", "ar": "يُستخدم المضارع المستمر للحديث عن اللحظة الحالية أو عن خطط مستقبلية مؤكدة مع تعابير وقت مستقبلية.", "src": { "file": "evolve2-f04", "page": 1 } },
+    { "text": "Use object pronouns (`him`, `her`, `it`, `you`, `them`) **after** verbs and prepositions, never as the subject of a sentence.", "ar": "استخدم ضمائر المفعول به (`him, her, it, you, them`) بعد الأفعال وحروف الجر فقط.", "src": { "file": "evolve2-f04", "page": 1 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which word in Unit 3.1 is the opposite of 'win'?",
+      "qAr": "أي كلمة في الوحدة 3.1 هي عكس كلمة win (فوز)؟",
+      "options": ["lose", "race", "goal", "gym"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'race' means سباق.",
+        "2": "'goal' means هدف.",
+        "3": "'gym' means صالة رياضية."
+      },
+      "explain": "Unit 3.1 lists 'win' (فوز) and 'lose' (يخسر).",
+      "explainAr": "تذكر الوحدة 3.1 كلمة win (يفوز) وعكسها lose (يخسر).",
+      "src": { "file": "evolve2-f03", "page": "15-16" }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which exercising verb means 'يرفع'?",
+      "qAr": "أي فعل تمرين يعني «يرفع»؟",
+      "options": ["lift", "push", "throw", "jump"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'push' means يدفع.",
+        "2": "'throw' means يرمي.",
+        "3": "'jump' means يقفز."
+      },
+      "explain": "Unit 3.2 defines 'lift' as رفع / يرفع.",
+      "explainAr": "تعني كلمة lift يرفع في الوحدة 3.2.",
+      "src": { "file": "evolve2-f03", "page": 17 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the sentence from Grammar 3.1: 'My favorite player ____ any games at the moment.'",
+      "qAr": "أكمل الجملة من القاعدة 3.1: 'My favorite player ____ any games at the moment.'",
+      "options": ["isn't winning", "aren't winning", "doesn't winning", "not winning"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'My favorite player' is singular, so 'aren't' is incorrect.",
+        "2": "Present continuous uses 'isn't', not 'doesn't'.",
+        "3": "Missing the auxiliary verb 'is'."
+      },
+      "explain": "'at the moment' signals present continuous, and singular 'player' takes 'isn't winning'.",
+      "explainAr": "تدل عبارة at the moment على المضارع المستمر، والفاعل المفرد يأخذ isn't winning.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which gift item in Unit 4.2 uses 'some' rather than 'a'?",
+      "qAr": "أي عنصر هدية في الوحدة 4.2 يُستخدم مع some وليس a؟",
+      "options": ["jewelry", "candle", "purse", "phone charger"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'a candle' is singular countable.",
+        "2": "'a purse' is singular countable.",
+        "3": "'a phone charger' is singular countable."
+      },
+      "explain": "Unit 4.2 lists 'some jewelry' (بعض المجوهرات) because 'jewelry' is uncountable.",
+      "explainAr": "كلمة jewelry غير معدودة لذا تُستخدم مع some في الوحدة 4.2.",
+      "src": { "file": "evolve2-f03", "page": 21 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which sentence expresses a negative future plan from Grammar 4.1?",
+      "qAr": "أي جملة تعبر عن خطة مستقبلية منفية من القاعدة 4.1؟",
+      "options": [
+        "She's not going to the game this weekend.",
+        "She doesn't going to the game this weekend.",
+        "She not going to the game this weekend.",
+        "She isn't go to the game this weekend."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'doesn't' cannot be followed by 'going'.",
+        "2": "Missing the verb 'is' ('s).",
+        "3": "After 'isn't', use 'going', not 'go'."
+      },
+      "explain": "Grammar 4.1 gives 'She's not going to the game this weekend.' as a correct negative future plan.",
+      "explainAr": "الصيغة الصحيحة للنفي في المضارع المستمر للمستقبل هي She's not going.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q6",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'a purse' in Unit 4.2 means 'شمعة'.",
+      "qAr": "تعني كلمة a purse في الوحدة 4.2 «شمعة».",
+      "answer": false,
+      "whyWrong": "'a candle' means شمعة; 'a purse' means حقيبة (handbag).",
+      "explain": "In Unit 4.2, 'a candle' = شمعة and 'a purse' = حقيبة.",
+      "explainAr": "في الوحدة 4.2 كلمة candle تعني شمعة، بينما purse تعني حقيبة.",
+      "src": { "file": "evolve2-f03", "page": 21 }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "In Grammar 3.1, 'The fans are wearing team hats' describes what the fans are doing right now.",
+      "qAr": "في القاعدة 3.1، تصف جملة 'The fans are wearing team hats' ما يفعله المشجعون الآن.",
+      "answer": true,
+      "whyWrong": "'are wearing' is present continuous describing an action in progress.",
+      "explain": "Grammar 3.1 uses 'The fans are wearing team hats' to illustrate present continuous for ongoing actions.",
+      "explainAr": "تستخدم الجملة المضارع المستمر (are wearing) لوصف حدث جارٍ الآن.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "'her' and 'him' are object pronouns taught in Unit 4.2.",
+      "qAr": "كلمتا her و him من ضمائر المفعول به في الوحدة 4.2.",
+      "answer": true,
+      "whyWrong": "Unit 4.2 practices object pronouns: him, them, you, it, her.",
+      "explain": "Grammar 4.2 specifically practices the object pronouns him, them, you, it, and her.",
+      "explainAr": "تغطي القاعدة 4.2 ضمائر المفعول به ومنها him و her.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q9",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the sentence from Grammar 3.1: 'The people are ____ the stadium.' (verb: leave)",
+      "qAr": "أكمل الجملة من القاعدة 3.1: 'The people are ____ the stadium.' (الفعل: leave)",
+      "answers": ["leaving"],
+      "explain": "Drop the final silent '-e' in 'leave' before adding '-ing': 'leaving'.",
+      "explainAr": "نحذف حرف e الصامت في نهاية leave قبل إضافة -ing لتصبح leaving.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the sentence from Grammar 4.1: 'We're ____ our team at the stadium on Friday.' (verb: watch)",
+      "qAr": "أكمل الجملة من القاعدة 4.1: 'We're ____ our team at the stadium on Friday.' (الفعل: watch)",
+      "answers": ["watching"],
+      "explain": "Grammar 4.1 uses 'We're watching our team at the stadium on Friday.'",
+      "explainAr": "الصيغة الصحيحة هي watching مع المضارع المستمر للخطط المستقبلية.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q11",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 3.2 exercise verb with its Arabic meaning:",
+      "qAr": "طابق كل فعل تمرين من الوحدة 3.2 بمعناه العربي:",
+      "pairs": [
+        { "left": "climb", "right": "تسلق" },
+        { "left": "push", "right": "يدفع" },
+        { "left": "throw", "right": "رمي" },
+        { "left": "stand up", "right": "وقوف / قف" }
+      ],
+      "explain": "These verbs appear in Unit 3.2 Exercising on pages 17–18 of vocabulary.pdf.",
+      "explainAr": "تظهر هذه الأفعال في قسم التمارين بالوحدة 3.2.",
+      "src": { "file": "evolve2-f03", "page": "17-18" }
+    },
+    {
+      "id": "q12",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 4.2 gift item with its Arabic meaning:",
+      "qAr": "طابق كل هدية من الوحدة 4.2 بمعناها العربي:",
+      "pairs": [
+        { "left": "some perfume", "right": "بعض العطور" },
+        { "left": "a phone charger", "right": "شاحن هاتف" },
+        { "left": "some speakers", "right": "بعض مكبرات الصوت" },
+        { "left": "a candle", "right": "شمعة" }
+      ],
+      "explain": "All four gift items are listed in Unit 4.2 on pages 21–22 of vocabulary.pdf.",
+      "explainAr": "جميع هذه العناصر الأربعة واردة في الوحدة 4.2 من ملف المفردات.",
+      "src": { "file": "evolve2-f03", "page": "21-22" }
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Put the parts in order to form the Grammar 4.1 future-plan question:",
+      "qAr": "رتّب الأجزاء لتكوين سؤال الخطة المستقبلية من القاعدة 4.1:",
+      "items": ["Are you", "playing soccer", "with your friends", "later?"],
+      "explain": "Yes/No present continuous questions start with Am/Is/Are + subject + verb-ing + details + future time.",
+      "explainAr": "يبدأ سؤال المضارع المستمر بـ Are + الفاعل + الفعل مع ing + بقية الجملة وظرف الوقت.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    },
+    {
+      "id": "q14",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "How can you tell whether a present continuous sentence refers to right now or to a future plan? Give one example of each from Units 3–4.",
+      "qAr": "كيف تميز ما إذا كانت جملة المضارع المستمر تشير إلى الآن أم إلى خطة مستقبلية؟ أعطِ مثالاً لكل منهما من الوحدتين 3–4.",
+      "answer": "Look at the time expression: phrases like 'at the moment' refer to now (e.g., 'My favorite player isn't winning any games at the moment'), while future time phrases like 'tonight', 'next Friday', or 'this weekend' refer to a future plan (e.g., 'I'm going to an arts festival with my parents tonight').",
+      "keywords": ["time", "at the moment", "tonight", "next Friday", "future"],
+      "explain": "Grammar 3.1 uses present continuous for ongoing actions now, while Grammar 4.1 pairs it with future time expressions for plans.",
+      "explainAr": "تعبير الوقت هو الفارق: مثل at the moment للحاضر، و tonight / next Friday للمستقبل.",
+      "src": { "file": "evolve2-f04", "page": 1 }
+    }
+  ]
+}
