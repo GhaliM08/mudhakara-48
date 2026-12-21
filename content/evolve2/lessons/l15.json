@@ -1,0 +1,838 @@
+{
+  "id": "l15",
+  "subjectId": "evolve2",
+  "title": "ELIE1201 Reading Comprehension Passages & Exam Bank",
+  "titleAr": "قطع الفهم والاستيعاب وبنك أسئلة القراءة للاختبار النهائي ELIE1201",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson brings together **all official ELIE1201 Reading Comprehension passages** from the Practice Exam and the Final Exam Bank — with complete English texts, full Arabic translations, key evidence highlights, and **26 exam-authentic questions**. Mastering these passages prepares you directly for the Reading section of the ELIE1201 final exam.",
+      "ar": "يجمع هذا الدرس **جميع قطع الفهم والاستيعاب الرسمية لمادة ELIE1201** من الاختبار التجريبي وبنك أسئلة الفاينل، مع النصوص الإنجليزية الكاملة، والترجمة العربية، وتحديد الأدلة النصية، و**26 سؤالاً من أسئلة الاختبار الحقيقية**. إتقان هذه القطع يجهزك مباشرة لقسم القراءة في الاختبار النهائي.",
+      "src": [
+        { "file": "evolve2-f08", "page": "14-26" },
+        { "file": "evolve2-f07", "page": 44 }
+      ]
+    },
+    {
+      "type": "note",
+      "variant": "exam",
+      "title": "Official Final Exam Reading Strategy",
+      "titleAr": "استراتيجية القراءة المعتمدة في الاختبار النهائي",
+      "text": "**Read the questions first**, then underline **names, numbers, and keywords** in the passage. Watch out for negative questions (**NOT true**, **INCORRECT**, **didn't buy**) — remember: **one wrong word makes a sentence false**.",
+      "ar": "**اقرأ الأسئلة أولاً**، ثم ضع خطاً تحت **الأسماء والأرقام والكلمات المفتاحية** في النص. انتبه جيداً للأسئلة المنفية (**NOT true**، **INCORRECT**، **didn't buy**) — وتذكر أن **كلمة واحدة خاطئة تجعل الجملة خاطئة بالكامل**.",
+      "src": { "file": "evolve2-f07", "page": 44 }
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Practice Exam Passages 1–3: Saving Money, Letter to Omar & Mike in Berlin",
+      "titleAr": "قطع الاختبار التجريبي 1–3: نصائح توفير المال، رسالة عمر، ومايك في برلين",
+      "blocks": [
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "4-Step ELIE1201 Reading Exam Strategy",
+          "steps": [
+            { "label": "1. Read Questions First", "detail": "Identify what each question asks (who, where, why, how long, NOT true, main idea) before reading the full passage." },
+            { "label": "2. Scan for Keywords", "detail": "Underline names, numbers, percentages (e.g., 52%, 50 JD, two years), and time markers in the text." },
+            { "label": "3. Match Synonyms", "detail": "Exam options often paraphrase the text: worse than = not as good as; popular = common; soccer = football; unsafe = dangerous." },
+            { "label": "4. Check Every Word", "detail": "Eliminate traps where one word contradicts the text (e.g., 'early in the morning' vs. 'in the evening', or 'didn't cross the finish line')." }
+          ],
+          "src": { "file": "evolve2-f07", "page": 44 }
+        },
+        {
+          "type": "example",
+          "title": "Passage 1: Top Tips to Save Money",
+          "titleAr": "القطعة 1: أفضل النصائح لتوفير المال",
+          "text": "**Top tips to save money:**\n1- **One in, one out.** When you buy a new shirt, sell or give away an old one.\n2- **Going to the movies?** Don't buy snacks at the theater. Go to a store to buy them before you go.\n3- **A \"2-for-1\" deal isn't always a good deal.** When a store offers two big bags of chips for \\$5.00, and a single bag is \\$3.00, you save \\$1.00, and that's great! If you didn't need all those chips, then you paid \\$2.00 for something that you didn't really want.\n4- **Better to borrow than buy.** If you only need to wear something once, such as a suit for a job interview – ask a friend to lend you one.\n5- **Don't join a gym!** If you're going to exercise just once a week, don't waste money on a subscription.\n6- **Go grocery shopping in the evening.** That's when supermarkets have sales on many items, and you can fill your cart with more for less!",
+          "ar": "**أفضل النصائح لتوفير المال:**\n1- **واحدة تدخل، واحدة تخرج.** عندما تشتري قميصاً جديداً، بِع أو تبرّع بقميص قديم.\n2- **ذاهب إلى السينما؟** لا تشترِ الوجبات الخفيفة من السينما. اذهب إلى متجر لشرائها قبل أن تذهب.\n3- **عرض «2 بسعر 1» ليس دائماً صفقة جيدة.** عندما يعرض متجر كيسين كبيرين من البطاطس بـ 5 دولارات، والكيس الواحد بـ 3 دولارات، فأنت توفر دولاراً واحداً، وهذا رائع! لكن إذا لم تكن بحاجة إلى كل تلك البطاطس، فأنت دفعت دولارين مقابل شيء لم تكن تريده حقاً.\n4- **الاستعارة أفضل من الشراء.** إذا كنت تحتاج إلى ارتداء شيء مرة واحدة فقط، مثل بدلة لمقابلة عمل – اطلب من صديق أن يعيرك واحدة.\n5- **لا تشترك في نادٍ رياضي!** إذا كنت ستتمرن مرة واحدة فقط في الأسبوع، فلا تهدر المال على اشتراك.\n6- **اذهب للتسوق للبقالة في المساء.** فهذا هو الوقت الذي تقدم فيه محلات السوبرماركت تخفيضات على العديد من السلع، ويمكنك ملء عربتك بالمزيد بسعر أقل!",
+          "explain": "Exam focus: (1) 'One in, one out' = sell or give away an old item when buying a new one; (2) Buy movie snacks at a store because they are cheaper; (3) '2-for-1' can make you spend money on something you don't need; (4) Best time for grocery shopping = in the evening (when sales happen).",
+          "explainAr": "تركيز الاختبار: (1) قاعدة 'one in, one out' تعني بيع أو التبرع بقطعة قديمة عند شراء جديدة؛ (2) شراء وجبات السينما من المتجر لأنها أرخص؛ (3) عرض '2-for-1' قد يجعلك تنفق مالاً على شيء لا تحتاجه؛ (4) أفضل وقت لتسوق البقالة هو المساء لوجود التخفيضات.",
+          "src": { "file": "evolve2-f08", "page": "14-15" }
+        },
+        {
+          "type": "example",
+          "title": "Passage 2: Letter to Omar (South Africa)",
+          "titleAr": "القطعة 2: رسالة إلى عمر (جنوب أفريقيا)",
+          "text": "Dear Omar,\nI'm the teaching program manager, and we are excited to have you join us. Tomorrow you'll fly to South Africa! For two years, you will stay in a village near Cape Town. You'll teach the children in the small school there. This work is very important, so be proud of yourself. Very few people spend two years of their lives after college helping poor people. You will be away from home for a long time, so you might want to bring some books. And you're going to miss your family, so bring photos. It's important to remember them. Also, don't forget your medicine, you will need it. I'll meet you at the airport in Cape Town in a few days. Please email me any time you have questions.\nBest wishes,\nSalim",
+          "ar": "عزيزي عمر،\nأنا مدير برنامج التدريس، ونحن متحمسون لانضمامك إلينا. غداً ستسافر بالطائرة إلى جنوب أفريقيا! لمدة عامين، ستقيم في قرية بالقرب من كيب تاون. ستقوم بتدريس الأطفال في المدرسة الصغيرة هناك. هذا العمل مهم جداً، لذا كن فخوراً بنفسك. قليل جداً من الناس يقضون عامين من حياتهم بعد الجامعة في مساعدة الفقراء. ستكون بعيداً عن المنزل لفترة طويلة، لذا قد ترغب في إحضار بعض الكتب. وستشتاق إلى عائلتك، لذا أحضر صوراً؛ من المهم أن تتذكرهم. أيضاً، لا تنسَ دواءك، ستحتاج إليه. سألتقي بك في مطار كيب تاون بعد بضعة أيام. يرجى مراسلتي عبر البريد الإلكتروني في أي وقت لديك أسئلة.\nأطيب التمنيات،\nسالم",
+          "explain": "Appears in BOTH the Practice Exam (pp. 15–16) and the Final Exam Bank (pp. 22, 65). Key facts: Writer = teaching program manager (Omar's boss); Destination = South Africa (a village near Cape Town); Duration = two years; Bring photos = to remember his family (he will miss them); Don't forget = medicine; Meeting point = at the airport in Cape Town.",
+          "explainAr": "تتكرر هذه القطعة في كل من الاختبار التجريبي وبنك الفاينل. أهم الحقائق: الكاتب هو مدير البرنامج (رئيس عمر في العمل)؛ الوجهة جنوب أفريقيا (قرية قرب كيب تاون)؛ المدة سنتان؛ إحضار الصور لتذكر عائلته لأنه سيشتاق لهم؛ لا ينسى الدواء؛ مكان اللقاء في مطار كيب تاون.",
+          "src": [
+            { "file": "evolve2-f08", "page": "15-16" },
+            { "file": "evolve2-f08", "page": 65 }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Passage 3: Mike in Berlin",
+          "titleAr": "القطعة 3: رسالة مايك من برلين",
+          "text": "Hi Adam,\nWell, here I am in Berlin! I still can't believe it – I had an interview one month ago, and I started work today! So far, Europe's OK, very pretty. But the weather is worse than at home – colder, wetter, windier – horrible! For my first day on the job, I wore my winter suit with a blue tie.\nI didn't know it, but the dress code at this company is a lot less formal than at my old company. Sneakers and T-shirts for almost everyone. And everything is more modern than at my old office. The work is more or less the same, but the people are much warmer and friendlier than in my old office. Maybe it's the sneakers!\nIt's definitely a more interesting place to work, and the money is better, too. I'm really lucky. But I'm going to need to buy some casual clothes – and maybe a scarf and some gloves!!\nMike",
+          "ar": "مرحباً آدم،\nها أنا ذا في برلين! ما زلت لا أصدق ذلك – أجريت مقابلة عمل قبل شهر واحد، وبدأت العمل اليوم! حتى الآن، أوروبا جيدة وجميلة جداً. لكن الطقس أسوأ مما هو عليه في الوطن – أبرد، أكثر مطراً، وأكثر رياحاً – فظيع! في يومي الأول في العمل، ارتديت بدلتي الشتوية مع ربطة عنق زرقاء.\nلم أكن أعرف ذلك، لكن قواعد اللبس في هذه الشركة أقل رسمية بكثير من شركتي القديمة. أحذية رياضية وتيشيرتات للجميع تقريباً. وكل شيء أكثر حداثة من مكتبي القديم. العمل متشابه تقريباً، لكن الناس أكثر دفئاً ووداً بكثير من مكتبي القديم. ربما بسبب الأحذية الرياضية!\nإنه بالتأكيد مكان عمل أكثر إثارة للاهتمام، والراتب أفضل أيضاً. أنا محظوظ حقاً. لكنني سأحتاج إلى شراء بعض الملابس الكاجوال – وربما وشاح وبعض القفازات!!\nمايك",
+          "explain": "Key exam details: (1) One month ago = Mike had an interview (started work TODAY); (2) Weather in Berlin = worse than at home (= not as good as at home); (3) Better than old company = his coworkers ('the people are much warmer and friendlier'); (4) Items he will buy = casual clothes, a scarf, gloves — he is NOT going to buy shoes!",
+          "explainAr": "تفاصيل الاختبار المهمة: (1) قبل شهر أجرى مقابلة عمل (بدأ العمل اليوم)؛ (2) طقس برلين أسوأ من وطنه (not as good as)؛ (3) زملاء العمل (coworkers) أفضل وأكثر وداً من شركته القديمة؛ (4) سيشتري ملابس كاجوال ووشاحاً وقفازات، ولن يشتري أحذية (shoes).",
+          "src": { "file": "evolve2-f08", "page": "16-17" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Passage 1 (Top Tips to Save Money), what should you do if you only need a suit once for a job interview?",
+          "qAr": "في القطعة 1 (نصائح توفير المال)، ماذا يجب أن تفعل إذا كنت تحتاج لبدلة مرة واحدة فقط لمقابلة عمل؟",
+          "options": ["Buy a new suit on sale", "Ask a friend to lend you one", "Rent a suit at the movie theater", "Join a gym"],
+          "optionsAr": ["شراء بدلة جديدة في التخفيضات", "طلب استعارة بدلة من صديق", "استئجار بدلة من السينما", "الاشتراك في نادٍ رياضي"],
+          "answer": 1,
+          "explain": "Tip 4 ('Better to borrow than buy') says: 'If you only need to wear something once, such as a suit for a job interview – ask a friend to lend you one.'",
+          "explainAr": "تنص النصيحة 4 على أن الاستعارة أفضل من الشراء، فاطلب من صديق أن يعيرك بدلة.",
+          "src": { "file": "evolve2-f08", "page": 15 }
+        },
+        {
+          "id": "c2",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Passage 2 (Letter to Omar), Omar is going to stay in a village near Cape Town for two years.",
+          "qAr": "في القطعة 2 (رسالة إلى عمر)، سيقيم عمر في قرية بالقرب من كيب تاون لمدة عامين.",
+          "answer": true,
+          "whyWrong": "The letter clearly states: 'For two years, you will stay in a village near Cape Town.'",
+          "explain": "Salim writes that Omar will fly to South Africa and stay in a village near Cape Town for two years.",
+          "explainAr": "ذكر سالم بوضوح أن عمر سيقيم في قرية قرب كيب تاون لمدة عامين.",
+          "src": { "file": "evolve2-f08", "page": 16 }
+        },
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "In Passage 3 (Mike in Berlin), how is the dress code at Mike's new company compared to his old company?",
+          "qAr": "في القطعة 3 (مايك في برلين)، كيف تختلف قواعد اللبس في شركة مايك الجديدة مقارنة بشركته القديمة؟",
+          "options": ["Much more formal", "A lot less formal (sneakers and T-shirts)", "Exactly the same", "Everyone wears winter suits"],
+          "optionsAr": ["أكثر رسمية بكثير", "أقل رسمية بكثير (أحذية رياضية وتيشيرتات)", "نفس القواعد تماماً", "الجميع يرتدي بدلات شتوية"],
+          "answer": 1,
+          "explain": "Mike says: 'the dress code at this company is a lot less formal than at my old company. Sneakers and T-shirts for almost everyone.'",
+          "explainAr": "يذكر مايك أن قواعد اللبس أقل رسمية بكثير حيث يرتدي الجميع تقريباً أحذية رياضية وتيشيرتات.",
+          "src": { "file": "evolve2-f08", "page": 17 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Practice Exam Passages 4–6: First Impressions, Comfort Food & Escape Rooms",
+      "titleAr": "قطع الاختبار التجريبي 4–6: الانطباعات الأولى، الطعام المريح، وغرف الهروب",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Passage 4: First Impressions",
+          "titleAr": "القطعة 4: الانطباعات الأولى",
+          "text": "The first time we meet someone new, we decide what kind of person they are. In a few seconds, we decide if a person is kind, friendly, or interesting. After we decide, it is often difficult to change our opinion. For example, we meet a new person at work on their first day, and this person is worried and not very happy. After a month, the person feels comfortable in the new job. They are happy and maybe funny, but we still think the person is worried and sad.\nHow do we decide? We look at a person's face and decide if the person is happy, kind, interesting, or maybe boring. We also watch a person's body language. Body language is about the way you stand and the things you do with your hands, your arms, and your feet.\nWe also listen to the way a person speaks, and we look at their clothes, such as the kind of jacket, pants, or dress that a person wears. If someone speaks in a loud way, we think the person has a strong personality. If a person wears a suit, we think they are important.",
+          "ar": "في المرة الأولى التي نلتقي فيها بشخص جديد، نقرر نوع الشخصية التي يمتلكها. في غضون ثوانٍ قليلة، نقرر ما إذا كان الشخص لطيفاً أو ودوداً أو مثيراً للاهتمام. وبعد أن نقرر، غالباً ما يكون من الصعب تغيير رأينا. على سبيل المثال، نلتقي بشخص جديد في العمل في يومه الأول، ويكون هذا الشخص قلقاً وغير سعيد. بعد شهر، يشعر الشخص بالراحة في الوظيفة الجديدة ويصبح سعيداً وربما مضحكاً، لكننا ما زلنا نعتقد أنه قلق وحزين.\nكيف نقرر؟ ننظر إلى وجه الشخص ونقرر إن كان سعيداً أو لطيفاً أو مثيراً للاهتمام أو مملاً. كما نراقب لغة جسد الشخص؛ فلغة الجسد تتعلق بطريقة وقوفك والأشياء التي تفعلها بيديك وذراعيك وقدميك.\nنستمع أيضاً إلى طريقة تحدث الشخص، وننظر إلى ملابسه مثل نوع السترة أو البنطال أو الفستان الذي يرتديه. إذا تحدث شخص بصوت عالٍ، نعتقد أنه يمتلك شخصية قوية. وإذا ارتدى شخص بدلة، نعتقد أنه شخص مهم.",
+          "explain": "Key exam answers: (1) Formed within a few seconds of meeting; (2) Body language = the way you stand and use your body parts (hands, arms, feet); (3) Speaking loudly = strong personality; (4) Main idea = First Impressions.",
+          "explainAr": "أهم إجابات الاختبار: (1) تتشكل الانطباعات الأولى خلال ثوانٍ قليلة من اللقاء؛ (2) لغة الجسد هي طريقة الوقوف واستخدام اليدين والذراعين والقدمين؛ (3) التحدث بصوت عالٍ يوحي بشخصية قوية؛ (4) الفكرة الرئيسية هي الانطباعات الأولى (First Impressions).",
+          "src": { "file": "evolve2-f08", "page": "17-18" }
+        },
+        {
+          "type": "example",
+          "title": "Passage 5: A Taste of Home (Comfort Food)",
+          "titleAr": "القطعة 5: مذاق الوطن (الطعام المريح)",
+          "text": "Everyone has their own idea of comfort food – that special dish you eat anytime you feel sad or worried. For me, there's only one comfort food: my mom's chicken soup. Did you know that chicken soup is probably the world's favorite comfort food? It makes you feel happy, and it's quick to make – perfect when there's not much time to cook.\nThe classic recipe includes chicken and a little onion, but there are many other ways to cook it. Colombian ajiaco has a lot of corn and potatoes, in India it comes with an egg, and the Chinese serve it with noodles and sometimes a few chilies. In Korea they usually eat samgyetang in the summer, served with some rice.\nComfort food is very personal. It can be a full meal, a dessert, or just a snack. Tell us about your favorite comfort food.",
+          "ar": "لكل شخص فكرته الخاصة عن الطعام المريح – ذلك الطبق المميز الذي تتناوله كلما شعرت بالحزن أو القلق. بالنسبة لي، هناك طعام مريح واحد فقط: حساء الدجاج الذي تعده أمي. هل تعلم أن حساء الدجاج ربما يكون الطعام المريح المفضل في العالم؟ إنه يجعلك تشعر بالسعادة، وسريع التحضير – مثالي عندما لا يكون هناك الكثير من الوقت للطبخ.\nتشمل الوصفة الكلاسيكية الدجاج وقليلاً من البصل، لكن هناك طرقاً أخرى كثيرة لطبخه. فطبق «أجياكو» الكولومبي يحتوي على الكثير من الذرة والبطاطس، وفي الهند يُقدم مع بيضة، ويقدمه الصينيون مع النودلز وأحياناً القليل من الفلفل الحار. وفي كوريا عادةً ما يأكلون «سامغيتانغ» في الصيف ويُقدم مع بعض الأرز.\nالطعام المريح أمر شخصي جداً؛ يمكن أن يكون وجبة كاملة، أو حلوى، أو مجرد وجبة خفيفة. أخبرنا عن طعامك المريح المفضل.",
+          "explain": "Key exam answers: (1) Not much time to cook → make chicken soup (it's quick to make); (2) Comfort food is very personal; (3) Classic recipe = chicken + onion; (4) TRUE about chicken soup = It's very popular ('probably the world's favorite comfort food').",
+          "explainAr": "أهم إجابات الاختبار: (1) عند ضيق الوقت يمكنك إعداد حساء الدجاج لأنه سريع التحضير؛ (2) الطعام المريح شخصي جداً (personal)؛ (3) الوصفة الكلاسيكية تحتوي على الدجاج والبصل (onion)؛ (4) الحقيقة الصحيحة عن حساء الدجاج أنه مشهور جداً (very popular).",
+          "src": { "file": "evolve2-f08", "page": "18-19" }
+        },
+        {
+          "type": "example",
+          "title": "Passage 6: Hotel Elevator & Escape Rooms in Jeddah",
+          "titleAr": "القطعة 6: مصعد الفندق وغرف الهروب في جدة",
+          "text": "I was five years old. I was with my parents in front of a hotel elevator. The elevator door opened. I jumped in. The door closed, but my parents were still outside. The elevator went up and up and stopped. I got out and ran around. I screamed and screamed. Finally, I heard my father's voice and ran back to the elevator. My parents were there. It was over. But actually, it wasn't. It changed my life for years. After that, I had a strong fear of small spaces and crowded spaces. I couldn't ride in small cars, or even big cars with other people in them. I couldn't go on airplanes. I couldn't sit at a desk in the middle of a classroom. I was even afraid of rooms with no windows. My school years were very difficult because people didn't understand. They thought I was weak.\nBut at college, I found some great friends. They didn't laugh at me. They understood me and decided to help me. They suggested trying an escape room. They're popular in Jeddah. I said, \"No, I can't!\" But they said, \"Don't worry. We'll all be together, and we'll help each other.\" The first time we went, I couldn't go in. But the second time, I went in. I had to face my fears. I was scared. My heart was going so fast! But my friends started looking for ways to solve the puzzles and get out. It was interesting, so I joined in, and slowly my fear went away. When we got out, I was so happy. It was fun! I enjoy escape rooms now, and feel much better about small spaces. I even drive a small sports car.",
+          "ar": "كنت في الخامسة من عمري، وكنت مع والديّ أمام مصعد فندق. انفتح باب المصعد وقفزت إلى الداخل، فأُغلق الباب بينما كان والداي لا يزالان في الخارج. صعد المصعد إلى الأعلى ثم توقف، فخرجت وركضت في كل مكان وأنا أصرخ بشدة. أخيراً سمعت صوت والدي فركضت عائداً إلى المصعد وكان والداي هناك. انتهى الأمر، لكن في الحقيقة لم ينتهِ؛ فقد غيّر حياتي لسنوات. بعد ذلك أصبت بخوف شديد من الأماكن الضيقة والمزدحمة؛ لم أستطع ركوب السيارات الصغيرة أو حتى الكبيرة مع آخرين، ولم أستطع ركوب الطائرات أو الجلوس في منتصف الفصل الدراسي، بل كنت أخاف من الغرف التي بلا نوافذ. كانت سنوات المدرسة صعبة جداً لأن الناس لم يفهموا وظنوا أنني ضعيف.\nلكن في الجامعة وجدت أصدقاء رائعين لم يسخروا مني، بل تفهموني وقرروا مساعدتي. اقترحوا تجربة «غرفة هروب» فهي منتشرة جداً في جدة. قلت: «لا أستطيع!» لكنهم طمأنوني بأننا سنكون معاً ونساعد بعضنا. في المرة الأولى لم أستطع الدخول، لكن في المرة الثانية دخلت وواجهت خوفي. كنت خائفاً وكان قلبي ينبض بسرعة، لكن أصدقائي بدؤوا بحل الألغاز للخروج، وكان الأمر ممتعاً فانضممت إليهم واختفى خوفي تدريجياً. وعندما خرجنا كنت سعيداً جداً! أنا أستمتع بغرف الهروب الآن وأشعر بتحسن كبير تجاه الأماكن الضيقة، بل إنني أقود سيارة رياضية صغيرة.",
+          "explain": "Key exam answers: (1) Why he cried/screamed = he went up alone in the elevator; (2) NOT true = 'The lift accident didn't affect his life' (it actually changed his life for years!); (3) Who helped him = college friends; (4) Escape rooms in Jeddah = common ('popular in Jeddah').",
+          "explainAr": "أهم إجابات الاختبار: (1) سبب صراخه وبكائه أنه صعد وحده في المصعد؛ (2) العبارة غير الصحيحة هي أن الحادث لم يؤثر على حياته (بل غيّر حياته لسنوات)؛ (3) الذين ساعدوه هم أصدقاء الجامعة (college friends)؛ (4) غرف الهروب في جدة شائعة/منتشرة (common = popular).",
+          "src": { "file": "evolve2-f08", "page": 20 }
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "Evidence Map: Passages 4–6",
+          "items": [
+            { "label": "First Impressions (P4)", "detail": "Formed in a few seconds → Body language (stand, hands, arms, feet) → Loud voice = strong personality → Suit = important." },
+            { "label": "Comfort Food (P5)", "detail": "Chicken soup = world's favorite, quick to make → Classic = chicken + onion → Very personal (meal, dessert, or snack)." },
+            { "label": "Escape Rooms (P6)", "detail": "Age 5 elevator accident → Fear of small/crowded spaces → College friends helped → Escape rooms are popular (common) in Jeddah." }
+          ],
+          "src": { "file": "evolve2-f08", "page": "17-20" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Passage 4 (First Impressions), what do we think if a person wears a suit?",
+          "qAr": "في القطعة 4 (الانطباعات الأولى)، ماذا نعتقد إذا ارتدى شخص ما بدلة؟",
+          "options": ["They are sad", "They are boring", "They are important", "They are worried"],
+          "optionsAr": ["أنهم حزينون", "أنهم مملون", "أنهم مهمون", "أنهم قلقون"],
+          "answer": 2,
+          "explain": "The last sentence of Passage 4 states: 'If a person wears a suit, we think they are important.'",
+          "explainAr": "تنص الجملة الأخيرة من القطعة 4: إذا ارتدى الشخص بدلة نعتقد أنه مهم (important).",
+          "src": { "file": "evolve2-f08", "page": 18 }
+        },
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Passage 5 (A Taste of Home), which country serves chicken soup with corn and potatoes (ajiaco)?",
+          "qAr": "في القطعة 5 (الطعام المريح)، أي دولة تقدم حساء الدجاج مع الذرة والبطاطس (أجياكو)؟",
+          "options": ["India", "Colombia", "China", "Korea"],
+          "optionsAr": ["الهند", "كولومبيا", "الصين", "كوريا"],
+          "answer": 1,
+          "explain": "The passage says: 'Colombian ajiaco has a lot of corn and potatoes.'",
+          "explainAr": "يذكر النص أن طبق أجياكو الكولومبي يحتوي على الكثير من الذرة والبطاطس.",
+          "src": { "file": "evolve2-f08", "page": 19 }
+        },
+        {
+          "id": "c6",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Passage 6, the writer entered the escape room on his very first visit.",
+          "qAr": "في القطعة 6، دخل الكاتب غرفة الهروب في زيارته الأولى مباشرة.",
+          "answer": false,
+          "whyWrong": "The text says: 'The first time we went, I couldn't go in. But the second time, I went in.'",
+          "explain": "He could not go in the first time; he faced his fear and went in on the second visit.",
+          "explainAr": "لم يستطع الدخول في المرة الأولى، بل دخل في المرة الثانية.",
+          "src": { "file": "evolve2-f08", "page": 20 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Final Exam Bank Passages 1–3: No-Meat Burger, Al Dhafra Festival & Petra",
+      "titleAr": "قطع بنك الفاينل 1–3: برغر بدون لحم، مهرجان الظفرة، والبتراء",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Bank Passage 1: The \"No-Meat\" Burger",
+          "titleAr": "قطعة البنك 1: برغر «بدون لحم»",
+          "text": "**Reporter:** \"Professor, you were the first person to make a 'No-meat' burger in a science center. What do you think is the next step?\"\n**The professor:** \"From my point of view, it's all about helping the planet. A few months ago, someone asked me: 'Can you do this with chicken?' If you ask me, that is an interesting idea. I think there are always many ways to find answers to a problem: for example, people can just eat less chicken, but we know they will not. For me, what is important is to answer a real problem, not to make new foods for the market.\"",
+          "ar": "**المراسل:** «بروفيسور، كنت أول شخص يصنع برغر 'بدون لحم' في مركز علمي. ما الذي تعتقد أنه الخطوة التالية؟»\n**البروفيسور:** «من وجهة نظري، الأمر كله يتعلق بمساعدة الكوكب. قبل بضعة أشهر، سألني أحدهم: 'هل يمكنك فعل ذلك مع الدجاج؟' إذا سألتني، فهذه فكرة مثيرة للاهتمام. أعتقد أن هناك دائماً طرقاً عديدة لإيجاد حلول لمشكلة ما: على سبيل المثال، يمكن للناس ببساطة أكل كمية أقل من الدجاج، لكننا نعلم أنهم لن يفعلوا ذلك. بالنسبة لي، المهم هو حل مشكلة حقيقية، وليس مجرد صنع أطعمة جديدة للسوق.»",
+          "explain": "Key exam answers: (1) Professor made = a burger made of something other than meat; (2) Most important issue = helping the planet; (3) Suggested way to solve the problem = Eat less chicken; (4) Main idea = The professor's goal of solving real problems with food.",
+          "explainAr": "أهم إجابات الاختبار: (1) صنع البروفيسور برغراً من شيء غير اللحم؛ (2) أهم قضية لديه هي مساعدة الكوكب (helping the planet)؛ (3) إحدى الطرق المقترحة هي أكل دجاج أقل (eat less chicken)؛ (4) الفكرة الرئيسية هي هدف البروفيسور في حل مشكلات حقيقية عبر الغذاء.",
+          "src": { "file": "evolve2-f08", "page": 62 }
+        },
+        {
+          "type": "note",
+          "variant": "info",
+          "title": "Textbook Connection: Impossible Foods (Evolve 2 Unit 7, p. 72)",
+          "titleAr": "ارتباط بالكتاب: شركة Impossible Foods (الوحدة 7، ص 72)",
+          "text": "In Evolve 2 Unit 7, **Impossible Foods** (Silicon Valley, California) makes burgers and **dairy** (milk products) from **plants**, not animals. The secret ingredient is **heme** (found in plants and animals, giving meat its red color and flavor). Animal farming uses **50% of Earth's land** and **25% of Earth's water**.",
+          "ar": "في الوحدة 7 من كتاب Evolve 2، تصنع شركة **Impossible Foods** البرغر ومنتجات الألبان (**dairy**) من **النباتات** لا الحيوانات. المكوّن السري هو **heme** الذي يعطي اللحم لونه الأحمر ونكهته. وتستهلك تربية الحيوانات **50% من أراضي الأرض** و**25% من مياهها**.",
+          "src": { "file": "evolve2-f07", "page": "23-24" }
+        },
+        {
+          "type": "example",
+          "title": "Bank Passage 2: My Day at Al Dhafra Festival",
+          "titleAr": "قطعة البنك 2: يومي في مهرجان الظفرة",
+          "text": "I got up early this morning and left my tent to start my day at the Al Dhafra Festival. First, I walked to the souq to have breakfast. The food tasted great! After that, I went to look at the old cars. They were beautiful, and many people were taking photos of them. Soon, I heard that a camel race was about to begin, so I joined the crowd and went to watch it. We were all very excited. Camels can run much faster than I expected!\nAfter the race, I visited some other events. There was a sheep beauty contest. I don't know much about sheep, but it was interesting to watch. Then I saw some falcons. These birds are very famous in this region. They fly high into the sky and then return to their owners' hands. It was amazing to see. Later, I went back to the souq for lunch. It was very crowded, but everyone seemed happy. Before leaving, I booked a desert horse-riding tour for tomorrow. A guide will take us. I really love this festival!",
+          "ar": "استيقظت مبكراً هذا الصباح وغادرت خيمتي لأبدأ يومي في مهرجان الظفرة. أولاً، مشيت إلى السوق لتناول الإفطار، وكان طعم الطعام رائعاً! بعد ذلك، ذهبت لمشاهدة السيارات القديمة؛ كانت جميلة وكان كثير من الناس يلتقطون الصور لها. وسرعان ما سمعت أن سباق الهجن على وشك أن يبدأ، فانضممت إلى الحشد وذهبت لمشاهدته. كنا جميعاً متحمسين جداً؛ فالإبل تستطيع الركض أسرع بكثير مما توقعت!\nبعد السباق، زرت فعاليات أخرى. كانت هناك مسابقة لجمال الأغنام؛ لا أعرف الكثير عن الأغنام لكن مشاهدتها كانت ممتعة. ثم رأيت بعض الصقور، وهذه الطيور مشهورة جداً في هذه المنطقة؛ فهي تحلق عالياً في السماء ثم تعود إلى أيدي أصحابها، وكان مشهداً مذهلاً. لاحقاً، عدت إلى السوق لتناول الغداء، وكان مزدحماً جداً لكن الجميع بدوا سعداء. وقبل المغادرة، حجزت جولة ركوب خيل في الصحراء للغد سيأخذنا فيها مرشد. أنا حقاً أحب هذا المهرجان!",
+          "explain": "Key exam answers: (1) Old cars = They are beautiful; (2) Why camel race was exciting = The camels ran faster than expected; (3) Most traditional activity = Watching falcons; (4) Why mention crowded souq = To show how popular the festival is.",
+          "explainAr": "أهم إجابات الاختبار: (1) السيارات القديمة جميلة (beautiful)؛ (2) سباق الهجن كان مثيراً لأن الإبل ركضت أسرع مما توقع؛ (3) النشاط الأكثر تراثية وتقليدية هو مشاهدة الصقور (watching falcons)؛ (4) ذكر ازدحام السوق لإظهار مدى شعبية المهرجان.",
+          "src": { "file": "evolve2-f08", "page": 63 }
+        },
+        {
+          "type": "example",
+          "title": "Bank Passage 3: PETRA – THE ROSE CITY",
+          "titleAr": "قطعة البنك 3: البتراء – المدينة الوردية",
+          "text": "Petra is the most famous place to visit in Jordan. Many tourists go there every year. The city is special because its buildings are carved from pink rock in the mountains. Almost one million people visit Petra each year. Petra is in the south of Jordan. It takes about three hours to drive there from Amman, and about two hours from Aqaba. You can travel by car or bus. Many visitors also join tours that offer one-day trips from Amman or Aqaba.\nThe most famous place in Petra is the Treasury. But there are many other beautiful buildings to see, such as the Royal Tombs, and the Great Temple. Petra is also a popular place for walking. There are eight walking paths. The Main Trail is the most popular. It is about 4.3 km long and takes about one and a half hours. You can decide how long you want to stay. If you only want to see the Treasury, two or three hours is enough. But if you want to see everything, you need one or two full days. Tickets cost 50 JD for one day, 55 JD for two days, and 60 JD for three days. Children under 12 do not pay.",
+          "ar": "البتراء هي أشهر مكان للزيارة في الأردن، ويزورها الكثير من السياح كل عام. تتميز المدينة بأن مبانيها منحوتة في الصخر الوردي داخل الجبال، ويزورها قرابة مليون شخص سنوياً. تقع البتراء في جنوب الأردن، وتستغرق القيادة إليها حوالي ثلاث ساعات من عمّان، وحوالي ساعتين من العقبة. يمكنك السفر بالسيارة أو الحافلة، كما ينضم كثير من الزوار إلى جولات سياحية تقدم رحلات ليوم واحد من عمّان أو العقبة.\nأشهر معلم في البتراء هو الخزنة، ولكن هناك مبانٍ جميلة أخرى مثل المقابر الملكية والمعبد الكبير. وتعد البتراء مكاناً شهيراً للمشي، حيث توجد ثمانية مسارات للمشي، أشهرها المسار الرئيسي الذي يبلغ طوله حوالي 4.3 كم ويستغرق ساعة ونصف. يمكنك اختيار مدة إقامتك: إذا أردت رؤية الخزنة فقط فساعتان أو ثلاث كافية، أما لرؤية كل شيء فتحتاج إلى يوم أو يومين كاملين. تبلغ تكلفة التذاكر 50 ديناراً أردنياً ليوم واحد، و55 ديناراً ليومين، و60 ديناراً لثلاثة أيام، بينما يدخل الأطفال دون سن 12 مجاناً.",
+          "explain": "Key exam answers: (1) Location = In the south of Jordan; (2) Why join tours = They offer easy one-day trips; (3) Ticket price vs. days = More days cost a little more (50 JD → 55 JD → 60 JD); (4) Children under 12 = free entry (they do not pay for tickets).",
+          "explainAr": "أهم إجابات الاختبار: (1) الموقع في جنوب الأردن؛ (2) ينضم الزوار للجولات لأنها توفر رحلات سهلة ليوم واحد؛ (3) العلاقة بين السعر والأيام: زيادة الأيام تزيد السعر قليلاً (50 ثم 55 ثم 60)؛ (4) الأطفال تحت 12 سنة لا يدفعون ثمن التذاكر.",
+          "src": { "file": "evolve2-f08", "page": 64 }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Cultural & Travel Passages Comparison",
+          "columns": ["Al Dhafra Festival (Bank P2)", "Petra – The Rose City (Bank P3)"],
+          "rows": [
+            { "label": "Setting", "cells": ["Desert festival (tent, souq)", "South of Jordan (pink rock mountains)"] },
+            { "label": "Highlights", "cells": ["Old cars, camel race, sheep contest, falcons", "Treasury, Royal Tombs, Great Temple, 8 walking paths"] },
+            { "label": "Key Numbers", "cells": ["Morning to lunch; tomorrow horse-riding tour", "~1 million visitors/yr; 4.3 km trail; 50/55/60 JD; under 12 free"] }
+          ],
+          "src": { "file": "evolve2-f08", "page": "63-64" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Bank Passage 1 (The 'No-Meat' Burger), what does the professor say is the most important issue?",
+          "qAr": "في قطعة البنك 1 (برغر بدون لحم)، ما هي أهم قضية بالنسبة للبروفيسور؟",
+          "options": ["Making expensive burgers", "Helping the planet", "Selling new foods for the market", "Stopping people from eating beef"],
+          "optionsAr": ["صنع برغر باهظ الثمن", "مساعدة الكوكب", "بيع أطعمة جديدة للسوق", "منع الناس من أكل اللحم البقري"],
+          "answer": 1,
+          "explain": "The professor explicitly says: 'From my point of view, it's all about helping the planet.'",
+          "explainAr": "صرح البروفيسور بوضوح أن الأمر كله يتعلق بمساعدة الكوكب (helping the planet).",
+          "src": { "file": "evolve2-f08", "page": 62 }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Bank Passage 2 (Al Dhafra Festival), what did the writer book for tomorrow?",
+          "qAr": "في قطعة البنك 2 (مهرجان الظفرة)، ماذا حجز الكاتب للغد؟",
+          "options": ["A camel race", "A desert horse-riding tour", "A sheep contest", "An old car show"],
+          "optionsAr": ["سباق هجن", "جولة ركوب خيل في الصحراء", "مسابقة أغنام", "معرض سيارات قديمة"],
+          "answer": 1,
+          "explain": "At the end of the passage: 'Before leaving, I booked a desert horse-riding tour for tomorrow.'",
+          "explainAr": "ذكر الكاتب في نهاية النص أنه حجز جولة ركوب خيل في الصحراء للغد.",
+          "src": { "file": "evolve2-f08", "page": 63 }
+        },
+        {
+          "id": "c9",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Bank Passage 3 (Petra), how much does a two-day ticket cost?",
+          "qAr": "في قطعة البنك 3 (البتراء)، كم تبلغ تكلفة تذكرة اليومين؟",
+          "options": ["50 JD", "55 JD", "60 JD", "Free for everyone"],
+          "optionsAr": ["50 ديناراً أردنياً", "55 ديناراً أردنياً", "60 ديناراً أردنياً", "مجانية للجميع"],
+          "answer": 1,
+          "explain": "The passage states: 'Tickets cost 50 JD for one day, 55 JD for two days, and 60 JD for three days.'",
+          "explainAr": "يذكر النص: 50 ديناراً ليوم واحد، 55 ديناراً ليومين، و60 ديناراً لثلاثة أيام.",
+          "src": { "file": "evolve2-f08", "page": 64 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Final Exam Bank Passages 4–6: Selfies Comments, Family Activities & Grocery Shopping",
+      "titleAr": "قطع بنك الفاينل 4–6: تعليقات السيلفي، الأنشطة العائلية في السعودية، والتسوق للبقالة",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Bank Passage 6: Selfies Infographic Comments",
+          "titleAr": "قطعة البنك 6: تعليقات إنفوجرافيك السيلفي",
+          "text": "**Comment 1:** I loved this infographic! It's so good to see what real people say about selfies. I think it's interesting that so many of us take selfies when we are alone – 52%! I also can't believe that more men than women take selfies! Are you sure?\n**Comment 2:** I take selfies all the time, but I've never stopped to think about them. This infographic has so much interesting information. I always thought people just took selfies when they looked good. I was surprised that the top reasons were when they feel good or happy!\n**Comment 3:** This infographic is such a waste of time. 32% add a silly mustache! 16% take selfies in front of the mirror! Who cares? Can we have some real information, please?",
+          "ar": "**التعليق 1:** أحببت هذا الإنفوجرافيك! من الرائع رؤية ما يقوله الناس الحقيقيون عن السيلفي. أعتقد أنه من المثير للاهتمام أن الكثير منا يلتقطون السيلفي عندما نكون بمفردنا – 52%! ولا أصدق أيضاً أن الرجال يلتقطون سيلفي أكثر من النساء! هل أنتم متأكدون؟\n**التعليق 2:** ألتقط السيلفي طوال الوقت، لكنني لم أتوقف أبداً للتفكير فيه. يحتوي هذا الإنفوجرافيك على الكثير من المعلومات المثيرة. كنت أظن دائماً أن الناس يلتقطون السيلفي فقط عندما يبدو مظهرهم جيداً، وتفاجأت أن أهم الأسباب هي عندما يشعرون بالارتياح أو السعادة!\n**التعليق 3:** هذا الإنفوجرافيك مضيعة للوقت! 32% يضيفون شارباً مضحكاً! 16% يلتقطون سيلفي أمام المرآة! من يهتم؟ هل يمكننا الحصول على معلومات حقيقية من فضلكم؟",
+          "explain": "Key exam answers: (1) What we do alone = take selfies (52%); (2) Comment 3 (last paragraph) = negative ('waste of time', 'Who cares?'); (3) Top reason for selfies = when people feel good or happy. (Textbook infographic p. 114: 174 friends surveyed; 64% males vs. 36% females.)",
+          "explainAr": "أهم إجابات الاختبار: (1) عندما نكون بمفردنا نلتقط السيلفي بنسبة 52%؛ (2) التعليق الثالث (الفقرة الأخيرة) سلبي (negative)؛ (3) أهم سبب لالتقاط السيلفي هو الشعور بالارتياح أو السعادة.",
+          "src": [
+            { "file": "evolve2-f08", "page": 67 },
+            { "file": "evolve2-f07", "page": "38-39" }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Bank Passage 8: Family Activities in Saudi Arabia",
+          "titleAr": "قطعة البنك 8: الأنشطة العائلية في المملكة العربية السعودية",
+          "text": "In Saudi Arabia, there are lots of interesting things for families to do. For example, in my family, we really enjoy visiting my grandparents for delicious meals and to share news. We also like to go into the desert for picnics. It's such a beautiful place! Sometimes we go off-roading in the sand dunes, too. My brothers say they do it for fun, but I don't like it. I think it's scary and a little dangerous.\nOn weekends, we sometimes drive to farms to get away from the city and see the animals. We play soccer, badminton, or basketball for fun and a bit of exercise. And if we stay in the city, well, there's always shopping, of course! It's nice to go to a big mall to buy food or clothes and perhaps have lunch.",
+          "ar": "في المملكة العربية السعودية، هناك الكثير من الأنشطة الممتعة التي يمكن للعائلات القيام بها. على سبيل المثال، في عائلتي، نستمتع كثيراً بزيارة جدي وجدتي لتناول وجبات لذيذة وتبادل الأخبار. كما نحب الذهاب إلى الصحراء للنزهات؛ إنه مكان جميل جداً! وأحياناً نذهب للتطعيس في الكثبان الرملية أيضاً. يقول إخوتي إنهم يفعلون ذلك للمتعة، لكنني لا أحبه؛ أعتقد أنه مخيف وخطير قليلاً.\nفي عطلات نهاية الأسبوع، نقود أحياناً إلى المزارع للابتعاد عن المدينة ورؤية الحيوانات. ونلعب كرة القدم أو كرة الريشة أو كرة السلة للمتعة وبعض التمرين. وإذا بقينا في المدينة، فهناك دائماً التسوق بالطبع! من الجميل الذهاب إلى مول كبير لشراء الطعام أو الملابس وربما تناول الغداء.",
+          "explain": "Key exam answers: (1) Doesn't like = going off-road; (2) Thinks it's unsafe (= dangerous) to visit = the sand dunes; (3) Synonym trap: 'soccer' in text = 'play football' in options!; (4) Why visit farms = to see the animals.",
+          "explainAr": "أهم إجابات الاختبار: (1) لا يحب الكاتب التطعيس (going off-road)؛ (2) يرى الكثبان الرملية غير آمنة (unsafe = dangerous)؛ (3) فخ المرادفات: soccer في النص تعني play football في الخيارات؛ (4) يزورون المزارع لرؤية الحيوانات.",
+          "src": { "file": "evolve2-f08", "page": 69 }
+        },
+        {
+          "type": "example",
+          "title": "Bonus Bank Passage 7: Grocery Shopping (Eggs)",
+          "titleAr": "قطعة إضافية من البنك 7: التسوق للبقالة (البيض)",
+          "text": "I go grocery shopping most weekends, but I don't like it. I go early, and I don't waste time. But today I went after work to get some eggs for dinner. Big mistake!\nWhen I walked in, I turned right, as most people do. Stores always put their sale items to the right. I put some cheese and some meat in my cart because they were on sale. Then I saw the desserts. All of them were on the middle shelf. Did you know that stores put expensive things on the middle shelf because that's where customers look first? I put two desserts into my cart. Then I smelled the bread. Stores know that fresh bread makes people hungry. Yep, I bought bread, too. I now had many items in my cart! On the way to the checkout, I counted 12 things but no eggs. EGGS! I almost forgot. I went to the egg shelf, but there were none left!",
+          "ar": "أذهب للتسوق للبقالة في معظم عطلات نهاية الأسبوع، لكنني لا أحب ذلك. أذهب مبكراً ولا أضيع الوقت. لكن اليوم ذهبت بعد العمل لشراء بعض البيض للعشاء. كان خطأً كبيراً!\nعندما دخلت، اتجهت يميناً كما يفعل معظم الناس. تضع المتاجر دائماً السلع المخفضة على اليمين، فوضعت بعض الجبن واللحم في عربتي لأنها كانت مخفضة. ثم رأيت الحلويات، وكلها كانت على الرف الأوسط. هل تعلم أن المتاجر تضع الأشياء الغالية على الرف الأوسط لأنه المكان الذي ينظر إليه الزبائن أولاً؟ وضعت قطعتين من الحلوى في عربتي. ثم شممت رائحة الخبز؛ فالمتاجر تعلم أن الخبز الطازج يجعل الناس يشعرون بالجوع، فنعم اشتريت خبزاً أيضاً. أصبح في عربتي أشياء كثيرة! وفي طريقي إلى صندوق الدفع، عددت 12 غرضاً دون بيض! البيض! كدت أنسى. ذهبت إلى رف البيض، لكن لم يبقَ منه شيء!",
+          "explain": "Key exam answers: (1) Went shopping to buy eggs = after work; (2) Correct sentence = The writer goes shopping on weekends; (3) The writer didn't buy = eggs (there were none left!); (4) Why sale items are on the right = because most customers turn to the right.",
+          "explainAr": "أهم إجابات الاختبار: (1) ذهب لشراء البيض بعد العمل (after work)؛ (2) الجملة الصحيحة أنه يتسوق عادةً في عطلة نهاية الأسبوع؛ (3) لم يشترِ البيض (eggs) لأنه نفد؛ (4) توضع العروض على اليمين لأن أغلب المتسوقين يتجهون يميناً.",
+          "src": { "file": "evolve2-f08", "page": 68 }
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "High-Frequency Synonym Traps in ELIE1201 Reading",
+          "titleAr": "أكثر فخاخ المرادفات تكراراً في قراءة ELIE1201",
+          "text": "- **worse than** (Passage 3) = **not as good as**\n- **popular** (Passage 6) = **common**\n- **dangerous** (Bank Passage 8) = **unsafe**\n- **soccer** (Bank Passage 8) = **football**\n- **teaching program manager** (Passage 2) = **Omar's boss**",
+          "ar": "- **worse than** (أسوأ من) = **not as good as** (ليس بجودة)\n- **popular** (منتشر/شائع) = **common** (شائع)\n- **dangerous** (خطير) = **unsafe** (غير آمن)\n- **soccer** = **football** (كرة القدم)\n- **teaching program manager** = **Omar's boss** (مدير عمر في العمل)",
+          "src": { "file": "evolve2-f08", "page": "16-26" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Bank Passage 6 (Selfies Comments), what percentage of people take selfies in front of the mirror?",
+          "qAr": "في قطعة البنك 6 (تعليقات السيلفي)، ما نسبة الأشخاص الذين يلتقطون السيلفي أمام المرآة؟",
+          "options": ["52%", "32%", "16%", "64%"],
+          "optionsAr": ["52%", "32%", "16%", "64%"],
+          "answer": 2,
+          "explain": "Comment 3 states: '16% take selfies in front of the mirror!' (52% take selfies alone; 32% add a silly mustache).",
+          "explainAr": "يذكر التعليق 3 أن 16% يلتقطون السيلفي أمام المرآة (بينما 52% بمفردهم و32% يضيفون شارباً مضحكاً).",
+          "src": { "file": "evolve2-f08", "page": 67 }
+        },
+        {
+          "id": "c11",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "In Bank Passage 7 (Grocery Shopping), why do stores put expensive items on the middle shelf?",
+          "qAr": "في قطعة البنك 7 (التسوق للبقالة)، لماذا تضع المتاجر الأشياء الغالية على الرف الأوسط؟",
+          "options": ["Because they are on sale", "Because that's where customers look first", "Because fresh bread is there", "Because there are no eggs left"],
+          "optionsAr": ["لأنها مخفضة السعر", "لأنه المكان الذي ينظر إليه الزبائن أولاً", "لأن الخبز الطازج هناك", "لأنه لم يبقَ بيض"],
+          "answer": 1,
+          "explain": "The passage explains: 'stores put expensive things on the middle shelf because that's where customers look first.'",
+          "explainAr": "يذكر النص أن المتاجر تضع الأشياء الغالية على الرف الأوسط لأنه أول مكان ينظر إليه الزبائن.",
+          "src": { "file": "evolve2-f08", "page": 68 }
+        },
+        {
+          "id": "c12",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Bank Passage 8 (Family Activities in Saudi Arabia), the writer loves going off-roading in the sand dunes.",
+          "qAr": "في قطعة البنك 8 (الأنشطة العائلية في السعودية)، يحب الكاتب التطعيس في الكثبان الرملية.",
+          "answer": false,
+          "whyWrong": "The writer says: 'My brothers say they do it for fun, but I don't like it. I think it's scary and a little dangerous.'",
+          "explain": "The writer's brothers enjoy off-roading, but the writer does NOT like it because it is scary and a little dangerous.",
+          "explainAr": "إخوة الكاتب يحبون التطعيس، أما الكاتب نفسه فلا يحبه لأنه يراه مخيفاً وخطيراً قليلاً.",
+          "src": { "file": "evolve2-f08", "page": 69 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Practice Exam Passages (1–6):** Save Money Tips (evening sales, borrow vs. buy), Letter to Omar (2 years near Cape Town, bring photos & medicine), Mike in Berlin (interview 1 month ago, worse weather, friendly coworkers), First Impressions (few seconds, body language, loud voice = strong personality), Comfort Food (chicken soup = quick & popular, classic = chicken + onion), Escape Rooms in Jeddah (elevator fear at age 5, helped by college friends).",
+        "**Final Exam Bank Passages:** No-Meat Burger (helping the planet, eat less chicken), Al Dhafra Festival (old cars beautiful, camels fast, falcons traditional, crowded souq = popular), Petra (south of Jordan, 50/55/60 JD, under 12 free), Selfies Comments (52% alone, Comment 3 negative, top reason = feel good/happy), Grocery Shopping (went after work, didn't buy eggs), Family Activities in KSA (dislikes off-roading, sand dunes unsafe, soccer = football, farms = animals)."
+      ],
+      "itemsAr": [
+        "**قطع الاختبار التجريبي (1–6):** نصائح توفير المال (التخفيضات مساءً، الاستعارة أفضل من الشراء)، رسالة عمر (سنتان قرب كيب تاون، صور ودواء)، مايك في برلين (مقابلة قبل شهر، طقس أسوأ، زملاء ودودون)، الانطباعات الأولى (ثوانٍ قليلة، لغة الجسد، الصوت العالي = شخصية قوية)، الطعام المريح (حساء الدجاج سريع ومشهور، دجاج وبصل)، غرف الهروب في جدة (خوف المصعد بعمر 5 سنوات، ساعده أصدقاء الجامعة).",
+        "**قطع بنك الفاينل:** برغر بدون لحم (مساعدة الكوكب، أكل دجاج أقل)، مهرجان الظفرة (سيارات قديمة جميلة، هجن سريعة، صقور تراثية، سوق مزدحم = شعبية)، البتراء (جنوب الأردن، 50/55/60 دينار، تحت 12 مجاناً)، تعليقات السيلفي (52% بمفردهم، التعليق 3 سلبي، السبب الأول السعادة)، التسوق للبقالة (بعد العمل، لم يشترِ البيض)، الأنشطة العائلية بالسعودية (يكره التطعيس، الكثبان غير آمنة، soccer=football، المزارع للحيوانات)."
+      ],
+      "src": { "file": "evolve2-f08", "page": "14-69" }
+    }
+  ],
+  "glossary": [
+    { "term": "comfort food", "def": "A special dish you eat anytime you feel sad or worried.", "ar": "طعام مريح (يُشعر بالسعادة والدفء)", "src": { "file": "evolve2-f08", "page": 18 } },
+    { "term": "body language", "def": "The way you stand and use your hands, arms, and feet to convey a message.", "ar": "لغة الجسد", "src": { "file": "evolve2-f08", "page": 18 } },
+    { "term": "escape room", "def": "A puzzle room where a group works together to solve clues and get out.", "ar": "غرفة الهروب (لعبة ألغاز جماعية)", "src": { "file": "evolve2-f08", "page": 20 } },
+    { "term": "dairy", "def": "Milk products, or food made from milk.", "ar": "منتجات الألبان ومشتقات الحليب", "src": { "file": "evolve2-f07", "page": 23 } },
+    { "term": "heme", "def": "An ingredient found in plants and animals that gives raw beef its red color and meat flavor.", "ar": "مادة الهيم (تعطي اللحم لونه ونكهته)", "src": { "file": "evolve2-f07", "page": 23 } },
+    { "term": "souq", "def": "A traditional market where people buy food and local goods.", "ar": "سوق تقليدي", "src": { "file": "evolve2-f08", "page": 63 } },
+    { "term": "falcons", "def": "Traditional hunting birds famous in the Gulf region that fly high and return to their owners' hands.", "ar": "صقور", "src": { "file": "evolve2-f08", "page": 63 } },
+    { "term": "carved", "def": "Cut or shaped out of solid material such as pink mountain rock (Petra).", "ar": "منحوت (في الصخر)", "src": { "file": "evolve2-f08", "page": 64 } },
+    { "term": "off-roading", "def": "Driving a vehicle off regular roads, such as in desert sand dunes.", "ar": "التطعيس / القيادة خارج الطرق المعبدة", "src": { "file": "evolve2-f08", "page": 69 } },
+    { "term": "sand dunes", "def": "Hills of sand formed by wind in the desert.", "ar": "الكثبان الرملية", "src": { "file": "evolve2-f08", "page": 69 } },
+    { "term": "infographic", "def": "A visual display combining images and data/statistics (e.g., Selfies in Numbers).", "ar": "إنفوجرافيك (رسم بياني معلوماتي)", "src": { "file": "evolve2-f08", "page": 67 } },
+    { "term": "sale items", "def": "Products offered at a reduced/discounted price in a store.", "ar": "السلع المخفضة", "src": { "file": "evolve2-f08", "page": 68 } }
+  ],
+  "dontForget": [
+    { "text": "Always read the questions BEFORE reading the passage, and underline names, numbers, and percentages.", "ar": "اقرأ الأسئلة دائماً قبل قراءة القطعة، وضع خطاً تحت الأسماء والأرقام والنسب المئوية.", "src": { "file": "evolve2-f07", "page": 44 } },
+    { "text": "In negative questions (NOT true / INCORRECT / didn't), three options match the text and only ONE contradicts it.", "ar": "في الأسئلة المنفية (NOT true / INCORRECT / didn't)، ثلاثة خيارات تطابق النص وخيار واحد فقط يناقضه.", "src": { "file": "evolve2-f08", "page": 20 } },
+    { "text": "In the Grocery Shopping passage, the writer went for eggs but did NOT buy eggs because there were none left.", "ar": "في قطعة التسوق للبقالة، ذهب الكاتب لشراء البيض لكنه لم يشترِ البيض لأنه كان قد نفد تماماً.", "src": { "file": "evolve2-f08", "page": 68 } },
+    { "text": "In Mike in Berlin, he had the interview one month ago, started work TODAY, and is NOT going to buy shoes.", "ar": "في قطعة مايك في برلين، أجرى المقابلة قبل شهر، وبدأ العمل اليوم، ولن يشتري أحذية.", "src": { "file": "evolve2-f08", "page": "16-17" } },
+    { "text": "Watch out for exam synonyms: worse than = not as good as; popular = common; dangerous = unsafe; soccer = football.", "ar": "انتبه لمرادفات الاختبار: worse than = not as good as؛ وpopular = common؛ وdangerous = unsafe؛ وsoccer = football.", "src": { "file": "evolve2-f08", "page": "17-69" } },
+    { "text": "In Selfies Comments, 52% take selfies alone, Comment 3 is negative ('Who cares?'), and the top reason is feeling good or happy.", "ar": "في تعليقات السيلفي: 52% يلتقطونها بمفردهم، والتعليق الثالث سلبي، وأهم سبب هو الشعور بالسعادة والارتياح.", "src": { "file": "evolve2-f08", "page": 67 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 1: Top Tips to Save Money] What does the \"one in, one out\" rule suggest?",
+      "qAr": "[القطعة 1: نصائح توفير المال] ماذا تقترح قاعدة «واحدة تدخل، واحدة تخرج»؟",
+      "options": ["Give away or sell an old item when you buy a new one", "Exchange your clothes at the store", "Buy only clothes that are on sale", "Only buy clothes in pairs"],
+      "optionsAr": ["التبرع بقطعة قديمة أو بيعها عند شراء قطعة جديدة", "استبدال ملابسك في المتجر", "شراء الملابس المخفضة فقط", "شراء الملابس في أزواج فقط"],
+      "answer": 0,
+      "whyWrong": { "1": "The tip says sell or give away an old one, not exchange it at the store.", "2": "It does not restrict you to sale items.", "3": "It is about replacing one item with another, not buying in pairs." },
+      "explain": "Tip 1 directly states: 'One in, one out. When you buy a new shirt, sell or give away an old one.'",
+      "explainAr": "تنص النصيحة الأولى صراحة على بيع أو التبرع بقميص قديم عند شراء قميص جديد.",
+      "src": { "file": "evolve2-f08", "page": 15 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "understanding",
+      "q": "[Passage 1: Top Tips to Save Money] Why should you avoid buying snacks at the movie theater?",
+      "qAr": "[القطعة 1: نصائح توفير المال] لماذا يجب تجنب شراء الوجبات الخفيفة من السينما؟",
+      "options": ["You can't take snacks into the theater", "The snacks are often too salty", "They are cheaper at a store", "The theater doesn't sell snacks"],
+      "optionsAr": ["لا يمكنك إدخال الوجبات الخفيفة للسينما", "الوجبات الخفيفة غالباً مالحة جداً", "لأنها أرخص في المتجر", "السينما لا تبيع وجبات خفيفة"],
+      "answer": 2,
+      "whyWrong": { "0": "Tip 2 advises buying snacks before going to the theater.", "1": "Saltiness is never mentioned.", "3": "The theater does sell snacks, which is why the tip says not to buy them there." },
+      "explain": "Tip 2 is about saving money: buying snacks at a store before the movie saves money because they are cheaper than at the theater.",
+      "explainAr": "النصيحة 2 تهدف لتوفير المال لأن الوجبات الخفيفة في المتجر أرخص من السينما.",
+      "src": { "file": "evolve2-f08", "page": 15 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "[Passage 1: Top Tips to Save Money] According to the passage, why is a \"2-for-1\" deal not always a good idea?",
+      "qAr": "[القطعة 1: نصائح توفير المال] وفقاً للنص، لماذا لا يكون عرض «2 بسعر 1» فكرة جيدة دائماً؟",
+      "options": ["The items are often expired", "You must return one of the items", "Stores raise the price later", "You may spend money on something you don't need"],
+      "optionsAr": ["المنتجات غالباً منتهية الصلاحية", "يجب عليك إرجاع أحد المنتجين", "ترفع المتاجر السعر لاحقاً", "قد تنفق مالاً على شيء لا تحتاجه"],
+      "answer": 3,
+      "explain": "Tip 3 explains: 'If you didn't need all those chips, then you paid $2.00 for something that you didn't really want.'",
+      "explainAr": "توضح النصيحة 3 أنك إذا لم تكن بحاجة للكمية الإضافية فأنت تدفع مالاً مقابل شيء لا تريده حقاً.",
+      "src": { "file": "evolve2-f08", "page": 15 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 1: Top Tips to Save Money] When is the best time to go grocery shopping, according to the tips?",
+      "qAr": "[القطعة 1: نصائح توفير المال] ما هو أفضل وقت للتسوق للبقالة وفقاً للنصائح؟",
+      "options": ["Early in the morning", "In the evening", "On weekends only", "At lunchtime"],
+      "optionsAr": ["في الصباح الباكر", "في المساء", "في عطلات نهاية الأسبوع فقط", "وقت الغداء"],
+      "answer": 1,
+      "explain": "Tip 6 states: 'Go grocery shopping in the evening. That's when supermarkets have sales on many items.'",
+      "explainAr": "تنص النصيحة 6 على التسوق في المساء لأن المتاجر تقدم تخفيضات حينها.",
+      "src": { "file": "evolve2-f08", "page": 15 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 2: Letter to Omar] Where is Omar going to work?",
+      "qAr": "[القطعة 2: رسالة إلى عمر] أين سيعمل عمر؟",
+      "options": ["In a city in South Africa", "In a village near Cape Town", "In a large school in Johannesburg", "In a hospital near Cape Town"],
+      "optionsAr": ["في مدينة بجنوب أفريقيا", "في قرية بالقرب من كيب تاون", "في مدرسة كبيرة بجوهانسبرغ", "في مستشفى قرب كيب تاون"],
+      "answer": 1,
+      "explain": "The letter states: 'For two years, you will stay in a village near Cape Town. You'll teach the children in the small school there.'",
+      "explainAr": "تذكر الرسالة أنه سيقيم في قرية قرب كيب تاون ويدرّس في المدرسة الصغيرة هناك.",
+      "src": { "file": "evolve2-f08", "page": 16 }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "understanding",
+      "q": "[Passage 2: Letter to Omar] Who wrote this letter, and where will he meet Omar?",
+      "qAr": "[القطعة 2: رسالة إلى عمر] من كتب هذه الرسالة، وأين سيلتقي بعمر؟",
+      "options": ["Omar's relative — at home", "Omar's boss (teaching program manager) — at the airport in Cape Town", "Omar's teacher — in the college", "Omar's family — in a village"],
+      "optionsAr": ["قريب عمر — في المنزل", "رئيس عمر (مدير برنامج التدريس) — في مطار كيب تاون", "معلم عمر — في الجامعة", "عائلة عمر — في قرية"],
+      "answer": 1,
+      "explain": "Salim says: 'I'm the teaching program manager' (Omar's boss) and 'I'll meet you at the airport in Cape Town in a few days.'",
+      "explainAr": "سالم هو مدير برنامج التدريس (رئيس عمر في العمل)، وسيقابله في مطار كيب تاون.",
+      "src": { "file": "evolve2-f08", "page": 65 }
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 2: Letter to Omar] Why should Omar bring photos, and what should he NOT forget to bring?",
+      "qAr": "[القطعة 2: رسالة إلى عمر] لماذا يجب أن يحضر عمر صوراً، وما الشيء الذي يجب ألا ينساه؟",
+      "options": ["To decorate the classroom — snacks", "To remember his family — medicine", "To sell them at the market — a passport photo", "To show the students — a musical instrument"],
+      "optionsAr": ["لتزيين الفصل — وجبات خفيفة", "لتذكر عائلته — الدواء", "لبيعها في السوق — صورة جواز سفر", "لإظهارها للطلاب — آلة موسيقية"],
+      "answer": 1,
+      "explain": "The letter says: 'you're going to miss your family, so bring photos. It's important to remember them. Also, don't forget your medicine, you will need it.'",
+      "explainAr": "تنص الرسالة على إحضار الصور لتذكر عائلته، وعدم نسيان الدواء لأنه سيحتاج إليه.",
+      "src": { "file": "evolve2-f08", "page": 16 }
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 3: Mike in Berlin] Mike ________ a month ago.",
+      "qAr": "[القطعة 3: مايك في برلين] مايك ________ قبل شهر.",
+      "options": ["started the job", "left his old company", "had an interview", "left Berlin"],
+      "optionsAr": ["بدأ الوظيفة", "ترك شركته القديمة", "أجرى مقابلة عمل", "غادر برلين"],
+      "answer": 2,
+      "explain": "Mike writes: 'I had an interview one month ago, and I started work today!'",
+      "explainAr": "كتب مايك: أجريت مقابلة عمل قبل شهر، وبدأت العمل اليوم.",
+      "src": { "file": "evolve2-f08", "page": 17 }
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "[Passage 3: Mike in Berlin] The weather in Berlin is ________ at home.",
+      "qAr": "[القطعة 3: مايك في برلين] الطقس في برلين ________ مما هو عليه في وطنه.",
+      "options": ["better than", "drier than", "warmer than", "not as good as"],
+      "optionsAr": ["أفضل من", "أكثر جفافاً من", "أدفأ من", "ليس بجودة"],
+      "answer": 3,
+      "explain": "Mike says: 'the weather is worse than at home – colder, wetter, windier – horrible!' 'Worse than' means 'not as good as'.",
+      "explainAr": "ذكر مايك أن الطقس أسوأ من وطنه (worse than)، وهو ما يساوي not as good as.",
+      "src": { "file": "evolve2-f08", "page": 17 }
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "[Passage 3: Mike in Berlin] The ________ he works with now are better than those in his old company, and he isn't going to buy ________.",
+      "qAr": "[القطعة 3: مايك في برلين] ________ الذين يعمل معهم الآن أفضل من شركته القديمة، وهو لن يشتري ________.",
+      "options": ["customers — gloves", "coworkers — shoes", "children — a scarf", "students — clothes"],
+      "optionsAr": ["الزبائن — قفازات", "زملاء العمل — أحذية", "الأطفال — وشاح", "الطلاب — ملابس"],
+      "answer": 1,
+      "explain": "He says 'the people are much warmer and friendlier than in my old office' (coworkers), and he plans to buy casual clothes, a scarf, and gloves — NOT shoes.",
+      "explainAr": "زملاء العمل (coworkers) أكثر دفئاً ووداً، وسيشتري ملابس كاجوال ووشاحاً وقفازات، وليس أحذية (shoes).",
+      "src": { "file": "evolve2-f08", "page": 17 }
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 4: First Impressions] We form our first impressions of people ________.",
+      "qAr": "[القطعة 4: الانطباعات الأولى] نكوّن انطباعاتنا الأولى عن الناس ________.",
+      "options": ["when they show a huge interest in us", "after spending days with them", "within a few seconds of meeting them", "after knowing them for a few hours"],
+      "optionsAr": ["عندما يظهرون اهتماماً كبيراً بنا", "بعد قضاء أيام معهم", "خلال ثوانٍ قليلة من لقائهم", "بعد معرفتهم لبضع ساعات"],
+      "answer": 2,
+      "explain": "Paragraph 1 states: 'In a few seconds, we decide if a person is kind, friendly, or interesting.'",
+      "explainAr": "تنص الفقرة الأولى: في غضون ثوانٍ قليلة نقرر نوع الشخص.",
+      "src": { "file": "evolve2-f08", "page": 18 }
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 4: First Impressions] ________ is about the way you stand and use your body parts to convey a message.",
+      "qAr": "[القطعة 4: الانطباعات الأولى] ________ تتعلق بطريقة وقوفك واستخدام أجزاء جسمك لإيصال رسالة.",
+      "options": ["Body size", "Body language", "Body weight", "Personality"],
+      "optionsAr": ["حجم الجسم", "لغة الجسد", "وزن الجسم", "الشخصية"],
+      "answer": 1,
+      "explain": "Paragraph 2 defines it: 'Body language is about the way you stand and the things you do with your hands, your arms, and your feet.'",
+      "explainAr": "تعرّف الفقرة الثانية لغة الجسد (Body language) بأنها طريقة الوقوف واستخدام اليدين والذراعين والقدمين.",
+      "src": { "file": "evolve2-f08", "page": 18 }
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "understanding",
+      "q": "[Passage 4: First Impressions] If someone speaks ________, we think the person has a strong personality; and the main idea of the text is ________.",
+      "qAr": "[القطعة 4: الانطباعات الأولى] إذا تحدث شخص ________ نعتقد أنه ذو شخصية قوية؛ والفكرة الرئيسية للنص هي ________.",
+      "options": ["softly — Our dress", "loudly — First Impressions", "slowly — First Meeting", "quietly — Our opinions"],
+      "optionsAr": ["بهدوء — ملابسنا", "بصوت عالٍ — الانطباعات الأولى", "ببطء — اللقاء الأول", "بصوت خافت — آراؤنا"],
+      "answer": 1,
+      "explain": "The passage says: 'If someone speaks in a loud way, we think the person has a strong personality.' The whole text explains how we form First Impressions.",
+      "explainAr": "التحدث بصوت عالٍ (loudly) يوحي بشخصية قوية، والفكرة الرئيسية للنص هي الانطباعات الأولى (First Impressions).",
+      "src": { "file": "evolve2-f08", "page": 18 }
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 5: A Taste of Home] According to the text, if you don't have much time, you can ________.",
+      "qAr": "[القطعة 5: الطعام المريح] وفقاً للنص، إذا لم يكن لديك وقت كافٍ، يمكنك ________.",
+      "options": ["make chicken soup", "go to a restaurant", "order food", "make fast food"],
+      "optionsAr": ["إعداد حساء الدجاج", "الذهاب إلى مطعم", "طلب الطعام", "إعداد وجبات سريعة"],
+      "answer": 0,
+      "explain": "The passage says about chicken soup: 'it's quick to make – perfect when there's not much time to cook.'",
+      "explainAr": "يذكر النص أن حساء الدجاج سريع التحضير ومثالي عند ضيق الوقت.",
+      "src": { "file": "evolve2-f08", "page": 19 }
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 5: A Taste of Home] The classic recipe of chicken soup includes chicken and ________, and what is TRUE about chicken soup?",
+      "qAr": "[القطعة 5: الطعام المريح] الوصفة الكلاسيكية لحساء الدجاج تشمل الدجاج و________، وما الحقيقة الصحيحة عنه؟",
+      "options": ["garlic — It takes a long time to make", "onion — It's very popular", "mixed vegetables — Many people don't like it", "meat — You cannot make it in different ways"],
+      "optionsAr": ["الثوم — يستغرق وقتاً طويلاً", "البصل — مشهور جداً", "خضروات مشكلة — كثيرون لا يحبونه", "اللحم — لا يمكن طبخه بطرق مختلفة"],
+      "answer": 1,
+      "explain": "The text states: 'The classic recipe includes chicken and a little onion' and 'chicken soup is probably the world's favorite comfort food' (= very popular).",
+      "explainAr": "الوصفة الكلاسيكية تشمل الدجاج والبصل، وحساء الدجاج هو الأكثر شهرة وشعبية في العالم.",
+      "src": { "file": "evolve2-f08", "page": 19 }
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Passage 6: Escape Rooms in Jeddah] The writer cried/screamed because ________, and who helped him overcome his fears?",
+      "qAr": "[القطعة 6: غرف الهروب في جدة] صرخ الكاتب وبكى لأنه ________، ومن ساعده في التغلب على مخاوفه؟",
+      "options": ["the elevator was broken — his parents", "he went up alone in the elevator — his college friends", "his parents were angry — his school friends", "his parents left him — his teachers"],
+      "optionsAr": ["المصعد كان معطلاً — والداه", "صعد وحده في المصعد — أصدقاء الجامعة", "والداه كانا غاضبين — أصدقاء المدرسة", "والداه تركاه — معلموه"],
+      "answer": 1,
+      "explain": "He jumped into the elevator, the door closed with his parents outside, and he went up alone. Later, his college friends helped him face his fear in an escape room.",
+      "explainAr": "صعد وحده في المصعد بينما كان والداه في الخارج، ولاحقاً ساعده أصدقاء الجامعة في التغلب على خوفه.",
+      "src": { "file": "evolve2-f08", "page": 20 }
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "[Passage 6: Escape Rooms in Jeddah] What is NOT true about the writer, and how are escape rooms described in Jeddah?",
+      "qAr": "[القطعة 6: غرف الهروب في جدة] ما العبارة غير الصحيحة عن الكاتب، وكيف وُصفت غرف الهروب في جدة؟",
+      "options": ["He was afraid of small spaces — expensive", "The lift accident didn't affect his life — common", "His school life was difficult — not famous", "His college friends were nice — far away from the main city"],
+      "optionsAr": ["كان يخاف الأماكن الضيقة — باهظة الثمن", "حادث المصعد لم يؤثر على حياته — شائعة/منتشرة", "حياته المدرسية كانت صعبة — غير مشهورة", "أصدقاء الجامعة كانوا لطفاء — بعيدة عن المدينة"],
+      "answer": 1,
+      "explain": "'The lift accident didn't affect his life' is FALSE because he says 'It changed my life for years.' Also, escape rooms are 'popular in Jeddah' (= common).",
+      "explainAr": "عبارة «لم يؤثر الحادث على حياته» خاطئة لأنه غيّر حياته لسنوات، وغرف الهروب شائعة (common = popular) في جدة.",
+      "src": { "file": "evolve2-f08", "page": 20 }
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Bank Passage 1: No-Meat Burger] The professor made ________, and what is one way he suggests people could help solve the problem?",
+      "qAr": "[قطعة البنك 1: برغر بدون لحم] صنع البروفيسور ________، وما إحدى الطرق التي اقترحها لحل المشكلة؟",
+      "options": ["a meat burger — Eat more chicken", "a burger made of something other than meat — Eat less chicken", "a new product for the market — Replace chicken with beef", "a step — Stop eating chicken entirely"],
+      "optionsAr": ["برغر لحم — أكل دجاج أكثر", "برغر مصنوعاً من شيء غير اللحم — أكل دجاج أقل", "منتجاً جديداً للسوق — استبدال الدجاج باللحم البقري", "خطوة — التوقف تماماً عن أكل الدجاج"],
+      "answer": 1,
+      "explain": "He made a 'No-meat' burger (made of something other than meat) and suggested: 'people can just eat less chicken.'",
+      "explainAr": "صنع برغراً من شيء آخر غير اللحم، واقترح أكل كمية أقل من الدجاج (eat less chicken).",
+      "src": { "file": "evolve2-f08", "page": 62 }
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "[Bank Passage 1: No-Meat Burger] What is this text mainly about?",
+      "qAr": "[قطعة البنك 1: برغر بدون لحم] ما الفكرة الرئيسية لهذا النص؟",
+      "options": ["The professor's goal of solving real problems with food", "Making expensive burgers", "Science and burgers", "Meat and chicken burgers"],
+      "optionsAr": ["هدف البروفيسور في حل مشكلات حقيقية عبر الغذاء", "صنع برغر باهظ الثمن", "العلم والبرغر", "برغر اللحم والدجاج"],
+      "answer": 0,
+      "explain": "The professor concludes: 'what is important is to answer a real problem, not to make new foods for the market.'",
+      "explainAr": "الفكرة الرئيسية هي هدف البروفيسور في إيجاد حل لمشكلات حقيقية (مثل حماية الكوكب) من خلال الغذاء.",
+      "src": { "file": "evolve2-f08", "page": 62 }
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Bank Passage 2: Al Dhafra Festival] What does the writer say about the old cars, and why was the camel race exciting?",
+      "qAr": "[قطعة البنك 2: مهرجان الظفرة] ماذا قال الكاتب عن السيارات القديمة، ولماذا كان سباق الهجن مثيراً؟",
+      "options": ["They are too noisy — Many people were betting money", "They are beautiful — The camels ran faster than expected", "They are difficult to find — The writer knew one of the racers", "They are not popular — It was the writer's first time at a festival"],
+      "optionsAr": ["مزعجة جداً — كثيرون كانوا يراهنون بالمال", "إنها جميلة — الإبل ركضت أسرع مما توقع", "يصعب إيجادها — الكاتب يعرف أحد المتسابقين", "غير مشهورة — كانت أول مرة للكاتب في مهرجان"],
+      "answer": 1,
+      "explain": "The text states: 'I went to look at the old cars. They were beautiful' and 'Camels can run much faster than I expected!'",
+      "explainAr": "وصف السيارات القديمة بأنها جميلة، وذكر أن الإبل ركضت أسرع بكثير مما توقع.",
+      "src": { "file": "evolve2-f08", "page": 63 }
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "[Bank Passage 2: Al Dhafra Festival] Which activity seems most traditional, and why does the writer mention the crowded souq?",
+      "qAr": "[قطعة البنك 2: مهرجان الظفرة] أي نشاط يبدو الأكثر تقليدية وتراثية، ولماذا ذكر الكاتب ازدحام السوق؟",
+      "options": ["Taking photos — To complain about noise", "Watching falcons — To show how popular the festival is", "Looking at cars — To explain why lunch was expensive", "Eating breakfast — To warn people to avoid it"],
+      "optionsAr": ["التقاط الصور — للشكوى من الضوضاء", "مشاهدة الصقور — لإظهار مدى شعبية المهرجان", "مشاهدة السيارات — لتوضيح سبب غلاء الغداء", "تناول الإفطار — لتحذير الناس من تجنبه"],
+      "answer": 1,
+      "explain": "Falcons are 'very famous in this region' (traditional heritage), and mentioning the crowded souq where 'everyone seemed happy' shows how popular the festival is.",
+      "explainAr": "مشاهدة الصقور هي الأكثر تراثية، وذكر ازدحام السوق وسعادة الناس يوضح مدى شعبية المهرجان.",
+      "src": { "file": "evolve2-f08", "page": 63 }
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Bank Passage 3: Petra] Where is Petra, and why do many people join tours?",
+      "qAr": "[قطعة البنك 3: البتراء] أين تقع البتراء، ولماذا ينضم الكثير من الناس إلى الجولات السياحية؟",
+      "options": ["In the north of Jordan — They are free for all tourists", "In the south of Jordan — They offer easy one-day trips", "On an island in the Red Sea — They give visitors free food", "In the middle of Egypt — They are the only way to enter Petra"],
+      "optionsAr": ["في شمال الأردن — لأنها مجانية لجميع السياح", "في جنوب الأردن — لأنها توفر رحلات سهلة ليوم واحد", "في جزيرة بالبحر الأحمر — لأنها تقدم طعاماً مجانياً", "في وسط مصر — لأنها الطريقة الوحيدة للدخول"],
+      "answer": 1,
+      "explain": "The passage states: 'Petra is in the south of Jordan' and 'Many visitors also join tours that offer one-day trips from Amman or Aqaba.'",
+      "explainAr": "تقع البتراء في جنوب الأردن، وينضم الزوار للجولات لأنها توفر رحلات سهلة ليوم واحد.",
+      "src": { "file": "evolve2-f08", "page": 64 }
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "[Bank Passage 3: Petra] What is the connection between ticket price and days?",
+      "qAr": "[قطعة البنك 3: البتراء] ما العلاقة بين سعر التذكرة وعدد الأيام؟",
+      "options": ["More days cost a little more", "More days are cheaper than one day", "All tickets cost the same", "Tickets are free for adults"],
+      "optionsAr": ["زيادة الأيام تكلف مبلغاً إضافياً قليلاً", "الأيام الأكثر أرخص من يوم واحد", "جميع التذاكر بنفس السعر", "التذاكر مجانية للبالغين"],
+      "answer": 0,
+      "explain": "1 day = 50 JD, 2 days = 55 JD, 3 days = 60 JD — each extra day costs only a little more (+5 JD).",
+      "explainAr": "سعر اليوم 50 ديناراً، واليومين 55، والثلاثة 60؛ أي أن زيادة الأيام ترفع السعر قليلاً فقط.",
+      "src": { "file": "evolve2-f08", "page": 64 }
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Bank Passage 6: Selfies Comments] How many of us take selfies when we are alone, and what does the last paragraph (Comment 3) show?",
+      "qAr": "[قطعة البنك 6: تعليقات السيلفي] كم نسبة من يلتقطون السيلفي بمفردهم، وماذا تظهر الفقرة الأخيرة (التعليق 3)؟",
+      "options": ["32% — more men than women take selfies", "52% — this comment is negative", "34% — people take selfies when they are happy", "55% — it's good to take selfies everywhere"],
+      "optionsAr": ["32% — الرجال يلتقطون سيلفي أكثر من النساء", "52% — هذا التعليق سلبي", "34% — الناس يلتقطون سيلفي عندما يكونون سعداء", "55% — من الجيد التقاط السيلفي في كل مكان"],
+      "answer": 1,
+      "explain": "Comment 1 says 'so many of us take selfies when we are alone – 52%!' Comment 3 calls the infographic 'a waste of time' and asks 'Who cares?', showing a negative attitude.",
+      "explainAr": "نسبة من يلتقطون السيلفي بمفردهم 52%، والتعليق الثالث سلبي لأنه يصف الإنفوجرافيك بمضيعة للوقت.",
+      "src": { "file": "evolve2-f08", "page": 67 }
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Bank Passage 7: Grocery Shopping] In order to buy some eggs, the writer went shopping ________, and at the end, the writer didn't buy ________.",
+      "qAr": "[قطعة البنك 7: التسوق للبقالة] لشراء البيض ذهب الكاتب للتسوق ________، وفي النهاية لم يشترِ ________.",
+      "options": ["early on the weekend — cheese", "after work — eggs", "late at night — bread", "before work — meat"],
+      "optionsAr": ["مبكراً في عطلة نهاية الأسبوع — الجبن", "بعد العمل — البيض", "في وقت متأخر ليلاً — الخبز", "قبل العمل — اللحم"],
+      "answer": 1,
+      "explain": "The writer says: 'today I went after work to get some eggs for dinner' and at the end 'I went to the egg shelf, but there were none left!'",
+      "explainAr": "ذهب الكاتب بعد العمل لشراء البيض، لكنه لم يشترِ البيض لأنه كان قد نفد من الرف.",
+      "src": { "file": "evolve2-f08", "page": 68 }
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "[Bank Passage 8: Family Activities in Saudi Arabia] The writer thinks it's unsafe to visit ________, and on weekends they ________, badminton, or basketball.",
+      "qAr": "[قطعة البنك 8: الأنشطة العائلية في السعودية] يعتقد الكاتب أنه من غير الآمن زيارة ________، وفي عطلة نهاية الأسبوع ________ أو كرة الريشة أو السلة.",
+      "options": ["the farms — play tennis", "the sand dunes — play football", "grandparents — go swimming", "the mall — watch TV"],
+      "optionsAr": ["المزارع — يلعبون التنس", "الكثبان الرملية — يلعبون كرة القدم", "الأجداد — يذهبون للسباحة", "المول — يشاهدون التلفاز"],
+      "answer": 1,
+      "explain": "The writer calls off-roading in the sand dunes 'scary and a little dangerous' (= unsafe), and says 'We play soccer, badminton, or basketball' (soccer = football).",
+      "explainAr": "وصف الكاتب الكثبان الرملية بأنها خطيرة (unsafe = dangerous)، وكلمة soccer في النص تعني play football.",
+      "src": { "file": "evolve2-f08", "page": 69 }
+    }
+  ]
+}

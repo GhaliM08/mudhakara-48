@@ -1,0 +1,1006 @@
+{
+  "id": "l07",
+  "subjectId": "evolve2",
+  "title": "Grammar Units 1–4: Be, Possessives, Simple Present, Demonstratives & Continuous",
+  "titleAr": "قواعد الوحدات 1–4: فعل الكينونة، الملكية، المضارع البسيط، أسماء الإشارة، والمضارع المستمر",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson brings together every core grammar structure from **Evolve 2 Units 1–4**: the verb **be** (`am / is / are`), **possessive adjectives**, **possessive pronouns**, **possessive `'s`** and **whose** (Unit 1); **simple present** for habits and routines with frequency adverbs and time phrases, plus **this / that / these / those** and **one / ones** (Unit 2); **present continuous** for actions happening now vs. **simple present** (Unit 3); and **present continuous for future plans** alongside **object pronouns** (Unit 4).",
+      "ar": "يجمع هذا الدرس جميع القواعد الأساسية في **الوحدات 1–4 من كتاب Evolve 2**: فعل الكينونة **be** (`am / is / are`)، و**صفات الملكية**، و**ضمائر الملكية**، و**`s'` الملكية** و**whose** (الوحدة 1)؛ و**المضارع البسيط** للعادات والروتين مع ظروف التكرار وعبارات الوقت، بالإضافة إلى **this / that / these / those** و**one / ones** (الوحدة 2)؛ و**المضارع المستمر** للأحداث الجارية الآن مقابل **المضارع البسيط** (الوحدة 3)؛ و**المضارع المستمر للخطط المستقبلية** إلى جانب **ضمائر المفعول به** (الوحدة 4).",
+      "src": [
+        { "file": "evolve2-f06", "page": "2-28" },
+        { "file": "evolve2-f07", "page": 1 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Unit 1: Verb be (am / is / are) & Expressing Possession",
+      "titleAr": "الوحدة 1: فعل الكينونة (be) والتعبير عن الملكية",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "1.1 Verb be: Affirmative, Negative, Questions & Short Answers",
+          "ar": "1.1 فعل الكينونة be: الإثبات، النفي، السؤال، والإجابات القصيرة"
+        },
+        {
+          "type": "p",
+          "text": "We use the verb **be** (`am`, `is`, `are`) to describe someone or something, and to say who someone is, where they are from, and how they are. In English, you **must** include `be` between the subject and the description (e.g., *I am a student*, *She is tall*, *Dubai is a multicultural city*).",
+          "ar": "نستخدم فعل الكينونة **be** (`am` و `is` و `are`) لوصف شخص أو شيء، وللإخبار عمّن يكون الشخص، ومن أين هو، وكيف حاله. في اللغة الإنجليزية **يجب** وضع فعل `be` بين الفاعل والوصف (مثل: *I am a student* و *She is tall* و *Dubai is a multicultural city*).",
+          "src": [
+            { "file": "evolve2-f06", "page": 3, "unit": "Unit 1.1" },
+            { "file": "evolve2-f07", "page": 6, "unit": "Unit 1.1" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Verb be — Forms, Contractions, Questions & Short Answers (Unit 1.1)",
+          "headers": ["Subject", "Positive (+)", "Negative (−)", "Question (?)", "Short Answers"],
+          "rows": [
+            ["I", "am / 'm (I'm a student.)", "am not / 'm not (I'm not late.)", "Am I late?", "Yes, you are. / No, you aren't."],
+            ["he / she / it", "is / 's (She's my sister.)", "is not / isn't / 's not (He isn't my boss.)", "Is he your neighbor?", "Yes, he is. / No, he isn't."],
+            ["you / we / they", "are / 're (We're close friends.)", "are not / aren't / 're not (They aren't roommates.)", "Are you from Taif?", "Yes, I am. / No, I'm not."]
+          ],
+          "rowsAr": [
+            ["I (أنا)", "am / 'm (أنا طالب)", "am not / 'm not (لستُ متأخراً)", "هل أنا متأخر؟", "نعم، أنت كذلك. / لا، لست كذلك."],
+            ["he / she / it (هو/هي/غير العاقل)", "is / 's (هي أختي)", "is not / isn't / 's not (هو ليس مديري)", "هل هو جارك؟", "نعم، هو كذلك. / لا، ليس كذلك."],
+            ["you / we / they (أنت/نحن/هم)", "are / 're (نحن أصدقاء مقربون)", "are not / aren't / 're not (هم ليسوا زملاء سكن)", "هل أنت من الطائف؟", "نعم، أنا كذلك. / لا، لست كذلك."]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "4-6", "unit": "Unit 1.1" },
+            { "file": "evolve2-f07", "page": 6, "unit": "Unit 1.1" }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Positive contraction**: Join `be` with the pronoun by adding `'` and deleting the first letter of `be` (`I am → I'm`, `she is → she's`, `they are → they're`).",
+            "**Negative contraction**: Join `be` with `not` by adding `'` and deleting the `o` from `not` (`is not → isn't`, `are not → aren't`). **Exception**: Never say *I amn't* — always say `I'm not`.",
+            "**Yes/No questions**: Move `be` to the start: `Be + Subject + Object/Complement?` (*Is Reem nice?*).",
+            "**WH questions**: `Wh + Be + Subject + ...?` (*Where are you from?* *Whose bag is this?* — in some Wh-questions, a noun comes immediately after the Wh-word).",
+            "**Short answers**: Never contract in affirmative short answers (`Yes, I am.` — NOT *Yes, I'm.*)."
+          ],
+          "itemsAr": [
+            "**الاختصار في الإثبات**: ندمج فعل `be` مع الضمير بوضع فاصلة علوية `'` وحذف أول حرف من الفعل (`I am → I'm`، `she is → she's`، `they are → they're`).",
+            "**الاختصار في النفي**: ندمج `be` مع `not` بحذف حرف `o` (`is not → isn't`، `are not → aren't`). **استثناء**: لا يوجد *I amn't* أبداً، بل نقول دائماً `I'm not`.",
+            "**أسئلة نعم/لا**: ننقل فعل `be` إلى بداية الجملة: `Be + الفاعل + التكملة؟` (*Is Reem nice?*).",
+            "**أسئلة أدوات الاستفهام (WH)**: `Wh + Be + الفاعل + ...؟` (*Where are you from?* *Whose bag is this?* — في بعض الأسئلة يأتي اسم مباشرة بعد أداة الاستفهام).",
+            "**الإجابات القصيرة**: لا نختصر أبداً في الإجابة القصيرة المثبتة (`Yes, I am.` وليس *Yes, I'm.*)."
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "4-6", "unit": "Unit 1.1" },
+            { "file": "evolve2-f07", "page": 6, "unit": "Unit 1.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "1.2 Expressing Possession: Possessive Adjectives, Pronouns, 's, Whose & Belong to",
+          "ar": "1.2 التعبير عن الملكية: صفات الملكية، ضمائر الملكية، 's، و whose و belong to"
+        },
+        {
+          "type": "table",
+          "caption": "Subject Pronouns vs. Possessive Adjectives vs. Possessive Pronouns (Unit 1.1–1.2)",
+          "headers": ["Subject Pronoun", "Possessive Adjective (+ Noun)", "Possessive Pronoun (No Noun)"],
+          "rows": [
+            ["I", "my (It's my mirror.)", "mine (It's mine.)"],
+            ["you", "your (It's your bottle.)", "yours (It's yours.)"],
+            ["he", "his (It's his brush.)", "his (It's his.)"],
+            ["she", "her (It's her gum.)", "hers (It's hers.)"],
+            ["it", "its (The cat is eating its food.)", "—"],
+            ["we", "our (It's our house.)", "ours (It's ours.)"],
+            ["they", "their (It's their umbrella.)", "theirs (It's theirs.)"]
+          ],
+          "rowsAr": [
+            ["I (أنا)", "my + اسم (إنها مرآتي)", "mine بدون اسم (إنها ملكي)"],
+            ["you (أنت)", "your + اسم (إنها زجاجتك)", "yours بدون اسم (إنها ملكك)"],
+            ["he (هو)", "his + اسم (إنها فرشاته)", "his بدون اسم (إنها ملكه)"],
+            ["she (هي)", "her + اسم (إنها علكتها)", "hers بدون اسم (إنها ملكها)"],
+            ["it (لغير العاقل)", "its + اسم (القطة تأكل طعامها)", "—"],
+            ["we (نحن)", "our + اسم (إنه منزلنا)", "ours بدون اسم (إنه ملكنا)"],
+            ["they (هم)", "their + اسم (إنها مظلتهم)", "theirs بدون اسم (إنها ملكهم)"]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": 7, "unit": "Unit 1.1" },
+            { "file": "evolve2-f07", "page": "7-9", "unit": "Unit 1.2" }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Possessive adjective + noun**: Always followed by a noun (*my book*, *her brothers*). Always choose based on the **owner** (the noun before it), not the thing owned (*Sara's brothers = her brothers*; *Ali and his wife*).",
+            "**Possessive pronoun (no noun)**: Replaces the noun and usually comes at the end (*This pen is mine.* *Is this bag yours?*). Never put a noun after it.",
+            "**Possessive `'s`**: Added to the end of nouns only (*Ali's book*, *Carlos's cousin*). For **regular plural** nouns ending in `-s`, add only an apostrophe `'` (*my parents' house*). For **irregular plural** nouns, add `'s` (*my children's toys*). With **two or more owners**, put `'s` on the last noun (*Maha and Khaled's daughter*).",
+            "**Asking about possession**: Use `Whose` (*Whose bag is this?* / *Whose is this?*) or `Who does this (bag) belong to?` (*It belongs to me.* — always use `to` after `belong`)."
+          ],
+          "itemsAr": [
+            "**صفة الملكية + اسم**: يتبعها اسم دائماً (*my book*، *her brothers*). نختارها بناءً على **المالك** وليس الشيء المملوك (*إخوان سارة = her brothers*؛ *علي وزوجته = Ali and his wife*).",
+            "**ضمير الملكية (بدون اسم)**: يحل محل الاسم ويأتي غالباً في نهاية الجملة (*This pen is mine.* *Is this bag yours?*). لا يأتي بعده اسم أبداً.",
+            "**`'s` الملكية**: تُضاف لآخر الأسماء فقط (*Ali's book*، *Carlos's cousin*). إذا كان الاسم **جمعاً منتظماً** ينتهي بـ `-s` نضيف فاصلة علوية فقط `'` (*my parents' house*). وإذا كان **جمعاً شاذاً** نضيف `'s` (*my children's toys*). وعند وجود أكثر من مالك نضع `'s` على الاسم الأخير (*Maha and Khaled's daughter*).",
+            "**السؤال عن الملكية**: نستخدم `Whose` (*Whose bag is this?* / *Whose is this?*) أو `Who does this (bag) belong to?` (*It belongs to me.* — يجب وضع `to` بعد `belong`)."
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "7-11", "unit": "Unit 1.2" },
+            { "file": "evolve2-f07", "page": "8-9", "unit": "Unit 1.2" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 1)",
+          "text": "✗ *She my sister.* → ✓ **She's my sister.** (Never drop `be`.)\n✗ *Yes, I'm.* → ✓ **Yes, I am.** (Never contract affirmative short answers.)\n✗ *They is my friends.* → ✓ **They are my friends.**\n✗ *This is my wife with their parents.* → ✓ **This is my wife with her parents.** (Owner = wife = `her`.)\n✗ *It's mine bag.* → ✓ **It's my bag. / It's mine.** (No noun after `mine`.)\n✗ *It belongs me.* → ✓ **It belongs to me.** (`belong` requires `to`.)",
+          "ar": "✗ *She my sister.* ← ✓ **She's my sister.** (لا تحذف فعل `be` أبداً.)\n✗ *Yes, I'm.* ← ✓ **Yes, I am.** (لا نختصر الإجابة القصيرة المثبتة.)\n✗ *They is my friends.* ← ✓ **They are my friends.**\n✗ *This is my wife with their parents.* ← ✓ **This is my wife with her parents.** (المالك هو الزوجة ← `her`.)\n✗ *It's mine bag.* ← ✓ **It's my bag. / It's mine.** (لا يأتي اسم بعد `mine`.)\n✗ *It belongs me.* ← ✓ **It belongs to me.** (`belong` تتطلب `to`.)",
+          "src": { "file": "evolve2-f07", "page": "7-9", "unit": "Unit 1" }
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Exam Trap: Confusable Forms",
+          "text": "• **Its ≠ It's**: `its` (no apostrophe) = belonging to it (*The city is famous for its universities.*); `it's` = *it is*.\n• **Your ≠ You're**: `your` = possessive adjective; `you're` = *you are*.\n• **Whose ≠ Who's**: `Whose` asks about possession (*Whose bag is this?*); `Who's` = *Who is* (*Who's from Al Ahmadi?*).\n• **Possessive `'s` ≠ `is`**: *John's office is big* (possession) ≠ *John's in the office* (*John is*).",
+          "ar": "• **Its ≠ It's**: كلمة `its` بدون فاصلة للملكية (*The city is famous for its universities.*)، أما `it's` فهي اختصار *it is*.\n• **Your ≠ You're**: كلمة `your` صفة ملكية، أما `you're` فهي اختصار *you are*.\n• **Whose ≠ Who's**: أداة `Whose` للسؤال عن الملكية (*Whose bag is this?*)، أما `Who's` فهي اختصار *Who is*.\n• **`'s` الملكية ≠ `is`**: جملة *John's office is big* (ملكية) تختلف عن *John's in the office* (اختصار *John is*).",
+          "src": [
+            { "file": "evolve2-f06", "page": 9, "unit": "Unit 1.1" },
+            { "file": "evolve2-f07", "page": "7-8", "unit": "Unit 1.2" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "A: Are you a student? B: Yes, I ____.",
+          "qAr": "أ: هل أنت طالب؟ ب: نعم، أنا ____.",
+          "options": ["am", "'m", "is", "are"],
+          "optionsAr": ["am", "'m", "is", "are"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "We never contract 'am' at the end of a positive short answer.",
+            "2": "'is' is used with he/she/it, not I.",
+            "3": "'are' is used with you/we/they, not I."
+          },
+          "explain": "In affirmative short answers with 'be', use the full form: 'Yes, I am.'",
+          "explainAr": "في الإجابات القصيرة المثبتة مع فعل be نستخدم الصيغة الكاملة بدون اختصار: Yes, I am.",
+          "src": { "file": "evolve2-f07", "page": 11 }
+        },
+        {
+          "id": "c2",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "The city is famous for ____ universities.",
+          "qAr": "المدينة مشهورة بـ ____ جامعاتها.",
+          "options": ["its", "it's", "their", "his"],
+          "optionsAr": ["its", "it's", "their", "his"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'it's' means 'it is', not possession.",
+            "2": "'The city' is singular (it), not plural (they).",
+            "3": "'his' is for a male person, not a city."
+          },
+          "explain": "'The city' is singular non-human (it), so its possessive adjective is 'its' (without an apostrophe).",
+          "explainAr": "كلمة The city مفرد غير عاقل (it)، لذلك صفة الملكية لها هي its بدون فاصلة علوية.",
+          "src": { "file": "evolve2-f06", "page": 8 }
+        },
+        {
+          "id": "c3",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Complete the question about ownership: ____ umbrella is this? Is it yours?",
+          "qAr": "أكمل السؤال عن الملكية: ____ umbrella is this? Is it yours?",
+          "answers": ["Whose", "whose"],
+          "explain": "Use 'Whose' (not 'Who's') to ask who something belongs to.",
+          "explainAr": "نستخدم Whose (وليس Who's) للسؤال عن صاحب الشيء.",
+          "src": { "file": "evolve2-f07", "page": 11 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Unit 2: Simple Present for Habits & Demonstratives (this/that/these/those + one/ones)",
+      "titleAr": "الوحدة 2: المضارع البسيط للعادات وأسماء الإشارة (this/that/these/those + one/ones)",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "2.1 Simple Present for Habits, Routines & Facts",
+          "ar": "2.1 المضارع البسيط للعادات والروتين والحقائق"
+        },
+        {
+          "type": "p",
+          "text": "We use the **simple present** for things you do again and again: **habits, routines, and facts** (*Ali and Omar sleep 8 hours a night.* *Julie brushes her teeth every morning.*).",
+          "ar": "نستخدم **المضارع البسيط** للأشياء التي تتكرر باستمرار: **العادات والروتين والحقائق** (*Ali and Omar sleep 8 hours a night.* *Julie brushes her teeth every morning.*).",
+          "src": [
+            { "file": "evolve2-f06", "page": 13, "unit": "Unit 2.1" },
+            { "file": "evolve2-f07", "page": 17, "unit": "Unit 2.1" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Simple Present — Forms & Short Answers (Unit 2.1)",
+          "headers": ["Subject", "Positive (+)", "Negative (−)", "Question (?)", "Short Answers"],
+          "rows": [
+            ["I / you / we / they", "base verb (I sleep 7 hours.)", "don't + base verb (I don't sleep much.)", "Do + subject + base verb? (Do you sleep a lot?)", "Yes, I do. / No, I don't."],
+            ["he / she / it", "verb + -s/-es/-ies (She sleeps 6 hours.)", "doesn't + base verb (She doesn't sleep much.)", "Does + subject + base verb? (Does she sleep a lot?)", "Yes, she does. / No, she doesn't."]
+          ],
+          "rowsAr": [
+            ["I / you / we / they", "الفعل المجرد (أنام 7 ساعات)", "don't + الفعل المجرد (لا أنام كثيراً)", "Do + الفاعل + الفعل المجرد؟", "Yes, I do. / No, I don't."],
+            ["he / she / it", "الفعل + -s/-es/-ies (هي تنام 6 ساعات)", "doesn't + الفعل المجرد (هي لا تنام كثيراً)", "Does + الفاعل + الفعل المجرد؟", "Yes, she does. / No, she doesn't."]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "14-15", "unit": "Unit 2.1" },
+            { "file": "evolve2-f07", "page": 17, "unit": "Unit 2.1" }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Spelling for `he / she / it`**: Add `-s` (*works*, *sleeps*). Add `-es` after `s, sh, ch, x, o` (*watches*, *brushes*, *does*, *goes*). Consonant + `y` → `-ies` (*study → studies*). Irregular: `have → has`.",
+            "**Infinitive rule**: After `do / does / don't / doesn't`, the main verb **must** stay in the base (infinitive) form without `-s` (*He doesn't read*, *Does Nora speak English?*).",
+            "**Information (WH) questions**: `Wh + do/does + Subject + base verb?` (*Where does he study?* *When do you wake up every day?* *How often does she exercise?*).",
+            "**Adverbs of frequency**: `always, usually, often, sometimes, never` go **before** the main verb (*I usually get up at 7.* *Ali usually walks to school.*).",
+            "**Time phrases**: Go at the **end** of the sentence or question: `every` day/week/month; `on` Monday/Sunday/the weekend; `in` the morning/the afternoon/the evening."
+          ],
+          "itemsAr": [
+            "**قواعد الإملاء مع `he / she / it`**: نضيف `-s` (*works*, *sleeps*). نضيف `-es` بعد `s, sh, ch, x, o` (*watches*, *brushes*, *does*, *goes*). إذا انتهى الفعل بحرف ساكن + `y` نحولها إلى `-ies` (*study → studies*). والفعل `have` يصبح `has`.",
+            "**قاعدة الفعل المجرد**: بعد `do / does / don't / doesn't` يجب أن يبقى الفعل في صيغته المجردة بدون `-s` (*He doesn't read*, *Does Nora speak English?*).",
+            "**أسئلة أدوات الاستفهام (WH)**: `Wh + do/does + الفاعل + الفعل المجرد؟` (*Where does he study?* *How often does she exercise?*).",
+            "**ظروف التكرار**: الكلمات `always, usually, often, sometimes, never` تأتي **قبل** الفعل الرئيسي (*I usually get up at 7.* *Ali usually walks to school.*).",
+            "**عبارات الوقت**: تأتي في **نهاية** الجملة أو السؤال: `every` مع day/week/month، و `on` مع الأيام والويكند، و `in` مع فترات اليوم (morning/afternoon/evening)."
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "13-15", "unit": "Unit 2.1" },
+            { "file": "evolve2-f07", "page": 17, "unit": "Unit 2.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "2.2 Demonstratives (this / that / these / those) & one / ones",
+          "ar": "2.2 أسماء الإشارة (this / that / these / those) وضمير التعويض (one / ones)"
+        },
+        {
+          "type": "table",
+          "caption": "Demonstratives & one / ones — Distance and Number (Unit 2.2)",
+          "headers": ["Number", "Near You (قريب)", "Far From You (بعيد)", "Verb Agreement"],
+          "rows": [
+            ["Singular (1 thing)", "this / this one (This is an apple.)", "that / that one (That is an apple.)", "is (This one is mine.)"],
+            ["Plural (2+ things)", "these / these ones (These are apples.)", "those / those ones (Those are apples.)", "are (These ones are new.)"]
+          ],
+          "rowsAr": [
+            ["مفرد (شيء واحد)", "this / this one (هذا)", "that / that one (ذاك)", "is (المفرد معه is)"],
+            ["جمع (أكثر من شيء)", "these / these ones (هؤلاء/هذول)", "those / those ones (أولئك/ذولاك)", "are (الجمع معه are)"]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "17-18", "unit": "Unit 2.2" },
+            { "file": "evolve2-f07", "page": "18-19", "unit": "Unit 2.2" }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Use **`one`** (singular) and **`ones`** (plural) so you don't repeat a noun: *I don't like this laptop. I like **that one**.* / *I don't want the red cups. I want the blue **ones**.* / *Which bag is yours? The black **one**.*",
+          "ar": "نستخدم **`one`** (للمفرد) و **`ones`** (للجمع) لتجنب تكرار الاسم: *I don't like this laptop. I like **that one**.* / *I don't want the red cups. I want the blue **ones**.* / *Which bag is yours? The black **one**.*",
+          "src": [
+            { "file": "evolve2-f06", "page": 18, "unit": "Unit 2.2" },
+            { "file": "evolve2-f07", "page": 18, "unit": "Unit 2.2" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 2)",
+          "text": "✗ *She work in an office.* → ✓ **She works in an office.** (Add `-s` with `she`.)\n✗ *He doesn't works.* → ✓ **He doesn't work.** (No `-s` after `doesn't`.)\n✗ *Where you study?* → ✓ **Where do you study?** (Don't forget `do/does`.)\n✗ *This headphones are new.* → ✓ **These headphones are new.** (`headphones` is plural.)\n✗ *I like that ones.* → ✓ **I like that one. / I like those ones.** (`that` + `one`; `those` + `ones`.)",
+          "ar": "✗ *She work in an office.* ← ✓ **She works in an office.** (نضيف `-s` مع `she`.)\n✗ *He doesn't works.* ← ✓ **He doesn't work.** (الفعل مجرد بعد `doesn't`.)\n✗ *Where you study?* ← ✓ **Where do you study?** (لا تنسَ `do/does` في السؤال.)\n✗ *This headphones are new.* ← ✓ **These headphones are new.** (`headphones` جمع.)\n✗ *I like that ones.* ← ✓ **I like that one. / I like those ones.** (`that` مع `one` و `those` مع `ones`.)",
+          "src": { "file": "evolve2-f07", "page": "18-19", "unit": "Unit 2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "She ____ coffee in the morning.",
+          "qAr": "هي ____ القهوة في الصباح.",
+          "options": ["doesn't drink", "doesn't drinks", "don't drink", "not drink"],
+          "optionsAr": ["doesn't drink", "doesn't drinks", "don't drink", "not drink"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Never add '-s' to the main verb after 'doesn't'.",
+            "2": "'She' requires 'doesn't', not 'don't'.",
+            "3": "Simple present negatives require the auxiliary 'doesn't'."
+          },
+          "explain": "With 'he/she/it', simple present negative is 'doesn't' + base verb ('doesn't drink').",
+          "explainAr": "مع he/she/it يكون النفي في المضارع البسيط doesn't + الفعل المجرد بدون s.",
+          "src": { "file": "evolve2-f07", "page": 21 }
+        },
+        {
+          "id": "c5",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "I don't want the red cups. I want the blue ____.",
+          "qAr": "لا أريد الأكواب الحمراء. أريد الزرقاء ____.",
+          "answers": ["ones"],
+          "explain": "'cups' is plural, so use 'ones' instead of repeating the noun.",
+          "explainAr": "كلمة cups جمع، لذلك نستخدم ones بدلاً من تكرار الاسم.",
+          "src": { "file": "evolve2-f06", "page": 18 }
+        },
+        {
+          "id": "c6",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "Choose the correct sentence with a frequency adverb:",
+          "qAr": "اختر الجملة الصحيحة التي تحتوي على ظرف تكرار:",
+          "options": ["I usually get up at 7.", "I get usually up at 7.", "Usually I get up usually at 7.", "I get up at 7 usually always."],
+          "optionsAr": ["I usually get up at 7.", "I get usually up at 7.", "Usually I get up usually at 7.", "I get up at 7 usually always."],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'usually' must come before the verb 'get up', not split it.",
+            "2": "Repeating 'usually' twice is incorrect.",
+            "3": "Combining 'usually always' at the end is ungrammatical."
+          },
+          "explain": "Frequency adverbs (always, usually, often, sometimes, never) come before the main verb.",
+          "explainAr": "ظروف التكرار تأتي قبل الفعل الرئيسي.",
+          "src": { "file": "evolve2-f07", "page": 21 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Unit 3: Present Continuous vs. Simple Present",
+      "titleAr": "الوحدة 3: المضارع المستمر مقابل المضارع البسيط",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "3.1 Present Continuous (Actions Happening Now)",
+          "ar": "3.1 المضارع المستمر (للأحداث الجارية الآن)"
+        },
+        {
+          "type": "p",
+          "text": "We use the **present continuous** (`am / is / are + verb-ing`) to talk about actions happening **right now**, at the moment of speaking, or temporary actions around now (*They are talking on the phone.* *She is wearing a designer dress.*).",
+          "ar": "نستخدم **المضارع المستمر** (`am / is / are + verb-ing`) للتحدث عن أفعال تحدث **الآن** في لحظة الكلام أو أفعال مؤقتة في هذه الفترة (*They are talking on the phone.* *She is wearing a designer dress.*).",
+          "src": [
+            { "file": "evolve2-f06", "page": "20-21", "unit": "Unit 3.1" },
+            { "file": "evolve2-f07", "page": 27, "unit": "Unit 3.1" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Present Continuous — Structure & Short Answers (Unit 3.1)",
+          "headers": ["Form", "Formula", "Example"],
+          "rows": [
+            ["Positive (+)", "Subject + am/is/are + V-ing", "Sarah is making dinner. / I'm winning."],
+            ["Negative (−)", "Subject + am/is/are + not + V-ing", "They aren't watching a movie. / He isn't playing."],
+            ["Yes/No Question", "Am/Is/Are + Subject + V-ing?", "Is it raining? — Yes, it is. / No, it isn't."],
+            ["WH Question", "Wh + am/is/are + Subject + V-ing?", "What is Maha making? / Where is she going?"]
+          ],
+          "rowsAr": [
+            ["الإثبات (+)", "الفاعل + am/is/are + الفعل-ing", "سارة تُعد العشاء. / أنا أفوز."],
+            ["النفي (−)", "الفاعل + am/is/are + not + الفعل-ing", "هم لا يشاهدون فيلماً. / هو لا يلعب."],
+            ["سؤال نعم/لا", "Am/Is/Are + الفاعل + الفعل-ing؟", "هل تمطر؟ — نعم. / لا."],
+            ["سؤال أداة استفهام", "Wh + am/is/are + الفاعل + الفعل-ing؟", "ماذا تُعد مها؟ / إلى أين هي ذاهبة؟"]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "21-22", "unit": "Unit 3.1" },
+            { "file": "evolve2-f07", "page": 27, "unit": "Unit 3.1" }
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**`-ing` Spelling rules**: If a verb ends in `-e`, drop the `e` (`come → coming`). For a short verb ending in consonant-vowel-consonant (CVC), double the last letter (`run → running`, `swim → swimming`, `win → winning`).",
+          "ar": "**قواعد إملاء `-ing`**: إذا انتهى الفعل بحرف `e` نحذفه (`come → coming`). وإذا كان الفعل قصيراً وينتهي بساكن-علة-ساكن (CVC) نضاعف الحرف الأخير (`run → running`, `swim → swimming`, `win → winning`).",
+          "src": { "file": "evolve2-f07", "page": 27, "unit": "Unit 3.1" }
+        },
+        {
+          "type": "h",
+          "text": "3.2 Simple Present vs. Present Continuous",
+          "ar": "3.2 المقارنة بين المضارع البسيط والمضارع المستمر"
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Simple Present vs. Present Continuous (Unit 3.2)",
+          "columns": ["Simple Present (المضارع البسيط)", "Present Continuous (المضارع المستمر)"],
+          "rows": [
+            { "label": "Use (الاستخدام)", "cells": ["Facts, habits, and routines (الحقائق والعادات والروتين)", "Actions happening right now or around now (أفعال تحدث الآن)"] },
+            { "label": "Signal Words (الكلمات الدالة)", "cells": ["always, usually, often, never, every day, on Mondays", "now, right now, at the moment, today, this week, Look!, Listen!"] },
+            { "label": "Positive Example", "cells": ["Ali walks to school every day.", "Ali is talking on the phone right now."] },
+            { "label": "Negative Example", "cells": ["Nora doesn't live in Makkah.", "Ali is not talking on the phone."] },
+            { "label": "Question Example", "cells": ["Does Nora live in Makkah? / Where does Nora live?", "Is Ali talking on the phone? / Who is Ali talking to?"] }
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": 23, "unit": "Unit 3.2" },
+            { "file": "evolve2-f07", "page": 28, "unit": "Unit 3.2" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Exam Trap: Stative Verbs (Never Continuous!)",
+          "text": "Some verbs about feelings or thinking are **almost never used in the continuous** (`-ing`): **know, like, love, want, need, believe**.\n✗ *I'm knowing his name.* → ✓ **I know his name.**",
+          "ar": "بعض الأفعال المتعلقة بالمشاعر أو التفكير **لا تُستخدم في زمن المضارع المستمر** تقريباً: **know, like, love, want, need, believe**.\n✗ *I'm knowing his name.* ← ✓ **I know his name.**",
+          "src": { "file": "evolve2-f07", "page": "28-29", "unit": "Unit 3.2" }
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 3)",
+          "text": "✗ *She playing tennis now.* → ✓ **She's playing tennis now.** (Never forget `be`.)\n✗ *They are swiming.* → ✓ **They are swimming.** (Double the `m` in `swim`.)\n✗ *I am come.* → ✓ **I am coming.** (Must add `-ing` after `am`.)\n✗ *I am going to the gym every day.* → ✓ **I go to the gym every day.** (`every day` = habit → simple present.)\n✗ *Look! She runs!* → ✓ **Look! She's running!** (`Look!` = happening now → present continuous.)",
+          "ar": "✗ *She playing tennis now.* ← ✓ **She's playing tennis now.** (لا تنسَ فعل `be`.)\n✗ *They are swiming.* ← ✓ **They are swimming.** (نضاعف حرف `m`.)\n✗ *I am come.* ← ✓ **I am coming.** (يجب إضافة `-ing` بعد `am`.)\n✗ *I am going to the gym every day.* ← ✓ **I go to the gym every day.** (`every day` = عادة ← مضارع بسيط.)\n✗ *Look! She runs!* ← ✓ **Look! She's running!** (`Look!` = يحدث الآن ← مضارع مستمر.)",
+          "src": { "file": "evolve2-f07", "page": "28-29", "unit": "Unit 3" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "He usually ____ to work, but today he's driving.",
+          "qAr": "هو عادةً ____ إلى العمل، لكن اليوم هو يقود سيارته.",
+          "options": ["walks", "is walking", "walk", "walking"],
+          "optionsAr": ["walks", "is walking", "walk", "walking"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'usually' signals a regular habit (simple present), not a current action.",
+            "2": "With 'He', simple present requires '-s'.",
+            "3": "'walking' alone is not a complete verb form."
+          },
+          "explain": "'usually' indicates a habit → simple present with '-s' for 'he': 'walks'.",
+          "explainAr": "كلمة usually تدل على عادة متكررة ← مضارع بسيط مع إضافة s للفاعل He: walks.",
+          "src": { "file": "evolve2-f07", "page": 31 }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "I ____ his name. It's Lex.",
+          "qAr": "أنا ____ اسمه. اسمه ليكس.",
+          "options": ["know", "'m knowing", "knows", "am know"],
+          "optionsAr": ["know", "'m knowing", "knows", "am know"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'know' is a stative verb and is not used in the continuous form.",
+            "2": "'I' takes the base verb without '-s'.",
+            "3": "'am' cannot be followed by a base verb."
+          },
+          "explain": "'know' is a stative verb (thinking/feeling) and is used in the simple present, not continuous.",
+          "explainAr": "الفعل know من أفعال الحالة (التفكير/المعرفة) ولا يُستخدم في المضارع المستمر.",
+          "src": { "file": "evolve2-f07", "page": 31 }
+        },
+        {
+          "id": "c9",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "The swimmers are ____ (swim) in the pool right now.",
+          "qAr": "السباحون ____ (swim) في المسبح الآن.",
+          "answers": ["swimming"],
+          "explain": "'swim' is a short CVC verb, so double the final 'm' before adding '-ing': 'swimming'.",
+          "explainAr": "الفعل swim قصير وينتهي بساكن-علة-ساكن، فنضاعف الحرف الأخير m قبل إضافة ing: swimming.",
+          "src": { "file": "evolve2-f07", "page": 31 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Unit 4: Present Continuous for Future Plans & Object Pronouns",
+      "titleAr": "الوحدة 4: المضارع المستمر للخطط المستقبلية وضمائر المفعول به",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "4.1 Present Continuous for Future Plans",
+          "ar": "4.1 المضارع المستمر للخطط والترتيبات المستقبلية"
+        },
+        {
+          "type": "p",
+          "text": "We use the exact same form (`am / is / are + verb-ing`) to talk about **future plans and arrangements**. Present continuous for plans usually includes a **future time expression** such as `tonight`, `tomorrow`, `this weekend`, `next Saturday`, `on Monday`, or `later`.",
+          "ar": "نستخدم نفس التكوين تماماً (`am / is / are + verb-ing`) للتحدث عن **الخطط والترتيبات المستقبلية**. وعادةً ما يحتوي المضارع المستمر للخطط على **عبارة وقت مستقبلية** مثل `tonight`، `tomorrow`، `this weekend`، `next Saturday`، `on Monday`، أو `later`.",
+          "src": [
+            { "file": "evolve2-f06", "page": 24, "unit": "Unit 4.1" },
+            { "file": "evolve2-f07", "page": 37, "unit": "Unit 4.1" }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Now vs. Future Plan (Role of Time Expressions)",
+          "text": "• Without a future time word → usually means **now**: *I'm watching TV.*\n• With a future time word → means a **future plan**: *I'm watching the game **tomorrow**.*\n• Other examples: *I am meeting my friends at 6 p.m. tomorrow.* / *She is taking her first driving lesson on Monday.* / *Comic Con is coming here this weekend.*",
+          "ar": "• بدون كلمة وقت مستقبلي ← تعني **الآن**: *I'm watching TV.*\n• مع كلمة وقت مستقبلي ← تعني **خطة مستقبلية**: *I'm watching the game **tomorrow**.*\n• أمثلة أخرى: *سأقابل أصدقائي غداً الساعة 6 مساءً.* / *ستأخذ أول درس قيادة يوم الإثنين.* / *فعالية Comic Con قادمة هنا في نهاية الأسبوع.*",
+          "explain": "The future time expression signals that the present continuous refers to a scheduled arrangement rather than an action happening right now.",
+          "explainAr": "عبارة الوقت المستقبلية هي التي توضح أن المضارع المستمر يدل على خطة مرتّبة في المستقبل وليس حدثاً يقع الآن.",
+          "src": [
+            { "file": "evolve2-f06", "page": 24, "unit": "Unit 4.1" },
+            { "file": "evolve2-f07", "page": 37, "unit": "Unit 4.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "4.2 Object Pronouns (me, you, him, her, it, us, them)",
+          "ar": "4.2 ضمائر المفعول به (me, you, him, her, it, us, them)"
+        },
+        {
+          "type": "p",
+          "text": "**Subject pronouns** (`I, you, he, she, it, we, they`) come **before the verb** and do the action. **Object pronouns** (`me, you, him, her, it, us, them`) replace the object and always come **after a verb or after a preposition** (`for`, `to`, `with`, `about`).",
+          "ar": "**ضمائر الفاعل** (`I, you, he, she, it, we, they`) تأتي **قبل الفعل** وتقوم بالحدث. أما **ضمائر المفعول به** (`me, you, him, her, it, us, them`) فتحل محل المفعول به وتأتي دائماً **بعد الفعل أو بعد حرف جر** (`for`، `to`، `with`، `about`).",
+          "src": [
+            { "file": "evolve2-f06", "page": "26-28", "unit": "Unit 4.2" },
+            { "file": "evolve2-f07", "page": 38, "unit": "Unit 4.2" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Subject Pronouns vs. Object Pronouns (Unit 4.2)",
+          "headers": ["Subject Pronoun (Before Verb)", "Object Pronoun (After Verb / Preposition)", "Example"],
+          "rows": [
+            ["I", "me", "They are talking about me. / This gift is for me."],
+            ["you", "you (unchanged)", "Can I ask you a question?"],
+            ["he", "him", "Is John coming? Why don't you ask him?"],
+            ["she", "her", "Reem likes her. / Tell her good luck!"],
+            ["it", "it (unchanged)", "This is a great gift! I love it!"],
+            ["we", "us", "Our teacher is teaching us. / Come with us!"],
+            ["they", "them", "Mary bought some food for them. / Say hello to them."]
+          ],
+          "rowsAr": [
+            ["I (أنا)", "me (ـني / لي)", "يتحدثون عني. / هذه الهدية لي."],
+            ["you (أنت)", "you (لا يتغير)", "هل يمكنني سؤالك سؤالاً؟"],
+            ["he (هو)", "him (ـه)", "هل جون قادم؟ لم لا تسأله؟"],
+            ["she (هي)", "her (ـها)", "ريم تحبها. / تمنَّ لها التوفيق!"],
+            ["it (غير العاقل)", "it (لا يتغير)", "هذه هدية رائعة! أحبها!"],
+            ["we (نحن)", "us (ـنا)", "معلمتنا تدرسنا. / تعال معنا!"],
+            ["they (هم)", "them (ـهم)", "اشترت ماري طعاماً لهم. / سلّم عليهم."]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "27-28", "unit": "Unit 4.2" },
+            { "file": "evolve2-f07", "page": 38, "unit": "Unit 4.2" }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "Pronoun Families Quick Guide (Units 1 & 4)",
+          "items": [
+            { "label": "Subject Pronouns", "detail": "I, you, he, she, it, we, they — come BEFORE the verb (He writes stories. My sister and I are going.)." },
+            { "label": "Object Pronouns", "detail": "me, you, him, her, it, us, them — come AFTER a verb or preposition (Ask him. This gift is for me.)." },
+            { "label": "Possessive Adjectives", "detail": "my, your, his, her, its, our, their — come BEFORE a noun (It's my mirror. Her name is Lama.)." },
+            { "label": "Possessive Pronouns", "detail": "mine, yours, his, hers, ours, theirs — stand ALONE with NO noun (It's mine. These books are theirs.)." }
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "7, 27-28" },
+            { "file": "evolve2-f07", "page": "7-9, 38" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 4)",
+          "text": "✗ *I going to the party tomorrow.* → ✓ **I'm going to the party tomorrow.** (Never drop `am/is/are`.)\n✗ *What do you do tomorrow?* → ✓ **What are you doing tomorrow?** (Use present continuous for future plans.)\n✗ *Ask he.* → ✓ **Ask him.** (Use object pronoun after a verb.)\n✗ *This gift is for I.* → ✓ **This gift is for me.** (Use object pronoun after a preposition like `for`.)\n✗ *Me and my sister are going.* → ✓ **My sister and I are going.** (Use subject pronoun `I` in subject position.)",
+          "ar": "✗ *I going to the party tomorrow.* ← ✓ **I'm going to the party tomorrow.** (لا تنسَ `am/is/are`.)\n✗ *What do you do tomorrow?* ← ✓ **What are you doing tomorrow?** (للخطط نستخدم المضارع المستمر.)\n✗ *Ask he.* ← ✓ **Ask him.** (بعد الفعل نستخدم ضمير المفعول به.)\n✗ *This gift is for I.* ← ✓ **This gift is for me.** (بعد حرف الجر `for` نستخدم ضمير المفعول به.)\n✗ *Me and my sister are going.* ← ✓ **My sister and I are going.** (في موضع الفاعل نستخدم `I`.)",
+          "src": { "file": "evolve2-f07", "page": "37-39", "unit": "Unit 4" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "I ____ my friend after class.",
+          "qAr": "أنا ____ صديقي بعد الحصة.",
+          "options": ["am meeting", "am to meet", "meet", "meeting"],
+          "optionsAr": ["am meeting", "am to meet", "meet", "meeting"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Present continuous uses 'am + verb-ing', not 'am to + verb'.",
+            "2": "Simple present is for habits, not a specific future arrangement after class.",
+            "3": "Missing the auxiliary verb 'am'."
+          },
+          "explain": "Use present continuous ('am meeting') for a planned future arrangement with a future time phrase ('after class').",
+          "explainAr": "نستخدم المضارع المستمر (am meeting) للخطط المستقبلية المرتّبة مع عبارة وقت مستقبلية (after class).",
+          "src": { "file": "evolve2-f06", "page": 25 }
+        },
+        {
+          "id": "c11",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "My grandparents are here. Say hello to ____.",
+          "qAr": "جدي وجدتي هنا. سلّم على ____.",
+          "options": ["them", "they", "their", "us"],
+          "optionsAr": ["them", "they", "their", "us"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'they' is a subject pronoun and cannot follow the preposition 'to'.",
+            "2": "'their' is a possessive adjective and needs a noun after it.",
+            "3": "'us' refers to 'we', not 'my grandparents'."
+          },
+          "explain": "After the preposition 'to', use the object pronoun 'them' to refer to 'my grandparents'.",
+          "explainAr": "بعد حرف الجر to نستخدم ضمير المفعول به them للإشارة إلى الأجداد.",
+          "src": { "file": "evolve2-f07", "page": 41 }
+        },
+        {
+          "id": "c12",
+          "type": "tf",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "The pronouns 'you' and 'it' have the exact same form as both subject pronouns and object pronouns.",
+          "qAr": "الضميران you و it لهما نفس الشكل تماماً سواء كضمائر فاعل أو ضمائر مفعول به.",
+          "answer": true,
+          "whyWrong": "Unlike I→me, he→him, she→her, we→us, and they→them, both 'you' and 'it' do not change.",
+          "explain": "'you' and 'it' remain unchanged in both subject and object positions.",
+          "explainAr": "يبقى الضميران you و it كما هما دون تغيير في موضع الفاعل والمفعول به.",
+          "src": { "file": "evolve2-f07", "page": 38 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Unit 1**: Use `am / is / are` to describe people and things (never contract affirmative short answers like *Yes, I am.*). Use possessive adjectives (`my, your, his, her, its, our, their`) **before a noun**, possessive pronouns (`mine, yours, his, hers, ours, theirs`) **with no noun**, `'s` / `'` on nouns, `Whose` for asking about owners, and `belong to`.",
+        "**Unit 2**: Use **simple present** (`V` / `V-s`, `don't/doesn't + V`, `Do/Does + S + V?`) for habits, routines, and facts. Frequency adverbs go before the verb; time phrases go at the end. Use `this/that` (singular) and `these/those` (plural) with `one/ones` to avoid repeating nouns.",
+        "**Unit 3**: Use **present continuous** (`am/is/are + V-ing`) for actions happening **now**, vs. **simple present** for habits. Stative verbs (`know, like, love, want, need, believe`) are not used in `-ing`.",
+        "**Unit 4**: Use **present continuous + future time word** for arranged future plans. Use **object pronouns** (`me, you, him, her, it, us, them`) after verbs and prepositions."
+      ],
+      "itemsAr": [
+        "**الوحدة 1**: نستخدم `am / is / are` للوصف (ولا نختصر الإجابات القصيرة المثبتة مثل *Yes, I am.*). صفات الملكية تأتي **قبل الاسم**، وضمائر الملكية **بدون اسم**، و `'s` / `'` للأسماء، و `Whose` للسؤال عن المالك، و `belong to`.",
+        "**الوحدة 2**: نستخدم **المضارع البسيط** للعادات والروتين والحقائق (مع إبقاء الفعل مجرداً بعد `do/does/don't/doesn't`). ظروف التكرار قبل الفعل وعبارات الوقت في النهاية. ونستخدم `this/that/these/those` مع `one/ones` لتجنب تكرار الاسم.",
+        "**الوحدة 3**: نستخدم **المضارع المستمر** لما يحدث **الآن** مقابل **المضارع البسيط** للعادات، ولا نستخدم أفعال الحالة (`know, like, love, want, need, believe`) في المستمر.",
+        "**الوحدة 4**: نستخدم **المضارع المستمر + عبارة وقت مستقبلي** للخطط المرتّبة، و**ضمائر المفعول به** بعد الأفعال وحروف الجر."
+      ],
+      "src": [
+        { "file": "evolve2-f06", "page": "2-28" },
+        { "file": "evolve2-f07", "page": "6-39" }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Verb be (am / is / are)", "def": "Linking verb used to describe who someone is, where they are from, and how they are.", "ar": "فعل الكينونة (am / is / are): يُستخدم لوصف الشخص أو الشيء وحالته وموطنه.", "src": { "file": "evolve2-f06", "page": 3 } },
+    { "term": "Contraction", "def": "Shortened form combining a pronoun and verb (I'm, she's) or verb and not (isn't, aren't).", "ar": "الاختصار: دمج الضمير مع الفعل أو الفعل مع not باستخدام الفاصلة العلوية.", "src": { "file": "evolve2-f06", "page": "4-5" } },
+    { "term": "Possessive Adjective", "def": "Word placed before a noun to show ownership (my, your, his, her, its, our, their).", "ar": "صفة الملكية: كلمة تأتي قبل الاسم لبيان مالكه (my, your, his, her, its, our, their).", "src": { "file": "evolve2-f06", "page": 7 } },
+    { "term": "Possessive Pronoun", "def": "Standalone pronoun replacing a noun to show ownership with no noun after it (mine, yours, his, hers, ours, theirs).", "ar": "ضمير الملكية: ضمير مستقل يحل محل الاسم دون اسم بعده (mine, yours, his, hers, ours, theirs).", "src": { "file": "evolve2-f06", "page": 7 } },
+    { "term": "Possessive 's", "def": "Apostrophe + s added to nouns to show ownership (Ali's book); regular plurals take only an apostrophe (parents').", "ar": "'s الملكية: تُضاف للأسماء لإظهار الملكية، وللجمع المنتظم نضيف الفاصلة فقط.", "src": { "file": "evolve2-f06", "page": 11 } },
+    { "term": "Whose", "def": "Question word used to ask about the owner of something (Whose bag is this?).", "ar": "أداة استفهام للسؤال عن صاحب الشيء أو مالكه (لمن هذا؟).", "src": { "file": "evolve2-f07", "page": 8 } },
+    { "term": "Simple Present", "def": "Verb tense used for habits, routines, and facts (I sleep 7 hours; She works at a bank).", "ar": "المضارع البسيط: زمن يُستخدم للعادات والروتين والحقائق.", "src": { "file": "evolve2-f06", "page": 13 } },
+    { "term": "Adverbs of Frequency", "def": "Words like always, usually, often, sometimes, never placed before the main verb to show how often something happens.", "ar": "ظروف التكرار (always, usually, often, sometimes, never): تأتي قبل الفعل الرئيسي.", "src": { "file": "evolve2-f06", "page": 13 } },
+    { "term": "Demonstratives", "def": "Words pointing to near or far singular/plural things: this, that, these, those.", "ar": "أسماء الإشارة: this/that للمفرد القريب والبعيد، و these/those للجمع القريب والبعيد.", "src": { "file": "evolve2-f06", "page": "17-18" } },
+    { "term": "Present Continuous", "def": "Tense formed with am/is/are + verb-ing for actions happening right now or arranged future plans.", "ar": "المضارع المستمر: am/is/are + الفعل-ing للأحداث الجارية الآن أو الخطط المستقبلية المرتبة.", "src": { "file": "evolve2-f06", "page": "20, 24" } },
+    { "term": "Stative Verbs", "def": "Verbs of thinking or feeling (know, like, love, want, need, believe) that are almost never used in continuous (-ing) form.", "ar": "أفعال الحالة (المشاعر والتفكير): أفعال لا تُستخدم عادةً في صيغة المستمر مثل know و want.", "src": { "file": "evolve2-f07", "page": 28 } },
+    { "term": "Object Pronoun", "def": "Pronoun receiving the action after a verb or preposition (me, you, him, her, it, us, them).", "ar": "ضمير المفعول به: يأتي بعد الفعل أو حرف الجر (me, you, him, her, it, us, them).", "src": { "file": "evolve2-f06", "page": 28 } }
+  ],
+  "dontForget": [
+    { "text": "Never contract positive short answers with **be**: say **Yes, I am.** (NOT *Yes, I'm.*), and never write *I amn't* (use **I'm not**).", "ar": "لا تختصر الإجابة القصيرة المثبتة مع فعل be: قل **Yes, I am.**، ولا تقل *I amn't* بل **I'm not**.", "src": { "file": "evolve2-f06", "page": 5 } },
+    { "text": "Distinguish **its** (possessive) vs. **it's** (*it is*), **your** vs. **you're**, and **Whose** (owner) vs. **Who's** (*Who is*).", "ar": "فرّق بين **its** (ملكية) و **it's** (it is)، وبين **your** و **you're**، وبين **Whose** (لمن) و **Who's** (من هو).", "src": { "file": "evolve2-f06", "page": 9 } },
+    { "text": "After **do / does / don't / doesn't**, the main verb **must** be in the base (infinitive) form with **no -s** (*She doesn't drink*, *Does he work?*).", "ar": "بعد **do / does / don't / doesn't** يجب أن يكون الفعل الرئيسي مجرداً **بدون -s**.", "src": { "file": "evolve2-f06", "page": 15 } },
+    { "text": "Match **this/that** with **one** (singular) and **these/those** with **ones** (plural).", "ar": "طابق **this/that** مع **one** (مفرد) و **these/those** مع **ones** (جمع).", "src": { "file": "evolve2-f07", "page": 19 } },
+    { "text": "Present continuous **always needs two parts**: `am/is/are` + `verb-ing` (*She's playing*, NOT *She playing*).", "ar": "المضارع المستمر يتكون دائماً من **جزأين**: `am/is/are` + `الفعل-ing`.", "src": { "file": "evolve2-f07", "page": 27 } },
+    { "text": "Do **not** use stative verbs (`know, like, love, want, need, believe`) in the present continuous (*I know*, NOT *I'm knowing*).", "ar": "لا تستخدم أفعال الحالة (`know, like, love, want, need, believe`) في زمن المضارع المستمر.", "src": { "file": "evolve2-f07", "page": 28 } },
+    { "text": "Use **object pronouns** (`me, him, her, us, them`) after every verb and preposition (`for me`, `to them`, `with us`, `ask him`).", "ar": "استخدم **ضمائر المفعول به** بعد كل فعل وحرف جر (`for me`, `to them`, `with us`, `ask him`).", "src": { "file": "evolve2-f06", "page": 28 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Ali and Omar ____ my classmates.",
+      "qAr": "علي وعمر ____ زملائي في الصف.",
+      "options": ["am", "is", "are", "be"],
+      "optionsAr": ["am", "is", "are", "be"],
+      "answer": 2,
+      "whyWrong": {
+        "0": "'am' is only used with 'I'.",
+        "1": "'is' is for singular subjects; 'Ali and Omar' is plural (they).",
+        "3": "The base form 'be' cannot be used directly after the subject here."
+      },
+      "explain": "'Ali and Omar' equals 'they' (plural), so we use 'are'.",
+      "explainAr": "الفاعل Ali and Omar جمع (بمعنى they)، لذلك نستخدم are.",
+      "src": { "file": "evolve2-f07", "page": 10 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "This is a photo of my wife with ____ parents.",
+      "qAr": "هذه صورة زوجتي مع ____ والديها.",
+      "options": ["her", "their", "his", "our"],
+      "optionsAr": ["her", "their", "his", "our"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Choose based on the owner ('my wife' = she), not the plural noun 'parents'.",
+        "2": "'his' is for a male owner.",
+        "3": "'our' means belonging to 'us'."
+      },
+      "explain": "Always match the possessive adjective to the owner: 'my wife' = she → 'her parents'.",
+      "explainAr": "نختار صفة الملكية بناءً على المالك (my wife = she) فتكون الإجابة her.",
+      "src": { "file": "evolve2-f07", "page": 11 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "origin": "quiz",
+      "q": "Choose the correct sentence:",
+      "qAr": "اختر الجملة الصحيحة:",
+      "options": ["These books are them.", "These books are their.", "These are theirs books.", "These books are theirs."],
+      "optionsAr": ["These books are them.", "These books are their.", "These are theirs books.", "These books are theirs."],
+      "answer": 3,
+      "whyWrong": {
+        "0": "'them' is an object pronoun, not a possessive pronoun.",
+        "1": "'their' is a possessive adjective and must be followed by a noun.",
+        "2": "'theirs' is a possessive pronoun and cannot be followed by a noun."
+      },
+      "explain": "'theirs' is a possessive pronoun that stands alone at the end of a sentence with no noun after it.",
+      "explainAr": "كلمة theirs ضمير ملكية مستقل لا يأتي بعده اسم.",
+      "src": { "file": "evolve2-f07", "page": 11 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "The keys belong ____ my father.",
+      "qAr": "المفاتيح تخص ____ والدي.",
+      "options": ["for", "to", "of", "with"],
+      "optionsAr": ["for", "to", "of", "with"],
+      "answer": 1,
+      "whyWrong": {
+        "0": "We say 'belong to', not 'belong for'.",
+        "2": "We say 'belong to', not 'belong of'.",
+        "3": "We say 'belong to', not 'belong with'."
+      },
+      "explain": "The fixed expression for ownership is 'belong to + person'.",
+      "explainAr": "التعبير الصحيح للملكية هو belong to + الشخص.",
+      "src": { "file": "evolve2-f07", "page": 11 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Reem ____ to become a teacher.",
+      "qAr": "ريم ____ أن تصبح معلمة.",
+      "options": ["wanting", "is wanting", "want", "wants"],
+      "optionsAr": ["wanting", "is wanting", "want", "wants"],
+      "answer": 3,
+      "whyWrong": {
+        "0": "Missing auxiliary and 'want' is a stative verb.",
+        "1": "'want' is a stative verb and is not used in the present continuous.",
+        "2": "Singular subject 'Reem' (she) requires '-s' in the simple present."
+      },
+      "explain": "'Reem' is singular (she) and 'want' is used in simple present → 'wants'.",
+      "explainAr": "الفاعل Reem مفرد والفعل want من أفعال الحالة في المضارع البسيط ← wants.",
+      "src": { "file": "evolve2-f06", "page": 16 }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "My sister ____ English every evening.",
+      "qAr": "أختي ____ اللغة الإنجليزية كل مساء.",
+      "options": ["studys", "studies", "study", "studying"],
+      "optionsAr": ["studys", "studies", "study", "studying"],
+      "answer": 1,
+      "whyWrong": {
+        "0": "Consonant + 'y' changes to '-ies', not '-ys'.",
+        "2": "'My sister' (she) needs the 3rd-person singular ending.",
+        "3": "'every evening' signals a habit (simple present), not continuous."
+      },
+      "explain": "With 'he/she/it', verbs ending in consonant + y change y to -ies: 'study → studies'.",
+      "explainAr": "مع he/she/it، الفعل المنتهي بحرف ساكن + y يتحول إلى -ies: study ← studies.",
+      "src": { "file": "evolve2-f07", "page": 21 }
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "____ your parents live in Jeddah?",
+      "qAr": "____ يعيش والداك في جدة؟",
+      "options": ["Do", "Does", "Are", "Is"],
+      "optionsAr": ["Do", "Does", "Are", "Is"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'your parents' is plural (they), so use 'Do', not 'Does'.",
+        "2": "'live' is a main verb in simple present, so use 'Do', not 'Are'.",
+        "3": "'Is' is for singular 'be' questions, not plural action verbs."
+      },
+      "explain": "'your parents' is plural (they), and 'live' is a simple present verb, so the question starts with 'Do'.",
+      "explainAr": "الفاعل your parents جمع والفعل live في المضارع البسيط، لذا نبدأ السؤال بـ Do.",
+      "src": { "file": "evolve2-f07", "page": 21 }
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Are these your notes? — No, ____ are mine.",
+      "qAr": "هل هذه ملاحظاتك؟ — لا، ____ لي.",
+      "options": ["that one", "those ones", "this one", "that ones"],
+      "optionsAr": ["that one", "those ones", "this one", "that ones"],
+      "answer": 1,
+      "whyWrong": {
+        "0": "'notes' is plural, not singular.",
+        "2": "'this one' is singular and near.",
+        "3": "'that' is singular and cannot pair with plural 'ones'."
+      },
+      "explain": "'notes' is plural, so we use plural 'those ones' (with 'are').",
+      "explainAr": "كلمة notes جمع، لذلك نستخدم صيغة الجمع those ones مع الفعل are.",
+      "src": { "file": "evolve2-f07", "page": 21 }
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Look! The players ____ onto the field.",
+      "qAr": "انظر! اللاعبون ____ إلى الملعب.",
+      "options": ["comes", "come", "are coming", "is coming"],
+      "optionsAr": ["comes", "come", "are coming", "is coming"],
+      "answer": 2,
+      "whyWrong": {
+        "0": "'Look!' signals an action happening right now, not a habit.",
+        "1": "Simple present is for routines, not actions happening at this moment.",
+        "3": "'The players' is plural, so use 'are', not 'is'."
+      },
+      "explain": "'Look!' signals an action happening now → present continuous, and plural 'players' takes 'are coming'.",
+      "explainAr": "كلمة Look! تدل على حدث يقع الآن ← مضارع مستمر، ومع الجمع players نستخدم are coming.",
+      "src": { "file": "evolve2-f07", "page": 30 }
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "origin": "quiz",
+      "q": "Which sentence is about a FUTURE plan?",
+      "qAr": "أي جملة تتحدث عن خطة مستقبلية؟",
+      "options": ["I'm meeting Sara now.", "I'm meeting Sara tomorrow.", "I meet Sara every day.", "Look! I'm meeting Sara."],
+      "optionsAr": ["I'm meeting Sara now.", "I'm meeting Sara tomorrow.", "I meet Sara every day.", "Look! I'm meeting Sara."],
+      "answer": 1,
+      "whyWrong": {
+        "0": "'now' indicates an action happening at this moment.",
+        "2": "'every day' with simple present indicates a routine.",
+        "3": "'Look!' indicates an action happening right now."
+      },
+      "explain": "Present continuous + a future time expression ('tomorrow') expresses a planned future arrangement.",
+      "explainAr": "المضارع المستمر مع عبارة وقت مستقبلي (tomorrow) يعبر عن خطة مستقبلية.",
+      "src": { "file": "evolve2-f07", "page": 41 }
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "We're having a party. Can you come with ____?",
+      "qAr": "لدينا حفلة. هل يمكنك المجيء مع ____؟",
+      "options": ["us", "we", "our", "ours"],
+      "optionsAr": ["us", "we", "our", "ours"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'we' is a subject pronoun, not used after a preposition.",
+        "2": "'our' is a possessive adjective and requires a noun.",
+        "3": "'ours' is a possessive pronoun meaning 'belonging to us'."
+      },
+      "explain": "After the preposition 'with', use the object pronoun 'us'.",
+      "explainAr": "بعد حرف الجر with نستخدم ضمير المفعول به us.",
+      "src": { "file": "evolve2-f07", "page": 41 }
+    },
+    {
+      "id": "q12",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "For a regular plural noun like 'parents', we add only an apostrophe (parents') to show possession, whereas for an irregular plural like 'children', we add 's (children's).",
+      "qAr": "مع الاسم الجمع المنتظم مثل parents نضيف فاصلة علوية فقط (parents') للملكية، بينما مع الجمع الشاذ مثل children نضيف 's لتصبح children's.",
+      "answer": true,
+      "whyWrong": "Regular plurals already end in -s so they take only ('), while irregular plurals like children do not end in -s so they take ('s).",
+      "explain": "Unit 1.2 slides explicitly state: 'This is my parents' house' (regular plural → ') and 'These are my children's toys' (irregular plural → 's).",
+      "explainAr": "توضح شرائح الوحدة 1.2 أن الجمع المنتظم يأخذ فاصلة فقط (parents') بينما الجمع الشاذ يأخذ 's مثل (children's).",
+      "src": { "file": "evolve2-f06", "page": 11 }
+    },
+    {
+      "id": "q13",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "In the sentence 'John's in the office', the 's shows possession.",
+      "qAr": "في جملة 'John's in the office'، تدل 's على الملكية.",
+      "answer": false,
+      "whyWrong": "Here 'John's' is followed by a prepositional phrase ('in the office'), not a noun, so it is a contraction of 'John is'.",
+      "explain": "'John's office is big' shows possession, whereas 'John's in the office' is the contraction of 'John is'.",
+      "explainAr": "جملة John's in the office تعني John is (اختصار فعل الكينونة)، وليست ملكية.",
+      "src": { "file": "evolve2-f06", "page": 9 }
+    },
+    {
+      "id": "q14",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Complete the sentence with the correct preposition: I go to the gym ____ the evening.",
+      "qAr": "أكمل الجملة بحرف الجر الصحيح: I go to the gym ____ the evening.",
+      "answers": ["in"],
+      "explain": "We use 'in' with parts of the day: in the morning, in the afternoon, in the evening.",
+      "explainAr": "نستخدم حرف الجر in مع فترات اليوم (in the morning / afternoon / evening).",
+      "src": { "file": "evolve2-f07", "page": 21 }
+    },
+    {
+      "id": "q15",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Complete with the correct object pronoun: This gift is for ____ (I). Thank you!",
+      "qAr": "أكمل بضمير المفعول به الصحيح: This gift is for ____ (I). Thank you!",
+      "answers": ["me"],
+      "explain": "After the preposition 'for', use the object pronoun 'me' (never 'I').",
+      "explainAr": "بعد حرف الجر for نستخدم ضمير المفعول به me وليس I.",
+      "src": { "file": "evolve2-f07", "page": 41 }
+    },
+    {
+      "id": "q16",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each subject pronoun with its possessive adjective and object pronoun:",
+      "qAr": "طابق كل ضمير فاعل مع صفة الملكية وضمير المفعول به المقابل له:",
+      "pairs": [
+        { "left": "I", "right": "my / me" },
+        { "left": "he", "right": "his / him" },
+        { "left": "she", "right": "her / her" },
+        { "left": "we", "right": "our / us" },
+        { "left": "they", "right": "their / them" }
+      ],
+      "explain": "Each subject pronoun maps to a specific possessive adjective (before nouns) and object pronoun (after verbs/prepositions).",
+      "explainAr": "لكل ضمير فاعل صفة ملكية محددة (قبل الاسم) وضمير مفعول به محدد (بعد الفعل أو حرف الجر).",
+      "src": [
+        { "file": "evolve2-f06", "page": "7, 27" },
+        { "file": "evolve2-f07", "page": "7, 38" }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Put the words in the correct order to make a present continuous question for a future plan:",
+      "qAr": "رتّب الكلمات لتكوين سؤال صحيح في المضارع المستمر عن خطة مستقبلية:",
+      "items": ["What", "are", "you", "doing", "tomorrow?"],
+      "explain": "Present continuous WH-questions follow: Wh-word + am/is/are + subject + verb-ing + time expression?",
+      "explainAr": "ترتيب السؤال بأداة استفهام في المضارع المستمر: أداة الاستفهام + am/is/are + الفاعل + الفعل-ing + عبارة الوقت.",
+      "src": { "file": "evolve2-f07", "page": 37 }
+    },
+    {
+      "id": "q18",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain the difference between Simple Present and Present Continuous, and give one signal word for each.",
+      "qAr": "اشرح الفرق بين المضارع البسيط والمضارع المستمر، واذكر كلمة دالة واحدة لكل منهما.",
+      "answer": "Simple Present is used for habits, routines, and facts (signal words: always, usually, every day, on Mondays). Present Continuous (am/is/are + verb-ing) is used for actions happening right now (signal words: now, right now, at the moment, Look!) or for arranged future plans with a future time expression (tomorrow, this weekend).",
+      "answerAr": "المضارع البسيط يُستخدم للعادات والروتين والحقائق (كلمات دالة: always, usually, every day). أما المضارع المستمر (am/is/are + verb-ing) فيُستخدم للأحداث الجارية الآن (كلمات دالة: now, right now, at the moment, Look!) أو للخطط المستقبلية المرتبة مع عبارة وقت مستقبلي (tomorrow, this weekend).",
+      "keywords": ["habits", "routines", "now", "every day", "right now", "future plans"],
+      "explain": "Units 2, 3, and 4 contrast Simple Present (routines/facts) with Present Continuous (happening now or planned future arrangements).",
+      "explainAr": "توضح الوحدات 2 و3 و4 الفرق بين المضارع البسيط (العادات والحقائق) والمضارع المستمر (الآن أو الخطط المستقبلية).",
+      "src": [
+        { "file": "evolve2-f06", "page": "23-24" },
+        { "file": "evolve2-f07", "page": "28, 37" }
+      ]
+    }
+  ]
+}

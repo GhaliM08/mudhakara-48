@@ -1,0 +1,889 @@
+{
+  "id": "l16",
+  "subjectId": "evolve2",
+  "title": "ELIE1201 Writing Models & High-Yield Final Exam Bank",
+  "titleAr": "نماذج الكتابة المعتمدة وبنك أسئلة الفاينل الشامل ELIE1201",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson completes your ELIE1201 final exam preparation with two high-impact pillars: (1) **Official Evolve 2 Writing Techniques & Complete Model Paragraphs** (Formal Emails, Opinion Paragraphs, Supporting/Concluding Sentences, and Biographies) with full Arabic translations, and (2) a **28-question High-Yield Final Exam Bank** distilled from the 118-question Practice Exam and the 210-question Final Exam Bank — with every answer verified for strict grammatical accuracy.",
+      "ar": "يُتمّ هذا الدرس استعدادك للاختبار النهائي ELIE1201 عبر ركيزتين أساسيتين: (1) **تقنيات الكتابة المعتمدة في Evolve 2 ونماذج الفقرات الكاملة** (الإيميل الرسمي، فقرات الرأي، الجمل الداعمة والختامية، والسير الذاتية) مع الترجمة العربية الكاملة، و(2) **بنك أسئلة فاينل عالي الأهمية من 28 سؤالاً** منتقاة من الاختبار التجريبي (118 سؤالاً) وبنك التجميعات (210 أسئلة) مع تدقيق نحوي صارم لكل إجابة.",
+      "src": [
+        { "file": "evolve2-f08", "page": "1-72" },
+        { "file": "evolve2-f07", "page": "3-44" }
+      ]
+    },
+    {
+      "type": "note",
+      "variant": "exam",
+      "title": "Official Final Exam Writing Rule",
+      "titleAr": "القاعدة الذهبية لقسم الكتابة في الاختبار النهائي",
+      "text": "Answer **exactly** what the prompt asks, stay within the word limit (**50–80 words**), include **ALL bullet points** in biography prompts, use the unit's linking words (**and, but, so, because, First, Second, Finally**), and check **capital letters, periods, and spelling** at the end.",
+      "ar": "أجب **بدقة** عما يطلبه السؤال، التزم بعدد الكلمات (**50–80 كلمة**)، ضمّن **جميع النقاط المعطاة** في أسئلة السيرة الذاتية، استخدم أدوات الربط (**and, but, so, because, First, Second, Finally**)، وراجع **الأحرف الكبيرة والنقاط والإملاء** في النهاية.",
+      "src": [
+        { "file": "evolve2-f07", "page": 44 },
+        { "file": "evolve2-f08", "page": "70-72" }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Official Evolve 2 Writing Techniques: Linking Words, Formal Emails & Paragraph Structure",
+      "titleAr": "تقنيات الكتابة المعتمدة في Evolve 2: أدوات الربط، الإيميل الرسمي، وبنية الفقرة",
+      "blocks": [
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "High-Frequency Exam Linking & Addition Words",
+          "columns": ["Word / Phrase", "Function & Position", "Exam Example"],
+          "rows": [
+            { "label": "and", "cells": ["and", "Adds a similar idea (middle)", "Our teacher is funny and kind. / I like reading books and writing stories."] },
+            { "label": "but", "cells": ["but", "Shows contrast / opposite idea", "The weather was cold, but the people were friendly."] },
+            { "label": "so", "cells": ["so", "Shows result", "I don't have a Mexican phone number, so can I register online?"] },
+            { "label": "because", "cells": ["because", "Gives a reason", "I can't wake up at 4 a.m. because I study late."] },
+            { "label": "too vs. also", "cells": ["too / also / in addition", "too → END of sentence; also → middle; in addition → start", "Two local artists are painting the bugs. You can paint them too."] },
+            { "label": "agree with", "cells": ["agree with + person", "Preposition 'with' before a person", "I agree with Ahmad that exercising is good for us."] }
+          ],
+          "src": [
+            { "file": "evolve2-f08", "page": 14 },
+            { "file": "evolve2-f08", "page": 61 },
+            { "file": "evolve2-f07", "page": 11 }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Formal Email Rules & Common Mistakes (Evolve 2 Unit 1, pp. 8)",
+          "headers": ["Email Element", "Formal (Correct)", "Informal / Mistake to Avoid"],
+          "rows": [
+            ["Subject Line", "Clear topic (e.g., Subject: Summer internship)", "Leaving the subject line blank"],
+            ["Greeting", "Dear Mr. / Ms. + Last Name (or Dear Hiring Manager,)", "'Hi Dave,' to someone you don't know"],
+            ["Polite Request", "I would like to do an internship... / Could we meet...?", "'I want a job' (too direct)"],
+            ["Tone & Spelling", "Professional email address, no emojis, correct spelling", "Funny address (crazychris@...), emojis, 'restrant'"],
+            ["Closing", "Best wishes, / All the best, + Full Name", "'See you later!' + first name only"]
+          ],
+          "rowsAr": [
+            ["سطر الموضوع (Subject)", "موضوع واضح ومحدد", "ترك سطر الموضوع فارغاً"],
+            ["التحية (Greeting)", "Dear Mr./Ms. + اسم العائلة", "استخدام Hi لشخص لا تعرفه"],
+            ["الطلب المهذب", "استخدام I would like... و Could we...?", "استخدام I want (مباشر وغير رسمي)"],
+            ["النبرة والإملاء", "بريد رسمي، بلا إيموجي، إملاء صحيح", "بريد مضحك، إيموجي، أخطاء إملائية"],
+            ["الخاتمة (Closing)", "Best wishes / All the best + الاسم الكامل", "See you later + الاسم الأول فقط"]
+          ],
+          "src": { "file": "evolve2-f07", "page": "3-5" }
+        },
+        {
+          "type": "example",
+          "title": "Official Formal Email Model (Evolve 2 Unit 1 Review)",
+          "titleAr": "نموذج الإيميل الرسمي المعتمد (مراجعة الوحدة 1)",
+          "text": "**Subject:** Summer internship\nDear Mr. Hassan,\nMy name is Faris Al-Harthi. Your son Khalid is my classmate at Umm Al-Qura University. I am a first-year student of Artificial Intelligence, and I would like to do an internship in your company this summer. Could we meet next week to talk about it?\nThank you for your time.\nBest wishes,\nFaris Al-Harthi",
+          "ar": "**الموضوع:** تدريب صيفي\nعزيزي الأستاذ حسن،\nاسمي فارس الحارثي. ابنك خالد زميلي في الدراسة في جامعة أم القرى. أنا طالب في السنة الأولى في تخصص الذكاء الاصطناعي، وأود القيام بتدريب صيفي في شركتكم هذا الصيف. هل يمكننا اللقاء الأسبوع القادم للتحدث حول ذلك؟\nشكراً لوقتك.\nأطيب التمنيات،\nفارس الحارثي",
+          "explain": "Checks every formal email box: Subject line, 'Dear Mr. + last name', explains the connection ('Your son Khalid is my classmate'), uses polite 'I would like...', and closes with 'Best wishes,' + full name.",
+          "explainAr": "يستوفي النموذج جميع شروط الإيميل الرسمي: سطر موضوع، تحية رسمية، توضيح صلة المعرفة، صيغة الطلب المهذبة I would like، وخاتمة رسمية بالاسم الكامل.",
+          "src": { "file": "evolve2-f07", "page": 5 }
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "4-Step ELIE1201 Paragraph Writing Blueprint",
+          "steps": [
+            { "label": "1. Topic Sentence", "detail": "State the main idea clearly (your opinion: 'I strongly agree that...' or person's fame: 'X is a famous...')." },
+            { "label": "2. Supporting Ideas", "detail": "Write 2–3 clear reasons, examples, or chronological life events using First, Second, Also, After that." },
+            { "label": "3. Concluding Sentence", "detail": "Summarize the main point or give a final recommendation/legacy statement." },
+            { "label": "4. Final Check", "detail": "Verify 50–80 words, ALL prompt bullets included, capital letters, periods, and verb tenses." }
+          ],
+          "src": [
+            { "file": "evolve2-f08", "page": "70-72" },
+            { "file": "evolve2-f07", "page": 44 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which addition word correctly completes the END of a sentence: 'Two local artists are painting the bugs. You can paint them ________.'",
+          "qAr": "أي كلمة إضافة تكمل نهاية الجملة بشكل صحيح: 'Two local artists are painting the bugs. You can paint them ________.'",
+          "options": ["also", "too", "in addition", "with"],
+          "optionsAr": ["also", "too", "in addition", "with"],
+          "answer": 1,
+          "explain": "'too' (= أيضاً) goes at the END of a sentence, while 'also' goes in the middle and 'in addition' starts a sentence.",
+          "explainAr": "تأتي كلمة too في نهاية الجملة، بينما تأتي also في الوسط وin addition في البداية.",
+          "src": { "file": "evolve2-f08", "page": 61 }
+        },
+        {
+          "id": "c2",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In a formal email to someone you don't know, what is the polite way to say 'I want a job'?",
+          "qAr": "في الإيميل الرسمي لشخص لا تعرفه، ما هي الطريقة المهذبة لقول 'I want a job'؟",
+          "options": ["Give me a job", "I would like...", "Hey, I need a job", "See you later"],
+          "optionsAr": ["أعطني وظيفة", "I would like...", "مرحباً، أحتاج وظيفة", "أراك لاحقاً"],
+          "answer": 1,
+          "explain": "Unit 1 Review teaches replacing 'I want...' with the polite form 'I would like...'.",
+          "explainAr": "توضح مراجعة الوحدة الأولى استبدال I want بالصيغة المهذبة I would like.",
+          "src": { "file": "evolve2-f07", "page": 4 }
+        },
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Complete the sentence: 'I agree ________ Ahmad that exercising is good for us.'",
+          "qAr": "أكمل الجملة: 'I agree ________ Ahmad that exercising is good for us.'",
+          "options": ["to", "with", "in", "for"],
+          "optionsAr": ["to", "with", "in", "for"],
+          "answer": 1,
+          "explain": "We always say 'agree with + person' (e.g., I agree with Ahmad / I agree with Julia).",
+          "explainAr": "نستخدم دائماً حرف الجر with مع الشخص بعد الفعل agree (agree with Ahmad).",
+          "src": { "file": "evolve2-f08", "page": 14 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Opinion & Supporting-Sentence Model Paragraphs",
+      "titleAr": "نماذج فقرات الرأي والجمل الداعمة (الدراجات، الملابس والانطباعات، وتعلم الإنجليزية)",
+      "blocks": [
+        {
+          "type": "example",
+          "title": "Model 1: Using Bikes for Travel (Opinion Paragraph — 78 words)",
+          "titleAr": "النموذج 1: استخدام الدراجات للتنقل (فقرة رأي — 78 كلمة)",
+          "text": "**Prompt:** *\"Using bikes to travel from one place to another is a great idea.\"* Do you agree or disagree? Explain and give examples in one paragraph (50–80 words).\n**Helping words:** Bike lanes / long roads / distance / the weather / move / travel / reduce pollution / traffic / save money / healthy.\n\n**Model Paragraph:**\nI strongly agree that using bikes to travel from one place to another is a great idea. First, riding a bike is very healthy because it gives people daily exercise. Second, bikes help reduce pollution and keep our cities clean. They also help people save money on gas and avoid heavy traffic, especially when cities have safe bike lanes. Although hot weather or long distances can be difficult, using bikes for short trips is a smart and healthy choice.",
+          "ar": "**السؤال:** «استخدام الدراجات للتنقل من مكان لآخر فكرة رائعة.» هل توافق أم لا؟ اشرح وأعطِ أمثلة في فقرة واحدة (50–80 كلمة).\n\n**النموذج المعتمد:**\nأوافق بشدة على أن استخدام الدراجات للتنقل من مكان لآخر فكرة رائعة. أولاً، ركوب الدراجة صحي جداً لأنه يمنح الناس تمريناً يومياً. ثانياً، تساعد الدراجات على تقليل التلوث والحفاظ على نظافة مدننا. كما تساعد الناس على توفير المال المنفق على الوقود وتجنب الزحام المروري، خاصة عند وجود مسارات آمنة للدراجات. ورغم أن الطقس الحار أو المسافات الطويلة قد تكون صعبة، إلا أن استخدام الدراجات للرحلات القصيرة خيار ذكي وصحي.",
+          "explain": "Official solved model from the Final Exam Bank (p. 70): Clear opinion topic sentence → Reason 1 (healthy + daily exercise) → Reason 2 (reduce pollution + save money + avoid traffic + bike lanes) → Balanced concluding sentence.",
+          "explainAr": "النموذج المحلول المعتمد من بنك الفاينل (ص 70): جملة رأي واضحة ← السبب الأول (الصحة والتمرين) ← السبب الثاني (تقليل التلوث وتوفير المال وتجنب الزحام) ← جملة ختامية متوازنة.",
+          "src": { "file": "evolve2-f08", "page": 70 }
+        },
+        {
+          "type": "example",
+          "authored": true,
+          "title": "Model 2: Clothes & First Impressions (Agree/Disagree — 72 words)",
+          "titleAr": "النموذج 2: الملابس والانطباعات الأولى (موافق/غير موافق — 72 كلمة)",
+          "text": "**Prompt:** *\"We look at a person's clothes to decide what they are like.\"* Do you agree or disagree? Explain, give an example and a recommendation in one paragraph (50–80 words).\n**Helping words (from Practice Exam p. 21):** kind of clothes / rich or poor / mood / important / the outside / the inside / effective people.\n\n**Model Paragraph:**\nI disagree that we should judge a person by the kind of clothes they wear. Clothes only show the outside, not the inside of a person. For example, many effective people wear simple casual clothes, while someone in an expensive suit may not be kind or honest. Also, our clothes often reflect our mood, not whether we are rich or poor. Therefore, I recommend getting to know people before forming an opinion about them.",
+          "ar": "**السؤال:** «ننظر إلى ملابس الشخص لنقرر طبيعته.» هل توافق أم لا؟ اشرح وأعطِ مثالاً وتوصية في فقرة واحدة (50–80 كلمة).\n\n**النموذج الجاهز:**\nلا أوافق على أن نحكم على الشخص من خلال نوع الملابس التي يرتديها. فالملابس تُظهر الخارج فقط ولا تُظهر داخل الإنسان. على سبيل المثال، يرتدي العديد من الأشخاص الناجحين والفعّالين ملابس بسيطة، بينما قد لا يكون الشخص الذي يرتدي بدلة غالية لطيفاً أو صادقاً. كما أن ملابسنا غالباً ما تعكس مزاجنا، لا كوننا أغنياء أو فقراء. لذلك، أوصي بالتعرف على الناس أولاً قبل تكوين رأي عنهم.",
+          "explain": "Built directly from the Practice Exam Writing Question 2 prompt & helping words (p. 21): clearly states opinion (disagree), explains (outside vs. inside, mood, rich/poor), gives an example (effective people in casual clothes), and ends with a recommendation.",
+          "explainAr": "مبني مباشرة على سؤال الكتابة الثاني وكلماته المساعدة في الاختبار التجريبي (ص 21): يوضح الرأي، ويشرح، ويقدم مثالاً، ويختتم بتوصية واضحة.",
+          "src": { "file": "evolve2-f08", "page": 21 }
+        },
+        {
+          "type": "example",
+          "authored": true,
+          "title": "Model 3: Learning English (3 Supporting + 1 Concluding Sentence — 68 words)",
+          "titleAr": "النموذج 3: تعلم اللغة الإنجليزية (3 جمل داعمة + جملة ختامية — 68 كلمة)",
+          "text": "**Given Topic Sentence (Practice Exam p. 21):** *Learning English is important today because it improves communication, education, and career success.*\n**Instructions:** Write 3 supporting sentences and 1 concluding sentence (60–80 words). **Helping words:** English, Education, Career, Opportunities, Global.\n\n**Model Paragraph:**\nLearning English is important today because it improves communication, education, and career success. First, English is a global language that helps people communicate easily with others around the world. Second, it improves education because most scientific books and university courses are written in English. Third, speaking English well creates better career opportunities and helps graduates find good jobs. In conclusion, learning English is a key skill for a successful future.",
+          "ar": "**الجملة الرئيسية المعطاة (الاختبار التجريبي ص 21):** تعلم اللغة الإنجليزية مهم اليوم لأنه يحسّن التواصل والتعليم والنجاح المهني.\n\n**النموذج الجاهز:**\nتعلم اللغة الإنجليزية مهم اليوم لأنه يحسّن التواصل والتعليم والنجاح المهني. أولاً، الإنجليزية لغة عالمية تساعد الناس على التواصل بسهولة مع الآخرين حول العالم. ثانياً، تحسّن التعليم لأن معظم الكتب العلمية والمقررات الجامعية مكتوبة بالإنجليزية. ثالثاً، إتقان الإنجليزية يفتح فرصاً مهنية أفضل ويساعد الخريجين في الحصول على وظائف جيدة. وفي الختام، يعد تعلم الإنجليزية مهارة أساسية لمستقبل ناجح.",
+          "explain": "Matches the exact 3 points in the given topic sentence: Supporting 1 = global communication; Supporting 2 = education; Supporting 3 = career opportunities; Concluding sentence = 'In conclusion,...' summarizing the paragraph (68 words total).",
+          "explainAr": "يطابق النقاط الثلاث في الجملة الرئيسية تماماً: الجملة الداعمة 1 (التواصل العالمي)، الجملة 2 (التعليم)، الجملة 3 (الفرص المهنية)، ثم الجملة الختامية التي تلخص الفقرة (68 كلمة).",
+          "src": { "file": "evolve2-f08", "page": 21 }
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "In Writing Question 2 (Clothes & First Impressions), which THREE elements are explicitly required in the paragraph?",
+          "qAr": "في سؤال الكتابة الثاني (الملابس والانطباعات الأولى)، ما العناصر الثلاثة المطلوبة صراحة في الفقرة؟",
+          "options": ["A title, a poem, and a signature", "An explanation, an example, and a recommendation", "A date, a subject line, and an address", "Five dates and a timeline"],
+          "optionsAr": ["عنوان وقصيدة وتوقيع", "شرح ومثال وتوصية", "تاريخ وسطر موضوع وعنوان", "خمسة تواريخ وخط زمني"],
+          "answer": 1,
+          "explain": "The prompt explicitly says: 'Do you agree or disagree? Explain, give an example and a recommendation in one paragraph of 50 to 80 words.'",
+          "explainAr": "يطلب السؤال صراحة: الشرح (Explain)، ومثالاً (example)، وتوصية (recommendation).",
+          "src": { "file": "evolve2-f08", "page": 21 }
+        },
+        {
+          "id": "c5",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Writing Question 1 (Learning English), the topic sentence is already provided, so you must add 3 supporting sentences and 1 concluding sentence.",
+          "qAr": "في سؤال الكتابة الأول (تعلم الإنجليزية)، الجملة الرئيسية معطاة مسبقاً، لذا يجب إضافة 3 جمل داعمة وجملة ختامية واحدة.",
+          "answer": true,
+          "whyWrong": "The prompt gives the topic sentence and instructs: 'Then write 3 supporting sentences and 1 concluding sentence to complete the paragraph in (60–80 words).'",
+          "explain": "Always read the prompt instructions carefully so your supporting sentences match the exact points in the given topic sentence.",
+          "explainAr": "الجملة الرئيسية معطاة بالفعل، والمطلوب إكمال الفقرة بـ 3 جمل داعمة وجملة ختامية واحدة.",
+          "src": { "file": "evolve2-f08", "page": 21 }
+        },
+        {
+          "id": "c6",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "In Model 1 (Using Bikes for Travel), which two benefits of biking are given using 'First' and 'Second'?",
+          "qAr": "في النموذج 1 (استخدام الدراجات للتنقل)، ما الفائدتان المذكورتان باستخدام First و Second؟",
+          "options": ["Faster than planes; cheaper than walking", "Very healthy (daily exercise); reduces pollution", "Good for winter storms; carries heavy luggage", "No need for bike lanes; avoids all weather"],
+          "optionsAr": ["أسرع من الطائرات؛ أرخص من المشي", "صحية جداً (تمرين يومي)؛ تقلل التلوث", "جيدة للعواصف؛ تحمل أمتعة ثقيلة", "لا تحتاج مسارات؛ تتجنب الطقس"],
+          "answer": 1,
+          "explain": "Model 1 writes: 'First, riding a bike is very healthy because it gives people daily exercise. Second, bikes help reduce pollution and keep our cities clean.'",
+          "explainAr": "يذكر النموذج أولاً أنها صحية وتمنح تمريناً يومياً، وثانياً أنها تقلل التلوث وتحافظ على نظافة المدن.",
+          "src": { "file": "evolve2-f08", "page": 70 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Biography Model Paragraphs: Mohammad Abdu, Nasser Al-Qasabi & Nelson Mandela",
+      "titleAr": "نماذج فقرات السيرة الذاتية: محمد عبده، ناصر القصبي، ونيلسون مانديلا",
+      "blocks": [
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Golden Rule for Biography Prompts",
+          "titleAr": "القاعدة الذهبية لفقرات السيرة الذاتية",
+          "text": "Every biography prompt says: **\"Include ALL the information provided below.\"** Tick off each bullet point as you write! Use **Simple Past** for finished past events (`was born`, `studied`, `continued`, `stopped`, `became`) and **Simple Present / Present Perfect** for current fame (`is a very famous...`, `has recorded...`).",
+          "ar": "ينص كل سؤال سيرة ذاتية على: **«ضمّن جميع المعلومات المذكورة أدناه»**. ضع علامة صح بجانب كل نقطة عند كتابتها! استخدم **الماضي البسيط** للأحداث الماضية (`was born`, `studied`, `became`) و**المضارع البسيط / التام** للشهرة الحالية.",
+          "src": { "file": "evolve2-f08", "page": "71-72" }
+        },
+        {
+          "type": "example",
+          "title": "Model 4: Biography — Mohammad Abdu (83 words, ALL 10 points)",
+          "titleAr": "النموذج 4: سيرة ذاتية — محمد عبده (83 كلمة، يشمل جميع النقاط الـ 10)",
+          "text": "**Given Points:** Born – Jazan – 1949 | Father died – Mohammad – child | His family – poor | Start – hard life | Studied – music – Jeddah – 1960 | Studied – classical music – oud | Very famous / beautiful voice / great oud skills | More than 400 songs | Famous songs – Bin Alnoor – Majmoat Insan | Named – Artist of Arabs.\n\n**Model Paragraph:**\nMohammad Abdu is a very famous Saudi singer who is named the Artist of Arabs. He was born in Jazan in 1949, and he started a hard life because his family was poor and his father died when Mohammad was a child. In 1960, he studied classical music and the oud in Jeddah. Today, he is well known for his beautiful voice and great oud skills. He has recorded more than 400 songs, including his famous songs \"Bin Alnoor\" and \"Majmoat Insan.\"",
+          "ar": "**النموذج المعتمد (ص 71):**\nمحمد عبده مغنٍ سعودي مشهور جداً يُلقب بفنان العرب. وُلد في جازان عام 1949، وبدأ حياة صعبة لأن عائلته كانت فقيرة وتوفي والده وهو طفل. في عام 1960، درس الموسيقى الكلاسيكية والعود في جدة. واليوم يُعرف بصوته الجميل ومهاراته الرائعة في العزف على العود. وقد سجل أكثر من 400 أغنية، ومن أشهر أغانيه «بنت النور» و«مجموعة إنسان».",
+          "explain": "Official solved model from the Final Exam Bank (p. 71): organizes all 10 bullet points chronologically (title & fame → birth & childhood → education in 1960 → current fame & songs).",
+          "explainAr": "النموذج المحلول المعتمد من بنك الفاينل (ص 71): ينظم جميع النقاط العشر زمنياً دون إغفال أي تفصيل.",
+          "src": { "file": "evolve2-f08", "page": 71 }
+        },
+        {
+          "type": "example",
+          "title": "Model 5: Biography — Nasser Al-Qasabi (86 words, ALL 6 points)",
+          "titleAr": "النموذج 5: سيرة ذاتية — ناصر القصبي (86 كلمة، يشمل جميع النقاط الـ 6)",
+          "text": "**Given Points:** Famous for Tash ma Tash | Tash ma Tash a hit TV show in the Arab world | Tash ma Tash continued for 18 years | Stopped acting (for a period) | Judge at Arabs Got Talent | Work with Ahmad Helmi, Najwa Karam, Ali Jaber.\n\n**Model Paragraph:**\nNasser Al-Qasabi is a well-known Saudi actor who is famous for his comedy series \"Tash ma Tash.\" Tash ma Tash was a huge hit TV show in the Arab world, and it continued for 18 years. After that, he stopped acting for a while and joined the popular program \"Arabs Got Talent\" as a judge. On the show, he worked alongside Ahmad Helmi, Najwa Karam, and Ali Jaber. Through his talent and humor, Nasser Al-Qasabi became one of the most loved stars in the Arab world.",
+          "ar": "**النموذج المعتمد (ص 72):**\nناصر القصبي ممثل سعودي معروف اشتهر بمسلسله الكوميدي «طاش ما طاش». كان «طاش ما طاش» برنامجاً تلفزيونياً ناجحاً جداً في العالم العربي، واستمر لمدة 18 عاماً. بعد ذلك توقف عن التمثيل لفترة وانضم إلى برنامج «أرابز غوت تالنت» كعضو لجنة تحكيم. وفي البرنامج، عمل إلى جانب أحمد حلمي ونجوى كرم وعلي جابر. ومن خلال موهبته وروح الدعابة لديه، أصبح من أكثر النجوم محبة في العالم العربي.",
+          "explain": "Official solved model from the Final Exam Bank (p. 72): covers all 6 points smoothly with time transitions ('After that,', 'On the show,') and a strong concluding sentence.",
+          "explainAr": "النموذج المحلول المعتمد من بنك الفاينل (ص 72): يغطي النقاط الست بسلاسة مع روابط زمنية وجملة ختامية قوية.",
+          "src": { "file": "evolve2-f08", "page": 72 }
+        },
+        {
+          "type": "example",
+          "authored": true,
+          "title": "Model 6: Biography — Nelson Mandela (63 words, ALL 5 points)",
+          "titleAr": "النموذج 6: سيرة ذاتية — نيلسون مانديلا (63 كلمة، يشمل جميع النقاط الـ 5)",
+          "text": "**Given Points (Practice Exam p. 22):** Important leader from South Africa | Became symbol of freedom | Famous for his fight against system, deals with people based on skin color | Never stopped | Became first black president of South Africa.\n\n**Model Paragraph:**\nNelson Mandela was an important leader from South Africa who became a symbol of freedom around the world. He was famous for his fight against an unfair system that treated people differently based on their skin color. Although he faced many hard challenges, he never stopped fighting for equality. Because of his courage, he later became the first black president of South Africa.",
+          "ar": "**النموذج الجاهز (مبني على نقاط الاختبار التجريبي ص 22):**\nكان نيلسون مانديلا قائداً مهماً من جنوب أفريقيا أصبح رمزاً للحرية حول العالم. اشتهر بنضاله ضد نظام غير عادل كان يعامل الناس بناءً على لون بشرتهم. ورغم أنه واجه تحديات صعبة كثيرة، لم يتوقف أبداً عن النضال من أجل المساواة. وبسبب شجاعته، أصبح لاحقاً أول رئيس أسود لجنوب أفريقيا.",
+          "explain": "Includes all 5 required facts from Practice Exam Writing Question 3 (p. 22) in 63 words (right inside the 50–80 word target), using consistent Simple Past verbs.",
+          "explainAr": "يغطي جميع النقاط الخمس المطلوبة من سؤال الكتابة الثالث في الاختبار التجريبي (ص 22) في 63 كلمة وبأفعال ماضٍ بسيط متسقة.",
+          "src": { "file": "evolve2-f08", "page": 22 }
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "Quick Biography Prompt Checklist",
+          "items": [
+            { "label": "Mohammad Abdu (10 pts)", "detail": "Jazan 1949 • Father died (child) • Poor family / hard life • Jeddah 1960 (classical music & oud) • Beautiful voice & oud skills • 400+ songs (Bin Alnoor, Majmoat Insan) • Artist of Arabs." },
+            { "label": "Nasser Al-Qasabi (6 pts)", "detail": "Famous for Tash ma Tash • Hit TV show in Arab world • Continued 18 years • Stopped acting briefly • Judge at Arabs Got Talent • Worked with Ahmad Helmi, Najwa Karam, Ali Jaber." },
+            { "label": "Nelson Mandela (5 pts)", "detail": "Important leader from South Africa • Symbol of freedom • Fight against system based on skin color • Never stopped • First black president of South Africa." }
+          ],
+          "src": { "file": "evolve2-f08", "page": "22, 71-72" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In a biography about a historical figure who has passed away (like Nelson Mandela), which verb tense is used for their life events?",
+          "qAr": "في السيرة الذاتية لشخصية تاريخية راحلة (مثل نيلسون مانديلا)، أي زمن يُستخدم لأحداث حياتها؟",
+          "options": ["Present Continuous", "Simple Past", "Be going to", "Future Simple (will)"],
+          "optionsAr": ["المضارع المستمر", "الماضي البسيط", "المستقبل بـ going to", "المستقبل البسيط بـ will"],
+          "answer": 1,
+          "explain": "Completed life events in the past take Simple Past (was, became, fought, never stopped).",
+          "explainAr": "الأحداث المكتملة في الماضي تُكتب بزمن الماضي البسيط (Simple Past).",
+          "src": { "file": "evolve2-f08", "page": 22 }
+        },
+        {
+          "id": "c8",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In the Mohammad Abdu biography prompt, you can skip two or three bullet points if your paragraph is already 60 words long.",
+          "qAr": "في سؤال سيرة محمد عبده، يمكنك ترك نقطتين أو ثلاث إذا وصلت فقرتك إلى 60 كلمة.",
+          "answer": false,
+          "whyWrong": "The prompt explicitly instructs: 'Include ALL the following information below.' Skipping bullet points loses marks.",
+          "explain": "Every biography prompt requires including ALL provided bullet points.",
+          "explainAr": "يجب تضمين جميع النقاط المذكورة في السؤال دون حذف أي منها.",
+          "src": { "file": "evolve2-f08", "page": 71 }
+        },
+        {
+          "id": "c9",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which relative pronoun correctly connects 'Mohammad Abdu is a very famous Saudi singer ________ is named the Artist of Arabs'?",
+          "qAr": "أي ضمير وصل يربط الجملة بشكل صحيح: 'Mohammad Abdu is a very famous Saudi singer ________ is named the Artist of Arabs'؟",
+          "options": ["which", "where", "who", "what"],
+          "optionsAr": ["which", "where", "who", "what"],
+          "answer": 2,
+          "explain": "Use 'who' for people (a Saudi singer who...), and 'which/that' for things or places.",
+          "explainAr": "نستخدم who للأشخاص (العاقل)، وwhich/that للأشياء والأماكن.",
+          "src": { "file": "evolve2-f08", "page": 71 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "High-Yield Exam Bank Error-Check: Top 6 Traps to Avoid",
+      "titleAr": "تدقيق أخطاء التجميعات: أهم 6 فخاخ في المفردات والقواعد",
+      "blocks": [
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Verified Correction: 'do the dishes' vs. 'make the bed'!",
+          "titleAr": "تصحيح مهم جداً: do the dishes مقابل make the bed!",
+          "text": "In some circulated copies of Practice Exam Q3 (*\"Asmaa usually does ________ every afternoon.\"*), a student mistakenly marked **B) the bed**. That is **INCORRECT**! In Evolve 2 Unit 2.1, you **make** the bed, **make** plans, and **have** a snack — you **do** the dishes, **do** the cleaning, **do** the laundry, and **do** the housework. The ONLY correct answer is **D) the dishes**.",
+          "ar": "في بعض النسخ المتداولة من السؤال 3 في الاختبار التجريبي (*Asmaa usually does ________ every afternoon.*)، أخطأ أحد الطلاب واختار **the bed**. هذا **خطأ**! في الوحدة 2.1 نقول **make** the bed و**make** plans و**have** a snack، بينما الفعل **do** يأتي مع **the dishes** و**the cleaning** و**the laundry**. الإجابة الصحيحة الوحيدة هي **D) the dishes**.",
+          "src": [
+            { "file": "evolve2-f08", "page": 1 },
+            { "file": "evolve2-f08", "page": 41 },
+            { "file": "evolve2-f07", "page": 6 }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Top 6 Exam Traps: Common Mistake vs. Verified Correct Rule",
+          "columns": ["Topic", "Common Student Trap (WRONG)", "Verified Exam Rule (CORRECT)"],
+          "rows": [
+            { "label": "do vs. make", "cells": ["do / make", "does the bed / does plans", "does the dishes / does the cleaning (make the bed, make plans)"] },
+            { "label": "bookmark vs. follow", "cells": ["Social Media", "follow pages for future use", "bookmark pages for future use (حفظ في المفضلة)"] },
+            { "label": "be going to", "cells": ["Future Plans", "is going to has / going to retired", "is going to have / going to retire (always base verb after to!)"] },
+            { "label": "All vs. Many of", "cells": ["Determiners", "Some the stores / Many the students", "All the students (no 'of' needed) vs. Many of / Some of + the"] },
+            { "label": "ever vs. never", "cells": ["Present Perfect", "He has ever built / didn't never", "never in statements (has never built); ever in questions (Have you ever...?)"] },
+            { "label": "Comparatives", "cells": ["Irregular Adjectives", "more better / more worse / the most biggest", "better than / worse than / the biggest (never double!)"] }
+          ],
+          "src": [
+            { "file": "evolve2-f08", "page": "1-60" },
+            { "file": "evolve2-f07", "page": 6 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the grammatically correct sentence:",
+          "qAr": "اختر الجملة الصحيحة نحوياً:",
+          "options": ["My friend is going to has a party.", "My friend going to have a party.", "My friend is going to have a party.", "My friend is going to having a party."],
+          "optionsAr": ["My friend is going to has a party.", "My friend going to have a party.", "My friend is going to have a party.", "My friend is going to having a party."],
+          "answer": 2,
+          "explain": "Future 'be going to' requires be (is) + going to + base verb (have) — never 'has'.",
+          "explainAr": "صيغة المستقبل تتطلب فعل الكينونة (is) + going to + الفعل المجرد (have) وليس has.",
+          "src": { "file": "evolve2-f08", "page": 48 }
+        },
+        {
+          "id": "c11",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Complete: '________ the students are having final exams next month.'",
+          "qAr": "أكمل: '________ the students are having final exams next month.'",
+          "options": ["None", "All", "Many", "Some"],
+          "optionsAr": ["None", "All", "Many", "Some"],
+          "answer": 1,
+          "explain": "'All' is the only option that can come directly before 'the + plural noun' without 'of' (All the students). None/Many/Some require 'of' before 'the'.",
+          "explainAr": "كلمة All هي الوحيدة التي تأتي مباشرة قبل the بدون of؛ أما None وMany وSome فتحتاج of قبل the.",
+          "src": { "file": "evolve2-f08", "page": 46 }
+        },
+        {
+          "id": "c12",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Complete: 'She ________ the pages she often visits for future use.'",
+          "qAr": "أكمل: 'She ________ the pages she often visits for future use.'",
+          "options": ["follows", "bookmarks", "likes", "uploads"],
+          "optionsAr": ["تتابع", "تحفظ في المفضلة", "تعجب بـ", "ترفع"],
+          "answer": 1,
+          "explain": "'bookmark' means to save a webpage so you can easily return to it in the future.",
+          "explainAr": "الفعل bookmark يعني حفظ صفحات الإنترنت في المفضلة للرجوع إليها لاحقاً.",
+          "src": { "file": "evolve2-f08", "page": 34 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Writing Techniques:** Use `and` (similar), `but` (contrast), `so` (result), `because` (reason), `too` (at sentence END), `agree with` + person. Formal emails need Subject, `Dear Mr./Ms.`, `I would like...`, and `Best wishes,` + full name.",
+        "**Writing Models Mastered:** Opinion (Using Bikes for Travel; Clothes & First Impressions), Supporting + Concluding Sentences (Learning English), and Biographies (Mohammad Abdu, Nasser Al-Qasabi, Nelson Mandela) — always 50–80 words and ALL prompt points included.",
+        "**High-Yield Exam Corrections:** `do the dishes / cleaning` (NOT `do the bed`!), `bookmark` for saving pages, `is going to have` (base verb), `All the` vs. `Many of the`, `never` in statements vs. `ever` in questions, and `better/worse` without `more`."
+      ],
+      "itemsAr": [
+        "**تقنيات الكتابة:** استخدم `and` للتشابه، `but` للتناقض، `so` للنتيجة، `because` للسبب، `too` في نهاية الجملة، و`agree with` مع الأشخاص. الإيميل الرسمي يحتاج موضوعاً وتحية رسمية و`I would like` وخاتمة بالاسم الكامل.",
+        "**نماذج الكتابة:** فقرات الرأي (الدراجات، الملابس والانطباعات)، الجمل الداعمة والختامية (تعلم الإنجليزية)، والسير الذاتية (محمد عبده، ناصر القصبي، نيلسون مانديلا) مع الالتزام بعدد الكلمات وتضمين جميع النقاط.",
+        "**تصحيحات مهمة:** `do the dishes` (وليس `do the bed`)، و`bookmark` لحفظ الصفحات، و`is going to have` بالفعل المجرد، و`All the` مقابل `Many of the`، و`never` للجمل و`ever` للأسئلة."
+      ],
+      "src": [
+        { "file": "evolve2-f08", "page": "1-72" },
+        { "file": "evolve2-f07", "page": "4-44" }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Topic Sentence", "def": "The first sentence of a paragraph that states the main idea and controlling idea.", "ar": "الجملة الرئيسية (تحدد فكرة الفقرة)", "src": { "file": "evolve2-f08", "page": 70 } },
+    { "term": "Supporting Sentences", "def": "Sentences in the body of a paragraph that explain, give reasons, facts, or examples.", "ar": "الجمل الداعمة", "src": { "file": "evolve2-f08", "page": 21 } },
+    { "term": "Concluding Sentence", "def": "The final sentence that summarizes the paragraph or gives a final recommendation.", "ar": "الجملة الختامية", "src": { "file": "evolve2-f08", "page": 21 } },
+    { "term": "Opinion Paragraph", "def": "A paragraph where you state whether you agree or disagree and support your view with reasons and examples.", "ar": "فقرة الرأي", "src": { "file": "evolve2-f08", "page": 70 } },
+    { "term": "Biography Paragraph", "def": "A paragraph organized chronologically about a famous person's life, career, and achievements.", "ar": "فقرة السيرة الذاتية", "src": { "file": "evolve2-f08", "page": 71 } },
+    { "term": "Chronological Order", "def": "Arranging life events in time order from earliest (birth/childhood) to most recent.", "ar": "الترتيب الزمني", "src": { "file": "evolve2-f08", "page": 71 } },
+    { "term": "facilitator", "def": "A person who leads, guides, and organizes a workshop or group session.", "ar": "مُيسّر / منظم ورشة عمل", "src": { "file": "evolve2-f08", "page": 30 } },
+    { "term": "subscription", "def": "Money that you pay regularly for a service (such as a gym, app, or magazine).", "ar": "اشتراك (دفع منتظم مقابل خدمة)", "src": { "file": "evolve2-f08", "page": 44 } },
+    { "term": "bookmark", "def": "To save a webpage address so you can easily visit it again in the future.", "ar": "يحفظ الصفحة في المفضلة", "src": { "file": "evolve2-f08", "page": 34 } },
+    { "term": "go viral", "def": "To become very popular very quickly on the internet or social media.", "ar": "ينتشر ويشتهر بسرعة كبيرة (ترند)", "src": { "file": "evolve2-f08", "page": 34 } }
+  ],
+  "dontForget": [
+    { "text": "Use 'do' with dishes, cleaning, laundry, housework, and work — NEVER 'do the bed' (always 'make the bed'!).", "ar": "استخدم do مع dishes و cleaning و laundry و housework، ولا تقل أبداً do the bed (الصحيح make the bed).", "src": { "file": "evolve2-f07", "page": 6 } },
+    { "text": "After did / didn't / to / will / won't / have to, ALWAYS use the base verb (V1): 'is going to have', 'Did she go?', 'Why did you study?'.", "ar": "بعد did و didn't و to و will و have to نستخدم دائماً الفعل المجرد (V1) بدون أي إضافات.", "src": { "file": "evolve2-f08", "page": "48-59" } },
+    { "text": "Use 'to + base verb' (to get, to talk, to catch) for purpose, but 'for + noun' (for fun).", "ar": "نستخدم to + فعل مجرد للتعبير عن الغرض (to get)، بينما نستخدم for + اسم (for fun).", "src": { "file": "evolve2-f08", "page": "46, 53" } },
+    { "text": "Never double comparatives or superlatives: say 'better than' (not 'more better'), 'worse than' (not 'more worse'), and 'the biggest' (not 'the most biggest').", "ar": "لا تضاعف صيغ المقارنة أو التفضيل أبداً: نقول better than و worse than و the biggest فقط.", "src": { "file": "evolve2-f08", "page": "48-50" } },
+    { "text": "Use 'too' at the END of a sentence, 'also' in the middle, and 'and' to join two similar ideas.", "ar": "تأتي too في نهاية الجملة، وalso في الوسط، وand للربط بين فكرتين متشابهتين.", "src": { "file": "evolve2-f08", "page": 61 } },
+    { "text": "In every biography writing question, check off ALL bullet points before finishing your paragraph.", "ar": "في كل سؤال كتابة سيرة ذاتية، تأكد من تضمين جميع النقاط المعطاة قبل تسليم الورقة.", "src": { "file": "evolve2-f08", "page": "71-72" } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "recall",
+      "q": "[Vocab] Asmaa usually does ________ every afternoon.",
+      "qAr": "[مفردات] أسماء عادةً تقوم بـ ________ كل عصر.",
+      "options": ["plans", "the bed", "snack", "the dishes"],
+      "optionsAr": ["خطط", "السرير", "وجبة خفيفة", "غسل الصحون"],
+      "answer": 3,
+      "whyWrong": { "0": "We say 'make plans', not 'do plans'.", "1": "We say 'make the bed', NOT 'do the bed'!", "2": "We say 'have a snack', not 'do a snack'." },
+      "explain": "In Evolve 2 Unit 2.1, 'do' collocates with 'the dishes' (do the dishes = يغسل الصحون), whereas 'the bed' and 'plans' take 'make', and 'a snack' takes 'have'.",
+      "explainAr": "الفعل do يتلازم مع the dishes (do the dishes = يغسل الصحون)، بينما make مع the bed و plans، وhave مع a snack.",
+      "src": [
+        { "file": "evolve2-f08", "page": 1 },
+        { "file": "evolve2-f08", "page": 41 }
+      ]
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Vocab] Will you please ________ me your speakers?",
+      "qAr": "[مفردات] هل يمكنك من فضلك أن ________ سماعاتك؟",
+      "options": ["borrow", "spend", "lend", "save"],
+      "optionsAr": ["تستعير", "تنفق", "تعيرني", "توفر"],
+      "answer": 2,
+      "whyWrong": { "0": "'borrow' means to take from someone, not give to someone.", "1": "'spend' is used with money/time.", "3": "'save' means to keep money." },
+      "explain": "'lend (someone something)' means to give something temporarily to someone. 'borrow' means to take it temporarily.",
+      "explainAr": "الفعل lend يعني يُعير (يعطي شيئاً مؤقتاً)، بينما borrow يعني يستعير (يأخذ).",
+      "src": { "file": "evolve2-f08", "page": 2 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Vocab] I don't cook the corn at all. I prefer it ________.",
+      "qAr": "[مفردات] أنا لا أطبخ الذرة أبداً؛ أفضلها ________.",
+      "options": ["raw", "boiled", "baked", "grilled"],
+      "optionsAr": ["نيئة (غير مطبوخة)", "مسلوقة", "مخبوزة", "مشوية"],
+      "answer": 0,
+      "explain": "'raw' means uncooked (not cooked at all).",
+      "explainAr": "كلمة raw تعني نيء أو غير مطبوخ.",
+      "src": { "file": "evolve2-f08", "page": 33 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Vocab] A ________ is money that you pay regularly for a service.",
+      "qAr": "[مفردات] ________ هو المال الذي تدفعه بانتظام مقابل خدمة.",
+      "options": ["gift", "donation", "subscription", "shelf"],
+      "optionsAr": ["هدية", "تبرع", "اشتراك", "رف"],
+      "answer": 2,
+      "explain": "A 'subscription' is a regular payment for a service (e.g., a gym, app, or internet service).",
+      "explainAr": "الاشتراك (subscription) هو المبلغ الذي يُدفع بانتظام مقابل خدمة.",
+      "src": { "file": "evolve2-f08", "page": 44 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Vocab] Which word does NOT belong to this group?",
+      "qAr": "[مفردات] أي كلمة لا تنتمي إلى هذه المجموعة؟",
+      "options": ["Beard", "Belt", "Tie", "Scarf"],
+      "optionsAr": ["لحية", "حزام", "ربطة عنق", "وشاح"],
+      "answer": 0,
+      "explain": "Belt, tie, and scarf are clothing accessories (Unit 9.1), while 'beard' is facial hair / appearance (Unit 9.2).",
+      "explainAr": "الحزام وربطة العنق والوشاح كلها إكسسوارات ملابس، أما اللحية (beard) فهي من صفات المظهر (شعر الوجه).",
+      "src": { "file": "evolve2-f08", "page": 44 }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Vocab] \"Go viral\" means to become ________.",
+      "qAr": "[مفردات] عبارة «Go viral» تعني أن تصبح ________.",
+      "options": ["a web designer", "very popular very quickly", "a photographer", "a programmer"],
+      "optionsAr": ["مصمم مواقع", "مشهوراً جداً وبسرعة كبيرة", "مصوراً", "مبرمجاً"],
+      "answer": 1,
+      "explain": "'Go viral' (Unit 11.2) means to spread and become very popular very quickly online.",
+      "explainAr": "يعني المصطلح الانتشار والشهرة السريعة جداً على الإنترنت.",
+      "src": { "file": "evolve2-f08", "page": 34 }
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Vocab] The person who deals with money is ________.",
+      "qAr": "[مفردات] الشخص الذي يتعامل مع الأموال والحسابات هو ________.",
+      "options": ["an accountant", "a therapist", "a worker", "an engineer"],
+      "optionsAr": ["محاسب", "معالج", "عامل", "مهندس"],
+      "answer": 0,
+      "explain": "An accountant (Unit 10.1) is the job that deals with money and financial records.",
+      "explainAr": "المحاسب (an accountant) هو الشخص الذي يتعامل مع الأموال والحسابات.",
+      "src": { "file": "evolve2-f08", "page": 44 }
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Vocab] We need a ________ in the ambulance.",
+      "qAr": "[مفردات] نحتاج إلى ________ في سيارة الإسعاف.",
+      "options": ["paramedic", "photographer", "lawyer", "receptionist"],
+      "optionsAr": ["مسعف", "مصور", "محامٍ", "موظف استقبال"],
+      "answer": 0,
+      "explain": "A 'paramedic' (Unit 10.1) provides emergency medical help in an ambulance.",
+      "explainAr": "المسعف (paramedic) هو الذي يعمل في سيارة الإسعاف.",
+      "src": { "file": "evolve2-f08", "page": 34 }
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Vocab] From the boat we can see the large white ice that formed the ________.",
+      "qAr": "[مفردات] من القارب يمكننا رؤية الجليد الأبيض الضخم الذي شكّل ________.",
+      "options": ["stream", "valley", "rainforest", "glacier"],
+      "optionsAr": ["جدول ماء", "وادي", "غابة مطيرة", "نهر جليدي"],
+      "answer": 3,
+      "explain": "A 'glacier' (Unit 12.2) is a huge river/mass of ice.",
+      "explainAr": "النهر الجليدي (glacier) هو كتلة ضخمة من الجليد.",
+      "src": { "file": "evolve2-f08", "page": 3 }
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "[Vocab] His friend often borrows money from him, but then forgets to ________.",
+      "qAr": "[مفردات] غالباً ما يستعير صديقه منه المال، ثم ينسى أن ________.",
+      "options": ["pay him back", "save it", "borrow again", "spend it"],
+      "optionsAr": ["يردّ له المال", "يدّخره", "يستعير مجدداً", "ينفقه"],
+      "answer": 0,
+      "explain": "'pay (someone) back' (Unit 6.1) means to return money that you borrowed.",
+      "explainAr": "التعبير pay him back يعني يسدّد أو يردّ له المال الذي استعاره.",
+      "src": { "file": "evolve2-f08", "page": 39 }
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] Excuse me, students. ________ book is this?",
+      "qAr": "[قواعد] عفواً أيها الطلاب، كتاب ________ هذا؟",
+      "options": ["Who is", "Who are", "Who", "Whose"],
+      "optionsAr": ["Who is", "Who are", "Who", "Whose (لمن)"],
+      "answer": 3,
+      "explain": "Use 'Whose + noun' to ask about possession/ownership (Unit 1.2).",
+      "explainAr": "نستخدم Whose متبوعة بالاسم للسؤال عن الملكية (كتاب مَن هذا؟).",
+      "src": { "file": "evolve2-f08", "page": 9 }
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] We ________ breakfast together.",
+      "qAr": "[قواعد] نحن ________ الإفطار معاً.",
+      "options": ["always have", "always has", "have always", "has always"],
+      "optionsAr": ["always have", "always has", "have always", "has always"],
+      "answer": 0,
+      "explain": "Adverbs of frequency (always, usually, often) come BEFORE the main verb ('have'), and 'We' takes 'have' (not 'has').",
+      "explainAr": "ظروف التكرار مثل always تأتي قبل الفعل الرئيسي (have)، ومع الضمير We نستخدم have.",
+      "src": { "file": "evolve2-f08", "page": 9 }
+    },
+    {
+      "id": "q13",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] She is ________ a new phone next week.",
+      "qAr": "[قواعد] هي ________ هاتفاً جديداً الأسبوع القادم.",
+      "options": ["get", "getting", "gets", "got"],
+      "optionsAr": ["get", "getting", "gets", "got"],
+      "answer": 1,
+      "explain": "Present Continuous (is + V-ing) is used for fixed future plans ('next week'): 'She is getting...'.",
+      "explainAr": "يُستخدم المضارع المستمر (is + V-ing) للخطط المستقبلية المرتّبة (next week).",
+      "src": { "file": "evolve2-f08", "page": 9 }
+    },
+    {
+      "id": "q14",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] My brother isn't going to ________ his car.",
+      "qAr": "[قواعد] أخي لن ________ سيارته.",
+      "options": ["selling", "sells", "sell", "sold"],
+      "optionsAr": ["selling", "sells", "sell", "sold"],
+      "answer": 2,
+      "explain": "After 'be going to', always use the base verb (V1): 'isn't going to sell'.",
+      "explainAr": "بعد be going to نستخدم دائماً الفعل في المصدر المجرد (sell).",
+      "src": { "file": "evolve2-f08", "page": 9 }
+    },
+    {
+      "id": "q15",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] There is too ________ sugar in this tea.",
+      "qAr": "[قواعد] يوجد الكثير جداً من ________ السكر في هذا الشاي.",
+      "options": ["much", "many", "few", "a lot of"],
+      "optionsAr": ["much", "many", "few", "a lot of"],
+      "answer": 0,
+      "explain": "'sugar' is an uncountable noun, and 'too' combines with 'much' (too much sugar), never 'too a lot of' or 'too many'.",
+      "explainAr": "السكر (sugar) اسم غير معدود، وكلمة too تأتي مع much لتصبح too much sugar.",
+      "src": { "file": "evolve2-f08", "page": 9 }
+    },
+    {
+      "id": "q16",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] How ________ spoons of sugar do you have with your coffee?",
+      "qAr": "[قواعد] كم ________ ملاعق السكر التي تضعها في قهوتك؟",
+      "options": ["many", "much", "some", "a lot of"],
+      "optionsAr": ["many", "much", "some", "a lot of"],
+      "answer": 0,
+      "explain": "Even though 'sugar' is uncountable, 'spoons' is a plural countable noun — so we ask 'How many spoons...?'",
+      "explainAr": "كلمة spoons (ملاعق) جمع معدود، لذلك نسأل بـ How many وليس How much.",
+      "src": { "file": "evolve2-f08", "page": 11 }
+    },
+    {
+      "id": "q17",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "[Grammar] ________ the stores I like are in Makkah mall.",
+      "qAr": "[قواعد] ________ المتاجر التي أحبها موجودة في مكة مول.",
+      "options": ["Many of them", "Some", "Many", "Many of"],
+      "optionsAr": ["Many of them", "Some", "Many", "Many of"],
+      "answer": 3,
+      "explain": "Before 'the + plural noun' (the stores), 'Many' requires 'of': 'Many of the stores'. ('Many of them' would double the noun.)",
+      "explainAr": "قبل the + اسم جمع نحتاج of مع Many لتصبح Many of the stores.",
+      "src": { "file": "evolve2-f08", "page": 48 }
+    },
+    {
+      "id": "q18",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "[Grammar] My sister can't stand ________ in the kitchen.",
+      "qAr": "[قواعد] أختي لا تطيق ________ في المطبخ.",
+      "options": ["does", "is", "has", "being"],
+      "optionsAr": ["does", "is", "has", "being"],
+      "answer": 3,
+      "explain": "Verb pattern (Unit 7.2): 'can't stand' (and 'enjoy') is always followed by verb + -ing (being).",
+      "explainAr": "التعبير can't stand (لا يطيق) يتبعه دائماً فعل مضاف له -ing وهو being.",
+      "src": { "file": "evolve2-f08", "page": 49 }
+    },
+    {
+      "id": "q19",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] We go to the park every afternoon for ________. / A: Why are you going to the bank? B: ________ get some money.",
+      "qAr": "[قواعد] نذهب للحديقة كل عصر من أجل ________. / لماذا تذهب للبنك؟ ________ أحصل على بعض المال.",
+      "options": ["to have fun — For", "fun — To", "have fun — For", "to fun — I"],
+      "optionsAr": ["to have fun — For", "fun — To", "have fun — For", "to fun — I"],
+      "answer": 1,
+      "explain": "Unit 8.2 rule: use 'for + noun' (for fun) and 'to + base verb' (To get some money).",
+      "explainAr": "قاعدة الوحدة 8.2: نستخدم for قبل الاسم (for fun)، ونستخدم To قبل الفعل المجرد (To get).",
+      "src": [
+        { "file": "evolve2-f08", "page": 46 },
+        { "file": "evolve2-f08", "page": 53 }
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] The pain today is ________ than yesterday, and The Nile is the ________ river in the world.",
+      "qAr": "[قواعد] الألم اليوم ________ من الأمس، ونهر النيل هو ________ نهر في العالم.",
+      "options": ["more worse — most long", "worse — longest", "bad — longer", "the worst — long"],
+      "optionsAr": ["more worse — most long", "worse — longest", "bad — longer", "the worst — long"],
+      "answer": 1,
+      "explain": "Irregular comparative of 'bad' + than = 'worse' (never 'more worse'). Superlative of short adjective 'long' + the = 'the longest'.",
+      "explainAr": "المقارنة الشاذة من bad هي worse (بدون more)، وتفضيل الصفة القصيرة long هو the longest.",
+      "src": [
+        { "file": "evolve2-f08", "page": 10 },
+        { "file": "evolve2-f08", "page": 48 }
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] ________ your mother have to cook all your food?",
+      "qAr": "[قواعد] هل يجب على والدتك أن تطبخ كل طعامك؟",
+      "options": ["Is", "Have", "Does", "Do"],
+      "optionsAr": ["Is", "Have", "Does", "Do"],
+      "answer": 2,
+      "explain": "Questions with 'have to' use Do/Does + subject + have to. Because 'your mother' is singular (she), use 'Does'.",
+      "explainAr": "السؤال مع have to يستخدم Do/Does، وبما أن your mother مفرد نستخدم Does.",
+      "src": { "file": "evolve2-f08", "page": 11 }
+    },
+    {
+      "id": "q22",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] My grandmother ________ to use a computer.",
+      "qAr": "[قواعد] جدتي ________ استخدام الحاسوب قط.",
+      "options": ["didn't never learn", "has never learned", "have never learning", "has ever learn"],
+      "optionsAr": ["didn't never learn", "has never learned", "have never learning", "has ever learn"],
+      "answer": 1,
+      "explain": "Present Perfect negative statement with singular subject: has + never + V3 (learned). Never combine didn't + never.",
+      "explainAr": "المضارع التام مع المفرد (My grandmother) يتكون من has + never + التصريف الثالث (learned).",
+      "src": { "file": "evolve2-f08", "page": 47 }
+    },
+    {
+      "id": "q23",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] Have they ________ eaten Chinese food? / Has she ever moved? No, she ________.",
+      "qAr": "[قواعد] هل سبق لهم أن أكلوا طعاماً صينياً؟ / هل انتقلت من قبل؟ لا، ________.",
+      "options": ["never — isn't", "ever — hasn't", "won't — doesn't", "none — won't"],
+      "optionsAr": ["never — isn't", "ever — hasn't", "won't — doesn't", "none — won't"],
+      "answer": 1,
+      "explain": "Use 'ever' in Present Perfect questions (Have they ever...?), and mirror 'Has she' in the short negative answer: 'No, she hasn't.'",
+      "explainAr": "نستخدم ever في سؤال المضارع التام، وفي الإجابة القصيرة نعكس الفعل المساعد: Has she ← No, she hasn't.",
+      "src": [
+        { "file": "evolve2-f08", "page": 10 },
+        { "file": "evolve2-f08", "page": 14 }
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] The girl ________ is standing there is my cousin. / It is a city ________ is fun day and night.",
+      "qAr": "[قواعد] الفتاة ________ تقف هناك هي ابنة عمي. / إنها مدينة ________ ممتعة ليلاً ونهاراً.",
+      "options": ["which — who", "who — that", "where — why", "what — who"],
+      "optionsAr": ["which — who", "who — that", "where — why", "what — who"],
+      "answer": 1,
+      "explain": "Unit 12.2 relative pronouns: use 'who' for a person (The girl who...) and 'that' (or 'which') for a thing/place as subject (a city that is fun).",
+      "explainAr": "للعاقل (The girl) نستخدم who، ولغير العاقل (a city) نستخدم that أو which.",
+      "src": { "file": "evolve2-f08", "page": 53 }
+    },
+    {
+      "id": "q25",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Writing Technique] I like reading books ________ writing stories.",
+      "qAr": "[تقنيات الكتابة] أحب قراءة الكتب ________ كتابة القصص.",
+      "options": ["because", "and", "but", "so"],
+      "optionsAr": ["because (لأن)", "and (و)", "but (لكن)", "so (لذلك)"],
+      "answer": 1,
+      "explain": "Use 'and' to connect two similar ideas or hobbies (reading books and writing stories).",
+      "explainAr": "نستخدم and للربط بين هوايتين أو فكرتين متشابهتين.",
+      "src": { "file": "evolve2-f08", "page": 61 }
+    },
+    {
+      "id": "q26",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Writing Technique] Our teacher is funny ________ kind.",
+      "qAr": "[تقنيات الكتابة] معلمنا مرح ________ ولطيف.",
+      "options": ["because", "so", "but", "and"],
+      "optionsAr": ["because", "so", "but", "and"],
+      "answer": 3,
+      "explain": "Both 'funny' and 'kind' are positive, matching adjectives — connect them with 'and'.",
+      "explainAr": "الصفتان funny و kind إيجابيتان ومتوافقتان، لذا نربط بينهما بـ and.",
+      "src": { "file": "evolve2-f08", "page": 14 }
+    },
+    {
+      "id": "q27",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Writing Technique] Two local artists are painting the bugs. You can paint them ________.",
+      "qAr": "[تقنيات الكتابة] فنانان محليان يرسمان المجسمات، ويمكنك رسمها ________.",
+      "options": ["also", "too", "in addition", "with"],
+      "optionsAr": ["also", "too", "in addition", "with"],
+      "answer": 1,
+      "explain": "'too' is used at the END of a sentence to add information ('also' goes mid-sentence, 'in addition' starts a sentence).",
+      "explainAr": "تُستخدم كلمة too في نهاية الجملة لإضافة معلومة بمعنى «أيضاً».",
+      "src": { "file": "evolve2-f08", "page": 61 }
+    },
+    {
+      "id": "q28",
+      "type": "mcq",
+      "origin": "exam",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "[Grammar] What ________ the weather like in December? / What will the test ________ like?",
+      "qAr": "[قواعد] كيف يكون الطقس في ديسمبر؟ / كيف سيكون الاختبار؟",
+      "options": ["are — were", "is — be", "be — in", "am — on"],
+      "optionsAr": ["are — were", "is — be", "be — in", "am — on"],
+      "answer": 1,
+      "explain": "Unit 12.1 'be like': singular 'the weather' takes 'is' (What is the weather like?), and after 'will' we always use the base verb 'be' (What will the test be like?).",
+      "explainAr": "الطقس مفرد فيأخذ is، وبعد will نستخدم دائماً الفعل المجرد be (What will the test be like?).",
+      "src": [
+        { "file": "evolve2-f08", "page": 10 },
+        { "file": "evolve2-f08", "page": 54 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1009 @@
+{
+  "id": "l11",
+  "subjectId": "evolve2",
+  "title": "GW2 Unit 2: Developing Ideas, Brainstorming, Adjectives, Compound Sentences & Titles",
+  "titleAr": "GW2 الوحدة 2: تطوير الأفكار والعصف الذهني، الصفات الدقيقة، الجمل المركبة، والعناوين",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Unit 2: Developing Ideas for Writing** of *Great Writing 2: Great Paragraphs (5th Edition)*. You will learn how to generate and filter ideas through **brainstorming and cluster diagrams**, enrich paragraphs with **descriptive adjectives and exact meanings** (using a thesaurus), distinguish **simple vs. compound sentences** using coordinating conjunctions (`and, but, or, so`) and commas, craft effective **titles**, and master **Unit 2 Academic Vocabulary**.",
+      "ar": "يغطي هذا الدرس **الوحدة الثانية: تطوير الأفكار للكتابة** من كتاب *Great Writing 2 (الطبعة الخامسة)*. ستتعلم كيفية توليد الأفكار وتصفيتها عبر **العصف الذهني وخرائط التجمع (Cluster Diagrams)**، وإثراء الفقرات بـ**الصفات الوصفية والمعاني الدقيقة** (باستخدام قاموس المترادفات)، والتمييز بين **الجملة البسيطة والجملة المركبة** باستخدام أدوات الربط (`and, but, or, so`) والفاصلة، وصياغة **العناوين الجيدة**، وإتقان **مفردات الوحدة الثانية الأكاديمية**.",
+      "src": { "file": "evolve2-f05", "page": "26-43", "unit": "Unit 2" }
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Brainstorming & Cluster Diagrams (Individual & Group)",
+      "titleAr": "العصف الذهني وخرائط التجمع (فردياً وجماعياً)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Brainstorming",
+          "text": "**Brainstorming** is quickly writing down all the thoughts that come into your head about a topic. While brainstorming, you do **not** judge whether an idea is good or bad or whether your writing is grammatically correct—you simply capture ideas as fast as possible, like a storm of ideas in your mind.",
+          "ar": "**العصف الذهني (Brainstorming)** هو التدوين السريع لجميع الأفكار التي تخطر ببالك حول موضوع معين، **دون** الحكم عليها بأنها جيدة أو سيئة أو القلق بشأن صحة القواعد، بل تكتبها بأسرع ما يمكن كعاصفة من الأفكار في ذهنك.",
+          "src": { "file": "evolve2-f05", "page": 26, "unit": "Unit 2" }
+        },
+        {
+          "type": "p",
+          "text": "**Group Brainstorming (p. 27):** Working with other writers is helpful because there are no bad ideas during brainstorming. Group brainstorming gives you two main advantages: **(1) more ideas** and **(2) immediate feedback** as others react to each new idea.",
+          "ar": "**العصف الذهني الجماعي (ص 27):** العمل مع كتّاب آخرين مفيد لأن القاعدة أنه لا توجد أفكار سيئة أثناء العصف الذهني. ويمنحك العصف الذهني الجماعي ميزتين رئيسيتين: **(1) توليد أفكار أكثر** و**(2) الحصول على تغذية راجعة فورية** مع تفاعل الآخرين.",
+          "src": { "file": "evolve2-f05", "page": 27, "unit": "Unit 2" }
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**Step 1 — Thinking about the topic:** Focus on the prompt or situation (e.g., comparing two countries, choosing a birthday gift, or handling dangerous weather).",
+            "**Step 2 — Quickly writing down words and ideas:** Use a list or a **cluster diagram** (putting the main topic in the center and related ideas in outer circles). Afterward, **cross out** weak or off-topic ideas and **circle** the strongest ones for your paragraph."
+          ],
+          "itemsAr": [
+            "**الخطوة 1 — التفكير في الموضوع:** ركّز على السؤال أو الموقف (مثل مقارنة دولتين أو اختيار هدية أو التعامل مع طقس خطر).",
+            "**الخطوة 2 — تدوين الكلمات والأفكار بسرعة:** استخدم قائمة أو **خريطة تجمع (Cluster Diagram)** بوضع الموضوع في المركز والأفكار حوله، ثم **اشطب** الأفكار غير المناسبة و**ضع دائرة** حول أفضل الأفكار لفقرتك."
+          ],
+          "src": { "file": "evolve2-f05", "page": 28, "unit": "Unit 2" }
+        },
+        {
+          "type": "diagram",
+          "kind": "mindmap",
+          "title": "Cluster Diagram Example: Compare Brazil & Chile (Page 28)",
+          "center": "Compare Brazil & Chile",
+          "branches": [
+            {
+              "label": "Geography (Kept)",
+              "detail": "Kept: size (Brazil: ½ South America; Chile: thin, Pacific). Crossed out: rivers, beaches, mountains."
+            },
+            {
+              "label": "Population (Kept)",
+              "detail": "Kept: Brazil 200 m., Chile 17 m. Crossed out: births, age/older?"
+            },
+            {
+              "label": "Language (Kept)",
+              "detail": "Kept: official languages (Portuguese vs. Spanish). Crossed out: English training."
+            },
+            {
+              "label": "Schools (Crossed Out)",
+              "detail": "Entire branch crossed out (elementary, high school, university) to keep the paragraph focused."
+            }
+          ],
+          "src": { "file": "evolve2-f05", "page": 28, "unit": "Unit 2" }
+        },
+        {
+          "type": "note",
+          "variant": "info",
+          "title": "From Brainstorming to Final Paragraph",
+          "text": "Notice on page 28 that a cluster diagram does **not** have to match the final paragraph 100%: some brainstormed ideas are crossed out and omitted, while a few new details may be added later while drafting.",
+          "ar": "من العصف الذهني إلى الفقرة النهائية (ص 28): لا يلزم أن تتطابق خريطة العصف الذهني بنسبة 100% مع الفقرة النهائية؛ فالكاتب يشطب بعض الأفكار غير المناسبة، وقد يضيف بعض التفاصيل الجديدة لاحقاً أثناء الكتابة.",
+          "src": { "file": "evolve2-f05", "page": 28, "unit": "Unit 2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "When you are brainstorming, what should you focus on?",
+          "qAr": "عندما تقوم بالعصف الذهني، ما الذي ينبغي أن تركز عليه؟",
+          "options": [
+            "Quickly writing down as many ideas as possible without worrying about right or wrong",
+            "Checking every sentence for perfect grammar and spelling immediately",
+            "Writing only two ideas that you are 100% sure you will use",
+            "Copying a finished paragraph from a book"
+          ],
+          "optionsAr": [
+            "كتابة أكبر عدد ممكن من الأفكار بسرعة دون القلق بشأن الصواب أو الخطأ",
+            "فحص كل جملة فوراً للتأكد من سلامة القواعد والإملاء",
+            "كتابة فكرتين فقط أنت متأكد 100% من استخدامهما",
+            "نسخ فقرة جاهزة من كتاب"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Grammar and correctness come later during drafting and editing, not during brainstorming.",
+            "2": "The purpose of brainstorming is to produce many ideas first, then filter them later.",
+            "3": "Brainstorming is about generating your own ideas."
+          },
+          "explain": "Page 26 explains that during brainstorming you do not judge whether an idea is good or bad or whether writing is correct; you write ideas as fast as you can.",
+          "explainAr": "توضح الصفحة 26 أنك أثناء العصف الذهني لا تحكم على الأفكار ولا تهتم بصحة الكتابة، بل تدون الأفكار بأسرع ما يمكن.",
+          "src": { "file": "evolve2-f05", "page": 26, "unit": "Unit 2" }
+        },
+        {
+          "id": "c2",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "What are the two advantages of brainstorming in a group (p. 27)?",
+          "qAr": "ما الميزتان الرئيسيتان للعصف الذهني الجماعي (ص 27)؟",
+          "options": [
+            "You get more ideas and immediate feedback as others react",
+            "You do not need to write anything yourself",
+            "Every idea must be accepted into the final paragraph",
+            "It eliminates the need for proofreading"
+          ],
+          "optionsAr": [
+            "تحصل على أفكار أكثر وتغذية راجعة فورية من تفاعل الآخرين",
+            "لا تحتاج إلى كتابة أي شيء بنفسك",
+            "يجب قبول كل فكرة وإدراجها في الفقرة النهائية",
+            "يُلغي الحاجة إلى المراجعة والتدقيق"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Group members still record and select their best ideas.",
+            "2": "Groups compare ideas and choose only the best ones.",
+            "3": "Proofreading is still required after writing."
+          },
+          "explain": "Page 27 states: 'The advantage of group brainstorming is that you have more ideas and you also get some immediate feedback as people react to each new idea.'",
+          "explainAr": "تذكر الصفحة 27 أن ميزة العصف الذهني الجماعي هي الحصول على أفكار أكثر وتغذية راجعة فورية.",
+          "src": { "file": "evolve2-f05", "page": 27, "unit": "Unit 2" }
+        },
+        {
+          "id": "c3",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "Every single idea written in a cluster diagram must be included in the final paragraph.",
+          "qAr": "يجب تضمين كل فكرة مكتوبة في خريطة التجمع (Cluster Diagram) داخل الفقرة النهائية.",
+          "answer": false,
+          "whyWrong": "Page 28 shows that writers cross out ideas that do not work and only keep the strongest, most relevant ones.",
+          "explain": "In the Brazil & Chile cluster diagram (p. 28), several branches (such as Schools, rivers, beaches) are crossed out and left out of the final paragraph.",
+          "explainAr": "توضح الصفحة 28 أن الكاتب يشطب الأفكار غير المناسبة (مثل المدارس والأنهار) ويحتفظ فقط بالأفكار الأقوى.",
+          "src": { "file": "evolve2-f05", "page": 28, "unit": "Unit 2" }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Descriptive Adjectives, Exact Meanings & Using a Thesaurus",
+      "titleAr": "الصفات الوصفية، المعاني الدقيقة، واستخدام قاموس المترادفات",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Descriptive adjectives** add detail about nouns, make writing more interesting, and help the reader picture your ideas clearly. Instead of vague words like *great*, choose stronger, more specific adjectives (e.g., *The graduation speech was **powerful** / **outstanding**.*).",
+          "ar": "**الصفات الوصفية (Descriptive Adjectives)** تضيف تفاصيل للأسماء وتجعل الكتابة أكثر تشويقاً ووضوحاً. وبدلاً من الصفات العامة مثل *great*، اختر صفات أقوى وأكثر تحديداً مثل *powerful* أو *outstanding*.",
+          "src": { "file": "evolve2-f05", "page": 29, "unit": "Unit 2" }
+        },
+        {
+          "type": "table",
+          "caption": "Where Descriptive Adjectives Appear in English Sentences (Page 29)",
+          "headers": ["Position", "Examples (Page 29)", "Common Placement Error to Avoid (Activity 6)"],
+          "rows": [
+            ["1. **Before a noun**", "An alligator is a **dangerous** animal.\n**Confusing** words like *make* and *do* cause problems.", "✗ *information important* → ✓ **important information**\n✗ *examples excellent* → ✓ **excellent examples**\n✗ *work difficult* → ✓ **difficult work**\n✗ *the earthquake violent* → ✓ **the violent earthquake**"],
+            ["2. **After linking verbs** (*be*, *seem*)", "In Iraq, it is very **hot** in July.\nMany students seemed **surprised** when the teacher gave the test.", "Keep the adjective directly after the linking verb (no extra noun needed after it)."]
+          ],
+          "rowsAr": [
+            ["1. **قبل الاسم**", "An alligator is a **dangerous** animal.", "✗ *information important* ← ✓ **important information** (الصفة في الإنجليزية تسبق الاسم لا تليه)"],
+            ["2. **بعد أفعال الربط** (*be*, *seem*)", "It is very **hot** / Students seemed **surprised**.", "تأتي الصفة مباشرة بعد فعل الربط لوصف الفاعل."]
+          ],
+          "src": { "file": "evolve2-f05", "page": 29, "unit": "Unit 2" }
+        },
+        {
+          "type": "h",
+          "text": "Adjectives with More Exact Meanings (Positive vs. Negative, pp. 31–32)",
+          "ar": "الصفات ذات المعاني الأكثر دقة (الإيجابية مقابل السلبية، ص 31–32)"
+        },
+        {
+          "type": "p",
+          "text": "Two adjectives can share a similar core meaning yet convey **very different feelings** (positive vs. negative, or formal vs. casual). For example, **thrifty** and **stingy** both describe someone careful with money, but **thrifty** is **positive** (smart with money), whereas **stingy** is **negative** (greedy and unwilling to spend).",
+          "ar": "قد تشترك صفتان في المعنى الأساسي لكنهما تعكسان **انطباعاً مختلفاً تماماً** (إيجابياً مقابل سلبي، أو رسمياً مقابل غير رسمي). فمثلاً كلمتا **thrifty** و **stingy** تصفان من يحرص على المال، لكن **thrifty** **إيجابية** (مقتصد وذكي في إدارة المال)، بينما **stingy** **سلبية** (بخيل وجشع).",
+          "src": { "file": "evolve2-f05", "page": 31, "unit": "Unit 2" }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "How Positive vs. Negative Adjectives Transform a Scene (Paragraphs 2.2 & 2.3, p. 32)",
+          "columns": ["Feature", "River A (Positive Adjectives)", "River B (Negative Adjectives)"],
+          "rows": [
+            { "label": "Water", "cells": ["fresh, clear, cool", "slow, brown, dirty, polluted"] },
+            { "label": "Insects & Wildlife", "cells": ["wide variety, abundant supply", "very limited number"] },
+            { "label": "Trees & Setting", "cells": ["beautiful, tall, green, healthy", "old, dying"] }
+          ],
+          "src": { "file": "evolve2-f05", "page": 32, "unit": "Unit 2" }
+        },
+        {
+          "type": "note",
+          "variant": "tip",
+          "title": "Writer's Note — Using a Thesaurus (Page 31)",
+          "text": "Use a **thesaurus** to find **synonyms (syn.)** and **antonyms (ant.)** so you can replace overused words like *great*, *nice*, or *bad*. Always check the **context** before choosing a synonym! For instance, for *a \"great\" gift*, senses like *marvelous, splendid, first-rate, outstanding, fantastic* fit—NOT *immense/enormous* (size) or *famous* (fame).",
+          "ar": "ملاحظة الكاتب — استخدام قاموس المترادفات (ص 31): استخدم **قاموس المترادفات (Thesaurus)** للبحث عن المترادفات (`syn.`) والأضداد (`ant.`) لاستبدال الكلمات المكررة مثل *great* أو *nice* أو *bad*. وتحقق دائماً من **السياق** قبل اختيار المرادف (فعبارة *a great gift* يناسبها *marvelous/outstanding* وليس *enormous* بمعنى ضخم).",
+          "src": { "file": "evolve2-f05", "page": 31, "unit": "Unit 2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Which sentence places the descriptive adjectives correctly (Activity 6, p. 29)?",
+          "qAr": "أي جملة تضع الصفات الوصفية في مكانها الصحيح (النشاط 6، ص 29)؟",
+          "options": [
+            "The pyramids in Egypt are excellent examples of ancient architecture.",
+            "The pyramids in Egypt are examples excellent of ancient architecture.",
+            "A new computer can do this work difficult very quickly.",
+            "Colorado is a place fabulous to go skiing when it is cold."
+          ],
+          "optionsAr": [
+            "The pyramids in Egypt are excellent examples of ancient architecture.",
+            "The pyramids in Egypt are examples excellent of ancient architecture.",
+            "A new computer can do this work difficult very quickly.",
+            "Colorado is a place fabulous to go skiing when it is cold."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'excellent' must come before 'examples'.",
+            "2": "'difficult' must come before 'work'.",
+            "3": "'fabulous' must come before 'place'."
+          },
+          "explain": "In English, descriptive adjectives appear BEFORE the noun they modify (excellent examples, ancient architecture) or after linking verbs like be/seem.",
+          "explainAr": "في الإنجليزية تأتي الصفة الوصفية قبل الاسم الموصوف (excellent examples) أو بعد أفعال الربط مثل be و seem.",
+          "src": { "file": "evolve2-f05", "page": 29, "unit": "Unit 2" }
+        },
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "How do the adjectives 'thrifty' and 'stingy' differ in meaning (p. 31)?",
+          "qAr": "كيف تختلف الصفتان thrifty و stingy في المعنى (ص 31)؟",
+          "options": [
+            "'thrifty' has a positive meaning (smart with money), while 'stingy' has a negative meaning (greedy)",
+            "'stingy' is positive and 'thrifty' is negative",
+            "They are exact synonyms with identical feelings",
+            "Neither word relates to spending money"
+          ],
+          "optionsAr": [
+            "thrifty لها معنى إيجابي (ذكي في إدارة المال)، بينما stingy لها معنى سلبي (بخيل/جشع)",
+            "stingy إيجابية و thrifty سلبية",
+            "هما مترادفان متطابقان تماماً في الانطباع",
+            "لا علاقة لأي منهما بالمال"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "It is the opposite: thrifty is positive and stingy is negative.",
+            "2": "Page 31 contrasts their positive vs. negative connotations.",
+            "3": "Both describe someone who is careful with money."
+          },
+          "explain": "Page 31 explains that a thrifty person is smart with money (positive), whereas a stingy person is greedy and unwilling to spend (negative).",
+          "explainAr": "توضح الصفحة 31 أن الشخص thrifty ذكي ومقتصد (إيجابي)، أما stingy فبخيل وجشع (سلبي).",
+          "src": { "file": "evolve2-f05", "page": 31, "unit": "Unit 2" }
+        },
+        {
+          "id": "c6",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "A thesaurus provides synonyms (syn.) and antonyms (ant.), and you must choose the sense that fits your exact context.",
+          "qAr": "يوفر قاموس المترادفات (Thesaurus) المترادفات والأضداد، ويجب اختيار المعنى المناسب للسياق الدقيق.",
+          "answer": true,
+          "whyWrong": "The Writer's Note on page 31 explicitly teaches this rule with the entry for 'great'.",
+          "explain": "Page 31 shows that 'great' has multiple meanings (immense, famous, marvelous, outstanding), so writers must select the meaning that fits the context.",
+          "explainAr": "توضح الصفحة 31 أن الكلمة الواحدة لها عدة معانٍ في قاموس المترادفات، ويجب اختيار المرادف المناسب للسياق.",
+          "src": { "file": "evolve2-f05", "page": 31, "unit": "Unit 2" }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Grammar: Simple vs. Compound Sentences",
+      "titleAr": "القواعد: الجمل البسيطة مقابل الجمل المركبة",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Independent Clause",
+          "text": "An **independent clause** has one subject–verb relationship and can stand alone as a complete sentence.",
+          "ar": "**الجملة المستقلة (Independent Clause)** تحتوي على علاقة فاعل وفعل واحدة، ويمكنها أن تقف وحدها كجملة تامة المعنى.",
+          "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Simple Sentences vs. Compound Sentences (Page 34)",
+          "columns": ["Feature", "Simple Sentence", "Compound Sentence"],
+          "rows": [
+            { "label": "Number of Clauses", "cells": ["**One** independent clause (NEVER more than one clause)", "**Two** independent clauses (two complete simple sentences)"] },
+            { "label": "Subjects & Verbs", "cells": ["Can have 1S+1V, 1S+2V, 2S+1V, or 2S+2V inside one clause", "Each clause has its **own** subject and verb (S1+V1, conj + S2+V2)"] },
+            { "label": "Connector & Comma", "cells": ["No comma before `and` joining two subjects or two verbs", "Connected by a **coordinating conjunction** (`and`, `but`, `or`, `so`) with a **comma BEFORE** the conjunction"] },
+            { "label": "Examples (p. 34)", "cells": ["*Chile imports oil and exports copper.*\n*Chile and Brazil import clothing and export copper.*", "*Chile exports copper**, and** Brazil exports sugar.*\n*Chile is an extremely long country**, but** it is not wide at all.*"] }
+          ],
+          "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" }
+        },
+        {
+          "type": "table",
+          "caption": "Four Coordinating Conjunctions Taught in Unit 2 (Page 34)",
+          "headers": ["Conjunction", "Function", "Example (Page 34)"],
+          "rows": [
+            [", **and**", "Adds a related idea", "Chile exports copper**, and** Brazil exports sugar."],
+            [", **so**", "Shows a result", "Chile has a very long seacoast**, so** fishing is a big business there."],
+            [", **but**", "Shows contrast", "Chile is an extremely long country**, but** it is not wide at all."],
+            [", **or**", "Shows a choice / alternative", "Tourists can visit the pyramids**, or** they can relax on a beach."]
+          ],
+          "rowsAr": [
+            [", **and**", "إضافة فكرة مرتبطة", "تصدّر تشيلي النحاس، **و**تصدّر البرازيل السكر."],
+            [", **so**", "بيان النتيجة", "تمتلك تشيلي ساحلاً طويلاً جداً، **لذلك** يُعد الصيد عملاً كبيراً هناك."],
+            [", **but**", "إظهار التباين", "تشيلي دولة طويلة جداً، **لكن**ها ليست عريضة أبداً."],
+            [", **or**", "بيان الخيار أو البديل", "يمكن للسياح زيارة الأهرامات، **أو** يمكنهم الاسترخاء على الشاطئ."]
+          ],
+          "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" }
+        },
+        {
+          "type": "note",
+          "variant": "important",
+          "title": "Avoid Repeating the Same Noun in Compound Sentences (Page 34)",
+          "text": "If both independent clauses name the same person, place, or thing, **replace the second noun with a pronoun** instead of repeating it:\n✓ ***Tourists** can visit the pyramids, or **they** can relax on a beach.* (NOT *...or tourists can relax...*)",
+          "ar": "تجنب تكرار الاسم نفسه في الجملة المركبة (ص 34): إذا ذكرت الجملتان المستقلتان الشخص أو المكان أو الشيء نفسه، **استبدل الاسم الثاني بضمير** (مثل: *Tourists ... or they ...*).",
+          "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" }
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistake — Compound Verb ≠ Compound Sentence!",
+          "text": "Do NOT put a comma before `and` when it only connects two verbs or two subjects in a **simple sentence**:\n• Simple (NO comma): *Confusing words such as the verbs make and do may cause problems.* (1 clause)\n• Compound (NEEDS comma): *This process feels like a storm of ideas in your mind**, so** it is called \"brainstorming.\"* (2 clauses)",
+          "ar": "خطأ شائع — الفاعل أو الفعل المركب ليس جملة مركبة!: لا تضع فاصلة قبل `and` إذا كانت تربط فقط بين اسمين أو فعلين داخل **جملة بسيطة**، وضع الفاصلة فقط عندما تليها **جملة مستقلة كاملة** (فاعل + فعل).",
+          "src": { "file": "evolve2-f05", "page": "34-35", "unit": "Unit 2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Is the following sentence Simple or Compound? 'Chile and Brazil import clothing and export copper.' (p. 34)",
+          "qAr": "هل الجملة التالية بسيطة أم مركبة؟ 'Chile and Brazil import clothing and export copper.' (ص 34)",
+          "options": [
+            "Simple sentence (one independent clause with a compound subject and compound verb)",
+            "Compound sentence (two independent clauses)",
+            "Neither—it is incomplete",
+            "Compound sentence missing a comma before 'and'"
+          ],
+          "optionsAr": [
+            "جملة بسيطة (جملة مستقلة واحدة ذات فاعل مركب وفعل مركب)",
+            "جملة مركبة (جملتان مستقلتان)",
+            "ليست أياً منهما — جملة ناقصة",
+            "جملة مركبة ينقصها فاصلة قبل and"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "There is only one clause because 'Chile and Brazil' is the shared subject of both 'import' and 'export'.",
+            "2": "It is a complete independent clause.",
+            "3": "No comma is needed because it is a simple sentence."
+          },
+          "explain": "Page 34 explicitly lists 'Chile and Brazil import clothing and export copper' as a SIMPLE sentence—it has multiple subjects and verbs, but only ONE clause.",
+          "explainAr": "تدرج الصفحة 34 هذه الجملة صراحةً ضمن الجمل البسيطة؛ لأنها تحتوي على جملة مستقلة واحدة فقط رغم تعدد الفاعل والفعل.",
+          "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Which compound sentence is punctuated correctly (Activity 12, p. 34)?",
+          "qAr": "أي جملة مركبة مرقّمة بشكل صحيح (النشاط 12، ص 34)؟",
+          "options": [
+            "An independent clause has one subject-verb relationship, and it can stand alone as a sentence.",
+            "An independent clause has one subject-verb relationship and, it can stand alone as a sentence.",
+            "An independent clause has one subject-verb relationship and it can stand alone as a sentence.",
+            "An independent clause, has one subject-verb relationship and it can stand alone as a sentence."
+          ],
+          "optionsAr": [
+            "An independent clause has one subject-verb relationship, and it can stand alone as a sentence.",
+            "An independent clause has one subject-verb relationship and, it can stand alone as a sentence.",
+            "An independent clause has one subject-verb relationship and it can stand alone as a sentence.",
+            "An independent clause, has one subject-verb relationship and it can stand alone as a sentence."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "The comma must go BEFORE the coordinating conjunction, not after it.",
+            "2": "Missing the required comma before 'and' in a compound sentence.",
+            "3": "Never put a single comma between a subject and its verb."
+          },
+          "explain": "In a compound sentence, place a comma directly BEFORE the coordinating conjunction (and, but, or, so).",
+          "explainAr": "في الجملة المركبة تُوضع الفاصلة مباشرة قبل أداة الربط (and, but, or, so).",
+          "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" }
+        },
+        {
+          "id": "c9",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the best coordinating conjunction (`and`, `but`, `or`, `so`) for this Activity 14 sentence (p. 36): 'People do not understand how to pay late fees, ____ the instructions are on the website.'",
+          "qAr": "اختر أداة الربط الأنسب (`and`, `but`, `or`, `so`) لجملة النشاط 14 (ص 36): 'People do not understand how to pay late fees, ____ the instructions are on the website.'",
+          "answers": ["so"],
+          "explain": "The second clause ('the instructions are on the website') is the result of the first clause, so 'so' is the correct coordinating conjunction.",
+          "explainAr": "الجملة الثانية نتيجة للأولى، لذلك نستخدم أداة الربط so.",
+          "src": { "file": "evolve2-f05", "page": 36, "unit": "Unit 2" }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Writing Good Titles + Writing & Test Prep",
+      "titleAr": "كتابة العناوين الجيدة + الكتابة والاستعداد للاختبار",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Title",
+          "text": "A **title** tells the reader what they will find in a book, movie, story, or paragraph. A title is usually **very short** (sometimes even one word, like *Spiderman*, *Batman*, or *Titanic*) and is **not usually a complete sentence**.",
+          "ar": "**العنوان (Title)** يخبر القارئ بما سيجده في الكتاب أو الفيلم أو الفقرة. ويكون العنوان عادةً **قصيراً جداً** (أحياناً كلمة واحدة فقط) و**لا يكون جملة كاملة عادةً**.",
+          "src": { "file": "evolve2-f05", "page": 37, "unit": "Unit 2" }
+        },
+        {
+          "type": "p",
+          "text": "A **good title** catches the reader's interest and clearly signals the exact topic, **without** telling everything in the paragraph or being too general.",
+          "ar": "**العنوان الجيد** يجذب اهتمام القارئ ويحدد الموضوع بدقة، **دون** أن يكشف كل تفاصيل الفقرة أو يكون عاماً أكثر من اللازم.",
+          "src": { "file": "evolve2-f05", "page": 37, "unit": "Unit 2" }
+        },
+        {
+          "type": "table",
+          "caption": "Evaluating Titles for a Paragraph on Writing Well in English (Page 37)",
+          "headers": ["Candidate Title", "Rating", "Why? (Page 37)"],
+          "rows": [
+            ["*English Is Difficult*", "✗ Poor", "A title is **not usually a complete sentence**."],
+            ["*A Difficult Task*", "✗ Poor", "The word *task* may interest the reader, but it is **too general**."],
+            ["*Difficulties in English*", "✗ Poor", "Catches attention and mentions *English*, but **misses *writing***—the actual topic."],
+            ["*Challenges with Writing in English*", "✓ Good", "Uses an engaging word (*challenges*) and mentions both **writing** and **English**, so the reader knows exactly what to expect."]
+          ],
+          "rowsAr": [
+            ["*English Is Difficult*", "✗ ضعيف", "العنوان لا يكون عادةً **جملة تامة**."],
+            ["*A Difficult Task*", "✗ ضعيف", "عام جداً (**too general**) ولا يوضح الموضوع."],
+            ["*Difficulties in English*", "✗ ضعيف", "يذكر الإنجليزية لكنه **يغفل كلمة الكتابة (writing)**."],
+            ["*Challenges with Writing in English*", "✓ جيد", "يستخدم كلمة جاذبة (*challenges*) ويذكر **الكتابة** و**الإنجليزية** بوضوح."]
+          ],
+          "src": { "file": "evolve2-f05", "page": 37, "unit": "Unit 2" }
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Unit 2 Writing & Test Prep Checklist (Pages 42–43)",
+          "text": "1. **Brainstorm** with a cluster diagram, then cross out weak ideas.\n2. Draft 5–10 sentences (6–10 sentences / ≥150 words for Test Prep) including **at least two compound sentences** with correct commas.\n3. Check the **Four Features of a Good Paragraph** and give your paragraph a strong **title**.\n4. **Test Prep Tip (p. 43):** Leave time to review! First verify that all ideas are clear and relate to the topic sentence; then proofread for **subject–verb agreement**, **descriptive adjectives**, **commas**, and **end punctuation**.",
+          "ar": "قائمة الكتابة والاستعداد للاختبار (ص 42–43):\n1. ابدأ بـ**العصف الذهني** عبر خريطة تجمع واشطب الأفكار الضعيفة.\n2. اكتب فقرة تتضمن **جملتين مركبتين على الأقل** مع الفواصل الصحيحة (150 كلمة على الأقل في الاختبار).\n3. تحقق من **الخصائص الأربع للفقرة** وضع **عنواناً** مناسباً.\n4. **نصيحة الاختبار (ص 43):** اترك وقتاً للمراجعة؛ تأكد أولاً من ارتباط كل الأفكار بالجملة الرئيسية، ثم دقق **توافق الفعل والفاعل**، **الصفات الوصفية**، **الفواصل**، و**علامات الترقيم النهائية**.",
+          "src": { "file": "evolve2-f05", "page": "42-43", "unit": "Unit 2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Which of these three titles is the BEST choice for a paragraph (Activity 16, p. 37)?",
+          "qAr": "أي عنوان من العناوين الثلاثة التالية هو الأفضل للفقرة (النشاط 16، ص 37)؟",
+          "options": [
+            "Problems with Having a Pet Cat",
+            "Do Not Get a Cat for a Pet",
+            "I Will Never Have a Cat Again",
+            "Cats"
+          ],
+          "optionsAr": [
+            "Problems with Having a Pet Cat",
+            "Do Not Get a Cat for a Pet",
+            "I Will Never Have a Cat Again",
+            "Cats"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "This is a full imperative sentence, not a standard short title.",
+            "2": "This is a complete sentence.",
+            "3": "Too general—it does not focus the reader's expectation."
+          },
+          "explain": "'Problems with Having a Pet Cat' is a concise, specific noun phrase (not a sentence) that tells the reader what to expect.",
+          "explainAr": "عنوان Problems with Having a Pet Cat عبارة اسمية قصيرة ومحددة وليست جملة تامة، وتوضح للقارئ موضوع الفقرة بدقة.",
+          "src": { "file": "evolve2-f05", "page": 37, "unit": "Unit 2" }
+        },
+        {
+          "id": "c11",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Choose the BEST title from Activity 16 (p. 37):",
+          "qAr": "اختر أفضل عنوان من النشاط 16 (ص 37):",
+          "options": [
+            "The Health Benefits of Popcorn",
+            "Popcorn Is Good for Our Health",
+            "Healthy Times for Popcorn",
+            "Popcorn"
+          ],
+          "optionsAr": [
+            "The Health Benefits of Popcorn",
+            "Popcorn Is Good for Our Health",
+            "Healthy Times for Popcorn",
+            "Popcorn"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "It is a complete sentence; titles are not usually sentences.",
+            "2": "Unclear phrasing ('Healthy Times').",
+            "3": "Too general."
+          },
+          "explain": "'The Health Benefits of Popcorn' is short, specific, not a sentence, and clearly signals the paragraph's focus.",
+          "explainAr": "عنوان The Health Benefits of Popcorn قصير ومحدد وليس جملة تامة ويوضح تركيز الفقرة.",
+          "src": { "file": "evolve2-f05", "page": 37, "unit": "Unit 2" }
+        },
+        {
+          "id": "c12",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "According to page 37, a good paragraph title should be a complete sentence that summarizes every detail in the paragraph.",
+          "qAr": "وفقاً للصفحة 37، يجب أن يكون العنوان الجيد جملة تامة تلخص كل تفاصيل الفقرة.",
+          "answer": false,
+          "whyWrong": "Page 37 states that a title is NOT usually a sentence and does NOT tell everything about the paragraph.",
+          "explain": "Titles are short phrases (not sentences) that catch interest and indicate the topic without revealing everything.",
+          "explainAr": "العناوين عبارات قصيرة (ليست جملاً تامة) تجذب الانتباه وتحدد الموضوع دون كشف كل التفاصيل.",
+          "src": { "file": "evolve2-f05", "page": 37, "unit": "Unit 2" }
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Unit 2 Academic Vocabulary, Collocations & Word Forms",
+      "titleAr": "مفردات الوحدة 2 الأكاديمية، المتلازمات اللفظية، وصيغ الكلمات",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 2 Words to Know (Pages 30, 32, 36, 38 — AW = Academic Word List)",
+          "headers": ["Word", "Part of Speech & AW", "Definition (GW2)", "Arabic Meaning"],
+          "rows": [
+            ["abundant", "adj", "more than enough", "وفير / فائض"],
+            ["affect", "v [AW]", "to produce a change", "يؤثر على"],
+            ["ancient", "adj", "very old", "قديم جداً / أثري"],
+            ["area", "n [AW]", "a general place", "منطقة"],
+            ["assistance", "n [AW]", "help", "مساعدة"],
+            ["contract", "n [AW]", "a business agreement in writing", "عقد (اتفاق مكتوب)"],
+            ["customer", "n", "a person who buys things", "عميل / زبون"],
+            ["fee", "n [AW]", "a payment for services", "رسم مالي / أجر خدمة"],
+            ["final", "adj [AW]", "the last", "نهائي / أخير"],
+            ["function", "v [AW]", "to work", "يعمل / يؤدي وظيفته"],
+            ["highly", "adv", "very much; strongly", "بشدة / للغاية"],
+            ["limited", "adj", "not many; not much", "محدود"],
+            ["location", "n [AW]", "a place", "موقع / مكان"],
+            ["major", "adj [AW]", "main; most important", "رئيسي / أساسي"],
+            ["odd", "adj [AW]", "strange or unusual", "غريب / غير مألوف"],
+            ["peaceful", "adj", "calm; quiet", "هادئ / مسالم"],
+            ["polluted", "adj", "unclean; contaminated", "ملوّث"],
+            ["provide", "v", "to supply, give", "يزوّد / يوفّر"],
+            ["quality", "n", "how good something is", "جودة / نوعية"],
+            ["recommend", "v", "to tell others about something you like", "يوصي بـ"],
+            ["section", "n [AW]", "a part", "قسم / جزء"],
+            ["shade", "n", "an area with no sunlight", "ظل"],
+            ["similar", "adj [AW]", "like", "مشابه"],
+            ["supply", "n", "an amount", "إمداد / مخزون / كمية"]
+          ],
+          "rowsAr": [
+            ["abundant", "صفة", "أكثر من الكافي", "وفير"],
+            ["affect", "فعل [أكاديمي]", "يُحدث تغييراً", "يؤثر على"],
+            ["ancient", "صفة", "قديم جداً", "قديم / أثري"],
+            ["area", "اسم [أكاديمي]", "مكان عام", "منطقة"],
+            ["assistance", "اسم [أكاديمي]", "عون / مساعدة", "مساعدة"],
+            ["contract", "اسم [أكاديمي]", "اتفاق تجاري مكتوب", "عقد"],
+            ["customer", "اسم", "شخص يشتري أشياء", "عميل / زبون"],
+            ["fee", "اسم [أكاديمي]", "مبلغ يُدفع مقابل خدمة", "رسم مالي"],
+            ["final", "صفة [أكاديمي]", "الأخير", "نهائي"],
+            ["function", "فعل [أكاديمي]", "يعمل / يشتغل", "يعمل"],
+            ["highly", "ظرف", "بقوة / بدرجة كبيرة", "بشدة / للغاية"],
+            ["limited", "صفة", "غير كثير", "محدود"],
+            ["location", "اسم [أكاديمي]", "مكان محدد", "موقع"],
+            ["major", "صفة [أكاديمي]", "أساسي / الأكثر أهمية", "رئيسي"],
+            ["odd", "صفة [أكاديمي]", "غريب أو غير معتاد", "غريب"],
+            ["peaceful", "صفة", "هادئ وساكن", "هادئ"],
+            ["polluted", "صفة", "غير نظيف / ملوّث", "ملوّث"],
+            ["provide", "فعل", "يمدّ / يعطي", "يوفّر / يزوّد"],
+            ["quality", "اسم", "مدى جودة شيء ما", "جودة"],
+            ["recommend", "فعل", "ينصح الآخرين بشيء أعجبه", "يوصي بـ"],
+            ["section", "اسم [أكاديمي]", "جزء من كل", "قسم"],
+            ["shade", "اسم", "منطقة بلا أشعة شمس", "ظل"],
+            ["similar", "صفة [أكاديمي]", "شبيه بـ", "مشابه"],
+            ["supply", "اسم", "كمية متوفرة", "إمداد / مخزون"]
+          ],
+          "src": { "file": "evolve2-f05", "page": 38, "unit": "Unit 2" }
+        },
+        {
+          "type": "table",
+          "caption": "Unit 2 Collocations & Word Families (Activities 18–19, pp. 38–39)",
+          "headers": ["Collocations (Activity 18)", "Word Family (Noun / Verb / Adj / Adv)"],
+          "rows": [
+            ["to **recommend** a good restaurant / to **function** well", "abundance / — / abundant / abundantly"],
+            ["the children's **section** in a bookstore / a website **similar** to YouTube", "function / function / functional / functionally"],
+            ["to **affect** your health / to **provide** help to someone", "limit / limit / limited / —"],
+            ["a **contract** between two businesses / very high **fees**", "pollution / pollute / polluted / —"],
+            ["a **polluted** lake / a **major** problem", "recommendation / recommend / recommended / — ; similarity / — / similar / similarly"]
+          ],
+          "rowsAr": [
+            ["يوصي بمطعم جيد / يعمل بشكل جيد", "وفرة / — / وفير / بوفرة"],
+            ["قسم الأطفال في المكتبة / موقع مشابه ليوتيوب", "وظيفة / يعمل / وظيفي / وظيفياً"],
+            ["يؤثر على صحتك / يقدم المساعدة لشخص", "حد / يحدّ / محدود"],
+            ["عقد بين شركتين / رسوم مرتفعة جداً", "تلوث / يلوّث / ملوّث"],
+            ["بحيرة ملوّثة / مشكلة رئيسية", "توصية / يوصي / موصى به؛ تشابه / مشابه / بالمثل"]
+          ],
+          "src": { "file": "evolve2-f05", "page": "38-39", "unit": "Unit 2" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c13",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which Unit 2 word means 'more than enough'?",
+          "qAr": "أي كلمة من الوحدة 2 تعني «أكثر من الكافي»؟",
+          "options": ["abundant", "limited", "odd", "polluted"],
+          "optionsAr": ["abundant (وفير)", "limited (محدود)", "odd (غريب)", "polluted (ملوث)"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'limited' is the opposite ('not many; not much').",
+            "2": "'odd' means strange or unusual.",
+            "3": "'polluted' means unclean/contaminated."
+          },
+          "explain": "Page 32 defines 'abundant' as 'more than enough' (e.g., an abundant supply of fresh water).",
+          "explainAr": "تُعرّف الصفحة 32 كلمة abundant بأنها «أكثر من الكافي / وفير».",
+          "src": { "file": "evolve2-f05", "page": 32, "unit": "Unit 2" }
+        },
+        {
+          "id": "c14",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Complete the word-form sentence (Activity 19, p. 39): 'Air ____ is a severe problem in some countries.' (noun form of *pollute*)",
+          "qAr": "أكمل الجملة بصيغة الكلمة الصحيحة (ص 39): 'Air ____ is a severe problem in some countries.'",
+          "answers": ["pollution"],
+          "explain": "'Air pollution' requires the noun form 'pollution' as the subject of the sentence.",
+          "explainAr": "التركيب الصحيح كفاعل للجملة هو الاسم Air pollution (تلوث الهواء).",
+          "src": { "file": "evolve2-f05", "page": 39, "unit": "Unit 2" }
+        },
+        {
+          "id": "c15",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Complete the collocation (Activity 18, p. 38): 'a website ____ to YouTube' (meaning like YouTube).",
+          "qAr": "أكمل المتلازمة اللفظية (ص 38): 'a website ____ to YouTube' (بمعنى مشابه ليوتيوب).",
+          "answers": ["similar"],
+          "explain": "Activity 18 practices the collocation 'similar to' (a website similar to YouTube).",
+          "explainAr": "المتلازمة الصحيحة هي similar to أي مشابه لـ.",
+          "src": { "file": "evolve2-f05", "page": 38, "unit": "Unit 2" }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Brainstorming** captures ideas quickly without judging them; **cluster diagrams** connect ideas visually so you can cross out weak ones and circle the best ones.",
+        "**Descriptive adjectives** appear **before nouns** or **after linking verbs** (*be, seem*). Choose **exact meanings** (positive vs. negative, e.g., *thrifty* vs. *stingy*) and check context when using a **thesaurus**.",
+        "A **simple sentence** has **one** independent clause (even with compound subjects/verbs). A **compound sentence** joins **two** independent clauses with **comma + `and / but / or / so`**.",
+        "In compound sentences, **replace a repeated noun with a pronoun**.",
+        "A **good title** is short, engaging, specific to the topic, and **not usually a complete sentence**."
+      ],
+      "itemsAr": [
+        "**العصف الذهني** يجمع الأفكار بسرعة دون الحكم عليها، وتساعد **خرائط التجمع** على ربط الأفكار وشطب الضعيف منها.",
+        "تأتي **الصفات الوصفية** **قبل الاسم** أو **بعد أفعال الربط** (*be, seem*). اختر **المعنى الدقيق** (إيجابي مقابل سلبي مثل *thrifty* مقابل *stingy*) وتحقق من السياق عند استخدام قاموس المترادفات.",
+        "**الجملة البسيطة** تحتوي على جملة مستقلة واحدة، أما **الجملة المركبة** فتربط جملتين مستقلتين بـ**فاصلة + `and / but / or / so`**.",
+        "في الجملة المركبة، **استبدل الاسم المكرر بضمير**.",
+        "**العنوان الجيد** قصير وجاذب ومحدد للموضوع و**ليس جملة تامة عادةً**."
+      ],
+      "src": { "file": "evolve2-f05", "page": "26-43", "unit": "Unit 2" }
+    }
+  ],
+  "glossary": [
+    { "term": "brainstorming", "def": "Quickly writing down all the thoughts that come into your head without judging them.", "ar": "العصف الذهني", "src": { "file": "evolve2-f05", "page": 26, "unit": "Unit 2" } },
+    { "term": "cluster diagram", "def": "A visual brainstorming web with the main topic in the center and related ideas branching outward.", "ar": "خريطة التجمع / العصف الذهني", "src": { "file": "evolve2-f05", "page": 28, "unit": "Unit 2" } },
+    { "term": "descriptive adjective", "def": "An adjective that gives detail about a noun, placed before a noun or after a linking verb (be, seem).", "ar": "صفة وصفية", "src": { "file": "evolve2-f05", "page": 29, "unit": "Unit 2" } },
+    { "term": "thesaurus", "def": "A reference tool that lists synonyms (syn.) and antonyms (ant.) of words.", "ar": "قاموس المترادفات", "src": { "file": "evolve2-f05", "page": 31, "unit": "Unit 2" } },
+    { "term": "independent clause", "def": "A clause with one subject–verb relationship that can stand alone as a complete sentence.", "ar": "جملة مستقلة", "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" } },
+    { "term": "simple sentence", "def": "A sentence with only one independent clause (may have compound subjects or verbs, never two clauses).", "ar": "جملة بسيطة", "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" } },
+    { "term": "compound sentence", "def": "A sentence made of two independent clauses joined by a comma and a coordinating conjunction (and, but, or, so).", "ar": "جملة مركبة", "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" } },
+    { "term": "affect", "def": "To produce a change (Academic Word).", "ar": "يؤثر على", "src": { "file": "evolve2-f05", "page": 32, "unit": "Unit 2" } },
+    { "term": "assistance", "def": "Help (Academic Word).", "ar": "مساعدة", "src": { "file": "evolve2-f05", "page": 36, "unit": "Unit 2" } },
+    { "term": "contract", "def": "A business agreement in writing (Academic Word).", "ar": "عقد", "src": { "file": "evolve2-f05", "page": 36, "unit": "Unit 2" } },
+    { "term": "fee", "def": "A payment for services (Academic Word).", "ar": "رسم مالي", "src": { "file": "evolve2-f05", "page": 36, "unit": "Unit 2" } },
+    { "term": "function", "def": "To work (Academic Word).", "ar": "يعمل / يؤدي وظيفته", "src": { "file": "evolve2-f05", "page": 36, "unit": "Unit 2" } },
+    { "term": "major", "def": "Main; most important (Academic Word).", "ar": "رئيسي / أساسي", "src": { "file": "evolve2-f05", "page": 30, "unit": "Unit 2" } },
+    { "term": "similar", "def": "Like (Academic Word).", "ar": "مشابه", "src": { "file": "evolve2-f05", "page": 36, "unit": "Unit 2" } }
+  ],
+  "dontForget": [
+    { "text": "In English, place descriptive adjectives **before** the noun (*important information*, NOT *information important*) or **after** linking verbs (*be, seem*).", "ar": "في الإنجليزية تأتي الصفة **قبل** الاسم (*important information* وليس *information important*) أو **بعد** أفعال الربط (*be, seem*).", "src": { "file": "evolve2-f05", "page": 29, "unit": "Unit 2" } },
+    { "text": "Always put a **comma BEFORE** `and`, `but`, `or`, or `so` when joining **two independent clauses** in a compound sentence.", "ar": "ضع **فاصلة قبل** `and` أو `but` أو `or` أو `so` دائماً عند ربط **جملتين مستقلتين** في جملة مركبة.", "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" } },
+    { "text": "A **simple sentence** can have two subjects or two verbs, but it **never** has more than one clause.", "ar": "**الجملة البسيطة** قد تحتوي على فاعلين أو فعلين، لكنها **لا تحتوي أبداً** على أكثر من جملة واحدة (clause).", "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" } },
+    { "text": "Do **not** repeat the same noun in both halves of a compound sentence—replace the second one with a **pronoun**.", "ar": "لا تكرر الاسم نفسه في شطري الجملة المركبة؛ استبدل الثاني بـ**ضمير**.", "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" } },
+    { "text": "A **title** is **not usually a sentence**, should not be too general, and must mention the paragraph's exact focus.", "ar": "**العنوان** لا يكون جملة تامة عادةً، ولا ينبغي أن يكون عاماً جداً، ويجب أن يعكس موضوع الفقرة بدقة.", "src": { "file": "evolve2-f05", "page": 37, "unit": "Unit 2" } },
+    { "text": "In a **thesaurus**, check the context carefully—not every synonym fits every noun (e.g., *thrifty* vs. *stingy*).", "ar": "عند استخدام **قاموس المترادفات**، تحقق من السياق جيداً؛ فليست كل المرادفات متطابقة في الانطباع (مثل *thrifty* مقابل *stingy*).", "src": { "file": "evolve2-f05", "page": 31, "unit": "Unit 2" } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which two steps make up the brainstorming process described on page 28?",
+      "qAr": "ما الخطوتان الأساسيتان في عملية العصف الذهني المذكورتان في الصفحة 28؟",
+      "options": [
+        "Thinking about the topic, and quickly writing down words and ideas",
+        "Writing a title first, and proofreading punctuation",
+        "Memorizing vocabulary, and translating sentences",
+        "Counting words, and indenting the first line"
+      ],
+      "optionsAr": [
+        "التفكير في الموضوع، وتدوين الكلمات والأفكار بسرعة",
+        "كتابة العنوان أولاً، وتدقيق علامات الترقيم",
+        "حفظ المفردات، وترجمة الجمل",
+        "عدّ الكلمات، وترك مسافة بادئة"
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Titles and proofreading happen after drafting.",
+        "2": "Brainstorming generates ideas, not translations.",
+        "3": "Formatting comes when writing the paragraph."
+      },
+      "explain": "Page 28 explicitly lists two steps: (1) thinking about the topic, and (2) quickly writing down words and ideas.",
+      "explainAr": "تذكر الصفحة 28 خطوتين واضحتين: التفكير في الموضوع، وتدوين الكلمات والأفكار بسرعة.",
+      "src": { "file": "evolve2-f05", "page": 28, "unit": "Unit 2" }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Identify the sentence type (Activity 12, p. 35): 'Unlike in previous years, the slow, brown water in the Galona River today does not contain fish or plants.'",
+      "qAr": "حدد نوع الجملة (النشاط 12، ص 35): 'Unlike in previous years, the slow, brown water in the Galona River today does not contain fish or plants.'",
+      "options": ["Simple sentence", "Compound sentence", "Fragment", "Two independent clauses"],
+      "optionsAr": ["جملة بسيطة", "جملة مركبة", "جملة ناقصة", "جملتان مستقلتان"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'or' here only joins two object nouns ('fish or plants'), not two independent clauses.",
+        "2": "It has a full subject ('water') and verb ('does not contain').",
+        "3": "There is only one subject–verb clause."
+      },
+      "explain": "There is only one subject ('the slow, brown water') and one verb ('does not contain'); 'or' merely connects two nouns.",
+      "explainAr": "تحتوي الجملة على فاعل واحد وفعل واحد فقط، و or تربط بين اسمين لا بين جملتين مستقلتين، فهي جملة بسيطة.",
+      "src": { "file": "evolve2-f05", "page": 35, "unit": "Unit 2" }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which sentence from Activity 12 (p. 35) is a COMPOUND sentence that needs a comma?",
+      "qAr": "أي جملة من النشاط 12 (ص 35) هي جملة مركبة تحتاج إلى فاصلة؟",
+      "options": [
+        "The Statue of Liberty weighs 450,000 pounds (204,117 kilograms) and it is 152 feet (46 meters) high.",
+        "All of the sentences in a well-written paragraph talk about one topic.",
+        "Confusing words such as the verbs make and do may cause problems for some students.",
+        "Chile imports oil and exports copper."
+      ],
+      "optionsAr": [
+        "The Statue of Liberty weighs 450,000 pounds (204,117 kilograms) and it is 152 feet (46 meters) high.",
+        "All of the sentences in a well-written paragraph talk about one topic.",
+        "Confusing words such as the verbs make and do may cause problems for some students.",
+        "Chile imports oil and exports copper."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Simple sentence with one subject and one verb.",
+        "2": "Simple sentence ('and' only joins 'make' and 'do').",
+        "3": "Simple sentence with one subject ('Chile') and two verbs."
+      },
+      "explain": "It has two independent clauses ('The Statue of Liberty weighs...' and 'it is 152 feet high'), so a comma is required before 'and'.",
+      "explainAr": "تتكون من جملتين مستقلتين (فاعل وفعل في كل منهما)، لذلك تحتاج فاصلة قبل and.",
+      "src": { "file": "evolve2-f05", "page": 35, "unit": "Unit 2" }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which sentence corrects the misplaced adjective in Activity 6 (p. 29)?",
+      "qAr": "أي جملة تصحح موضع الصفة الخاطئ في النشاط 6 (ص 29)؟",
+      "options": [
+        "The clever detective discovered that the jealous husband started the fire.",
+        "The clever detective discovered that the husband jealous started the fire.",
+        "The detective clever discovered that the jealous husband started the fire.",
+        "The clever detective discovered that jealous the husband started the fire."
+      ],
+      "optionsAr": [
+        "The clever detective discovered that the jealous husband started the fire.",
+        "The clever detective discovered that the husband jealous started the fire.",
+        "The detective clever discovered that the jealous husband started the fire.",
+        "The clever detective discovered that jealous the husband started the fire."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'jealous' is wrongly placed after 'husband'.",
+        "2": "'clever' is wrongly placed after 'detective'.",
+        "3": "The article 'the' must come before 'jealous husband'."
+      },
+      "explain": "Descriptive adjectives come between the article and the noun: 'the clever detective' and 'the jealous husband'.",
+      "explainAr": "تأتي الصفة الوصفية بين أداة التعريف والاسم: the clever detective و the jealous husband.",
+      "src": { "file": "evolve2-f05", "page": 29, "unit": "Unit 2" }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "understanding",
+      "q": "Why is 'Difficulties in English' rejected as a title for a paragraph about writing well in English (p. 37)?",
+      "qAr": "لماذا رُفض عنوان 'Difficulties in English' لفقرة تتحدث عن صعوبة الكتابة باللغة الإنجليزية (ص 37)؟",
+      "options": [
+        "It does not mention 'writing', which is the specific focus of the paragraph",
+        "It is a complete sentence",
+        "It is too long",
+        "It uses a negative adjective"
+      ],
+      "optionsAr": [
+        "لأنه لا يذكر كلمة «الكتابة» (writing) التي تمثل التركيز الفعلي للفقرة",
+        "لأنه جملة تامة",
+        "لأنه طويل جداً",
+        "لأنه يستخدم صفة سلبية"
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'Difficulties in English' is a noun phrase, not a sentence.",
+        "2": "Three words is very short.",
+        "3": "'Difficulties' is a noun and catches attention."
+      },
+      "explain": "Page 37 notes that while 'difficulties' and 'English' are helpful, there is no mention of 'writing', unlike the better title 'Challenges with Writing in English'.",
+      "explainAr": "توضح الصفحة 37 أن العنوان يغفل ذكر «الكتابة»، على عكس العنوان الأفضل Challenges with Writing in English.",
+      "src": { "file": "evolve2-f05", "page": 37, "unit": "Unit 2" }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "In Unit 2 Vocabulary, which word means 'to tell others about something you like'?",
+      "qAr": "في مفردات الوحدة 2، أي كلمة تعني «أن تخبر الآخرين عن شيء أعجبك (توصي به)»؟",
+      "options": ["recommend", "affect", "provide", "function"],
+      "optionsAr": ["recommend (يوصي بـ)", "affect (يؤثر على)", "provide (يوفر)", "function (يعمل)"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'affect' means to produce a change.",
+        "2": "'provide' means to supply or give.",
+        "3": "'function' means to work."
+      },
+      "explain": "Page 30 defines 'recommend' as 'to tell others about something you like'.",
+      "explainAr": "تُعرّف الصفحة 30 الفعل recommend بأنه «يوصي بشيء أعجبه للآخرين».",
+      "src": { "file": "evolve2-f05", "page": 30, "unit": "Unit 2" }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "understanding",
+      "q": "In 'Tourists can visit the pyramids, or they can relax on a beach', using 'they' in the second clause avoids repeating the noun 'Tourists'.",
+      "qAr": "في جملة 'Tourists can visit the pyramids, or they can relax on a beach'، استخدام الضمير they يمنع تكرار الاسم Tourists.",
+      "answer": true,
+      "whyWrong": "Page 34 explicitly gives this exact sentence to illustrate replacing a repeated noun with a pronoun.",
+      "explain": "When both clauses of a compound sentence share the same subject noun, replace the second occurrence with a pronoun.",
+      "explainAr": "عندما يشترك شطرا الجملة المركبة في الاسم نفسه، نستبدل الاسم الثاني بضمير كما في هذا المثال من الصفحة 34.",
+      "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "The sentence 'Some tourists want to go on tours through companies, but other tourists prefer to discover the city on their own.' is a simple sentence.",
+      "qAr": "الجملة 'Some tourists want to go on tours through companies, but other tourists prefer to discover the city on their own.' هي جملة بسيطة.",
+      "answer": false,
+      "whyWrong": "It contains two independent clauses joined by ', but', making it a compound sentence.",
+      "explain": "Clause 1 ('Some tourists want...') + ', but' + Clause 2 ('other tourists prefer...') = a compound sentence (Paragraph 2.4, p. 35).",
+      "explainAr": "تتكون من جملتين مستقلتين مربوطتين بـ `, but`، لذا فهي جملة مركبة.",
+      "src": { "file": "evolve2-f05", "page": 35, "unit": "Unit 2" }
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Descriptive adjectives can appear after linking verbs such as 'be' and 'seem'.",
+      "qAr": "يمكن أن تأتي الصفات الوصفية بعد أفعال الربط مثل be و seem.",
+      "answer": true,
+      "whyWrong": "Page 29 explicitly lists two positions for descriptive adjectives: before a noun, and after linking verbs like 'be' and 'seem'.",
+      "explain": "Examples on p. 29: 'In Iraq, it is very hot in July' and 'Many students seemed surprised...'",
+      "explainAr": "توضح الصفحة 29 أن الصفة تأتي قبل الاسم أو بعد أفعال الربط مثل be و seem.",
+      "src": { "file": "evolve2-f05", "page": 29, "unit": "Unit 2" }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the word-form sentence (Activity 19, p. 39): 'This city has an ____ supply of fresh water.' (adjective form of *abundance*)",
+      "qAr": "أكمل الجملة بالصفة المناسبة (ص 39): 'This city has an ____ supply of fresh water.'",
+      "answers": ["abundant"],
+      "explain": "Before the noun 'supply' (and after 'an'), we need the adjective 'abundant'.",
+      "explainAr": "قبل الاسم supply وبعد أداة التنكير an نحتاج الصفة abundant (وفير).",
+      "src": { "file": "evolve2-f05", "page": 39, "unit": "Unit 2" }
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the word-form sentence (Activity 19, p. 39): 'The ____ amount of medicine is one tablespoon.' (adjective form of *recommend*)",
+      "qAr": "أكمل الجملة بالصفة المناسبة (ص 39): 'The ____ amount of medicine is one tablespoon.'",
+      "answers": ["recommended"],
+      "explain": "The adjective 'recommended' modifies 'amount' ('the recommended amount').",
+      "explainAr": "الصفة recommended (الموصى به) تصف الاسم amount.",
+      "src": { "file": "evolve2-f05", "page": 39, "unit": "Unit 2" }
+    },
+    {
+      "id": "q12",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Complete the collocation from Activity 18 (p. 39): 'a ____ between two businesses' (a written business agreement).",
+      "qAr": "أكمل المتلازمة اللفظية من النشاط 18 (ص 39): 'a ____ between two businesses' (اتفاق تجاري مكتوب).",
+      "answers": ["contract"],
+      "explain": "Activity 18 pairs 'a contract between two businesses' using the academic noun 'contract'.",
+      "explainAr": "المتلازمة الصحيحة هي a contract between two businesses (عقد بين شركتين).",
+      "src": { "file": "evolve2-f05", "page": 39, "unit": "Unit 2" }
+    },
+    {
+      "id": "q13",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 2 vocabulary word with its closer meaning (Activity 17, p. 38):",
+      "qAr": "طابق كل كلمة من مفردات الوحدة 2 بمعناها الأقرب (النشاط 17، ص 38):",
+      "pairs": [
+        { "left": "assistance", "right": "help" },
+        { "left": "ancient", "right": "old" },
+        { "left": "function", "right": "work" },
+        { "left": "odd", "right": "unusual" },
+        { "left": "provide", "right": "give" }
+      ],
+      "explain": "These five word associations are taken directly from Activity 17 on page 38.",
+      "explainAr": "هذه المطابقات الخمس مأخوذة مباشرة من النشاط 17 في الصفحة 38.",
+      "src": { "file": "evolve2-f05", "page": 38, "unit": "Unit 2" }
+    },
+    {
+      "id": "q14",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Match each coordinating conjunction with its logical role in compound sentences (p. 34):",
+      "qAr": "طابق كل أداة ربط بدورها المنطقي في الجملة المركبة (ص 34):",
+      "pairs": [
+        { "left": ", and", "right": "adds a related fact or idea" },
+        { "left": ", but", "right": "shows contrast between two clauses" },
+        { "left": ", so", "right": "introduces a result" },
+        { "left": ", or", "right": "presents an alternative or choice" }
+      ],
+      "explain": "Page 34 illustrates and, so, but, and or joining independent clauses in the Compound Sentences table.",
+      "explainAr": "توضح الصفحة 34 وظائف أدوات الربط الأربع and و but و so و or في الجمل المركبة.",
+      "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" }
+    },
+    {
+      "id": "q15",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Put the Activity 23 writing workflow (p. 42) in the correct order:",
+      "qAr": "رتّب خطوات الكتابة في النشاط 23 (ص 42) بالترتيب الصحيح:",
+      "items": [
+        "Choose a topic and brainstorm ideas using a cluster diagram.",
+        "Look at your ideas and cross out the ones that will not work.",
+        "Draft a paragraph of 5–10 sentences with at least two compound sentences.",
+        "Give your paragraph a title and proofread for agreement and adjectives."
+      ],
+      "explain": "Activity 23 (p. 42) follows: brainstorm → filter/cross out → draft with compound sentences → add title & proofread.",
+      "explainAr": "يتبع النشاط 23 (ص 42) التسلسل: العصف الذهني ← شطب الأفكار غير المناسبة ← كتابة المسودة ← وضع العنوان والتدقيق.",
+      "src": { "file": "evolve2-f05", "page": 42, "unit": "Unit 2" }
+    },
+    {
+      "id": "q16",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain the difference between a simple sentence and a compound sentence, and state the comma rule for compound sentences.",
+      "qAr": "اشرح الفرق بين الجملة البسيطة والجملة المركبة، واذكر قاعدة الفاصلة في الجملة المركبة.",
+      "answer": "A simple sentence has only one independent clause (it may have more than one subject or verb, but never more than one clause). A compound sentence consists of two independent clauses joined by a coordinating conjunction (and, but, or, so). Always place a comma BEFORE the coordinating conjunction in a compound sentence.",
+      "answerAr": "الجملة البسيطة تحتوي على جملة مستقلة واحدة فقط (قد تضم أكثر من فاعل أو فعل لكنها لا تتجاوز جملة واحدة). أما الجملة المركبة فتتكون من جملتين مستقلتين تربطهما أداة ربط (and, but, or, so)، ويجب وضع فاصلة قبل أداة الربط دائماً.",
+      "keywords": ["one independent clause", "two independent clauses", "coordinating conjunction", "and, but, or, so", "comma before"],
+      "explain": "This distinction and comma rule are taught on page 34 of Great Writing 2.",
+      "explainAr": "هذا الفرق وقاعدة الفاصلة مشروحان في الصفحة 34 من الكتاب.",
+      "src": { "file": "evolve2-f05", "page": 34, "unit": "Unit 2" }
+    }
+  ]
+}

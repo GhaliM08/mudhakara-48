@@ -1,0 +1,885 @@
+{
+  "id": "l09",
+  "subjectId": "evolve2",
+  "title": "Grammar Units 9–12: Comparisons, Obligation, Predictions, Present Perfect & Relative Clauses",
+  "titleAr": "قواعد الوحدات 9–12: المقارنة والتفضيل، الإلزام والنصيحة، التوقعات، المضارع التام، وضمائر الوصل",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson completes **Evolve 2 Grammar Mastery (Units 9–12)**: **comparative and superlative adjectives** including irregulars (Unit 9); **have to** vs. **should / shouldn't** and **making predictions** with `will / won't / might / may / probably / possibly / maybe` (Unit 10); **present perfect** (`have/has + past participle`, `ever / never`, `been` vs. `gone`) contrasted with **simple past** (Unit 11); and **questions with `be like`** alongside **relative pronouns** (`who`, `which`, `that`) (Unit 12).",
+      "ar": "يُكمل هذا الدرس **قواعد كتاب Evolve 2 (الوحدات 9–12)**: **صفات المقارنة والتفضيل** بما فيها الشواذ (الوحدة 9)؛ والإلزام بـ **have to** مقابل النصيحة بـ **should / shouldn't** وصنع **التوقعات** باستخدام `will / won't / might / may / probably / possibly / maybe` (الوحدة 10)؛ و**المضارع التام** (`have/has + التصريف الثالث` و `ever / never` و `been` مقابل `gone`) ومقارنته بـ **الماضي البسيط** (الوحدة 11)؛ و**الأسئلة بـ `be like`** إلى جانب **ضمائر الوصل** (`who` و `which` و `that`) (الوحدة 12).",
+      "src": [
+        { "file": "evolve2-f06", "page": "59-76" },
+        { "file": "evolve2-f07", "page": 1 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Unit 9: Comparative & Superlative Adjectives",
+      "titleAr": "الوحدة 9: صفات المقارنة (Comparatives) والتفضيل (Superlatives)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use **comparative adjectives** (`-er / more / less + than`) to compare **two** things (*Riyadh is bigger than Makkah.* *Sneakers are less formal than shoes.*). Use **superlative adjectives** (`the + -est / the most`) to compare **one thing to a whole group (3+ things)** (*January is the coldest month of the year.* *This is the best one of all!*).",
+          "ar": "نستخدم **صفات المقارنة** (`-er / more / less + than`) للمقارنة بين **شيئين** (*Riyadh is bigger than Makkah.*). ونستخدم **صفات التفضيل** (`the + -est / the most`) لمقارنة **شيء واحد بمجموعة كاملة (3 أو أكثر)** (*January is the coldest month of the year.* *This is the best one of all!*).",
+          "src": [
+            { "file": "evolve2-f06", "page": "59, 61", "unit": "Unit 9" },
+            { "file": "evolve2-f07", "page": "86-87", "unit": "Unit 9" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Comparative & Superlative Formation Rules + Irregulars (Unit 9.1–9.2)",
+          "headers": ["Adjective Type", "Comparative (2 things + than)", "Superlative (3+ things, with 'the')"],
+          "rows": [
+            ["1-syllable short adjective (+ -er / -est)", "cold → colder (than) / tall → taller (than)", "young → the youngest / old → the oldest"],
+            ["Ends in -e (+ -r / -st)", "nice → nicer (than)", "nice → the nicest"],
+            ["Short CVC (double last consonant)", "big → bigger / wet → wetter (than)", "big → the biggest / wet → the wettest"],
+            ["2 syllables ending in -y (-y → -i)", "friendly → friendlier / happy → happier", "funny → the funniest / happy → the happiest"],
+            ["2+ syllables (not ending in -y)", "more / less + adj (more important, more famous, less formal)", "the most + adj (the most important, the most sensitive, the most famous)"],
+            ["Irregular: good", "better (than)", "the best"],
+            ["Irregular: bad", "worse (than)", "the worst"],
+            ["Irregular: little / far", "less / further (than)", "the least / the furthest"]
+          ],
+          "rowsAr": [
+            ["صفة قصيرة من مقطع واحد", "نضيف -er (colder than)", "the + الصفة + -est (the youngest)"],
+            ["تنتهي بـ -e", "نضيف -r فقط (nicer than)", "the + الصفة + -st (the nicest)"],
+            ["قصيرة CVC (مضاعفة الحرف الأخير)", "big → bigger / wet → wetter", "the biggest / the wettest"],
+            ["مقطعان تنتهي بـ -y (نقلبها i)", "friendly → friendlier", "funny → the funniest"],
+            ["صفة طويلة (مقطعان فأكثر)", "more / less + الصفة", "the most + الصفة"],
+            ["شاذة: good (جيد)", "better (أفضل)", "the best (الأفضل)"],
+            ["شاذة: bad (سيئ)", "worse (أسوأ)", "the worst (الأسوأ)"],
+            ["شاذة: little / far", "less (أقل) / further (أبعد)", "the least (الأقل) / the furthest (الأبعد)"]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "59-62", "unit": "Unit 9" },
+            { "file": "evolve2-f07", "page": "86-88", "unit": "Unit 9" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 9)",
+          "text": "✗ *more colder* / *the most funniest* → ✓ **colder** / **the funniest** (Never combine `more` with `-er`, or `most` with `-est`.)\n✗ *She is taller that me.* → ✓ **She is taller than me.** (Use `than`, not `that` or `then`.)\n✗ *gooder* / *the goodest* → ✓ **better** / **the best** (`good` is irregular.)\n✗ *He is youngest boy.* → ✓ **He is the youngest boy.** (Always include `the` before superlatives.)",
+          "ar": "✗ *more colder* / *the most funniest* ← ✓ **colder** / **the funniest** (لا نجمع `more` مع `-er` ولا `most` مع `-est`.)\n✗ *She is taller that me.* ← ✓ **She is taller than me.** (الصحيح `than` وليس `that`.)\n✗ *gooder* / *the goodest* ← ✓ **better** / **the best** (`good` صفة شاذة.)\n✗ *He is youngest boy.* ← ✓ **He is the youngest boy.** (لا تنسَ `the` قبل التفضيل.)",
+          "src": { "file": "evolve2-f07", "page": "87-88", "unit": "Unit 9" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "The weather here is ____ than at home. It's horrible.",
+          "qAr": "الطقس هنا ____ من بلدي. إنه فظيع.",
+          "options": ["worse", "badder", "more bad", "worst"],
+          "optionsAr": ["worse", "badder", "more bad", "worst"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'bad' is irregular; 'badder' does not exist.",
+            "2": "'bad' is irregular; do not use 'more bad'.",
+            "3": "'worst' is the superlative (3+ things); 'than' signals a comparative."
+          },
+          "explain": "The irregular comparative of 'bad' is 'worse' (used with 'than').",
+          "explainAr": "صيغة المقارنة الشاذة من الصفة bad هي worse.",
+          "src": { "file": "evolve2-f07", "page": 90 }
+        },
+        {
+          "id": "c2",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "He was ____ child in the family.",
+          "qAr": "كان ____ طفل في العائلة.",
+          "options": ["the most sensitive", "the sensitivest", "more sensitive", "most sensitive"],
+          "optionsAr": ["the most sensitive", "the sensitivest", "more sensitive", "most sensitive"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'sensitive' is a long adjective (3 syllables) and does not take '-est'.",
+            "2": "'in the family' compares one child to the whole group (superlative), not two people.",
+            "3": "Superlatives always require 'the' before 'most'."
+          },
+          "explain": "'sensitive' is a long adjective in a superlative context ('in the family') → 'the most sensitive'.",
+          "explainAr": "الصفة sensitive طويلة وفي صيغة تفضيل (في العائلة) فتكون الإجابة the most sensitive.",
+          "src": { "file": "evolve2-f07", "page": 90 }
+        },
+        {
+          "id": "c3",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Write the comparative form of 'wet': Today is ____ than yesterday.",
+          "qAr": "اكتب صيغة المقارنة من wet: اليوم ____ من أمس.",
+          "answers": ["wetter"],
+          "explain": "'wet' is a short CVC adjective, so double the 't' before adding '-er': 'wetter'.",
+          "explainAr": "الصفة wet قصيرة (ساكن-علة-ساكن) فنضاعف حرف t قبل إضافة -er: wetter.",
+          "src": { "file": "evolve2-f07", "page": 90 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Unit 10: Have To vs. Should & Making Predictions (will / might / may)",
+      "titleAr": "الوحدة 10: الإلزام (have to) مقابل النصيحة (should) والتوقعات (will / might / may)",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "10.1 Obligation (have to) vs. Advice (should / shouldn't)",
+          "ar": "10.1 الإلزام (have to) مقابل النصيحة (should / shouldn't)"
+        },
+        {
+          "type": "table",
+          "caption": "have to vs. should — Meaning & Structure (Unit 10.1)",
+          "headers": ["Expression", "Meaning", "Form & Examples"],
+          "rows": [
+            ["have to / has to / had to", "Rules & necessity (very necessary)", "I have to start my shift at 8 p.m. / She has to wear a uniform. / They had to come late yesterday."],
+            ["don't / doesn't have to", "NOT necessary (optional — you can choose)", "You don't have to eat in the lunchroom. / Foreigners don't have to wear Abayah in Saudi Arabia."],
+            ["Do / Does ... have to?", "Asking about rules/necessity", "Do you have to work on weekends? — Yes, I do. / When does your mom have to pick you up?"],
+            ["should + base verb", "Suggesting an idea or giving advice", "You should drink a lot of water. / He should eat more nuts."],
+            ["shouldn't + base verb", "Giving advice NOT to do something", "You shouldn't smoke, it's bad for your health. / You shouldn't drive fast in the rain."]
+          ],
+          "rowsAr": [
+            ["have to / has to / had to", "قانون أو ضرورة ملزمة (لازم)", "I have to... / She has to... (وفي الماضي had to)"],
+            ["don't / doesn't have to", "ليس ضرورياً (اختياري، براحتك)", "لا يعني ممنوع! بل يعني بإمكانك فعله لكنه غير إلزامي."],
+            ["Do / Does ... have to?", "السؤال عن الإلزام بـ do/does", "Do you have to...? / Does he have to...?"],
+            ["should + الفعل المجرد", "تقديم نصيحة أو اقتراح", "ينبغي أن تشرب الكثير من الماء."],
+            ["shouldn't + الفعل المجرد", "نصيحة بعدم فعل شيء ما", "لا ينبغي أن تدخن، إنه مضر بصحتك."]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "63-67", "unit": "Unit 10.1" },
+            { "file": "evolve2-f07", "page": 96, "unit": "Unit 10.1" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Exam Trap: shouldn't ≠ don't have to",
+          "text": "• **`shouldn't`** = advice **NOT** to do something (*You shouldn't smoke.*).\n• **`don't have to`** = it is **not necessary** (you can do it if you want, it's optional — NOT forbidden!).\n• Verbs after `should`, `shouldn't`, `have to`, and `has to` **always** come in the **base (infinitive)** form (*He should **have** dinner early*, *He has to **take** it easy*, *Omar **doesn't have to** buy a gift*).",
+          "ar": "• **`shouldn't`** = نصيحة **بعدم** فعل شيء (*You shouldn't smoke.*).\n• **`don't have to`** = **ليس ضرورياً** (اختياري، وليس بمعنى ممنوع!).\n• الأفعال بعد `should` و `have to` و `has to` تأتي دائماً **مجردة** (*He should **have** dinner*، *Omar **doesn't have to** buy*).",
+          "src": [
+            { "file": "evolve2-f06", "page": "63-67", "unit": "Unit 10.1" },
+            { "file": "evolve2-f07", "page": "96-97", "unit": "Unit 10.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "10.2 Making Predictions: will / won't / might / may + probably / possibly / maybe",
+          "ar": "10.2 صنع التوقعات المستقبلية: will / won't / might / may و probably / possibly / maybe"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**`will / 'll + base verb`** (Negative: **`will not / won't`**): Use when you are **sure** about a future prediction (*I'm sure Reem will come tomorrow.* *I won't need anything.*). Yes/No questions: `Will + Subject + base verb?` (*Will you be OK? — Yes, I will. / No, I won't.*).",
+            "**`might / may + base verb`** (Negative: **`might not / may not`**): Use when you are **less sure** (*You might have a headache later.* *I think cars may not fly in 2050.*).",
+            "**Same for all subjects**: Never add `-s` or `to` after `will`, `might`, or `may` (✗ *She will goes* → ✓ *She will go*; ✗ *I might to come* → ✓ *I might come*).",
+            "**Adding adverbs of uncertainty**: Put **`probably`** or **`possibly`** **immediately after `will`** (before the main verb) in positive sentences (*She will probably come.* *You'll possibly feel stressed.*) and **before `won't`** in negative sentences (*I probably won't come.*). Put **`maybe`** at the **beginning** of the sentence (*Maybe I'll go out with friends.*)."
+          ],
+          "itemsAr": [
+            "**`will / 'll + الفعل المجرد`** (النفي: **`won't`**): نستخدمها عندما تكون **متأكداً** من التوقع (*I'll be fine.*). وفي السؤال نقدم `Will`.",
+            "**`might / may + الفعل المجرد`** (النفي: **`might not / may not`**): نستخدمها عندما تكون **غير متأكد / محتمل** (*It might rain tomorrow.*).",
+            "**نفس الصيغة لجميع الضمائر**: لا نضيف `-s` ولا `to` بعد `will / might / may` (✗ *She will goes*، ✗ *I might to come*).",
+            "**ظروف الاحتمالية**: نضع **`probably`** أو **`possibly`** **بعد `will`** وقبل الفعل الرئيسي في الإثبات (*You'll probably feel stressed.*) و**قبل `won't`** في النفي (*I probably won't come.*). أما **`maybe`** فتأتي في **بداية الجملة** (*Maybe I'll go out.*)."
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "68-69", "unit": "Unit 10.2" },
+            { "file": "evolve2-f07", "page": "97-98", "unit": "Unit 10.2" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "\"You don't have to come\" means:",
+          "qAr": "عبارة \"You don't have to come\" تعني:",
+          "options": ["It isn't necessary to come.", "You can't come.", "You must come.", "Don't come!"],
+          "optionsAr": ["ليس من الضروري أن تأتي.", "لا يمكنك المجيء.", "يجب أن تأتي.", "لا تأتِ!"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'don't have to' means optional, not forbidden.",
+            "2": "'have to' (positive) means necessary; 'don't have to' means not necessary.",
+            "3": "'Don't come!' is a prohibition/command, not optional."
+          },
+          "explain": "'don't have to' expresses lack of necessity (you can choose whether to come or not).",
+          "explainAr": "تعبير don't have to يعني أنه ليس ضرورياً (اختياري) ولا يعني المنع.",
+          "src": { "file": "evolve2-f07", "page": 100 }
+        },
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Omar ____ buy a gift for me.",
+          "qAr": "عمر ____ أن يشتري هدية لي.",
+          "options": ["doesn't have to", "doesn't has to", "don't have to", "don't has to"],
+          "optionsAr": ["doesn't have to", "doesn't has to", "don't have to", "don't has to"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "After 'doesn't', 'has' returns to base 'have'.",
+            "2": "'Omar' (he) takes 'doesn't', not 'don't'.",
+            "3": "Both 'don't' and 'has' are incorrect here."
+          },
+          "explain": "With singular 'Omar', use 'doesn't' followed by base 'have to'.",
+          "explainAr": "مع المفرد Omar نستخدم doesn't ثم المصدر have to.",
+          "src": { "file": "evolve2-f06", "page": 65 }
+        },
+        {
+          "id": "c6",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "____ I'll go out with friends after work. (maybe / probably)",
+          "qAr": "____ سأخرج مع الأصدقاء بعد العمل. (maybe / probably)",
+          "answers": ["Maybe", "maybe"],
+          "explain": "'Maybe' goes at the beginning of the sentence, whereas 'probably' goes after 'will' / before the main verb.",
+          "explainAr": "تأتي كلمة Maybe في بداية الجملة، بينما تأتي probably بعد will وقبل الفعل الرئيسي.",
+          "src": { "file": "evolve2-f07", "page": 100 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Unit 11: Present Perfect (ever/never, been vs. gone) vs. Simple Past",
+      "titleAr": "الوحدة 11: المضارع التام (ever/never و been مقابل gone) مقابل الماضي البسيط",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "11.1 Present Perfect for Experiences (have / has + Past Participle)",
+          "ar": "11.1 المضارع التام للتجارب (have / has + التصريف الثالث)"
+        },
+        {
+          "type": "p",
+          "text": "We use the **present perfect** (`have / has + past participle` — 3rd form of the verb) to talk about **life experiences** (at any time up to now, without saying exactly when) or actions that started in the past and still have an effect in the present (*Amal has written two books.* *I've changed my password.*).",
+          "ar": "نستخدم **المضارع التام** (`have / has + التصريف الثالث للفعل`) للتحدث عن **التجارب الحياتية** دون تحديد وقتها بالضبط، أو أحداث بدأت في الماضي ولا يزال لها أثر في الحاضر (*Amal has written two books.* *I've changed my password.*).",
+          "src": [
+            { "file": "evolve2-f06", "page": 70, "unit": "Unit 11.1" },
+            { "file": "evolve2-f07", "page": 105, "unit": "Unit 11.1" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Key Irregular Past Participles (Unit 11.1 Slides)",
+          "headers": ["Infinitive (V1)", "Simple Past (V2)", "Past Participle (V3)"],
+          "rows": [
+            ["be", "was / were", "been"],
+            ["go", "went", "gone (still there) / been (went & came back)"],
+            ["do / make / build", "did / made / built", "done / made / built"],
+            ["see / write / take / give", "saw / wrote / took / gave", "seen / written / taken / given"],
+            ["eat / drink / swim / drive", "ate / drank / swam / drove", "eaten / drunk / swum / driven"],
+            ["come / speak / draw", "came / spoke / drew", "come / spoken / drawn"],
+            ["win / lose / put / have", "won / lost / put / had", "won / lost / put / had"]
+          ],
+          "rowsAr": [
+            ["be (يكون)", "was / were", "been"],
+            ["go (يذهب)", "went", "gone (ذهب ولم يعد) / been (زار وعاد)"],
+            ["do / make / build", "did / made / built", "done / made / built"],
+            ["see / write / take / give", "saw / wrote / took / gave", "seen / written / taken / given"],
+            ["eat / drink / swim / drive", "ate / drank / swam / drove", "eaten / drunk / swum / driven"],
+            ["come / speak / draw", "came / spoke / drew", "come / spoken / drawn"],
+            ["win / lose / put / have", "won / lost / put / had", "won / lost / put / had"]
+          ],
+          "src": { "file": "evolve2-f06", "page": 71, "unit": "Unit 11.1" }
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Exam Traps: been vs. gone & ever vs. never",
+          "text": "• **`been` vs. `gone`**: Use **`been`** to talk about a life experience (**went someplace and came back**: *Have you ever **been** to Italy?*). Use **`gone`** if the person **went and stayed there**.\n• **`ever`**: Used **only in Yes/No questions**, placed **after the subject** (*Have you **ever** driven a Ferrari?* *Has Maha **ever** tried Ethiopian food?*).\n• **`never`**: Used **only in positive statements**, placed **after `have/has`** (*I have **never** been to Italy.*). **NEVER** use a negative verb with `never` (✗ *I haven't never been to Italy.* → ✓ **I've never been to Italy.**).",
+          "ar": "• **`been` مقابل `gone`**: نستخدم **`been`** للتجربة (**ذهب إلى مكان وعاد منه**: *Have you ever **been** to Italy?*). ونستخدم **`gone`** إذا **ذهب وما زال هناك**.\n• **`ever`**: تُستخدم في **أسئلة نعم/لا فقط** وتأتي **بعد الفاعل** (*Have you **ever** driven a Ferrari?*).\n• **`never`**: تُستخدم في **الجمل المثبتة فقط** وتأتي **بعد `have/has`** (*I have **never** been to Italy.*). و**لا** نجمعها مع النفي أبداً (✗ *I haven't never...* ← ✓ **I've never...**).",
+          "src": [
+            { "file": "evolve2-f06", "page": "71-72", "unit": "Unit 11.1" },
+            { "file": "evolve2-f07", "page": "105-106", "unit": "Unit 11.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "11.2 Present Perfect vs. Simple Past",
+          "ar": "11.2 الفرق بين المضارع التام والماضي البسيط"
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Present Perfect vs. Simple Past (Unit 11.2)",
+          "columns": ["Present Perfect (المضارع التام)", "Simple Past (الماضي البسيط)"],
+          "rows": [
+            { "label": "Golden Rule (القاعدة الذهبية)", "cells": ["Life experience — we DO NOT say when (تجربة بدون وقت محدد)", "Finished action — we say EXACTLY when (وقت محدد بالضبط)"] },
+            { "label": "Time Words (الكلمات الدالة)", "cells": ["ever, never, before (no exact past time)", "yesterday, last week/year, in 2020, ago, when...?"] },
+            { "label": "Conversation Pattern", "cells": ["Start with Present Perfect: Have you ever been to Dubai?", "Give details with Simple Past: Yes, I have. I went there in 2022."] },
+            { "label": "Common Trap (✗ → ✓)", "cells": ["✗ Did you ever see snow? → ✓ Have you ever seen snow?", "✗ I have visited Egypt last year. → ✓ I visited Egypt last year."] }
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": 74, "unit": "Unit 11.2" },
+            { "file": "evolve2-f07", "page": "106-107", "unit": "Unit 11.2" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Have you ____ ____ outside Saudi?",
+          "qAr": "هل ____ ____ خارج السعودية؟",
+          "options": ["ever / been", "been / ever", "been / never", "ever / be"],
+          "optionsAr": ["ever / been", "been / ever", "been / never", "ever / be"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'ever' must come immediately after the subject ('you'), before the past participle.",
+            "2": "'never' is used in statements, not questions.",
+            "3": "Present perfect requires the past participle 'been', not base 'be'."
+          },
+          "explain": "In present perfect questions, 'ever' comes right after the subject and before the past participle 'been'.",
+          "explainAr": "في سؤال المضارع التام تأتي ever بعد الفاعل مباشرة ثم التصريف الثالث been.",
+          "src": { "file": "evolve2-f06", "page": 73 }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "She ____ to London two years ago.",
+          "qAr": "هي ____ إلى لندن قبل سنتين.",
+          "options": ["went", "has gone", "has been", "go"],
+          "optionsAr": ["went", "has gone", "has been", "go"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'two years ago' is a specific past time, so present perfect is incorrect.",
+            "2": "Specific past time ('two years ago') requires simple past, not present perfect.",
+            "3": "'go' is present tense, not past."
+          },
+          "explain": "'two years ago' specifies exactly when it happened → simple past ('went').",
+          "explainAr": "عبارة two years ago تحدد وقتاً دقيقاً في الماضي، لذا نستخدم الماضي البسيط went.",
+          "src": { "file": "evolve2-f06", "page": 74 }
+        },
+        {
+          "id": "c9",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct sentence:",
+          "qAr": "اختر الجملة الصحيحة:",
+          "options": ["I've never seen snow.", "I haven't never seen snow.", "I've never saw snow.", "I never have see snow."],
+          "optionsAr": ["I've never seen snow.", "I haven't never seen snow.", "I've never saw snow.", "I never have see snow."],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Never combine 'haven't' with 'never' (double negative).",
+            "2": "'saw' is simple past; present perfect needs past participle 'seen'.",
+            "3": "'never' goes after 'have', and 'see' must be 'seen'."
+          },
+          "explain": "Present perfect with 'never' uses positive 'have/has + never + past participle': 'I've never seen snow.'",
+          "explainAr": "مع never نستخدم have/has المثبتة + never + التصريف الثالث seen.",
+          "src": { "file": "evolve2-f07", "page": 109 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Unit 12: Questions with be like & Relative Pronouns (who / which / that)",
+      "titleAr": "الوحدة 12: الأسئلة بـ be like وضمائر الوصل (who / which / that)",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "12.1 Questions with be like (Asking for a Description)",
+          "ar": "12.1 الأسئلة بـ be like (لطلب وصف شخص أو شيء)"
+        },
+        {
+          "type": "p",
+          "text": "Use **`What + be + subject/noun + like?`** to ask for a **description** of someone or something (weather, food, a person's personality, a house, a course). Here `like` does **NOT** mean *enjoy* — it means *describe it*.",
+          "ar": "نستخدم **`What + be + الاسم/الفاعل + like?`** لطلب **وصف** شخص أو شيء (الطقس، الطعام، شخصية إنسان، منزل، دورة). هنا كلمة `like` لا تعني *يحب*، بل تعني *كيف شكله / صفه لي*.",
+          "src": [
+            { "file": "evolve2-f06", "page": 75, "unit": "Unit 12.1" },
+            { "file": "evolve2-f07", "page": 115, "unit": "Unit 12.1" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Questions with be like Across Tenses (Unit 12.1)",
+          "headers": ["Tense", "Question (What + be + noun + like?)", "Answer (NO 'like' in the answer!)"],
+          "rows": [
+            ["Simple present (singular)", "What's the weather like? / What is your teacher like?", "It's cold and windy. / She's kind and funny."],
+            ["Simple present (plural)", "What are your neighbors like?", "They're very friendly."],
+            ["Simple past", "What was the party like? / What was the food like?", "It was great! / It was excellent!"],
+            ["Future", "What will the course be like?", "It'll be hard work!"]
+          ],
+          "rowsAr": [
+            ["المضارع البسيط (مفرد)", "كيف الطقس؟ / كيف هي معلمتك؟", "إنه بارد وعاصف. / إنها لطيفة ومرحة."],
+            ["المضارع البسيط (جمع)", "كيف هم جيرانك؟", "إنهم ودودون جداً."],
+            ["الماضي البسيط", "كيف كانت الحفلة؟ / كيف كان الطعام؟", "كانت رائعة! / كان ممتازاً!"],
+            ["المستقبل", "كيف ستكون الدورة؟", "ستكون عملاً شاقاً!"]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": 75, "unit": "Unit 12.1" },
+            { "file": "evolve2-f07", "page": 115, "unit": "Unit 12.1" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Exam Trap: What is she like? ≠ What does she like?",
+          "text": "• **What is Ali like?** (with `be`) → asks for a **description** (*He is kind and friendly.*).\n• **What does Ali like?** (with `do/does`) → asks about **things he enjoys** (*He likes football.*).\n• **Never use `How`** with `like` (✗ *How is the weather like?* → ✓ **What's the weather like?**) and **never repeat `like` in the answer** (✗ *It's like beautiful.* → ✓ **It's beautiful.**).",
+          "ar": "• **What is Ali like?** (مع `be`) ← تطلب **وصفاً** (*إنه لطيف وودود.*).\n• **What does Ali like?** (مع `do/does`) ← تسأل عما **يحبه** (*إنه يحب كرة القدم.*).\n• **لا تستخدم `How`** مع `like` (✗ *How is the weather like?* ← ✓ **What's the weather like?**) ولا تكرر `like` في الجواب (✗ *It's like beautiful.* ← ✓ **It's beautiful.**).",
+          "src": [
+            { "file": "evolve2-f06", "page": 75, "unit": "Unit 12.1" },
+            { "file": "evolve2-f07", "page": "115-116", "unit": "Unit 12.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "12.2 Relative Pronouns: who, which & that",
+          "ar": "12.2 ضمائر الوصل: who و which و that"
+        },
+        {
+          "type": "table",
+          "caption": "Relative Pronouns — People vs. Things & Animals (Unit 12.2)",
+          "headers": ["Refers To", "Relative Pronouns", "Examples"],
+          "rows": [
+            ["People (الأشخاص)", "who / that", "I know the people who / that live there. / The man who lives next door is a doctor."],
+            ["Things & Animals (الأشياء والحيوانات)", "which / that", "I like the plants which / that grow there. / This is the book which I told you about."],
+            ["Both People & Things", "that", "She's the girl that won the prize. / I like the car that you bought."]
+          ],
+          "rowsAr": [
+            ["الأشخاص", "who / that", "أعرف الناس الذين يعيشون هناك. / الرجل الذي يسكن بجوارنا طبيب."],
+            ["الأشياء والحيوانات", "which / that", "أحب النباتات التي تنمو هناك. / هذا الكتاب الذي أخبرتك عنه."],
+            ["الأشخاص والأشياء معاً", "that", "هي الفتاة التي فازت بالجائزة. / أحب السيارة التي اشتريتها."]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": 76, "unit": "Unit 12.2" },
+            { "file": "evolve2-f07", "page": 116, "unit": "Unit 12.2" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 12)",
+          "text": "✗ *What the party was like?* → ✓ **What was the party like?** (Put `was` before the subject.)\n✗ *the man which lives here* → ✓ **the man who / that lives here** (Use `who/that` for people.)\n✗ *the car who is red* → ✓ **the car which / that is red** (Use `which/that` for things.)\n✗ *the girl who she is my friend* → ✓ **the girl who is my friend** (Never repeat the subject pronoun after `who/which/that`!)",
+          "ar": "✗ *What the party was like?* ← ✓ **What was the party like?** (نقدم `was` في السؤال.)\n✗ *the man which lives here* ← ✓ **the man who / that lives here** (للشخص نستخدم `who/that`.)\n✗ *the car who is red* ← ✓ **the car which / that is red** (للشيء نستخدم `which/that`.)\n✗ *the girl who she is my friend* ← ✓ **the girl who is my friend** (لا تكرر الضمير بعد ضمير الوصل!)",
+          "src": { "file": "evolve2-f07", "page": "116-117", "unit": "Unit 12" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "A: What's your new teacher like? B: ____",
+          "qAr": "أ: كيف هي معلمتك الجديدة؟ ب: ____",
+          "options": ["She's very kind.", "She likes books.", "Yes, I like her.", "She's like kind."],
+          "optionsAr": ["إنها لطيفة جداً.", "إنها تحب الكتب.", "نعم، أحبها.", "إنها مثل لطيفة."],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'What does she like?' asks what she enjoys; 'What's she like?' asks for a description.",
+            "2": "This answers 'Do you like her?', not 'What's she like?'.",
+            "3": "Never repeat 'like' before the adjective in the answer."
+          },
+          "explain": "'What's your new teacher like?' asks for a description, answered directly without 'like': 'She's very kind.'",
+          "explainAr": "سؤال What's ... like? يطلب وصفاً، وتكون الإجابة بصفة مباشرة بدون كلمة like.",
+          "src": { "file": "evolve2-f07", "page": 119 }
+        },
+        {
+          "id": "c11",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "I have a friend ____ speaks four languages. (who / which)",
+          "qAr": "لدي صديق ____ يتحدث أربع لغات. (who / which)",
+          "answers": ["who", "that"],
+          "explain": "'a friend' is a person, so use 'who' (or 'that'), not 'which'.",
+          "explainAr": "كلمة friend تدل على شخص، لذلك نستخدم who (أو that) وليس which.",
+          "src": { "file": "evolve2-f06", "page": 76 }
+        },
+        {
+          "id": "c12",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct sentence:",
+          "qAr": "اختر الجملة الصحيحة:",
+          "options": ["She's the girl who lives next door.", "She's the girl which lives next door.", "She's the girl who she lives next door.", "She's the girl what lives next door."],
+          "optionsAr": ["She's the girl who lives next door.", "She's the girl which lives next door.", "She's the girl who she lives next door.", "She's the girl what lives next door."],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'which' is for things/animals, not people.",
+            "2": "Never repeat the pronoun 'she' after 'who'.",
+            "3": "'what' is not a relative pronoun for people."
+          },
+          "explain": "Use 'who' for a person ('the girl') and do not repeat the subject pronoun 'she'.",
+          "explainAr": "نستخدم who للشخص (the girl) ولا نكرر الضمير she بعد who.",
+          "src": { "file": "evolve2-f07", "page": 119 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Unit 9**: Comparatives (`-er / more / less + than`) compare 2 things; Superlatives (`the + -est / the most`) compare 1 thing to a group (3+). Memorize irregulars: `good → better → the best`, `bad → worse → the worst`, `little → less → the least`, `far → further → the furthest`.",
+        "**Unit 10**: `have to / has to` = rules/necessity (`don't/doesn't have to` = optional/not necessary), whereas `should / shouldn't` = advice. Predictions: `will / won't` (sure) vs. `might / may` (less sure); `probably / possibly` go after `will` (and before `won't`); `maybe` goes at the start.",
+        "**Unit 11**: Present Perfect (`have/has + V3`) expresses unspecified life experiences (`ever` in questions, `never` in positive statements; `been` = went & returned vs. `gone` = still there). Simple Past is required whenever an exact past time (`yesterday, last year, in 2020, ago, when...?`) is stated.",
+        "**Unit 12**: `What + be + subject + like?` asks for a description (never use `How`, never answer with `like`). Relative pronouns: `who/that` for people, `which/that` for things/animals — never repeat the pronoun."
+      ],
+      "itemsAr": [
+        "**الوحدة 9**: المقارنة (`-er / more / less + than`) بين شيئين، والتفضيل (`the + -est / the most`) لشيء مقابل مجموعة، مع حفظ الشواذ (`good / bad / little / far`).",
+        "**الوحدة 10**: `have to` للإلزام (`don't have to` = اختياري) مقابل `should / shouldn't` للنصيحة. التوقعات: `will / won't` (متأكد) و `might / may` (محتمل)، مع موقع `probably / possibly` و `maybe`.",
+        "**الوحدة 11**: المضارع التام للتجارب غير محددة الوقت (`ever` في السؤال، `never` في الإثبات، `been` للزيارة والعودة مقابل `gone` للبقاء هناك)، والماضي البسيط عند ذكر وقت محدد.",
+        "**الوحدة 12**: `What + be + الفاعل + like?` للوصف (بدون `How` وبدون `like` في الجواب)، وضمائر الوصل `who/that` للأشخاص و `which/that` للأشياء دون تكرار الضمير."
+      ],
+      "src": [
+        { "file": "evolve2-f06", "page": "59-76" },
+        { "file": "evolve2-f07", "page": "86-117" }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Comparative Adjective", "def": "Adjective form (-er / more / less + than) used to compare two things.", "ar": "صفة المقارنة: صيغة للمقارنة بين شيئين باستخدام -er أو more/less + than.", "src": { "file": "evolve2-f06", "page": 59 } },
+    { "term": "Superlative Adjective", "def": "Adjective form (the + -est / the most) used to compare one thing to a whole group of three or more.", "ar": "صفة التفضيل: صيغة لمقارنة شيء واحد بمجموعة كاملة باستخدام the + -est أو the most.", "src": { "file": "evolve2-f06", "page": 61 } },
+    { "term": "have to / has to", "def": "Modal-like expression used for rules and necessary actions; negated with don't/doesn't have to (not necessary).", "ar": "تعبير الإلزام والضرورة (have to / has to)، ونفيه يعني ليس ضرورياً (اختياري).", "src": { "file": "evolve2-f06", "page": "63-64" } },
+    { "term": "should / shouldn't", "def": "Modal verb + base verb used to give advice or suggest an idea (shouldn't = advice not to do something).", "ar": "فعل النصيحة (should / shouldn't + الفعل المجرد) لإعطاء النصيحة بفعل أو عدم فعل شيء.", "src": { "file": "evolve2-f06", "page": "63, 66" } },
+    { "term": "will / won't", "def": "Modal + base verb used to make a confident (sure) prediction about the future.", "ar": "فعل التوقع المؤكد في المستقبل (will / won't + الفعل المجرد).", "src": { "file": "evolve2-f06", "page": 68 } },
+    { "term": "might / may", "def": "Modals + base verb used to make a less certain (possible) prediction about the future.", "ar": "أفعال التوقع غير المؤكد / المحتمل في المستقبل (might / may + الفعل المجرد).", "src": { "file": "evolve2-f06", "page": 68 } },
+    { "term": "Present Perfect", "def": "Tense (have/has + past participle) used for life experiences with no specific time or past actions affecting the present.", "ar": "المضارع التام (have/has + التصريف الثالث): للتجارب بدون وقت محدد أو أحداث ماضية لها أثر حاضر.", "src": { "file": "evolve2-f06", "page": 70 } },
+    { "term": "Past Participle (V3)", "def": "The 3rd form of a verb used with have/has in the present perfect (played, written, seen, built, been).", "ar": "التصريف الثالث للفعل (V3): يُستخدم بعد have/has في المضارع التام.", "src": { "file": "evolve2-f06", "page": "70-71" } },
+    { "term": "been vs. gone", "def": "'been' means went somewhere and came back (experience); 'gone' means went and stayed there.", "ar": "been تعني ذهب وعاد (تجربة)، بينما gone تعني ذهب وما زال هناك.", "src": { "file": "evolve2-f06", "page": 71 } },
+    { "term": "ever / never", "def": "'ever' (any time in your life) is used in present perfect questions; 'never' (not at all) is used in positive statements.", "ar": "ever تُستخدم في أسئلة المضارع التام، و never في الجمل المثبتة بمعنى النفي.", "src": { "file": "evolve2-f06", "page": 72 } },
+    { "term": "Questions with be like", "def": "Structure (What + be + subject + like?) used to ask for a description of a person, place, or thing.", "ar": "الأسئلة بـ be like: صيغة (What + be + الفاعل + like?) لطلب وصف شخص أو مكان أو شيء.", "src": { "file": "evolve2-f06", "page": 75 } },
+    { "term": "Relative Pronouns (who, which, that)", "def": "Words placed right after a noun to add information: who/that for people, which/that for things and animals.", "ar": "ضمائر الوصل (who, which, that): تأتي بعد الاسم لإضافة معلومة عنه (who للأشخاص، which للأشياء، that لكليهما).", "src": { "file": "evolve2-f06", "page": 76 } }
+  ],
+  "dontForget": [
+    { "text": "Never double-mark comparisons: no *more colder* and no *the most funniest*; and ALWAYS put **the** before superlatives.", "ar": "لا تجمع علامتي مقارنة (`more colder`) أو تفضيل (`the most funniest`)، وضع **the** دائماً قبل التفضيل.", "src": { "file": "evolve2-f07", "page": "87-88" } },
+    { "text": "**`don't have to`** = optional (not necessary), NOT forbidden — **`shouldn't`** = advice NOT to do something.", "ar": "**`don't have to`** = غير ضروري (اختياري) وليس ممنوعاً، أما **`shouldn't`** فتعني نصيحة بعدم الفعل.", "src": { "file": "evolve2-f06", "page": 66 } },
+    { "text": "Put **probably / possibly** after `will` (*She will probably come*) and **before `won't`** (*I probably won't come*), and put **maybe** at the **beginning** of the sentence.", "ar": "ضع **probably / possibly** بعد `will` وقبل `won't`، وضع **maybe** في **بداية** الجملة.", "src": { "file": "evolve2-f06", "page": 69 } },
+    { "text": "Use **been** when someone went and came back (experience), and **gone** when they are still there.", "ar": "استخدم **been** لمن زار مكاناً وعاد، و **gone** لمن ذهب وما زال هناك.", "src": { "file": "evolve2-f06", "page": 71 } },
+    { "text": "Never mix **haven't / hasn't** with **never** (*I've never seen snow*, NOT *I haven't never seen snow*).", "ar": "لا تجمع **haven't / hasn't** مع **never** أبداً.", "src": { "file": "evolve2-f06", "page": 72 } },
+    { "text": "If the sentence gives an exact past time (`yesterday, last year, in 2020, ago, when...?`), use **Simple Past**, NOT Present Perfect.", "ar": "إذا ذُكر وقت محدد في الماضي (`yesterday, last year, in 2020, ago, when...?`) استخدم **الماضي البسيط** وليس المضارع التام.", "src": { "file": "evolve2-f06", "page": 74 } },
+    { "text": "**What is X like?** asks for a description (answer WITHOUT `like`), while **What does X like?** asks what X enjoys.", "ar": "**What is X like?** تطلب وصفاً (والجواب بدون `like`)، بينما **What does X like?** تسأل عما يحبه.", "src": { "file": "evolve2-f06", "page": 75 } },
+    { "text": "In relative clauses, **never repeat the pronoun** after `who / which / that` (*the girl who lives next door*, NOT *who she lives*).", "ar": "في جمل الوصل **لا تكرر الضمير** أبداً بعد `who / which / that`.", "src": { "file": "evolve2-f07", "page": 117 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "The people here are ____ than in my old job.",
+      "qAr": "الناس هنا ____ من وظيفتي القديمة.",
+      "options": ["friendlier", "more friendlier", "friendlyer", "friendliest"],
+      "optionsAr": ["friendlier", "more friendlier", "friendlyer", "friendliest"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Never combine 'more' with '-ier'.",
+        "2": "Change '-y' to '-i' before adding '-er' ('friendlier').",
+        "3": "'than' signals a comparative, not a superlative."
+      },
+      "explain": "Two-syllable adjectives ending in '-y' change y to i + -er: 'friendly → friendlier'.",
+      "explainAr": "الصفات المنتهية بـ -y تقلب y إلى i وتأخذ -er: friendly ← friendlier.",
+      "src": { "file": "evolve2-f07", "page": 90 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Choose the correct sentence:",
+      "qAr": "اختر الجملة الصحيحة:",
+      "options": ["It's the more important day of the year.", "It's the importantest day of the year.", "It's most important day of the year.", "It's the most important day of the year."],
+      "optionsAr": ["It's the more important day of the year.", "It's the importantest day of the year.", "It's most important day of the year.", "It's the most important day of the year."],
+      "answer": 3,
+      "whyWrong": {
+        "0": "'of the year' requires a superlative ('most'), not comparative ('more').",
+        "1": "'important' is a long adjective and does not take '-est'.",
+        "2": "Superlatives always require 'the' before 'most'."
+      },
+      "explain": "Long adjectives form the superlative with 'the most + adjective': 'the most important'.",
+      "explainAr": "الصفات الطويلة تأخذ the most في صيغة التفضيل: the most important.",
+      "src": { "file": "evolve2-f07", "page": 90 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "You ____ drive fast in the rain.",
+      "qAr": "أنت ____ أن تقود بسرعة تحت المطر.",
+      "options": ["don't have to", "shouldn't", "have to", "should"],
+      "optionsAr": ["don't have to", "shouldn't", "have to", "should"],
+      "answer": 1,
+      "whyWrong": {
+        "0": "'don't have to' means optional, which does not fit safety advice against danger.",
+        "2": "'have to' would mean you are required to drive fast in the rain.",
+        "3": "'should' recommends driving fast, which is unsafe."
+      },
+      "explain": "Use 'shouldn't' to give advice not to do something dangerous or bad.",
+      "explainAr": "نستخدم shouldn't لإعطاء نصيحة بعدم فعل شيء خطير أو سيئ.",
+      "src": { "file": "evolve2-f06", "page": 67 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "It isn't free, she ____ pay to get in.",
+      "qAr": "الدخول ليس مجانياً، هي ____ أن تدفع للدخول.",
+      "options": ["should", "have to", "has to", "shouldn't"],
+      "optionsAr": ["should", "have to", "has to", "shouldn't"],
+      "answer": 2,
+      "whyWrong": {
+        "0": "Paying an entry fee is a rule/necessity, not just advice.",
+        "1": "With singular 'she', use 'has to', not 'have to'.",
+        "3": "'shouldn't' contradicts the rule that it isn't free."
+      },
+      "explain": "Entry payment is a rule (necessity), and singular 'she' takes 'has to'.",
+      "explainAr": "الدفع قاعدة إلزامية، ومع المفرد she نستخدم has to.",
+      "src": { "file": "evolve2-f06", "page": 67 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "He should ____ dinner early.",
+      "qAr": "ينبغي أن ____ العشاء مبكراً.",
+      "options": ["have", "has", "had", "having"],
+      "optionsAr": ["have", "has", "had", "having"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "After 'should', the verb must be in the base form ('have'), never 'has'.",
+        "2": "'had' is past tense; 'should' takes the base verb.",
+        "3": "'having' is not the base form."
+      },
+      "explain": "Verbs after 'should' always stay in the base (infinitive) form: 'have'.",
+      "explainAr": "الأفعال بعد should تأتي دائماً في الصيغة المجردة: have.",
+      "src": { "file": "evolve2-f06", "page": 67 }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Take your pills. You ____ have a headache later. (maybe)",
+      "qAr": "خذ دواءك. قد ____ صداعاً لاحقاً. (ربما)",
+      "options": ["might", "will to", "have", "won't"],
+      "optionsAr": ["might", "will to", "have", "won't"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Never put 'to' after 'will'.",
+        "2": "'have have' is ungrammatical.",
+        "3": "'won't' expresses negative certainty, not 'maybe'."
+      },
+      "explain": "'might' (or 'may') + base verb expresses a possible (uncertain) future prediction.",
+      "explainAr": "تُستخدم might للتعبير عن توقع محتمل (ربما) في المستقبل.",
+      "src": { "file": "evolve2-f07", "page": 100 }
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "You'll ____ feel stressed. (I'm not sure.)",
+      "qAr": "أنت ____ ستشعر بالتوتر. (لست متأكداً.)",
+      "options": ["may", "maybe", "might", "probably"],
+      "optionsAr": ["may", "maybe", "might", "probably"],
+      "answer": 3,
+      "whyWrong": {
+        "0": "Cannot combine two modals ('will may').",
+        "1": "'maybe' goes at the beginning of the sentence, not after 'will'.",
+        "2": "Cannot combine two modals ('will might')."
+      },
+      "explain": "'probably' (or 'possibly') goes right after 'will' / ''ll' and before the main verb.",
+      "explainAr": "تأتي كلمة probably بعد will مباشرة وقبل الفعل الرئيسي.",
+      "src": { "file": "evolve2-f07", "page": 100 }
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "The teacher has ____ us a lot of homework.",
+      "qAr": "المعلم ____ لنا الكثير من الواجبات.",
+      "options": ["give", "gave", "given", "giving"],
+      "optionsAr": ["give", "gave", "given", "giving"],
+      "answer": 2,
+      "whyWrong": {
+        "0": "'give' is the base form, not the past participle.",
+        "1": "'gave' is simple past (V2), not past participle (V3).",
+        "3": "'giving' is the -ing form."
+      },
+      "explain": "Present perfect uses 'have/has + past participle (V3)': 'give → gave → given'.",
+      "explainAr": "المضارع التام يتطلب التصريف الثالث للفعل بعد has: given.",
+      "src": { "file": "evolve2-f06", "page": 73 }
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "A: Have you ever uploaded a video? B: Yes. I ____ one yesterday.",
+      "qAr": "أ: هل سبق أن رفعت فيديو؟ ب: نعم. ____ واحداً أمس.",
+      "options": ["upload", "have uploaded", "uploaded", "has uploaded"],
+      "optionsAr": ["upload", "have uploaded", "uploaded", "has uploaded"],
+      "answer": 2,
+      "whyWrong": {
+        "0": "'yesterday' is in the past, not present.",
+        "1": "Do not use present perfect with a specific past time like 'yesterday'.",
+        "3": "'I' does not take 'has', and 'yesterday' requires simple past."
+      },
+      "explain": "Conversations start with present perfect for experience, then switch to simple past ('uploaded') for specific past details ('yesterday').",
+      "explainAr": "نبدأ السؤال بالمضارع التام للتجربة ثم ننتقل إلى الماضي البسيط (uploaded) عند ذكر وقت محدد (yesterday).",
+      "src": { "file": "evolve2-f07", "page": 109 }
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "origin": "quiz",
+      "q": "Choose the correct question asking for a description of a movie:",
+      "qAr": "اختر السؤال الصحيح الذي يطلب وصفاً لفيلم:",
+      "options": ["How was the movie like?", "What was the movie like?", "What the movie was like?", "What did the movie like?"],
+      "optionsAr": ["How was the movie like?", "What was the movie like?", "What the movie was like?", "What did the movie like?"],
+      "answer": 1,
+      "whyWrong": {
+        "0": "Never use 'How' with 'be like'; always use 'What'.",
+        "2": "In questions, 'was' must come before the subject ('the movie').",
+        "3": "'did ... like' asks what the movie enjoyed, which makes no sense."
+      },
+      "explain": "Questions with 'be like' follow: 'What + be + subject + like?' ('What was the movie like?').",
+      "explainAr": "تكوين السؤال بـ be like هو: What + be + الفاعل + like? فتكون الإجابة What was the movie like?.",
+      "src": { "file": "evolve2-f07", "page": 119 }
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "quiz",
+      "q": "Which relative pronoun can we use for BOTH people and things?",
+      "qAr": "أي ضمير وصل يمكن استخدامه للأشخاص والأشياء معاً؟",
+      "options": ["what", "who", "which", "that"],
+      "optionsAr": ["what", "who", "which", "that"],
+      "answer": 3,
+      "whyWrong": {
+        "0": "'what' is not a relative pronoun for people or nouns here.",
+        "1": "'who' is only for people.",
+        "2": "'which' is only for things and animals."
+      },
+      "explain": "'that' works for both people (the girl that won) and things/animals (the plants that grow there).",
+      "explainAr": "ضمير الوصل that يصلح للأشخاص والأشياء معاً.",
+      "src": { "file": "evolve2-f07", "page": 119 }
+    },
+    {
+      "id": "q12",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "In the present perfect, 'been' is used when someone went to a place and came back, whereas 'gone' means they went and stayed there.",
+      "qAr": "في المضارع التام، تُستخدم been عندما يذهب الشخص لمكان ويعود منه، بينما تعني gone أنه ذهب وبقي هناك.",
+      "answer": true,
+      "whyWrong": "Unit 11.1 slides explicitly contrast 'been' (went someplace and came back) with 'gone' (went and stayed there).",
+      "explain": "'Have you ever been to Italy?' asks about a completed visit (experience); 'She has gone to Italy' means she is still there.",
+      "explainAr": "توضح شريحة 71 أن been للتجربة (ذهب وعاد) و gone تعني ذهب وما زال هناك.",
+      "src": { "file": "evolve2-f06", "page": 71 }
+    },
+    {
+      "id": "q13",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "The sentence 'I will probably not come' is preferred over 'I probably won't come' in Evolve 2.",
+      "qAr": "الجملة 'I will probably not come' هي الصيغة المعتمدة بدلاً من 'I probably won't come' في كتاب Evolve 2.",
+      "answer": false,
+      "whyWrong": "In negative predictions with 'won't', 'probably' goes BEFORE 'won't': 'I probably won't come.'",
+      "explain": "Evolve 2 Summary page 98 explicitly marks: ✗ 'I will probably not come.' → ✓ 'I probably won't come.'",
+      "explainAr": "يؤكد الملخص في صفحة 98 أن probably تأتي قبل won't: I probably won't come.",
+      "src": { "file": "evolve2-f07", "page": 98 }
+    },
+    {
+      "id": "q14",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Complete the future 'be like' question: What will the course ____ like? — It'll be hard work.",
+      "qAr": "أكمل سؤال be like في المستقبل: What will the course ____ like?",
+      "answers": ["be"],
+      "explain": "After the modal 'will', always use the base form 'be': 'What will the course be like?'",
+      "explainAr": "بعد will نستخدم المصدر المجرد be: What will the course be like?.",
+      "src": { "file": "evolve2-f07", "page": 119 }
+    },
+    {
+      "id": "q15",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Complete with the past participle of 'build': Have you ever ____ a website?",
+      "qAr": "أكمل بالتصريف الثالث من build: Have you ever ____ a website?",
+      "answers": ["built"],
+      "explain": "The irregular past participle of 'build' is 'built' (never 'builded').",
+      "explainAr": "التصريف الثالث الشاذ من build هو built.",
+      "src": { "file": "evolve2-f07", "page": 109 }
+    },
+    {
+      "id": "q16",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "recall",
+      "q": "Match each grammar structure from Units 9–12 with its exact function:",
+      "qAr": "طابق كل قاعدة من الوحدات 9–12 مع وظيفتها الدقيقة:",
+      "pairs": [
+        { "left": "have to / has to", "right": "Rules and necessary actions" },
+        { "left": "don't have to", "right": "Not necessary (optional)" },
+        { "left": "should / shouldn't", "right": "Giving advice or suggestions" },
+        { "left": "might / may", "right": "Less sure future predictions" },
+        { "left": "What + be + noun + like?", "right": "Asking for a description" }
+      ],
+      "explain": "Each structure serves a distinct communicative purpose in Units 10 and 12.",
+      "explainAr": "لكل تركيب وظيفة تواصلية محددة في الوحدتين 10 و12.",
+      "src": [
+        { "file": "evolve2-f06", "page": "63, 66, 68, 75" }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Put the words in the correct order to form a present perfect question with 'ever':",
+      "qAr": "رتّب الكلمات لتكوين سؤال صحيح في المضارع التام باستخدام ever:",
+      "items": ["Have", "you", "ever", "been", "to China?"],
+      "explain": "Present perfect questions with 'ever' follow: Have/Has + subject + ever + past participle + rest?",
+      "explainAr": "ترتيب سؤال المضارع التام مع ever: Have/Has + الفاعل + ever + التصريف الثالث + التكملة.",
+      "src": { "file": "evolve2-f07", "page": 106 }
+    },
+    {
+      "id": "q18",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain the difference between 'Present Perfect' and 'Simple Past' when talking about past events, and give one example of each.",
+      "qAr": "اشرح الفرق بين المضارع التام والماضي البسيط عند التحدث عن أحداث ماضية، مع مثال لكل منهما.",
+      "answer": "Use the Present Perfect (have/has + past participle) for life experiences when you do NOT specify when they happened (e.g., Have you ever been to China? / I've visited Egypt.). Use the Simple Past when you say EXACTLY when something happened using time words like yesterday, last year, in 2022, or ago (e.g., I went there last year / She went to London two years ago.).",
+      "answerAr": "نستخدم المضارع التام (have/has + التصريف الثالث) للتجارب الحياتية عندما لا نحدد وقت حدوثها (مثل: Have you ever been to China?)، بينما نستخدم الماضي البسيط عندما نذكر وقت الحدث بالضبط بكلمات مثل yesterday أو last year أو ago (مثل: I went there last year).",
+      "keywords": ["experience", "not specify", "exact time", "last year", "ever", "past participle"],
+      "explain": "Grammar 11.2 defines this golden rule: unspecified experience → Present Perfect; specific past time → Simple Past.",
+      "explainAr": "تحدد القاعدة 11.2 القاعدة الذهبية: تجربة بدون وقت محدد ← مضارع تام؛ وقت محدد في الماضي ← ماضٍ بسيط.",
+      "src": [
+        { "file": "evolve2-f06", "page": 74 },
+        { "file": "evolve2-f07", "page": 106 }
+      ]
+    }
+  ]
+}

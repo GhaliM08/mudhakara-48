@@ -1,0 +1,929 @@
+{
+  "id": "l08",
+  "subjectId": "evolve2",
+  "title": "Grammar Units 5–8: Simple Past, Be Going To, Determiners, Quantifiers & Clauses",
+  "titleAr": "قواعد الوحدات 5–8: الماضي البسيط، المستقبل بـ going to، المحددات، الكميات، وأنماط الأفعال",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers every grammar structure in **Evolve 2 Units 5–8**: **Simple Past** of `be` (`was / were`), regular and irregular verbs, negatives and questions with `did` (Unit 5); **be going to** for future plans and **determiners** (`all, most, many, some, no / none`) (Unit 6); **quantifiers** with count and non-count nouns (`some, any, much, many, a lot of, a few, a little, too much/many`) and **verb patterns** (`verb + to` vs. `verb + -ing`) (Unit 7); and **if / when** clauses plus giving reasons with **to + verb** vs. **for + noun** (Unit 8).",
+      "ar": "يغطي هذا الدرس جميع القواعد في **الوحدات 5–8 من كتاب Evolve 2**: **الماضي البسيط** لفعل `be` (`was / were`) والأفعال المنتظمة والشاذة والنفي والسؤال بـ `did` (الوحدة 5)؛ وصيغة **be going to** للخطط المستقبلية و**المحددات** (`all, most, many, some, no / none`) (الوحدة 6)؛ و**محددات الكمية** مع الأسماء المعدودة وغير المعدودة و**أنماط الأفعال** (`verb + to` مقابل `verb + -ing`) (الوحدة 7)؛ وجمل **if / when** وإعطاء الأسباب باستخدام **to + فعل** مقابل **for + اسم** (الوحدة 8).",
+      "src": [
+        { "file": "evolve2-f06", "page": "29-58" },
+        { "file": "evolve2-f07", "page": 1 }
+      ]
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Unit 5: Simple Past (be, Regular & Irregular Verbs, Negatives & Questions)",
+      "titleAr": "الوحدة 5: الماضي البسيط (فعل be، الأفعال المنتظمة والشاذة، النفي والسؤال)",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "5.1 Simple Past: Affirmative & Past of be (was / were)",
+          "ar": "5.1 الماضي البسيط في الإثبات وماضي فعل be (was / were)"
+        },
+        {
+          "type": "p",
+          "text": "We use the **simple past** to talk about **finished actions** that happened at a specific time in the past (*yesterday*, *last year*, *10 years ago*, *in 2010*). The past form of action verbs is the **same for all subjects** (`I went, she went, they went` — no `-s`).",
+          "ar": "نستخدم **الماضي البسيط** للتحدث عن **أحداث منتهية** وقعت في وقت محدد في الماضي (*yesterday*، *last year*، *10 years ago*، *in 2010*). وصيغة الماضي للأفعال **ثابتة مع جميع الضمائر** بدون إضافة `-s` (`I went, she went, they went`).",
+          "src": [
+            { "file": "evolve2-f06", "page": "30-31", "unit": "Unit 5.1" },
+            { "file": "evolve2-f07", "page": 47, "unit": "Unit 5.1" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Simple Past of be (was / were) — Unit 5.1",
+          "headers": ["Subject", "Positive (+)", "Negative (−)", "Question (?)", "Short Answers"],
+          "rows": [
+            ["I / he / she / it", "was (It was cool.)", "was not / wasn't (It wasn't loud.)", "Was it fun? / Where was Ali?", "Yes, it was. / No, it wasn't."],
+            ["you / we / they", "were (They were perfect.)", "were not / weren't (They weren't proud.)", "Were they crazy? / Why were they late?", "Yes, they were. / No, they weren't."]
+          ],
+          "rowsAr": [
+            ["I / he / she / it", "was (كان رائعاً)", "was not / wasn't (لم يكن صاخباً)", "Was it fun? / أين كان علي؟", "Yes, it was. / No, it wasn't."],
+            ["you / we / they", "were (كانوا مثاليين)", "were not / weren't (لم يكونوا فخورين)", "Were they crazy? / لماذا تأخروا؟", "Yes, they were. / No, they weren't."]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "34-35, 40", "unit": "Unit 5.1" },
+            { "file": "evolve2-f07", "page": 47, "unit": "Unit 5.1" }
+          ]
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Regular verbs (`-ed`) spelling rules**: Add `-ed` (`visit → visited`, `walk → walked`). If the verb ends in `-e`, add only `-d` (`live → lived`, `love → loved`, `move → moved`). Consonant + `y` → `-ied` (`study → studied`, `marry → married`; compare vowel + `y`: `play → played`, `stay → stayed`). One-syllable CVC verb → double the last letter (`stop → stopped`).",
+            "**Irregular verbs**: Do not add `-ed`; memorize their past forms: `go → went`, `have → had`, `do → did`, `make → made`, `sleep → slept`, `run → ran`, `hit → hit`, `buy → bought`, `meet → met`, `get → got`, `see → saw`.",
+            "**Always use `was / were` with `born`**: *I was born in 1998.* *Were you born in 2001? — Yes, I was.* (NEVER *Did you born?*)."
+          ],
+          "itemsAr": [
+            "**قواعد إملاء الأفعال المنتظمة (`-ed`)**: نضيف `-ed` (`visit → visited`). إذا انتهى بـ `-e` نضيف `-d` فقط (`live → lived`, `love → loved`). إذا انتهى بساكن + `y` نحولها إلى `-ied` (`study → studied`, `marry → married`؛ بخلاف علة + `y` مثل `play → played`). الفعل القصير CVC نضاعف الحرف الأخير (`stop → stopped`).",
+            "**الأفعال الشاذة**: لا تأخذ `-ed` بل يتغير شكلها ويجب حفظها: `go → went`, `have → had`, `do → did`, `make → made`, `sleep → slept`, `run → ran`, `hit → hit`, `buy → bought`, `meet → met`, `get → got`, `see → saw`.",
+            "**مع كلمة `born` نستخدم `was / were` دائماً**: *I was born in 1998.* *Were you born in 2001?* (لا نستخدم `did` مع `born` أبداً)."
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "31-34, 41", "unit": "Unit 5.1" },
+            { "file": "evolve2-f07", "page": "47-48", "unit": "Unit 5.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "5.2 Simple Past: Negatives & Questions (did / didn't + Base Verb)",
+          "ar": "5.2 الماضي البسيط في النفي والسؤال (did / didn't + الفعل المجرد)"
+        },
+        {
+          "type": "table",
+          "caption": "Simple Past Negatives & Questions (All Subjects) — Unit 5.2",
+          "headers": ["Type", "Formula", "Example"],
+          "rows": [
+            ["Negative (−)", "Subject + didn't + base verb", "Maha didn't pass the exam. / He didn't study journalism."],
+            ["Yes/No Question", "Did + Subject + base verb?", "Did he study medicine? — Yes, he did. / No, he didn't."],
+            ["WH Question", "Wh + did + Subject + base verb?", "What did you study? / Where did he come from? / Who did you see?"]
+          ],
+          "rowsAr": [
+            ["النفي (−)", "الفاعل + didn't + الفعل المجرد", "مها لم تنجح في الاختبار. / هو لم يدرس الصحافة."],
+            ["سؤال نعم/لا", "Did + الفاعل + الفعل المجرد؟", "هل درس الطب؟ — نعم. / لا."],
+            ["سؤال بأداة استفهام", "Wh + did + الفاعل + الفعل المجرد؟", "ماذا درست؟ / من أين أتى؟ / من رأيت؟"]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "36-39", "unit": "Unit 5.2" },
+            { "file": "evolve2-f07", "page": "48-49", "unit": "Unit 5.2" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Exam Trap: did/didn't + Infinitive & Never Mix was/were with Another Base Verb",
+          "text": "• With **`did` / `didn't`**, the main verb **MUST return to its base (infinitive) form** (*They didn't **have** a car*, *Did you **make** dinner?*, *Who did you **see**?*).\n• **`was / were` never appear with another base action verb**: *Was your teacher late yesterday?* (adjective → `Was`) vs. *Did your teacher **come** late yesterday?* (verb → `Did`).",
+          "ar": "• مع **`did` / `didn't`** يجب أن يعود الفعل الرئيسي إلى **صيغته المجردة** (*They didn't **have** a car*، *Did you **make** dinner?*، *Who did you **see**?*).\n• **لا يجتمع `was / were` مع فعل رئيسي مجرد**: نقول *Was your teacher late yesterday?* (صفة ← `Was`) مقابل *Did your teacher **come** late yesterday?* (فعل ← `Did`).",
+          "src": [
+            { "file": "evolve2-f06", "page": "34, 36, 41", "unit": "Unit 5.2" },
+            { "file": "evolve2-f07", "page": "48-49", "unit": "Unit 5.2" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 5)",
+          "text": "✗ *I goed to Rio.* → ✓ **I went to Rio.** (`go` is irregular.)\n✗ *They was at home.* → ✓ **They were at home.** (`they` → `were`.)\n✗ *He didn't went.* → ✓ **He didn't go.** (Base verb after `didn't`.)\n✗ *Did she liked it?* → ✓ **Did she like it?** (Base verb after `Did`.)\n✗ *Where you went?* → ✓ **Where did you go?** (Don't forget `did`.)",
+          "ar": "✗ *I goed to Rio.* ← ✓ **I went to Rio.** (`go` فعل شاذ.)\n✗ *They was at home.* ← ✓ **They were at home.** (مع `they` نستخدم `were`.)\n✗ *He didn't went.* ← ✓ **He didn't go.** (بعد `didn't` الفعل بأصله.)\n✗ *Did she liked it?* ← ✓ **Did she like it?** (بعد `Did` الفعل بأصله.)\n✗ *Where you went?* ← ✓ **Where did you go?** (لا تنسَ `did`.)",
+          "src": { "file": "evolve2-f07", "page": "48-49", "unit": "Unit 5" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "____ your teacher come late yesterday?",
+          "qAr": "____ أتى معلمك متأخراً أمس؟",
+          "options": ["Did", "Was", "Were", "Does"],
+          "optionsAr": ["Did", "Was", "Were", "Does"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'come' is a main verb, so we use 'Did', not 'Was'.",
+            "2": "'Were' is for plural 'be' without a base action verb.",
+            "3": "'yesterday' refers to the past, not the present ('Does')."
+          },
+          "explain": "Because the sentence has the action verb 'come' and past time 'yesterday', use 'Did'.",
+          "explainAr": "لوجود الفعل الرئيسي come وظرف الماضي yesterday نستخدم Did.",
+          "src": { "file": "evolve2-f06", "page": 41 }
+        },
+        {
+          "id": "c2",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "They didn't ____ a car in 2010.",
+          "qAr": "هم لم ____ سيارة في عام 2010.",
+          "options": ["have", "had", "has", "having"],
+          "optionsAr": ["have", "had", "has", "having"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "After 'didn't', always use the base verb, not the past form 'had'.",
+            "2": "'has' is present singular, not the base verb.",
+            "3": "'having' is not the base form."
+          },
+          "explain": "After 'didn't', the verb must be in its infinitive/base form: 'have'.",
+          "explainAr": "بعد didn't يجب أن يكون الفعل في صيغته المجردة: have.",
+          "src": { "file": "evolve2-f06", "page": 39 }
+        },
+        {
+          "id": "c3",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "____ you born in 2001? — Yes, I was.",
+          "qAr": "____ وُلدت في 2001؟ — نعم.",
+          "answers": ["Were", "were"],
+          "explain": "Always use 'was / were' with 'born', and 'you' takes 'Were'.",
+          "explainAr": "نستخدم was / were دائماً مع born، ومع you نستخدم Were.",
+          "src": { "file": "evolve2-f06", "page": 41 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Unit 6: Be Going To (Future Plans) & Determiners",
+      "titleAr": "الوحدة 6: المستقبل بـ be going to والمحددات (Determiners)",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "6.1 Be Going To + Base Verb (Future Plans & Intentions)",
+          "ar": "6.1 صيغة be going to + الفعل المجرد (للخطط والنوايا المستقبلية)"
+        },
+        {
+          "type": "p",
+          "text": "We use **`be (am / is / are) + going to + base verb`** to talk about future plans and intentions (*I am going to sell my car next week.* *Ali is going to pay in cash.*). After `going to`, the verb is **always** in the base form.",
+          "ar": "نستخدم **`be (am / is / are) + going to + الفعل المجرد`** للتحدث عن الخطط والنوايا المستقبلية (*I am going to sell my car next week.* *Ali is going to pay in cash.*). وبعد `going to` يأتي الفعل **دائماً** في صيغته المجردة.",
+          "src": [
+            { "file": "evolve2-f06", "page": "42-43", "unit": "Unit 6.1" },
+            { "file": "evolve2-f07", "page": 57, "unit": "Unit 6.1" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Be Going To — Forms & Questions (Unit 6.1)",
+          "headers": ["Form", "Formula", "Example"],
+          "rows": [
+            ["Positive (+)", "Subject + am/is/are + going to + V", "I'm going to save money. / She's going to buy a TV."],
+            ["Negative (−)", "Subject + am/is/are + not + going to + V", "We aren't going to come back next year."],
+            ["Yes/No Question", "Am/Is/Are + Subject + going to + V?", "Are they going to shop online? — Yes, they are. / No, they aren't."],
+            ["WH Question", "Wh + am/is/are + Subject + going to + V?", "Where is Ali going to meet his friends? / What is she going to buy?"]
+          ],
+          "rowsAr": [
+            ["الإثبات (+)", "الفاعل + am/is/are + going to + الفعل", "سأوفر المال. / هي ستشتري تلفازاً."],
+            ["النفي (−)", "الفاعل + am/is/are + not + going to + الفعل", "لن نعود العام القادم."],
+            ["سؤال نعم/لا", "Am/Is/Are + الفاعل + going to + الفعل؟", "هل سيتسوقون عبر الإنترنت؟ — نعم. / لا."],
+            ["سؤال بأداة استفهام", "Wh + am/is/are + الفاعل + going to + الفعل؟", "أين سيقابل علي أصدقاءه؟ / ماذا ستشتري؟"]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "42-43", "unit": "Unit 6.1" },
+            { "file": "evolve2-f07", "page": 57, "unit": "Unit 6.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "6.2 Determiners (all, most, many, some, no / none)",
+          "ar": "6.2 المحددات (all, most, many, some, no / none)"
+        },
+        {
+          "type": "p",
+          "text": "Determiners come before a noun to specify quantity, ordered from **100% down to 0%**: `all` (100%) → `most` (almost all) → `many` (a lot) → `some` (a few, not all) → `no / none` (0%).",
+          "ar": "تأتي المحددات قبل الاسم لتحديد الكمية، ومرتبة من **100% إلى 0%**: `all` (الكل) ← `most` (معظم) ← `many` (كثير) ← `some` (بعض) ← `no / none` (لا أحد / لا شيء).",
+          "src": [
+            { "file": "evolve2-f06", "page": 46, "unit": "Unit 6.2" },
+            { "file": "evolve2-f07", "page": 58, "unit": "Unit 6.2" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Determiners: General vs. Specific Nouns vs. Pronouns (Unit 6.2)",
+          "headers": ["General (No 'of' / No 'the')", "Specific ('of the' / 'of my' + Noun)", "With Object Pronouns ('of us/them')"],
+          "rows": [
+            ["All stores are busy.", "All (of) the stores here are busy. ('of' is optional with 'all')", "All of us / All of them"],
+            ["Most stores have sales on Black Friday.", "Most of the stores in town have sales.", "Most of them"],
+            ["Many stores are in malls.", "Many of the stores in this mall are expensive.", "Many of them"],
+            ["Some people don't like shopping.", "Some of my friends don't like shopping.", "Some of us"],
+            ["No customers like high prices.", "None of the customers here like high prices.", "None of us / None of them"]
+          ],
+          "rowsAr": [
+            ["جميع المتاجر مزدحمة (عام).", "جميع المتاجر هنا مزدحمة (of اختيارية مع all).", "كلنا / كلهم"],
+            ["معظم المتاجر لديها تخفيضات (عام).", "معظم المتاجر في المدينة لديها تخفيضات (محدد).", "معظمهم"],
+            ["كثير من المتاجر في المولات (عام).", "كثير من المتاجر في هذا المول غالية (محدد).", "كثير منهم"],
+            ["بعض الناس لا يحبون التسوق (عام).", "بعض أصدقائي لا يحبون التسوق (محدد).", "بعضنا"],
+            ["لا يوجد عملاء يحبون الأسعار العالية (عام: No).", "لا أحد من العملاء هنا يحب الأسعار العالية (محدد: None of the).", "لا أحد منا / منهم"]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "44-46", "unit": "Unit 6.2" },
+            { "file": "evolve2-f07", "page": 58, "unit": "Unit 6.2" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 6)",
+          "text": "✗ *I going to buy it.* → ✓ **I'm going to buy it.** (Don't forget `am/is/are`.)\n✗ *She's going to buys a car.* → ✓ **She's going to buy a car.** (Base verb after `going to`.)\n✗ *Are you going buy that?* → ✓ **Are you going to buy that?** (Don't forget `to`.)\n✗ *Most of stores have sales.* → ✓ **Most stores have sales. / Most of the stores...** (Never `of` without `the/my/pronoun`.)\n✗ *None students are allowed here.* → ✓ **No students are allowed here. / None of the students...** (`None of` is only for specific nouns with `the` or pronouns.)\n✗ *Many them are expensive.* → ✓ **Many of them are expensive.** (Always use `of` before pronouns.)",
+          "ar": "✗ *I going to buy it.* ← ✓ **I'm going to buy it.** (لا تنسَ `am/is/are`.)\n✗ *She's going to buys a car.* ← ✓ **She's going to buy a car.** (الفعل مجرد بعد `going to`.)\n✗ *Are you going buy that?* ← ✓ **Are you going to buy that?** (لا تنسَ `to`.)\n✗ *Most of stores have sales.* ← ✓ **Most stores... / Most of the stores...** (إما بدون `of` أو `of the` كاملة.)\n✗ *None students are allowed here.* ← ✓ **No students... / None of the students...** (`No` قبل الاسم العام، و `None of the` للمحدد.)\n✗ *Many them are expensive.* ← ✓ **Many of them are expensive.** (مع الضمير يجب استخدام `of`.)",
+          "src": [
+            { "file": "evolve2-f06", "page": 46, "unit": "Unit 6.2" },
+            { "file": "evolve2-f07", "page": "58-59", "unit": "Unit 6" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "____ the stores in this mall are expensive.",
+          "qAr": "____ المتاجر في هذا المول غالية.",
+          "options": ["Many of", "Many", "No", "Many the"],
+          "optionsAr": ["Many of", "Many", "No", "Many the"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Before a specific noun starting with 'the', we need 'of': 'Many of the...'.",
+            "2": "'No' is used directly before a general noun, never before 'the'.",
+            "3": "'the' is already in the sentence and 'of' is missing."
+          },
+          "explain": "For a specific group starting with 'the' ('the stores in this mall'), use 'Many of'.",
+          "explainAr": "مع المجموعة المحددة التي تبدأ بـ the نستخدم Many of.",
+          "src": { "file": "evolve2-f07", "page": 61 }
+        },
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "____ customers like high prices. (general)",
+          "qAr": "____ العملاء يحبون الأسعار المرتفعة. (بشكل عام)",
+          "options": ["No", "None", "None of", "Not"],
+          "optionsAr": ["No", "None", "None of", "Not"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'None' cannot come directly before a noun.",
+            "2": "'None of' requires 'the/my/pronoun' after it.",
+            "3": "'Not' is not used as a determiner before a noun."
+          },
+          "explain": "Before a general noun directly (no 'the'), use 'No': 'No customers like high prices.'",
+          "explainAr": "قبل الاسم العام مباشرة بدون the نستخدم No.",
+          "src": { "file": "evolve2-f07", "page": 61 }
+        },
+        {
+          "id": "c6",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "They're going to ____ (shop) online tonight.",
+          "qAr": "هم سوف ____ (shop) عبر الإنترنت الليلة.",
+          "answers": ["shop"],
+          "explain": "After 'be going to', always use the base form of the verb ('shop').",
+          "explainAr": "بعد be going to نستخدم الفعل في صيغته المجردة دائماً: shop.",
+          "src": { "file": "evolve2-f07", "page": 61 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Unit 7: Quantifiers (Count vs. Non-Count) & Verb Patterns (+to / +-ing)",
+      "titleAr": "الوحدة 7: محددات الكمية (المعدود وغير المعدود) وأنماط الأفعال (+to و +-ing)",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "7.1 Countable vs. Uncountable Nouns, There is/are & Quantifiers",
+          "ar": "7.1 الأسماء المعدودة وغير المعدودة و There is/are ومحددات الكمية"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Countable nouns**: Things we can count (`chili → chilies`, `egg → eggs`, `apple → apples`). Have singular and plural forms; use `a / an` for singular only (*an orange*, *a chili*).",
+            "**Uncountable (Non-count) nouns**: Things we cannot count (`rice, water, sugar, bread, salt, butter, coffee, money, time`). Have **NO plural** (✗ *rices*, *waters*) and **NO `a / an`** (✗ *a rice*, *a bread*). *(Exception: drinks like `a coffee`, `two teas` mean a cup of coffee / two cups of tea.)*",
+            "**`There is` vs. `There are`**: Use **`There is`** with **singular countable AND uncountable** nouns (*There is an apple*, *There is sugar on the table*). Use **`There are`** with **plural countable** nouns ONLY (*There are apples on the table*)."
+          ],
+          "itemsAr": [
+            "**الأسماء المعدودة**: أشياء يمكن عدّها (`chili → chilies`, `egg → eggs`). لها مفرد وجمع، وتأخذ `a / an` في المفرد فقط.",
+            "**الأسماء غير المعدودة**: أشياء لا تُعد (`rice, water, sugar, bread, salt, coffee, money, time`). ليس لها جمع ولا تأخذ `a / an`. *(استثناء: المشروبات مثل `a coffee` أو `two teas` بمعنى كوب قهوة / كوبين شاي.)*",
+            "**`There is` مقابل `There are`**: نستخدم **`There is`** مع **المفرد المعدود وغير المعدود** (*There is sugar on the table*). ونستخدم **`There are`** مع **الجمع المعدود فقط** (*There are apples*)."
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "47-49", "unit": "Unit 7.1" },
+            { "file": "evolve2-f07", "page": 67, "unit": "Unit 7.1" }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Quantifiers with Countable & Uncountable Nouns (Unit 7.1)",
+          "headers": ["Context", "Countable Plural (chilies, eggs)", "Uncountable (rice, water, salt)"],
+          "rows": [
+            ["Positive (+)", "some / a lot of / (a) few chilies", "some / a lot of / (a) little rice"],
+            ["Negative (−) & Question (?)", "any / many chilies (How many eggs?)", "any / much rice (How much water?)"],
+            ["Excess (more than needed — negative meaning)", "too many chilies / too many cookies", "too much rice / too much coffee / sugar"]
+          ],
+          "rowsAr": [
+            ["الإثبات (+)", "some / a lot of / a few (قليل للمعدود)", "some / a lot of / a little (قليل لغير المعدود)"],
+            ["النفي (−) والسؤال (?)", "any / many (How many للسؤال عن العدد)", "any / much (How much للسؤال عن الكمية)"],
+            ["أكثر من اللازم (معنى سلبي)", "too many + معدود جمع", "too much + غير معدود"]
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": 49, "unit": "Unit 7.1" },
+            { "file": "evolve2-f07", "page": 67, "unit": "Unit 7.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "7.2 Verb Patterns: verb + to + verb vs. verb + verb-ing",
+          "ar": "7.2 أنماط الأفعال: فعل + to + فعل مقابل فعل + فعل-ing"
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "The Three Verb Pattern Groups (Unit 7.2)",
+          "items": [
+            { "label": "Verb + to + verb", "detail": "want, hope, need, decide, would like, forget (to remember a task), prefer — e.g., I want to try new food. Don't forget to give me your recipe. I would like to visit Japan." },
+            { "label": "Verb + verb-ing", "detail": "enjoy, don't mind, can't stand, finish, practice — e.g., I can't stand waiting in line. I don't mind eating spicy food. I enjoy cooking." },
+            { "label": "Both (+to OR +-ing)", "detail": "love, like, hate (and prefer in slides) — e.g., I love to try new food = I love trying new food. I like to cook = I like cooking." }
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "53-54", "unit": "Unit 7.2" },
+            { "file": "evolve2-f07", "page": "68-69", "unit": "Unit 7.2" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 7)",
+          "text": "✗ *I have some orange in the fridge.* → ✓ **I have some oranges.** (`some` and `any` take plural or uncountable nouns.)\n✗ *I don't have some money.* → ✓ **I don't have any money.** (`any` in negatives/questions.)\n✗ *There are sugar on the table.* → ✓ **There is sugar on the table.** (Uncountable nouns take `is`.)\n✗ *How many water?* → ✓ **How much water?** (`water` is uncountable → `much`.)\n✗ *a little chilies* → ✓ **a few chilies** (`chilies` is countable → `a few`.)\n✗ *I enjoy to cook.* → ✓ **I enjoy cooking.** (`enjoy` + `-ing`.)\n✗ *I want eating pizza.* → ✓ **I want to eat pizza.** (`want` + `to`.)\n✗ *I can't stand wait.* → ✓ **I can't stand waiting.** (`can't stand` + `-ing`.)",
+          "ar": "✗ *I have some orange.* ← ✓ **I have some oranges.** (`some` و `any` مع الجمع أو غير المعدود.)\n✗ *I don't have some money.* ← ✓ **I don't have any money.** (في النفي نستخدم `any`.)\n✗ *There are sugar on the table.* ← ✓ **There is sugar on the table.** (غير المعدود يأخذ `is`.)\n✗ *How many water?* ← ✓ **How much water?** (`water` غير معدود ← `much`.)\n✗ *a little chilies* ← ✓ **a few chilies** (`chilies` معدود ← `a few`.)\n✗ *I enjoy to cook.* ← ✓ **I enjoy cooking.** (`enjoy` يتبعه `-ing`.)\n✗ *I want eating pizza.* ← ✓ **I want to eat pizza.** (`want` يتبعه `to`.)\n✗ *I can't stand wait.* ← ✓ **I can't stand waiting.** (`can't stand` يتبعه `-ing`.)",
+          "src": [
+            { "file": "evolve2-f06", "page": 52, "unit": "Unit 7.1" },
+            { "file": "evolve2-f07", "page": "68-69", "unit": "Unit 7" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "I don't have ____ time to cook.",
+          "qAr": "ليس لدي ____ وقت للطبخ.",
+          "options": ["much", "many", "a few", "some"],
+          "optionsAr": ["much", "many", "a few", "some"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'many' is for countable plural nouns; 'time' is uncountable.",
+            "2": "'a few' is for countable plural nouns.",
+            "3": "'some' is for positive sentences, not negative sentences."
+          },
+          "explain": "'time' is uncountable and the sentence is negative, so use 'much'.",
+          "explainAr": "كلمة time غير معدودة والجملة منفية، لذلك نستخدم much.",
+          "src": { "file": "evolve2-f06", "page": 50 }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "I can't stand ____ in line.",
+          "qAr": "لا أطيق ____ في الطابور.",
+          "options": ["waiting", "wait", "to waiting", "waited"],
+          "optionsAr": ["waiting", "wait", "to waiting", "waited"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'can't stand' requires verb-ing, not the bare infinitive.",
+            "2": "'to waiting' is ungrammatical here.",
+            "3": "Never use the past form after 'can't stand'."
+          },
+          "explain": "'can't stand' is followed by verb + -ing ('waiting').",
+          "explainAr": "الفعل can't stand يتبعه دائماً الفعل مضافاً له -ing: waiting.",
+          "src": { "file": "evolve2-f07", "page": 71 }
+        },
+        {
+          "id": "c9",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Don't forget ____ me your recipe.",
+          "qAr": "لا تنسَ ____ وصفتك لي.",
+          "options": ["to give", "giving", "give", "gave"],
+          "optionsAr": ["to give", "giving", "give", "gave"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "To remember a task, 'forget' is followed by 'to + verb'.",
+            "2": "Missing 'to' before the second verb.",
+            "3": "'gave' is past tense."
+          },
+          "explain": "Use 'forget + to + verb' when reminding someone of a task: 'Don't forget to give me your recipe.'",
+          "explainAr": "مع التذكير بمهمة نستخدم forget + to + الفعل المجرد: to give.",
+          "src": { "file": "evolve2-f07", "page": 71 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Unit 8: If / When Clauses & Giving Reasons (to vs. for)",
+      "titleAr": "الوحدة 8: جمل الشرط والزمن (if / when) وإعطاء الأسباب (to مقابل for)",
+      "blocks": [
+        {
+          "type": "h",
+          "text": "8.1 If & When Clauses (Zero Conditional for Habits & General Truths)",
+          "ar": "8.1 جمل if و when (للعادات والأمور التي تحدث دائماً)"
+        },
+        {
+          "type": "list",
+          "items": [
+            "**Rule**: **ALL verbs** in `if` and `when` sentences for routines and general truths **must be in the simple present** (*If I want to pass the test, I study hard.* *When she exercises regularly, she feels good.*).",
+            "**Meaning nuance**: `when` = every time / at the same time something happens; `if` = in case / only after another thing happens first. For routines, `if` and `when` often mean the same (*If I'm late, I take a taxi. = When I'm late, I take a taxi.*).",
+            "**Clause order & Comma rule**: You can put the `if / when` clause at the **beginning** (use a **comma** after it: *If I'm late, I take a taxi.*) OR in the **middle** (no comma: *I take a taxi if I'm late.*). The meaning does not change.",
+            "**Questions**: Keep the `if/when` clause in statement order and make the main clause a normal question: *When you travel, do you usually go by plane or by train?* / *Do you take a taxi if you're late for work?*"
+          ],
+          "itemsAr": [
+            "**القاعدة الذهبية**: **جميع الأفعال** في جمل `if` و `when` للعادات يجب أن تكون في **المضارع البسيط** (*If I want to pass the test, I study hard.* *When she exercises regularly, she feels good.*).",
+            "**الفرق الدقيق**: `when` = كلما / في نفس الوقت؛ و `if` = إذا / في حالة حدوث شيء أولاً. وفي العادات غالباً يتطابق معناهما.",
+            "**الترتيب والفاصلة**: يمكن وضع جملة `if / when` في **البداية** مع وضع **فاصلة** بعدها (*If I'm late, I take a taxi.*) أو في **الوسط** بدون فاصلة (*I take a taxi if I'm late.*)، ولا يتغير المعنى.",
+            "**الأسئلة**: يكون السؤال العادي في الجزء الثاني (النتيجة): *When you travel, do you usually go by plane?* / *Do you take a taxi if you're late?*"
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": "55-56", "unit": "Unit 8.1" },
+            { "file": "evolve2-f07", "page": 77, "unit": "Unit 8.1" }
+          ]
+        },
+        {
+          "type": "h",
+          "text": "8.2 Giving Reasons: to + Verb vs. for + Noun",
+          "ar": "8.2 إعطاء الأسباب: to + فعل مقابل for + اسم"
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Giving Reasons: to vs. for (Unit 8.2)",
+          "columns": ["to + Base Verb (Infinitive)", "for + Noun"],
+          "rows": [
+            { "label": "Structure (التكوين)", "cells": ["to + verb (base form)", "for + noun (or noun phrase)"] },
+            { "label": "Lunch", "cells": ["We stopped at a restaurant to have lunch.", "We stopped at a restaurant for lunch."] },
+            { "label": "Shower", "cells": ["I went home to take a shower.", "I went home for a shower."] },
+            { "label": "Shopping / Trip", "cells": ["I went to the mall to buy a new phone. / To visit Cuzco.", "I went to the mall for a new phone. / For the experience."] },
+            { "label": "Gym / Study", "cells": ["She studies hard to pass the exam. / He goes to the gym to exercise.", "I'm going to Riyadh for a job interview. / I'm here for a meeting."] }
+          ],
+          "src": [
+            { "file": "evolve2-f06", "page": 58, "unit": "Unit 8.2" },
+            { "file": "evolve2-f07", "page": 78, "unit": "Unit 8.2" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes (Unit 8)",
+          "text": "✗ *If I will be late, I take a taxi.* → ✓ **If I'm late, I take a taxi.** (Never use `will` after `if/when` — use simple present.)\n✗ *When I travel I always take a map.* → ✓ **When I travel, I always take a map.** (Add a comma when `if/when` starts the sentence.)\n✗ *I came here for buy bread.* → ✓ **I came here to buy bread.** (Never use `for + verb`; use `to + verb`.)\n✗ *I'm here to a meeting.* → ✓ **I'm here for a meeting.** (Use `for + noun`.)",
+          "ar": "✗ *If I will be late, I take a taxi.* ← ✓ **If I'm late, I take a taxi.** (بعد `if` نستخدم المضارع البسيط وليس `will`.)\n✗ *When I travel I always take a map.* ← ✓ **When I travel, I always take a map.** (ضع فاصلة إذا بدأت الجملة بـ `if/when`.)\n✗ *I came here for buy bread.* ← ✓ **I came here to buy bread.** (لا نستخدم `for` مع الفعل بل `to`.)\n✗ *I'm here to a meeting.* ← ✓ **I'm here for a meeting.** (مع الاسم نستخدم `for`.)",
+          "src": [
+            { "file": "evolve2-f06", "page": 58, "unit": "Unit 8.2" },
+            { "file": "evolve2-f07", "page": "77-78", "unit": "Unit 8" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Omar stays awake if he ____ coffee.",
+          "qAr": "عمر يبقى مستيقظاً إذا ____ القهوة.",
+          "options": ["drinks", "drink", "drank", "will drink"],
+          "optionsAr": ["drinks", "drink", "drank", "will drink"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "With 'he', simple present needs '-s'.",
+            "2": "'drank' is simple past; if-clauses for habits use simple present.",
+            "3": "Never use 'will' in an if-clause for habits."
+          },
+          "explain": "Both clauses in a habit if-sentence use simple present, and 'he' takes '-s' ('drinks').",
+          "explainAr": "كلا شطري جملة if للعادات يكونان في المضارع البسيط، ومع he نضيف s: drinks.",
+          "src": { "file": "evolve2-f06", "page": 57 }
+        },
+        {
+          "id": "c11",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "We stopped at a restaurant ____ lunch.",
+          "qAr": "توقفنا عند مطعم ____ الغداء.",
+          "options": ["for", "to", "to have to", "by"],
+          "optionsAr": ["for", "to", "to have to", "by"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'to' requires a verb ('to have lunch'), not a noun directly.",
+            "2": "'to have to' is ungrammatical here.",
+            "3": "'by' does not give a reason."
+          },
+          "explain": "'lunch' is a noun, so use 'for + noun' ('for lunch'). Compare: 'to have lunch' (to + verb).",
+          "explainAr": "كلمة lunch اسم، لذلك نستخدم for + اسم (for lunch)، بينما مع الفعل نقول to have lunch.",
+          "src": { "file": "evolve2-f07", "page": 80 }
+        },
+        {
+          "id": "c12",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "He goes to the gym ____ exercise.",
+          "qAr": "هو يذهب إلى النادي ____ يتمرن.",
+          "answers": ["to"],
+          "explain": "'exercise' is used here as a base verb (infinitive of purpose), so use 'to'.",
+          "explainAr": "هنا exercise فعل بمعنى يتمرن، لذلك نستخدم to لبيان السبب.",
+          "src": { "file": "evolve2-f06", "page": 58 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Unit 5**: Simple past uses `was / were` for `be` (and `born`), `-ed` for regular verbs, special past forms for irregular verbs, and `didn't / Did + base verb` for negatives and questions.",
+        "**Unit 6**: `be going to + base verb` expresses future plans. Determiners (`all, most, many, some, no/none`) take NO `of` for general nouns (`Most stores`), `of the/my` for specific nouns (`Most of the stores`, `None of the customers`), and `of` before pronouns (`All of them`, `Some of us`).",
+        "**Unit 7**: Use `There is` + singular/uncountable and `There are` + plural. Pair `many / a few / too many` with countable plural nouns, `much / a little / too much` with uncountable nouns, `some` in positives, and `any` in negatives/questions. Memorize verb patterns: `+to` (`want, hope, need, would like, forget`), `+-ing` (`enjoy, don't mind, can't stand, finish, practice`), and `both` (`love, like, hate, prefer`).",
+        "**Unit 8**: Keep both clauses of `if / when` habit sentences in the **simple present** (add a comma if `if/when` comes first). Give reasons with **`to + base verb`** vs. **`for + noun`**."
+      ],
+      "itemsAr": [
+        "**الوحدة 5**: الماضي البسيط يستخدم `was / were` لفعل `be` (ومع `born`)، و `-ed` للمنتظم، وصيغاً خاصة للشاذ، و `didn't / Did + الفعل المجرد` للنفي والسؤال.",
+        "**الوحدة 6**: صيغة `be going to + الفعل المجرد` للخطط المستقبلية. المحددات بدون `of` للعام، وبـ `of the` للمحدد، وبـ `of` قبل الضمائر، مع التفريق بين `No` للعام و `None of the` للمحدد.",
+        "**الوحدة 7**: `There is` للمفرد وغير المعدود و `There are` للجمع. `many / a few` للمعدود و `much / a little` لغير المعدود و `some` للمثبت و `any` للنفي والسؤال. وحفظ قوائم أنماط الأفعال (`+to` و `+-ing` وكلاهما).",
+        "**الوحدة 8**: في جمل `if / when` للعادات يكون كلا الفعلين في المضارع البسيط (مع فاصلة في البداية). وللسبب نستخدم `to + فعل` مقابل `for + اسم`."
+      ],
+      "src": [
+        { "file": "evolve2-f06", "page": "29-58" },
+        { "file": "evolve2-f07", "page": "47-78" }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Simple Past", "def": "Tense used for finished actions at a specific time in the past (yesterday, last year, in 2010, ago).", "ar": "الماضي البسيط: زمن للأحداث المنتهية في وقت محدد بالماضي.", "src": { "file": "evolve2-f06", "page": 30 } },
+    { "term": "Regular vs. Irregular Verbs", "def": "Regular verbs form the past with -ed (visited, studied); irregular verbs change form (go→went, have→had, run→ran).", "ar": "الأفعال المنتظمة والشاذة: المنتظمة تأخذ -ed والشاذة يتغير شكلها في الماضي.", "src": { "file": "evolve2-f06", "page": 31 } },
+    { "term": "Auxiliary did / didn't", "def": "Past tense helper used in negatives and questions, always followed by the base (infinitive) verb.", "ar": "الفعل المساعد did / didn't: يُستخدم للنفي والسؤال في الماضي ويتبعه الفعل مجرداً دائماً.", "src": { "file": "evolve2-f06", "page": "36, 38" } },
+    { "term": "be going to", "def": "Structure (am/is/are + going to + base verb) expressing future plans and intentions.", "ar": "صيغة be going to + الفعل المجرد للتعبير عن الخطط والنوايا المستقبلية.", "src": { "file": "evolve2-f06", "page": 42 } },
+    { "term": "Determiners", "def": "Quantity words before nouns (all, most, many, some, no / none) that take 'of the' for specific groups and 'of' before pronouns.", "ar": "المحددات (all, most, many, some, no/none): تحدد الكمية وتأخذ of the للمحدد و of قبل الضمائر.", "src": { "file": "evolve2-f06", "page": 46 } },
+    { "term": "Countable Noun", "def": "Noun that can be counted and has both singular (a/an) and plural forms (chili/chilies, egg/eggs).", "ar": "الاسم المعدود: اسم يُعد وله مفرد (مع a/an) وجمع.", "src": { "file": "evolve2-f06", "page": 48 } },
+    { "term": "Uncountable (Non-count) Noun", "def": "Noun that cannot be counted, has no plural form, and never takes a/an (rice, water, sugar, time, money).", "ar": "الاسم غير المعدود: لا يُعد وليس له جمع ولا يأخذ a/an مثل rice و water و time.", "src": { "file": "evolve2-f06", "page": 48 } },
+    { "term": "Quantifiers", "def": "Words showing amount (some, any, much, many, a lot of, a few, a little, too much, too many).", "ar": "محددات الكمية: كلمات توضح المقدار للمعدود وغير المعدود.", "src": { "file": "evolve2-f06", "page": 49 } },
+    { "term": "Verb Patterns (+to / +-ing)", "def": "Rules determining whether a second verb takes 'to + verb' (want to eat) or 'verb-ing' (enjoy cooking).", "ar": "أنماط الأفعال: القواعد التي تحدد هل يتبع الفعل الأول to + فعل أم فعل-ing.", "src": { "file": "evolve2-f06", "page": "53-54" } },
+    { "term": "If / When Clauses", "def": "Two-clause sentences using simple present in both clauses to describe habits or things that generally happen.", "ar": "جمل if / when: جمل من شطرين كلاهما في المضارع البسيط لوصف العادات والنتائج المعتادة.", "src": { "file": "evolve2-f06", "page": 56 } },
+    { "term": "Infinitive of Purpose (to + verb)", "def": "Using 'to + base verb' to explain why someone does something (I went to the mall to buy shoes).", "ar": "مصدر الغرض (to + الفعل المجرد): يُستخدم لبيان سبب القيام بالفعل.", "src": { "file": "evolve2-f06", "page": 58 } },
+    { "term": "Reason with for + noun", "def": "Using 'for + noun' to explain the reason for an action (We stopped at a restaurant for lunch).", "ar": "بيان السبب بـ for + اسم (مثل for lunch أو for a meeting).", "src": { "file": "evolve2-f06", "page": 58 } }
+  ],
+  "dontForget": [
+    { "text": "After **did** or **didn't**, ALWAYS use the **base (infinitive) verb**: *Did you **make** dinner?* / *He didn't **go**.*", "ar": "بعد **did** و **didn't** استخدم دائماً **الفعل المجرد**: *Did you make?* / *He didn't go.*", "src": { "file": "evolve2-f06", "page": 36 } },
+    { "text": "Always use **was / were** with **born** (*Was he born in 1954?*), and never mix `was/were` with a base action verb.", "ar": "استخدم دائماً **was / were** مع **born**، ولا تجمع `was/were` مع فعل رئيسي مجرد.", "src": { "file": "evolve2-f06", "page": 34 } },
+    { "text": "Use **No + general noun** (*No customers*), but **None of the + specific noun** (*None of the customers here*).", "ar": "استخدم **No** قبل الاسم العام مباشرة، و **None of the** قبل الاسم المحدد.", "src": { "file": "evolve2-f07", "page": 58 } },
+    { "text": "Uncountable nouns (`rice, water, sugar, time, money`) take **There is**, **much**, **a little**, and NEVER take `a/an` or `-s`.", "ar": "الأسماء غير المعدودة تأخذ **There is** و **much** و **a little**، ولا تأخذ `a/an` أو `-s` الجمع.", "src": { "file": "evolve2-f06", "page": "47-49" } },
+    { "text": "Memorize the `-ing` verbs: **enjoy, don't mind, can't stand, finish, practice** (`I enjoy cooking`, NOT *I enjoy to cook*).", "ar": "احفظ الأفعال التي يتبعها `-ing`: **enjoy, don't mind, can't stand, finish, practice**.", "src": { "file": "evolve2-f07", "page": 68 } },
+    { "text": "In `if / when` habit sentences, BOTH verbs are in the **simple present** (never `will`), and put a **comma** when `if/when` starts the sentence.", "ar": "في جمل `if / when` للعادات كلا الفعلين في **المضارع البسيط** (بدون `will`) مع وضع فاصلة إذا بدأت الجملة بـ `if/when`.", "src": { "file": "evolve2-f07", "page": "77-78" } },
+    { "text": "**`to` + verb** (*to buy shoes*, *to have lunch*) vs. **`for` + noun** (*for shoes*, *for lunch*). Never write `for + base verb`!", "ar": "**`to` + فعل** مقابل **`for` + اسم** — لا تكتب `for` قبل الفعل المجرد أبداً!", "src": { "file": "evolve2-f06", "page": 58 } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "____ yesterday? — I saw John.",
+      "qAr": "____ أمس؟ — رأيت جون.",
+      "options": ["Who did you saw", "Who you did saw", "Who did you see", "Who you did see"],
+      "optionsAr": ["Who did you saw", "Who you did saw", "Who did you see", "Who you did see"],
+      "answer": 2,
+      "whyWrong": {
+        "0": "After 'did', use the base verb 'see', not past 'saw'.",
+        "1": "Incorrect word order ('did' must come before 'you') and 'saw' should be 'see'.",
+        "3": "Incorrect word order: 'did' must come before the subject 'you'."
+      },
+      "explain": "Simple past WH-questions follow: Wh + did + subject + base verb ('Who did you see').",
+      "explainAr": "ترتيب السؤال في الماضي البسيط: أداة الاستفهام + did + الفاعل + الفعل المجرد (Who did you see).",
+      "src": { "file": "evolve2-f06", "page": 39 }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Choose the correct sentence:",
+      "qAr": "اختر الجملة الصحيحة:",
+      "options": ["They didn't bought a car.", "They didn't buy a car.", "They don't bought a car.", "They not bought a car."],
+      "optionsAr": ["They didn't bought a car.", "They didn't buy a car.", "They don't bought a car.", "They not bought a car."],
+      "answer": 1,
+      "whyWrong": {
+        "0": "After 'didn't', use the base verb 'buy', not 'bought'.",
+        "2": "Cannot mix present 'don't' with past 'bought'.",
+        "3": "Simple past negative requires 'didn't'."
+      },
+      "explain": "Simple past negative is 'didn't + base verb': 'They didn't buy a car.'",
+      "explainAr": "النفي في الماضي البسيط يكون بـ didn't + الفعل المجرد: They didn't buy a car.",
+      "src": { "file": "evolve2-f07", "page": 51 }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "I ____ a red light and hit another car.",
+      "qAr": "أنا ____ الإشارة الحمراء وصدمت سيارة أخرى.",
+      "options": ["runned", "ran", "run", "did run to"],
+      "optionsAr": ["runned", "ran", "run", "did run to"],
+      "answer": 1,
+      "whyWrong": {
+        "0": "'run' is an irregular verb; it does not take '-ed'.",
+        "2": "'run' is present; the sentence describes a past event.",
+        "3": "'did run to' is ungrammatical here."
+      },
+      "explain": "The irregular simple past of 'run' is 'ran' (and 'hit' stays 'hit').",
+      "explainAr": "الماضي الشاذ من الفعل run هو ran.",
+      "src": { "file": "evolve2-f07", "page": 51 }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "We ____ going to come back next year. It's too crazy!",
+      "qAr": "نحن ____ سنعود العام القادم. الأمر جنوني جداً!",
+      "options": ["not", "don't", "isn't", "aren't"],
+      "optionsAr": ["not", "don't", "isn't", "aren't"],
+      "answer": 3,
+      "whyWrong": {
+        "0": "Missing the verb 'be' ('are').",
+        "1": "'be going to' is negated with 'am/is/are + not', not 'don't'.",
+        "2": "'We' is plural and takes 'aren't', not 'isn't'."
+      },
+      "explain": "With 'We', the negative of 'be going to' is 'aren't going to'.",
+      "explainAr": "مع We يكون نفي صيغة be going to هو aren't going to.",
+      "src": { "file": "evolve2-f07", "page": 61 }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "I have four sisters. ____ them like shopping.",
+      "qAr": "لدي أربع أخوات. ____ يحببن التسوق.",
+      "options": ["Most", "All", "No", "All of"],
+      "optionsAr": ["Most", "All", "No", "All of"],
+      "answer": 3,
+      "whyWrong": {
+        "0": "Before an object pronoun ('them'), you must include 'of'.",
+        "1": "Before an object pronoun ('them'), 'of' is required ('All of them').",
+        "2": "'No' cannot come before 'them' (use 'None of them')."
+      },
+      "explain": "With object pronouns ('us', 'them'), always use 'of': 'All of them'.",
+      "explainAr": "قبل ضمائر المفعول به (us, them) يجب استخدام of: All of them.",
+      "src": { "file": "evolve2-f07", "page": 61 }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "____ the customers here like the new prices.",
+      "qAr": "____ العملاء هنا يحبون الأسعار الجديدة.",
+      "options": ["None of", "No", "None", "Not of"],
+      "optionsAr": ["None of", "No", "None", "Not of"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'No' is only for general nouns without 'the'.",
+        "2": "'None' requires 'of' before 'the customers'.",
+        "3": "'Not of' is not a valid determiner."
+      },
+      "explain": "For a specific group starting with 'the', use 'None of': 'None of the customers here...'.",
+      "explainAr": "مع الاسم المحدد الذي يبدأ بـ the نستخدم None of.",
+      "src": { "file": "evolve2-f07", "page": 61 }
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "I don't have many ____ in my fridge.",
+      "qAr": "ليس لدي الكثير من ____ في ثلاجتي.",
+      "options": ["water", "bread", "food", "avocados"],
+      "optionsAr": ["water", "bread", "food", "avocados"],
+      "answer": 3,
+      "whyWrong": {
+        "0": "'water' is uncountable and takes 'much', not 'many'.",
+        "1": "'bread' is uncountable and takes 'much', not 'many'.",
+        "2": "'food' is uncountable and takes 'much', not 'many'."
+      },
+      "explain": "'many' is only used with countable plural nouns; 'avocados' is the only countable plural option.",
+      "explainAr": "كلمة many تُستخدم مع الأسماء المعدودة الجمع فقط، و avocados هو الخيار المعدود الجمع الوحيد.",
+      "src": { "file": "evolve2-f06", "page": 50 }
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "I put ____ salt in the soup.",
+      "qAr": "وضعت ____ ملح في الشوربة.",
+      "options": ["a few", "a little", "many", "any"],
+      "optionsAr": ["a few", "a little", "many", "any"],
+      "answer": 1,
+      "whyWrong": {
+        "0": "'a few' is for countable plural nouns; 'salt' is uncountable.",
+        "2": "'many' is for countable plural nouns.",
+        "3": "'any' is used in negatives and questions, not positive statements."
+      },
+      "explain": "'salt' is uncountable in a positive sentence, so a small amount is expressed with 'a little'.",
+      "explainAr": "كلمة salt غير معدودة في جملة مثبتة، وللكمية القليلة نستخدم a little.",
+      "src": { "file": "evolve2-f07", "page": 71 }
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Choose the correct sentence:",
+      "qAr": "اختر الجملة الصحيحة:",
+      "options": ["I can't stand try new food.", "I want trying new food.", "I enjoy to try new food.", "I want to try new food."],
+      "optionsAr": ["I can't stand try new food.", "I want trying new food.", "I enjoy to try new food.", "I want to try new food."],
+      "answer": 3,
+      "whyWrong": {
+        "0": "'can't stand' must be followed by verb-ing ('trying').",
+        "1": "'want' must be followed by 'to + verb' ('to try').",
+        "2": "'enjoy' must be followed by verb-ing ('trying')."
+      },
+      "explain": "'want' takes 'to + verb': 'I want to try new food.'",
+      "explainAr": "الفعل want يتبعه to + الفعل المجرد: I want to try new food.",
+      "src": { "file": "evolve2-f07", "page": 71 }
+    },
+    {
+      "id": "q10",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Choose the correct sentence:",
+      "qAr": "اختر الجملة الصحيحة:",
+      "options": ["If it rains, we stay at home.", "If it will rain, we stay at home.", "If it rains we stays at home.", "If raining, we stay at home."],
+      "optionsAr": ["If it rains, we stay at home.", "If it will rain, we stay at home.", "If it rains we stays at home.", "If raining, we stay at home."],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Do not use 'will' in an if-clause.",
+        "2": "Missing comma and 'we' takes 'stay' (no '-s').",
+        "3": "Missing subject and simple present verb ('it rains')."
+      },
+      "explain": "Both clauses use simple present, and there is a comma after the opening if-clause.",
+      "explainAr": "كلا الشطرين في المضارع البسيط مع وضع فاصلة بعد جملة if في البداية.",
+      "src": { "file": "evolve2-f07", "page": 80 }
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "quiz",
+      "q": "Next week I'm going to Riyadh ____ a job interview.",
+      "qAr": "الأسبوع القادم أنا ذاهب إلى الرياض ____ مقابلة عمل.",
+      "options": ["for", "to", "for to", "so"],
+      "optionsAr": ["for", "to", "for to", "so"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'to' is used before a base verb, not before a noun phrase ('a job interview').",
+        "2": "'for to' is never used together in English.",
+        "3": "'so' introduces a result clause, not a noun phrase."
+      },
+      "explain": "'a job interview' is a noun phrase, so we give the reason with 'for'.",
+      "explainAr": "عبارة a job interview اسمية، لذلك نستخدم for لبيان السبب.",
+      "src": { "file": "evolve2-f07", "page": 80 }
+    },
+    {
+      "id": "q12",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "The sentence 'There are sugar on the table' is grammatically correct.",
+      "qAr": "الجملة 'There are sugar on the table' صحيحة نحوياً.",
+      "answer": false,
+      "whyWrong": "'sugar' is an uncountable noun, and uncountable nouns always take 'There is', never 'There are'.",
+      "explain": "Uncountable nouns only come with 'is': 'There is sugar on the table.'",
+      "explainAr": "الأسماء غير المعدودة تأتي مع is فقط، والصحيح هو: There is sugar on the table.",
+      "src": { "file": "evolve2-f06", "page": 52 }
+    },
+    {
+      "id": "q13",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "The verbs 'love', 'like', and 'hate' can be followed by either 'to + verb' or 'verb-ing' with the same meaning.",
+      "qAr": "الأفعال love و like و hate يمكن أن يتبعها إما to + فعل أو فعل-ing بنفس المعنى.",
+      "answer": true,
+      "whyWrong": "Both 'I love to try new food' and 'I love trying new food' are correct and mean the same thing.",
+      "explain": "Unit 7.2 explicitly states that love, like, and hate can take both 'to + verb' and 'verb-ing'.",
+      "explainAr": "توضح الوحدة 7.2 أن الأفعال love و like و hate تقبل كلا النمطين بنفس المعنى.",
+      "src": { "file": "evolve2-f07", "page": 68 }
+    },
+    {
+      "id": "q14",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Complete with the simple past of 'study': She ____ medicine at university.",
+      "qAr": "أكمل بالماضي البسيط من الفعل study: She ____ medicine at university.",
+      "answers": ["studied"],
+      "explain": "Consonant + y changes to -ied in the simple past: 'study → studied'.",
+      "explainAr": "الفعل المنتهي بساكن + y يتحول إلى -ied في الماضي: study ← studied.",
+      "src": { "file": "evolve2-f07", "page": 51 }
+    },
+    {
+      "id": "q15",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Complete with 'to' or 'for': We stopped at a restaurant ____ have lunch.",
+      "qAr": "أكمل بـ to أو for: We stopped at a restaurant ____ have lunch.",
+      "answers": ["to"],
+      "explain": "'have' is a base verb, so use 'to + verb' ('to have lunch').",
+      "explainAr": "كلمة have فعل مجرد، لذلك نستخدم to + الفعل (to have lunch).",
+      "src": { "file": "evolve2-f07", "page": 80 }
+    },
+    {
+      "id": "q16",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "recall",
+      "q": "Match each verb with the verb pattern it requires (Unit 7.2):",
+      "qAr": "طابق كل فعل مع النمط الصحيح الذي يتبعه (الوحدة 7.2):",
+      "pairs": [
+        { "left": "enjoy / can't stand / don't mind", "right": "verb + -ing" },
+        { "left": "want / hope / need / would like", "right": "to + base verb" },
+        { "left": "love / like / hate", "right": "both (+to or +-ing)" },
+        { "left": "be going to", "right": "base verb (future plan)" }
+      ],
+      "explain": "Unit 7.2 groups verbs into +to, +-ing, and both; Unit 6.1 pairs 'be going to' with a base verb.",
+      "explainAr": "تقسم الوحدة 7.2 الأفعال إلى ثلاث مجموعات (+to و +-ing وكلاهما)، بينما يتبع be going to فعل مجرد.",
+      "src": [
+        { "file": "evolve2-f06", "page": "42, 54" },
+        { "file": "evolve2-f07", "page": "57, 68-69" }
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Put the words in the correct order to form a Unit 6.1 WH-question:",
+      "qAr": "رتّب الكلمات لتكوين سؤال صحيح بأداة استفهام من الوحدة 6.1:",
+      "items": ["Where", "are", "you", "going to", "meet them?"],
+      "explain": "WH-questions with 'be going to' follow: Wh + am/is/are + subject + going to + base verb?",
+      "explainAr": "ترتيب السؤال مع be going to: أداة الاستفهام + am/is/are + الفاعل + going to + الفعل المجرد.",
+      "src": { "file": "evolve2-f06", "page": 43 }
+    },
+    {
+      "id": "q18",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain the difference between 'to' and 'for' when giving reasons, and give one example of each.",
+      "qAr": "اشرح الفرق بين to و for عند إعطاء الأسباب، واذكر مثالاً واحداً لكل منهما.",
+      "answer": "Use 'to + base verb' to give a reason with an action (e.g., I went to the mall to buy a new phone / We stopped to have lunch). Use 'for + noun' to give a reason with a noun (e.g., I went to the mall for a new phone / We stopped for lunch). Never use 'for + base verb'.",
+      "answerAr": "نستخدم to + الفعل المجرد لبيان السبب بفعل (مثل: I went to the mall to buy a new phone)، ونستخدم for + اسم لبيان السبب باسم (مثل: We stopped for lunch)، ولا نستخدم for قبل الفعل المجرد أبداً.",
+      "keywords": ["to + verb", "for + noun", "base verb", "noun", "lunch"],
+      "explain": "Grammar 8.2 contrasts 'to + verb' (infinitive) with 'for + noun' for expressing purpose/reason.",
+      "explainAr": "توضح القاعدة 8.2 الفرق بين to + فعل و for + اسم للتعبير عن السبب.",
+      "src": [
+        { "file": "evolve2-f06", "page": 58 },
+        { "file": "evolve2-f07", "page": 78 }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,959 @@
+{
+  "id": "l10",
+  "subjectId": "evolve2",
+  "title": "GW2 Unit 1: Paragraphs, Simple Present, Mechanics & Subject–Verb Agreement",
+  "titleAr": "GW2 الوحدة 1: الفقرة، المضارع البسيط، علامات الترقيم والأحرف الكبيرة، وتوافق الفعل مع الفاعل",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Unit 1: Paragraphs** of *Great Writing 2: Great Paragraphs (5th Edition)*. You will learn what a paragraph is, master the **Four Features of a Good Paragraph**, apply the **Simple Present** for general facts, enforce **Subject–Verb Agreement** rules, fix **Capitalization and End Punctuation** errors, practice constructive **Peer Editing**, and build your **Unit 1 Academic Vocabulary**.",
+      "ar": "يغطي هذا الدرس **الوحدة الأولى: الفقرات (Paragraphs)** من كتاب *Great Writing 2 (الطبعة الخامسة)*. ستتعلم مفهوم الفقرة، وتتقن **الخصائص الأربع للفقرة الجيدة**، وتستخدم **المضارع البسيط** للحقائق العامة، وتطبق قواعد **توافق الفعل مع الفاعل**، وتصحح أخطاء **الأحرف الكبيرة وعلامات الترقيم النهائية**، وتمارس **التحرير التشاركي (Peer Editing)**، وتبني **مفردات الوحدة الأولى الأكاديمية**.",
+      "src": { "file": "evolve2-f05", "page": "4-23", "unit": "Unit 1" }
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "What Is a Paragraph? & Signal Words (Contrast & Sequence)",
+      "titleAr": "ما هي الفقرة؟ وكلمات الربط (التباين والتسلسل)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Paragraph",
+          "text": "A **paragraph** is a group of sentences with one main idea and supporting sentences that develop that idea. Paragraphs organize thoughts inside longer academic texts such as essays and research papers.",
+          "ar": "**الفقرة (Paragraph)** هي مجموعة من الجمل تحتوي على فكرة رئيسية واحدة وجمل داعمة تشرح هذه الفكرة وتطورها. تساعد الفقرات الكتّاب على تنظيم أفكارهم في النصوص الأكاديمية الأطول مثل المقالات والأبحاث.",
+          "src": { "file": "evolve2-f05", "page": 4, "unit": "Unit 1" }
+        },
+        {
+          "type": "p",
+          "text": "Unit 1 illustrates two common paragraph purposes: **comparing/contrasting** factual information (e.g., comparing Brazil and Chile in geography, population, and official language) and **explaining a process step by step** (e.g., how to prepare an egg salad sandwich).",
+          "ar": "توضح الوحدة الأولى غرضين شائعين للفقرات: **المقارنة والتباين** بين حقائق (مثل مقارنة البرازيل وتشيلي في الجغرافيا وعدد السكان واللغة الرسمية)، و**شرح خطوات عملية متسلسلة** (مثل كيفية تحضير شطيرة سلطة البيض).",
+          "src": { "file": "evolve2-f05", "page": "5-7", "unit": "Unit 1" }
+        },
+        {
+          "type": "note",
+          "variant": "tip",
+          "title": "Writer's Note — Words Signaling Contrast",
+          "text": "When introducing an idea that differs from or contrasts with the previous idea, use contrast connectors such as **but**, **while**, **in contrast**, **however**, and **on the other hand**.",
+          "ar": "ملاحظة الكاتب — كلمات إشارة التباين: عند تقديم فكرة مختلفة أو متناقضة مع ما قبلها، استخدم روابط التباين مثل: **but**، **while**، **in contrast**، **however**، و**on the other hand**.",
+          "src": { "file": "evolve2-f05", "page": 5, "unit": "Unit 1" }
+        },
+        {
+          "type": "example",
+          "title": "Using Contrast Connectors",
+          "text": "Brazil is home to almost 200 million people, **while** only about 17 million people live in Chile.\nThese countries are near each other, **but** they differ in several important ways.",
+          "ar": "تضم البرازيل نحو 200 مليون نسمة، **بينما** يعيش نحو 17 مليون نسمة فقط في تشيلي.\nهذان البلدان متجاوران، **لكن**هما يختلفان في عدة جوانب مهمة.",
+          "explain": "Using connectors like 'while' and 'but' makes differences between two subjects clear and readable.",
+          "explainAr": "استخدام روابط مثل while و but يجعل الفروق بين موضوعين واضحة وسلسة للقارئ.",
+          "src": { "file": "evolve2-f05", "page": 5, "unit": "Unit 1" }
+        },
+        {
+          "type": "note",
+          "variant": "tip",
+          "title": "Writer's Note — Sequence Words",
+          "text": "When writing instructions or steps in a process, use **sequence words** such as **First**, **Second**, **Next**, and **Finally**. Place a **comma** after the sequence word.",
+          "ar": "ملاحظة الكاتب — كلمات التسلسل: عند كتابة تعليمات أو خطوات عملية، استخدم **كلمات التسلسل** مثل: **First**، **Second**، **Next**، و**Finally**، وضع **فاصلة** بعدها.",
+          "src": { "file": "evolve2-f05", "page": 7, "unit": "Unit 1" }
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "Process Paragraph Signal Flow (Page 7)",
+          "steps": [
+            { "label": "Topic Sentence", "detail": "Introduces the process or recipe (e.g., making an easy lunch sandwich)." },
+            { "label": "First,", "detail": "Signals the opening step (followed by a comma)." },
+            { "label": "Next,", "detail": "Introduces subsequent ingredients or actions in order." },
+            { "label": "Finally,", "detail": "Marks the last step before the concluding sentence." },
+            { "label": "Concluding Sentence", "detail": "Wraps up the process (e.g., 'By following all of these steps...')." }
+          ],
+          "src": { "file": "evolve2-f05", "page": 7, "unit": "Unit 1" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "According to Unit 1, what is a paragraph?",
+          "qAr": "وفقاً للوحدة الأولى، ما هي الفقرة؟",
+          "options": [
+            "A group of sentences with one main idea and sentences that support it",
+            "A single long sentence about multiple unrelated topics",
+            "A list of bullet points without a conclusion",
+            "Only the first sentence of an essay"
+          ],
+          "optionsAr": [
+            "مجموعة من الجمل تحتوي على فكرة رئيسية واحدة وجمل تدعمها",
+            "جملة واحدة طويلة حول عدة مواضيع غير مترابطة",
+            "قائمة من النقاط بدون خاتمة",
+            "الجملة الأولى من المقال فقط"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "A paragraph is a group of sentences focused on one topic, not a single sentence.",
+            "2": "Paragraphs are connected prose sentences, not bulleted lists without conclusions.",
+            "3": "That describes an opening sentence, not a full paragraph."
+          },
+          "explain": "Page 4 defines a paragraph as a group of sentences that has a main idea and sentences supporting that idea.",
+          "explainAr": "تُعرّف الصفحة 4 الفقرة بأنها مجموعة من الجمل لها فكرة رئيسية وجمل تدعم هذه الفكرة.",
+          "src": { "file": "evolve2-f05", "page": 4, "unit": "Unit 1" }
+        },
+        {
+          "id": "c2",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "Which punctuation mark usually comes right after a sequence word like 'First', 'Next', or 'Finally'?",
+          "qAr": "ما علامة الترقيم التي تأتي عادةً مباشرة بعد كلمة تسلسل مثل First أو Next أو Finally؟",
+          "options": ["A comma (,)", "A period (.)", "A question mark (?)", "An exclamation mark (!)"],
+          "optionsAr": ["فاصلة (,)", "نقطة (.)", "علامة استفهام (?)", "علامة تعجب (!)"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "A period ends a sentence; sequence words begin a sentence.",
+            "2": "Sequence words introduce steps, not questions.",
+            "3": "Exclamation marks are not used after standard sequence words."
+          },
+          "explain": "The Writer's Note on page 7 states that a comma often comes after sequence words such as First, Second, Next, and Finally.",
+          "explainAr": "تنص ملاحظة الكاتب في الصفحة 7 على وضع فاصلة بعد كلمات التسلسل مثل First و Second و Next و Finally.",
+          "src": { "file": "evolve2-f05", "page": 7, "unit": "Unit 1" }
+        },
+        {
+          "id": "c3",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Words such as 'however', 'in contrast', 'while', and 'on the other hand' are used to signal contrast between ideas.",
+          "qAr": "تُستخدم كلمات مثل however و in contrast و while و on the other hand للإشارة إلى التباين بين الأفكار.",
+          "answer": true,
+          "whyWrong": "All of these expressions are listed in the Writer's Note on page 5 as contrast connectors.",
+          "explain": "Page 5 lists but, while, in contrast, however, and on the other hand as contrast connectors.",
+          "explainAr": "تذكر الصفحة 5 هذه الكلمات كروابط لإظهار التباين والاختلاف بين الأفكار.",
+          "src": { "file": "evolve2-f05", "page": 5, "unit": "Unit 1" }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Four Features of a Good Paragraph & Peer Editing",
+      "titleAr": "الخصائص الأربع للفقرة الجيدة والتحرير التشاركي (Peer Editing)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every well-written academic paragraph shares **four essential features**. Checking these four features helps you spot missing structure or off-topic sentences during revision.",
+          "ar": "تشترك كل فقرة أكاديمية جيدة في **أربع خصائص أساسية**. ويساعدك التحقق من هذه الخصائص الأربع على اكتشاف أي خلل في البنية أو جمل خارج الموضوع أثناء المراجعة.",
+          "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" }
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "The Four Features of a Good Paragraph (Page 8)",
+          "items": [
+            { "label": "1. Indented First Line", "detail": "Move the first line to the right about half an inch (1.25 cm), or roughly six spaces on a keyboard." },
+            { "label": "2. Topic Sentence", "detail": "States the main idea, usually at the beginning of the paragraph, so the reader knows what it is about." },
+            { "label": "3. One Topic (Unity)", "detail": "Every sentence in the paragraph relates to the topic sentence—no unrelated or extra sentences." },
+            { "label": "4. Concluding Sentence", "detail": "Brings the paragraph to a logical end by restating/summarizing the main idea, or offering a suggestion, opinion, or prediction. Never adds new information; often echoes a key word from the topic sentence." }
+          ],
+          "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" }
+        },
+        {
+          "type": "note",
+          "variant": "important",
+          "title": "Writer's Note — Topic Sentences & Spotting Unrelated Sentences",
+          "text": "Always keep the **topic sentence's main idea** in mind while writing. For example, in a paragraph debating whether parents should allow pets (p. 9), a personal remark about disliking cat hair on furniture is **unrelated** and must be removed. Similarly, in a biography of Simón Bolívar (p. 12), a general fact about how many countries speak Spanish does not belong.",
+          "ar": "ملاحظة الكاتب — الجملة الرئيسية واكتشاف الجمل غير المتصلة: أبقِ **الفكرة الرئيسية للجملة الرئيسية** في ذهنك دائماً. فمثلاً في فقرة تناقش قرار الآباء بشأن اقتناء الحيوانات الأليفة (ص 9)، فإن ملاحظة شخصية عن كره شعر القطط على الأثاث تُعد **غير متصلة بالموضوع** ويجب حذفها. وبالمثل في سيرة سيمون بوليفار (ص 12)، فإن ذكر عدد الدول الناطقة بالإسبانية جملة دخيلة.",
+          "src": { "file": "evolve2-f05", "page": "9-12", "unit": "Unit 1" }
+        },
+        {
+          "type": "h",
+          "text": "Peer Editing (Page 22)",
+          "ar": "التحرير التشاركي (Peer Editing) — ص 22"
+        },
+        {
+          "type": "def",
+          "term": "Peer Editing",
+          "text": "**Peer editing** is when classmates (peers) read each other's writing and give feedback using specific questions and guidelines to strengthen weak or confusing parts.",
+          "ar": "**التحرير التشاركي (Peer Editing)** هو قيام زملاء الصف بقراءة كتابات بعضهم وتقديم ملاحظات بناءً على أسئلة وإرشادات محددة لتقوية الأجزاء الضعيفة أو الغامضة في الفقرة.",
+          "src": { "file": "evolve2-f05", "page": 22, "unit": "Unit 1" }
+        },
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "A peer reads your writing carefully.",
+            "Your peer offers suggestions and ideas to improve your paragraph.",
+            "You listen carefully to your peer's feedback.",
+            "You decide which suggested changes to make—remembering that critical comments target mistakes in the writing, **not you personally**."
+          ],
+          "itemsAr": [
+            "يقرأ زميلك كتابتك بعناية.",
+            "يقدم لك زميلك اقتراحات وأفكاراً لتحسين فقرتك.",
+            "تستمع بانتباه إلى ملاحظات زميلك.",
+            "تفكر في تطبيق التغييرات المقترحة، مع تذكّر أن الملاحظات النقدية موجهة لأخطاء الكتابة **وليس لك شخصياً**."
+          ],
+          "src": { "file": "evolve2-f05", "page": 22, "unit": "Unit 1" }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Effective vs. Ineffective Peer Editing Comments (Page 22)",
+          "columns": ["Quality", "Good Comment (Helpful & Polite)", "Poor Comment (Avoid)"],
+          "rows": [
+            { "label": "Specificity", "cells": ["Helpful & specific", "\"You forgot to put the word *at* here.\"", "\"This is incorrect.\""] },
+            { "label": "Tone", "cells": ["Polite & respectful", "\"What does this sentence mean? Can you make the meaning clearer?\"", "\"What is this? It doesn't make any sense at all!\""] }
+          ],
+          "src": { "file": "evolve2-f05", "page": 22, "unit": "Unit 1" }
+        },
+        {
+          "type": "note",
+          "variant": "tip",
+          "title": "Writer's Note — Read, Read, Read!",
+          "text": "The best way to learn what makes writing strong is to **read books, newspapers, and other texts** as often as possible. Familiarity with diverse writing styles directly improves your own writing.",
+          "ar": "ملاحظة الكاتب — اقرأ، اقرأ، اقرأ!: أفضل طريقة لفهم ما يجعل النص قوياً هي **قراءة الكتب والصحف والنصوص المختلفة** باستمرار؛ فالتعرف على أساليب كتابة متنوعة يطور كتابتك مباشرة.",
+          "src": { "file": "evolve2-f05", "page": 22, "unit": "Unit 1" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "How far should the first line of a paragraph be indented?",
+          "qAr": "ما مقدار المسافة البادئة المطلوبة في السطر الأول من الفقرة؟",
+          "options": [
+            "About half an inch (1.25 cm), or roughly six spaces",
+            "Two full inches (5 cm)",
+            "Every line in the paragraph should be indented",
+            "No indentation is needed"
+          ],
+          "optionsAr": [
+            "نحو نصف بوصة (1.25 سم)، أو قرابة ست مسافات",
+            "بوصتان كاملتان (5 سم)",
+            "يجب وضع مسافة بادئة في كل سطر من الفقرة",
+            "لا حاجة لمسافة بادئة"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Half an inch (1.25 cm) is the standard indentation stated in the book.",
+            "2": "Only the first line of a paragraph is indented.",
+            "3": "Indentation of the first line is Feature #1 of a good paragraph."
+          },
+          "explain": "Feature 1 on page 8 specifies moving the first line to the right about half an inch (1.25 cm), or about six spaces on a keyboard.",
+          "explainAr": "توضح الخاصية الأولى في الصفحة 8 أن المسافة البادئة للسطر الأول هي نحو نصف بوصة (1.25 سم) أو قرابة ست مسافات.",
+          "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" }
+        },
+        {
+          "id": "c5",
+          "type": "tf",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "A concluding sentence should introduce brand-new information to keep the reader surprised.",
+          "qAr": "ينبغي للجملة الختامية أن تقدم معلومات جديدة تماماً لمفاجأة القارئ.",
+          "answer": false,
+          "whyWrong": "Page 8 explicitly states that a concluding sentence NEVER includes new information.",
+          "explain": "A concluding sentence restates/summarizes the main idea or gives a suggestion, opinion, or prediction, and never includes new information.",
+          "explainAr": "تؤكد الصفحة 8 أن الجملة الختامية لا تتضمن معلومات جديدة أبداً، بل تلخص الفكرة الرئيسية أو تقدم اقتراحاً أو رأياً أو توقعاً.",
+          "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" }
+        },
+        {
+          "id": "c6",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Which peer editing comment follows the Unit 1 guidelines (helpful and polite)?",
+          "qAr": "أي تعليق في التحرير التشاركي يتبع إرشادات الوحدة الأولى (مفيد ومهذب)؟",
+          "options": [
+            "\"What does this sentence mean? Can you make the meaning clearer?\"",
+            "\"This is incorrect.\"",
+            "\"What is this? It doesn't make any sense at all!\"",
+            "\"Your writing is bad.\""
+          ],
+          "optionsAr": [
+            "\"ما معنى هذه الجملة؟ هل يمكنك توضيح المعنى أكثر؟\"",
+            "\"هذا خطأ.\"",
+            "\"ما هذا؟ ليس له أي معنى على الإطلاق!\"",
+            "\"كتابتك سيئة.\""
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Too vague—it is not helpful because it doesn't specify the mistake.",
+            "2": "Rude and impolite—listed as an example of what to avoid on page 22.",
+            "3": "Impolite and attacks the writer instead of giving specific suggestions."
+          },
+          "explain": "Page 22 stresses that peer editing comments must be both specific/helpful and polite.",
+          "explainAr": "تشدد الصفحة 22 على أن تعليقات التحرير التشاركي يجب أن تكون محددة ومفيدة ومهذبة.",
+          "src": { "file": "evolve2-f05", "page": 22, "unit": "Unit 1" }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Grammar: Simple Present for General Facts & Subject–Verb Agreement",
+      "titleAr": "القواعد: المضارع البسيط للحقائق العامة وتوافق الفعل مع الفاعل",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Use the **simple present** tense to state **general facts** (e.g., *People in Chile speak Spanish.* / *These two countries differ in population.*).",
+          "ar": "يُستخدم زمن **المضارع البسيط (Simple Present)** للتعبير عن **الحقائق العامة** (مثل: *People in Chile speak Spanish.*).",
+          "src": { "file": "evolve2-f05", "page": 6, "unit": "Unit 1" }
+        },
+        {
+          "type": "table",
+          "caption": "Simple Present Verb Formation Rules (Page 6)",
+          "headers": ["Rule", "Subjects / Ending", "Examples"],
+          "rows": [
+            ["Base form", "I, you, we, they, plural nouns (e.g., Brazilians)", "I / You / We / They / Brazilians **speak** Portuguese. (Verb *be*: **I am**, **You/We/They are**)"],
+            ["Add -s", "he, she, it, singular third-person nouns (e.g., A Brazilian)", "He / She / It / A Brazilian **speaks** Portuguese. (Verb *be*: **He/She/It is**)"],
+            ["Consonant + y → -ies", "Verbs ending in a consonant + y", "I try → he **tries**"],
+            ["Add -es", "Verbs ending in -ch, -sh, -ss, -x, or -zz", "pilots watch → a pilot **watches**; janitors wash → a janitor **washes**; people miss → a foreign student **misses**"]
+          ],
+          "rowsAr": [
+            ["الصيغة المجردة", "I, you, we, they والأسماء الجمع", "I / They / Brazilians **speak** Portuguese. (وفعل be: I am / They are)"],
+            ["إضافة -s", "he, she, it والأسماء المفردة الغائبة", "He / She / A Brazilian **speaks** Portuguese. (وفعل be: He/She/It is)"],
+            ["حرف ساكن + y ← -ies", "الأفعال المنتهية بحرف ساكن ثم y", "I try ← he **tries**"],
+            ["إضافة -es", "الأفعال المنتهية بـ -ch, -sh, -ss, -x, -zz", "watch ← **watches**؛ wash ← **washes**؛ miss ← **misses**"]
+          ],
+          "src": { "file": "evolve2-f05", "page": 6, "unit": "Unit 1" }
+        },
+        {
+          "type": "h",
+          "text": "Subject–Verb Agreement in the Simple Present (Page 14)",
+          "ar": "توافق الفعل مع الفاعل في المضارع البسيط (ص 14)"
+        },
+        {
+          "type": "table",
+          "caption": "Five Key Subject–Verb Agreement Rules (Page 14)",
+          "headers": ["Rule", "Explanation", "Examples"],
+          "rows": [
+            ["1. Number match", "Singular subjects take singular verbs (-s); plural subjects take plural verbs (base form).", "A good student **learns** new words. / Good students **learn** new words."],
+            ["2. Prepositional phrases", "A prepositional phrase (*at, for, by, with, without, in, of* + noun) NEVER contains the subject. Ignore it when choosing the verb!", "The main **products** *of Brazil and Colombia* **are** coffee and aluminum. / The main **product** *of Brazil and Colombia* **is** coffee."],
+            ["3. There is / There are", "The noun **after** *there is* or *there are* is the true subject.", "There **is a dictionary** on the table. / There **are three reasons** for this decision."],
+            ["4. Every-, some-, any- & each/every", "Indefinite pronouns with *every-, some-, any-* and nouns with *each* or *every* are ALWAYS **singular**.", "**Everyone has** an accent. / **Every student needs** a book."],
+            ["5. Gerunds (-ing nouns)", "A gerund (or gerund phrase) used as the subject is ALWAYS **singular**.", "**Drinking** milk **is** good for your body. / **Drinking** milk and juice **is** good for your body."]
+          ],
+          "rowsAr": [
+            ["1. تطابق العدد", "الفاعل المفرد يأخذ فعلاً مفرداً (-s)، والفاعل الجمع يأخذ فعلاً مجرداً.", "A good student **learns** / Good students **learn**"],
+            ["2. شبه الجملة الجار والمجرور", "المجرور بعد حرف الجر (*of, in, with, at...*) **لا يكون فاعلاً أبداً**. تجاهله عند اختيار الفعل.", "The main **product** of Brazil and Colombia **is** coffee."],
+            ["3. There is / There are", "الاسم الذي يأتي **بعد** there is/are هو الفاعل الحقيقي.", "There **is a dictionary** / There **are three reasons**"],
+            ["4. ضمائر every-/some-/any- و each/every", "تُعامل دائماً معاملة **المفرد**.", "**Everyone has** / **Every student needs**"],
+            ["5. المصدر بـ -ing (Gerund)", "الاسم المصدري (-ing) كفاعل يكون دائماً **مفرداً**.", "**Drinking** milk and juice **is** good for your body."]
+          ],
+          "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" }
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistake — Tricky Subjects (Activities 12–13, pp. 14–15)",
+          "text": "Watch out for nouns tucked inside prepositional phrases:\n• *The main **method** [of transportation in these five islands] **is** (NOT are) the public bus system.*\n• *The **trees** [behind the new high school] **are** (NOT is) very tall.*\n• ***Each player** [on both teams] **needs** (NOT need) the ability to run fast.*\n• ***Everyone** [with five correct answers] **gets** (NOT get) a passing grade.*",
+          "ar": "خطأ شائع — الفاعل الخادع مع حروف الجر (ص 14–15): احذر من اختيار الفعل بناءً على الاسم المجرور القريب منه. الفاعل الحقيقي هو الاسم الرئيسي قبل حرف الجر (مثل method → is، trees → are، Each player → needs، Everyone → gets).",
+          "src": { "file": "evolve2-f05", "page": "14-15", "unit": "Unit 1" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct verb: 'The main method of transportation in these five islands ____ the public bus system.'",
+          "qAr": "اختر الفعل الصحيح: 'The main method of transportation in these five islands ____ the public bus system.'",
+          "options": ["is", "are", "were", "be"],
+          "optionsAr": ["is", "are", "were", "be"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'islands' is the object of the preposition 'in', not the subject.",
+            "2": "'were' is plural and past tense.",
+            "3": "'be' is the uninflected base form."
+          },
+          "explain": "The true subject is the singular noun 'method' (ignore 'of transportation in these five islands'), so it requires 'is'.",
+          "explainAr": "الفاعل الحقيقي هو الاسم المفرد method (تجاهل شبه الجملة الجار والمجرور)، لذلك نستخدم الفعل المفرد is.",
+          "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct verb: 'Each player on both teams ____ the ability to run very fast.'",
+          "qAr": "اختر الفعل الصحيح: 'Each player on both teams ____ the ability to run very fast.'",
+          "options": ["needs", "need", "needing", "are needing"],
+          "optionsAr": ["needs", "need", "needing", "are needing"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'Each player' is singular even though 'both teams' is plural.",
+            "2": "A participle alone cannot be the main verb.",
+            "3": "'need' is stative and 'Each player' is singular."
+          },
+          "explain": "Nouns preceded by 'each' or 'every' are always singular, so 'Each player' takes 'needs'.",
+          "explainAr": "الأسماء المسبوقة بـ each أو every تكون مفردة دائماً، لذا نستخدم needs.",
+          "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" }
+        },
+        {
+          "id": "c9",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Complete with the correct form of *be*: 'Drinking milk and juice ____ good for your body.'",
+          "qAr": "أكمل بالصيغة الصحيحة للفعل be: 'Drinking milk and juice ____ good for your body.'",
+          "answers": ["is"],
+          "explain": "A gerund ('Drinking...') used as the subject is always singular, so it takes 'is'.",
+          "explainAr": "المصدر المنتهي بـ -ing (Gerund) عندما يكون فاعلاً يُعامل دائماً معاملة المفرد، لذا نستخدم is.",
+          "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Mechanics: Capitalization & End Punctuation + Writing & Test Prep",
+      "titleAr": "الميكانيكا: الأحرف الكبيرة وعلامات الترقيم النهائية + الكتابة والاستعداد للاختبار",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Capital Letter",
+          "text": "A **capital letter** shows that a word begins a sentence OR is a proper name—such as a specific **person** (*Dr. Jenkins*), a **place** (*Japan*, *Turkey*, *Asia*, *Mediterranean Sea*), a **company** (*Swiss Airlines*), or a specific **organization/thing** (*Hello Kitty*, *the United Nations*).",
+          "ar": "**الحرف الكبير (Capital Letter)** يُستخدم في بداية الجملة أو لأسماء الأعلام الخاصة: أسماء **الأشخاص** (*Dr. Jenkins*)، **الأماكن** (*Japan*، *Turkey*، *Asia*)، **الشركات** (*Swiss Airlines*)، أو **المنظمات والأشياء المحددة** (*the United Nations*).",
+          "src": { "file": "evolve2-f05", "page": 12, "unit": "Unit 1" }
+        },
+        {
+          "type": "def",
+          "term": "End Punctuation",
+          "text": "**End punctuation** closes every complete sentence and includes **periods (.)**, **question marks (?)**, and **exclamation marks (!)**.",
+          "ar": "**علامات الترقيم النهائية (End Punctuation)** تُنهي كل جملة تامة وتشمل: **النقطة (.)**، **علامة الاستفهام (?)**، و**علامة التعجب (!)**.",
+          "src": { "file": "evolve2-f05", "page": 12, "unit": "Unit 1" }
+        },
+        {
+          "type": "example",
+          "title": "Editing Capitalization & End Punctuation (Activity 10, p. 13)",
+          "text": "Incorrect: *most countries are on one continent, but turkey lies in both asia and Europe*\nCorrect: **M**ost countries are on one continent, but **T**urkey lies in both **A**sia and Europe**.**\n\nIncorrect: *the asian part of the Country is much larger than the european part*\nCorrect: **T**he **A**sian part of the **c**ountry is much larger than the **E**uropean part**.**",
+          "ar": "تصحيح الأحرف الكبيرة والترقيم (ص 13): نكتب حرفاً كبيراً في بداية الجملة ومع أسماء الدول والقارات والجنسيات (*Turkey, Asia, Asian, European*)، ونكتب الأسماء العامة بحرف صغير (*country*)، وننهي الجملة بنقطة.",
+          "explain": "Capitalize sentence beginnings, countries, continents, seas, and nationalities/regions—do NOT capitalize common nouns like 'country'—and never forget the closing period.",
+          "explainAr": "نستخدم الأحرف الكبيرة لبداية الجمل وأسماء الدول والقارات والبحار والصفات المشتقة منها، ولا نكبر الأسماء العامة مثل country، ولا ننسى النقطة في نهاية الجملة.",
+          "src": { "file": "evolve2-f05", "page": 13, "unit": "Unit 1" }
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Writing & Test Prep Checklist (Pages 21 & 23)",
+          "text": "For timed paragraph writing (25 minutes, 6–10 sentences, at least 150 words):\n1. **Spend 5 minutes planning** before writing: list ideas, select those with the strongest examples, identify your main idea, and write a clear topic sentence.\n2. **Indent the first line** and write 5–12 related sentences.\n3. End with a **concluding sentence**.\n4. Proofread for **simple present**, **subject–verb agreement**, **capitalization**, and **end punctuation**.",
+          "ar": "قائمة التحقق للكتابة والاختبار (ص 21 و 23): في اختبار الكتابة (25 دقيقة، 6–10 جمل، 150 كلمة على الأقل):\n1. **خصص 5 دقائق للتخطيط** قبل الكتابة: اكتب الأفكار، اختر الأقوى، حدد الفكرة الرئيسية، واكتب الجملة الرئيسية.\n2. **ضع مسافة بادئة** في السطر الأول واكتب جملاً مترابطة.\n3. اختم بـ**جملة ختامية**.\n4. راجع **المضارع البسيط**، **توافق الفعل مع الفاعل**، **الأحرف الكبيرة**، و**علامات الترقيم النهائية**.",
+          "src": { "file": "evolve2-f05", "page": "21-23", "unit": "Unit 1" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Which sentence has completely correct capitalization and end punctuation?",
+          "qAr": "أي جملة صحيحة تماماً من حيث الأحرف الكبيرة وعلامات الترقيم النهائية؟",
+          "options": [
+            "Turkey has coasts on the Mediterranean Sea and the Black Sea.",
+            "turkey has coasts on the mediterranean sea and the black sea.",
+            "Turkey has coasts on the Mediterranean Sea and the black sea",
+            "Turkey has Coasts on the Mediterranean Sea and the Black Sea."
+          ],
+          "optionsAr": [
+            "Turkey has coasts on the Mediterranean Sea and the Black Sea.",
+            "turkey has coasts on the mediterranean sea and the black sea.",
+            "Turkey has coasts on the Mediterranean Sea and the black sea",
+            "Turkey has Coasts on the Mediterranean Sea and the Black Sea."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Missing capitals for sentence start, Turkey, Mediterranean Sea, and Black Sea.",
+            "2": "Missing capitals for Black Sea and missing the final period.",
+            "3": "'coasts' is a common noun and should not be capitalized."
+          },
+          "explain": "Proper place names (Turkey, Mediterranean Sea, Black Sea) and the first word of the sentence are capitalized, common nouns like 'coasts' stay lowercase, and a period ends the sentence.",
+          "explainAr": "تُكتب أسماء الأعلام وبداية الجملة بأحرف كبيرة، وتبقى الأسماء العامة مثل coasts بأحرف صغيرة، وتنتهي الجملة بنقطة.",
+          "src": { "file": "evolve2-f05", "page": 13, "unit": "Unit 1" }
+        },
+        {
+          "id": "c11",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "According to the Unit 1 Test Prep Tip (p. 23), how long should you spend planning before you start writing a 25-minute paragraph?",
+          "qAr": "وفقاً لنصيحة الاختبار في الوحدة الأولى (ص 23)، كم دقيقة يُنصح بتخصيصها للتخطيط قبل البدء بالكتابة في مهمة مدتها 25 دقيقة؟",
+          "options": ["Five minutes", "Twenty minutes", "Zero minutes—start writing immediately", "Fifteen minutes"],
+          "optionsAr": ["خمس دقائق", "عشرون دقيقة", "صفر دقيقة — ابدأ الكتابة فوراً", "خمس عشرة دقيقة"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Spending 20 minutes planning leaves almost no time to write.",
+            "2": "The Tip explicitly advises planning first to identify your main idea and best supporting examples.",
+            "3": "Fifteen minutes is too long for a 25-minute task."
+          },
+          "explain": "The Test Prep Tip on page 23 says: 'Take five minutes to plan before you start writing.'",
+          "explainAr": "تنص نصيحة الاختبار في الصفحة 23 على تخصيص خمس دقائق للتخطيط قبل بدء الكتابة.",
+          "src": { "file": "evolve2-f05", "page": 23, "unit": "Unit 1" }
+        },
+        {
+          "id": "c12",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Common nouns like 'country' should be capitalized whenever they appear in a sentence.",
+          "qAr": "يجب كتابة الأسماء العامة مثل country بحرف كبير أينما وردت في الجملة.",
+          "answer": false,
+          "whyWrong": "Only proper names of specific places (e.g., Japan, Turkey) and sentence beginnings are capitalized.",
+          "explain": "Capitalization applies to sentence beginnings and specific proper names, not general common nouns like 'country'.",
+          "explainAr": "تُستخدم الأحرف الكبيرة لبداية الجمل وأسماء الأعلام المحددة فقط، وليس للأسماء العامة مثل country.",
+          "src": { "file": "evolve2-f05", "page": "12-13", "unit": "Unit 1" }
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Unit 1 Academic Vocabulary, Collocations & Word Forms",
+      "titleAr": "مفردات الوحدة 1 الأكاديمية، المتلازمات اللفظية، وصيغ الكلمات",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 1 Words to Know (Pages 4, 7, 8, 10, 17 — AW = Academic Word List)",
+          "headers": ["Word / Phrase", "Part of Speech & AW", "Definition (GW2)", "Arabic Meaning"],
+          "rows": [
+            ["a great deal (of)", "phr", "a large amount of", "قدر كبير من"],
+            ["allow", "v", "to permit, let", "يسمح"],
+            ["approximately", "adv [AW]", "about; more or less", "تقريباً"],
+            ["at least", "phr", "the minimum number or amount required", "على الأقل"],
+            ["attraction", "n", "a place to visit, especially for tourists", "معلم سياحي / عامل جذب"],
+            ["boil", "v", "to cook in water at 212°F (100°C)", "يغلي"],
+            ["contrast", "n [AW]", "something different or opposite", "تباين / اختلاف"],
+            ["convenient", "adj", "easy to use", "مريح / مناسب / سهل الاستخدام"],
+            ["convince", "v [AW]", "to cause someone to believe something is true", "يقنع"],
+            ["differ", "v", "to be different", "يختلف"],
+            ["divided", "adj", "having different thoughts/opinions about something", "منقسم (في الرأي)"],
+            ["extremely", "adv", "very; to a very great degree", "للغاية / بشدة"],
+            ["ingredient", "n", "a food item in a recipe", "مكوّن (في وصفة)"],
+            ["majority", "n [AW]", "more than half", "أغلبية"],
+            ["obvious", "adj [AW]", "clear; easy to understand", "واضح / جلي"],
+            ["patient", "adj", "able to wait calmly without getting upset", "صبور"],
+            ["population", "n", "all of the people living in a specific area", "عدد السكان"],
+            ["powerful", "adj", "very strong", "قوي"],
+            ["remove", "v [AW]", "to take away", "يزيل"],
+            ["require", "v [AW]", "to need, must have", "يتطلب / يحتاج"],
+            ["take care of", "phr v", "to watch over", "يعتني بـ"],
+            ["take place", "v phr", "to happen", "يحدث / يُقام"],
+            ["take up", "phr v", "to occupy space", "يشغل حيزاً / مساحة"],
+            ["traditional", "adj [AW]", "normal or usual; not new", "تقليدي"]
+          ],
+          "rowsAr": [
+            ["a great deal (of)", "عبارة", "كمية كبيرة من", "قدر كبير من"],
+            ["allow", "فعل", "يسمح / يأذن", "يسمح"],
+            ["approximately", "ظرف [أكاديمي]", "حوالي / أكثر أو أقل", "تقريباً"],
+            ["at least", "عبارة", "الحد الأدنى المطلوب", "على الأقل"],
+            ["attraction", "اسم", "مكان يزوره السياح", "معلم سياحي"],
+            ["boil", "فعل", "يطهو في الماء المغلي", "يغلي"],
+            ["contrast", "اسم [أكاديمي]", "شيء مختلف أو معاكس", "تباين"],
+            ["convenient", "صفة", "سهل الاستخدام وملائم", "مناسب / مريح"],
+            ["convince", "فعل [أكاديمي]", "يجعل شخصاً يصدق أمراً", "يقنع"],
+            ["differ", "فعل", "يكون مختلفاً", "يختلف"],
+            ["divided", "صفة", "ذو آراء مختلفة حول أمر", "منقسم"],
+            ["extremely", "ظرف", "بدرجة كبيرة جداً", "للغاية"],
+            ["ingredient", "اسم", "عنصر غذائي في وصفة", "مكوّن"],
+            ["majority", "اسم [أكاديمي]", "أكثر من النصف", "أغلبية"],
+            ["obvious", "صفة [أكاديمي]", "واضح وسهل الفهم", "واضح"],
+            ["patient", "صفة", "قادر على الانتظار بهدوء", "صبور"],
+            ["population", "اسم", "جميع سكان منطقة معينة", "السكان"],
+            ["powerful", "صفة", "قوي جداً", "قوي"],
+            ["remove", "فعل [أكاديمي]", "يأخذ بعيداً / يزيل", "يزيل"],
+            ["require", "فعل [أكاديمي]", "يحتاج / يشترط", "يتطلب"],
+            ["take care of", "فعل مركب", "يرعى ويحافظ على", "يعتني بـ"],
+            ["take place", "عبارة فعلية", "يقع / يحدث", "يحدث"],
+            ["take up", "فعل مركب", "يشغل مساحة", "يشغل حيزاً"],
+            ["traditional", "صفة [أكاديمي]", "معتاد / غير جديد", "تقليدي"]
+          ],
+          "src": { "file": "evolve2-f05", "page": "17", "unit": "Unit 1" }
+        },
+        {
+          "type": "table",
+          "caption": "Key Collocations & Word Families (Activities 17–18, pp. 17–18)",
+          "headers": ["Collocations (Activity 17)", "Word Family (Noun / Verb / Adj / Adv)"],
+          "rows": [
+            ["a great **deal of** money / **at least** two people", "attraction / attract / attractive / —"],
+            ["a tourist **attraction** / a **patient** teacher", "difference / differ / different / differently"],
+            ["**extremely** important / an **obvious** error", "division / divide / divided / —"],
+            ["at **approximately** 2 p.m. / a **convenient** location", "requirement / require / required / —"],
+            ["**convince** someone / a **powerful** earthquake", "tradition / — / traditional / traditionally"]
+          ],
+          "rowsAr": [
+            ["قدر كبير من المال / شخصان على الأقل", "جذب / يجذب / جذاب"],
+            ["معلم سياحي / معلم صبور", "اختلاف / يختلف / مختلف / بشكل مختلف"],
+            ["مهم للغاية / خطأ واضح", "قسمة / يقسم / منقسم"],
+            ["في نحو الساعة 2 مساءً / موقع مناسب", "متطلب / يتطلب / مطلوب"],
+            ["يقنع شخصاً / زلزال قوي", "تقليد / — / تقليدي / تقليدياً"]
+          ],
+          "src": { "file": "evolve2-f05", "page": "17-18", "unit": "Unit 1" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c13",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which word means 'more than half'?",
+          "qAr": "أي كلمة تعني «أكثر من النصف»؟",
+          "options": ["majority", "population", "contrast", "ingredient"],
+          "optionsAr": ["majority (أغلبية)", "population (سكان)", "contrast (تباين)", "ingredient (مكوّن)"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'population' means all of the people living in a specific area.",
+            "2": "'contrast' means something different or opposite.",
+            "3": "'ingredient' is a food item in a recipe."
+          },
+          "explain": "Page 4 and Activity 16 (p. 17) define 'majority' as 'more than half'.",
+          "explainAr": "تُعرّف الصفحتان 4 و 17 كلمة majority بأنها «أكثر من النصف».",
+          "src": { "file": "evolve2-f05", "page": 17, "unit": "Unit 1" }
+        },
+        {
+          "id": "c14",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Complete the word-form sentence (Activity 18, p. 18): 'Most airlines ____ a paid ticket for a child over two years old.' (use a form of *require*)",
+          "qAr": "أكمل الجملة بصيغة الكلمة الصحيحة (ص 18): 'Most airlines ____ a paid ticket for a child over two years old.'",
+          "answers": ["require"],
+          "explain": "The plural subject 'Most airlines' needs the base verb 'require'.",
+          "explainAr": "الفاعل الجمع Most airlines يحتاج الفعل المجرد require.",
+          "src": { "file": "evolve2-f05", "page": 18, "unit": "Unit 1" }
+        },
+        {
+          "id": "c15",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Complete the collocation from Activity 17 (p. 18): 'an ____ error' (meaning a clear error).",
+          "qAr": "أكمل المتلازمة اللفظية من النشاط 17 (ص 18): 'an ____ error' (بمعنى خطأ واضح).",
+          "answers": ["obvious"],
+          "explain": "Activity 17 pairs 'an obvious error' using the academic adjective 'obvious' (clear; easy to understand).",
+          "explainAr": "المتلازمة الصحيحة هي an obvious error أي خطأ واضح.",
+          "src": { "file": "evolve2-f05", "page": 18, "unit": "Unit 1" }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "A **paragraph** is a group of sentences with one main idea and supporting sentences.",
+        "The **Four Features of a Good Paragraph**: (1) indented first line (~½ inch / 6 spaces), (2) topic sentence, (3) all sentences on one topic (no unrelated sentences), and (4) concluding sentence (never introduces new information).",
+        "Use **Simple Present** for general facts; follow `-s`, `-ies`, and `-es` spelling rules.",
+        "**Subject–Verb Agreement**: ignore prepositional phrases; look *after* `there is/are`; treat `every-/some-/any-`, `each/every`, and **gerunds** as **singular**.",
+        "Apply **capitalization** (sentence starts and proper names) and **end punctuation** (`.`, `?`, `!`), and give **helpful, polite** peer editing comments."
+      ],
+      "itemsAr": [
+        "**الفقرة** هي مجموعة من الجمل ذات فكرة رئيسية واحدة وجمل داعمة.",
+        "**الخصائص الأربع للفقرة الجيدة**: (1) مسافة بادئة في السطر الأول (~نصف بوصة / 6 مسافات)، (2) جملة رئيسية، (3) جميع الجمل حول موضوع واحد، (4) جملة ختامية (دون معلومات جديدة).",
+        "استخدم **المضارع البسيط** للحقائق العامة مع مراعاة قواعد `-s` و`-ies` و`-es`.",
+        "**توافق الفعل مع الفاعل**: تجاهل شبه الجملة الجار والمجرور، وانظر للاسم بعد `there is/are`، وعامل `every-/some-/any-` و`each/every` والمصادر بـ`-ing` كمفرد.",
+        "طبّق قواعد **الأحرف الكبيرة** و**علامات الترقيم النهائية**، وقدّم ملاحظات **مفيدة ومهذبة** في التحرير التشاركي."
+      ],
+      "src": { "file": "evolve2-f05", "page": "4-23", "unit": "Unit 1" }
+    }
+  ],
+  "glossary": [
+    { "term": "paragraph", "def": "A group of sentences with a main idea and sentences that support that idea.", "ar": "فقرة", "src": { "file": "evolve2-f05", "page": 4, "unit": "Unit 1" } },
+    { "term": "indent", "def": "To move the first line of a paragraph to the right about half an inch (1.25 cm / ~6 spaces).", "ar": "ترك مسافة بادئة", "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" } },
+    { "term": "topic sentence", "def": "The sentence (usually at the beginning) that states the main idea of a paragraph.", "ar": "الجملة الرئيسية", "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" } },
+    { "term": "concluding sentence", "def": "The final sentence that brings a paragraph to a logical end without adding new information.", "ar": "الجملة الختامية", "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" } },
+    { "term": "gerund", "def": "An -ing verb form used as a noun; always takes a singular verb when it is the subject.", "ar": "المصدر المشتق بـ -ing", "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" } },
+    { "term": "peer editing", "def": "Classmates reading each other's writing and giving specific, polite comments to improve it.", "ar": "التحرير التشاركي", "src": { "file": "evolve2-f05", "page": 22, "unit": "Unit 1" } },
+    { "term": "approximately", "def": "About; more or less (Academic Word).", "ar": "تقريباً", "src": { "file": "evolve2-f05", "page": 10, "unit": "Unit 1" } },
+    { "term": "contrast", "def": "Something different or opposite (Academic Word).", "ar": "تباين / اختلاف", "src": { "file": "evolve2-f05", "page": 4, "unit": "Unit 1" } },
+    { "term": "convince", "def": "To cause someone to believe something is true (Academic Word).", "ar": "يقنع", "src": { "file": "evolve2-f05", "page": 10, "unit": "Unit 1" } },
+    { "term": "majority", "def": "More than half (Academic Word).", "ar": "أغلبية", "src": { "file": "evolve2-f05", "page": 4, "unit": "Unit 1" } },
+    { "term": "obvious", "def": "Clear; easy to understand (Academic Word).", "ar": "واضح / جلي", "src": { "file": "evolve2-f05", "page": 4, "unit": "Unit 1" } },
+    { "term": "remove", "def": "To take away (Academic Word).", "ar": "يزيل", "src": { "file": "evolve2-f05", "page": 7, "unit": "Unit 1" } },
+    { "term": "require", "def": "To need; must have (Academic Word).", "ar": "يتطلب", "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" } },
+    { "term": "traditional", "def": "Normal or usual; not new (Academic Word).", "ar": "تقليدي", "src": { "file": "evolve2-f05", "page": 10, "unit": "Unit 1" } }
+  ],
+  "dontForget": [
+    { "text": "The object of a preposition (`of`, `in`, `with`, `behind`, etc.) is **NEVER** the subject of a sentence.", "ar": "الاسم المجرور بعد حرف الجر (`of`, `in`, `with`, `behind`...) **لا يكون فاعلاً أبداً**.", "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" } },
+    { "text": "A concluding sentence **never** introduces new information—it restates/summarizes the main idea or offers a suggestion, opinion, or prediction.", "ar": "الجملة الختامية **لا تقدم معلومات جديدة أبداً**؛ بل تعيد صياغة الفكرة الرئيسية أو تلخصها أو تقدم اقتراحاً أو رأياً أو توقعاً.", "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" } },
+    { "text": "`Everyone`, `everybody`, `each + noun`, `every + noun`, and **gerunds** (`Drinking milk...`) ALWAYS take a **singular** verb.", "ar": "كلمات `Everyone` و`everybody` و`each/every + اسم` و**المصادر بـ -ing** تأخذ دائماً فعلاً **مفرداً**.", "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" } },
+    { "text": "With `There is` / `There are`, match the verb to the noun that comes **after** it.", "ar": "مع `There is / There are` طابق الفعل مع الاسم الذي يأتي **بعده**.", "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" } },
+    { "text": "Put a **comma** after sequence words (`First,`, `Second,`, `Next,`, `Finally,`).", "ar": "ضع **فاصلة** بعد كلمات التسلسل (`First,`, `Second,`, `Next,`, `Finally,`).", "src": { "file": "evolve2-f05", "page": 7, "unit": "Unit 1" } },
+    { "text": "In timed writing tests, spend **5 minutes planning** before you start writing your paragraph.", "ar": "في اختبارات الكتابة الموقّتة، خصص **5 دقائق للتخطيط** قبل البدء بكتابة الفقرة.", "src": { "file": "evolve2-f05", "page": 23, "unit": "Unit 1" } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which of the following is NOT one of the Four Features of a Good Paragraph (p. 8)?",
+      "qAr": "أي مما يلي ليس من الخصائص الأربع للفقرة الجيدة (ص 8)؟",
+      "options": [
+        "The paragraph must include at least three unrelated facts",
+        "The first line is indented",
+        "It has a topic sentence stating the main idea",
+        "It ends with a concluding sentence"
+      ],
+      "optionsAr": [
+        "يجب أن تتضمن الفقرة ثلاث حقائق غير متصلة على الأقل",
+        "السطر الأول يحتوي على مسافة بادئة",
+        "تحتوي على جملة رئيسية توضح الفكرة الرئيسية",
+        "تنتهي بجملة ختامية"
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Indentation is Feature 1.",
+        "2": "Having a topic sentence is Feature 2.",
+        "3": "Having a concluding sentence is Feature 4."
+      },
+      "explain": "Feature 3 requires all sentences to be about one topic with NO unrelated or extra sentences.",
+      "explainAr": "الخاصية الثالثة تشترط أن تكون جميع الجمل حول موضوع واحد دون أي جمل غير متصلة.",
+      "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which sentence has a subject–verb agreement error?",
+      "qAr": "أي جملة تحتوي على خطأ في توافق الفعل مع الفاعل؟",
+      "options": [
+        "The three baby elephants at the zoo weighs just under 300 pounds.",
+        "Everybody prefers to live near the ocean because it is less dry.",
+        "Laughing with friends is a healthy way to spend time.",
+        "There are many interesting things to do in San Francisco."
+      ],
+      "optionsAr": [
+        "The three baby elephants at the zoo weighs just under 300 pounds.",
+        "Everybody prefers to live near the ocean because it is less dry.",
+        "Laughing with friends is a healthy way to spend time.",
+        "There are many interesting things to do in San Francisco."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'Everybody' is singular and correctly takes 'prefers'.",
+        "2": "The gerund 'Laughing' is singular and correctly takes 'is'.",
+        "3": "'many interesting things' is plural and correctly takes 'There are'."
+      },
+      "explain": "In Activity 12 (p. 14), 'The three baby elephants' is plural, so the verb must be 'weigh', not 'weighs'.",
+      "explainAr": "الفاعل The three baby elephants جمع، لذا يجب استخدام الفعل weigh وليس weighs.",
+      "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Choose the correct verb form (Activity 13, p. 15): 'However, the city skyline with these incredibly tall buildings ____ not look like the scenery in Kyoto at all.'",
+      "qAr": "اختر صيغة الفعل الصحيحة (النشاط 13، ص 15): 'However, the city skyline with these incredibly tall buildings ____ not look like the scenery in Kyoto at all.'",
+      "options": ["does", "do", "are", "were"],
+      "optionsAr": ["does", "do", "are", "were"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'buildings' is inside the prepositional phrase 'with these incredibly tall buildings', not the subject.",
+        "2": "'are' cannot pair with base verb 'look'.",
+        "3": "'were' is past tense and plural."
+      },
+      "explain": "The subject is the singular noun 'the city skyline', so it requires 'does'.",
+      "explainAr": "الفاعل هو الاسم المفرد the city skyline (نستبعد شبه الجملة with...)، لذا نستخدم does.",
+      "src": { "file": "evolve2-f05", "page": 15, "unit": "Unit 1" }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which verb is spelled correctly in the third-person singular simple present?",
+      "qAr": "أي فعل مكتوب بشكل صحيح إملائياً مع المفرد الغائب في المضارع البسيط؟",
+      "options": ["tries / watches / misses", "trys / watchs / misss", "tryes / watchies / missies", "tries / watchs / misses"],
+      "optionsAr": ["tries / watches / misses", "trys / watchs / misss", "tryes / watchies / missies", "tries / watchs / misses"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Consonant + y changes to -ies; -ch and -ss take -es.",
+        "2": "Incorrect suffixes on all three verbs.",
+        "3": "'watch' ends in -ch and must take -es (watches)."
+      },
+      "explain": "Page 6 teaches: consonant + y → -ies (tries), and verbs ending in -ch, -sh, -ss, -x, -zz add -es (watches, washes, misses).",
+      "explainAr": "القاعدة في ص 6: حرف ساكن + y يتحول إلى -ies، والأفعال المنتهية بـ -ch و -ss تأخذ -es.",
+      "src": { "file": "evolve2-f05", "page": 6, "unit": "Unit 1" }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Choose the correct verb (Activity 12, p. 14): 'According to the new rules, a pilot and a copilot ____ this type of large plane.'",
+      "qAr": "اختر الفعل الصحيح (ص 14): 'According to the new rules, a pilot and a copilot ____ this type of large plane.'",
+      "options": ["fly", "flies", "flying", "is flying"],
+      "optionsAr": ["fly", "flies", "flying", "is flying"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'a pilot and a copilot' is a plural compound subject, so 'flies' is incorrect.",
+        "2": "Cannot be the main verb without an auxiliary.",
+        "3": "'is' is singular."
+      },
+      "explain": "Two singular nouns joined by 'and' ('a pilot and a copilot') form a plural subject requiring the base verb 'fly'.",
+      "explainAr": "الفاعل مركب من اسمين مربوطين بـ and (طيار ومساعد طيار) فهو جمع ويأخذ الفعل المجرد fly.",
+      "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "In Unit 1 Vocabulary, what does the phrasal verb 'take up' mean?",
+      "qAr": "في مفردات الوحدة 1، ماذا يعني الفعل المركب take up؟",
+      "options": ["to occupy space", "to happen", "to watch over", "to take away"],
+      "optionsAr": ["يشغل مساحة / حيزاً", "يحدث", "يعتني بـ", "يزيل"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'to happen' is the definition of 'take place'.",
+        "2": "'to watch over' is the definition of 'take care of'.",
+        "3": "'to take away' is the definition of 'remove'."
+      },
+      "explain": "Page 4 defines 'take up' as 'to occupy space' (e.g., Brazil takes up almost half of South America).",
+      "explainAr": "تُعرّف الصفحة 4 الفعل المركب take up بأنه «يشغل مساحة».",
+      "src": { "file": "evolve2-f05", "page": 4, "unit": "Unit 1" }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "In the sentence 'The main products of Brazil and Colombia are coffee and aluminum', the subject is 'Brazil and Colombia'.",
+      "qAr": "في جملة 'The main products of Brazil and Colombia are coffee and aluminum'، الفاعل هو Brazil and Colombia.",
+      "answer": false,
+      "whyWrong": "'of Brazil and Colombia' is a prepositional phrase; the true subject is 'The main products'.",
+      "explain": "The object of a preposition is never the subject. 'The main products' is the subject.",
+      "explainAr": "المجرور بعد حرف الجر of لا يكون فاعلاً أبداً؛ الفاعل الحقيقي هو The main products.",
+      "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "When receiving negative comments during peer editing, remember that the comments are about mistakes in your writing, not about you personally.",
+      "qAr": "عند تلقي ملاحظات نقدية في التحرير التشاركي، تذكّر أنها موجهة لأخطاء الكتابة وليست موجهة لك شخصياً.",
+      "answer": true,
+      "whyWrong": "Page 22 explicitly teaches this mindset as Step 4 of Peer Editing.",
+      "explain": "Step 4 on page 22 emphasizes focusing on improving the writing rather than taking feedback personally.",
+      "explainAr": "تؤكد الخطوة الرابعة في الصفحة 22 أن الملاحظات تخص أخطاء الكتابة وليست شخصية.",
+      "src": { "file": "evolve2-f05", "page": 22, "unit": "Unit 1" }
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "In 'There is still many historic buildings in Kyoto', the verb 'is' agrees with the subject.",
+      "qAr": "في جملة 'There is still many historic buildings in Kyoto'، الفعل is يتوافق مع الفاعل.",
+      "answer": false,
+      "whyWrong": "The noun after 'There is/are' is the plural 'many historic buildings', so the verb must be 'are'.",
+      "explain": "With 'There is/are', the subject comes after the verb. 'many historic buildings' is plural → 'There are'.",
+      "explainAr": "الفاعل يأتي بعد there is/are وهو هنا الجمع many historic buildings، لذا الصحيح هو There are.",
+      "src": { "file": "evolve2-f05", "page": 15, "unit": "Unit 1" }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Correct the verb in this Activity 12 sentence (p. 14): 'Everyone with five correct answers ____ a passing grade.' (use *get*)",
+      "qAr": "صحّح الفعل في هذه الجملة (ص 14): 'Everyone with five correct answers ____ a passing grade.' (استخدم get)",
+      "answers": ["gets"],
+      "explain": "Pronouns beginning with every- ('Everyone') are always singular, so it takes 'gets'.",
+      "explainAr": "الضمير Everyone مفرد دائماً، لذا يأخذ الفعل gets.",
+      "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" }
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Complete the word-form sentence (p. 18): 'Spain has an interesting New Year's ____: at midnight, people eat 12 grapes.' (noun form of *traditional*)",
+      "qAr": "أكمل الجملة بالاسم المناسب (ص 18): 'Spain has an interesting New Year's ____: at midnight, people eat 12 grapes.'",
+      "answers": ["tradition"],
+      "explain": "After 'an interesting New Year's', we need the singular noun 'tradition'.",
+      "explainAr": "بعد عبارة an interesting New Year's نحتاج الاسم المفرد tradition.",
+      "src": { "file": "evolve2-f05", "page": 18, "unit": "Unit 1" }
+    },
+    {
+      "id": "q12",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Complete the collocation (p. 17): 'a great ____ money' (meaning a large amount of money).",
+      "qAr": "أكمل المتلازمة اللفظية (ص 17): 'a great ____ money' (بمعنى قدر كبير من المال).",
+      "answers": ["deal of"],
+      "explain": "Activity 17 (p. 17) practices the phrase 'a great deal of money'.",
+      "explainAr": "التعبير الصحيح في النشاط 17 هو a great deal of money.",
+      "src": { "file": "evolve2-f05", "page": 17, "unit": "Unit 1" }
+    },
+    {
+      "id": "q13",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 1 vocabulary word with its closer meaning (Activity 16, p. 17):",
+      "qAr": "طابق كل كلمة من مفردات الوحدة 1 بمعناها الأقرب (ص 17):",
+      "pairs": [
+        { "left": "allow", "right": "let" },
+        { "left": "convenient", "right": "easy" },
+        { "left": "remove", "right": "subtract / take away" },
+        { "left": "require", "right": "need" },
+        { "left": "attraction", "right": "popular place" }
+      ],
+      "explain": "These five word associations come directly from Activity 16 on page 17.",
+      "explainAr": "هذه المطابقات الخمس مأخوذة مباشرة من النشاط 16 في الصفحة 17.",
+      "src": { "file": "evolve2-f05", "page": 17, "unit": "Unit 1" }
+    },
+    {
+      "id": "q14",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Match each subject–verb agreement rule with its example (p. 14):",
+      "qAr": "طابق كل قاعدة من قواعد توافق الفعل مع الفاعل بمثالها الصحيح (ص 14):",
+      "pairs": [
+        { "left": "Gerund subject (singular)", "right": "Drinking milk is good for your body." },
+        { "left": "every- pronoun (singular)", "right": "Everyone has an accent of some kind." },
+        { "left": "There is / There are", "right": "There are three reasons for this decision." },
+        { "left": "Prepositional phrase ignored", "right": "The main product of Brazil and Colombia is coffee." }
+      ],
+      "explain": "Each sentence demonstrates one of the key Subject–Verb Agreement rules from the page 14 grammar chart.",
+      "explainAr": "كل جملة تمثل إحدى القواعد الأساسية لتوافق الفعل مع الفاعل من جدول الصفحة 14.",
+      "src": { "file": "evolve2-f05", "page": 14, "unit": "Unit 1" }
+    },
+    {
+      "id": "q15",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Put the four steps of Peer Editing (p. 22) in the correct order:",
+      "qAr": "رتّب خطوات التحرير التشاركي الأربع (ص 22) بالترتيب الصحيح:",
+      "items": [
+        "A peer reads your writing.",
+        "Your peer gives you suggestions and ideas for making your writing better.",
+        "You listen carefully to what your peer says.",
+        "You think about making the changes your peer suggests."
+      ],
+      "explain": "Page 22 lists these exact four stages in sequence: read → give suggestions → listen → consider revisions.",
+      "explainAr": "تعرض الصفحة 22 هذه الخطوات الأربع بهذا الترتيب: القراءة ← تقديم الاقتراحات ← الاستماع ← التفكير في التعديل.",
+      "src": { "file": "evolve2-f05", "page": 22, "unit": "Unit 1" }
+    },
+    {
+      "id": "q16",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "List the Four Features of a Good Paragraph from Unit 1 (p. 8) and explain why a concluding sentence should never add new information.",
+      "qAr": "اذكر الخصائص الأربع للفقرة الجيدة من الوحدة الأولى (ص 8)، واشرح لماذا لا ينبغي للجملة الختامية إضافة معلومات جديدة.",
+      "answer": "The four features are: (1) the first line is indented (~half an inch / 6 spaces), (2) a topic sentence states the main idea, (3) all sentences relate to one topic (no unrelated sentences), and (4) a concluding sentence brings the paragraph to a logical end. A concluding sentence never adds new information because its job is to restate or summarize the main idea (or offer a suggestion, opinion, or prediction) rather than start a new point.",
+      "answerAr": "الخصائص الأربع هي: (1) ترك مسافة بادئة في السطر الأول، (2) وجود جملة رئيسية توضح الفكرة الرئيسية، (3) ارتباط جميع الجمل بموضوع واحد دون جمل دخيلة، (4) جملة ختامية تنهي الفقرة منطقياً. ولا تضيف الجملة الختامية معلومات جديدة لأن وظيفتها إعادة صياغة الفكرة الرئيسية أو تلخيصها (أو تقديم اقتراح/رأي/توقع) لا فتح نقطة جديدة.",
+      "keywords": ["indented", "topic sentence", "one topic", "concluding sentence", "summarize", "no new information"],
+      "explain": "All four features and the role of the concluding sentence are presented on page 8 of Great Writing 2.",
+      "explainAr": "الخصائص الأربع ودور الجملة الختامية مشروحة بالتفصيل في الصفحة 8 من الكتاب.",
+      "src": { "file": "evolve2-f05", "page": 8, "unit": "Unit 1" }
+    }
+  ]
+}

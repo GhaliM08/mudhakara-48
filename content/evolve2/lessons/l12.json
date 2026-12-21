@@ -1,0 +1,961 @@
+{
+  "id": "l12",
+  "subjectId": "evolve2",
+  "title": "GW2 Unit 3: Topic Sentences, Controlling Ideas, Complex Sentences & Commas",
+  "titleAr": "GW2 الوحدة 3: الجملة الرئيسية (Topic Sentence)، الفكرة المتحكمة، الجمل المعقدة، والفاصلة",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Unit 3: Topic Sentences** of *Great Writing 2: Great Paragraphs (5th Edition)*. You will learn the three jobs and **Four Features of a Good Topic Sentence** (including **Topic + Controlling Idea**), master **Complex Sentences** (independent + dependent **adjective** and **adverb** clauses), apply the **Four Comma Rules**, and build your **Unit 3 Academic Vocabulary**.",
+      "ar": "يغطي هذا الدرس **الوحدة الثالثة: الجمل الرئيسية (Topic Sentences)** من كتاب *Great Writing 2 (الطبعة الخامسة)*. ستتعلم وظائف الجملة الرئيسية و**سماتها الأربع** (بما في ذلك **الموضوع + الفكرة المتحكمة**)، وتتقن **الجمل المعقدة** (الجملة المستقلة + الجملة التابعة الوصفية والظرفية)، وتطبق **قواعد الفاصلة الأربع**، وتبني **مفردات الوحدة الثالثة الأكاديمية**.",
+      "src": { "file": "evolve2-f05", "page": "46-61", "unit": "Unit 3" }
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "What Is a Topic Sentence? & Features of a Good Topic Sentence",
+      "titleAr": "ما هي الجملة الرئيسية؟ وسمات الجملة الرئيسية الجيدة",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Topic Sentence",
+          "text": "A **topic sentence** states the main idea of a paragraph and is usually found at the **beginning**. It performs three essential jobs: (1) **introduces the main idea**, (2) **limits or focuses the topic**, and (3) **often signals how the paragraph will be organized** (e.g., *There are many excellent reasons for exercising several times each week.* → followed by *First, In addition, Finally, For these reasons*).",
+          "ar": "**الجملة الرئيسية (Topic Sentence)** توضح الفكرة الرئيسية للفقرة وتقع عادةً في **بدايتها**. ولها ثلاث وظائف مهمة: (1) **تقديم الفكرة الرئيسية**، (2) **تحديد الموضوع وتركيزه**، و(3) **توجيه القارئ إلى طريقة تنظيم المعلومات** داخل الفقرة.",
+          "src": { "file": "evolve2-f05", "page": 46, "unit": "Unit 3" }
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "Four Features of a Good Topic Sentence (Page 48)",
+          "items": [
+            { "label": "1. Has a Controlling Idea", "detail": "Limits the topic and guides the paragraph's flow by telling the reader what you will say about the topic (e.g., [Soccer] **is popular for many reasons**)." },
+            { "label": "2. Is NOT a Fact", "detail": "Avoid simple facts with nothing to develop. ✗ 'Libraries have books.' (True, but there is little to explain about it.)" },
+            { "label": "3. Is Specific (Not Too General)", "detail": "✗ 'Tea is delicious.' (Too general) → ✓ 'Green tea has many health benefits.' (Focused and specific)" },
+            { "label": "4. Is NOT Too Specific", "detail": "✗ 'This dictionary contains more than 42,000 words.' (Limits the topic so tightly that the paragraph cannot continue.)" }
+          ],
+          "src": { "file": "evolve2-f05", "page": 48, "unit": "Unit 3" }
+        },
+        {
+          "type": "table",
+          "caption": "Identifying Topic vs. Controlling Idea (Pages 48–49)",
+          "headers": ["Topic Sentence", "Topic", "Controlling Idea", "What the Reader Expects"],
+          "rows": [
+            ["*Soccer is popular for many reasons.*", "Soccer", "is popular for many reasons", "Reasons why soccer is so popular"],
+            ["*Many language students prefer bilingual dictionaries to monolingual dictionaries.*", "language students", "prefer bilingual dictionaries to monolingual dictionaries", "Reasons why students prefer bilingual dictionaries"],
+            ["*The new test has three sections dealing with three important skills.*", "The new test", "has three sections dealing with three important skills", "Descriptions of the three test sections/skills"],
+            ["*Crossword puzzles are not only educational and fun, but also addictive.*", "Crossword puzzles", "are educational, fun, and addictive", "Examples showing how they educate, entertain, and hook players"],
+            ["*Although buying a house may seem like a good idea, renting an apartment has many advantages.*", "renting an apartment", "has many advantages", "Specific benefits of renting over buying"]
+          ],
+          "rowsAr": [
+            ["*Soccer is popular for many reasons.*", "كرة القدم", "شعبية لأسباب عديدة", "أسباب شعبية كرة القدم"],
+            ["*Many language students prefer bilingual dictionaries...*", "طلاب اللغة", "يفضلون القواميس ثنائية اللغة", "أسباب تفضيل القواميس ثنائية اللغة"],
+            ["*The new test has three sections...*", "الاختبار الجديد", "يتكون من ثلاثة أقسام لثلاث مهارات", "شرح الأقسام والمهارات الثلاث"],
+            ["*Crossword puzzles are educational, fun, and addictive.*", "الكلمات المتقاطعة", "تعليمية وممتعة ومسببة للإدمان", "أمثلة تثبت هذه الصفات الثلاث"],
+            ["*...renting an apartment has many advantages.*", "استئجار شقة", "له مزايا عديدة", "فوائد الاستئجار مقارنة بالشراء"]
+          ],
+          "src": { "file": "evolve2-f05", "page": "48-49", "unit": "Unit 3" }
+        },
+        {
+          "type": "example",
+          "title": "Improving Too-General Topic Sentences (Activity 5, p. 50)",
+          "text": "Too general: *Flowers are beautiful.*\nBetter with a clear controlling idea:\n• *Flowers are **the best gift to receive when you are feeling down**.*\n• *Only **four kinds of flowers grow during the short summers in Alaska**.*",
+          "ar": "تحسين الجمل الرئيسية العامة جداً (ص 50): جملة *Flowers are beautiful.* عامة جداً؛ ويمكن تقويتها بإضافة فكرة متحكمة واضحة مثل كونها أفضل هدية لتحسين المزاج أو تحديد أربعة أنواع تنمو في صيف ألاسكا القصير.",
+          "explain": "Replacing a vague adjective ('beautiful', 'nice', 'interesting') with a clear controlling idea gives the paragraph direction.",
+          "explainAr": "استبدال الصفة العامة بفكرة متحكمة محددة يمنح الفقرة اتجاهاً واضحاً.",
+          "src": { "file": "evolve2-f05", "page": 50, "unit": "Unit 3" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "Why is 'This dictionary contains more than 42,000 words' a POOR topic sentence (p. 48)?",
+          "qAr": "لماذا تُعد جملة 'This dictionary contains more than 42,000 words' جملة رئيسية ضعيفة (ص 48)؟",
+          "options": [
+            "It is too specific (and a simple fact), leaving nothing else to develop in the paragraph",
+            "It is too general and vague",
+            "It has no subject or verb",
+            "It uses a coordinating conjunction"
+          ],
+          "optionsAr": [
+            "لأنها محددة أكثر من اللازم (وحقيقة مجردة)، فلا تترك مجالاً لتطوير الفقرة",
+            "لأنها عامة وغامضة جداً",
+            "لأنها تفتقر إلى فاعل أو فعل",
+            "لأنها تستخدم أداة ربط"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "The opposite—it is TOO specific, not too general.",
+            "2": "It has a clear subject ('This dictionary') and verb ('contains').",
+            "3": "There is no coordinating conjunction in the sentence."
+          },
+          "explain": "Feature 4 on page 48 cites this exact sentence as an example of a topic sentence that is TOO specific so the paragraph cannot continue.",
+          "explainAr": "تستشهد السمة الرابعة في الصفحة 48 بهذه الجملة كمثال على الجملة المحددة أكثر من اللازم التي لا تسمح باستمرار الفقرة.",
+          "src": { "file": "evolve2-f05", "page": 48, "unit": "Unit 3" }
+        },
+        {
+          "id": "c2",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Which sentence is the BEST topic sentence from Activity 2 (p. 47)?",
+          "qAr": "أي جملة هي أفضل جملة رئيسية من النشاط 2 (ص 47)؟",
+          "options": [
+            "The best season for children is winter.",
+            "Winter is a good season.",
+            "Winter weather is cold, and it snows.",
+            "Winter starts in December."
+          ],
+          "optionsAr": [
+            "The best season for children is winter.",
+            "Winter is a good season.",
+            "Winter weather is cold, and it snows.",
+            "Winter starts in December."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Too general ('good' is vague).",
+            "2": "States a simple fact with little to develop.",
+            "3": "States a simple calendar fact."
+          },
+          "explain": "Page 47 checks 'The best season for children is winter' as the best topic sentence because it is specific and has a clear controlling idea ('the best season for children').",
+          "explainAr": "تختار الصفحة 47 جملة The best season for children is winter لأنها محددة وتحمل فكرة متحكمة واضحة.",
+          "src": { "file": "evolve2-f05", "page": 47, "unit": "Unit 3" }
+        },
+        {
+          "id": "c3",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the BEST topic sentence from Activity 4 (p. 49):",
+          "qAr": "اختر أفضل جملة رئيسية من النشاط 4 (ص 49):",
+          "options": [
+            "Cats are better pets than goldfish for many reasons.",
+            "Cats and goldfish are both animals.",
+            "Cats cannot swim very well, but goldfish can.",
+            "Cats are nice."
+          ],
+          "optionsAr": [
+            "Cats are better pets than goldfish for many reasons.",
+            "Cats and goldfish are both animals.",
+            "Cats cannot swim very well, but goldfish can.",
+            "Cats are nice."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "A plain fact with nothing to argue or develop.",
+            "2": "A narrow fact, not a broad paragraph-guiding controlling idea.",
+            "3": "Too general ('nice' is vague)."
+          },
+          "explain": "'Cats are better pets than goldfish for many reasons' states an arguable controlling idea that clearly previews a paragraph of reasons.",
+          "explainAr": "تقدم فكرة متحكمة واضحة وقابلة للتطوير عبر ذكر الأسباب في بقية الفقرة.",
+          "src": { "file": "evolve2-f05", "page": 49, "unit": "Unit 3" }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Grammar: Complex Sentences (Adjective & Adverb Clauses)",
+      "titleAr": "القواعد: الجمل المعقدة (الجمل الوصفية والظرفية التابعة)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Good writers combine **three kinds of sentences**—**simple**, **compound**, and **complex**—to vary style and express precise relationships between ideas.",
+          "ar": "يجمع الكتّاب الجيدون بين **ثلاثة أنواع من الجمل** — **البسيطة** و**المركبة** و**المعقدة** — لتنويع الأسلوب وتوضيح العلاقات الدقيقة بين الأفكار.",
+          "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Simple vs. Compound vs. Complex Sentences (Page 52)",
+          "columns": ["Sentence Type", "Clause Structure", "Example (Page 52)"],
+          "rows": [
+            { "label": "Simple", "cells": ["1 **independent clause** (stands alone)", "*People from many different cultures **live** in Los Angeles.*"] },
+            { "label": "Compound", "cells": ["2 **independent clauses** + `, and / but / or / so`", "*The weather there **is** hot**, and** it often **rains**.*"] },
+            { "label": "Complex", "cells": ["1 **independent clause** + 1 **dependent clause** (cannot stand alone)", "*People **who exercise regularly** are healthier.*\n***Before they start working**, they check email.*"] }
+          ],
+          "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" }
+        },
+        {
+          "type": "def",
+          "term": "Dependent Clause",
+          "text": "A **dependent clause** has its own subject–verb relationship, **but it cannot stand alone** as a complete sentence—it depends on an independent clause to complete its meaning.",
+          "ar": "**الجملة التابعة (Dependent Clause)** تحتوي على فاعل وفعل، **لكنها لا تستطيع الوقوف وحدها** كجملة تامة؛ بل تعتمد على الجملة المستقلة لإتمام معناها.",
+          "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" }
+        },
+        {
+          "type": "table",
+          "caption": "Two Common Types of Dependent Clauses in Complex Sentences (Page 52)",
+          "headers": ["Type of Dependent Clause", "Starts With", "Function", "Examples (Pages 52–53)"],
+          "rows": [
+            ["**Adjective Clause**", "Relative pronouns: **who / whom, that, which**", "Gives more information about the **noun** it follows", "People **who exercise regularly** are healthier.\nDictionaries **that have two languages** are useful.\nGumbo is a thick soup **that is made with shrimp and vegetables**."],
+            ["**Adverb Clause**", "Connecting words: **because** (reason); **before, after, when** (time); **if** (condition); **although** (contrast)", "Explains reason, time, condition, or contrast for the main clause", "They play the guitar **because they enjoy it**.\n**Before they start working**, they check email.\n**If your photocopies cost 21 cents**, your change should be four cents."]
+          ],
+          "rowsAr": [
+            ["**الجملة الوصفية (Adjective Clause)**", "ضمائر الوصل: **who/whom, that, which**", "تصف وتوضح **الاسم** الذي يسبقها", "People **who exercise regularly** are healthier."],
+            ["**الجملة الظرفية (Adverb Clause)**", "روابط تابعة: **because** (سبب)، **before/after/when** (وقت)، **if** (شرط)، **although** (تباين)", "توضح السبب أو الوقت أو الشرط أو التباين للجملة الرئيسية", "**Before they start working**, they check email."]
+          ],
+          "src": { "file": "evolve2-f05", "page": "52-53", "unit": "Unit 3" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Identify the sentence type (Activity 8, p. 53): 'Although Bolívar's name is not as well-known outside Latin America, many people there consider him the most important historical person.'",
+          "qAr": "حدد نوع الجملة (النشاط 8، ص 53): 'Although Bolívar's name is not as well-known outside Latin America, many people there consider him the most important historical person.'",
+          "options": ["Complex sentence", "Simple sentence", "Compound sentence", "Sentence fragment"],
+          "optionsAr": ["جملة معقدة (Complex)", "جملة بسيطة (Simple)", "جملة مركبة (Compound)", "جملة ناقصة (Fragment)"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "It has two clauses, one starting with 'Although'.",
+            "2": "'Although' introduces a dependent adverb clause, not a coordinating conjunction.",
+            "3": "It includes the independent clause 'many people there consider him...'."
+          },
+          "explain": "It pairs a dependent adverb clause of contrast ('Although...') with an independent clause, making it a complex sentence.",
+          "explainAr": "تجمع بين جملة ظرفية تابعة للتباين (Although...) وجملة مستقلة، لذا فهي جملة معقدة.",
+          "src": { "file": "evolve2-f05", "page": 53, "unit": "Unit 3" }
+        },
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "What kind of dependent clause appears in this Activity 9 sentence (p. 53)? 'The season that many young children enjoy a lot is summer.'",
+          "qAr": "ما نوع الجملة التابعة في هذه الجملة من النشاط 9 (ص 53)؟ 'The season that many young children enjoy a lot is summer.'",
+          "options": [
+            "Adjective clause (describes the noun 'season')",
+            "Adverb clause of time",
+            "Adverb clause of reason",
+            "Independent clause"
+          ],
+          "optionsAr": [
+            "جملة وصفية تابعة (Adjective clause) تصف الاسم season",
+            "جملة ظرفية للوقت",
+            "جملة ظرفية للسبب",
+            "جملة مستقلة"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "It starts with relative pronoun 'that' and modifies the noun 'season', not a time conjunction.",
+            "2": "There is no reason conjunction like 'because'.",
+            "3": "'that many young children enjoy a lot' cannot stand alone."
+          },
+          "explain": "'that many young children enjoy a lot' begins with the relative pronoun 'that' and modifies the noun 'season', so it is an adjective clause.",
+          "explainAr": "تبدأ الجملة التابعة بضمير الوصل that وتصف الاسم season، لذا فهي جملة وصفية تابعة (Adjective clause).",
+          "src": { "file": "evolve2-f05", "page": 53, "unit": "Unit 3" }
+        },
+        {
+          "id": "c6",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Identify the sentence type (Activity 8, p. 53): 'E-readers are wireless, so students can carry them anywhere.'",
+          "qAr": "حدد نوع الجملة (النشاط 8، ص 53): 'E-readers are wireless, so students can carry them anywhere.'",
+          "options": ["Compound sentence", "Complex sentence", "Simple sentence", "Adjective clause"],
+          "optionsAr": ["جملة مركبة (Compound)", "جملة معقدة (Complex)", "جملة بسيطة (Simple)", "جملة وصفية"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Both clauses can stand alone; 'so' is a coordinating conjunction.",
+            "2": "There are two independent clauses, not one.",
+            "3": "There is no relative pronoun."
+          },
+          "explain": "Two independent clauses ('E-readers are wireless' and 'students can carry them anywhere') joined by ', so' form a compound sentence.",
+          "explainAr": "جملتان مستقلتان مربوطتان بـ `, so` تكوّنان جملة مركبة.",
+          "src": { "file": "evolve2-f05", "page": 53, "unit": "Unit 3" }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Mechanics: The Four Essential Comma Rules",
+      "titleAr": "الميكانيكا: قواعد الفاصلة الأربع الأساسية",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Commas help the reader follow your meaning easily. Unit 3 organizes comma usage into **four core rules**.",
+          "ar": "تساعد الفواصل القارئ على فهم رسالتك بسهولة. وتنظم الوحدة الثالثة استخدام الفاصلة في **أربع قواعد أساسية**.",
+          "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" }
+        },
+        {
+          "type": "table",
+          "caption": "Four Comma Rules in Unit 3 (Page 54)",
+          "headers": ["Rule #", "When to Use a Comma", "When NOT to Use a Comma", "Examples (Page 54)"],
+          "rows": [
+            ["**1. Lists**", "A list of **three or more** items", "Do NOT use a comma with only **two** items (use `and` alone)", "✓ I speak English**,** Spanish**,** and Japanese.\n✓ I speak English and Spanish. (no comma)"],
+            ["**2. Compound sentences**", "Before a coordinating conjunction (`and, but, so, or`) separating **two independent clauses**", "Do NOT use a comma when `and` joins just two words/phrases", "✓ I speak three languages**, but** Adam speaks five."],
+            ["**3. Introductory words or phrases**", "Separates the subject from introductory:\n• prepositional/time phrases (*In the winter of 1995,* / *Last summer,*)\n• sequence words (*First, Next, Finally,*)\n• transitions (*However, Therefore, In addition, Fortunately,*)", "Do not omit the comma after an opening transition or introductory phrase", "✓ **Last summer,** the beach lost a lot of sand.\n✓ **First,** you will need to get a pencil.\n✓ **Therefore,** we will not complete the project."],
+            ["**4. Adverb clauses**", "When the adverb clause is at the **beginning** of a sentence, put a comma **after** it", "**Do NOT** use a comma when the adverb clause is at the **end** of a sentence", "✓ **Because I speak three languages,** I can communicate with many people.\n✓ I can communicate with many people **because I speak three languages**. (no comma)"]
+          ],
+          "rowsAr": [
+            ["**1. القوائم (Lists)**", "في قائمة من **ثلاثة عناصر فأكثر**", "لا فاصلة مع **عنصرين فقط**", "I speak English**,** Spanish**,** and Japanese."],
+            ["**2. الجمل المركبة**", "قبل `and, but, so, or` بين **جملتين مستقلتين**", "لا فاصلة عند ربط كلمتين فقط", "I speak three languages**, but** Adam speaks five."],
+            ["**3. الكلمات/العبارات الافتتاحية**", "بعد شبه الجملة الافتتاحية أو كلمات التسلسل أو الروابط الانتقالية", "لا تحذف الفاصلة بعد العبارة الافتتاحية", "**Last summer,** ... / **First,** ... / **Therefore,** ..."],
+            ["**4. الجمل الظرفية التابعة**", "بعد الجملة الظرفية إذا جاءت في **بداية** الجملة", "**لا فاصلة** إذا جاءت الجملة الظرفية في **نهاية** الجملة", "**Because I speak...,** I can... / I can... **because I speak...**"]
+          ],
+          "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" }
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistake — Combining Multiple Comma Rules (Activity 10, p. 54)",
+          "text": "One sentence can trigger **more than one comma rule** at once! Look at Activity 10 #8:\n*If you want to make cookies**,** (Rule 4: opening adverb clause) you need flour**,** sugar**,** oil**,** and vanilla.* (Rule 1: list of 3+ items)",
+          "ar": "خطأ شائع — اجتماع أكثر من قاعدة فاصلة في جملة واحدة (ص 54): قد تنطبق قاعدتان معاً، مثل: *If you want to make cookies**,** (قاعدة 4: جملة ظرفية افتتاحية) you need flour**,** sugar**,** oil**,** and vanilla.* (قاعدة 1: قائمة من 3 عناصر فأكثر).",
+          "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Which sentence applies Rule 4 (Adverb Clauses) CORRECTLY (p. 54)?",
+          "qAr": "أي جملة تطبق القاعدة الرابعة للفاصلة (الجمل الظرفية) بشكل صحيح (ص 54)؟",
+          "options": [
+            "Because English came from German, there are many similar words in the two languages.",
+            "Because English came from German there are many similar words in the two languages.",
+            "There are many similar words in the two languages, because English came from German.",
+            "Because, English came from German there are many similar words in the two languages."
+          ],
+          "optionsAr": [
+            "Because English came from German, there are many similar words in the two languages.",
+            "Because English came from German there are many similar words in the two languages.",
+            "There are many similar words in the two languages, because English came from German.",
+            "Because, English came from German there are many similar words in the two languages."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Missing the comma after the introductory adverb clause.",
+            "2": "Do NOT put a comma before 'because' when the adverb clause is at the end.",
+            "3": "Never put a comma right after 'Because'."
+          },
+          "explain": "Put a comma after an adverb clause at the start of a sentence, and omit the comma when the adverb clause comes at the end.",
+          "explainAr": "نضع فاصلة بعد الجملة الظرفية إذا بدأت بها الجملة، ولا نضع فاصلة إذا جاءت في نهاية الجملة.",
+          "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Which punctuation is correct for Activity 10 #2 (p. 54)?",
+          "qAr": "ما الترقيم الصحيح للجملة رقم 2 في النشاط 10 (ص 54)؟",
+          "options": [
+            "The flags of Chile, France, and Norway have blue, white, and red sections.",
+            "The flags of Chile, France and Norway have blue white and red sections.",
+            "The flags of Chile France, and Norway have blue, white, and red sections.",
+            "The flags of Chile, France, and Norway, have blue, white, and red sections."
+          ],
+          "optionsAr": [
+            "The flags of Chile, France, and Norway have blue, white, and red sections.",
+            "The flags of Chile, France and Norway have blue white and red sections.",
+            "The flags of Chile France, and Norway have blue, white, and red sections.",
+            "The flags of Chile, France, and Norway, have blue, white, and red sections."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Missing commas in the second list ('blue, white, and red').",
+            "2": "Missing comma between Chile and France.",
+            "3": "Do not put a comma between the subject ('Norway') and its verb ('have')."
+          },
+          "explain": "Rule 1 (Lists) separates items in lists of three or more: 'Chile, France, and Norway' and 'blue, white, and red'.",
+          "explainAr": "القاعدة الأولى (القوائم) تضع فواصل بين عناصر القوائم المكونة من ثلاثة عناصر فأكثر.",
+          "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" }
+        },
+        {
+          "id": "c9",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "You should put a comma before 'and' when listing only two items, such as 'I speak English, and Spanish.'",
+          "qAr": "يجب وضع فاصلة قبل and عند تعداد عنصرين فقط مثل 'I speak English, and Spanish.'",
+          "answer": false,
+          "whyWrong": "Page 54 explicitly states: 'We do not use a comma with two things. We use and instead of a comma.'",
+          "explain": "Rule 1 applies only to lists of three or more things. For two items, write 'I speak English and Spanish.' without a comma.",
+          "explainAr": "تُستخدم فاصلة القائمة لثلاثة عناصر فأكثر فقط، ولا تُستخدم مع عنصرين.",
+          "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Writing Topic Sentences + Unit 3 Writing & Test Prep",
+      "titleAr": "كتابة الجمل الرئيسية + الكتابة والاستعداد للاختبار في الوحدة 3",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When you write a topic sentence for a paragraph (Activities 7 & 20, pp. 51–52 & 60), read the supporting details carefully first to identify **both the topic and the unifying controlling idea**—for example, reasons people play musical instruments (p. 51), differences between modern reptiles and dinosaurs (p. 51), or how the Keyword Method helps language learners remember new words (p. 52).",
+          "ar": "عند كتابة جملة رئيسية لفقرة (النشاطان 7 و 20، ص 51–52 و 60)، اقرأ التفاصيل الداعمة أولاً لتحديد **الموضوع والفكرة المتحكمة الجامعة**—مثل أسباب تعلم العزف على الآلات الموسيقية، أو الفروق بين الزواحف الحديثة والديناصورات، أو فعالية طريقة الكلمة المفتاحية (Keyword Method) في حفظ المفردات.",
+          "src": { "file": "evolve2-f05", "page": "51-52", "unit": "Unit 3" }
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "Unit 3 Paragraph Writing Process (Pages 60–61)",
+          "steps": [
+            { "label": "1. Brainstorm", "detail": "Pick a topic (e.g., animal communication, learning a language, smartphones, international flights) and list/cluster ideas, then circle the best ones." },
+            { "label": "2. Craft Topic Sentence", "detail": "Write an indented opening sentence with a specific Topic + logical Controlling Idea (not a fact, not too general, not too specific)." },
+            { "label": "3. Draft Supporting & Concluding Sentences", "detail": "Develop only ideas matching your controlling idea; include simple, compound, and complex sentences with correct commas and ≥2 Words to Know." },
+            { "label": "4. Peer Edit & Proofread", "detail": "Check the Four Features of a Good Paragraph, logical flow, comma rules, and subject–verb agreement." }
+          ],
+          "src": { "file": "evolve2-f05", "page": "60-61", "unit": "Unit 3" }
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Unit 3 Test Prep Tip (Page 61)",
+          "text": "In the Unit 3 Test Prep task (25 minutes, at least 150 words—e.g., *In your opinion, why do so many people want to learn English?*):\n**Tip:** Make sure your topic sentence has a **logical controlling idea**. Because your topic sentence guides the entire paragraph, an unclear topic sentence makes it hard for the reader to follow your supporting ideas.",
+          "ar": "نصيحة الاختبار للوحدة 3 (ص 61): في مهمة الاختبار (25 دقيقة، 150 كلمة على الأقل مثل: لماذا يرغب كثيرون في تعلم الإنجليزية؟) تأكد من وجود **فكرة متحكمة منطقية** في الجملة الرئيسية؛ لأنها الدليل الذي يقود الفقرة كلها، وإذا كانت غامضة يصعب على القارئ متابعة أفكارك الداعمة.",
+          "src": { "file": "evolve2-f05", "page": 61, "unit": "Unit 3" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "A paragraph explains three ways modern reptiles differ from dinosaurs (size, leg position, and body temperature control, p. 51). Which is the BEST topic sentence?",
+          "qAr": "فقرة تشرح ثلاثة فروق بين الزواحف الحديثة والديناصورات (الحجم، وموضع الأرجل، وتنظيم الحرارة، ص 51). ما أفضل جملة رئيسية لها؟",
+          "options": [
+            "Modern reptiles and dinosaurs differ in three important ways.",
+            "Dinosaurs lived a very long time ago.",
+            "Modern reptiles are interesting animals.",
+            "A saltwater crocodile is the world's largest reptile."
+          ],
+          "optionsAr": [
+            "Modern reptiles and dinosaurs differ in three important ways.",
+            "Dinosaurs lived a very long time ago.",
+            "Modern reptiles are interesting animals.",
+            "A saltwater crocodile is the world's largest reptile."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "States a plain fact and does not mention modern reptiles or differences.",
+            "2": "Too general and omits dinosaurs and the contrast.",
+            "3": "Too specific (a single fact about crocodiles)."
+          },
+          "explain": "It names both topics (modern reptiles and dinosaurs) and gives a clear controlling idea ('differ in three important ways') that previews the three body points.",
+          "explainAr": "تجمع بين الموضوعين وتقدم فكرة متحكمة واضحة (تختلف في ثلاثة جوانب مهمة) تمهد للنقاط الثلاث في الفقرة.",
+          "src": { "file": "evolve2-f05", "page": 51, "unit": "Unit 3" }
+        },
+        {
+          "id": "c11",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "According to the Unit 3 Test Prep Tip (p. 61), what happens if your topic sentence is NOT clear?",
+          "qAr": "وفقاً لنصيحة الاختبار في الوحدة 3 (ص 61)، ماذا يحدث إذا لم تكن الجملة الرئيسية واضحة؟",
+          "options": [
+            "The reader will have difficulty following your supporting ideas",
+            "The paragraph automatically becomes a compound sentence",
+            "You do not need a concluding sentence",
+            "You can skip indentation"
+          ],
+          "optionsAr": [
+            "سيجد القارئ صعوبة في متابعة أفكارك الداعمة",
+            "تتحول الفقرة تلقائياً إلى جملة مركبة",
+            "لن تحتاج إلى جملة ختامية",
+            "يمكنك الاستغناء عن المسافة البادئة"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Sentence type is unrelated to topic sentence clarity.",
+            "2": "Every good paragraph still needs a concluding sentence.",
+            "3": "The first line must always be indented."
+          },
+          "explain": "The Test Prep Tip on page 61 warns that because the topic sentence guides the paragraph, an unclear one makes it difficult for readers to follow supporting ideas.",
+          "explainAr": "تحذر نصيحة الاختبار في الصفحة 61 من أن غموض الجملة الرئيسية يصعّب على القارئ متابعة الأفكار الداعمة.",
+          "src": { "file": "evolve2-f05", "page": 61, "unit": "Unit 3" }
+        },
+        {
+          "id": "c12",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Paragraph 3.1 ('Reasons for Exercise', p. 46), the organizational signals 'First', 'In addition', 'Finally', and 'For these reasons' help connect the supporting points and conclusion to the topic sentence.",
+          "qAr": "في الفقرة 3.1 (ص 46)، تساعد إشارات التنظيم First و In addition و Finally و For these reasons في ربط النقاط الداعمة والخاتمة بالجملة الرئيسية.",
+          "answer": true,
+          "whyWrong": "Activity 1 #3 on page 47 specifically highlights these four organizational markers in Paragraph 3.1.",
+          "explain": "Page 47 asks students to number these four organizational expressions in order: (1) first, (2) in addition, (3) finally, (4) for these reasons.",
+          "explainAr": "تبرز الصفحة 47 هذه التعابير التنظيمية الأربع بالترتيب: first ثم in addition ثم finally ثم for these reasons.",
+          "src": { "file": "evolve2-f05", "page": "46-47", "unit": "Unit 3" }
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Unit 3 Academic Vocabulary, Collocations & Word Forms",
+      "titleAr": "مفردات الوحدة 3 الأكاديمية، المتلازمات اللفظية، وصيغ الكلمات",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Unit 3 Words to Know (Pages 46, 48–49, 51, 56 — AW = Academic Word List)",
+          "headers": ["Word / Phrase", "Part of Speech & AW", "Definition (GW2)", "Arabic Meaning"],
+          "rows": [
+            ["addictive", "adj", "having qualities that make you want to do something again and again", "مسبّب للإدمان"],
+            ["advantage", "n", "a good or desirable quality or feature", "ميزة / فائدة"],
+            ["climb", "v", "to go up", "يتسلق / يصعد"],
+            ["confuse", "v", "to mix up mentally so one cannot understand", "يُربك / يُحيّر"],
+            ["connection", "n", "an association", "علاقة / رابط"],
+            ["contribution", "n [AW]", "what someone does to help make something successful", "إسهام / مساهمة"],
+            ["control", "v", "to manage", "يتحكم بـ / يدير"],
+            ["culture", "n [AW]", "the beliefs and actions of a group", "ثقافة"],
+            ["depend (on)", "v", "to need", "يعتمد على"],
+            ["economy", "n [AW]", "the system of money, production, and trade", "اقتصاد"],
+            ["educational", "adj", "describes something that teaches or involves learning", "تعليمي"],
+            ["effective", "adj", "useful; producing the desired result", "فعّال"],
+            ["imagine", "v", "to make a picture in your head", "يتخيل"],
+            ["immigrant", "n [AW]", "someone who comes to live in a different country", "مهاجر"],
+            ["improve", "v", "to make better", "يحسّن / يطوّر"],
+            ["in good shape", "idiom", "having good physical condition", "بلياقة بدنية جيدة"],
+            ["in sum", "connector [AW]", "in conclusion; a phrase used to introduce a summary", "وخلاصة القول / باختصار"],
+            ["investigator", "n [AW]", "a person who tries to learn how something happened", "محقّق"],
+            ["recognize", "v", "to give attention or notice to; to know", "يتعرف على / يقدّر"],
+            ["reduce", "v", "to make less", "يقلل / يخفض"],
+            ["therefore", "connector", "for that reason; so", "لذلك / وبالتالي"]
+          ],
+          "rowsAr": [
+            ["addictive", "صفة", "يجعلك ترغب بتكراره مراراً", "مسبّب للإدمان"],
+            ["advantage", "اسم", "سمة جيدة أو مرغوبة", "ميزة"],
+            ["climb", "فعل", "يصعد إلى الأعلى", "يتسلق"],
+            ["confuse", "فعل", "يشوّش الذهن فيصعب الفهم", "يُربك"],
+            ["connection", "اسم", "صلة أو ارتباط", "رابط / علاقة"],
+            ["contribution", "اسم [أكاديمي]", "ما يقدمه شخص لإنجاح أمر", "إسهام"],
+            ["control", "فعل", "يدير ويضبط", "يتحكم بـ"],
+            ["culture", "اسم [أكاديمي]", "معتقدات وسلوكيات جماعة", "ثقافة"],
+            ["depend (on)", "فعل", "يحتاج إلى", "يعتمد على"],
+            ["economy", "اسم [أكاديمي]", "نظام المال والتجارة", "اقتصاد"],
+            ["educational", "صفة", "يتعلق بالتعلم والتعليم", "تعليمي"],
+            ["effective", "صفة", "مفيد ويحقق النتيجة", "فعّال"],
+            ["imagine", "فعل", "يرسم صورة في ذهنه", "يتخيل"],
+            ["immigrant", "اسم [أكاديمي]", "من ينتقل للعيش في بلد آخر", "مهاجر"],
+            ["improve", "فعل", "يجعله أفضل", "يحسّن"],
+            ["in good shape", "تعبير اصطلاحي", "بحالة بدنية جيدة", "بلياقة جيدة"],
+            ["in sum", "رابط [أكاديمي]", "في الختام / لتقديم ملخص", "خلاصة القول"],
+            ["investigator", "اسم [أكاديمي]", "شخص يتحرى كيف حدث أمر ما", "محقق"],
+            ["recognize", "فعل", "يعرف أو يولي اهتماماً", "يتعرف على / يقدّر"],
+            ["reduce", "فعل", "يجعله أقل", "يقلل"],
+            ["therefore", "رابط", "لهذا السبب / بالتالي", "لذلك"]
+          ],
+          "src": { "file": "evolve2-f05", "page": 56, "unit": "Unit 3" }
+        },
+        {
+          "type": "table",
+          "caption": "Unit 3 Collocations & Word Families (Activities 13–14, pp. 56–57)",
+          "headers": ["Collocations (Activity 13)", "Word Family (Noun / Verb / Adj / Adv)"],
+          "rows": [
+            ["**reduce** waste / a **contribution** to science", "connection / connect / connected / —"],
+            ["**climb** a tree / a very **effective** leader / **in sum**", "culture / — / cultural / culturally"],
+            ["to have an **advantage** / a **connection** between two things", "dependence / depend / dependent / —"],
+            ["**depend** on your parents / **imagine** being in a car with no driver", "effect / — / effective / effectively"],
+            ["normal in my **culture**", "imagination / imagine / imaginary / —"]
+          ],
+          "rowsAr": [
+            ["يقلل الهدر / إسهام في العلم", "رابط / يربط / متصل"],
+            ["يتسلق شجرة / قائد فعّال جداً / خلاصة القول", "ثقافة / — / ثقافي / ثقافياً"],
+            ["يمتلك ميزة / علاقة بين شيئين", "اعتماد / يعتمد / معتمد (تابع)"],
+            ["يعتمد على والديه / تخيّل أن تكون في سيارة بلا سائق", "تأثير / — / فعّال / بفعالية"],
+            ["طبيعي في ثقافتي", "خيال / يتخيل / خيالي"]
+          ],
+          "src": { "file": "evolve2-f05", "page": "56-57", "unit": "Unit 3" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c13",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Activity 12 (p. 56), which word is most closely related to 'therefore'?",
+          "qAr": "في النشاط 12 (ص 56)، أي كلمة هي الأقرب في المعنى لكلمة therefore؟",
+          "options": ["so", "but", "long", "worse"],
+          "optionsAr": ["so (لذلك)", "but (لكن)", "long (طويل)", "worse (أسوأ)"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "'but' shows contrast, whereas 'therefore' shows a result.",
+            "2": "Unrelated.",
+            "3": "Unrelated."
+          },
+          "explain": "Activity 12 #10 (p. 56) pairs 'therefore' with 'so' (both express a logical result).",
+          "explainAr": "يطابق النشاط 12 في الصفحة 56 كلمة therefore بكلمة so لأن كليهما يفيد النتيجة.",
+          "src": { "file": "evolve2-f05", "page": 56, "unit": "Unit 3" }
+        },
+        {
+          "id": "c14",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Complete the word-form sentence (Activity 14, p. 57): 'Argentina and Mexico may share a language, but they differ ____.' (adverb form of *culture*)",
+          "qAr": "أكمل الجملة بالظرف المناسب (ص 57): 'Argentina and Mexico may share a language, but they differ ____.'",
+          "answers": ["culturally"],
+          "explain": "To modify the verb 'differ', we need the adverb form 'culturally'.",
+          "explainAr": "لوصف الفعل differ نستخدم الظرف culturally (ثقافياً).",
+          "src": { "file": "evolve2-f05", "page": 57, "unit": "Unit 3" }
+        },
+        {
+          "id": "c15",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Complete the collocation (Activity 13, p. 56): 'a ____ to science' (what someone does to help make something successful).",
+          "qAr": "أكمل المتلازمة اللفظية (ص 56): 'a ____ to science' (إسهام في العلم).",
+          "answers": ["contribution"],
+          "explain": "Activity 13 pairs 'a contribution to science' using the academic noun 'contribution'.",
+          "explainAr": "المتلازمة الصحيحة هي a contribution to science (إسهام في العلم).",
+          "src": { "file": "evolve2-f05", "page": 56, "unit": "Unit 3" }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "A **topic sentence** introduces the main idea, focuses the topic, and often signals paragraph organization.",
+        "**Four Features of a Good Topic Sentence**: (1) has a **controlling idea**, (2) is **not a fact**, (3) is **specific**, and (4) is **not too specific**.",
+        "A **complex sentence** combines **one independent clause** + **one dependent clause**: either an **adjective clause** (`who/whom, that, which`) or an **adverb clause** (`because, before, after, when, if, although`).",
+        "**Four Comma Rules**: (1) lists of 3+ items (not 2), (2) compound sentences before `and/but/or/so`, (3) after introductory phrases/sequence/transition words, and (4) after an **opening** adverb clause (NO comma when the adverb clause is at the **end**)."
+      ],
+      "itemsAr": [
+        "**الجملة الرئيسية** تقدم الفكرة الرئيسية وتركّز الموضوع وتوضح غالباً كيفية تنظيم الفقرة.",
+        "**سمات الجملة الرئيسية الجيدة الأربع**: (1) تحتوي على **فكرة متحكمة**، (2) **ليست حقيقة مجردة**، (3) **محددة**، (4) **ليست محددة أكثر من اللازم**.",
+        "**الجملة المعقدة** تجمع بين **جملة مستقلة** و**جملة تابعة** (وصفية بـ `who/whom/that/which` أو ظرفية بـ `because/before/after/when/if/although`).",
+        "**قواعد الفاصلة الأربع**: (1) القوائم من 3 عناصر فأكثر، (2) الجمل المركبة قبل `and/but/or/so`، (3) بعد العبارات والروابط الافتتاحية، (4) بعد الجملة الظرفية **الافتتاحية** (ولا فاصلة إذا جاءت في **النهاية**)."
+      ],
+      "src": { "file": "evolve2-f05", "page": "46-61", "unit": "Unit 3" }
+    }
+  ],
+  "glossary": [
+    { "term": "topic sentence", "def": "The sentence (usually first) that introduces the main idea, focuses the topic, and often previews organization.", "ar": "الجملة الرئيسية", "src": { "file": "evolve2-f05", "page": 46, "unit": "Unit 3" } },
+    { "term": "controlling idea", "def": "The part of a topic sentence that limits the topic and guides what the paragraph will say about it.", "ar": "الفكرة المتحكمة", "src": { "file": "evolve2-f05", "page": 48, "unit": "Unit 3" } },
+    { "term": "complex sentence", "def": "A sentence with one independent clause and one dependent clause.", "ar": "جملة معقدة", "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" } },
+    { "term": "dependent clause", "def": "A clause with a subject–verb relationship that cannot stand alone as a sentence.", "ar": "جملة تابعة", "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" } },
+    { "term": "adjective clause", "def": "A dependent clause beginning with a relative pronoun (who/whom, that, which) that describes a noun.", "ar": "جملة وصفية تابعة", "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" } },
+    { "term": "adverb clause", "def": "A dependent clause starting with a connecting word (because, before, after, when, if, although).", "ar": "جملة ظرفية تابعة", "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" } },
+    { "term": "contribution", "def": "What someone does to help make something successful (Academic Word).", "ar": "إسهام / مساهمة", "src": { "file": "evolve2-f05", "page": 49, "unit": "Unit 3" } },
+    { "term": "culture", "def": "The beliefs and actions of a group (Academic Word).", "ar": "ثقافة", "src": { "file": "evolve2-f05", "page": 51, "unit": "Unit 3" } },
+    { "term": "economy", "def": "The system of money, production, and trade in a country or region (Academic Word).", "ar": "اقتصاد", "src": { "file": "evolve2-f05", "page": 56, "unit": "Unit 3" } },
+    { "term": "effective", "def": "Useful; achieving the desired result.", "ar": "فعّال", "src": { "file": "evolve2-f05", "page": 51, "unit": "Unit 3" } },
+    { "term": "immigrant", "def": "Someone who comes to live in a different country (Academic Word).", "ar": "مهاجر", "src": { "file": "evolve2-f05", "page": 49, "unit": "Unit 3" } },
+    { "term": "in sum", "def": "In conclusion; connector introducing a summary (Academic Word).", "ar": "خلاصة القول", "src": { "file": "evolve2-f05", "page": 51, "unit": "Unit 3" } },
+    { "term": "investigator", "def": "A person who tries to learn how something happened (Academic Word).", "ar": "محقّق", "src": { "file": "evolve2-f05", "page": 48, "unit": "Unit 3" } },
+    { "term": "reduce", "def": "To make less.", "ar": "يقلل / يخفض", "src": { "file": "evolve2-f05", "page": 46, "unit": "Unit 3" } }
+  ],
+  "dontForget": [
+    { "text": "A good topic sentence is **NOT a plain fact** (*Libraries have books*), **NOT too general** (*Tea is delicious*), and **NOT too specific** (*This dictionary has 42,000 words*).", "ar": "الجملة الرئيسية الجيدة **ليست حقيقة مجردة**، و**ليست عامة جداً**، و**ليست محددة أكثر من اللازم**.", "src": { "file": "evolve2-f05", "page": 48, "unit": "Unit 3" } },
+    { "text": "Every topic sentence needs two parts: a **Topic** (what it's about) + a **Controlling Idea** (what you will say about it).", "ar": "كل جملة رئيسية تحتاج جزأين: **الموضوع (Topic)** + **الفكرة المتحكمة (Controlling Idea)**.", "src": { "file": "evolve2-f05", "page": 48, "unit": "Unit 3" } },
+    { "text": "**Adverb clause comma rule:** Use a comma **after** an adverb clause at the **beginning** of a sentence; use **NO comma** when the adverb clause is at the **end**.", "ar": "**قاعدة فاصلة الجملة الظرفية:** ضع فاصلة **بعدها** إذا جاءت في **بداية** الجملة، و**لا تضع فاصلة** إذا جاءت في **نهاية** الجملة.", "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" } },
+    { "text": "**List comma rule:** Use commas for **three or more** items, NEVER for just two items.", "ar": "**قاعدة فاصلة القائمة:** استخدم الفواصل مع **ثلاثة عناصر فأكثر**، ولا تستخدمها مع عنصرين فقط.", "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" } },
+    { "text": "Always put a comma after **introductory phrases**, **sequence words** (*First, Next, Finally,*), and **transitions** (*However, Therefore, In addition, Fortunately,*).", "ar": "ضع فاصلة دائماً بعد **العبارات الافتتاحية** و**كلمات التسلسل** و**الروابط الانتقالية** (*However, Therefore, In addition, Fortunately,*).", "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" } },
+    { "text": "**Adjective clauses** begin with relative pronouns (`who/whom, that, which`) and describe a **noun** right before them.", "ar": "**الجمل الوصفية التابعة** تبدأ بضمائر الوصل (`who/whom, that, which`) وتصف **الاسم** الذي يسبقها مباشرة.", "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" } }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which of the following is NOT one of the Four Features of a Topic Sentence listed on page 48?",
+      "qAr": "أي مما يلي ليس من السمات الأربع للجملة الرئيسية المذكورة في الصفحة 48؟",
+      "options": [
+        "It states a simple, unarguable fact",
+        "It has a controlling idea",
+        "It is specific",
+        "It is not too specific"
+      ],
+      "optionsAr": [
+        "أن تذكر حقيقة بسيطة غير قابلة للتطوير",
+        "أن تحتوي على فكرة متحكمة",
+        "أن تكون محددة",
+        "ألا تكون محددة أكثر من اللازم"
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Feature 1: It has a controlling idea.",
+        "2": "Feature 3: It is specific.",
+        "3": "Feature 4: It is not too specific."
+      },
+      "explain": "Feature 2 explicitly states that a topic sentence is NOT a fact (e.g., 'Libraries have books' is a poor topic sentence).",
+      "explainAr": "السمة الثانية تنص صراحةً على أن الجملة الرئيسية ليست حقيقة مجردة.",
+      "src": { "file": "evolve2-f05", "page": 48, "unit": "Unit 3" }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Choose the BEST topic sentence from Activity 4 #3 (p. 49):",
+      "qAr": "اختر أفضل جملة رئيسية من النشاط 4 رقم 3 (ص 49):",
+      "options": [
+        "Yesterday was the worst day of my life.",
+        "The people in my office eat lunch from 11:30 to 12:30.",
+        "Yesterday I went to work late, and my boss was of course very angry.",
+        "Yesterday was a day."
+      ],
+      "optionsAr": [
+        "Yesterday was the worst day of my life.",
+        "The people in my office eat lunch from 11:30 to 12:30.",
+        "Yesterday I went to work late, and my boss was of course very angry.",
+        "Yesterday was a day."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Too specific / simple schedule fact.",
+        "2": "Gives one specific supporting detail rather than an umbrella controlling idea.",
+        "3": "A meaningless fact with no controlling idea."
+      },
+      "explain": "'Yesterday was the worst day of my life' gives a clear controlling idea ('the worst day of my life') that can be supported with several bad events.",
+      "explainAr": "تحمل فكرة متحكمة واضحة (أسوأ يوم في حياتي) تسمح بسرد عدة أحداث سيئة تدعمها.",
+      "src": { "file": "evolve2-f05", "page": 49, "unit": "Unit 3" }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Identify the sentence type (Activity 8 #5, p. 53): 'Some families do not have the extra time that pets require.'",
+      "qAr": "حدد نوع الجملة (النشاط 8 رقم 5، ص 53): 'Some families do not have the extra time that pets require.'",
+      "options": [
+        "Complex sentence (contains an adjective clause)",
+        "Simple sentence",
+        "Compound sentence",
+        "Complex sentence (contains an adverb clause)"
+      ],
+      "optionsAr": [
+        "جملة معقدة (تحتوي على جملة وصفية تابعة)",
+        "جملة بسيطة",
+        "جملة مركبة",
+        "جملة معقدة (تحتوي على جملة ظرفية تابعة)"
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "It has two clauses ('Some families do not have...' and 'that pets require').",
+        "2": "'that pets require' is a dependent clause, not an independent clause.",
+        "3": "'that pets require' modifies the noun 'time', so it is an adjective clause, not an adverb clause."
+      },
+      "explain": "'that pets require' is a dependent adjective clause modifying 'the extra time', making this a complex sentence.",
+      "explainAr": "العبارة that pets require جملة وصفية تابعة تصف الاسم the extra time، لذا فهي جملة معقدة.",
+      "src": { "file": "evolve2-f05", "page": 53, "unit": "Unit 3" }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Identify the sentence type (Activity 8 #2, p. 53): 'Beijing has many famous tourist attractions, such as the Imperial Palace, Tian'anmen Square, and the Lama Temple.'",
+      "qAr": "حدد نوع الجملة (النشاط 8 رقم 2، ص 53): 'Beijing has many famous tourist attractions, such as the Imperial Palace, Tian'anmen Square, and the Lama Temple.'",
+      "options": ["Simple sentence", "Compound sentence", "Complex sentence", "Run-on sentence"],
+      "optionsAr": ["جملة بسيطة", "جملة مركبة", "جملة معقدة", "جملة متداخلة"],
+      "answer": 0,
+      "whyWrong": {
+        "1": "'and' only joins items in a list of nouns, not a second independent clause.",
+        "2": "There is no dependent clause with a subject and verb.",
+        "3": "It is grammatically complete and properly punctuated."
+      },
+      "explain": "Despite its length, the sentence has only one subject ('Beijing') and one verb ('has'), so it is a simple sentence.",
+      "explainAr": "رغم طولها تحتوي الجملة على فاعل واحد (Beijing) وفعل واحد (has) فقط، لذا فهي جملة بسيطة.",
+      "src": { "file": "evolve2-f05", "page": 53, "unit": "Unit 3" }
+    },
+    {
+      "id": "q5",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which comma rules apply to Activity 10 #8 (p. 54)? 'If you want to make cookies, you need flour, sugar, oil, and vanilla.'",
+      "qAr": "ما قواعد الفاصلة المطبّقة في الجملة رقم 8 بالنشاط 10 (ص 54)؟ 'If you want to make cookies, you need flour, sugar, oil, and vanilla.'",
+      "options": [
+        "Rule 4 (opening adverb clause) and Rule 1 (list of three or more items)",
+        "Rule 2 (compound sentence) only",
+        "Rule 3 (introductory transition) only",
+        "No commas are needed"
+      ],
+      "optionsAr": [
+        "القاعدة 4 (جملة ظرفية افتتاحية) والقاعدة 1 (قائمة من 3 عناصر فأكثر)",
+        "القاعدة 2 (جملة مركبة) فقط",
+        "القاعدة 3 (رابط انتقالي افتتاحي) فقط",
+        "لا حاجة لأي فواصل"
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "It is a complex sentence with a list, not a compound sentence.",
+        "2": "'If you want to make cookies' is an adverb clause (Rule 4), and there is also a list (Rule 1).",
+        "3": "Both the opening adverb clause and the 4-item list require commas."
+      },
+      "explain": "'If you want to make cookies,' uses Rule 4 (adverb clause at start), and 'flour, sugar, oil, and vanilla' uses Rule 1 (list of 3+).",
+      "explainAr": "تستخدم الجملة القاعدة 4 بعد الجملة الظرفية الافتتاحية، والقاعدة 1 في قائمة المكونات الأربعة.",
+      "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Which sentence correctly punctuates an introductory phrase/word (Activity 10, p. 54)?",
+      "qAr": "أي جملة ترقّم الكلمة أو العبارة الافتتاحية بشكل صحيح (النشاط 10، ص 54)؟",
+      "options": [
+        "In the summer of 1940, German soldiers entered France.",
+        "In the summer of 1940 German soldiers entered France.",
+        "Fortunately no one was hurt in the accident that happened yesterday.",
+        "In, the summer of 1940 German soldiers entered France."
+      ],
+      "optionsAr": [
+        "In the summer of 1940, German soldiers entered France.",
+        "In the summer of 1940 German soldiers entered France.",
+        "Fortunately no one was hurt in the accident that happened yesterday.",
+        "In, the summer of 1940 German soldiers entered France."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "Missing comma after the introductory prepositional phrase.",
+        "2": "Missing comma after the introductory word 'Fortunately'.",
+        "3": "Comma is wrongly placed right after 'In'."
+      },
+      "explain": "Rule 3 (p. 54) places a comma after an introductory prepositional phrase ('In the summer of 1940,') to separate it from the subject.",
+      "explainAr": "القاعدة 3 تضع فاصلة بعد شبه الجملة الافتتاحية لفصلها عن الفاعل.",
+      "src": { "file": "evolve2-f05", "page": 54, "unit": "Unit 3" }
+    },
+    {
+      "id": "q7",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "In a complex sentence, a dependent clause has a subject–verb relationship, but it cannot stand alone as a sentence.",
+      "qAr": "في الجملة المعقدة، تحتوي الجملة التابعة على فاعل وفعل، لكنها لا تستطيع الوقوف وحدها كجملة تامة.",
+      "answer": true,
+      "whyWrong": "Page 52 states this exact definition of a dependent clause.",
+      "explain": "Both independent and dependent clauses have a subject–verb relationship, but only an independent clause can stand alone.",
+      "explainAr": "كلتا الجملتين تحتويان على فاعل وفعل، لكن المستقلة وحدها تقف جملة تامة بينما التابعة لا تستطيع ذلك.",
+      "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" }
+    },
+    {
+      "id": "q8",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "In 'Most people become angry when their computer freezes.', a comma is needed before 'when'.",
+      "qAr": "في جملة 'Most people become angry when their computer freezes.'، نحتاج إلى فاصلة قبل when.",
+      "answer": false,
+      "whyWrong": "Rule 4 (p. 54) states: do NOT use a comma if the adverb clause is at the end of a sentence.",
+      "explain": "Because the adverb clause ('when their computer freezes') is at the end of the sentence, no comma is used.",
+      "explainAr": "لأن الجملة الظرفية جاءت في نهاية الجملة، فلا نضع فاصلة قبل when.",
+      "src": { "file": "evolve2-f05", "page": "53-54", "unit": "Unit 3" }
+    },
+    {
+      "id": "q9",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "In 'People who live in glass houses should not throw stones.' (Activity 9, p. 53), the dependent clause 'who live in glass houses' is an adverb clause.",
+      "qAr": "في جملة 'People who live in glass houses should not throw stones.' (ص 53)، الجملة التابعة who live in glass houses هي جملة ظرفية.",
+      "answer": false,
+      "whyWrong": "It begins with the relative pronoun 'who' and describes the noun 'People', so it is an ADJECTIVE clause.",
+      "explain": "Clauses starting with who/whom, that, or which that describe a noun are adjective clauses.",
+      "explainAr": "تبدأ بضمير الوصل who وتصف الاسم People، لذا فهي جملة وصفية (Adjective clause) وليست ظرفية.",
+      "src": { "file": "evolve2-f05", "page": 53, "unit": "Unit 3" }
+    },
+    {
+      "id": "q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the word-form sentence (Activity 14, p. 57): 'Success in school ____ on many people.' (verb form of *dependence*)",
+      "qAr": "أكمل الجملة بصيغة الفعل الصحيحة (ص 57): 'Success in school ____ on many people.'",
+      "answers": ["depends"],
+      "explain": "The singular subject 'Success' requires the third-person singular simple present verb 'depends'.",
+      "explainAr": "الفاعل المفرد Success يأخذ الفعل المضارع البسيط المفرد depends.",
+      "src": { "file": "evolve2-f05", "page": 57, "unit": "Unit 3" }
+    },
+    {
+      "id": "q11",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Complete the word-form sentence (Activity 14, p. 57): 'Experienced teachers encourage students to use their ____.' (noun form of *imagine*)",
+      "qAr": "أكمل الجملة بالاسم المناسب (ص 57): 'Experienced teachers encourage students to use their ____.'",
+      "answers": ["imagination"],
+      "explain": "After the possessive adjective 'their', we need the noun 'imagination'.",
+      "explainAr": "بعد صفة الملكية their نحتاج الاسم imagination (خيالهم).",
+      "src": { "file": "evolve2-f05", "page": 57, "unit": "Unit 3" }
+    },
+    {
+      "id": "q12",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Complete the collocation (Activity 13, p. 56): '____ waste' (meaning make waste less).",
+      "qAr": "أكمل المتلازمة اللفظية (ص 56): '____ waste' (بمعنى تقليل الهدر).",
+      "answers": ["reduce"],
+      "explain": "Activity 13 #1 (p. 56) practices 'reduce waste' ('reduce' = to make less).",
+      "explainAr": "المتلازمة الصحيحة في النشاط 13 هي reduce waste (تقليل الهدر).",
+      "src": { "file": "evolve2-f05", "page": 56, "unit": "Unit 3" }
+    },
+    {
+      "id": "q13",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 3 vocabulary word with its closer meaning (Activity 12, p. 56):",
+      "qAr": "طابق كل كلمة من مفردات الوحدة 3 بمعناها الأقرب (النشاط 12، ص 56):",
+      "pairs": [
+        { "left": "climb", "right": "go up" },
+        { "left": "effective", "right": "useful" },
+        { "left": "improve", "right": "better" },
+        { "left": "in sum", "right": "short / in conclusion" },
+        { "left": "recognize", "right": "know" }
+      ],
+      "explain": "These five word associations come directly from Activity 12 on page 56.",
+      "explainAr": "هذه المطابقات الخمس مأخوذة مباشرة من النشاط 12 في الصفحة 56.",
+      "src": { "file": "evolve2-f05", "page": 56, "unit": "Unit 3" }
+    },
+    {
+      "id": "q14",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Match each adverb-clause connecting word with the meaning it signals (p. 52):",
+      "qAr": "طابق كل رابط ظرفي بالمعنى الذي يشير إليه (ص 52):",
+      "pairs": [
+        { "left": "because", "right": "reason" },
+        { "left": "before / after / when", "right": "time" },
+        { "left": "if", "right": "condition" },
+        { "left": "although", "right": "contrast" }
+      ],
+      "explain": "The grammar table on page 52 groups adverb-clause connectors into reason, time, condition, and contrast.",
+      "explainAr": "يصنف جدول الصفحة 52 روابط الجمل الظرفية إلى سبب ووقت وشرط وتباين.",
+      "src": { "file": "evolve2-f05", "page": 52, "unit": "Unit 3" }
+    },
+    {
+      "id": "q15",
+      "type": "order",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Put the four organizational markers from Paragraph 3.1 ('Reasons for Exercise', pp. 46–47) in the order they appear in the paragraph:",
+      "qAr": "رتّب إشارات التنظيم الأربع من الفقرة 3.1 (ص 46–47) حسب ترتيب ظهورها في الفقرة:",
+      "items": ["First", "In addition", "Finally", "For these reasons"],
+      "explain": "Activity 1 #3 on page 47 highlights this exact sequence: First → In addition → Finally → For these reasons.",
+      "explainAr": "الترتيب الصحيح في الفقرة 3.1 هو: First ثم In addition ثم Finally ثم For these reasons.",
+      "src": { "file": "evolve2-f05", "page": "46-47", "unit": "Unit 3" }
+    },
+    {
+      "id": "q16",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain the difference between an adjective clause and an adverb clause in complex sentences, and state the comma rule for adverb clauses.",
+      "qAr": "اشرح الفرق بين الجملة الوصفية التابعة والجملة الظرفية التابعة في الجمل المعقدة، واذكر قاعدة الفاصلة للجمل الظرفية.",
+      "answer": "An adjective clause gives more information about a noun it follows and starts with a relative pronoun (who/whom, that, which). An adverb clause begins with a connecting word showing reason (because), time (before, after, when), condition (if), or contrast (although). For commas, use a comma after an adverb clause at the beginning of a sentence, but do NOT use a comma when the adverb clause comes at the end of a sentence.",
+      "answerAr": "الجملة الوصفية التابعة تعطي معلومات إضافية عن الاسم الذي يسبقها وتبدأ بضمير وصل (who/whom, that, which). أما الجملة الظرفية التابعة فتبدأ برابط يدل على السبب أو الوقت أو الشرط أو التباين (because, before, after, when, if, although). وبالنسبة للفاصلة، نضع فاصلة بعد الجملة الظرفية إذا جاءت في بداية الجملة، ولا نضع فاصلة إذا جاءت في نهاية الجملة.",
+      "keywords": ["adjective clause", "relative pronoun", "noun", "adverb clause", "beginning", "comma", "end"],
+      "explain": "These rules are taught in the Complex Sentences (p. 52) and Mechanics: Commas (p. 54) sections of Unit 3.",
+      "explainAr": "هذه القواعد مشروحة في قسم الجمل المعقدة (ص 52) وقسم الفواصل (ص 54) في الوحدة الثالثة.",
+      "src": { "file": "evolve2-f05", "page": "52-54", "unit": "Unit 3" }
+    }
+  ]
+}

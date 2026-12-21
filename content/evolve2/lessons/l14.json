@@ -1,0 +1,924 @@
+{
+  "id": "l14",
+  "subjectId": "evolve2",
+  "title": "GW2 Unit 5: Paragraph Review, Unity, Mechanics & Articles (a / an / the)",
+  "titleAr": "GW2 الوحدة 5: مراجعة الفقرة الشاملة، وحدة الفقرة، الترقيم، وأدوات التعريف والتنكير",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Unit 5: Paragraph Review** from *Great Writing 2: Great Paragraphs (5th Edition)* (pp. 84–101), the final GW2 unit in your syllabus. You will review the **Four Features of a Good Paragraph**, practice **Mechanics (capitalization, end punctuation, and commas)**, strengthen **Paragraph Unity**, master **Grammar: Articles (`a`, `an`, `the`, and zero article `Ø`)**, and learn all **24 Unit 5 Words to Know**.",
+      "ar": "يغطي هذا الدرس **الوحدة الخامسة: مراجعة الفقرة** من كتاب *Great Writing 2: Great Paragraphs (الطبعة الخامسة)* (ص 84–101)، وهي آخر وحدة مقررة من الكتاب في منهجك. ستراجع **الخصائص الأربع للفقرة الجيدة**، وتتدرب على **قواعد الكتابة والترقيم (الأحرف الكبيرة وعلامات الترقيم والفواصل)**، وتعزز **وحدة الفقرة**، وتتقن **قواعد أدوات التعريف والتنكير (`a`، `an`، `the`، وبدون أداة `Ø`)**، وتحفظ جميع **مفردات الوحدة الخامسة (24 كلمة)**.",
+      "src": { "file": "evolve2-f05", "page": "84-101", "unit": "Unit 5" }
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Four Features of a Good Paragraph: Review & Writing Guidelines",
+      "titleAr": "مراجعة الخصائص الأربع للفقرة الجيدة وإرشادات الكتابة",
+      "blocks": [
+        {
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "**The first line of a paragraph is indented.**",
+            "**A paragraph has a topic sentence that states the main idea** (topic + controlling idea).",
+            "**All of the sentences in the paragraph relate to the main idea** (paragraph unity).",
+            "**The concluding sentence ends the paragraph logically** (restates the main idea, offers a suggestion, gives an opinion, or makes a prediction)."
+          ],
+          "itemsAr": [
+            "**يُترك فراغ (مسافة بادئة) في السطر الأول من الفقرة.**",
+            "**تحتوي الفقرة على جملة رئيسية (Topic Sentence) توضّح الفكرة الأساسية** (الموضوع + الفكرة المتحكمة).",
+            "**ترتبط جميع الجمل في الفقرة بالفكرة الرئيسية** (وحدة الفقرة).",
+            "**تُنهي الجملة الختامية الفقرة بشكل منطقي** (تعيد صياغة الفكرة الرئيسية، أو تقدم اقتراحاً، أو رأياً، أو توقعاً)."
+          ],
+          "src": { "file": "evolve2-f05", "page": 86, "unit": "Unit 5" }
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "6-Step Paragraph Writing Workflow (Activity 16, pp. 100–101)",
+          "steps": [
+            { "label": "1. Choose Topic", "detail": "Pick a clear, focused topic (e.g., a place you would like to visit)." },
+            { "label": "2. Brainstorm Ideas", "detail": "List specific details and examples before writing." },
+            { "label": "3. Write Topic Sentence", "detail": "Indent the first line and include both a topic and a controlling idea." },
+            { "label": "4. Check Unity", "detail": "Verify that every supporting sentence relates directly to the controlling idea." },
+            { "label": "5. Write Concluding Sentence", "detail": "Restate the topic, offer a suggestion, give an opinion, or make a prediction." },
+            { "label": "6. Edit & Proofread", "detail": "Check grammar, articles, capitalization, commas, end punctuation, and vocabulary." }
+          ],
+          "src": { "file": "evolve2-f05", "page": "100-101", "unit": "Unit 5" }
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Unit 5 Test Prep Tip: Be Specific, Not Too General (p. 101)",
+          "text": "**Avoid information that is too general.** When possible, give specific examples so readers see you have thought carefully about the topic.\n• *Too general:* \"Cookies are not healthy.\"\n• *More informative:* \"Research shows that the amount of sugar in cookies and other sweet treats can create a variety of health problems.\"",
+          "ar": "**تجنب المعلومات العامة جداً.** قدّم أمثلة محددة كلما أمكن ليظهر أنك فكرت بعمق في الموضوع.\n• *عام جداً:* «البسكويت غير صحي.»\n• *أكثر إفادة وتحديداً:* «تُظهر الأبحاث أن كمية السكر في البسكويت والحلويات الأخرى يمكن أن تسبب مجموعة متنوعة من المشاكل الصحية.»",
+          "src": { "file": "evolve2-f05", "page": 101, "unit": "Unit 5" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which of the following is the FIRST feature listed in 'Four Features of a Good Paragraph: Review' (p. 86)?",
+          "qAr": "أي مما يلي هو الخاصية الأولى المذكورة في مراجعة «الخصائص الأربع للفقرة الجيدة» (ص 86)؟",
+          "options": [
+            "The first line of a paragraph is indented.",
+            "Every sentence must contain an article.",
+            "A paragraph must have at least 15 sentences.",
+            "The title must end with a period."
+          ],
+          "optionsAr": [
+            "السطر الأول من الفقرة يبدأ بمسافة بادئة.",
+            "يجب أن تحتوي كل جملة على أداة تعريف.",
+            "يجب أن تحتوي الفقرة على 15 جملة على الأقل.",
+            "يجب أن ينتهي العنوان بنقطة."
+          ],
+          "answer": 0,
+          "explain": "Page 86 lists: (1) first line indented, (2) topic sentence states the main idea, (3) all sentences relate to the main idea, (4) concluding sentence ends logically.",
+          "explainAr": "تسرد صفحة 86: (1) المسافة البادئة للسطر الأول، (2) الجملة الرئيسية، (3) ارتباط كل الجمل بالفكرة الرئيسية، (4) الجملة الختامية المنطقية.",
+          "src": { "file": "evolve2-f05", "page": 86, "unit": "Unit 5" }
+        },
+        {
+          "id": "c2",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "According to the Unit 5 Test Prep tip (p. 101), which sentence is better academic writing?",
+          "qAr": "وفقاً لنصيحة الاختبار في الوحدة 5 (ص 101)، أي جملة تُعد أفضل في الكتابة الأكاديمية؟",
+          "options": [
+            "Research shows that the amount of sugar in cookies and other sweet treats can create a variety of health problems.",
+            "Cookies are not healthy.",
+            "Food is good or bad.",
+            "People eat snacks every day."
+          ],
+          "optionsAr": [
+            "تُظهر الأبحاث أن كمية السكر في البسكويت والحلويات الأخرى يمكن أن تسبب مجموعة متنوعة من المشاكل الصحية.",
+            "البسكويت غير صحي.",
+            "الطعام جيد أو سيئ.",
+            "يأكل الناس الوجبات الخفيفة كل يوم."
+          ],
+          "answer": 0,
+          "explain": "Page 101 advises avoiding statements that are too general ('Cookies are not healthy.') and giving specific, informative details instead.",
+          "explainAr": "تنصح صفحة 101 بتجنب العبارات العامة جداً («Cookies are not healthy.») وتقديم تفاصيل محددة ومفيدة بدلاً منها.",
+          "src": { "file": "evolve2-f05", "page": 101, "unit": "Unit 5" }
+        },
+        {
+          "id": "c3",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Activity 3 (p. 88), a concluding sentence can restate the main idea, make a suggestion, give an opinion, or make a prediction.",
+          "qAr": "في النشاط 3 (ص 88)، يمكن للجملة الختامية أن تعيد صياغة الفكرة الرئيسية، أو تقدم اقتراحاً، أو تعطي رأياً، أو تقدم توقعاً.",
+          "answer": true,
+          "whyWrong": "All four concluding-sentence functions are explicitly reviewed on page 88 and page 101.",
+          "explain": "Activity 3 (p. 88) and Activity 16 (p. 101) both reinforce these exact four options for concluding sentences.",
+          "explainAr": "يؤكد كل من النشاط 3 (ص 88) والنشاط 16 (ص 101) هذه الوظائف الأربع للجملة الختامية.",
+          "src": { "file": "evolve2-f05", "page": 88, "unit": "Unit 5" }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Mechanics Review: Capitalization, End Punctuation & Commas",
+      "titleAr": "مراجعة قواعد الكتابة: الأحرف الكبيرة، علامات الترقيم النهائية، والفواصل",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Unit 5 reviews **capitalization**, **end punctuation** (periods, question marks), and **commas** through real paragraph editing (Paragraphs 5.4, 5.6, and 5.12).",
+          "ar": "تراجع الوحدة الخامسة **الأحرف الكبيرة (Capitalization)**، و**علامات الترقيم النهائية** (النقطة وعلامة الاستفهام)، و**الفواصل (Commas)** من خلال تحرير فقرات حقيقية (الفقرات 5.4 و5.6 و5.12).",
+          "src": { "file": "evolve2-f05", "page": 89, "unit": "Unit 5" }
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "4 Mechanics Checkpoints from Unit 5 Editing Activities",
+          "items": [
+            {
+              "label": "1. Proper Nouns vs. Common Nouns",
+              "detail": "Capitalize proper nouns (United States, Lake Okeechobee, Everglades), but do NOT capitalize common nouns (a goalie, not a Goalie)."
+            },
+            {
+              "label": "2. End Punctuation & Sentence Boundaries",
+              "detail": "Do not join two independent clauses with a comma (comma splice). End each complete sentence with a period and capitalize the next sentence; do not leave fragments like 'Or be lost forever.'"
+            },
+            {
+              "label": "3. Introductory Clauses & Transitions",
+              "detail": "Put a comma after introductory dependent clauses ('If you go to California, ...', 'After you visit SeaWorld, ...') and after transitions ('First,', 'Finally,', 'Unfortunately,', 'For example,')."
+            },
+            {
+              "label": "4. Lists & 'because'",
+              "detail": "Use commas to separate 3+ items in a series ('great food, fun, and culture'; 'Miami River, Little River, and New River'). Do NOT put a comma before 'because' / 'because of' in the middle of a sentence."
+            }
+          ],
+          "src": [
+            { "file": "evolve2-f05", "page": 89, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 99, "unit": "Unit 5" }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Key Editing Corrections from Paragraphs 5.4, 5.6 & 5.12",
+          "text": "• **Paragraph 5.4 (p. 89):** *United states, the game is played...* → *United **States. The** game is played...* | *a Goalie* → *a **goalie*** | *keep the puck away from the goal, the next time...* → *...the **goal. The** next time...* | *better, because* → *better **because*** (remove comma).\n• **Paragraph 5.6 (p. 91):** *If you go to California San Diego...* → *If you go to **California,** San Diego...* | *to visit, because of* → *to visit **because** of* | *First you should...* → ***First,** you should...* | *great food fun and culture* → *great **food, fun, and** culture* | *one two or all three* → ***one, two,** or all three*.\n• **Paragraph 5.12 (p. 99):** *consists in* → *consists **of*** | *lake Okeechobee* → ***Lake** Okeechobee* | *for support* → ***to** support* | *Unfortunately people* → ***Unfortunately,** people* | *man-made dams and canals prevents* → ***prevent*** | *survive. Or be lost forever.* → *survive **or** be lost forever.*",
+          "ar": "• **الفقرة 5.4 (ص 89):** تصحيح *United States* بأحرف كبيرة، وإزالة الحرف الكبير من *goalie*، وفصل الجمل المستقلة بنقطة بدل الفاصلة، وحذف الفاصلة قبل *because*.\n• **الفقرة 5.6 (ص 91):** وضع فاصلة بعد الجملة الشرطية الافتتاحية (*If you go to California,*) وبعد أدوات الربط (*First,* و*Finally,*) وفي التعداد (*food, fun, and culture*)، وحذف الفاصلة قبل *because of*.\n• **الفقرة 5.12 (ص 99):** *consists of*، و*Lake Okeechobee*، و*to support*، وفاصلة بعد *Unfortunately,*، وتوافق الفعل الجمع *prevent*، ودمج الجملة الناقصة *or be lost forever*.",
+          "explain": "These three editing paragraphs test the most frequent mechanics errors on exams: proper-noun capitalization, comma splices, introductory commas, list commas, and fragments.",
+          "explainAr": "تختبر هذه الفقرات الثلاث أكثر أخطاء الترقيم شيوعاً في الاختبارات: الأحرف الكبيرة لأسماء العلم، والربط بفاصلة فقط، وفواصل البداية والتعداد، والجمل الناقصة.",
+          "src": [
+            { "file": "evolve2-f05", "page": 89, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 99, "unit": "Unit 5" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Which sentence from Paragraph 5.6 (p. 91) is punctuated CORRECTLY?",
+          "qAr": "أي جملة من الفقرة 5.6 (ص 91) مرقّمة بشكل صحيح؟",
+          "options": [
+            "If you go to California, San Diego is a great spot to visit because of the many exciting things to see and do there.",
+            "If you go to California San Diego is a great spot to visit, because of the many exciting things to see and do there.",
+            "First you should visit the Gaslamp Quarter.",
+            "In this historic area, you can easily find great food fun and culture."
+          ],
+          "optionsAr": [
+            "If you go to California, San Diego is a great spot to visit because of the many exciting things to see and do there.",
+            "If you go to California San Diego is a great spot to visit, because of the many exciting things to see and do there.",
+            "First you should visit the Gaslamp Quarter.",
+            "In this historic area, you can easily find great food fun and culture."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Missing comma after 'California' and unnecessary comma before 'because of'.",
+            "2": "Missing comma after introductory transition 'First,'.",
+            "3": "Missing commas in the series 'food, fun, and culture'."
+          },
+          "explain": "An introductory 'if' clause takes a comma after it, and no comma is needed before 'because of' in the middle of the sentence.",
+          "explainAr": "الجملة الشرطية الافتتاحية (If...) تتبعها فاصلة، ولا تُوضع فاصلة قبل «because of» في وسط الجملة.",
+          "src": { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" }
+        },
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "In Paragraph 5.12 ('The Florida Everglades', p. 99), how should 'lake Okeechobee' and 'Unfortunately people' be corrected?",
+          "qAr": "في الفقرة 5.12 (ص 99)، كيف نصحح «lake Okeechobee» و«Unfortunately people»؟",
+          "options": [
+            "Lake Okeechobee / Unfortunately, people",
+            "lake okeechobee / Unfortunately people,",
+            "Lake okeechobee / unfortunately, people",
+            "Both are already correct"
+          ],
+          "optionsAr": [
+            "Lake Okeechobee / Unfortunately, people",
+            "lake okeechobee / Unfortunately people,",
+            "Lake okeechobee / unfortunately, people",
+            "كلاهما صحيح بالفعل"
+          ],
+          "answer": 0,
+          "explain": "'Lake Okeechobee' is a proper noun (both words capitalized), and introductory adverb 'Unfortunately' requires a comma after it.",
+          "explainAr": "«Lake Okeechobee» اسم علم يجب كتابة كلمتيه بأحرف كبيرة، والظرف الافتتاحي «Unfortunately» يحتاج إلى فاصلة بعده.",
+          "src": { "file": "evolve2-f05", "page": 99, "unit": "Unit 5" }
+        },
+        {
+          "id": "c6",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "In the sentence 'Only time will tell whether this unique area will survive. Or be lost forever.', the second part ('Or be lost forever.') is a sentence fragment.",
+          "qAr": "في العبارة «Only time will tell whether this unique area will survive. Or be lost forever.»، يُعد الجزء الثاني («Or be lost forever.») جملة ناقصة (Fragment).",
+          "answer": true,
+          "whyWrong": "'Or be lost forever.' has no subject and must be joined to the previous sentence: '...will survive or be lost forever.'",
+          "explain": "Paragraph 5.12 (p. 99) ends with this fragment error, which should be combined with the preceding clause.",
+          "explainAr": "تنتهي الفقرة 5.12 (ص 99) بهذه الجملة الناقصة، ويجب دمجها مع الجملة السابقة بدون نقطة.",
+          "src": { "file": "evolve2-f05", "page": 99, "unit": "Unit 5" }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Maintaining Paragraph Unity",
+      "titleAr": "الحفاظ على وحدة الفقرة (Paragraph Unity)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Paragraph Unity",
+          "text": "Maintaining **paragraph unity** means identifying the topic, topic sentence, and writer's purpose, and making sure that **all supporting sentences relate directly to the controlling idea** in the topic sentence.",
+          "ar": "الحفاظ على **وحدة الفقرة (Paragraph Unity)** يعني تحديد الموضوع والجملة الرئيسية وغرض الكاتب، والتأكد من أن **جميع الجمل الداعمة ترتبط مباشرة بالفكرة المتحكمة** في الجملة الرئيسية.",
+          "src": { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Unity Practice in Unit 5 Paragraphs (pp. 92–94)",
+          "columns": ["Paragraph & Controlling Idea", "Unity Task", "Correct Answer & Reason"],
+          "rows": [
+            {
+              "label": "Paragraph 5.7 (p. 92): Japan's Incredible Snow Monkeys",
+              "cells": [
+                "Snow monkeys have adapted in several ways to the cold winters.",
+                "Cross out the unrelated sentence.",
+                "Cross out: \"Thousands of tourists come to see these interesting monkeys every spring.\" (About spring tourists, not winter adaptation.)"
+              ]
+            },
+            {
+              "label": "Paragraph 5.8 (p. 93): Bears of the Arctic",
+              "cells": [
+                "Polar bears have unique bodies that help them live in the harsh weather of the Arctic.",
+                "Cross out the unrelated sentence.",
+                "Cross out: \"It snows a lot in the Arctic.\" (Describes Arctic weather, not polar bears' unique bodies.)"
+              ]
+            },
+            {
+              "label": "Paragraph 5.9 (p. 93): Keeping Score in Tennis",
+              "cells": [
+                "Keeping score in tennis is a little complicated (contrasted with most sports: 1, 2, 3).",
+                "Choose the best supporting sentence.",
+                "Option b: \"In baseball, for example, the first score is 1, the second is 2, etc.\" (Directly exemplifies the previous sentence about simple scoring in most sports.)"
+              ]
+            },
+            {
+              "label": "Paragraph 5.10 (p. 94): Words with Many Meanings",
+              "cells": [
+                "Many high-frequency words are common because they have several meanings (4 examples).",
+                "Choose the best supporting sentence.",
+                "Option a: \"The word right can mean 'the opposite of left,' but this same word also means 'correct.'\" (Supplies the 3rd of the 4 word examples mentioned in the conclusion.)"
+              ]
+            }
+          ],
+          "src": { "file": "evolve2-f05", "page": "92-94", "unit": "Unit 5" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "In Paragraph 5.7 ('In Japan, snow monkeys are very interesting animals that have adapted in several ways to the cold winters'), which sentence breaks paragraph unity?",
+          "qAr": "في الفقرة 5.7 («تكيّفت قرود الثلج في اليابان بعدة طرق مع الشتاء البارد»)، أي جملة تكسر وحدة الفقرة؟",
+          "options": [
+            "Thousands of tourists come to see these interesting monkeys every spring.",
+            "First, they travel less in the winter and spend more time in hot springs to stay warm.",
+            "In addition, their very thick hair protects them from extremely cold temperatures.",
+            "Snow monkeys also change their diet during the winter."
+          ],
+          "optionsAr": [
+            "يأتي آلاف السياح لرؤية هذه القرود المثيرة للاهتمام كل ربيع.",
+            "أولاً، تسافر أقل في الشتاء وتقضي وقتاً أطول في الينابيع الساخنة للبقاء دافئة.",
+            "بالإضافة إلى ذلك، يحميها شعرها الكثيف جداً من درجات الحرارة شديدة البرودة.",
+            "كما تغيّر قرود الثلج نظامها الغذائي خلال فصل الشتاء."
+          ],
+          "answer": 0,
+          "explain": "Talking about spring tourists does not explain how snow monkeys adapt to cold winters (p. 92).",
+          "explainAr": "الحديث عن السياح في فصل الربيع لا يوضح كيف تتكيف قرود الثلج مع الشتاء البارد (ص 92).",
+          "src": { "file": "evolve2-f05", "page": 92, "unit": "Unit 5" }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "In Paragraph 5.8 ('Polar bears have unique bodies that help them live in the harsh weather of the Arctic'), which sentence is UNRELATED?",
+          "qAr": "في الفقرة 5.8 («للدببة القطبية أجسام فريدة تساعدها على العيش في طقس القطب الشمالي القاسي»)، أي جملة غير ذات صلة؟",
+          "options": [
+            "It snows a lot in the Arctic.",
+            "The body fat from all this weight helps keep them warm.",
+            "Their heavy white fur not only protects them from icy winds but also helps them hide in the heavy snow.",
+            "The bears have five long sharp claws that they use to walk safely on the ice and to catch their food."
+          ],
+          "optionsAr": [
+            "تتساقط الثلوج كثيراً في القطب الشمالي.",
+            "تساعدها دهون الجسم الناتجة عن هذا الوزن الكبير على البقاء دافئة.",
+            "فراؤها الأبيض الكثيف لا يحميها من الرياح الجليدية فحسب، بل يساعدها أيضاً على الاختباء في الثلج.",
+            "تمتلك الدببة خمسة مخالب طويلة حادة تستخدمها للمشي بأمان على الجليد واصطياد طعامها."
+          ],
+          "answer": 0,
+          "explain": "'It snows a lot in the Arctic' is about the climate rather than polar bears' unique body features (fat, fur, claws) (p. 93).",
+          "explainAr": "جملة «It snows a lot in the Arctic» تتحدث عن الطقس فقط وليس عن سمات جسم الدب القطبي (الدهون، الفراء، المخالب) (ص 93).",
+          "src": { "file": "evolve2-f05", "page": 93, "unit": "Unit 5" }
+        },
+        {
+          "id": "c9",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "In Paragraph 5.10 ('Words with Many Meanings', p. 94), after giving examples for 'take' and 'book' (and before 'Finally, the word current...'), which sentence best maintains unity?",
+          "qAr": "في الفقرة 5.10 («كلمات ذات معانٍ متعددة»، ص 94)، بعد إعطاء مثالي take و book، أي جملة تحافظ على وحدة الفقرة؟",
+          "options": [
+            "The word right can mean 'the opposite of left,' but this same word also means 'correct.'",
+            "It is very easy to book a trip using a website available for travel searching.",
+            "Third, words can be spelled in several different ways.",
+            "English is spoken in many countries around the world."
+          ],
+          "optionsAr": [
+            "يمكن أن تعني كلمة right «عكس اليسار»، ولكن الكلمة نفسها تعني أيضاً «صحيح».",
+            "من السهل جداً حجز رحلة باستخدام موقع إلكتروني للبحث عن السفر.",
+            "ثالثاً، يمكن تهجئة الكلمات بعدة طرق مختلفة.",
+            "يُتحدث باللغة الإنجليزية في دول كثيرة حول العالم."
+          ],
+          "answer": 0,
+          "explain": "The concluding sentence says 'These four examples...', so the missing sentence must give another word with multiple meanings ('right').",
+          "explainAr": "تقول الجملة الختامية «هذه الأمثلة الأربعة...»، لذا يجب أن تقدم الجملة المفقودة مثالاً آخر لكلمة ذات معانٍ متعددة وهي كلمة «right».",
+          "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Grammar: Articles (a, an, the, Ø) & Unit 5 Vocabulary",
+      "titleAr": "القواعد: أدوات التعريف والتنكير (a / an / the / Ø) ومفردات الوحدة 5",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "The 7 Rules for Articles (a, an, the, Ø) — p. 94",
+          "headers": ["Rule", "Article Used", "Book Example"],
+          "rows": [
+            ["1. Nonspecific singular count noun (consonant sound)", "a", "My mother is **a** teacher."],
+            ["1b. Nonspecific singular count noun (vowel sound)", "an", "Many people believe 13 is **an** unlucky number."],
+            ["2. Specific singular or plural noun", "the", "**The** test was difficult. I did not know **the** answers to **the** last five questions."],
+            ["3. Nonspecific plural nouns or non-count nouns", "Ø (no article)", "We ate **steak**, **potatoes**, and **carrots**. Would you like **sugar** in your tea?"],
+            ["4. Second (or subsequent) mention of something", "the", "Flight 226 has **a** pilot and two copilots. **The** pilot has more than 10 years of experience, but **the** copilots have just a few."],
+            ["5. Superlative form", "the", "**The** most interesting movie was *The Hunger Games*."],
+            ["6. Abstract nouns", "Ø (no article)", "**Learning** is fun."],
+            ["7. Category of things (general plural count noun)", "Ø (no article)", "**Computers** are found in many American homes."]
+          ],
+          "rowsAr": [
+            ["1. اسم مفرد معدود غير محدد (يبدأ بصوت ساكن)", "a", "My mother is **a** teacher."],
+            ["1ب. اسم مفرد معدود غير محدد (يبدأ بصوت متحرك)", "an", "Many people believe 13 is **an** unlucky number."],
+            ["2. اسم مفرد أو جمع محدد", "the", "**The** test was difficult. I did not know **the** answers..."],
+            ["3. أسماء جمع غير محددة أو أسماء غير معدودة", "Ø (بدون أداة)", "We ate **steak**, **potatoes**, and **carrots**. Would you like **sugar**?"],
+            ["4. الذكر الثاني (أو اللاحق) لشيء ذُكر سابقاً", "the", "...has **a** pilot and two copilots. **The** pilot ... **the** copilots..."],
+            ["5. صيغة التفضيل (Superlative)", "the", "**The** most interesting movie was *The Hunger Games*."],
+            ["6. الأسماء المعنوية المجردة (Abstract nouns)", "Ø (بدون أداة)", "**Learning** is fun."],
+            ["7. فئة عامة من الأشياء (جمع معدود بدون the)", "Ø (بدون أداة)", "**Computers** are found in many American homes."]
+          ],
+          "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+        },
+        {
+          "type": "example",
+          "title": "Compare: General vs. Specific Meaning (p. 94)",
+          "text": "• ✓ *My mother is **a** teacher.* (general; answers *What does your mother do?*)\n• ✓ *My mother is **the** teacher.* (specific; answers *Who is the teacher of this class?*)\n• ✓ ***A** teacher walked into the room.* (general; an unnamed or unknown person)\n• ✓ ***The** teacher walked into the room.* (specific = our teacher or a known teacher)\n• ✓ ***Teachers** are friendly.* (general = teachers everywhere)\n• ✓ ***The** teachers are friendly.* (specific = the teachers at a particular school)",
+          "ar": "• *My mother is **a** teacher.* (عام: مهنتها)\n• *My mother is **the** teacher.* (محدد: معلمة هذا الفصل بالذات)\n• ***A** teacher walked into the room.* (عام: معلم غير معروف)\n• ***The** teacher walked into the room.* (محدد: معلمنا المعروف)\n• ***Teachers** are friendly.* (عام: المعلمون في كل مكان)\n• ***The** teachers are friendly.* (محدد: معلمو مدرسة معينة)",
+          "explain": "Changing between 'a/an', 'the', and no article completely changes whether the noun refers to a general category/member or a specific known one.",
+          "explainAr": "التغيير بين a/an و the وعدم وجود أداة يغيّر المعنى بالكامل من العام إلى المحدد المعروف.",
+          "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+        },
+        {
+          "type": "diagram",
+          "kind": "mindmap",
+          "title": "Quick Decision Map: Which Article? (p. 94)",
+          "center": "Choosing an Article",
+          "branches": [
+            {
+              "label": "Use a / an",
+              "detail": "Singular count noun, NOT specific (first mention).",
+              "children": [
+                { "label": "a", "detail": "Before a consonant sound (a teacher, a cookbook, a fantastic cook)" },
+                { "label": "an", "detail": "Before a vowel sound (an unlucky number)" }
+              ]
+            },
+            {
+              "label": "Use the",
+              "detail": "Specific noun (singular or plural), second mention, or superlative.",
+              "children": [
+                { "label": "Specific", "detail": "the test, the answers, the teachers at this school" },
+                { "label": "Second Mention", "detail": "a pilot → the pilot" },
+                { "label": "Superlative", "detail": "the best cook, the most interesting movie" }
+              ]
+            },
+            {
+              "label": "Use Ø (No Article)",
+              "detail": "Nonspecific plural nouns, non-count nouns, abstract nouns, or general categories.",
+              "children": [
+                { "label": "Non-count / Plural", "detail": "spaghetti, fried fish, beans, seafood, sugar" },
+                { "label": "Abstract / Category", "detail": "Learning is fun; Computers are found..." }
+              ]
+            }
+          ],
+          "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+        },
+        {
+          "type": "table",
+          "caption": "Unit 5 Words to Know (Complete 24-Word List, pp. 86–95; AW = Academic Word)",
+          "headers": ["Word (Part of Speech)", "Book Definition", "Arabic Meaning"],
+          "rows": [
+            ["adapt (v) [AW]", "to change", "يتكيّف / يتأقلم"],
+            ["apply (v)", "to ask for", "يتقدم بطلب"],
+            ["attempt (v)", "to try", "يحاول"],
+            ["available (adj) [AW]", "easy to find", "متاح / متوفر"],
+            ["complicated (adj)", "difficult, complex", "معقّد"],
+            ["contest (n)", "a competition", "مسابقة"],
+            ["current (adj)", "happening now", "حالي / راهن"],
+            ["former (adj)", "previous", "سابق"],
+            ["guard (v)", "to protect; to watch carefully", "يحرس / يحمي"],
+            ["harsh (adj)", "difficult; severe", "قاسٍ / شديد"],
+            ["hide (v)", "to make oneself difficult to see", "يختبئ / يخفي"],
+            ["increase (v)", "to go up in number, amount", "يزداد / يرفع"],
+            ["narrow (adj)", "having a very small space; the opposite of wide", "ضيّق"],
+            ["ought to (aux v)", "should", "ينبغي أن"],
+            ["pour (v)", "to move liquid or other contents from one container to another", "يسكب / يصبّ"],
+            ["relative (n)", "a family member", "قريب (من العائلة)"],
+            ["remarkable (adj)", "amazing; extraordinary", "مذهل / لافت للنظر"],
+            ["score (v)", "to earn points in a game", "يسجل نقاطاً / هدفاً"],
+            ["site (n) [AW]", "a place; a location", "موقع / مكان"],
+            ["spill (v)", "to cause or allow liquid to fall from a container", "ينسكب / يريق"],
+            ["spot (n)", "a place; a location", "بقعة / مكان"],
+            ["spread (v)", "move from one person to another", "ينتشر / ينقل"],
+            ["stir (v)", "to mix the contents of a liquid", "يُحرّك / يخلط سائلاً"],
+            ["submit (v) [AW]", "to send", "يُقدّم / يُرسل (طلباً أو واجباً)"]
+          ],
+          "rowsAr": [
+            ["adapt (فعل) [كلمة أكاديمية]", "يتغير ليتلاءم", "يتكيّف / يتأقلم"],
+            ["apply (فعل)", "يطلب (تقديماً لجامعة أو وظيفة)", "يتقدم بطلب"],
+            ["attempt (فعل)", "يحاول", "يحاول"],
+            ["available (صفة) [كلمة أكاديمية]", "سهل الإيجاد / متوفر", "متاح / متوفر"],
+            ["complicated (صفة)", "صعب، معقد", "معقّد"],
+            ["contest (اسم)", "منافسة", "مسابقة"],
+            ["current (صفة)", "يحدث الآن", "حالي / راهن"],
+            ["former (صفة)", "سابق", "سابق"],
+            ["guard (فعل)", "يحمي؛ يراقب بعناية", "يحرس / يحمي"],
+            ["harsh (صفة)", "صعب؛ قاسٍ", "قاسٍ / شديد"],
+            ["hide (فعل)", "يجعل نفسه صعب الرؤية", "يختبئ / يخفي"],
+            ["increase (فعل)", "يرتفع في العدد أو الكمية", "يزداد / يرفع"],
+            ["narrow (صفة)", "ذو مساحة صغيرة جداً؛ عكس واسع", "ضيّق"],
+            ["ought to (فعل مساعد)", "ينبغي (بمعنى should)", "ينبغي أن"],
+            ["pour (فعل)", "ينقل سائلاً من وعاء إلى آخر", "يسكب / يصبّ"],
+            ["relative (اسم)", "فرد من العائلة", "قريب (من العائلة)"],
+            ["remarkable (صفة)", "مدهش؛ استثنائي", "مذهل / لافت للنظر"],
+            ["score (فعل)", "يكسب نقاطاً في لعبة", "يسجل نقاطاً / هدفاً"],
+            ["site (اسم) [كلمة أكاديمية]", "مكان؛ موقع", "موقع / مكان"],
+            ["spill (فعل)", "يتسبب بسقوط سائل من وعاء", "ينسكب / يريق"],
+            ["spot (اسم)", "مكان؛ موقع", "بقعة / مكان"],
+            ["spread (فعل)", "ينتقل من شخص إلى آخر", "ينتشر / ينقل"],
+            ["stir (فعل)", "يخلط محتويات سائل", "يُحرّك / يخلط سائلاً"],
+            ["submit (فعل) [كلمة أكاديمية]", "يرسل / يسلم", "يُقدّم / يُرسل"]
+          ],
+          "src": [
+            { "file": "evolve2-f05", "page": 86, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 88, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 89, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 92, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 93, "unit": "Unit 5" },
+            { "file": "evolve2-f05", "page": 95, "unit": "Unit 5" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Without a doubt, my grandmother is ____ best cook in the world. (Activity 8, p. 95)",
+          "qAr": "بلا شك، جدتي هي ____ أفضل طاهية في العالم. (النشاط 8، ص 95)",
+          "answers": ["the"],
+          "explain": "Use 'the' before a superlative form ('the best cook').",
+          "explainAr": "نستخدم أداة التعريف «the» قبل صيغة التفضيل (the best cook).",
+          "src": { "file": "evolve2-f05", "page": 95, "unit": "Unit 5" }
+        },
+        {
+          "id": "c11",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Choose the correct option: '____ is fun.' (abstract noun, p. 94)",
+          "qAr": "اختر الإجابة الصحيحة: «____ is fun.» (اسم معنوي مجرد، ص 94)",
+          "options": ["Learning", "The learning", "A learning", "An learning"],
+          "optionsAr": ["Learning (بدون أداة)", "The learning", "A learning", "An learning"],
+          "answer": 0,
+          "explain": "Rule 6 on page 94: Do not use an article with abstract nouns ('Learning is fun.').",
+          "explainAr": "القاعدة 6 في صفحة 94: لا نستخدم أداة تعريف أو تنكير مع الأسماء المعنوية المجردة («Learning is fun.»).",
+          "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+        },
+        {
+          "id": "c12",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which of the following Unit 5 words are marked as Academic Words (AW) on page 95?",
+          "qAr": "أي من كلمات الوحدة 5 التالية مميّزة ككلمات أكاديمية (AW) في صفحة 95؟",
+          "options": [
+            "adapt, available, site, submit",
+            "pour, spill, stir, score",
+            "guard, hide, narrow, spot",
+            "apply, attempt, former, harsh"
+          ],
+          "optionsAr": [
+            "adapt, available, site, submit",
+            "pour, spill, stir, score",
+            "guard, hide, narrow, spot",
+            "apply, attempt, former, harsh"
+          ],
+          "answer": 0,
+          "explain": "On page 95, the four words tagged with [AW] are adapt (v), available (adj), site (n), and submit (v).",
+          "explainAr": "في صفحة 95، الكلمات الأربع المميّزة بعلامة [AW] هي: adapt و available و site و submit.",
+          "src": { "file": "evolve2-f05", "page": 95, "unit": "Unit 5" }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Four Features of a Good Paragraph (p. 86):** (1) indented first line, (2) topic sentence stating the main idea, (3) all sentences relate to the main idea, (4) logical concluding sentence.",
+        "**Mechanics Review (pp. 89, 91, 99):** Capitalize proper nouns (not common nouns), fix comma splices and fragments, use commas after introductory clauses/transitions and in lists of 3+ items, and omit commas before mid-sentence *because*.",
+        "**Maintaining Paragraph Unity (pp. 91–94):** Check every supporting sentence against the controlling idea in the topic sentence; delete off-topic sentences.",
+        "**Articles (p. 94):** Use `a/an` for nonspecific singular count nouns; `the` for specific nouns, second mentions, and superlatives; **no article (`Ø`)** for nonspecific plural nouns, non-count nouns, abstract nouns, and general categories.",
+        "**Test Prep Tip (p. 101):** Avoid vague/general statements; support your points with specific examples."
+      ],
+      "itemsAr": [
+        "**الخصائص الأربع للفقرة الجيدة (ص 86):** (1) مسافة بادئة للسطر الأول، (2) جملة رئيسية توضح الفكرة الأساسية، (3) ارتباط كل الجمل بالفكرة الرئيسية، (4) جملة ختامية منطقية.",
+        "**مراجعة الترقيم (ص 89، 91، 99):** اكتب أسماء العلم بأحرف كبيرة لا الأسماء العامة، صحّح أخطاء Comma Splice و Fragments، ضع فاصلة بعد الجمل الافتتاحية وأدوات الربط وفي التعداد، ولا تضع فاصلة قبل *because* في وسط الجملة.",
+        "**وحدة الفقرة (ص 91–94):** اختبر كل جملة داعمة مقابل الفكرة المتحكمة واحذف أي جملة خارجة عن الموضوع.",
+        "**أدوات التعريف والتنكير (ص 94):** استخدم `a/an` للمفرد المعدود غير المحدد؛ و`the` للمحدد والذكر الثاني والتفضيل؛ و**بدون أداة (`Ø`)** للجمع غير المحدد وغير المعدود والأسماء المعنوية والفئات العامة.",
+        "**نصيحة الاختبار (ص 101):** تجنب العبارات العامة جداً وقدّم أمثلة محددة."
+      ],
+      "src": { "file": "evolve2-f05", "page": "86-101", "unit": "Unit 5" }
+    }
+  ],
+  "glossary": [
+    { "term": "Paragraph Unity", "def": "The quality of a paragraph in which every supporting sentence relates directly to the controlling idea in the topic sentence.", "ar": "وحدة الفقرة", "src": { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" } },
+    { "term": "Indefinite Article (a / an)", "def": "Used before a singular count noun that is not specific ('a' before a consonant sound; 'an' before a vowel sound).", "ar": "أداة التنكير (a / an)", "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" } },
+    { "term": "Definite Article (the)", "def": "Used for a specific singular or plural noun, for the second/subsequent mention of something, and with superlative forms.", "ar": "أداة التعريف (the)", "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" } },
+    { "term": "Zero Article (Ø)", "def": "Using no article before nonspecific plural nouns, non-count nouns, abstract nouns, or plural count nouns naming a category.", "ar": "عدم استخدام أداة (Ø)", "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" } },
+    { "term": "adapt (v) [AW]", "def": "To change.", "ar": "يتكيّف / يتأقلم", "src": { "file": "evolve2-f05", "page": 92, "unit": "Unit 5" } },
+    { "term": "available (adj) [AW]", "def": "Easy to find.", "ar": "متاح / متوفر", "src": { "file": "evolve2-f05", "page": 92, "unit": "Unit 5" } },
+    { "term": "complicated (adj)", "def": "Difficult, complex.", "ar": "معقّد", "src": { "file": "evolve2-f05", "page": 93, "unit": "Unit 5" } },
+    { "term": "current (adj)", "def": "Happening now.", "ar": "حالي / راهن", "src": { "file": "evolve2-f05", "page": 93, "unit": "Unit 5" } },
+    { "term": "former (adj)", "def": "Previous.", "ar": "سابق", "src": { "file": "evolve2-f05", "page": 86, "unit": "Unit 5" } },
+    { "term": "harsh (adj)", "def": "Difficult; severe.", "ar": "قاسٍ / شديد", "src": { "file": "evolve2-f05", "page": 92, "unit": "Unit 5" } },
+    { "term": "ought to (aux v)", "def": "Should.", "ar": "ينبغي أن", "src": { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" } },
+    { "term": "remarkable (adj)", "def": "Amazing; extraordinary.", "ar": "مذهل / لافت للنظر", "src": { "file": "evolve2-f05", "page": 92, "unit": "Unit 5" } },
+    { "term": "site (n) [AW]", "def": "A place; a location.", "ar": "موقع / مكان", "src": { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" } },
+    { "term": "submit (v) [AW]", "def": "To send.", "ar": "يُقدّم / يُرسل", "src": { "file": "evolve2-f05", "page": 86, "unit": "Unit 5" } }
+  ],
+  "dontForget": [
+    {
+      "text": "Always check the **4 features**: indented first line, topic sentence with controlling idea, unified supporting sentences, and logical concluding sentence.",
+      "ar": "تحقق دائماً من **الخصائص الأربع**: مسافة بادئة، جملة رئيسية بفكرة متحكمة، جمل داعمة مترابطة، وجملة ختامية منطقية.",
+      "src": { "file": "evolve2-f05", "page": 86, "unit": "Unit 5" }
+    },
+    {
+      "text": "Use **`the`** for the **second mention** of a noun (*a pilot → the pilot*) and before **superlatives** (*the best, the most interesting*).",
+      "ar": "استخدم **`the`** عند **الذكر الثاني** للاسم (*a pilot ← the pilot*) وقبل **صيغ التفضيل** (*the best, the most interesting*).",
+      "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+    },
+    {
+      "text": "Use **no article (`Ø`)** with **abstract nouns** (*Learning is fun*), **non-count nouns** (*sugar, seafood, spaghetti*), and **general plural categories** (*Computers are found...*).",
+      "ar": "لا تستخدم أداة (**`Ø`**) مع **الأسماء المعنوية** (*Learning is fun*) و**الأسماء غير المعدودة** (*sugar, seafood, spaghetti*) و**الفئات العامة بالجمع** (*Computers are found...*).",
+      "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+    },
+    {
+      "text": "Put a **comma** after introductory clauses (*If you go to California,*) and transitions (*First, Finally, Unfortunately, For example,*), but **NOT** before mid-sentence *because*.",
+      "ar": "ضع **فاصلة** بعد الجمل الافتتاحية وأدوات الربط (*First, Finally, Unfortunately, For example,*)، ولكن **لا تضعها** قبل *because* في وسط الجملة.",
+      "src": { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" }
+    },
+    {
+      "text": "Capitalize **proper nouns** (*United States, Lake Okeechobee, Everglades*), never common nouns (*a goalie*).",
+      "ar": "اكتب **أسماء العلم** بأحرف كبيرة (*United States, Lake Okeechobee, Everglades*)، ولا تفعل ذلك مع الأسماء العامة (*a goalie*).",
+      "src": [
+        { "file": "evolve2-f05", "page": 89, "unit": "Unit 5" },
+        { "file": "evolve2-f05", "page": 99, "unit": "Unit 5" }
+      ]
+    },
+    {
+      "text": "Avoid overly general statements in exams; replace vague claims with **specific examples and details**.",
+      "ar": "تجنب العبارات العامة جداً في الاختبارات، واستبدلها **بأمثلة وتفاصيل محددة**.",
+      "src": { "file": "evolve2-f05", "page": 101, "unit": "Unit 5" }
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Choose the correct article: 'Flight 226 from Miami to Tokyo has a pilot and two copilots. ____ pilot has more than 10 years of experience.'",
+      "qAr": "اختر الأداة الصحيحة: «Flight 226 from Miami to Tokyo has a pilot and two copilots. ____ pilot has more than 10 years of experience.»",
+      "options": ["The", "A", "An", "Ø (no article)"],
+      "optionsAr": ["The", "A", "An", "Ø (بدون أداة)"],
+      "answer": 0,
+      "explain": "Use 'the' for the second (or subsequent) time you talk about something ('a pilot' → 'The pilot') (p. 94).",
+      "explainAr": "نستخدم «the» عند الذكر الثاني للشيء نفسه («a pilot» ← «The pilot») (ص 94).",
+      "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+    },
+    {
+      "id": "q2",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Choose the correct article: '____ are found in many American homes.' (talking about a category of things, p. 94)",
+      "qAr": "اختر الأداة الصحيحة: «____ are found in many American homes.» (الحديث عن فئة عامة من الأشياء، ص 94)",
+      "options": ["Computers", "The computers", "A computer", "An computers"],
+      "optionsAr": ["Computers (بدون أداة)", "The computers", "A computer", "An computers"],
+      "answer": 0,
+      "explain": "Rule 7 (p. 94): To talk about a category of things, use a plural count noun without 'the'.",
+      "explainAr": "القاعدة 7 (ص 94): للحديث عن فئة عامة من الأشياء، نستخدم اسم الجمع المعدود بدون «the».",
+      "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Choose the correct articles for Paragraph 5.11 (p. 95): 'Many people say that their mother or grandmother can cook ____ spaghetti, ____ fried fish, or ____ beans really well.'",
+      "qAr": "اختر الأدوات الصحيحة في الفقرة 5.11 (ص 95): «...can cook ____ spaghetti, ____ fried fish, or ____ beans really well.»",
+      "options": [
+        "Ø / Ø / Ø (no articles)",
+        "the / the / the",
+        "a / a / a",
+        "a / the / Ø"
+      ],
+      "optionsAr": [
+        "Ø / Ø / Ø (بدون أدوات)",
+        "the / the / the",
+        "a / a / a",
+        "a / the / Ø"
+      ],
+      "answer": 0,
+      "explain": "'spaghetti' and 'fried fish' are non-count nouns and 'beans' is a nonspecific plural noun, so none of them take an article (pp. 94–95).",
+      "explainAr": "«spaghetti» و«fried fish» أسماء غير معدودة و«beans» جمع غير محدد، لذا لا نستخدم أي أداة قبلها (ص 94–95).",
+      "src": { "file": "evolve2-f05", "page": "94-95", "unit": "Unit 5" }
+    },
+    {
+      "id": "q4",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Many people believe 13 is ____ unlucky number. (p. 94)",
+      "qAr": "يعتقد كثير من الناس أن 13 هو ____ رقم غير محظوظ. (ص 94)",
+      "answers": ["an"],
+      "explain": "Use 'an' before a singular count noun starting with a vowel sound ('an unlucky number').",
+      "explainAr": "نستخدم «an» قبل الاسم المفرد المعدود الذي يبدأ بصوت متحرك («an unlucky number»).",
+      "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Sometimes she uses ____ cookbook, but most of the time she cooks from memory. (Paragraph 5.11, p. 95)",
+      "qAr": "أحياناً تستخدم ____ كتاب طبخ، ولكن في معظم الأوقات تطبخ من الذاكرة. (الفقرة 5.11، ص 95)",
+      "answers": ["a"],
+      "explain": "'cookbook' is a nonspecific singular count noun starting with a consonant sound, so it takes 'a'.",
+      "explainAr": "«cookbook» اسم مفرد معدود غير محدد يبدأ بصوت ساكن، لذا نستخدم «a».",
+      "src": { "file": "evolve2-f05", "page": 95, "unit": "Unit 5" }
+    },
+    {
+      "id": "q6",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "What is the difference between 'Teachers are friendly.' and 'The teachers are friendly.' (p. 94)?",
+      "qAr": "ما الفرق بين «Teachers are friendly.» و«The teachers are friendly.» (ص 94)؟",
+      "options": [
+        "'Teachers' refers to teachers everywhere (general); 'The teachers' refers to the teachers at a particular school (specific).",
+        "'Teachers' is singular; 'The teachers' is plural.",
+        "'The teachers' is grammatically incorrect.",
+        "There is no difference in meaning."
+      ],
+      "optionsAr": [
+        "«Teachers» تشير إلى المعلمين في كل مكان (عام)؛ و«The teachers» تشير إلى معلمي مدرسة معينة (محدد).",
+        "«Teachers» مفرد و«The teachers» جمع.",
+        "«The teachers» خاطئة نحوياً.",
+        "لا يوجد فرق في المعنى."
+      ],
+      "answer": 0,
+      "explain": "Page 94 Compare section explicitly contrasts general ('teachers everywhere') vs. specific ('the teachers at a particular school').",
+      "explainAr": "يقارن قسم Compare في صفحة 94 صراحةً بين العام («المعلمون في كل مكان») والمحدد («معلمو مدرسة معينة»).",
+      "src": { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" }
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "In Paragraph 5.4 ('How Hockey Is Played', p. 89), which correction fixes the capitalization error in 'a special player called a Goalie guards the goal'?",
+      "qAr": "في الفقرة 5.4 (ص 89)، ما التصحيح الصحيح لخطأ الأحرف الكبيرة في «a special player called a Goalie guards the goal»؟",
+      "options": [
+        "Change 'Goalie' to lowercase 'goalie'",
+        "Capitalize 'Guards'",
+        "Capitalize 'Goal'",
+        "Change 'a' to 'A'"
+      ],
+      "optionsAr": [
+        "تحويل «Goalie» إلى حرف صغير «goalie»",
+        "كتابة «Guards» بحرف كبير",
+        "كتابة «Goal» بحرف كبير",
+        "تحويل «a» إلى «A»"
+      ],
+      "answer": 0,
+      "explain": "'goalie' is a common noun, not a proper noun, so it should not be capitalized.",
+      "explainAr": "«goalie» اسم عام وليس اسم علم، لذا لا يُكتب بحرف كبير.",
+      "src": { "file": "evolve2-f05", "page": 89, "unit": "Unit 5" }
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "In Paragraph 5.12 ('The Florida Everglades', p. 99), which verb form is correct in: 'Even worse, man-made dams and canals ____ flooding'?",
+      "qAr": "في الفقرة 5.12 (ص 99)، ما صيغة الفعل الصحيحة في: «Even worse, man-made dams and canals ____ flooding»؟",
+      "options": ["prevent", "prevents", "preventing", "is preventing"],
+      "optionsAr": ["prevent", "prevents", "preventing", "is preventing"],
+      "answer": 0,
+      "explain": "The compound subject 'man-made dams and canals' is plural, so it takes the base plural verb 'prevent' (not 'prevents').",
+      "explainAr": "الفاعل المركب «man-made dams and canals» جمع، لذا يأخذ الفعل بصيغة الجمع «prevent» وليس «prevents».",
+      "src": { "file": "evolve2-f05", "page": 99, "unit": "Unit 5" }
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "In Paragraph 5.12 (p. 99), which preposition correctly follows 'consists' in: 'The Everglades region consists ____ a huge area of very wet land'?",
+      "qAr": "في الفقرة 5.12 (ص 99)، أي حرف جر يأتي بعد «consists» في: «The Everglades region consists ____ a huge area of very wet land»؟",
+      "options": ["of", "in", "at", "for"],
+      "optionsAr": ["of", "in", "at", "for"],
+      "answer": 0,
+      "explain": "The correct collocation is 'consist of' (the margin note asks 'consist in? consist of?').",
+      "explainAr": "التركيب الصحيح هو «consist of» (يتكون من).",
+      "src": { "file": "evolve2-f05", "page": 99, "unit": "Unit 5" }
+    },
+    {
+      "id": "q10",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "understanding",
+      "q": "In Paragraph 5.12 (p. 99), 'Only time will tell' should be changed to 'Only the time will tell'.",
+      "qAr": "في الفقرة 5.12 (ص 99)، يجب تغيير «Only time will tell» إلى «Only the time will tell».",
+      "answer": false,
+      "whyWrong": "'time' here is a general non-count/abstract noun, so no article is used ('Only time will tell').",
+      "explain": "No article is used before abstract/non-count nouns in general statements ('Only time will tell').",
+      "explainAr": "لا تُستخدم أداة تعريف قبل الأسماء المعنوية أو غير المعدودة بالمعنى العام، لذا «Only time will tell» صحيحة.",
+      "src": [
+        { "file": "evolve2-f05", "page": 94, "unit": "Unit 5" },
+        { "file": "evolve2-f05", "page": 99, "unit": "Unit 5" }
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "In Paragraph 5.9 ('Keeping Score in Tennis', p. 93), which sentence best fills the blank after 'In most sports, the points are numbered in a very simple and usual order: 1, 2, 3, etc. ____ However, in tennis, the first point in a game is 15...'?",
+      "qAr": "في الفقرة 5.9 (ص 93)، أي جملة تملأ الفراغ بأفضل شكل بعد «في معظم الرياضات، تُرقّم النقاط بترتيب بسيط: 1، 2، 3...»؟",
+      "options": [
+        "In baseball, for example, the first score is 1, the second is 2, etc.",
+        "Therefore, a typical match score might be 6–4, 6–2.",
+        "The history of the game of tennis is also very complicated, so the scoring system is different.",
+        "Tennis is played on grass, clay, or hard courts."
+      ],
+      "optionsAr": [
+        "في لعبة البيسبول، على سبيل المثال، النقطة الأولى هي 1، والثانية هي 2، وهكذا.",
+        "لذلك، قد تكون نتيجة المباراة النموذجية 6–4، 6–2.",
+        "تاريخ لعبة التنس معقد جداً أيضاً، لذا فإن نظام التسجيل مختلف.",
+        "تُلعب التنس على الملاعب العشبية أو الترابية أو الصلبة."
+      ],
+      "answer": 0,
+      "explain": "Option a (book option b) directly illustrates 'In most sports, the points are numbered 1, 2, 3' right before contrasting it with tennis ('However, in tennis...').",
+      "explainAr": "تعطي مثالاً مباشراً على الترقيم البسيط (1، 2، 3) في الرياضات الأخرى قبل الانتقال للمقارنة مع التنس بـ «However, in tennis...».",
+      "src": { "file": "evolve2-f05", "page": 93, "unit": "Unit 5" }
+    },
+    {
+      "id": "q12",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Put the steps for applying to a college or university from Paragraph 5.1 (p. 86) in the correct sequence.",
+      "qAr": "رتّب خطوات التقديم للكلية أو الجامعة الواردة في الفقرة 5.1 (ص 86) بالترتيب الصحيح.",
+      "items": [
+        "First, make a list of schools you are interested in (and shorten it to five or six).",
+        "Next, find out the requirements for each school and organize records and letters of recommendation.",
+        "Third, fill out the application (and essay if required) for each school on the list.",
+        "Finally, visit the schools you hope to attend."
+      ],
+      "explain": "Paragraph 5.1 organizes its supporting sentences clearly with sequence signals: First → The next step → The third step → The final step.",
+      "explainAr": "تنظم الفقرة 5.1 الجمل الداعمة بوضوح باستخدام إشارات التسلسل: First ← The next step ← The third step ← The final step.",
+      "src": { "file": "evolve2-f05", "page": 86, "unit": "Unit 5" }
+    },
+    {
+      "id": "q13",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 5 vocabulary word with its book definition.",
+      "qAr": "طابق كل كلمة من مفردات الوحدة 5 مع تعريفها في الكتاب.",
+      "pairs": [
+        { "left": "submit (v)", "right": "to send" },
+        { "left": "harsh (adj)", "right": "difficult; severe" },
+        { "left": "ought to (aux v)", "right": "should" },
+        { "left": "spill (v)", "right": "to cause or allow liquid to fall from a container" },
+        { "left": "spread (v)", "right": "move from one person to another" }
+      ],
+      "explain": "All five definitions come directly from Unit 5 'Words to Know' boxes (pp. 86, 88, 89, 91, 92).",
+      "explainAr": "تأتي جميع التعريفات الخمسة مباشرة من صناديق «Words to Know» في الوحدة 5 (ص 86، 88، 89، 91، 92).",
+      "src": [
+        { "file": "evolve2-f05", "page": 86, "unit": "Unit 5" },
+        { "file": "evolve2-f05", "page": 88, "unit": "Unit 5" },
+        { "file": "evolve2-f05", "page": 89, "unit": "Unit 5" },
+        { "file": "evolve2-f05", "page": 91, "unit": "Unit 5" },
+        { "file": "evolve2-f05", "page": 92, "unit": "Unit 5" }
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 5 word with its synonym or definition from the book.",
+      "qAr": "طابق كل كلمة من الوحدة 5 مع مرادفها أو تعريفها من الكتاب.",
+      "pairs": [
+        { "left": "former (adj)", "right": "previous" },
+        { "left": "contest (n)", "right": "a competition" },
+        { "left": "relative (n)", "right": "a family member" },
+        { "left": "narrow (adj)", "right": "having a very small space; opposite of wide" },
+        { "left": "remarkable (adj)", "right": "amazing; extraordinary" }
+      ],
+      "explain": "These definitions appear in Unit 5 'Words to Know' boxes (pp. 86, 92, 95).",
+      "explainAr": "ترد هذه التعريفات في صناديق «Words to Know» في الوحدة 5 (ص 86، 92، 95).",
+      "src": [
+        { "file": "evolve2-f05", "page": 86, "unit": "Unit 5" },
+        { "file": "evolve2-f05", "page": 92, "unit": "Unit 5" },
+        { "file": "evolve2-f05", "page": 95, "unit": "Unit 5" }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "recall",
+      "q": "The verb ____ means 'to mix the contents of a liquid' (p. 89).",
+      "qAr": "الفعل ____ يعني «يخلط محتويات سائل» (ص 89).",
+      "answers": ["stir"],
+      "explain": "Page 89 defines 'stir: (v) to mix the contents of a liquid' and 'pour: (v) to move liquid or other contents from one container to another'.",
+      "explainAr": "تعرّف صفحة 89 الفعل «stir» بأنه خلط محتويات سائل، والفعل «pour» بأنه سكب السائل من وعاء إلى آخر.",
+      "src": { "file": "evolve2-f05", "page": 89, "unit": "Unit 5" }
+    },
+    {
+      "id": "q16",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "applied",
+      "q": "Unscramble this sentence from Activity 13 (p. 98) and add commas where needed: 'in the United States / not great / cat owners / the difference is / dog owners outnumber / but'",
+      "qAr": "رتّب كلمات هذه الجملة من النشاط 13 (ص 98) وأضف الفواصل عند الحاجة: «in the United States / not great / cat owners / the difference is / dog owners outnumber / but»",
+      "answer": "In the United States, dog owners outnumber cat owners, but the difference is not great.",
+      "answerAr": "In the United States, dog owners outnumber cat owners, but the difference is not great.",
+      "keywords": ["In the United States", "dog owners outnumber cat owners", "but the difference is not great"],
+      "explain": "Place a comma after the introductory prepositional phrase ('In the United States,') and before the coordinating conjunction ', but' joining the two independent clauses.",
+      "explainAr": "نضع فاصلة بعد العبارة الافتتاحية «In the United States,» وفاصلة قبل أداة الربط «, but» التي تربط الجملتين المستقلتين.",
+      "src": { "file": "evolve2-f05", "page": 98, "unit": "Unit 5" }
+    }
+  ]
+}

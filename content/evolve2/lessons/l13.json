@@ -1,0 +1,1092 @@
+{
+  "id": "l13",
+  "subjectId": "evolve2",
+  "title": "GW2 Unit 4: Supporting & Concluding Sentences, Pronouns, Fragments & Run-Ons",
+  "titleAr": "GW2 الوحدة 4: الجمل الداعمة والختامية، الضمائر، الجمل الناقصة، والجمل المتداخلة",
+  "intro": [
+    {
+      "type": "p",
+      "text": "This lesson covers **Unit 4: Supporting and Concluding Sentences** from *Great Writing 2: Great Paragraphs (5th Edition)* (pp. 62–83). You will learn what **supporting sentences** are and their six goals, how to **avoid unrelated information**, how to **use pronouns in place of key nouns**, how to fix **sentence fragments**, **run-on sentences**, and **comma splices**, how to write effective **concluding sentences** with transitions, and all Unit 4 **Words to Know**.",
+      "ar": "يغطي هذا الدرس **الوحدة الرابعة: الجمل الداعمة والختامية** من كتاب *Great Writing 2: Great Paragraphs (الطبعة الخامسة)* (ص 62–83). ستتعلم ماهية **الجمل الداعمة** وأهدافها الستة، وكيفية **تجنب المعلومات غير ذات الصلة**، و**استخدام الضمائر بدلاً من تكرار الأسماء الرئيسية**، وكيفية تصحيح **الجمل الناقصة (Fragments)** و**الجمل المتداخلة (Run-Ons)** و**ربط الجمل بفاصلة فقط (Comma Splices)**، وكتابة **الجمل الختامية** مع أدوات الربط الانتقالية، إلى جانب مفردات الوحدة الرابعة.",
+      "src": { "file": "evolve2-f05", "page": "62-83", "unit": "Unit 4" }
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "What Are Supporting Sentences? & Their Goals",
+      "titleAr": "ما هي الجمل الداعمة؟ وما أهدافها؟",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Supporting Sentences",
+          "text": "**Supporting sentences** give information that explains and expands on the topic sentence. They provide the details of the paragraph and answer questions such as *Who? What? Where? When? Why?* and *How?*. The **controlling idea** in the topic sentence guides the content of your supporting sentences.",
+          "ar": "**الجمل الداعمة (Supporting sentences)** تقدم معلومات تشرح وتوسّع الجملة الرئيسية (Topic Sentence). فهي توفر تفاصيل الفقرة وتجيب عن أسئلة مثل *من؟ ماذا؟ أين؟ متى؟ لماذا؟* و*كيف؟*. وتوجّه **الفكرة المتحكمة (Controlling Idea)** في الجملة الرئيسية محتوى الجمل الداعمة.",
+          "src": { "file": "evolve2-f05", "page": 64, "unit": "Unit 4" }
+        },
+        {
+          "type": "p",
+          "text": "Good writers think about questions readers will ask after reading the topic sentence. Supporting sentences have different goals, and writers use them to **explain**, **describe**, **give reasons**, **give facts**, **give examples**, or **define**.",
+          "ar": "يفكر الكتّاب الجيدون في الأسئلة التي قد يطرحها القراء بعد قراءة الجملة الرئيسية. وللجمل الداعمة أهداف متعددة، إذ يستخدمها الكتّاب لـ **الشرح**، أو **الوصف**، أو **تقديم الأسباب**، أو **تقديم الحقائق**، أو **تقديم الأمثلة**، أو **التعريف**.",
+          "src": { "file": "evolve2-f05", "page": 67, "unit": "Unit 4" }
+        },
+        {
+          "type": "diagram",
+          "kind": "cards",
+          "title": "What Do Supporting Sentences Do? (6 Goals & Book Examples)",
+          "items": [
+            {
+              "label": "1. Explain",
+              "detail": "Clarifies why or how something happened. Book example: \"When she was 10 years old, her family left their farm for economic reasons.\""
+            },
+            {
+              "label": "2. Describe",
+              "detail": "Gives sensory or physical details. Book example: \"They lived in a beautiful three-story castle in the middle of the forest.\""
+            },
+            {
+              "label": "3. Give Reasons",
+              "detail": "States causes or motivations. Book example: \"Some people quit their jobs because of the difficult working conditions.\""
+            },
+            {
+              "label": "4. Give Facts",
+              "detail": "Provides verifiable data or statistics. Book example: \"More than 10 percent of this university's student population is international.\""
+            },
+            {
+              "label": "5. Give Examples",
+              "detail": "Illustrates a point with specific instances. Book example: \"For example, California is the top producer of peaches, grapes, and strawberries.\""
+            },
+            {
+              "label": "6. Define",
+              "detail": "Explains the meaning of a term or concept. Book example: \"Gumbo is a thick soup made of seafood and meat served over rice.\""
+            }
+          ],
+          "src": { "file": "evolve2-f05", "page": 67, "unit": "Unit 4" }
+        },
+        {
+          "type": "example",
+          "title": "Model Paragraph 4.1: A Great Tourist Destination",
+          "text": "**Topic Sentence:** Although New York and Boston attract millions of tourists, one of the best cities to visit in the eastern United States is Washington, D.C.\n**Supporting Sentences:**\n• *First, Washington has some of the most interesting landmarks in the country.* (Lincoln Memorial, Jefferson Memorial, Washington Monument, White House)\n• *Second, Washington has wonderful museums that are free to visit.* (Smithsonian Institution)\n• *Finally, Georgetown is a historic area in the northwest part of Washington that has shopping, restaurants, and entertainment for the whole family.*",
+          "ar": "**الجملة الرئيسية:** على الرغم من أن نيويورك وبوسطن تجذبان ملايين السياح، فإن واحدة من أفضل المدن للزيارة في شرق الولايات المتحدة هي واشنطن العاصمة.\n**الجمل الداعمة:**\n• *أولاً، تضم واشنطن بعضاً من أكثر المعالم إثارة للاهتمام في البلاد* (نصب لينكولن، نصب جيفرسون، نصب واشنطن، البيت الأبيض).\n• *ثانياً، تحتوي واشنطن على متاحف رائعة مجانية للزيارة* (مؤسسة سميثسونيان).\n• *أخيراً، جورجتاون منطقة تاريخية في شمال غرب واشنطن تضم التسوق والمطاعم والترفيه للعائلة بأكملها.*",
+          "explain": "Every supporting sentence directly expands on the controlling idea ('one of the best cities to visit') by giving concrete reasons, facts, and examples.",
+          "explainAr": "كل جملة داعمة توسّع مباشرة الفكرة المتحكمة («واحدة من أفضل المدن للزيارة») من خلال تقديم أسباب وحقائق وأمثلة ملموسة.",
+          "src": { "file": "evolve2-f05", "page": 65, "unit": "Unit 4" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "What guides the content of the supporting sentences in a paragraph?",
+          "qAr": "ما الذي يوجّه محتوى الجمل الداعمة في الفقرة؟",
+          "options": [
+            "The controlling idea in the topic sentence",
+            "The title of the paragraph only",
+            "The transitional word in the last sentence",
+            "The number of pronouns in the paragraph"
+          ],
+          "optionsAr": [
+            "الفكرة المتحكمة في الجملة الرئيسية",
+            "عنوان الفقرة فقط",
+            "أداة الربط في الجملة الأخيرة",
+            "عدد الضمائر في الفقرة"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "The title names the topic briefly, but the controlling idea in the topic sentence guides the supporting content.",
+            "2": "Transitions help connect ideas; they do not determine the paragraph's content.",
+            "3": "Pronouns prevent repetition; they do not guide the main content."
+          },
+          "explain": "Unit 4 (p. 64) explicitly states: 'Remember that the controlling idea in the topic sentence guides the content of your supporting sentences.'",
+          "explainAr": "تنص الوحدة 4 (ص 64) صراحةً على أن الفكرة المتحكمة في الجملة الرئيسية هي التي توجّه محتوى الجمل الداعمة.",
+          "src": { "file": "evolve2-f05", "page": 64, "unit": "Unit 4" }
+        },
+        {
+          "id": "c2",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "Which goal of a supporting sentence is illustrated by: 'Gumbo is a thick soup made of seafood and meat served over rice.'?",
+          "qAr": "أي هدف من أهداف الجملة الداعمة توضحه الجملة: «Gumbo is a thick soup made of seafood and meat served over rice.»؟",
+          "options": ["Define", "Give reasons", "Give examples", "Give facts"],
+          "optionsAr": ["التعريف (Define)", "تقديم الأسباب", "تقديم الأمثلة", "تقديم الحقائق"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "It does not give a cause or reason with 'because'.",
+            "2": "It does not list specific instances with 'For example'.",
+            "3": "It defines what the dish 'gumbo' is rather than citing a statistic."
+          },
+          "explain": "On page 67, this sentence is the exact book example for the 'Define' goal.",
+          "explainAr": "في صفحة 67، تُعد هذه الجملة المثال الحرفي في الكتاب لهدف «التعريف» (Define).",
+          "src": { "file": "evolve2-f05", "page": 67, "unit": "Unit 4" }
+        },
+        {
+          "id": "c3",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Supporting sentences answer questions such as Who? What? Where? When? Why? and How?",
+          "qAr": "تجيب الجمل الداعمة عن أسئلة مثل: من؟ ماذا؟ أين؟ متى؟ لماذا؟ وكيف؟",
+          "answer": true,
+          "whyWrong": "Good writers actively think about these Wh- and How questions to provide details that explain and expand on the topic sentence.",
+          "explain": "Page 64 states that supporting sentences provide the details of the paragraph by answering Who? What? Where? When? Why? and How?",
+          "explainAr": "تذكر صفحة 64 أن الجمل الداعمة تقدم تفاصيل الفقرة بالإجابة عن أسئلة: من؟ ماذا؟ أين؟ متى؟ لماذا؟ وكيف؟",
+          "src": { "file": "evolve2-f05", "page": 64, "unit": "Unit 4" }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Avoiding Unrelated Information",
+      "titleAr": "تجنب المعلومات غير ذات الصلة",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sometimes writers include information that is not closely related to the topic. When this happens, **the paragraph does not read smoothly**, and **the reader might get confused** about the writer's message. Every sentence in a paragraph must connect to the **controlling idea** in the topic sentence.",
+          "ar": "أحياناً يضيف الكتّاب معلومات لا ترتبط ارتباطاً وثيقاً بالموضوع. عندما يحدث ذلك، **لا تُقرأ الفقرة بسلاسة** وقد **يرتبك القارئ** بشأن رسالة الكاتب. يجب أن ترتبط كل جملة في الفقرة بـ **الفكرة المتحكمة** في الجملة الرئيسية.",
+          "src": { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Spotting Unrelated Sentences in Unit 4 Paragraphs",
+          "columns": ["Topic Sentence / Controlling Idea", "Unrelated Sentence to Cross Out", "Why It Is Unrelated"],
+          "rows": [
+            {
+              "label": "Paragraph 4.4 (p. 69): Dining at Fresh Market",
+              "cells": [
+                "The menu at Fresh Market has five main dishes, which are simple but very delicious.",
+                "\"The food at Paul's Bistro is also very good.\"",
+                "Talks about a different restaurant instead of Fresh Market's five main dishes."
+              ]
+            },
+            {
+              "label": "Paragraph 4.7 (p. 71): Strict Parents",
+              "cells": [
+                "Fortunately, my parents were very strict with me when I was a child.",
+                "\"My father was an architect, and my mother was a housewife.\"",
+                "Mentions the parents' jobs, which does not show how they were strict."
+              ]
+            },
+            {
+              "label": "Paragraph 4.8 (p. 76): Adjusting to College Life",
+              "cells": [
+                "When I started college, I was surprised at the amount of studying that was necessary.",
+                "\"My favorite class in college was British History.\"",
+                "Names a favorite class rather than explaining the heavy amount of studying."
+              ]
+            },
+            {
+              "label": "Paragraph 4.9 (p. 76): Four Ways to Cook an Egg",
+              "cells": [
+                "There are at least four easy ways to cook an egg.",
+                "\"Some people believe that brown eggs taste better than white eggs.\"",
+                "Discusses egg color and taste, not a way to cook an egg."
+              ]
+            }
+          ],
+          "src": [
+            { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" },
+            { "file": "evolve2-f05", "page": 71, "unit": "Unit 4" },
+            { "file": "evolve2-f05", "page": 76, "unit": "Unit 4" }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "tip",
+          "title": "How to Test Every Supporting Sentence",
+          "text": "After drafting a paragraph, check each supporting sentence against the **controlling idea** in the topic sentence. Even if a sentence mentions the general topic (like eggs or parents), cross it out if it does not directly support the controlling idea.",
+          "ar": "بعد كتابة مسودة الفقرة، افحص كل جملة داعمة مقابل **الفكرة المتحكمة** في الجملة الرئيسية. حتى لو ذكرت الجملة الموضوع العام (مثل البيض أو الوالدين)، اشطبها إذا لم تدعم الفكرة المتحكمة مباشرة.",
+          "src": { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c4",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "In Paragraph 4.4 ('The menu at Fresh Market in downtown Springfield has five main dishes, which are simple but very delicious'), which sentence is UNRELATED?",
+          "qAr": "في الفقرة 4.4 («قائمة الطعام في Fresh Market تحتوي على خمسة أطباق رئيسية بسيطة ولذيذة جداً»)، أي جملة غير ذات صلة؟",
+          "options": [
+            "The food at Paul's Bistro is also very good.",
+            "My number one dish there is pasta with fresh vegetables.",
+            "My second favorite main dish is the spicy chicken and brown rice soup.",
+            "All three of these use the freshest ingredients and taste great."
+          ],
+          "optionsAr": [
+            "الطعام في مطعم Paul's Bistro جيد جداً أيضاً.",
+            "طبقي الأول هناك هو المعكرونة مع الخضار الطازجة.",
+            "طبقي الرئيسي الثاني المفضل هو حساء الدجاج الحار بالأرز البني.",
+            "تستخدم هذه الأطباق الثلاثة أطزج المكونات ومذاقها رائع."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Describes one of the five main dishes at Fresh Market.",
+            "2": "Describes the second main dish at Fresh Market.",
+            "3": "Supports the controlling idea that Fresh Market's dishes are delicious."
+          },
+          "explain": "Mentioning Paul's Bistro shifts focus to a different restaurant and breaks unity with the topic sentence about Fresh Market.",
+          "explainAr": "ذكر مطعم Paul's Bistro يحوّل التركيز إلى مطعم آخر ويكسر وحدة الفقرة التي تتحدث عن Fresh Market.",
+          "src": { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" }
+        },
+        {
+          "id": "c5",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "In Paragraph 4.7 ('Fortunately, my parents were very strict with me when I was a child'), why is 'My father was an architect, and my mother was a housewife.' unrelated?",
+          "qAr": "في الفقرة 4.7 («لحسن الحظ، كان والداي صارمين جداً معي في طفولتي»)، لماذا تُعد جملة «كان والدي مهندساً معمارياً وكانت والدتي ربة منزل» غير ذات صلة؟",
+          "options": [
+            "It describes the parents' occupations instead of showing how they were strict.",
+            "It is written in the past tense.",
+            "It uses a compound sentence structure.",
+            "It is too short to be a supporting sentence."
+          ],
+          "optionsAr": [
+            "لأنها تصف مهن الوالدين بدلاً من توضيح كيف كانا صارمين.",
+            "لأنها مكتوبة في الزمن الماضي.",
+            "لأنها تستخدم بنية الجملة المركبة.",
+            "لأنها قصيرة جداً لتكون جملة داعمة."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "The whole paragraph is in the past tense about childhood.",
+            "2": "Compound sentences are completely acceptable as supporting sentences.",
+            "3": "Sentence length does not determine relevance; connection to the controlling idea does."
+          },
+          "explain": "Even though the sentence mentions the writer's parents, their jobs do not support the controlling idea ('very strict').",
+          "explainAr": "على الرغم من أن الجملة تذكر والدي الكاتب، فإن وظيفتيهما لا تدعمان الفكرة المتحكمة («صارمين جداً»).",
+          "src": { "file": "evolve2-f05", "page": 71, "unit": "Unit 4" }
+        },
+        {
+          "id": "c6",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "If a sentence mentions the general topic of a paragraph (for example, eggs), it is always a good supporting sentence even if it ignores the controlling idea.",
+          "qAr": "إذا ذكرت الجملة الموضوع العام للفقرة (مثل البيض)، فإنها تكون دائماً جملة داعمة جيدة حتى لو تجاهلت الفكرة المتحكمة.",
+          "answer": false,
+          "whyWrong": "In Paragraph 4.9 ('Four Ways to Cook an Egg'), 'Some people believe that brown eggs taste better than white eggs' mentions eggs, yet it is unrelated because it does not describe a way to cook an egg.",
+          "explain": "Every supporting sentence must connect specifically to the controlling idea in the topic sentence, not just the broad topic.",
+          "explainAr": "يجب أن ترتبط كل جملة داعمة بالفكرة المتحكمة في الجملة الرئيسية تحديداً، وليس بالموضوع العام فقط.",
+          "src": { "file": "evolve2-f05", "page": 76, "unit": "Unit 4" }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Using Pronouns in Place of Key Nouns",
+      "titleAr": "استخدام الضمائر بدلاً من الأسماء الرئيسية",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Because a paragraph is about one topic, writers often repeat key nouns from the topic sentence in their supporting sentences. However, **too much repetition of the same nouns can sound awkward**. You can avoid repeating key nouns by using the correct **singular or plural pronoun**.",
+          "ar": "لأن الفقرة تتحدث عن موضوع واحد، غالباً ما يكرر الكتّاب الأسماء الرئيسية من الجملة الرئيسية في الجمل الداعمة. ومع ذلك، فإن **تكرار الأسماء نفسها كثيراً قد يبدو ركيكاً**. يمكنك تجنب التكرار باستخدام **الضمير المفرد أو الجمع الصحيح**.",
+          "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+        },
+        {
+          "type": "example",
+          "title": "Pronoun Reference & Consistency (p. 72)",
+          "text": "• **Person:** *my great-grandmother (Carla)* → **She** (*She came to the United States from Italy in 1911.*)\n• **Place:** *Washington, DC* → **It** (*It has some of the most interesting tourist spots in the country.*)\n• **Plural Thing/Animal:** *Giraffes* → **They / their**\n• **Consistency Rule:** If you use **they** at the beginning of a paragraph, do **not** switch to **it**:\n  ✓ *Giraffes are among the most interesting of all the animals that live in Africa. **They** are easily recognized by **their** special features.*\n  ✗ *They have long necks and long legs, but **its** neck is longer than **its** legs.*",
+          "ar": "• **شخص:** *جدتي الكبرى (كارلا)* ← **She**\n• **مكان:** *واشنطن العاصمة* ← **It**\n• **جمع:** *الزرافات* ← **They / their**\n• **قاعدة الثبات (Consistency):** إذا استخدمت **they** في بداية الفقرة، فلا تنتقل فجأة إلى **it** أو **its**.",
+          "explain": "Pronouns must agree in number (singular vs. plural) with their key noun and remain consistent throughout the paragraph.",
+          "explainAr": "يجب أن تتطابق الضمائر في العدد (مفرد أو جمع) مع الاسم الرئيسي الذي تشير إليه وأن تبقى متسقة طوال الفقرة.",
+          "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+        },
+        {
+          "type": "table",
+          "caption": "Activity 8 — Key Nouns & Correct Pronouns (p. 72)",
+          "headers": ["Key Noun(s) in Sentence", "Number / Person", "Correct Pronoun"],
+          "rows": [
+            ["Tennis rackets", "Plural (things)", "They"],
+            ["Soccer", "Singular (thing)", "It"],
+            ["my childhood friends Carlos and Juan", "Plural (people)", "they"],
+            ["text messaging", "Singular (activity)", "it"],
+            ["my classmates and me", "Plural (includes 'me')", "We"],
+            ["the Danube River", "Singular (place)", "It"],
+            ["me and my family", "Plural (includes 'me')", "We"],
+            ["The Grand Canyon", "Singular (place)", "It"]
+          ],
+          "rowsAr": [
+            ["مضارب التنس (Tennis rackets)", "جمع (أشياء)", "They"],
+            ["كرة القدم (Soccer)", "مفرد (شيء)", "It"],
+            ["صديقا طفولتي كارلوس وخوان", "جمع (أشخاص)", "they"],
+            ["الرسائل النصية (text messaging)", "مفرد (نشاط)", "it"],
+            ["زملائي في الصف وأنا (my classmates and me)", "جمع (يشمل المتكلم)", "We"],
+            ["نهر الدانوب (the Danube River)", "مفرد (مكان)", "It"],
+            ["أنا وعائلتي (me and my family)", "جمع (يشمل المتكلم)", "We"],
+            ["غراند كانيون (The Grand Canyon)", "مفرد (مكان)", "It"]
+          ],
+          "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "3-Step Pronoun Check",
+          "steps": [
+            { "label": "1. Identify the Key Noun", "detail": "Find the person, place, or thing in the topic sentence or previous sentence." },
+            { "label": "2. Match Number & Person", "detail": "Singular person → he/she; singular place/thing → it; plural → they; includes 'I/me' → we." },
+            { "label": "3. Keep Consistent", "detail": "Never switch from plural (they/their) to singular (it/its) for the same key noun." }
+          ],
+          "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c7",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "A bad thing happened to my classmates and me at school yesterday. ____ were late coming to class and missed a quiz.",
+          "qAr": "حدث أمر سيء لزملائي ولي في المدرسة أمس. ____ تأخرنا عن الحصة وفاتنا الاختبار القصير.",
+          "answers": ["We", "we"],
+          "explain": "'my classmates and me' is plural and includes the speaker ('me'), so the subject pronoun is 'We'.",
+          "explainAr": "عبارة «my classmates and me» جمع وتشمل المتكلم، لذا نستخدم ضمير الفاعل «We».",
+          "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+        },
+        {
+          "id": "c8",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "What is wrong with the sentence: 'They have long necks and long legs, but its neck is longer than its legs.'?",
+          "qAr": "ما الخطأ في الجملة: «They have long necks and long legs, but its neck is longer than its legs.»؟",
+          "options": [
+            "Inconsistent pronouns: it switches from plural 'They' to singular 'its'.",
+            "It is a sentence fragment missing a verb.",
+            "It is a comma splice missing a conjunction.",
+            "It repeats the key noun too many times."
+          ],
+          "optionsAr": [
+            "عدم اتساق الضمائر: انتقلت الجملة من الجمع They إلى المفرد its.",
+            "إنها جملة ناقصة تفتقد الفعل.",
+            "إنها جملة مربوطة بفاصلة فقط دون أداة ربط.",
+            "إنها تكرر الاسم الرئيسي كثيراً."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Both clauses have subjects and verbs.",
+            "2": "It properly uses ', but' to join the two clauses.",
+            "3": "The error is switching pronoun number, not repeating a key noun."
+          },
+          "explain": "Page 72 warns: 'Remember to be consistent. If you use they at the beginning of a paragraph, do not switch to it.'",
+          "explainAr": "تحذّر صفحة 72 بضرورة الثبات في الضمائر: إذا بدأت بـ they فلا تنتقل إلى it أو its.",
+          "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+        },
+        {
+          "id": "c9",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "If you travel to Budapest, Hungary, you will fall in love with the Danube River. ____ separates the city into two parts—Buda and Pest.",
+          "qAr": "إذا سافرت إلى بودابست في المجر، ستقع في حب نهر الدانوب. ____ يفصل المدينة إلى جزأين: بودا وبست.",
+          "answers": ["It", "it"],
+          "explain": "'the Danube River' is a singular place/thing, so it is replaced by the singular pronoun 'It'.",
+          "explainAr": "«نهر الدانوب» مكان مفرد، لذا يُستبدل بالضمير المفرد «It».",
+          "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Grammar: Avoiding Fragments, Run-Ons & Comma Splices",
+      "titleAr": "القواعد: تجنب الجمل الناقصة، والجمل المتداخلة، وأخطاء الفاصلة",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Sentence Fragment",
+          "text": "A **sentence fragment** is not a complete sentence. Often it is: (1) **without a subject, a verb, or both**, or (2) **a dependent clause alone**, which is never a complete sentence. To correct a fragment: **add a subject or verb**, or **combine two clauses with a connector**.",
+          "ar": "**الجملة الناقصة (Sentence Fragment)** ليست جملة كاملة. وغالباً ما تكون: (1) **بلا فاعل أو فعل أو كليهما**، أو (2) **جملة تابعة بمفردها** (لا يمكن أن تكون جملة كاملة أبداً). لتصحيحها: **أضف فاعلاً أو فعلاً**، أو **اربط الجملتين بأداة ربط**.",
+          "src": { "file": "evolve2-f05", "page": 73, "unit": "Unit 4" }
+        },
+        {
+          "type": "def",
+          "term": "Run-On Sentence (RO) & Comma Splice (CS)",
+          "text": "• A **run-on sentence** combines two independent clauses (complete sentences) **without punctuation or a conjunction**.\n• A **comma splice** occurs when two independent clauses are separated **only by a comma**.",
+          "ar": "• **الجملة المتداخلة (Run-On Sentence):** تجمع جملتين مستقلتين (كاملتين) **دون علامة ترقيم أو أداة ربط**.\n• **ربط الجمل بفاصلة فقط (Comma Splice):** يحدث عندما تُفصل جملتان مستقلتان **بفاصلة فقط دون أداة ربط**.",
+          "src": { "file": "evolve2-f05", "page": 74, "unit": "Unit 4" }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Three Major Sentence Errors & How to Fix Them (pp. 73–74)",
+          "columns": ["What Is Wrong?", "Incorrect Example (✗)", "Correct Fixes (✓)"],
+          "rows": [
+            {
+              "label": "Fragment (Missing Subject/Verb)",
+              "cells": [
+                "Missing a subject, a verb, or both.",
+                "I went to Italy last summer. Was a wonderful trip.",
+                "I went to Italy last summer. It was a wonderful trip."
+              ]
+            },
+            {
+              "label": "Fragment (Dependent Clause Alone)",
+              "cells": [
+                "A dependent clause standing by itself.",
+                "Students do not often major in art. Because they worry about job opportunities.",
+                "Students do not often major in art because they worry about job opportunities."
+              ]
+            },
+            {
+              "label": "Run-On Sentence (RO)",
+              "cells": [
+                "Two independent clauses with NO punctuation or conjunction.",
+                "I went to Italy I did not visit Milan.",
+                "1) I went to Italy. I did not visit Milan.\n2) I went to Italy, but I did not visit Milan.\n3) Though I went to Italy, I did not visit Milan."
+              ]
+            },
+            {
+              "label": "Comma Splice (CS)",
+              "cells": [
+                "Two independent clauses joined ONLY by a comma.",
+                "I went to Italy last summer, it was a great trip.",
+                "1) I went to Italy last summer, and it was a great trip.\n2) I went to Italy last summer. It was a great trip."
+              ]
+            }
+          ],
+          "src": { "file": "evolve2-f05", "page": "73-74", "unit": "Unit 4" }
+        },
+        {
+          "type": "example",
+          "title": "Activity 9 & 10 Practice Corrections (pp. 73–74)",
+          "text": "• **Fragment (p. 73):** *One of the most common reasons that people decide to become a vegetarian.* (missing main verb) → *One of the most common reasons that people decide to become a vegetarian **is to improve their health**.*\n• **Comma Splice (p. 74):** *A whale is one of the largest animals on Earth, few people have seen one.* → *A whale is one of the largest animals on Earth. Few people have seen one.* OR *Although the whale is one of the largest animals on Earth, few people have seen one.*\n• **Run-On (p. 74):** *This magazine has great articles on international events it won awards last year.* → *This magazine has great articles on international events, and it won awards last year.* (or use a period).",
+          "ar": "• **جملة ناقصة (ص 73):** *One of the most common reasons that people decide to become a vegetarian.* (ينقصها الفعل الرئيسي) ← نضيف *is to improve their health*.\n• **فاصلة خاطئة (ص 74):** *A whale is one of the largest animals on Earth, few people have seen one.* ← نضع نقطة بين الجملتين أو نبدأ بـ *Although*.\n• **جملة متداخلة (ص 74):** *This magazine has great articles on international events it won awards last year.* ← نفصلها بنقطة أو نضيف *, and*.",
+          "explain": "Always check whether each clause has a subject + verb and whether two independent clauses are properly separated by a period or a comma + coordinating conjunction (or subordinator).",
+          "explainAr": "تحقق دائماً من وجود فاعل وفعل في كل جملة، وتأكد من فصل الجملتين المستقلتين بنقطة أو بفاصلة مع أداة ربط.",
+          "src": { "file": "evolve2-f05", "page": "73-74", "unit": "Unit 4" }
+        }
+      ],
+      "check": [
+        {
+          "id": "c10",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Identify the error in: 'Dancing with the Stars is a well-known television show the dancing is very exciting.'",
+          "qAr": "حدد نوع الخطأ في الجملة: «Dancing with the Stars is a well-known television show the dancing is very exciting.»",
+          "options": ["Run-on sentence (RO)", "Comma splice (CS)", "Sentence fragment", "Pronoun inconsistency"],
+          "optionsAr": ["جملة متداخلة (Run-on)", "ربط بفاصلة فقط (Comma splice)", "جملة ناقصة (Fragment)", "عدم اتساق الضمائر"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "There is no comma between the two independent clauses.",
+            "2": "Both parts are complete independent clauses.",
+            "3": "No pronouns are misused here."
+          },
+          "explain": "Two independent clauses are joined with no punctuation or conjunction between 'show' and 'the dancing' — a run-on sentence (Activity 10, item 4, p. 74).",
+          "explainAr": "تجمع الجملة بين جملتين مستقلتين دون أي علامة ترقيم أو أداة ربط بين show و the dancing، لذا فهي جملة متداخلة (Run-on).",
+          "src": { "file": "evolve2-f05", "page": 74, "unit": "Unit 4" }
+        },
+        {
+          "id": "c11",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Identify the error in: 'Although the price of gasoline is extremely high at the current time.'",
+          "qAr": "حدد نوع الخطأ في: «Although the price of gasoline is extremely high at the current time.»",
+          "options": [
+            "Sentence fragment (dependent clause alone)",
+            "Comma splice",
+            "Run-on sentence",
+            "Correct complete sentence"
+          ],
+          "optionsAr": [
+            "جملة ناقصة (جملة تابعة بمفردها)",
+            "ربط بفاصلة فقط (Comma splice)",
+            "جملة متداخلة (Run-on)",
+            "جملة كاملة وصحيحة"
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "There are not two independent clauses separated by a comma.",
+            "2": "There are not two independent clauses fused together.",
+            "3": "'Although' introduces a dependent clause, which cannot stand alone as a sentence."
+          },
+          "explain": "Activity 9 (p. 73) shows that a dependent clause starting with 'Although' is a fragment unless attached to an independent clause.",
+          "explainAr": "يوضح النشاط 9 (ص 73) أن الجملة التابعة التي تبدأ بـ Although تُعد جملة ناقصة ما لم تُربط بجملة مستقلة.",
+          "src": { "file": "evolve2-f05", "page": 73, "unit": "Unit 4" }
+        },
+        {
+          "id": "c12",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Identify the error in: 'Language-learning software helps students learn languages, many students buy this software in addition to their class books.'",
+          "qAr": "حدد نوع الخطأ في: «Language-learning software helps students learn languages, many students buy this software in addition to their class books.»",
+          "options": ["Comma splice (CS)", "Run-on sentence (RO)", "Sentence fragment", "No error"],
+          "optionsAr": ["ربط بفاصلة فقط (Comma splice)", "جملة متداخلة (Run-on)", "جملة ناقصة (Fragment)", "لا يوجد خطأ"],
+          "answer": 0,
+          "whyWrong": {
+            "1": "A comma is present between the two independent clauses, making it specifically a comma splice.",
+            "2": "Both clauses are complete independent clauses.",
+            "3": "A comma alone cannot separate two independent clauses; add a conjunction (e.g., ', so') or use a period."
+          },
+          "explain": "Two independent clauses separated only by a comma form a comma splice (Activity 10, item 2, p. 74).",
+          "explainAr": "فصل جملتين مستقلتين بفاصلة فقط دون أداة ربط يُسمى Comma Splice (النشاط 10، الفقرة 2، ص 74).",
+          "src": { "file": "evolve2-f05", "page": 74, "unit": "Unit 4" }
+        }
+      ]
+    },
+    {
+      "id": "s5",
+      "title": "Concluding Sentences, Test Prep & Unit 4 Vocabulary",
+      "titleAr": "الجمل الختامية، نصيحة الاختبار، ومفردات الوحدة 4",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Concluding Sentence",
+          "text": "The **concluding sentence** is the last sentence of a paragraph. It concludes (ends) the paragraph and tells the reader that you have finished talking about the idea introduced by the topic sentence.",
+          "ar": "**الجملة الختامية (Concluding Sentence)** هي الجملة الأخيرة في الفقرة. فهي تُنهي الفقرة وتُعلم القارئ أنك انتهيت من الحديث عن الفكرة التي قدمتها الجملة الرئيسية.",
+          "src": { "file": "evolve2-f05", "page": 75, "unit": "Unit 4" }
+        },
+        {
+          "type": "diagram",
+          "kind": "mindmap",
+          "title": "Concluding Sentences: 4 Purposes & Common Transitions (p. 75)",
+          "center": "Concluding Sentence",
+          "branches": [
+            {
+              "label": "1. Restates the Main Idea",
+              "detail": "Summarizes the main idea or points in the paragraph, often saying about the same thing as the topic sentence in different words."
+            },
+            {
+              "label": "2. Offers a Suggestion",
+              "detail": "Tells readers something they should think or do."
+            },
+            {
+              "label": "3. Gives an Opinion",
+              "detail": "Tells readers the writer's thoughts or beliefs about the topic."
+            },
+            {
+              "label": "4. Makes a Prediction",
+              "detail": "Tells readers what might happen in the future."
+            },
+            {
+              "label": "Common Transitions (+ Comma)",
+              "detail": "Usually followed by a comma at the beginning of the concluding sentence.",
+              "children": [
+                { "label": "Summary / Conclusion", "detail": "In conclusion, / In brief, / Overall," },
+                { "label": "Result / Cause", "detail": "As a result, / Therefore, / Thus, / Because of this, / For this reason, / For these reasons," },
+                { "label": "Emphasis / Certainty", "detail": "Certainly, / Clearly, / Surely," }
+              ]
+            }
+          ],
+          "src": { "file": "evolve2-f05", "page": 75, "unit": "Unit 4" }
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Unit 4 Test Prep Tip (p. 83)",
+          "text": "**Underline key words in the writing prompt.** Some examples of key words are *explain*, *describe*, *compare*, and *in your opinion*. Always look back at the key words as you write to be sure you are answering the question correctly and staying on topic. Also remember to include a concluding sentence and avoid fragments, run-ons, and comma splices.",
+          "ar": "**ضع خطاً تحت الكلمات المفتاحية في سؤال الكتابة.** من أمثلتها: *explain* (اشرح)، و*describe* (صف)، و*compare* (قارن)، و*in your opinion* (في رأيك). ارجع دائماً إلى هذه الكلمات أثناء الكتابة للتأكد من إجابتك عن السؤال بدقة والبقاء في صلب الموضوع.",
+          "src": { "file": "evolve2-f05", "page": 83, "unit": "Unit 4" }
+        },
+        {
+          "type": "table",
+          "caption": "Unit 4 Words to Know (pp. 65, 69, 71, 76)",
+          "headers": ["Word (Part of Speech)", "Book Definition", "Arabic Meaning"],
+          "rows": [
+            ["amazed (adj)", "surprised", "مندهش / متفاجئ"],
+            ["amount (n)", "how much (of something)", "كمية / مقدار"],
+            ["assign (v)", "to give tasks to do", "يُكلّف بمهام / يُعيّن واجباً"],
+            ["complain (v)", "to express unhappiness with a thing or person or situation", "يشتكي"],
+            ["construction (n)", "the act of building", "بناء / تشييد"],
+            ["continent (n)", "one of the main large land areas on the earth", "قارة"],
+            ["destination (n)", "a place someone travels to", "وجهة سفر"],
+            ["disagree (v)", "to not agree", "يختلف في الرأي / لا يوافق"],
+            ["due to (prep)", "because of", "بسبب"],
+            ["laundry (n)", "dirty clothing to wash", "غسيل / ملابس متسخة"],
+            ["opportunity (n)", "a chance to do something", "فرصة"],
+            ["option (n)", "a choice", "خيار"],
+            ["perfectly (adv)", "without any errors or problems", "بشكل مثالي / تام"],
+            ["protective (adj)", "concerned for safety", "حريص على الحماية / وقائي"],
+            ["replace (v)", "to change one thing for another", "يستبدل"],
+            ["research (v)", "to study carefully", "يبحث / يدرس بعناية"],
+            ["shallow (adj)", "not deep", "ضحل / غير عميق"],
+            ["strict (adj)", "requiring obedience", "صارم"],
+            ["style (n)", "a way of doing something", "أسلوب / طريقة"],
+            ["surround (v)", "to be on all sides", "يحيط بـ"],
+            ["survive (v)", "to continue to live or exist after a difficult or dangerous situation", "ينجو / يبقى على قيد الحياة"],
+            ["tremendously (adv)", "a great deal; very much", "بشكل هائل / كثيراً جداً"],
+            ["unless (conj)", "if not", "ما لم / إلا إذا"],
+            ["used to (aux v)", "means 'was done in the past, but is not true now'", "اعتاد أن (في الماضي فقط)"]
+          ],
+          "rowsAr": [
+            ["amazed (صفة)", "مندهش", "مندهش / متفاجئ"],
+            ["amount (اسم)", "مقدار شيء ما", "كمية / مقدار"],
+            ["assign (فعل)", "يعطي مهاماً لإنجازها", "يُكلّف بمهام / يُعيّن واجباً"],
+            ["complain (فعل)", "يعبّر عن عدم الرضا", "يشتكي"],
+            ["construction (اسم)", "عملية البناء", "بناء / تشييد"],
+            ["continent (اسم)", "إحدى المساحات اليابسة الكبرى على الأرض", "قارة"],
+            ["destination (اسم)", "مكان يسافر إليه الشخص", "وجهة سفر"],
+            ["disagree (فعل)", "لا يوافق", "يختلف في الرأي / لا يوافق"],
+            ["due to (حرف جر)", "بسبب", "بسبب"],
+            ["laundry (اسم)", "ملابس متسخة للغسيل", "غسيل / ملابس متسخة"],
+            ["opportunity (اسم)", "فرصة لفعل شيء", "فرصة"],
+            ["option (اسم)", "خيار", "خيار"],
+            ["perfectly (ظرف)", "دون أي أخطاء أو مشاكل", "بشكل مثالي / تام"],
+            ["protective (صفة)", "مهتم بالسلامة والحماية", "حريص على الحماية / وقائي"],
+            ["replace (فعل)", "يغيّر شيئاً بآخر", "يستبدل"],
+            ["research (فعل)", "يدرس بعناية", "يبحث / يدرس بعناية"],
+            ["shallow (صفة)", "غير عميق", "ضحل / غير عميق"],
+            ["strict (صفة)", "يتطلب الطاعة", "صارم"],
+            ["style (اسم)", "طريقة لفعل شيء", "أسلوب / طريقة"],
+            ["surround (فعل)", "يكون من جميع الجهات", "يحيط بـ"],
+            ["survive (فعل)", "يستمر في الحياة بعد موقف صعب أو خطير", "ينجو / يبقى على قيد الحياة"],
+            ["tremendously (ظرف)", "كثيراً جداً", "بشكل هائل / كثيراً جداً"],
+            ["unless (أداة ربط)", "إذا لم", "ما لم / إلا إذا"],
+            ["used to (فعل مساعد)", "كان يُفعل في الماضي ولم يعد صحيحاً الآن", "اعتاد أن (في الماضي فقط)"]
+          ],
+          "src": [
+            { "file": "evolve2-f05", "page": 65, "unit": "Unit 4" },
+            { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" },
+            { "file": "evolve2-f05", "page": 71, "unit": "Unit 4" },
+            { "file": "evolve2-f05", "page": 76, "unit": "Unit 4" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "c13",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Which of the following is NOT one of the four purposes of a concluding sentence listed on page 75?",
+          "qAr": "أي مما يلي ليس من الأغراض الأربعة للجملة الختامية المذكورة في صفحة 75؟",
+          "options": [
+            "It introduces a completely new topic for the next paragraph.",
+            "It restates the main idea.",
+            "It offers a suggestion or gives an opinion.",
+            "It makes a prediction."
+          ],
+          "optionsAr": [
+            "تقدم موضوعاً جديداً تماماً للفقرة التالية.",
+            "تعيد صياغة الفكرة الرئيسية.",
+            "تقدم اقتراحاً أو تعطي رأياً.",
+            "تقدم توقعاً للمستقبل."
+          ],
+          "answer": 0,
+          "whyWrong": {
+            "1": "Restating the main idea is Purpose 1 on p. 75.",
+            "2": "Offering a suggestion (Purpose 2) and giving an opinion (Purpose 3) are both listed on p. 75.",
+            "3": "Making a prediction is Purpose 4 on p. 75."
+          },
+          "explain": "A concluding sentence ends the paragraph by restating the main idea, offering a suggestion, giving an opinion, or making a prediction — never introducing an unrelated new topic.",
+          "explainAr": "تُنهي الجملة الختامية الفقرة بإعادة صياغة الفكرة الرئيسية أو تقديم اقتراح أو إبداء رأي أو تقديم توقع، ولا تقدّم موضوعاً جديداً.",
+          "src": { "file": "evolve2-f05", "page": 75, "unit": "Unit 4" }
+        },
+        {
+          "id": "c14",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "There is usually a comma after a transitional word or phrase (such as 'In conclusion,' or 'Therefore,') at the beginning of a concluding sentence.",
+          "qAr": "تُوضع عادةً فاصلة بعد الكلمة أو العبارة الانتقالية (مثل «In conclusion,» أو «Therefore,») في بداية الجملة الختامية.",
+          "answer": true,
+          "whyWrong": "Page 75 explicitly notes: 'There is usually a comma after the transitional word or phrase.'",
+          "explain": "Transitional words like As a result, Clearly, Overall, Therefore, Thus, and In brief are followed by a comma.",
+          "explainAr": "الكلمات الانتقالية مثل As a result و Clearly و Overall و Therefore و Thus و In brief تُتبع بفاصلة.",
+          "src": { "file": "evolve2-f05", "page": 75, "unit": "Unit 4" }
+        },
+        {
+          "id": "c15",
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "In Unit 4 Words to Know, the preposition meaning 'because of' is ____.",
+          "qAr": "في مفردات الوحدة 4، حرف الجر الذي يعني «بسبب» هو ____.",
+          "answers": ["due to"],
+          "explain": "Page 76 defines 'due to: (prep) because of'.",
+          "explainAr": "تعرّف صفحة 76 عبارة «due to» بأنها حرف جر يعني «بسبب» (because of).",
+          "src": { "file": "evolve2-f05", "page": 76, "unit": "Unit 4" }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Supporting sentences** explain and expand on the topic sentence by answering *Who? What? Where? When? Why?* and *How?*, guided by the **controlling idea** (p. 64).",
+        "Supporting sentences achieve six goals: **explain, describe, give reasons, give facts, give examples, and define** (p. 67).",
+        "**Avoid unrelated information**: every sentence must connect to the controlling idea, or the paragraph loses smoothness and confuses the reader (p. 69).",
+        "**Pronouns** prevent awkward repetition of key nouns, but must match in number and remain **consistent** (do not switch from *they* to *it*) (p. 72).",
+        "Avoid **fragments** (missing subject/verb or lone dependent clause), **run-ons** (two independent clauses with no punctuation/conjunction), and **comma splices** (two independent clauses joined only by a comma) (pp. 73–74).",
+        "**Concluding sentences** end the paragraph by restating the main idea, offering a suggestion, giving an opinion, or making a prediction — often starting with a transition + comma (*In conclusion, Therefore, As a result, Overall,*) (p. 75)."
+      ],
+      "itemsAr": [
+        "**الجمل الداعمة** تشرح وتوسّع الجملة الرئيسية بالإجابة عن أسئلة *من؟ ماذا؟ أين؟ متى؟ لماذا؟ وكيف؟* بتوجيه من **الفكرة المتحكمة** (ص 64).",
+        "تحقق الجمل الداعمة ستة أهداف: **الشرح، الوصف، تقديم الأسباب، تقديم الحقائق، تقديم الأمثلة، والتعريف** (ص 67).",
+        "**تجنب المعلومات غير ذات الصلة**: يجب أن ترتبط كل جملة بالفكرة المتحكمة وإلا فقدت الفقرة سلاستها وأربكت القارئ (ص 69).",
+        "**الضمائر** تمنع التكرار الركيك للأسماء الرئيسية، لكن يجب أن تتطابق في العدد وتبقى **متسقة** (لا تنتقل من *they* إلى *it*) (ص 72).",
+        "تجنب **الجمل الناقصة (Fragments)** و**الجمل المتداخلة (Run-ons)** و**الربط بفاصلة فقط (Comma splices)** (ص 73–74).",
+        "**الجمل الختامية** تنهي الفقرة بإعادة صياغة الفكرة الرئيسية أو تقديم اقتراح أو رأي أو توقع، وغالباً تبدأ بأداة ربط متبوعة بفاصلة (ص 75)."
+      ],
+      "src": { "file": "evolve2-f05", "page": "64-75", "unit": "Unit 4" }
+    }
+  ],
+  "glossary": [
+    { "term": "Supporting Sentence", "def": "A sentence that gives information explaining and expanding on the topic sentence.", "ar": "جملة داعمة", "src": { "file": "evolve2-f05", "page": 64, "unit": "Unit 4" } },
+    { "term": "Unrelated Information", "def": "Information in a paragraph that is not closely connected to the controlling idea in the topic sentence.", "ar": "معلومات غير ذات صلة", "src": { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" } },
+    { "term": "Pronoun Consistency", "def": "Keeping the same singular or plural pronoun (e.g., they/their, not switching to it/its) when referring to a key noun.", "ar": "اتساق الضمائر", "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" } },
+    { "term": "Sentence Fragment", "def": "An incomplete sentence missing a subject, a verb, or both, or a dependent clause standing alone.", "ar": "جملة ناقصة", "src": { "file": "evolve2-f05", "page": 73, "unit": "Unit 4" } },
+    { "term": "Run-On Sentence (RO)", "def": "Two independent clauses combined without punctuation or a conjunction.", "ar": "جملة متداخلة (بلا ترقيم أو رابط)", "src": { "file": "evolve2-f05", "page": 74, "unit": "Unit 4" } },
+    { "term": "Comma Splice (CS)", "def": "Two independent clauses incorrectly separated only by a comma.", "ar": "ربط جملتين مستقلتين بفاصلة فقط", "src": { "file": "evolve2-f05", "page": 74, "unit": "Unit 4" } },
+    { "term": "Concluding Sentence", "def": "The last sentence of a paragraph that ends it by restating the main idea, offering a suggestion, giving an opinion, or making a prediction.", "ar": "جملة ختامية", "src": { "file": "evolve2-f05", "page": 75, "unit": "Unit 4" } },
+    { "term": "destination (n)", "def": "A place someone travels to.", "ar": "وجهة سفر", "src": { "file": "evolve2-f05", "page": 65, "unit": "Unit 4" } },
+    { "term": "opportunity (n)", "def": "A chance to do something.", "ar": "فرصة", "src": { "file": "evolve2-f05", "page": 65, "unit": "Unit 4" } },
+    { "term": "survive (v)", "def": "To continue to live or exist after a difficult or dangerous situation.", "ar": "ينجو / يبقى على قيد الحياة", "src": { "file": "evolve2-f05", "page": 65, "unit": "Unit 4" } },
+    { "term": "tremendously (adv)", "def": "A great deal; very much.", "ar": "بشكل هائل / كثيراً جداً", "src": { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" } },
+    { "term": "unless (conj)", "def": "If not.", "ar": "ما لم / إلا إذا", "src": { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" } },
+    { "term": "due to (prep)", "def": "Because of.", "ar": "بسبب", "src": { "file": "evolve2-f05", "page": 76, "unit": "Unit 4" } },
+    { "term": "shallow (adj)", "def": "Not deep.", "ar": "ضحل / غير عميق", "src": { "file": "evolve2-f05", "page": 76, "unit": "Unit 4" } }
+  ],
+  "dontForget": [
+    {
+      "text": "The **controlling idea** in the topic sentence controls every supporting sentence — if a sentence does not support it, cross it out.",
+      "ar": "**الفكرة المتحكمة** في الجملة الرئيسية تتحكم في كل جملة داعمة — وإذا لم تدعمها الجملة، فاحذفها.",
+      "src": { "file": "evolve2-f05", "page": 64, "unit": "Unit 4" }
+    },
+    {
+      "text": "A **dependent clause alone** (starting with *because*, *although*, *when*, *if*) is ALWAYS a **fragment**, never a complete sentence.",
+      "ar": "**الجملة التابعة بمفردها** (التي تبدأ بـ *because* أو *although* أو *when* أو *if*) هي دائماً **جملة ناقصة (Fragment)** وليست جملة كاملة أبداً.",
+      "src": { "file": "evolve2-f05", "page": 73, "unit": "Unit 4" }
+    },
+    {
+      "text": "Never join two independent clauses with **only a comma** (Comma Splice) or **nothing at all** (Run-On). Use a period OR a comma + conjunction.",
+      "ar": "لا تربط أبداً جملتين مستقلتين **بفاصلة فقط** (Comma Splice) أو **بلا شيء** (Run-On). استخدم نقطة أو فاصلة + أداة ربط.",
+      "src": { "file": "evolve2-f05", "page": 74, "unit": "Unit 4" }
+    },
+    {
+      "text": "Keep **pronouns consistent**: if you start with plural *they / their* (e.g., for *giraffes*), do not switch to singular *it / its*.",
+      "ar": "حافظ على **اتساق الضمائر**: إذا بدأت بضمير الجمع *they / their* فلا تنتقل إلى المفرد *it / its*.",
+      "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+    },
+    {
+      "text": "Put a **comma** after concluding transitions like *In conclusion,*, *Therefore,*, *As a result,*, *Overall,*, and *For these reasons,*.",
+      "ar": "ضع **فاصلة** بعد أدوات الربط الختامية مثل *In conclusion,* و*Therefore,* و*As a result,* و*Overall,* و*For these reasons,*.",
+      "src": { "file": "evolve2-f05", "page": 75, "unit": "Unit 4" }
+    },
+    {
+      "text": "In writing exams, **underline key words** in the prompt (*explain, describe, compare, in your opinion*) to stay on topic.",
+      "ar": "في اختبارات الكتابة، **ضع خطاً تحت الكلمات المفتاحية** في السؤال (*explain, describe, compare, in your opinion*) للبقاء في صلب الموضوع.",
+      "src": { "file": "evolve2-f05", "page": 83, "unit": "Unit 4" }
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which of the following is the primary function of supporting sentences?",
+      "qAr": "أي مما يلي هو الوظيفة الأساسية للجمل الداعمة؟",
+      "options": [
+        "To give information that explains and expands on the topic sentence",
+        "To introduce a brand-new topic in the middle of a paragraph",
+        "To replace the title of the paragraph",
+        "To list transitional words at the end of a paragraph"
+      ],
+      "optionsAr": [
+        "تقديم معلومات تشرح وتوسّع الجملة الرئيسية",
+        "تقديم موضوع جديد تماماً في منتصف الفقرة",
+        "استبدال عنوان الفقرة",
+        "سرد أدوات الربط في نهاية الفقرة"
+      ],
+      "answer": 0,
+      "explain": "Page 64 defines supporting sentences as sentences that give information explaining and expanding on the topic sentence.",
+      "explainAr": "تعرّف صفحة 64 الجمل الداعمة بأنها الجمل التي تقدم معلومات تشرح وتوسّع الجملة الرئيسية.",
+      "src": { "file": "evolve2-f05", "page": 64, "unit": "Unit 4" }
+    },
+    {
+      "id": "q2",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Match each supporting sentence from page 67 with its goal.",
+      "qAr": "طابق كل جملة داعمة من صفحة 67 مع هدفها.",
+      "pairs": [
+        { "left": "They lived in a beautiful three-story castle in the middle of the forest.", "right": "Describe" },
+        { "left": "Some people quit their jobs because of the difficult working conditions.", "right": "Give reasons" },
+        { "left": "More than 10 percent of this university's student population is international.", "right": "Give facts" },
+        { "left": "For example, California is the top producer of peaches, grapes, and strawberries.", "right": "Give examples" },
+        { "left": "Gumbo is a thick soup made of seafood and meat served over rice.", "right": "Define" }
+      ],
+      "explain": "These are the exact examples for Describe, Give reasons, Give facts, Give examples, and Define on page 67.",
+      "explainAr": "هذه هي الأمثلة الحرفية في الكتاب لأهداف الوصف وتقديم الأسباب والحقائق والأمثلة والتعريف في صفحة 67.",
+      "src": { "file": "evolve2-f05", "page": 67, "unit": "Unit 4" }
+    },
+    {
+      "id": "q3",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "In Paragraph 4.8 ('When I started college, I was surprised at the amount of studying that was necessary'), which sentence is UNRELATED?",
+      "qAr": "في الفقرة 4.8 («عندما بدأت الجامعة، فوجئت بكمية الدراسة المطلوبة»)، أي جملة غير ذات صلة؟",
+      "options": [
+        "My favorite class in college was British History.",
+        "Each professor assigned a tremendous amount of homework.",
+        "As a result, my free time became very limited.",
+        "Reading assignments, group projects, and research replaced my time with friends."
+      ],
+      "optionsAr": [
+        "كانت مادتي المفضلة في الجامعة هي التاريخ البريطاني.",
+        "كل أستاذ كلّفنا بكمية هائلة من الواجبات المنزلية.",
+        "ونتيجة لذلك، أصبح وقت فراغي محدوداً جداً.",
+        "استبدلت مهام القراءة والمشاريع الجماعية والبحث وقتي مع الأصدقاء."
+      ],
+      "answer": 0,
+      "explain": "Naming a favorite class does not support the controlling idea about the surprising amount of studying in college.",
+      "explainAr": "ذكر المادة المفضلة لا يدعم الفكرة المتحكمة حول كمية الدراسة المفاجئة في الجامعة.",
+      "src": { "file": "evolve2-f05", "page": 76, "unit": "Unit 4" }
+    },
+    {
+      "id": "q4",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "In Paragraph 4.9 ('There are at least four easy ways to cook an egg'), which sentence does NOT belong?",
+      "qAr": "في الفقرة 4.9 («هناك أربع طرق سهلة على الأقل لطهي البيض»)، أي جملة لا تنتمي للفقرة؟",
+      "options": [
+        "Some people believe that brown eggs taste better than white eggs.",
+        "The first and probably the easiest way is to boil it.",
+        "Another easy way is to scramble it.",
+        "Finally, poaching involves cooking the egg in boiling water."
+      ],
+      "optionsAr": [
+        "يعتقد بعض الناس أن البيض البني طعمه أفضل من البيض الأبيض.",
+        "الطريقة الأولى وربما الأسهل هي سلقه.",
+        "طريقة سهلة أخرى هي خفقه (بيض مخفوق).",
+        "أخيراً، السلق بدون قشر يتضمن طهي البيض في الماء المغلي."
+      ],
+      "answer": 0,
+      "explain": "Comparing the taste of brown vs. white eggs is unrelated to the controlling idea ('four easy ways to cook an egg').",
+      "explainAr": "مقارنة طعم البيض البني والأبيض لا علاقة لها بالفكرة المتحكمة («أربع طرق سهلة لطهي البيض»).",
+      "src": { "file": "evolve2-f05", "page": 76, "unit": "Unit 4" }
+    },
+    {
+      "id": "q5",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "I will never forget my childhood friends Carlos and Juan and what ____ taught me.",
+      "qAr": "لن أنسى أبداً صديقي طفولتي كارلوس وخوان وما علماني إياه (استخدم الضمير المناسب).",
+      "answers": ["they"],
+      "explain": "'Carlos and Juan' is a plural key noun, so the pronoun is 'they' (Activity 8, item 3, p. 72).",
+      "explainAr": "«كارلوس وخوان» اسم جمع، لذا نستخدم الضمير «they» (النشاط 8، الفقرة 3، ص 72).",
+      "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+    },
+    {
+      "id": "q6",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Not only is text messaging fast, but ____ is also an interesting way to practice English.",
+      "qAr": "ليست الرسائل النصية سريعة فحسب، بل إن ____ طريقة ممتعة أيضاً لممارسة الإنجليزية.",
+      "answers": ["it"],
+      "explain": "'text messaging' is a singular key noun, so the pronoun is 'it' (Activity 8, item 4, p. 72).",
+      "explainAr": "«text messaging» اسم مفرد، لذا نستخدم الضمير «it» (النشاط 8، الفقرة 4، ص 72).",
+      "src": { "file": "evolve2-f05", "page": 72, "unit": "Unit 4" }
+    },
+    {
+      "id": "q7",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which sentence is a SENTENCE FRAGMENT?",
+      "qAr": "أي جملة من الجمل التالية تُعد جملة ناقصة (Sentence Fragment)؟",
+      "options": [
+        "Because the wind and rain were so strong when the airplane tried to take off.",
+        "I went to Italy last summer. It was a wonderful trip.",
+        "Students do not often major in art because they worry about job opportunities.",
+        "Though I went to Italy, I did not visit Milan."
+      ],
+      "optionsAr": [
+        "Because the wind and rain were so strong when the airplane tried to take off.",
+        "I went to Italy last summer. It was a wonderful trip.",
+        "Students do not often major in art because they worry about job opportunities.",
+        "Though I went to Italy, I did not visit Milan."
+      ],
+      "answer": 0,
+      "explain": "It consists only of dependent clauses ('Because...' + 'when...') with no independent clause (Activity 9, item 2, p. 73).",
+      "explainAr": "تتكون من جمل تابعة فقط دون جملة مستقلة، لذا فهي جملة ناقصة (النشاط 9، الفقرة 2، ص 73).",
+      "src": { "file": "evolve2-f05", "page": 73, "unit": "Unit 4" }
+    },
+    {
+      "id": "q8",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Which of the following correctly fixes the run-on sentence: 'I went to Italy I did not visit Milan.'?",
+      "qAr": "أي مما يلي يصحح الجملة المتداخلة «I went to Italy I did not visit Milan.» بشكل صحيح؟",
+      "options": [
+        "I went to Italy, but I did not visit Milan.",
+        "I went to Italy, I did not visit Milan.",
+        "I went to Italy. Because I did not visit Milan.",
+        "Went to Italy, but I did not visit Milan."
+      ],
+      "optionsAr": [
+        "I went to Italy, but I did not visit Milan.",
+        "I went to Italy, I did not visit Milan.",
+        "I went to Italy. Because I did not visit Milan.",
+        "Went to Italy, but I did not visit Milan."
+      ],
+      "answer": 0,
+      "whyWrong": {
+        "1": "That creates a comma splice (two independent clauses joined only by a comma).",
+        "2": "'Because I did not visit Milan.' is a dependent-clause fragment.",
+        "3": "'Went to Italy' is missing its subject 'I'."
+      },
+      "explain": "Adding a comma + coordinating conjunction ('but') correctly joins the two independent clauses (p. 74).",
+      "explainAr": "إضافة فاصلة مع أداة الربط «but» يربط الجملتين المستقلتين بشكل صحيح (ص 74).",
+      "src": { "file": "evolve2-f05", "page": 74, "unit": "Unit 4" }
+    },
+    {
+      "id": "q9",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Identify the error in: 'People use cell phones for many purposes, it is very important in daily life.' (Activity 17, p. 80)",
+      "qAr": "حدد الخطأين الرئيسيين في: «People use cell phones for many purposes, it is very important in daily life.» (النشاط 17، ص 80)",
+      "options": [
+        "Comma splice AND pronoun disagreement ('cell phones' is plural, so 'they are', not 'it is')",
+        "Fragment AND missing capitalization",
+        "Run-on sentence AND wrong article",
+        "No errors at all"
+      ],
+      "optionsAr": [
+        "ربط بفاصلة فقط (Comma splice) + عدم تطابق الضمير (cell phones جمع، فيجب they are بدل it is)",
+        "جملة ناقصة + نقص أحرف كبيرة",
+        "جملة متداخلة + خطأ في أداة التعريف",
+        "لا توجد أخطاء"
+      ],
+      "answer": 0,
+      "explain": "Two independent clauses are joined only by a comma (comma splice), and 'it is' must be 'they are' to agree with plural 'cell phones'.",
+      "explainAr": "تُربط الجملتان المستقلتان بفاصلة فقط (Comma splice)، كما يجب استخدام «they are» لتتوافق مع الجمع «cell phones».",
+      "src": { "file": "evolve2-f05", "page": 80, "unit": "Unit 4" }
+    },
+    {
+      "id": "q10",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "The sentence 'It is a difficult time for many people, however, people are strong and they will survive.' is a comma splice.",
+      "qAr": "الجملة «It is a difficult time for many people, however, people are strong and they will survive.» تُعد خطأ ربط بفاصلة فقط (Comma Splice).",
+      "answer": true,
+      "whyWrong": "'however' is a transition word, not a coordinating conjunction; joining two independent clauses with ', however,' creates a comma splice (Activity 10, item 3, p. 74).",
+      "explain": "To fix it, put a period before 'However,': 'It is a difficult time for many people. However, people are strong and they will survive.'",
+      "explainAr": "كلمة «however» ليست أداة ربط تنسيقية، لذا فإن وضع فاصلة قبلها بين جملتين مستقلتين يُعد Comma Splice، وتُصحح بوضع نقطة قبل «However,».",
+      "src": { "file": "evolve2-f05", "page": 74, "unit": "Unit 4" }
+    },
+    {
+      "id": "q11",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Which concluding sentence purpose is shown in: 'If you eat a meal at Fresh Market, I am sure you will enjoy it tremendously.' (Paragraph 4.4)?",
+      "qAr": "أي غرض من أغراض الجملة الختامية يظهر في: «If you eat a meal at Fresh Market, I am sure you will enjoy it tremendously.»؟",
+      "options": ["Makes a prediction", "Defines a term", "Gives a statistic", "Introduces a new restaurant"],
+      "optionsAr": ["تقديم توقع (Makes a prediction)", "تعريف مصطلح", "تقديم إحصائية", "تقديم مطعم جديد"],
+      "answer": 0,
+      "explain": "Using 'I am sure you will enjoy it tremendously' tells readers what will happen in the future — a prediction (pp. 69, 75).",
+      "explainAr": "عبارة «I am sure you will enjoy it tremendously» تخبر القارئ بما سيحدث في المستقبل، أي أنها توقع (Prediction).",
+      "src": [
+        { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" },
+        { "file": "evolve2-f05", "page": 75, "unit": "Unit 4" }
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Which group contains ONLY transitional words/phrases commonly used at the beginning of a concluding sentence (p. 75)?",
+      "qAr": "أي مجموعة تحتوي فقط على كلمات وعبارات انتقالية شائعة في بداية الجملة الختامية (ص 75)؟",
+      "options": [
+        "As a result, / Overall, / Therefore, / In brief,",
+        "First, / Second, / Next, / After that,",
+        "Who, / What, / Where, / When,",
+        "And, / But, / Or, / Unless,"
+      ],
+      "optionsAr": [
+        "As a result, / Overall, / Therefore, / In brief,",
+        "First, / Second, / Next, / After that,",
+        "Who, / What, / Where, / When,",
+        "And, / But, / Or, / Unless,"
+      ],
+      "answer": 0,
+      "explain": "Page 75 lists As a result, Certainly, In conclusion, Clearly, Overall, Because of this, Therefore, Thus, For this reason, Surely, For these reasons, and In brief.",
+      "explainAr": "تسرد صفحة 75 عبارات مثل As a result و Overall و Therefore و In brief كبدايات شائعة للجملة الختامية.",
+      "src": { "file": "evolve2-f05", "page": 75, "unit": "Unit 4" }
+    },
+    {
+      "id": "q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Put the parts of Paragraph 4.1 ('A Great Tourist Destination', p. 65) in the correct logical order.",
+      "qAr": "رتّب أجزاء الفقرة 4.1 («وجهة سياحية رائعة»، ص 65) بالترتيب المنطقي الصحيح.",
+      "items": [
+        "Topic Sentence: Although New York and Boston attract millions of tourists, one of the best cities to visit in the eastern United States is Washington, D.C.",
+        "Supporting Point 1: First, Washington has some of the most interesting landmarks in the country.",
+        "Supporting Point 2: Second, Washington has wonderful museums that are free to visit.",
+        "Supporting Point 3: Finally, Georgetown is a historic area in the northwest part of Washington that has shopping, restaurants, and entertainment.",
+        "Concluding Sentence: Washington, D.C., does not have the large number of visitors that New York or Boston has, but this important city is one of the best destinations for tourists."
+      ],
+      "explain": "A well-structured paragraph flows from Topic Sentence → Supporting Sentences (First, Second, Finally) → Concluding Sentence restating the main idea.",
+      "explainAr": "تتدفق الفقرة المنظمة جيداً من الجملة الرئيسية ← الجمل الداعمة (First, Second, Finally) ← الجملة الختامية التي تعيد صياغة الفكرة الرئيسية.",
+      "src": { "file": "evolve2-f05", "page": 65, "unit": "Unit 4" }
+    },
+    {
+      "id": "q14",
+      "type": "match",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "Match each Unit 4 vocabulary word with its book definition.",
+      "qAr": "طابق كل مفردة من مفردات الوحدة 4 مع تعريفها في الكتاب.",
+      "pairs": [
+        { "left": "assign (v)", "right": "to give tasks to do" },
+        { "left": "survive (v)", "right": "to continue to live or exist after a difficult or dangerous situation" },
+        { "left": "shallow (adj)", "right": "not deep" },
+        { "left": "unless (conj)", "right": "if not" },
+        { "left": "protective (adj)", "right": "concerned for safety" }
+      ],
+      "explain": "All five definitions come directly from Unit 4 'Words to Know' boxes (pp. 65, 69, 71, 76).",
+      "explainAr": "تأتي جميع التعريفات الخمسة مباشرة من صناديق «Words to Know» في الوحدة 4 (ص 65، 69، 71، 76).",
+      "src": [
+        { "file": "evolve2-f05", "page": 65, "unit": "Unit 4" },
+        { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" },
+        { "file": "evolve2-f05", "page": 71, "unit": "Unit 4" },
+        { "file": "evolve2-f05", "page": 76, "unit": "Unit 4" }
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "recall",
+      "q": "The auxiliary verb phrase ____ means 'was done in the past, but is not true now' (p. 69).",
+      "qAr": "العبارة الفعلية المساعدة ____ تعني «كان يُفعل في الماضي، لكنه لم يعد صحيحاً الآن» (ص 69).",
+      "answers": ["used to"],
+      "explain": "Page 69 defines 'used to: (aux v) means \"was done in the past, but is not true now\"'.",
+      "explainAr": "تعرّف صفحة 69 عبارة «used to» بأنها تعني ما كان يحدث في الماضي ولم يعد صحيحاً الآن.",
+      "src": { "file": "evolve2-f05", "page": 69, "unit": "Unit 4" }
+    },
+    {
+      "id": "q16",
+      "type": "short",
+      "difficulty": 3,
+      "skill": "applied",
+      "q": "Correct the two errors in this sentence from Activity 9 (p. 73): 'For some teachers, a fragment a very serious type of mistake because shows a lack of understanding of the structure of a sentence.'",
+      "qAr": "صحّح الخطأين في هذه الجملة من النشاط 9 (ص 73): «For some teachers, a fragment a very serious type of mistake because shows a lack of understanding of the structure of a sentence.»",
+      "answer": "For some teachers, a fragment is a very serious type of mistake because it shows a lack of understanding of the structure of a sentence.",
+      "answerAr": "نضيف الفعل «is» بعد «a fragment»، ونضيف الفاعل «it» قبل «shows»: For some teachers, a fragment is a very serious type of mistake because it shows a lack of understanding of the structure of a sentence.",
+      "keywords": ["is", "it shows"],
+      "explain": "The main clause is missing the verb 'is' after 'a fragment', and the dependent clause is missing the subject 'it' before 'shows'.",
+      "explainAr": "تفتقد الجملة الرئيسية الفعل «is» بعد «a fragment»، وتفتقد الجملة التابعة الفاعل «it» قبل «shows».",
+      "src": { "file": "evolve2-f05", "page": 73, "unit": "Unit 4" }
+    }
+  ]
+}

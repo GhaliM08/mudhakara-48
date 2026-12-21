@@ -1,11 +1,11 @@
 {
   "id": "evolve2",
-  "title": "English — Evolve 2",
+  "title": "English — Evolve 2 & Great Writing 2",
   "lang": "en",
   "icon": "globe",
   "color": "#f59e0b",
-  "description": "Complete vocabulary and grammar reference for Cambridge Evolve Level 2 (Units 1–12), covering everyday communication, tenses, comparisons, travel, health, social media, and nature.",
-  "descriptionAr": "مرجع شامل لمفردات وقواعد كتاب Cambridge Evolve المستوى الثاني (الوحدات 1–12)، يغطي التواصل اليومي، الأزمنة، المقارنة والتفضيل، السفر، الصحة، التواصل الاجتماعي، والطبيعة.",
+  "description": "Complete ELIE1201 study reference: Cambridge Evolve 2 (Units 1–12 Vocabulary & Grammar), Great Writing 2 (Units 1–5), Reading Passages, Writing Models, and Final Exam Bank.",
+  "descriptionAr": "المرجع الشامل لمادة اللغة الإنجليزية ELIE1201: كتاب Evolve 2 (مفردات وقواعد الوحدات 1–12)، كتاب Great Writing 2 (الوحدات 1–5 فقط)، قطع القراءة، نماذج الكتابة، وبنك أسئلة الفاينل.",
   "driveFolder": "Evolve2",
   "sources": [
     {
@@ -20,7 +20,7 @@
       "name": "great-writing-5th-2-pdf جديد.pdf",
       "path": "Evolve2/great-writing-5th-2-pdf جديد.pdf",
       "url": "https://drive.google.com/file/d/1UisTW4wcmU6KNE60dpOUeNX3Ae0bZC9_/view",
-      "kind": "other"
+      "kind": "book"
     },
     {
       "id": "evolve2-f03",
@@ -35,6 +35,34 @@
       "path": "Evolve2/حلول اخر الكتاب ايفولف 2.pdf",
       "url": "https://drive.google.com/file/d/1dCf4HXzdr_DfIt0eziNnqxlOSW30vKXW/view",
       "kind": "solutions"
+    },
+    {
+      "id": "evolve2-f05",
+      "name": "GREAT WRITING 2.pdf (5th Edition, Units 1–5)",
+      "path": "Evolve2/GREAT WRITING 2.pdf",
+      "url": "https://drive.google.com/file/d/1UisTW4wcmU6KNE60dpOUeNX3Ae0bZC9_/view",
+      "kind": "book"
+    },
+    {
+      "id": "evolve2-f06",
+      "name": "Evolve 2 Grammar Slides & Reference (Units 1–12)",
+      "path": "Evolve2/Grammar_slides_Evolve_2.pdf",
+      "url": "https://drive.google.com/drive/folders/1abcgEeNfqsC3Ife9NLxGrJXyW4MP3oWW",
+      "kind": "slides"
+    },
+    {
+      "id": "evolve2-f07",
+      "name": "Evolve 2 Comprehensive Summary & Final Review (Units 1–12)",
+      "path": "Evolve2/Evolve2-Complete-Summary.pdf",
+      "url": "https://drive.google.com/drive/folders/1abcgEeNfqsC3Ife9NLxGrJXyW4MP3oWW",
+      "kind": "summary"
+    },
+    {
+      "id": "evolve2-f08",
+      "name": "ELIE1201 Practice Exam & Final Exam Bank",
+      "path": "Evolve2/Evolve2_بنك_التجميعات_.pdf",
+      "url": "https://drive.google.com/drive/folders/1abcgEeNfqsC3Ife9NLxGrJXyW4MP3oWW",
+      "kind": "exam"
     }
   ],
   "units": [
@@ -55,6 +83,24 @@
       "title": "Units 9–12: Appearance, Work, Health, Social Media & Nature",
       "titleAr": "الوحدات 9–12: المظهر، العمل، الصحة، التواصل الاجتماعي والطبيعة",
       "lessons": ["l05", "l06"]
+    },
+    {
+      "id": "u4",
+      "title": "Evolve 2 Grammar Mastery (Units 1–12)",
+      "titleAr": "قواعد Evolve 2 الشاملة (الوحدات 1–12)",
+      "lessons": ["l07", "l08", "l09"]
+    },
+    {
+      "id": "u5",
+      "title": "Great Writing 2: Great Paragraphs (Units 1–5)",
+      "titleAr": "كتاب Great Writing 2: كتابة الفقرات (الوحدات 1–5)",
+      "lessons": ["l10", "l11", "l12", "l13", "l14"]
+    },
+    {
+      "id": "u6",
+      "title": "ELIE1201 Final Exam Prep: Reading, Writing & Exam Bank",
+      "titleAr": "الاستعداد للفاينل ELIE1201: القراءة والكتابة وبنك التجميعات",
+      "lessons": ["l15", "l16"]
     }
   ],
   "lessons": [
@@ -116,6 +162,106 @@
       "minutes": 30,
       "summary": "Internet verb-noun phrases and social media verbs, present perfect vs. simple past, weather and landscapes/cityscapes, questions with be like, and relative pronouns who/which/that.",
       "summaryAr": "عبارات الإنترنت وأفعال التواصل الاجتماعي، المضارع التام مقابل الماضي البسيط، وصف الطقس والمناظر الطبيعية والمدن، الأسئلة بـ be like، وضمائر الوصل who/which/that.",
+      "status": "ready"
+    },
+    {
+      "id": "l07",
+      "unitId": "u4",
+      "title": "Grammar Units 1–4: Be, Possessives, Simple Present, Demonstratives & Continuous",
+      "titleAr": "قواعد الوحدات 1–4: فعل الكينونة، الملكية، المضارع البسيط، أسماء الإشارة، والمضارع المستمر",
+      "minutes": 35,
+      "summary": "Complete grammar rules, tables, and common-mistake traps from Evolve 2 Units 1–4: be, possessive adjectives/'s/whose, simple present + adverbs of frequency, this/that/these/those & one/ones, present continuous (now & future), and object pronouns.",
+      "summaryAr": "شرح شامل لقواعد وجداول وأخطاء شائعة في الوحدات 1–4 من Evolve 2: فعل be، الملكية وwhose، المضارع البسيط وظروف التكرار، أسماء الإشارة وone/ones، المضارع المستمر للحاضر والمستقبل، وضمائر المفعول به.",
+      "status": "ready"
+    },
+    {
+      "id": "l08",
+      "unitId": "u4",
+      "title": "Grammar Units 5–8: Simple Past, Be Going To, Determiners, Quantifiers & Clauses",
+      "titleAr": "قواعد الوحدات 5–8: الماضي البسيط، المستقبل بـ going to، المحددات، الكميات، وأنماط الأفعال",
+      "minutes": 35,
+      "summary": "Simple past (be, regular & irregular verbs, questions/negatives), be going to, determiners (all/most/many/some/no/none), quantifiers (some/any/much/many/a few/a little), verb patterns (+to / +ing), if/when clauses, and to vs. for.",
+      "summaryAr": "الماضي البسيط (be والأفعال المنتظمة والشاذة)، صيغة be going to، المحددات، محددات الكمية للمعدود وغير المعدود، أنماط الأفعال (+to و +ing)، جمل if/when، والفرق بين to و for.",
+      "status": "ready"
+    },
+    {
+      "id": "l09",
+      "unitId": "u4",
+      "title": "Grammar Units 9–12: Comparisons, Obligation, Predictions, Present Perfect & Relative Clauses",
+      "titleAr": "قواعد الوحدات 9–12: المقارنة والتفضيل، الإلزام والنصيحة، التوقعات، المضارع التام، وضمائر الوصل",
+      "minutes": 35,
+      "summary": "Comparative & superlative adjectives (including irregulars), have to vs. should/shouldn't, making predictions (will/won't/might/may/probably/maybe), present perfect (ever/never, been vs. gone) vs. simple past, be like, and relative pronouns (who/which/that).",
+      "summaryAr": "صفات المقارنة والتفضيل والشواذ، الإلزام have to مقابل النصيحة should، التوقعات (will/might/may)، المضارع التام (ever/never و been مقابل gone) مقابل الماضي البسيط، السؤال بـ be like، وضمائر الوصل.",
+      "status": "ready"
+    },
+    {
+      "id": "l10",
+      "unitId": "u5",
+      "title": "GW2 Unit 1: Paragraphs, Simple Present, Mechanics & Subject–Verb Agreement",
+      "titleAr": "GW2 الوحدة 1: الفقرة، المضارع البسيط، علامات الترقيم والأحرف الكبيرة، وتوافق الفعل مع الفاعل",
+      "minutes": 35,
+      "summary": "What a paragraph is, the Four Features of a Good Paragraph (topic sentence, indentation, unity, concluding sentence), Simple Present for General Facts, Capitalization & End Punctuation, Subject–Verb Agreement, and Unit 1 Academic Vocabulary.",
+      "summaryAr": "مفهوم الفقرة، الخصائص الأربع للفقرة الجيدة (الجملة الرئيسية، المسافة البادئة، الوحدة، الجملة الختامية)، المضارع البسيط للحقائق العامة، الأحرف الكبيرة وعلامات الترقيم، توافق الفعل والفاعل، ومفردات الوحدة 1.",
+      "status": "ready"
+    },
+    {
+      "id": "l11",
+      "unitId": "u5",
+      "title": "GW2 Unit 2: Developing Ideas, Brainstorming, Adjectives, Compound Sentences & Titles",
+      "titleAr": "GW2 الوحدة 2: تطوير الأفكار والعصف الذهني، الصفات الدقيقة، الجمل المركبة، والعناوين",
+      "minutes": 35,
+      "summary": "Brainstorming techniques (listing, clustering, group brainstorming), Descriptive Adjectives & exact meanings, Simple vs. Compound Sentences (coordinating conjunctions FANBOYS: and, but, so, or), Title rules, and Unit 2 Vocabulary.",
+      "summaryAr": "أساليب العصف الذهني، الصفات الوصفية والصفات ذات المعنى الدقيق، الفرق بين الجملة البسيطة والجملة المركبة (and, but, so, or)، قواعد كتابة العناوين، ومفردات الوحدة 2.",
+      "status": "ready"
+    },
+    {
+      "id": "l12",
+      "unitId": "u5",
+      "title": "GW2 Unit 3: Topic Sentences, Controlling Ideas, Complex Sentences & Commas",
+      "titleAr": "GW2 الوحدة 3: الجملة الرئيسية (Topic Sentence)، الفكرة المتحكمة، الجمل المعقدة، والفاصلة",
+      "minutes": 35,
+      "summary": "Structure of a Topic Sentence (Topic + Controlling Idea), Four Features of a Good Topic Sentence, Complex Sentences (independent + dependent clauses with subordinating conjunctions), Comma rules, and Unit 3 Vocabulary.",
+      "summaryAr": "بنية الجملة الرئيسية (الموضوع + الفكرة المتحكمة)، السمات الأربع للجملة الرئيسية الجيدة، الجمل المعقدة وأدوات الربط التابعة، قواعد استخدام الفاصلة، ومفردات الوحدة 3.",
+      "status": "ready"
+    },
+    {
+      "id": "l13",
+      "unitId": "u5",
+      "title": "GW2 Unit 4: Supporting & Concluding Sentences, Pronouns, Fragments & Run-Ons",
+      "titleAr": "GW2 الوحدة 4: الجمل الداعمة والختامية، الضمائر، الجمل الناقصة، والجمل المتداخلة",
+      "minutes": 35,
+      "summary": "Supporting Sentences (5 functions: explain, describe, give reasons, give facts, give examples), Avoiding Unrelated Information, Using Pronouns in Place of Key Nouns, Avoiding Fragments, Run-Ons & Comma Splices, and Concluding Sentences.",
+      "summaryAr": "الجمل الداعمة ووظائفها الخمس، تجنب المعلومات غير ذات الصلة، استخدام الضمائر بدل تكرار الأسماء، تجنب الجمل الناقصة (Fragments) والمتداخلة (Run-Ons & Comma Splices)، والجملة الختامية.",
+      "status": "ready"
+    },
+    {
+      "id": "l14",
+      "unitId": "u5",
+      "title": "GW2 Unit 5: Paragraph Review, Unity, Mechanics & Articles (a / an / the)",
+      "titleAr": "GW2 الوحدة 5: مراجعة الفقرة الشاملة، وحدة الفقرة، الترقيم، وأدوات التعريف والتنكير",
+      "minutes": 30,
+      "summary": "Comprehensive review of the Four Features of a Good Paragraph, Mechanics review (capitalization, commas, periods), Maintaining Paragraph Unity, Grammar: Articles (a, an, the, zero article), and Unit 5 Vocabulary.",
+      "summaryAr": "مراجعة شاملة لخصائص الفقرة الجيدة، مراجعة علامات الترقيم والأحرف الكبيرة، الحفاظ على وحدة الفقرة، قواعد أدوات التعريف والتنكير (a / an / the)، ومفردات الوحدة 5.",
+      "status": "ready"
+    },
+    {
+      "id": "l15",
+      "unitId": "u6",
+      "title": "ELIE1201 Reading Comprehension Passages & Exam Bank",
+      "titleAr": "قطع الفهم والاستيعاب وبنك أسئلة القراءة للاختبار النهائي ELIE1201",
+      "minutes": 40,
+      "summary": "All key ELIE1201 Practice Exam & Final Bank reading passages (Money-Saving Tips, Letter to Omar, Mike in Berlin, First Impressions, Comfort Food, Elevator Fear & Escape Rooms, No-Meat Burger, Al Dhafra Festival, Petra, Selfies) with exam-style questions.",
+      "summaryAr": "جميع قطع القراءة الأساسية من الاختبار التجريبي وبنك الفاينل ELIE1201 (نصائح توفير المال، رسالة عمر، مايك في برلين، الانطباعات الأولى، الطعام المريح، المصعد وغرف الهروب، برغر بدون لحم، مهرجان الظفرة، البتراء، السيلفي) مع أسئلة الاختبار المحلولة.",
+      "status": "ready"
+    },
+    {
+      "id": "l16",
+      "unitId": "u6",
+      "title": "ELIE1201 Writing Models & High-Yield Final Exam Bank",
+      "titleAr": "نماذج الكتابة المعتمدة وبنك أسئلة الفاينل الشامل ELIE1201",
+      "minutes": 40,
+      "summary": "Official ELIE1201 writing techniques (and, but, too, email format, opinion & biography structure), full model paragraphs (Learning English, Clothes & First Impressions, Bikes for Travel, Nelson Mandela, Mohammad Abdu, Nasser Al-Qasabi), and high-yield Final Exam Vocab & Grammar MCQs.",
+      "summaryAr": "تقنيات الكتابة المعتمدة ونماذج الفقرات الكاملة (تعلم الإنجليزية، الملابس والانطباعات، استخدام الدراجات، سيرة نيلسون مانديلا ومحمد عبده وناصر القصبي) مع أهم أسئلة التجميعات في المفردات والقواعد.",
       "status": "ready"
     }
   ],
