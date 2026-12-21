@@ -1,0 +1,874 @@
+{
+  "id": "l18",
+  "unitId": "u4",
+  "title": "3.8 Antiderivatives",
+  "ar": "3.8 الدوال الأصلية (التكامل غير المحدود)",
+  "intro": [
+    {
+      "type": "p",
+      "text": "Just as subtraction undoes addition and division undoes multiplication, **antidifferentiation** (also called **integration**) is the inverse operation of differentiation. In this section we define antiderivatives, introduce Leibniz's indefinite integral notation `∫ f(x) dx`, prove the Power Rule, trigonometric antiderivatives, linearity, and the Generalized Power Rule.",
+      "ar": "كما يلغي الطرح عملية الجمع وتلغي القسمة عملية الضرب، فإن **إيجاد الدالة الأصلية (الاشتقاق العكسي)** أو **التكامل** هو العملية العكسية للاشتقاق. نعرّف في هذا الدرس الدالة الأصلية، ونقدّم ترميز لايبنتز للتكامل غير المحدود `∫ f(x) dx`، ونثبت قاعدة القوة، وتكاملات الدوال المثلثية، وخاصية الخطية، وقاعدة القوة المعممة.",
+      "src": [
+        { "file": "calculus1-f07", "page": "131-136" },
+        { "file": "calculus1-f03", "page": "225-227" }
+      ]
+    },
+    {
+      "type": "note",
+      "variant": "important",
+      "title": "Syllabus Scope (Week 15 — Section 3.8)",
+      "titleAr": "المقرر حسب الخطة الدراسية (الأسبوع 15 — القسم 3.8)",
+      "text": "Required Textbook Examples: **1, 2, 3, 4, 5, and 6** (Purcell 9th ed., pp. 197–202 / PDF pp. 131–136).\nRequired Problem Set 3.8 Exercises: **2, 5, 9, 11, 15, 25, 29, and 33** (Notebook Solutions pp. 225–227).",
+      "ar": "الأمثلة المقررة من الكتاب: **1، 2، 3، 4، 5، 6** (كتاب بورسيل الطبعة التاسعة ص 197–202 / ملف المقرر ص 131–136).\nالتمارين المقررة من مجموعة المسائل 3.8: **2، 5، 9، 11، 15، 25، 29، 33** (حل المذكرة ص 225–227).",
+      "src": { "file": "calculus1-f07", "page": 4 }
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "Antiderivatives, Indefinite Integral Notation & the Power Rule",
+      "ar": "الدوال الأصلية وترميز التكامل غير المحدود وقاعدة القوة",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Antiderivative & General Antiderivative (Indefinite Integral)",
+          "termAr": "الدالة الأصلية والدالة الأصلية العامة (التكامل غير المحدود)",
+          "text": "We call $F$ an **antiderivative** of $f$ on the interval $I$ if $D_x F(x) = f(x)$ on $I$, that is, if $F'(x) = f(x)$ for all $x$ in $I$. Because any two functions with the same derivative differ by a constant, the family $F(x) + C$ (where $C$ is an arbitrary constant called the **constant of integration**) is the **general antiderivative** (or **indefinite integral**) of $f$, written using Leibniz notation as $∫ f(x) dx = F(x) + C$. Here $∫$ is the **integral sign** and $f(x)$ is the **integrand**.",
+          "ar": "نسمّي $F$ **دالة أصلية (Antiderivative)** للدالة $f$ على الفترة $I$ إذا كان $D_x F(x) = f(x)$ على $I$، أي $F'(x) = f(x)$ لكل $x ∈ I$. ولأن أي دالتين لهما المشتقة نفسها تختلفان بمقدار ثابت فقط، فإن العائلة $F(x) + C$ (حيث $C$ ثابت اختياري يُسمى **ثابت التكامل**) هي **الدالة الأصلية العامة** أو **التكامل غير المحدود** للدالة $f$، ويُكتب بترميز لايبنتز: $∫ f(x) dx = F(x) + C$، حيث $∫$ هي **علامة التكامل** و$f(x)$ هي **الدالة المكامَلة (Integrand)**.",
+          "src": [
+            { "file": "calculus1-f07", "page": "131-133" },
+            { "file": "calculus1-f01", "page": 1 }
+          ]
+        },
+        {
+          "type": "math",
+          "text": "D_x [ ∫ f(x) dx ] = f(x)    and    ∫ D_x [ f(x) ] dx = f(x) + C\n\nTheorem A (Power Rule): If r is any rational number except −1, then\n∫ xʳ dx = xʳ⁺¹ / (r + 1) + C    (r ≠ −1)\n\nSpecial Case (r = 0):  ∫ 1 dx = x + C    and    ∫ k dx = kx + C",
+          "caption": "Inverse relationship between differentiation and integration, and Theorem A (Power Rule)",
+          "captionAr": "العلاقة العكسية بين الاشتقاق والتكامل، والنظرية A (قاعدة القوة)",
+          "src": [
+            { "file": "calculus1-f07", "page": 132 },
+            { "file": "calculus1-f05", "page": 1 }
+          ]
+        },
+        {
+          "type": "note",
+          "variant": "tip",
+          "title": "How to Prove or Verify Any Antiderivative",
+          "titleAr": "كيف تتحقق من صحة أي تكامل غير محدود؟",
+          "text": "To establish any result of the form $∫ f(x) dx = F(x) + C$, all we have to do is differentiate the right side and verify that $D_x[F(x) + C] = f(x)$. Also, if $r < 0$ in the Power Rule, we must exclude any interval containing $x = 0$ since $xʳ$ is undefined at $0$.",
+          "ar": "لإثبات أو التحقق من صحة أي نتيجة على الصورة $∫ f(x) dx = F(x) + C$، يكفي أن نشتق الطرف الأيمن ونتأكد أن $D_x[F(x) + C] = f(x)$. كما أنه إذا كان $r < 0$ في قاعدة القوة فيجب استبعاد أي فترة تحتوي على الصفر $x = 0$ لأن $xʳ$ غير معرّفة عند الصفر.",
+          "src": { "file": "calculus1-f07", "page": 132 }
+        },
+        {
+          "type": "example",
+          "title": "Textbook Examples 1, 2 & 3 — Basic Antiderivatives and the Power Rule",
+          "titleAr": "أمثلة الكتاب 1 و2 و3 — الدوال الأصلية الأساسية وقاعدة القوة",
+          "text": "**Example 1:** Find an antiderivative of $f(x) = 4x³$ on $(-∞, ∞)$.\nSolution: We seek $F$ with $F'(x) = 4x³$. Since $D_x(x⁴) = 4x³$, $F(x) = x⁴$ is an antiderivative, and the general antiderivative is $F(x) = x⁴ + C$.\n\n**Example 2:** Find the general antiderivative of $f(x) = x²$ on $(-∞, ∞)$.\nSolution: $F(x) = x³$ has derivative $3x²$, so scaling by $1/3$ gives $F(x) = (1/3)x³ + C$, which satisfies $F'(x) = (1/3)·3x² = x²$.\n\n**Example 3:** Find the general antiderivative of $f(x) = x^(4/3)$.\nSolution: Increase the exponent by $1$ ($4/3 + 1 = 7/3$) and divide by the new exponent:\n$∫ x^(4/3) dx = x^(7/3) / (7/3) + C = (3/7) x^(7/3) + C$.",
+          "ar": "**مثال 1:** أوجد دالة أصلية للدالة $f(x) = 4x³$ على $(-∞, ∞)$.\nالحل: نبحث عن $F$ بحيث $F'(x) = 4x³$. وبما أن مشتقة $x⁴$ هي $4x³$، فإن $F(x) = x⁴$ دالة أصلية، والدالة الأصلية العامة هي $F(x) = x⁴ + C$.\n\n**مثال 2:** أوجد الدالة الأصلية العامة للدالة $f(x) = x²$ على $(-∞, ∞)$.\nالحل: مشتقة $x³$ هي $3x²$، لذا نضرب في $1/3$ فنحصل على $F(x) = (1/3)x³ + C$.\n\n**مثال 3:** أوجد الدالة الأصلية العامة للدالة $f(x) = x^(4/3)$.\nالحل: نزيد الأس بمقدار $1$ ليصبح $7/3$ ثم نقسم على الأس الجديد:\n$∫ x^(4/3) dx = x^(7/3) / (7/3) + C = (3/7) x^(7/3) + C$.",
+          "src": { "file": "calculus1-f07", "page": "131-133" }
+        },
+        {
+          "type": "example",
+          "title": "Required Exercise 5 (Problem Set 3.8)",
+          "titleAr": "التمرين المقرر 5 (مجموعة المسائل 3.8)",
+          "text": "Find the general antiderivative of $f(x) = x^(5/4)$.\nSolution: By the Power Rule with $r = 5/4$, $r + 1 = 9/4$:\n$∫ x^(5/4) dx = x^(9/4) / (9/4) + C = (4/9) x^(9/4) + C$.",
+          "ar": "أوجد الدالة الأصلية العامة للدالة $f(x) = x^(5/4)$.\nالحل: بتطبيق قاعدة القوة مع $r = 5/4$ يصبح الأس الجديد $9/4$:\n$∫ x^(5/4) dx = x^(9/4) / (9/4) + C = (4/9) x^(9/4) + C$.",
+          "src": [
+            { "file": "calculus1-f07", "page": 136 },
+            { "file": "calculus1-f03", "page": 225 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "l18-s1-c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Using the Power Rule (Theorem A), what is $∫ x^(5/4) dx$?",
+          "qAr": "باستخدام قاعدة القوة (النظرية A)، ما ناتج $∫ x^(5/4) dx$؟",
+          "options": [
+            "(4/9) x^(9/4) + C",
+            "(9/4) x^(9/4) + C",
+            "(5/4) x^(1/4) + C",
+            "(4/5) x^(9/4) + C"
+          ],
+          "optionsAr": [
+            "(4/9) x^(9/4) + C",
+            "(9/4) x^(9/4) + C",
+            "(5/4) x^(1/4) + C",
+            "(4/5) x^(9/4) + C"
+          ],
+          "answer": 0,
+          "explain": "Adding 1 to 5/4 gives 9/4, and dividing by 9/4 multiplies by its reciprocal 4/9: (4/9)x^(9/4) + C.",
+          "explainAr": "بإضافة 1 إلى 5/4 نحصل على 9/4، والقسمة على 9/4 تكافئ الضرب في مقلوبها 4/9: (4/9)x^(9/4) + C.",
+          "whyWrong": {
+            "1": "You must divide by 9/4 (multiply by 4/9), not multiply by 9/4.",
+            "2": "That is the derivative of x^(5/4), not its antiderivative.",
+            "3": "Divide by the new exponent 9/4, not the old exponent 5/4."
+          },
+          "src": { "file": "calculus1-f03", "page": 225 }
+        },
+        {
+          "id": "l18-s1-c2",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "The Power Rule $∫ xʳ dx = xʳ⁺¹/(r + 1) + C$ holds for every rational number $r$, including $r = −1$.",
+          "qAr": "تنطبق قاعدة القوة $∫ xʳ dx = xʳ⁺¹/(r + 1) + C$ على جميع الأعداد النسبية $r$ بما فيها $r = −1$.",
+          "answer": false,
+          "explain": "False; Theorem A explicitly requires r ≠ −1 because r = −1 makes the denominator r + 1 equal to zero.",
+          "explainAr": "خطأ؛ تشترط النظرية A صراحةً أن يكون r ≠ −1 لأن التعويض بـ r = −1 يجعل المقام r + 1 مساوياً للصفر.",
+          "whyWrong": "When r = −1, dividing by r + 1 = 0 is undefined.",
+          "src": { "file": "calculus1-f07", "page": 132 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Trigonometric Antiderivatives & Linearity of the Indefinite Integral",
+      "ar": "الدوال الأصلية المثلثية وخاصية الخطية للتكامل غير المحدود",
+      "blocks": [
+        {
+          "type": "math",
+          "text": "Theorem B (Trigonometric Antiderivatives):\n∫ sin x dx = −cos x + C     and     ∫ cos x dx = sin x + C\n\nTheorem C (Indefinite Integral Is a Linear Operator):\n(i)   ∫ k f(x) dx = k ∫ f(x) dx\n(ii)  ∫ [f(x) + g(x)] dx = ∫ f(x) dx + ∫ g(x) dx\n(iii) ∫ [f(x) − g(x)] dx = ∫ f(x) dx − ∫ g(x) dx",
+          "caption": "Theorems B and C from Section 3.8 (Purcell p. 199 / PDF p. 133)",
+          "captionAr": "النظريتان B وC من القسم 3.8 (ص 199 / ملف المقرر ص 133)",
+          "src": { "file": "calculus1-f07", "page": 133 }
+        },
+        {
+          "type": "note",
+          "variant": "conflict",
+          "title": "Source Conflict: Sign of ∫ cos(u)·u' dx",
+          "titleAr": "تعارض في المصادر: إشارة تكامل ∫ cos(u)·u' dx",
+          "text": "**Formula Summary (`ملخص لبعض القوانين.pdf`, p. 1)** writes `∫ cos(u)·u' dx = −sin(u) + C` with a minus sign (a handwritten typo). In contrast, the **Official Textbook (`Calc1_MTH1101T_MTH1141T.pdf`, p. 133, Theorem B)** and **Notebook Solutions (`حل مذكرة التفاضل والتكامل.pdf`, p. 226 Ex. 25, p. 227 Ex. 26, and p. 271 Ex. 17 & 20)** confirm the mathematically correct rule: `∫ cos(u)·u' dx = +sin(u) + C`, because $D_x[sin(u) + C] = +cos(u)·u'$.",
+          "ar": "يكتب **ملخص لبعض القوانين (ص 1)** الصيغة `∫ cos(u)·u' dx = −sin(u) + C` بإشارة سالبة خاطئة (خطأ كتابي). بينما يؤكد **الكتاب الرسمي (`Calc1_MTH1101T_MTH1141T.pdf` ص 133 النظرية B)** و**حل المذكرة (ص 226 تمرين 25، وص 227 تمرين 26، وص 271 تمرين 17 و20)** أن الصيغة الصحيحة هي `∫ cos(u)·u' dx = +sin(u) + C` لأن مشتقة $sin(u) + C$ هي $+cos(u)·u'$.",
+          "src": [
+            { "file": "calculus1-f05", "page": 1 },
+            { "file": "calculus1-f07", "page": 133 },
+            { "file": "calculus1-f03", "page": 227 }
+          ]
+        },
+        {
+          "type": "table",
+          "caption": "Summary of Basic Indefinite Integration Rules (Section 3.8)",
+          "captionAr": "ملخص القواعد الأساسية للتكامل غير المحدود (القسم 3.8)",
+          "headers": ["Rule", "Formula", "Verification by Differentiation"],
+          "headersAr": ["القاعدة", "الصيغة", "التحقق بالاشتقاق"],
+          "rows": [
+            ["Constant Rule", "∫ k dx = kx + C", "D_x(kx + C) = k"],
+            ["Power Rule (r ≠ −1)", "∫ xʳ dx = xʳ⁺¹ / (r + 1) + C", "D_x[xʳ⁺¹/(r+1) + C] = xʳ"],
+            ["Sine Rule", "∫ sin x dx = −cos x + C", "D_x(−cos x + C) = −(−sin x) = sin x"],
+            ["Cosine Rule", "∫ cos x dx = +sin x + C", "D_x(sin x + C) = cos x"],
+            ["Linearity", "∫ [c₁f(x) + c₂g(x)] dx = c₁∫f(x)dx + c₂∫g(x)dx", "D_x is a linear operator"]
+          ],
+          "rowsAr": [
+            ["قاعدة الثابت", "∫ k dx = kx + C", "D_x(kx + C) = k"],
+            ["قاعدة القوة (r ≠ −1)", "∫ xʳ dx = xʳ⁺¹ / (r + 1) + C", "D_x[xʳ⁺¹/(r+1) + C] = xʳ"],
+            ["تكامل الجيب sin", "∫ sin x dx = −cos x + C", "D_x(−cos x + C) = sin x"],
+            ["تكامل جيب التمام cos", "∫ cos x dx = +sin x + C", "D_x(sin x + C) = cos x"],
+            ["الخطية", "∫ [c₁f(x) + c₂g(x)] dx = c₁∫f(x)dx + c₂∫g(x)dx", "المشتقة D_x مؤثر خطي"]
+          ],
+          "src": [
+            { "file": "calculus1-f07", "page": "132-133" },
+            { "file": "calculus1-f03", "page": 225 }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Textbook Example 4 — Using Linearity of ∫",
+          "titleAr": "مثال الكتاب 4 — استخدام خاصية الخطية للتكامل",
+          "text": "Evaluate:\n(a) $∫ (3x² + 4x) dx$\nSolution: $3∫ x² dx + 4∫ x dx = 3(x³/3 + C₁) + 4(x²/2 + C₂) = x³ + 2x² + (3C₁ + 4C₂) = x³ + 2x² + C$ (combine arbitrary constants into one $C$).\n\n(b) $∫ (u^(3/2) − 3u + 14) du$\nSolution: $∫ u^(3/2) du − 3∫ u du + 14∫ 1 du = (2/5)u^(5/2) − (3/2)u² + 14u + C$. (Any variable name such as $u$ works as long as the differential matches: $du$.)\n\n(c) $∫ (1/t² + √t) dt$\nSolution: Rewrite with powers: $∫ (t⁻² + t^(1/2)) dt = t⁻¹/(−1) + t^(3/2)/(3/2) + C = −1/t + (2/3)t^(3/2) + C$.",
+          "ar": "احسب التكاملات التالية:\n(a) $∫ (3x² + 4x) dx = 3∫ x² dx + 4∫ x dx = x³ + 2x² + C$ (نجمع جميع الثوابت الاختيارية في ثابت واحد $C$).\n\n(b) $∫ (u^(3/2) − 3u + 14) du = (2/5)u^(5/2) − (3/2)u² + 14u + C$ (يمكن استخدام أي متغير مثل $u$ ما دام التفاضل مطابقاً $du$).\n\n(c) $∫ (1/t² + √t) dt = ∫ (t⁻² + t^(1/2)) dt = −1/t + (2/3)t^(3/2) + C$.",
+          "src": { "file": "calculus1-f07", "page": 134 }
+        },
+        {
+          "type": "example",
+          "title": "Required Exercises 2, 9, 11, 15 & 25 (Problem Set 3.8)",
+          "titleAr": "التمارين المقررة 2 و9 و11 و15 و25 (مجموعة المسائل 3.8)",
+          "text": "**Ex. 2:** $∫ (x − 4) dx = ∫ x dx − 4∫ 1 dx = x²/2 − 4x + C$.\n**Ex. 9:** $∫ (x² − x) dx = x³/3 − x²/2 + C$.\n**Ex. 11:** $∫ (4x⁵ − x³) dx = 4(x⁶/6) − x⁴/4 + C = (2/3)x⁶ − x⁴/4 + C$.\n**Ex. 15:** $∫ (3/x² − 2/x³) dx = ∫ (3x⁻² − 2x⁻³) dx = 3(x⁻¹/(−1)) − 2(x⁻²/(−2)) + C = −3/x + 1/x² + C$.\n**Ex. 25:** $∫ (sin θ − cos θ) dθ = ∫ sin θ dθ − ∫ cos θ dθ = −cos θ − sin θ + C$.",
+          "ar": "**تمرين 2:** $∫ (x − 4) dx = x²/2 − 4x + C$.\n**تمرين 9:** $∫ (x² − x) dx = x³/3 − x²/2 + C$.\n**تمرين 11:** $∫ (4x⁵ − x³) dx = (2/3)x⁶ − x⁴/4 + C$.\n**تمرين 15:** $∫ (3/x² − 2/x³) dx = ∫ (3x⁻² − 2x⁻³) dx = −3/x + 1/x² + C$.\n**تمرين 25:** $∫ (sin θ − cos θ) dθ = −cos θ − sin θ + C$.",
+          "src": [
+            { "file": "calculus1-f07", "page": 136 },
+            { "file": "calculus1-f03", "page": "225-226" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "l18-s2-c1",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Evaluate $∫ (sin θ − cos θ) dθ$ (Required Exercise 25):",
+          "qAr": "ما ناتج $∫ (sin θ − cos θ) dθ$ (التمرين المقرر 25)؟",
+          "options": [
+            "−cos θ − sin θ + C",
+            "−cos θ + sin θ + C",
+            "cos θ + sin θ + C",
+            "cos θ − sin θ + C"
+          ],
+          "optionsAr": [
+            "−cos θ − sin θ + C",
+            "−cos θ + sin θ + C",
+            "cos θ + sin θ + C",
+            "cos θ − sin θ + C"
+          ],
+          "answer": 0,
+          "explain": "By Linearity and Theorem B: ∫ sin θ dθ = −cos θ and ∫ cos θ dθ = +sin θ, so ∫ (sin θ − cos θ) dθ = −cos θ − sin θ + C.",
+          "explainAr": "بالخطية والنظرية B: تكامل sin θ هو −cos θ وتكامل cos θ هو +sin θ، فتكون النتيجة −cos θ − sin θ + C.",
+          "whyWrong": {
+            "1": "∫ cos θ dθ = +sin θ, so subtracting it gives −sin θ, not +sin θ.",
+            "2": "That is the derivative of (sin θ − cos θ), not its antiderivative.",
+            "3": "∫ sin θ dθ has a negative sign (−cos θ)."
+          },
+          "src": { "file": "calculus1-f03", "page": 226 }
+        },
+        {
+          "id": "l18-s2-c2",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Evaluate $∫ (3/x² − 2/x³) dx$ (Required Exercise 15):",
+          "qAr": "ما ناتج $∫ (3/x² − 2/x³) dx$ (التمرين المقرر 15)؟",
+          "options": [
+            "−3/x + 1/x² + C",
+            "−3/x − 1/x² + C",
+            "3/x − 1/x² + C",
+            "−6/x³ + 6/x⁴ + C"
+          ],
+          "optionsAr": [
+            "−3/x + 1/x² + C",
+            "−3/x − 1/x² + C",
+            "3/x − 1/x² + C",
+            "−6/x³ + 6/x⁴ + C"
+          ],
+          "answer": 0,
+          "explain": "Rewrite as ∫ (3x⁻² − 2x⁻³) dx = 3(x⁻¹/−1) − 2(x⁻²/−2) + C = −3/x + 1/x² + C.",
+          "explainAr": "نعيد الكتابة بأسس سالبة: ∫ (3x⁻² − 2x⁻³) dx = 3(x⁻¹/−1) − 2(x⁻²/−2) + C = −3/x + 1/x² + C.",
+          "whyWrong": {
+            "1": "Dividing −2 by −2 gives +1, not −1.",
+            "2": "Signs are inverted: 3/(−1) = −3 and (−2)/(−2) = +1.",
+            "3": "That is the derivative of 3/x² − 2/x³, not its integral."
+          },
+          "src": { "file": "calculus1-f03", "page": 226 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "The Generalized Power Rule & Constant-Factor Adjustment",
+      "ar": "قاعدة القوة المعممة وضبط المعامل الثابت",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Theorem D — Generalized Power Rule",
+          "termAr": "النظرية D — قاعدة القوة المعممة",
+          "text": "Let $g$ be a differentiable function and $r$ a rational number different from $−1$. Then $∫ [g(x)]ʳ g'(x) dx = [g(x)]ʳ⁺¹ / (r + 1) + C$. Equivalently, setting $u = g(x)$ so that $du = g'(x) dx$, the formula becomes the ordinary Power Rule in $u$: $∫ uʳ du = uʳ⁺¹ / (r + 1) + C$ ($r ≠ −1$).",
+          "ar": "لتكن $g$ دالة قابلة للاشتقاق وليكن $r$ عدداً نسبياً لا يساوي $−1$. عندئذٍ $∫ [g(x)]ʳ g'(x) dx = [g(x)]ʳ⁺¹ / (r + 1) + C$. وبوضع $u = g(x)$ و$du = g'(x) dx$ تتحول الصيغة إلى قاعدة القوة العادية في المتغير $u$: $∫ uʳ du = uʳ⁺¹ / (r + 1) + C$ حيث $r ≠ −1$.",
+          "src": { "file": "calculus1-f07", "page": "134-135" }
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "Step-by-Step Workflow for the Generalized Power Rule",
+          "titleAr": "خطوات تطبيق قاعدة القوة المعممة",
+          "steps": [
+            {
+              "label": "1. Identify u = g(x)",
+              "detail": "Choose the inner function u raised to a power r (including roots rewritten as fractional exponents)."
+            },
+            {
+              "label": "2. Compute du = g'(x) dx",
+              "detail": "Differentiate u with respect to x to see what factor is needed beside uʳ."
+            },
+            {
+              "label": "3. Adjust Constants Only",
+              "detail": "If du differs by a constant factor c, multiply inside by c and outside by 1/c using linearity. Never move a variable outside ∫!"
+            },
+            {
+              "label": "4. Integrate uʳ du",
+              "detail": "Apply ∫ uʳ du = uʳ⁺¹ / (r + 1) + C (for r ≠ −1)."
+            },
+            {
+              "label": "5. Substitute Back",
+              "detail": "Replace u with g(x) to write the final answer in terms of the original variable x."
+            }
+          ],
+          "src": { "file": "calculus1-f07", "page": "134-136" }
+        },
+        {
+          "type": "example",
+          "title": "Textbook Examples 5 & 6 — Generalized Power Rule & Constant Adjustment",
+          "titleAr": "مثالا الكتاب 5 و6 — قاعدة القوة المعممة وضبط الثابت",
+          "text": "**Example 5(a):** Evaluate $∫ (x⁴ + 3x)³⁰ (4x³ + 3) dx$.\nSolution: Let $g(x) = x⁴ + 3x$; then $g'(x) = 4x³ + 3$ is already exact.\n$∫ [g(x)]³⁰ g'(x) dx = [g(x)]³¹ / 31 + C = (x⁴ + 3x)³¹ / 31 + C$.\n\n**Example 5(b):** Evaluate $∫ sin¹⁰ x cos x dx$.\nSolution: Let $g(x) = sin x$; then $g'(x) = cos x$.\n$∫ [g(x)]¹⁰ g'(x) dx = (sin¹¹ x) / 11 + C$.\n\n**Example 6(a):** Evaluate $∫ (x³ + 6x)⁵ (6x² + 12) dx$.\nSolution: Let $u = x³ + 6x$, so $du = (3x² + 6) dx$. Notice $(6x² + 12) dx = 2(3x² + 6) dx = 2 du$.\n$∫ u⁵ (2 du) = 2 ∫ u⁵ du = 2(u⁶/6 + C) = u⁶/3 + 2C = (x³ + 6x)⁶ / 3 + K$.\n\n**Example 6(b):** Evaluate $∫ (x² + 4)¹⁰ x dx$.\nSolution: Let $u = x² + 4$, so $du = 2x dx$. Multiply inside by $2$ and outside by $1/2$:\n$(1/2) ∫ u¹⁰ du = (1/2)(u¹¹/11 + C) = (x² + 4)¹¹ / 22 + K$.",
+          "ar": "**مثال 5(a):** احسب $∫ (x⁴ + 3x)³⁰ (4x³ + 3) dx$.\nالحل: نضع $g(x) = x⁴ + 3x$ فنجد $g'(x) = 4x³ + 3$ موجودة تماماً، فيكون الناتج $(x⁴ + 3x)³¹ / 31 + C$.\n\n**مثال 5(b):** احسب $∫ sin¹⁰ x cos x dx$.\nالحل: نضع $g(x) = sin x$ فتكون $g'(x) = cos x$، والناتج $(sin¹¹ x) / 11 + C$.\n\n**مثال 6(a):** احسب $∫ (x³ + 6x)⁵ (6x² + 12) dx$.\nالحل: نضع $u = x³ + 6x$ فيكون $du = (3x² + 6) dx$، ومن ثم $(6x² + 12) dx = 2 du$. إذن $2 ∫ u⁵ du = u⁶/3 + K = (x³ + 6x)⁶ / 3 + K$.\n\n**مثال 6(b):** احسب $∫ (x² + 4)¹⁰ x dx$.\nالحل: نضع $u = x² + 4$ فيكون $du = 2x dx$، نضرب الداخل في $2$ والخارج في $1/2$: $(1/2) ∫ u¹⁰ du = (x² + 4)¹¹ / 22 + K$.",
+          "src": { "file": "calculus1-f07", "page": "135-136" }
+        },
+        {
+          "type": "example",
+          "title": "Required Exercises 29 & 33 (Problem Set 3.8)",
+          "titleAr": "التمرينان المقرران 29 و33 (مجموعة المسائل 3.8)",
+          "text": "**Ex. 29:** Evaluate $∫ (5x² + 1)(5x³ + 3x − 8)⁶ dx$.\nSolution: Let $u = 5x³ + 3x − 8$, so $du = (15x² + 3) dx = 3(5x² + 1) dx$.\nThus $∫ (5x² + 1)(5x³ + 3x − 8)⁶ dx = (1/3) ∫ u⁶ du = (1/3)(u⁷/7) + C = (5x³ + 3x − 8)⁷ / 21 + C$.\n\n**Ex. 33:** Evaluate $∫ x² √(x³ + 4) dx$.\nSolution: Let $u = x³ + 4$, so $du = 3x² dx$.\nThus $(1/3) ∫ u^(1/2) du = (1/3)(2/3) u^(3/2) + C = (2/9)(x³ + 4)^(3/2) + C$.",
+          "ar": "**تمرين 29:** احسب $∫ (5x² + 1)(5x³ + 3x − 8)⁶ dx$.\nالحل: نضع $u = 5x³ + 3x − 8$ فيكون $du = 3(5x² + 1) dx$. إذن $(1/3) ∫ u⁶ du = (5x³ + 3x − 8)⁷ / 21 + C$.\n\n**تمرين 33:** احسب $∫ x² √(x³ + 4) dx$.\nالحل: نضع $u = x³ + 4$ فيكون $du = 3x² dx$. إذن $(1/3) ∫ u^(1/2) du = (2/9)(x³ + 4)^(3/2) + C$.",
+          "src": [
+            { "file": "calculus1-f07", "page": 136 },
+            { "file": "calculus1-f03", "page": 227 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "l18-s3-c1",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Evaluate $∫ x² √(x³ + 4) dx$ (Required Exercise 33):",
+          "qAr": "ما ناتج $∫ x² √(x³ + 4) dx$ (التمرين المقرر 33)؟",
+          "options": [
+            "(2/9)(x³ + 4)^(3/2) + C",
+            "(2/3)(x³ + 4)^(3/2) + C",
+            "(1/9)(x³ + 4)^(3/2) + C",
+            "(3/2)(x³ + 4)^(3/2) + C"
+          ],
+          "optionsAr": [
+            "(2/9)(x³ + 4)^(3/2) + C",
+            "(2/3)(x³ + 4)^(3/2) + C",
+            "(1/9)(x³ + 4)^(3/2) + C",
+            "(3/2)(x³ + 4)^(3/2) + C"
+          ],
+          "answer": 0,
+          "explain": "With u = x³ + 4, du = 3x² dx, so (1/3) ∫ u^(1/2) du = (1/3)·(2/3)u^(3/2) + C = (2/9)(x³ + 4)^(3/2) + C.",
+          "explainAr": "بوضع u = x³ + 4 يكون du = 3x² dx، ومن ثم (1/3) ∫ u^(1/2) du = (1/3)·(2/3)u^(3/2) + C = (2/9)(x³ + 4)^(3/2) + C.",
+          "whyWrong": {
+            "1": "Forgot the compensating factor 1/3 from du = 3x² dx.",
+            "2": "Integrating u^(1/2) multiplies by 2/3, not 1/3.",
+            "3": "Divide by 3/2 (multiply by 2/3) and include the factor 1/3."
+          },
+          "src": { "file": "calculus1-f03", "page": 227 }
+        },
+        {
+          "id": "l18-s3-c2",
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "In Example 5(b), $∫ sin¹⁰ x cos x dx = (sin¹¹ x) / ____ + C$.",
+          "qAr": "في مثال 5(b)، يكون $∫ sin¹⁰ x cos x dx = (sin¹¹ x) / ____ + C$.",
+          "answers": ["11"],
+          "explain": "With g(x) = sin x and g'(x) = cos x, the Generalized Power Rule raises the exponent from 10 to 11 and divides by 11.",
+          "explainAr": "بوضع g(x) = sin x ومشتقتها g'(x) = cos x، نزيد الأس من 10 إلى 11 ونقسم على 11.",
+          "src": { "file": "calculus1-f07", "page": 135 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Overview Map & Common Pitfalls in Section 3.8",
+      "ar": "خريطة المفاهيم والأخطاء الشائعة في القسم 3.8",
+      "blocks": [
+        {
+          "type": "diagram",
+          "kind": "mindmap",
+          "title": "Section 3.8 Antiderivatives — Concept Map",
+          "titleAr": "خريطة مفاهيم القسم 3.8: الدوال الأصلية",
+          "center": "∫ f(x) dx = F(x) + C",
+          "branches": [
+            {
+              "label": "Power Rule (Theorem A)",
+              "detail": "∫ xʳ dx = xʳ⁺¹/(r+1) + C for rational r ≠ −1; rewrite radicals and denominators as powers first.",
+              "children": [
+                { "label": "Constant Rule", "detail": "∫ 1 dx = x + C, ∫ k dx = kx + C" },
+                { "label": "Negative & Rational Powers", "detail": "1/x² = x⁻², √x = x^(1/2), x^(4/3) → (3/7)x^(7/3)" }
+              ]
+            },
+            {
+              "label": "Trig Rules (Theorem B)",
+              "detail": "Reverse of sin/cos derivatives: watch the signs carefully!",
+              "children": [
+                { "label": "∫ sin x dx = −cos x + C", "detail": "Negative sign because D_x(cos x) = −sin x" },
+                { "label": "∫ cos x dx = +sin x + C", "detail": "Positive sign because D_x(sin x) = +cos x" }
+              ]
+            },
+            {
+              "label": "Linearity (Theorem C)",
+              "detail": "Split sums/differences and pull constant multiples outside ∫; combine all constants into a single + C."
+            },
+            {
+              "label": "Generalized Power Rule (Theorem D)",
+              "detail": "∫ [g(x)]ʳ g'(x) dx = [g(x)]ʳ⁺¹/(r+1) + C; match du = g'(x)dx by adjusting constants only."
+            }
+          ],
+          "src": { "file": "calculus1-f07", "page": "131-136" }
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Common Mistakes to Avoid",
+          "titleAr": "أخطاء شائعة يجب تجنبها",
+          "text": "1. **Forgetting `+ C`**: Every indefinite integral represents a whole family of functions, so always include `+ C`.\n2. **Pulling variables outside `∫`**: Linearity applies ONLY to constants `k`, never to `x` or functions of `x`.\n3. **No Product or Quotient Rule for integrals**: Rewrite fractions like `3/x² − 2/x³` as negative powers before integrating.\n4. **Mixing up trig signs**: Remember `∫ sin x dx = −cos x + C` and `∫ cos x dx = +sin x + C`.",
+          "ar": "1. **نسيان ثابت التكامل `+ C`**: كل تكامل غير محدود يمثل عائلة كاملة من الدوال.\n2. **إخراج المتغيرات خارج `∫`**: خاصية الخطية تنطبق على الثوابت `k` فقط وليس على المتغير `x`.\n3. **لا توجد قاعدة ضرب أو قسمة مباشرة للتكامل**: أعد كتابة الكسور مثل `3/x² − 2/x³` بأسس سالبة قبل التكامل.\n4. **الخلط في إشارات الدوال المثلثية**: تذكر أن `∫ sin x dx = −cos x + C` و`∫ cos x dx = +sin x + C`.",
+          "src": [
+            { "file": "calculus1-f07", "page": "133-136" },
+            { "file": "calculus1-f03", "page": "225-227" }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "l18-s4-c1",
+          "type": "tf",
+          "difficulty": 2,
+          "skill": "understanding",
+          "q": "By Linearity (Theorem C), we can pull a variable factor $x$ outside the integral sign: $∫ x f(x) dx = x ∫ f(x) dx$.",
+          "qAr": "بحسب خاصية الخطية (النظرية C)، يمكن إخراج المتغير $x$ خارج علامة التكامل: $∫ x f(x) dx = x ∫ f(x) dx$.",
+          "answer": false,
+          "explain": "False; Theorem C allows pulling only a constant factor k outside the integral sign, never a variable.",
+          "explainAr": "خطأ؛ تسمح النظرية C بإخراج المعامل الثابت k فقط خارج علامة التكامل، ولا يجوز إخراج المتغير x أبداً.",
+          "whyWrong": "Variables depend on the integration variable x and cannot be treated as constants.",
+          "src": { "file": "calculus1-f07", "page": 133 }
+        },
+        {
+          "id": "l18-s4-c2",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Which of the following is the correct result for Example 6(b), $∫ (x² + 4)¹⁰ x dx$?",
+          "qAr": "أي مما يلي هو الناتج الصحيح للمثال 6(b): $∫ (x² + 4)¹⁰ x dx$؟",
+          "options": [
+            "(x² + 4)¹¹ / 22 + K",
+            "(x² + 4)¹¹ / 11 + K",
+            "2(x² + 4)¹¹ / 11 + K",
+            "(x² + 4)¹¹ · x² / 22 + K"
+          ],
+          "optionsAr": [
+            "(x² + 4)¹¹ / 22 + K",
+            "(x² + 4)¹¹ / 11 + K",
+            "2(x² + 4)¹¹ / 11 + K",
+            "(x² + 4)¹¹ · x² / 22 + K"
+          ],
+          "answer": 0,
+          "explain": "With u = x² + 4, du = 2x dx, so x dx = (1/2) du. Integrating gives (1/2)(u¹¹/11) + K = (x² + 4)¹¹/22 + K.",
+          "explainAr": "بوضع u = x² + 4 يكون du = 2x dx، أي x dx = (1/2) du، فيكون الناتج (1/2)(u¹¹/11) + K = (x² + 4)¹¹/22 + K.",
+          "whyWrong": {
+            "1": "Forgot the factor 1/2 needed to form du = 2x dx.",
+            "2": "You must divide by 2 (multiply by 1/2), not multiply by 2.",
+            "3": "The factor x is absorbed into du = 2x dx and is not integrated separately."
+          },
+          "src": { "file": "calculus1-f07", "page": 136 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Antiderivative**: $F$ is an antiderivative of $f$ on $I$ if $F'(x) = f(x)$ on $I$; the general antiderivative (indefinite integral) is $∫ f(x) dx = F(x) + C$.",
+        "**Power Rule (Theorem A)**: $∫ xʳ dx = xʳ⁺¹/(r + 1) + C$ for any rational $r ≠ −1$; in particular $∫ 1 dx = x + C$.",
+        "**Trigonometric Rules (Theorem B)**: $∫ sin x dx = −cos x + C$ and $∫ cos x dx = +sin x + C$ (note the sign conflict/typo in Formula Summary p. 1).",
+        "**Linearity (Theorem C)**: $∫ [c₁f(x) + c₂g(x)] dx = c₁∫f(x)dx + c₂∫g(x)dx$ (constants only!).",
+        "**Generalized Power Rule (Theorem D)**: $∫ [g(x)]ʳ g'(x) dx = [g(x)]ʳ⁺¹/(r + 1) + C$ ($r ≠ −1$), i.e., $∫ uʳ du = uʳ⁺¹/(r + 1) + C$."
+      ],
+      "itemsAr": [
+        "**الدالة الأصلية**: $F$ دالة أصلية لـ $f$ على $I$ إذا كان $F'(x) = f(x)$، والتكامل غير المحدود هو $∫ f(x) dx = F(x) + C$.",
+        "**قاعدة القوة (النظرية A)**: $∫ xʳ dx = xʳ⁺¹/(r + 1) + C$ لكل عدد نسبي $r ≠ −1$، وبشكل خاص $∫ 1 dx = x + C$.",
+        "**القواعد المثلثية (النظرية B)**: $∫ sin x dx = −cos x + C$ و$∫ cos x dx = +sin x + C$ (انتبه للخطأ المطبعي في ملخص القوانين ص 1).",
+        "**الخطية (النظرية C)**: يتوزع التكامل على الجمع والطرح وتخرج الثوابت فقط خارج علامة التكامل.",
+        "**قاعدة القوة المعممة (النظرية D)**: $∫ [g(x)]ʳ g'(x) dx = [g(x)]ʳ⁺¹/(r + 1) + C$ بشرط $r ≠ −1$."
+      ],
+      "src": { "file": "calculus1-f07", "page": "131-136" }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Antiderivative",
+      "ar": "دالة أصلية",
+      "def": "A function F on an interval I such that F'(x) = f(x) for all x in I.",
+      "src": { "file": "calculus1-f07", "page": 131 }
+    },
+    {
+      "term": "General Antiderivative (Indefinite Integral)",
+      "ar": "الدالة الأصلية العامة (التكامل غير المحدود)",
+      "def": "The family of all antiderivatives of f, written ∫ f(x) dx = F(x) + C.",
+      "src": { "file": "calculus1-f07", "page": "132-133" }
+    },
+    {
+      "term": "Constant of Integration (C)",
+      "ar": "ثابت التكامل",
+      "def": "The arbitrary constant C added to an antiderivative because D_x(C) = 0.",
+      "src": [
+        { "file": "calculus1-f07", "page": 132 },
+        { "file": "calculus1-f01", "page": 1 }
+      ]
+    },
+    {
+      "term": "Integrand",
+      "ar": "الدالة المكامَلة",
+      "def": "The function f(x) inside the integral expression ∫ f(x) dx.",
+      "src": { "file": "calculus1-f07", "page": 133 }
+    },
+    {
+      "term": "Integral Sign (∫)",
+      "ar": "علامة التكامل",
+      "def": "Leibniz's elongated S symbol indicating antidifferentiation/integration.",
+      "src": { "file": "calculus1-f07", "page": "132-133" }
+    },
+    {
+      "term": "Linear Operator",
+      "ar": "مؤثر خطي",
+      "def": "An operator (such as D_x or ∫) that preserves constant multiples and sums/differences.",
+      "src": { "file": "calculus1-f07", "page": 133 }
+    },
+    {
+      "term": "Generalized Power Rule",
+      "ar": "قاعدة القوة المعممة",
+      "def": "Theorem D: ∫ [g(x)]ʳ g'(x) dx = [g(x)]ʳ⁺¹ / (r + 1) + C for rational r ≠ −1.",
+      "src": { "file": "calculus1-f07", "page": 134 }
+    }
+  ],
+  "dontForget": [
+    {
+      "text": "Always add the constant of integration `+ C` to every indefinite integral.",
+      "ar": "أضف دائماً ثابت التكامل `+ C` إلى ناتج كل تكامل غير محدود.",
+      "src": { "file": "calculus1-f07", "page": 132 }
+    },
+    {
+      "text": "In the Power Rule ∫ xʳ dx = xʳ⁺¹/(r+1) + C, the exponent r cannot equal −1.",
+      "ar": "في قاعدة القوة ∫ xʳ dx = xʳ⁺¹/(r+1) + C، يجب أن يكون r ≠ −1.",
+      "src": { "file": "calculus1-f07", "page": 132 }
+    },
+    {
+      "text": "∫ cos x dx = +sin x + C (positive!) and ∫ sin x dx = −cos x + C (negative!) — do not be misled by the typo in Formula Summary p. 1.",
+      "ar": "∫ cos x dx = +sin x + C (بإشارة موجبة) و∫ sin x dx = −cos x + C (بإشارة سالبة) — لا تنخدع بالخطأ المطبعي في ملخص القوانين ص 1.",
+      "src": [
+        { "file": "calculus1-f07", "page": 133 },
+        { "file": "calculus1-f05", "page": 1 }
+      ]
+    },
+    {
+      "text": "Rewrite radicals (√t = t^(1/2)) and reciprocals (1/t² = t⁻²) as powers before applying the Power Rule.",
+      "ar": "حوّل الجذور (√t = t^(1/2)) والمقامات (1/t² = t⁻²) إلى قوى قبل تطبيق قاعدة القوة.",
+      "src": { "file": "calculus1-f07", "page": 134 }
+    },
+    {
+      "text": "You can always check your indefinite integral answer by differentiating it to recover the original integrand.",
+      "ar": "يمكنك دائماً التأكد من صحة حلك باشتقاق الناتج للتحقق من رجوع الدالة المكامَلة الأصلية.",
+      "src": { "file": "calculus1-f07", "page": 132 }
+    }
+  ],
+  "questions": [
+    {
+      "id": "l18-q01",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Find the general antiderivative of $f(x) = x − 4$ (Required Exercise 2):",
+      "qAr": "أوجد الدالة الأصلية العامة للدالة $f(x) = x − 4$ (التمرين المقرر 2):",
+      "options": [
+        "x²/2 − 4x + C",
+        "x² − 4x + C",
+        "1 + C",
+        "x²/2 − 4 + C"
+      ],
+      "optionsAr": [
+        "x²/2 − 4x + C",
+        "x² − 4x + C",
+        "1 + C",
+        "x²/2 − 4 + C"
+      ],
+      "answer": 0,
+      "explain": "∫ (x − 4) dx = ∫ x dx − 4∫ 1 dx = x²/2 − 4x + C.",
+      "explainAr": "∫ (x − 4) dx = ∫ x dx − 4∫ 1 dx = x²/2 − 4x + C.",
+      "whyWrong": {
+        "1": "Forgot to divide x² by the new exponent 2.",
+        "2": "1 is the derivative of x − 4, not its antiderivative.",
+        "3": "The antiderivative of the constant −4 is −4x, not −4."
+      },
+      "src": { "file": "calculus1-f03", "page": 225 }
+    },
+    {
+      "id": "l18-q02",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Find the general antiderivative of $f(x) = x^(4/3)$ (Textbook Example 3):",
+      "qAr": "أوجد الدالة الأصلية العامة للدالة $f(x) = x^(4/3)$ (مثال الكتاب 3):",
+      "options": [
+        "(3/7) x^(7/3) + C",
+        "(7/3) x^(7/3) + C",
+        "(4/3) x^(1/3) + C",
+        "(3/4) x^(7/3) + C"
+      ],
+      "optionsAr": [
+        "(3/7) x^(7/3) + C",
+        "(7/3) x^(7/3) + C",
+        "(4/3) x^(1/3) + C",
+        "(3/4) x^(7/3) + C"
+      ],
+      "answer": 0,
+      "explain": "Increase 4/3 by 1 to get 7/3, then divide by 7/3 (multiply by 3/7): (3/7)x^(7/3) + C.",
+      "explainAr": "نضيف 1 إلى 4/3 فنحصل على 7/3 ثم نقسم على 7/3 (أي نضرب في 3/7): (3/7)x^(7/3) + C.",
+      "whyWrong": {
+        "1": "Dividing by 7/3 multiplies by 3/7, not 7/3.",
+        "2": "That is the derivative of x^(4/3).",
+        "3": "Divide by the new exponent 7/3, not the old exponent 4/3."
+      },
+      "src": { "file": "calculus1-f07", "page": 133 }
+    },
+    {
+      "id": "l18-q03",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Find the general antiderivative of $f(x) = x² − x$ (Required Exercise 9):",
+      "qAr": "أوجد الدالة الأصلية العامة للدالة $f(x) = x² − x$ (التمرين المقرر 9):",
+      "options": [
+        "x³/3 − x²/2 + C",
+        "2x − 1 + C",
+        "x³/3 + x²/2 + C",
+        "x³ − x² + C"
+      ],
+      "optionsAr": [
+        "x³/3 − x²/2 + C",
+        "2x − 1 + C",
+        "x³/3 + x²/2 + C",
+        "x³ − x² + C"
+      ],
+      "answer": 0,
+      "explain": "∫ (x² − x) dx = ∫ x² dx − ∫ x dx = x³/3 − x²/2 + C.",
+      "explainAr": "∫ (x² − x) dx = x³/3 − x²/2 + C.",
+      "whyWrong": {
+        "1": "2x − 1 is the derivative of x² − x.",
+        "2": "The minus sign between terms must be preserved.",
+        "3": "Forgot to divide by the new exponents 3 and 2."
+      },
+      "src": { "file": "calculus1-f03", "page": 225 }
+    },
+    {
+      "id": "l18-q04",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Find the general antiderivative of $f(x) = 4x⁵ − x³$ (Required Exercise 11):",
+      "qAr": "أوجد الدالة الأصلية العامة للدالة $f(x) = 4x⁵ − x³$ (التمرين المقرر 11):",
+      "options": [
+        "(2/3)x⁶ − x⁴/4 + C",
+        "20x⁴ − 3x² + C",
+        "4x⁶ − x⁴ + C",
+        "(4/5)x⁶ − x⁴/3 + C"
+      ],
+      "optionsAr": [
+        "(2/3)x⁶ − x⁴/4 + C",
+        "20x⁴ − 3x² + C",
+        "4x⁶ − x⁴ + C",
+        "(4/5)x⁶ − x⁴/3 + C"
+      ],
+      "answer": 0,
+      "explain": "4(x⁶/6) − x⁴/4 + C simplifies to (2/3)x⁶ − x⁴/4 + C.",
+      "explainAr": "4(x⁶/6) − x⁴/4 + C تُبسط إلى (2/3)x⁶ − x⁴/4 + C.",
+      "whyWrong": {
+        "1": "That is the derivative of 4x⁵ − x³.",
+        "2": "Forgot to divide by the new exponents 6 and 4.",
+        "3": "Divided by the old exponents (5 and 3) instead of the new exponents (6 and 4)."
+      },
+      "src": { "file": "calculus1-f03", "page": 226 }
+    },
+    {
+      "id": "l18-q05",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Evaluate $∫ (1/t² + √t) dt$ (Textbook Example 4c):",
+      "qAr": "احسب التكامل $∫ (1/t² + √t) dt$ (مثال الكتاب 4c):",
+      "options": [
+        "−1/t + (2/3)t^(3/2) + C",
+        "1/t + (2/3)t^(3/2) + C",
+        "−1/t³ + (1/2)t^(−1/2) + C",
+        "−1/t + (3/2)t^(3/2) + C"
+      ],
+      "optionsAr": [
+        "−1/t + (2/3)t^(3/2) + C",
+        "1/t + (2/3)t^(3/2) + C",
+        "−1/t³ + (1/2)t^(−1/2) + C",
+        "−1/t + (3/2)t^(3/2) + C"
+      ],
+      "answer": 0,
+      "explain": "∫ (t⁻² + t^(1/2)) dt = t⁻¹/(−1) + t^(3/2)/(3/2) + C = −1/t + (2/3)t^(3/2) + C.",
+      "explainAr": "∫ (t⁻² + t^(1/2)) dt = t⁻¹/(−1) + t^(3/2)/(3/2) + C = −1/t + (2/3)t^(3/2) + C.",
+      "whyWrong": {
+        "1": "Dividing t⁻¹ by −1 gives −1/t, not +1/t.",
+        "2": "That differentiates the terms instead of integrating them.",
+        "3": "Dividing by 3/2 multiplies by 2/3, not 3/2."
+      },
+      "src": { "file": "calculus1-f07", "page": 134 }
+    },
+    {
+      "id": "l18-q06",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Evaluate $∫ (5x² + 1)(5x³ + 3x − 8)⁶ dx$ (Required Exercise 29):",
+      "qAr": "احسب التكامل $∫ (5x² + 1)(5x³ + 3x − 8)⁶ dx$ (التمرين المقرر 29):",
+      "options": [
+        "(5x³ + 3x − 8)⁷ / 7 + C",
+        "(5x³ + 3x − 8)⁷ / 21 + C",
+        "3(5x³ + 3x − 8)⁷ / 7 + C",
+        "(5x³ + 3x − 8)⁷ / 3 + C"
+      ],
+      "optionsAr": [
+        "(5x³ + 3x − 8)⁷ / 7 + C",
+        "(5x³ + 3x − 8)⁷ / 21 + C",
+        "3(5x³ + 3x − 8)⁷ / 7 + C",
+        "(5x³ + 3x − 8)⁷ / 3 + C"
+      ],
+      "answer": 1,
+      "explain": "Let u = 5x³ + 3x − 8, then du = (15x² + 3) dx = 3(5x² + 1) dx. Thus (1/3) ∫ u⁶ du = (1/3)(u⁷/7) + C = (5x³ + 3x − 8)⁷ / 21 + C.",
+      "explainAr": "نضع u = 5x³ + 3x − 8 فيكون du = 3(5x² + 1) dx، ومن ثم (1/3) ∫ u⁶ du = (5x³ + 3x − 8)⁷ / 21 + C.",
+      "whyWrong": {
+        "0": "Forgot the compensating factor 1/3.",
+        "2": "Multiply by 1/3, not by 3.",
+        "3": "Forgot to divide by the new exponent 7."
+      },
+      "src": { "file": "calculus1-f03", "page": 227 }
+    },
+    {
+      "id": "l18-q07",
+      "type": "mcq",
+      "difficulty": 3,
+      "skill": "applied",
+      "q": "Evaluate $∫ (x³ + 6x)⁵ (6x² + 12) dx$ (Textbook Example 6a):",
+      "qAr": "احسب التكامل $∫ (x³ + 6x)⁵ (6x² + 12) dx$ (مثال الكتاب 6a):",
+      "options": [
+        "(x³ + 6x)⁶ / 3 + K",
+        "(x³ + 6x)⁶ / 6 + K",
+        "(x³ + 6x)⁶ / 12 + K",
+        "2(x³ + 6x)⁶ + K"
+      ],
+      "optionsAr": [
+        "(x³ + 6x)⁶ / 3 + K",
+        "(x³ + 6x)⁶ / 6 + K",
+        "(x³ + 6x)⁶ / 12 + K",
+        "2(x³ + 6x)⁶ + K"
+      ],
+      "answer": 0,
+      "explain": "With u = x³ + 6x, du = (3x² + 6) dx, so (6x² + 12) dx = 2 du. Then 2 ∫ u⁵ du = 2(u⁶/6) + K = u⁶/3 + K.",
+      "explainAr": "بوضع u = x³ + 6x يكون du = (3x² + 6) dx، وبالتالي (6x² + 12) dx = 2 du. إذن 2 ∫ u⁵ du = 2(u⁶/6) + K = (x³ + 6x)⁶ / 3 + K.",
+      "whyWrong": {
+        "1": "Missed the factor of 2 since 6x² + 12 = 2(3x² + 6).",
+        "2": "Divided by 2 instead of multiplying by 2.",
+        "3": "Forgot to divide by the new exponent 6."
+      },
+      "src": { "file": "calculus1-f07", "page": 135 }
+    },
+    {
+      "id": "l18-q08",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "According to Theorem B and the Notebook Solutions, $∫ cos x dx = +sin x + C$.",
+      "qAr": "وفقاً للنظرية B وحل المذكرة، فإن $∫ cos x dx = +sin x + C$.",
+      "answer": true,
+      "explain": "True; because D_x(sin x + C) = +cos x. The minus sign written in Formula Summary p. 1 is a documented typo.",
+      "explainAr": "صحيح؛ لأن مشتقة sin x + C هي +cos x. أما الإشارة السالبة في ملخص القوانين ص 1 فهي خطأ كتابي موثق.",
+      "whyWrong": "Differentiating −sin x gives −cos x, not +cos x.",
+      "src": [
+        { "file": "calculus1-f07", "page": 133 },
+        { "file": "calculus1-f03", "page": 227 }
+      ]
+    },
+    {
+      "id": "l18-q09",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "If $F(x)$ is an antiderivative of $f(x)$ on $(-∞, ∞)$, then $F(x) + 6$ and $F(x) − 4$ are also antiderivatives of $f(x)$.",
+      "qAr": "إذا كانت $F(x)$ دالة أصلية لـ $f(x)$ على $(-∞, ∞)$، فإن $F(x) + 6$ و$F(x) − 4$ هما أيضاً دالتان أصليتان لـ $f(x)$.",
+      "answer": true,
+      "explain": "True; adding any constant does not change the derivative because the derivative of a constant is 0 (illustrated in Example 1, Figure 1).",
+      "explainAr": "صحيح؛ إضافة أي عدد ثابت لا تغيّر المشتقة لأن مشتقة الثابت تساوي صفراً (كما في مثال 1 والشكل 1).",
+      "whyWrong": "Any two functions differing by a constant share the exact same derivative.",
+      "src": { "file": "calculus1-f07", "page": 131 }
+    },
+    {
+      "id": "l18-q10",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "From Section 3.8 Concepts Review #3: $∫ (x⁴ + 3x² + 1)⁸ (4x³ + 6x) dx = (x⁴ + 3x² + 1)⁹ / ____ + C$.",
+      "qAr": "من مراجعة مفاهيم القسم 3.8 (السؤال 3): $∫ (x⁴ + 3x² + 1)⁸ (4x³ + 6x) dx = (x⁴ + 3x² + 1)⁹ / ____ + C$.",
+      "answers": ["9"],
+      "explain": "Let u = x⁴ + 3x² + 1, so du = (4x³ + 6x) dx. Then ∫ u⁸ du = u⁹/9 + C.",
+      "explainAr": "بوضع u = x⁴ + 3x² + 1 يكون du = (4x³ + 6x) dx، ومن ثم ∫ u⁸ du = u⁹/9 + C.",
+      "src": [
+        { "file": "calculus1-f07", "page": 136 },
+        { "file": "calculus1-f03", "page": 225 }
+      ]
+    },
+    {
+      "id": "l18-q11",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "In the indefinite integral $∫ f(x) dx$, the function $f(x)$ is called the ____.",
+      "qAr": "في التكامل غير المحدود $∫ f(x) dx$، تُسمى الدالة $f(x)$ بالإنجليزية ____.",
+      "answers": ["integrand"],
+      "explain": "In ∫ f(x) dx, ∫ is the integral sign and f(x) is the integrand.",
+      "explainAr": "في الرمز ∫ f(x) dx، العلامة ∫ هي علامة التكامل والدالة f(x) هي الدالة المكامَلة (integrand).",
+      "src": { "file": "calculus1-f07", "page": 133 }
+    },
+    {
+      "id": "l18-q12",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "recall",
+      "q": "Match each indefinite integral with its correct general antiderivative:",
+      "qAr": "طابق كل تكامل غير محدود مع دالته الأصلية العامة الصحيحة:",
+      "pairs": [
+        { "left": "∫ 4x³ dx", "right": "x⁴ + C" },
+        { "left": "∫ sin x dx", "right": "−cos x + C" },
+        { "left": "∫ cos x dx", "right": "sin x + C" },
+        { "left": "∫ 1 dx", "right": "x + C" }
+      ],
+      "explain": "Each pair is verified by differentiating the right-hand side to obtain the integrand on the left.",
+      "explainAr": "يمكن التحقق من كل زوج باشتقاق الطرف الأيمن للحصول على الدالة المكامَلة في الطرف الأيسر.",
+      "src": { "file": "calculus1-f07", "page": "131-133" }
+    },
+    {
+      "id": "l18-q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Arrange the steps to evaluate $∫ x² √(x³ + 4) dx$ (Required Exercise 33):",
+      "qAr": "رتّب خطوات حساب التكامل $∫ x² √(x³ + 4) dx$ (التمرين المقرر 33):",
+      "items": [
+        "Set u = x³ + 4 and compute du = 3x² dx",
+        "Multiply inside by 3 and outside by 1/3: (1/3) ∫ (x³ + 4)^(1/2) (3x² dx)",
+        "Rewrite and integrate in u: (1/3) ∫ u^(1/2) du = (1/3)(2/3) u^(3/2) + C",
+        "Substitute u = x³ + 4 back to get (2/9)(x³ + 4)^(3/2) + C"
+      ],
+      "itemsAr": [
+        "نفرض u = x³ + 4 ونحسب du = 3x² dx",
+        "نضرب الداخل في 3 والخارج في 1/3: (1/3) ∫ (x³ + 4)^(1/2) (3x² dx)",
+        "نكتب التكامل بدلالة u ونكامله: (1/3) ∫ u^(1/2) du = (1/3)(2/3) u^(3/2) + C",
+        "نعوّض u = x³ + 4 لنحصل على (2/9)(x³ + 4)^(3/2) + C"
+      ],
+      "explain": "First choose u and find du, balance the constant factor 3 with 1/3, apply the Power Rule to u^(1/2), and substitute back.",
+      "explainAr": "نختار u ونحسب du أولاً، ثم نوازن الثابت 3 بالضرب في 1/3، ونكامل u^(1/2) بقاعدة القوة، ثم نرجع إلى المتغير x.",
+      "src": { "file": "calculus1-f03", "page": 227 }
+    },
+    {
+      "id": "l18-q14",
+      "type": "short",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "State the Generalized Power Rule (Theorem D) and explain why $∫ (x⁴ + 3x)³⁰ (4x³ + 3) dx$ (Example 5a) can be evaluated directly without adjusting any constant.",
+      "qAr": "اذكر قاعدة القوة المعممة (النظرية D) وفسّر لماذا يُحسب التكامل $∫ (x⁴ + 3x)³⁰ (4x³ + 3) dx$ (مثال 5a) مباشرة دون تعديل أي ثابت.",
+      "answer": "Theorem D states that ∫ [g(x)]ʳ g'(x) dx = [g(x)]ʳ⁺¹ / (r + 1) + C for r ≠ −1. In Example 5(a), letting g(x) = x⁴ + 3x gives g'(x) = 4x³ + 3, which already matches the exact factor in the integrand, giving (x⁴ + 3x)³¹ / 31 + C.",
+      "answerAr": "تنص النظرية D على أن ∫ [g(x)]ʳ g'(x) dx = [g(x)]ʳ⁺¹ / (r + 1) + C بشرط r ≠ −1. وفي المثال 5(a)، بوضع g(x) = x⁴ + 3x نجد g'(x) = 4x³ + 3 وهي مطابقة تماماً للعامل المضروب في التكامل، فيكون الناتج (x⁴ + 3x)³¹ / 31 + C.",
+      "keywords": ["g(x)", "g'(x)", "r ≠ -1", "4x³ + 3", "31"],
+      "explain": "When g'(x) appears verbatim next to [g(x)]ʳ, Theorem D applies directly.",
+      "explainAr": "عندما تظهر المشتقة g'(x) بشكل مطابق بجانب [g(x)]ʳ، تُطبّق النظرية D مباشرة.",
+      "src": { "file": "calculus1-f07", "page": "134-135" }
+    }
+  ]
+}

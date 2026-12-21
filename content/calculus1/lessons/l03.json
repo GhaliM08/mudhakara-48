@@ -1,217 +1,230 @@
 {
   "id": "l03",
+  "subjectId": "calculus1",
   "unitId": "u1",
-  "title": "Limits, Asymptotes & Continuity of Functions",
-  "ar": "النهايات وخطوط التقارب واتصال الدوال",
+  "title": "0.2 Inequalities and Absolute Values",
+  "ar": "0.2 المتباينات والقيمة المطلقة",
   "intro": [
     {
       "type": "p",
-      "text": "Limits and continuity form the bridge from algebra to calculus. This lesson covers evaluating limits by direct substitution, factoring, and rationalizing, one-sided limits, infinite limits and limits at infinity, asymptotes, trigonometric limits, and continuity conditions and types of discontinuities.",
-      "ar": "تُشكّل النهايات (Limits) واتصال الدوال (Continuity) الجسر الذي ينقلنا من الجبر إلى التفاضل. ندرس في هذا الدرس حساب النهايات بالتعويض المباشر وبالتحليل والضرب في المرافق، والنهايات من جهة واحدة، والنهايات اللانهائية والنهايات عند اللانهاية وخطوط التقارب، والنهايات المثلثية، وشروط الاتصال وأنواع عدم الاتصال.",
+      "text": "Section 0.2 (Purcell Calculus, 9th Ed.) introduces interval notation, solving linear and compound inequalities, solving quadratic, polynomial, and rational inequalities using split points and sign charts, and solving absolute value inequalities.",
+      "ar": "يقدم القسم 0.2 (بورسيل التفاضل والتكامل، الطبعة التاسعة) تدوين الفترات، وحل المتباينات الخطية والمركبة، وحل المتباينات التربيعية وكثيرات الحدود والكسرية باستخدام نقاط التفرع وجدول الإشارات، وحل متباينات القيمة المطلقة.",
       "src": [
-        { "file": "calculus1-f02", "page": "15-21" },
-        { "file": "calculus1-f04", "page": "1-4" }
+        { "file": "calculus1-f07", "page": 3 },
+        { "file": "calculus1-f03", "page": "6-10" }
       ]
     },
     {
       "type": "note",
-      "variant": "exam",
-      "title": "Exam Weight in Past Exams & Post-Midterm Summary",
-      "text": "Limits and continuity cover questions Q90 through Q129 in the past-exam compilation (40 full questions), and the post-midterm summary opens with four pages dedicated to continuity of piecewise functions.",
-      "ar": "تغطي النهايات والاتصال الأسئلة من Q90 إلى Q129 في التجميعات (40 سؤالاً كاملاً)، كما يبدأ ملخص ما بعد الميد بصفحاته الأربع الأولى بشرح تفصيلي لاتصال الدوال المتعددة التعريف.",
-      "src": [
-        { "file": "calculus1-f02", "page": "15-21" },
-        { "file": "calculus1-f04", "page": "1-4" }
-      ]
+      "variant": "important",
+      "title": "Required Syllabus Scope (MTH1101T / MTH1141T)",
+      "titleAr": "المقرر الرسمي المطلوب (MTH1101T / MTH1141T)",
+      "text": "Only the following items from Section 0.2 are required:\n• **Examples:** 1, 2, 3, 4, 5, 8, 9, and 13.\n• **Exercises:** 1, 3, 11, 13, 17, 21, 25, and 39.",
+      "ar": "المطلوب رسمياً في القسم 0.2 فقط:\n• **الأمثلة:** 1، 2، 3، 4، 5، 8، 9، و13.\n• **التمارين:** 1، 3، 11، 13، 17، 21، 25، و39.",
+      "src": { "file": "calculus1-f07", "page": 3 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "Evaluating Limits at a Point (lim x→c) & One-Sided Limits",
-      "ar": "حساب النهايات عند نقطة والنهايات من جهة واحدة",
+      "title": "Intervals & Linear Inequalities",
+      "ar": "الفترات والمتباينات الخطية",
       "blocks": [
         {
-          "type": "diagram",
-          "kind": "flow",
-          "title": "Steps to Evaluate lim(x→c) f(x)",
-          "titleAr": "خطوات حساب النهاية عند نقطة lim(x→c) f(x)",
-          "steps": [
-            { "label": "1. Direct Substitution", "detail": "Substitute x = c directly into the function.", "ar": "عوّض x = c في الدالة مباشرة." },
-            { "label": "2. Finite Real Number", "detail": "If a finite real number results, that is the limit.", "ar": "إذا ظهر عدد حقيقي محدد فهو قيمة النهاية." },
-            { "label": "3. Non-Zero / 0", "detail": "The limit does not exist (or approaches ±∞ from the left/right).", "ar": "النهاية غير موجودة (أو ±∞ من اليمين واليسار)." },
-            { "label": "4. Indeterminate Form 0/0", "detail": "Use factoring, multiplying by the conjugate, or finding a common denominator to cancel (x - c), then substitute again.", "ar": "استخدم التحليل أو الضرب في المرافق أو توحيد المقامات لاختصار العامل (x - c) ثم أعد التعويض." }
-          ],
-          "src": { "file": "calculus1-f06", "page": 3 }
-        },
-        {
           "type": "def",
-          "term": "Existence of a Two-Sided Limit",
-          "text": "The limit lim(x→c) f(x) = L exists if and only if the right-hand limit equals the left-hand limit and both equal L:\nlim(x→c⁺) f(x) = lim(x→c⁻) f(x) = L.",
-          "ar": "تكون النهاية lim(x→c) f(x) = L موجودة إذا وفقط إذا كانت النهاية من اليمين تساوي النهاية من اليسار وتساوي L.",
-          "src": { "file": "calculus1-f02", "page": 15 }
+          "term": "Interval Notation",
+          "text": "A **closed interval** $[a, b]$ includes its endpoints ($a ≤ x ≤ b$), an **open interval** $(a, b)$ excludes them ($a < x < b$), and **half-open** intervals $[a, b)$ or $(a, b]$ include one endpoint. Infinity symbols $-∞$ and $+∞$ always take parentheses, e.g., $(-∞, -2]$ or $(-2, ∞)$.",
+          "ar": "الفترة المغلقة $[a, b]$ تشمل طرفيها ($a ≤ x ≤ b$)، والفترة المفتوحة $(a, b)$ تستبعدهما ($a < x < b$)، والفترة نصف المفتوحة تشمل طرفاً واحداً. أما $±∞$ فتأخذ أقواساً مفتوحة دائماً.",
+          "src": { "file": "calculus1-f03", "page": "6-7" }
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Reversing the Inequality Sign",
+          "titleAr": "قلب إشارة المتباينة",
+          "text": "Adding/subtracting any real number or multiplying/dividing by a **positive** number ($b > 0$) preserves the inequality direction. Multiplying or dividing both sides by a **negative** number ($b < 0$) **reverses** the inequality direction!",
+          "ar": "جمع أو طرح أي عدد، أو الضرب والقسمة على عدد موجب ($b > 0$) يحافظ على اتجاه المتباينة، بينما الضرب أو القسمة على عدد سالب ($b < 0$) **يقلب** اتجاه إشارة المتباينة.",
+          "src": { "file": "calculus1-f03", "page": "6, 9" }
         },
         {
           "type": "example",
-          "title": "Worked Examples from Past Exams (0/0 Form & Absolute Value Limit)",
-          "text": "1) Evaluate: lim(x→4) (x - 4) / (√x - 2)\nSolution: Direct substitution gives 0/0. Factor the numerator as a difference of squares: x - 4 = (√x - 2)(√x + 2). Cancel (√x - 2) to get lim(x→4) (√x + 2) = √4 + 2 = 4.\n\n2) Evaluate: lim(x→1) |x - 1| / (x - 1)\nSolution:\n• From the right (x → 1⁺): |x - 1| = x - 1 ⇒ limit = +1.\n• From the left (x → 1⁻): |x - 1| = -(x - 1) ⇒ limit = -1.\nSince the right-hand limit ≠ left-hand limit, the limit at x = 1 does not exist (DNE).",
-          "ar": "1) lim(x→4) (x - 4)/(√x - 2): نحلل البسط إلى (√x - 2)(√x + 2) ونختصر فنحصل على √4 + 2 = 4.\n2) lim(x→1) |x - 1|/(x - 1): النهاية اليمنى = +1 واليسرى = -1، وبما أنهما غير متساويتين فالنهاية غير موجودة (DNE).",
-          "src": { "file": "calculus1-f02", "page": "15-16" }
-        },
-        {
-          "type": "math",
-          "text": "Fundamental Trigonometric Limit:  lim(x→0) [sin(x) / x] = 1",
-          "src": { "file": "calculus1-f02", "page": 19 }
-        },
-        {
-          "type": "example",
-          "title": "Evaluating a Trigonometric Limit (Past Exams)",
-          "text": "Evaluate: lim(x→0) sin(x) / (x(x + 2))\nSolution:\nSplit into a product of two limits:\nlim(x→0) [sin(x)/x] · lim(x→0) [1/(x + 2)] = 1 · (1/2) = 1/2.",
-          "ar": "احسب lim(x→0) sin(x)/(x(x + 2)): نوزعها إلى [sin(x)/x] · [1/(x + 2)] = 1 · (1/2) = 1/2.",
-          "src": { "file": "calculus1-f02", "page": 19 }
+          "title": "Syllabus Exercise 3 & Past-Exam Linear / Compound Inequalities",
+          "titleAr": "تمرين المقرر 3 وأسئلة الاختبارات للمتباينات الخطية والمركبة",
+          "text": "**Exercise 3:** Solve $x - 7 < 2x - 5$.\n1. Subtract $x$: $-7 < x - 5$\n2. Add $5$: $-2 < x ⇒$ solution set is $(-2, ∞)$.\n\n**Past Exam (Q57):** Solve $2x + 7 < 5x - 8$.\n$-3x < -15 ⇒ x > 5$ (sign flipped when dividing by $-3$) $⇒ (5, ∞)$.\n\n**Past Exam (Q58 — Compound Inequality):** Solve $-1 ≤ 2x + 7 < 3$.\n1. Subtract $7$ from all three parts: $-8 ≤ 2x < -4$\n2. Divide by $2$: $-4 ≤ x < -2 ⇒ [-4, -2)$.",
+          "ar": "**تمرين 3:** $x - 7 < 2x - 5 ⇒ -2 < x$ أي $(-2, ∞)$.\n**سؤال اختبارات (Q57):** $2x + 7 < 5x - 8 ⇒ -3x < -15 ⇒ x > 5$ (قُلبت الإشارة عند القسمة على $-3$)، إذن $(5, ∞)$.\n**سؤال اختبارات (Q58):** $-1 ≤ 2x + 7 < 3 ⇒ -8 ≤ 2x < -4 ⇒ [-4, -2)$.",
+          "explain": "Always double-check whether you multiplied or divided by a negative number, and use brackets for $≤, ≥$ and parentheses for $<, >$.",
+          "explainAr": "تحقق دائماً من القسمة أو الضرب في عدد سالب، واستخدم الأقواس المغلقة مع $≤, ≥$ والمفتوحة مع $<, >$.",
+          "src": [
+            { "file": "calculus1-f03", "page": 7 },
+            { "file": "calculus1-f02", "page": 9 }
+          ]
         }
       ],
       "check": [
         {
           "id": "l03-s1-c1",
           "type": "mcq",
-          "q": "What is the value of lim(x→4) (x - 4) / (√x - 2)?",
-          "qAr": "ما قيمة lim(x→4) (x - 4) / (√x - 2)؟",
-          "options": ["0", "2", "4", "Does not exist"],
-          "optionsAr": ["0", "2", "4", "غير موجودة"],
-          "answer": 2,
-          "explain": "Factoring the numerator as (√x - 2)(√x + 2) and canceling gives √4 + 2 = 4.",
-          "explainAr": "بتحليل البسط إلى (√x - 2)(√x + 2) والاختصار نحصل على √4 + 2 = 4.",
+          "difficulty": 1,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "Solve the compound inequality $-1 ≤ 2x + 7 < 3$.",
+          "qAr": "حل المتباينة المركبة $-1 ≤ 2x + 7 < 3$.",
+          "options": ["$[-4, -2)$", "$(-4, -2]$", "$[2, 7)$", "$(-1, 3)$"],
+          "optionsAr": ["$[-4, -2)$", "$(-4, -2]$", "$[2, 7)$", "$(-1, 3)$"],
+          "answer": 0,
+          "explain": "Subtract 7: $-8 ≤ 2x < -4$. Divide by 2: $-4 ≤ x < -2$, which is $[-4, -2)$.",
+          "explainAr": "نطرح 7: $-8 ≤ 2x < -4$، نقسم على 2: $-4 ≤ x < -2$ أي $[-4, -2)$.",
           "whyWrong": {
-            "0": "0/0 is an indeterminate form, not zero.",
-            "1": "√4 + 2 = 2 + 2 = 4, not 2.",
-            "3": "The limit exists after canceling the zero factor (√x - 2)."
+            "1": "Swapped the closed bracket and open parenthesis.",
+            "2": "Incorrect arithmetic.",
+            "3": "Used the original bounds without isolating $x$."
           },
-          "src": { "file": "calculus1-f02", "page": 16 }
+          "src": { "file": "calculus1-f02", "page": 9 }
         },
         {
           "id": "l03-s1-c2",
           "type": "tf",
-          "q": "The limit lim(x→1) |x - 1| / (x - 1) exists and equals 1.",
-          "qAr": "النهاية lim(x→1) |x - 1| / (x - 1) موجودة وتساوي 1.",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "If $a ≤ b$, then $-a ≤ -b$.",
+          "qAr": "إذا كان $a ≤ b$، فإن $-a ≤ -b$.",
           "answer": false,
-          "explain": "False; the right-hand limit is +1 and the left-hand limit is -1. Since they are unequal, the limit does not exist (DNE).",
-          "explainAr": "خطأ؛ النهاية من اليمين تساوي +1 ومن اليسار تساوي -1، وبما أنهما غير متساويتين فالنهاية غير موجودة (DNE).",
-          "whyWrong": "+1 is only the right-hand limit (x → 1⁺).",
-          "src": { "file": "calculus1-f02", "page": 15 }
+          "explain": "False: multiplying both sides by $-1$ reverses the inequality, giving $-a ≥ -b$.",
+          "explainAr": "خطأ: الضرب في $-1$ يقلب إشارة المتباينة لتصبح $-a ≥ -b$.",
+          "whyWrong": "Multiplying by a negative number always reverses the inequality sign.",
+          "src": { "file": "calculus1-f03", "page": 9 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "Limits at Infinity & Asymptotes",
-      "ar": "النهايات عند اللانهاية وخطوط التقارب",
+      "title": "Quadratic, Polynomial & Rational Inequalities (Sign Chart Method)",
+      "ar": "المتباينات التربيعية وكثيرات الحدود والكسرية (طريقة جدول الإشارات)",
       "blocks": [
         {
-          "type": "p",
-          "text": "When evaluating the limit of a rational function as x → ±∞, use the basic rules: (number)/∞ = 0 and 0/(non-zero number) = 0, and compare the degree of the numerator (n) to the degree of the denominator (m) to find the limit quickly.",
-          "ar": "عند حساب نهاية دالة كسرية عندما x → ±∞ نستخدم القواعد الأساسية: عدد/∞ = 0، و 0/عدد = 0، ونقارن درجة البسط (n) بدرجة المقام (m) لتحديد قيمة النهاية بسرعة.",
-          "src": { "file": "calculus1-f05", "page": 4 }
-        },
-        {
-          "type": "table",
-          "caption": "Rules for lim(x→±∞) of Rational Functions & Asymptotes",
-          "headers": ["Case / Asymptote Type", "Rule & Result"],
-          "rows": [
-            ["deg(numerator) < deg(denominator)", "Limit = 0  (Horizontal asymptote y = 0)"],
-            ["deg(numerator) = deg(denominator)", "Limit = ratio of leading coefficients"],
-            ["deg(numerator) > deg(denominator)", "Limit = +∞ or -∞ (depending on sign; no horizontal asymptote)"],
-            ["Vertical Asymptote", "Line x = a where lim(x→a⁺) f(x) = ±∞ or lim(x→a⁻) f(x) = ±∞ (zeros of denominator after simplification)"],
-            ["Horizontal Asymptote", "Line y = b where lim(x→∞) f(x) = b or lim(x→-∞) f(x) = b"],
-            ["Oblique (Slant) Asymptote", "Exists when deg(numerator) = deg(denominator) + 1; found by polynomial long division"]
+          "type": "diagram",
+          "kind": "flow",
+          "title": "Sign-Chart Method for Polynomial & Rational Inequalities",
+          "titleAr": "طريقة جدول الإشارات لحل المتباينات غير الخطية",
+          "steps": [
+            { "label": "1. Move All Terms to One Side", "detail": "Rewrite the inequality so the right-hand side is $0$ (combine into a single fraction for rational inequalities; NEVER cross-multiply by an unknown denominator!)." },
+            { "label": "2. Factor Completely", "detail": "Factor the numerator and denominator (or use the Quadratic Formula) to find all **split points** where the expression is $0$ or undefined." },
+            { "label": "3. Test Intervals", "detail": "Plot split points on the number line and test one sample point in each interval to determine the sign ($+$ or $-$)." },
+            { "label": "4. Write the Union of Intervals", "detail": "Select intervals matching $> 0$ or $< 0$; include numerator zeros for $≤, ≥$, and **always exclude** denominator zeros." }
           ],
-          "rowsAr": [
-            ["درجة البسط < درجة المقام", "النهاية = 0  (وخط التقارب الأفقي y = 0)"],
-            ["درجة البسط = درجة المقام", "النهاية = معامل أكبر أس في البسط / معامل أكبر أس في المقام"],
-            ["درجة البسط > درجة المقام", "النهاية = +∞ أو -∞ (حسب الإشارة ولا يوجد خط تقارب أفقي)"],
-            ["خط التقارب الرأسي", "المستقيم x = a إذا كان lim(x→a⁺) f(x) = ±∞ أو lim(x→a⁻) f(x) = ±∞ (أصفار المقام بعد التبسيط)"],
-            ["خط التقارب الأفقي", "المستقيم y = b إذا كان lim(x→∞) f(x) = b أو lim(x→-∞) f(x) = b"],
-            ["خط التقارب المائل", "يوجد إذا زادت درجة البسط عن درجة المقام بمقدار 1، ويُحسب بالقسمة المطولة"]
-          ],
-          "src": [
-            { "file": "calculus1-f05", "page": 4 },
-            { "file": "calculus1-f06", "page": 2 }
-          ]
+          "src": { "file": "calculus1-f03", "page": "7-8" }
         },
         {
           "type": "example",
-          "title": "Infinite Limits & Vertical Asymptotes (Past Exams)",
-          "text": "1) Evaluate: lim(x→4⁺) 1/(x - 4) and lim(x→4⁻) 1/(x - 4)\nSolution: As x → 4⁺, (x - 4) is a tiny positive number → +∞; as x → 4⁻, (x - 4) is a tiny negative number → -∞. Thus x = 4 is a vertical asymptote.\n\n2) Evaluate: lim(x→2) 1/(x - 2)²\nSolution: The denominator (x - 2)² is always positive from both sides, so the two-sided limit equals +∞.",
-          "ar": "1) عندما x → 4⁺ يكون 1/(x - 4) يؤول إلى +∞، وعندما x → 4⁻ يؤول إلى -∞، إذن x = 4 خط تقارب رأسي.\n2) في lim(x→2) 1/(x - 2)² المقام موجب دائماً من الجهتين فالنهاية تساوي +∞.",
-          "src": { "file": "calculus1-f02", "page": "17-18" }
+          "title": "Syllabus Exercises 11, 13, 21, and 25 — Quadratic & Cubic Inequalities",
+          "titleAr": "تمارين المقرر 11، 13، 21، 25 — المتباينات التربيعية والتكعيبية",
+          "text": "**Exercise 11:** $x² + 2x - 12 < 0$.\nRoots by Quadratic Formula: $x = (-2 ± √52)/2 = -1 ± √13$.\nTesting signs gives negative between the roots: $(-1 - √13, -1 + √13)$.\n\n**Exercise 13:** $2x² + 5x - 3 > 0 ⇒ (2x - 1)(x + 3) > 0$.\nSplit points: $x = -3, 1/2$. Positive outside: $(-∞, -3) ∪ (1/2, ∞)$.\n\n**Exercise 21:** $(x + 2)(x - 1)(x - 3) > 0$.\nSplit points: $-2, 1, 3$. Sign pattern $(-, +, -, +) ⇒ (-2, 1) ∪ (3, ∞)$.\n\n**Exercise 25:** $x³ - 5x² - 6x < 0 ⇒ x(x + 1)(x - 6) < 0$.\nSplit points: $-1, 0, 6$. Sign pattern $(-, +, -, +) ⇒ (-∞, -1) ∪ (0, 6)$.",
+          "ar": "**تمرين 11:** الجذور $-1 ± √13$ والفترة $(-1 - √13, -1 + √13)$.\n**تمرين 13:** $(2x - 1)(x + 3) > 0 ⇒ (-∞, -3) ∪ (1/2, ∞)$.\n**تمرين 21:** نقاط التفرع $-2, 1, 3$، والحل $(-2, 1) ∪ (3, ∞)$.\n**تمرين 25:** $x(x + 1)(x - 6) < 0 ⇒ (-∞, -1) ∪ (0, 6)$.",
+          "explain": "With distinct linear factors, the sign alternates across each split point; testing one interval (such as a large positive $x$) quickly determines all signs.",
+          "explainAr": "عندما تكون العوامل الخطية مختلفة، تتبدل الإشارة عند كل نقطة تفرع؛ ويكفي اختبار فترة واحدة لتحديد باقي الإشارات.",
+          "src": { "file": "calculus1-f03", "page": "7-8" }
+        },
+        {
+          "type": "example",
+          "title": "Syllabus Exercise 17 & Past Exam Q61 — Rational Inequalities",
+          "titleAr": "تمرين المقرر 17 وسؤال الاختبار Q61 — المتباينات الكسرية",
+          "text": "**Exercise 17:** Solve $2/x < 5$.\n⚠️ Do NOT multiply by $x$ (its sign is unknown!). Instead, move 5 to LHS:\n$2/x - 5 < 0 ⇒ (2 - 5x)/x < 0$.\nSplit points: $x = 0$ (denominator) and $x = 2/5$ (numerator).\nTest intervals: $(-∞, 0)$ gives $(+)/(-) = -$; $(0, 2/5)$ gives $(+)/(+) = +$; $(2/5, ∞)$ gives $(-)/(+) = -$.\nSolution: $(-∞, 0) ∪ (2/5, ∞)$.\n\n**Past Exam (Q61):** Solve $(x + 3)/(x - 4) < 0$.\nSplit points: $-3, 4$. Negative between them: $(-3, 4)$.",
+          "ar": "**تمرين 17:** حل $2/x < 5$: ننقل 5 للطرف الأيسر (ولا نضرب في $x$ لأن إشارته مجهولة) فنحصل على $(2 - 5x)/x < 0$، وبفحص الإشارات حول $0$ و $2/5$ يكون الحل $(-∞, 0) ∪ (2/5, ∞)$.\n**سؤال اختبارات (Q61):** $(x + 3)/(x - 4) < 0 ⇒ (-3, 4)$.",
+          "explain": "Multiplying a rational inequality by a variable denominator loses sign information and misses half the solution set.",
+          "explainAr": "ضرب المتباينة الكسرية في مقام متغير يفقد التحكم في اتجاه الإشارة ويؤدي لضياع جزء من الحل.",
+          "src": [
+            { "file": "calculus1-f03", "page": 8 },
+            { "file": "calculus1-f02", "page": 10 }
+          ]
         }
       ],
       "check": [
         {
           "id": "l03-s2-c1",
           "type": "mcq",
-          "q": "If the degree of the numerator equals the degree of the denominator in a rational function, then lim(x→∞) f(x) equals:",
-          "qAr": "إذا كانت درجة البسط تساوي درجة المقام في دالة كسرية، فإن lim(x→∞) f(x) تساوي:",
-          "options": ["0", "∞", "The ratio of the leading coefficients", "Does not exist"],
-          "optionsAr": ["0", "∞", "نسبة معاملي أكبر أس في البسط والمقام", "غير موجودة"],
-          "answer": 2,
-          "explain": "When the degrees are equal, the limit at infinity is the leading coefficient of the numerator divided by the leading coefficient of the denominator.",
-          "explainAr": "عند تساوي الدرجتين تكون النهاية عند اللانهاية هي معامل أكبر أس في البسط مقسوماً على معامل أكبر أس في المقام.",
+          "difficulty": 2,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "Solve $x² - 5x > -6$.",
+          "qAr": "حل المتباينة $x² - 5x > -6$.",
+          "options": ["$(-∞, 2) ∪ (3, ∞)$", "$(-∞, -2) ∪ (3, ∞)$", "$(2, 3)$", "$(-2, 3)$"],
+          "optionsAr": ["$(-∞, 2) ∪ (3, ∞)$", "$(-∞, -2) ∪ (3, ∞)$", "$(2, 3)$", "$(-2, 3)$"],
+          "answer": 0,
+          "explain": "Rewrite as $x² - 5x + 6 > 0 ⇒ (x - 2)(x - 3) > 0$. Positive outside the roots: $(-∞, 2) ∪ (3, ∞)$.",
+          "explainAr": "نكتبها $x² - 5x + 6 > 0 ⇒ (x - 2)(x - 3) > 0$، وتكون موجبة خارج الجذرين: $(-∞, 2) ∪ (3, ∞)$.",
           "whyWrong": {
-            "0": "The limit is 0 only when deg(numerator) < deg(denominator).",
-            "1": "The limit is ±∞ only when deg(numerator) > deg(denominator).",
-            "3": "The limit exists and gives the horizontal asymptote."
+            "1": "The roots of $x² - 5x + 6 = 0$ are $+2$ and $+3$, not $-2$.",
+            "2": "$(2, 3)$ is where $(x - 2)(x - 3) < 0$.",
+            "3": "Incorrect roots and sign."
           },
-          "src": { "file": "calculus1-f05", "page": 4 }
+          "src": { "file": "calculus1-f02", "page": 9 }
         },
         {
           "id": "l03-s2-c2",
-          "type": "fill",
-          "q": "The limit lim(x→2) 1 / (x - 2)² equals ____.",
-          "qAr": "قيمة النهاية lim(x→2) 1 / (x - 2)² تساوي ____.",
-          "answers": ["∞", "+∞", "infinity", "ما لا نهاية"],
-          "explain": "Because the denominator is a square, it approaches 0⁺ from both sides, so the limit is +∞.",
-          "explainAr": "لأن المقام مربع كامل فهو موجب دائماً ويؤول إلى 0⁺ من الجهتين، فتكون النهاية +∞.",
-          "src": { "file": "calculus1-f02", "page": 18 }
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "What is the solution set of $2/x < 5$ (Exercise 17)?",
+          "qAr": "ما مجموعة حل المتباينة $2/x < 5$ (تمرين 17)؟",
+          "options": ["$(2/5, ∞)$", "$(-∞, 0) ∪ (2/5, ∞)$", "$(0, 2/5)$", "$(-∞, 2/5)$"],
+          "optionsAr": ["$(2/5, ∞)$", "$(-∞, 0) ∪ (2/5, ∞)$", "$(0, 2/5)$", "$(-∞, 2/5)$"],
+          "answer": 1,
+          "explain": "$(2 - 5x)/x < 0$ is negative when $x < 0$ or $x > 2/5$, giving $(-∞, 0) ∪ (2/5, ∞)$.",
+          "explainAr": "الكسر $(2 - 5x)/x$ سالب عندما $x < 0$ أو $x > 2/5$، إذن $(-∞, 0) ∪ (2/5, ∞)$.",
+          "whyWrong": {
+            "0": "Missed $(-∞, 0)$ by mistakenly multiplying both sides by $x$.",
+            "2": "On $(0, 2/5)$, $2/x > 5$.",
+            "3": "Includes $x = 0$ (undefined) and $(0, 2/5)$ where $2/x > 5$."
+          },
+          "src": { "file": "calculus1-f03", "page": 8 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "Continuity of Functions",
-      "ar": "اتصال الدوال",
+      "title": "Absolute Value & Absolute Value Inequalities",
+      "ar": "القيمة المطلقة ومتباينات القيمة المطلقة",
       "blocks": [
         {
           "type": "def",
-          "term": "Three Conditions for Continuity at x = a",
-          "text": "A function f is continuous at x = a if all three conditions hold:\n1) f(a) is defined.\n2) The limit lim(x→a) f(x) exists (right-hand limit = left-hand limit).\n3) The limit equals the function value: lim(x→a) f(x) = f(a).",
-          "ar": "تكون الدالة f متصلة عند النقطة x = a إذا تحققت الشروط الثلاثة معاً: 1) f(a) معرّفة، 2) النهاية lim(x→a) f(x) موجودة، 3) lim(x→a) f(x) = f(a).",
-          "src": { "file": "calculus1-f04", "page": 1 }
+          "term": "Absolute Value",
+          "text": "The **absolute value** $|x|$ of a real number $x$ is its distance from $0$ on the real line: $|x| = x$ if $x ≥ 0$, and $|x| = -x$ if $x < 0$.",
+          "ar": "القيمة المطلقة $|x|$ لعدد حقيقي $x$ هي بُعده عن الصفر على خط الأعداد: $|x| = x$ إذا كان $x ≥ 0$، و $|x| = -x$ إذا كان $x < 0$.",
+          "src": { "file": "calculus1-f03", "page": 10 }
         },
         {
-          "type": "p",
-          "text": "Every polynomial function is continuous on all real numbers ℝ. Every rational function is continuous on its domain (ℝ excluding denominator zeros). If a discontinuity can be removed by canceling a common factor or redefining the function value at the point, it is called a Removable Discontinuity.",
-          "ar": "كل دالة كثيرة حدود متصلة على جميع الأعداد الحقيقية ℝ. وكل دالة كسرية متصلة على مجالها (ℝ ما عدا أصفار المقام). وإذا أمكن إزالة عدم الاتصال باختصار عامل مشترك أو إعادة تعريف قيمة الدالة عند النقطة سُمي عدم اتصال قابل للإزالة (Removable Discontinuity).",
+          "type": "table",
+          "caption": "Solving Absolute Value Inequalities (for a > 0)",
+          "captionAr": "قواعد حل متباينات القيمة المطلقة (حيث a > 0)",
+          "headers": ["Inequality", "Equivalent Form", "Interval Shape"],
+          "rows": [
+            ["$|X| < a$", "$-a < X < a$", "Single bounded open interval"],
+            ["$|X| ≤ a$", "$-a ≤ X ≤ a$", "Single bounded closed interval"],
+            ["$|X| > a$", "$X < -a$ **or** $X > a$", "Union of two unbounded open rays"],
+            ["$|X| ≥ a$", "$X ≤ -a$ **or** $X ≥ a$", "Union of two unbounded closed rays"]
+          ],
+          "rowsAr": [
+            ["$|X| < a$", "$-a < X < a$", "فترة واحدة مفتوحة محدودة"],
+            ["$|X| ≤ a$", "$-a ≤ X ≤ a$", "فترة واحدة مغلقة محدودة"],
+            ["$|X| > a$", "$X < -a$ **أو** $X > a$", "اتحاد فترتين مفتوحتين غير محدودتين"],
+            ["$|X| ≥ a$", "$X ≤ -a$ **أو** $X ≥ a$", "اتحاد فترتين مغلقتين غير محدودتين"]
+          ],
           "src": [
-            { "file": "calculus1-f04", "page": 1 },
-            { "file": "calculus1-f02", "page": 21 }
+            { "file": "calculus1-f03", "page": 10 },
+            { "file": "calculus1-f02", "page": 10 }
           ]
         },
         {
           "type": "example",
-          "title": "Testing Continuity of a Piecewise Function (Post-Midterm Summary)",
-          "text": "Test continuity at x = 2:\nf(x) = 5 - x  for  x ≤ 2\nf(x) = x + 1  for  x > 2\n\nSolution:\n1) f(2) = 5 - 2 = 3 (defined).\n2) Left-hand limit: lim(x→2⁻) (5 - x) = 5 - 2 = 3.\n   Right-hand limit: lim(x→2⁺) (x + 1) = 2 + 1 = 3.\n3) Since lim(x→2⁺) f(x) = lim(x→2⁻) f(x) = f(2) = 3, the function is continuous at x = 2.",
-          "ar": "اختبر اتصال الدالة عند x = 2: نجد f(2) = 3، والنهاية اليسرى = 3، واليمنى = 3، إذن الدالة متصلة عند x = 2.",
-          "src": { "file": "calculus1-f04", "page": 4 }
-        },
-        {
-          "type": "example",
-          "title": "Removable vs. Non-Removable Discontinuity (Past Exams & Post-Midterm Summary)",
-          "text": "1) f(x) = (x² - 9)/(x - 3) for x ≠ 3 and f(3) = 5:\nlim(x→3) (x - 3)(x + 3)/(x - 3) = lim(x→3) (x + 3) = 6, whereas f(3) = 5.\nSince 6 ≠ 5, f is discontinuous at x = 3, but it is a removable discontinuity (redefining f(3) = 6 makes it continuous).\n\n2) g(x) = (x - 9) / ((x - 8)(x - 9)):\nAt x = 9, the factor (x - 9) cancels → removable discontinuity.\nAt x = 8, the denominator is still zero after simplification → non-removable discontinuity (vertical asymptote).",
-          "ar": "1) للدالة f(x) عند x = 3: النهاية = 6 بينما f(3) = 5، فهو عدم اتصال قابل للإزالة.\n2) للدالة g(x) = (x - 9)/((x - 8)(x - 9)): عند x = 9 قابل للإزالة لاختصار العامل، وعند x = 8 غير قابل للإزالة (خط تقارب رأسي).",
+          "title": "Syllabus Exercise 39 & Past Exams Q62, Q63 — Absolute Value Inequalities",
+          "titleAr": "تمرين المقرر 39 وأسئلة الاختبارات Q62 وQ63 — متباينات القيمة المطلقة",
+          "text": "**Exercise 39:** Solve $|(2/7)x - 5| ≥ 7$.\nSplit into two inequalities:\n$(2/7)x - 5 ≤ -7$ or $(2/7)x - 5 ≥ 7$\n$(2/7)x ≤ -2$ or $(2/7)x ≥ 12$\nMultiply by $7/2$: $x ≤ -7$ or $x ≥ 42 ⇒ (-∞, -7] ∪ [42, ∞)$.\n\n**Past Exam (Q62):** Solve $|3x - 4| ≤ 2$.\n$-2 ≤ 3x - 4 ≤ 2 ⇒ 2 ≤ 3x ≤ 6 ⇒ 2/3 ≤ x ≤ 2 ⇒ [2/3, 2]$.\n\n**Past Exam (Q63):** Solve $|3x - 4| > 2$.\n$3x - 4 < -2$ or $3x - 4 > 2 ⇒ 3x < 2$ or $3x > 6 ⇒ (-∞, 2/3) ∪ (2, ∞)$.",
+          "ar": "**تمرين 39:** $|(2/7)x - 5| ≥ 7 ⇒ (2/7)x - 5 ≤ -7$ أو $(2/7)x - 5 ≥ 7 ⇒ x ≤ -7$ أو $x ≥ 42$، أي $(-∞, -7] ∪ [42, ∞)$.\n**سؤال Q62:** $|3x - 4| ≤ 2 ⇒ -2 ≤ 3x - 4 ≤ 2 ⇒ [2/3, 2]$.\n**سؤال Q63:** $|3x - 4| > 2 ⇒ (-∞, 2/3) ∪ (2, ∞)$.",
+          "explain": "Remember: 'less than' ($<, ≤$) stays **between** $-a$ and $a$ (one interval), whereas 'greater than' ($>, ≥$) goes **outside** to two rays ($∪$).",
+          "explainAr": "تذكّر: علامة الأصغر ($<, ≤$) تحصر المقدار بين $-a$ و $a$ (فترة واحدة)، بينما علامة الأكبر ($>, ≥$) تفصله إلى اتحاد فترتين.",
           "src": [
-            { "file": "calculus1-f04", "page": 2 },
-            { "file": "calculus1-f02", "page": 21 }
+            { "file": "calculus1-f03", "page": 10 },
+            { "file": "calculus1-f02", "page": 10 }
           ]
         }
       ],
@@ -219,40 +232,34 @@
         {
           "id": "l03-s3-c1",
           "type": "mcq",
-          "q": "For g(x) = (x - 9) / ((x - 8)(x - 9)), what types of discontinuities occur at x = 9 and x = 8, respectively?",
-          "qAr": "للدالة g(x) = (x - 9) / ((x - 8)(x - 9))، ما نوع عدم الاتصال عند x = 9 وعند x = 8 على الترتيب؟",
-          "options": [
-            "Both removable",
-            "Both non-removable",
-            "Removable at 9, non-removable at 8",
-            "Non-removable at 9, removable at 8"
-          ],
-          "optionsAr": [
-            "كلاهما قابل للإزالة",
-            "كلاهما غير قابل للإزالة",
-            "عند 9 قابل للإزالة، وعند 8 غير قابل للإزالة",
-            "عند 9 غير قابل للإزالة، وعند 8 قابل للإزالة"
-          ],
-          "answer": 2,
-          "explain": "The factor (x - 9) cancels from numerator and denominator (removable at x = 9), while (x - 8) remains in the denominator (non-removable at x = 8).",
-          "explainAr": "العامل (x - 9) يختصر من البسط والمقام فيكون عدم الاتصال عند x = 9 قابلاً للإزالة، بينما يبقى (x - 8) في المقام فيكون عند x = 8 غير قابل للإزالة.",
+          "difficulty": 2,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "Solve the inequality $|3x - 4| ≤ 2$.",
+          "qAr": "حل المتباينة $|3x - 4| ≤ 2$.",
+          "options": ["$[2/3, 2]$", "$(2/3, 2)$", "$(-∞, 2/3] ∪ [2, ∞)$", "$(-2, -2/3)$"],
+          "optionsAr": ["$[2/3, 2]$", "$(2/3, 2)$", "$(-∞, 2/3] ∪ [2, ∞)$", "$(-2, -2/3)$"],
+          "answer": 0,
+          "explain": "$-2 ≤ 3x - 4 ≤ 2 ⇒ 2 ≤ 3x ≤ 6 ⇒ 2/3 ≤ x ≤ 2$, which is $[2/3, 2]$.",
+          "explainAr": "$-2 ≤ 3x - 4 ≤ 2 ⇒ 2 ≤ 3x ≤ 6 ⇒ [2/3, 2]$.",
           "whyWrong": {
-            "0": "The factor (x - 8) cannot be canceled from the denominator.",
-            "1": "(x - 9) cancels, so the limit at x = 9 exists and equals 1.",
-            "3": "The order is reversed."
+            "1": "The inequality is $≤$, so endpoints must be included with brackets.",
+            "2": "That is the solution to $|3x - 4| ≥ 2$.",
+            "3": "Sign error when adding 4."
           },
-          "src": { "file": "calculus1-f02", "page": 21 }
+          "src": { "file": "calculus1-f02", "page": 10 }
         },
         {
           "id": "l03-s3-c2",
-          "type": "tf",
-          "q": "Every polynomial function is continuous on all real numbers ℝ.",
-          "qAr": "كل دالة كثيرة حدود متصلة على جميع الأعداد الحقيقية ℝ.",
-          "answer": true,
-          "explain": "True; polynomials have no denominators or even roots and are continuous everywhere on ℝ.",
-          "explainAr": "صحيح؛ كثيرات الحدود لا تحتوي على مقامات أو جذور زوجية وهي متصلة دائماً على ℝ.",
-          "whyWrong": "As stated in the post-midterm summary (p. 1), polynomials are always continuous on ℝ.",
-          "src": { "file": "calculus1-f04", "page": 1 }
+          "type": "fill",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "In Exercise 39, the solution of $|(2/7)x - 5| ≥ 7$ is $(-∞, -7] ∪ [$ ____ $, ∞)$.",
+          "qAr": "في تمرين 39، حل المتباينة $|(2/7)x - 5| ≥ 7$ هو $(-∞, -7] ∪ [$ ____ $, ∞)$.",
+          "answers": ["42"],
+          "explain": "$(2/7)x - 5 ≥ 7 ⇒ (2/7)x ≥ 12 ⇒ x ≥ 12 · (7/2) = 42$.",
+          "explainAr": "$(2/7)x - 5 ≥ 7 ⇒ (2/7)x ≥ 12 ⇒ x ≥ 42$.",
+          "src": { "file": "calculus1-f03", "page": 10 }
         }
       ]
     }
@@ -261,266 +268,233 @@
     {
       "type": "list",
       "items": [
-        "Always start with direct substitution for lim(x→c) f(x); if 0/0 appears, use factoring or rationalizing.",
-        "A two-sided limit exists at c if and only if the right-hand and left-hand limits are equal.",
-        "Fundamental trigonometric limit: lim(x→0) sin(x)/x = 1.",
-        "Vertical asymptotes correspond to denominator zeros after simplification; horizontal asymptotes come from limits as x → ±∞.",
-        "Continuity of f at a requires: f(a) is defined, lim(x→a) f(x) exists, and lim(x→a) f(x) = f(a)."
+        "**Interval notation:** brackets `[ ]` include endpoints ($≤, ≥$); parentheses `( )` exclude endpoints ($<, >$) and are always used with $±∞$.",
+        "**Linear inequalities:** multiplying or dividing by a negative number flips the inequality sign.",
+        "**Polynomial & rational inequalities:** move everything to one side ($0$ on RHS), factor to find split points, and use a sign chart (never cross-multiply by a variable denominator!).",
+        "**Absolute value inequalities ($a > 0$):** $|X| ≤ a ⇔ -a ≤ X ≤ a$; $|X| ≥ a ⇔ X ≤ -a$ or $X ≥ a$."
       ],
       "itemsAr": [
-        "نبدأ دائماً بالتعويض المباشر لحساب lim(x→c) f(x)، وإذا ظهرت صيغة 0/0 نستخدم التحليل أو المرافق.",
-        "النهاية موجودة عند c إذا وفقط إذا تساوت النهاية اليمنى واليسرى.",
-        "النهاية المثلثية الأساسية: lim(x→0) sin(x)/x = 1.",
-        "خط التقارب الرأسي يرتبط بأصفار المقام بعد التبسيط، والأفقي بقيمة النهاية عند x → ±∞.",
-        "اتصال f عند a يتطلب: f(a) معرّفة، النهاية موجودة، والنهاية تساوي f(a)."
+        "**تدوين الفترات:** الأقواس المغلقة `[ ]` مع $≤, ≥$ والمفتوحة `( )` مع $<, >$ ودائماً مع $±∞$.",
+        "**المتباينات الخطية:** الضرب أو القسمة على عدد سالب يقلب اتجاه المتباينة.",
+        "**المتباينات غير الخطية والكسرية:** نجمع الكل في طرف واحد، نحلل لإيجاد نقاط التفرع، ونستخدم جدول الإشارات (دون الضرب في مقام متغير).",
+        "**متباينات القيمة المطلقة:** $|X| ≤ a$ تعطي فترة محصورة، و $|X| ≥ a$ تعطي اتحاد فترتين."
       ],
-      "src": [
-        { "file": "calculus1-f04", "page": "1-4" },
-        { "file": "calculus1-f05", "page": 4 },
-        { "file": "calculus1-f06", "page": 3 }
-      ]
+      "src": { "file": "calculus1-f03", "page": "6-10" }
     }
   ],
   "glossary": [
-    { "term": "Limit", "def": "The value that f(x) approaches as x gets arbitrarily close to a number a or to infinity.", "ar": "النهاية: القيمة التي تقترب منها الدالة f(x) كلما اقترب x من قيمة معينة a أو من اللانهاية.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Asymptote", "def": "A line (vertical, horizontal, or oblique) that a curve approaches arbitrarily closely.", "ar": "خط التقارب: مستقيم (رأسي أو أفقي أو مائل) يقترب منه منحنى الدالة دون أن يقطعه عند اللانهاية.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Continuity", "def": "The property lim(x→a) f(x) = f(a), meaning no hole, jump, or vertical asymptote at x = a.", "ar": "الاتصال: تحقق lim(x→a) f(x) = f(a) أي عدم وجود فجوة أو قفزة أو تقارب رأسي عند النقطة.", "src": { "file": "calculus1-f04", "page": 1 } },
-    { "term": "Polynomial", "def": "A sum of terms with non-negative integer powers of x, always continuous on ℝ.", "ar": "كثيرة حدود: دالة على صورة مجموع حدود بأسس صحيحة غير سالبة وهي متصلة دائماً على ℝ.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Defined", "def": "Having a finite real output value at a point (not causing division by zero).", "ar": "معرّف: أن يكون للنقطة قيمة حقيقية محددة في الدالة ولا تجعل المقام صفراً.", "src": { "file": "calculus1-f01", "page": 2 } }
+    { "term": "Open Interval $(a, b)$", "def": "The set of all real numbers $x$ satisfying $a < x < b$, excluding endpoints.", "ar": "الفترة المفتوحة $(a, b)$: جميع الأعداد الحقيقية التي تحقق $a < x < b$ دون الطرفين.", "src": { "file": "calculus1-f03", "page": 6 } },
+    { "term": "Closed Interval $[a, b]$", "def": "The set of all real numbers $x$ satisfying $a ≤ x ≤ b$, including both endpoints.", "ar": "الفترة المغلقة $[a, b]$: جميع الأعداد الحقيقية التي تحقق $a ≤ x ≤ b$ شاملة الطرفين.", "src": { "file": "calculus1-f03", "page": 6 } },
+    { "term": "Compound Inequality", "def": "Two inequalities combined simultaneously, such as $a ≤ f(x) < b$.", "ar": "المتباينة المركبة: متباينتان مجتمعتان في تعبير واحد مثل $a ≤ f(x) < b$.", "src": { "file": "calculus1-f03", "page": 7 } },
+    { "term": "Split Points", "def": "Values of $x$ where a polynomial or rational expression equals $0$ or is undefined; they divide the real line into sign-constant intervals.", "ar": "نقاط التفرع: قيم $x$ التي تُصفّر البسط أو المقام وتقسم خط الأعداد لفترات ثابتة الإشارة.", "src": { "file": "calculus1-f03", "page": "7-8" } },
+    { "term": "Rational Inequality", "def": "An inequality involving a quotient of polynomials; solved by moving all terms to one side and checking signs of numerator and denominator.", "ar": "المتباينة الكسرية: متباينة تحوي كسراً جبرياً تُحل بتوحيد المقامات وجدول الإشارات.", "src": { "file": "calculus1-f03", "page": 8 } },
+    { "term": "Absolute Value $|x|$", "def": "The nonnegative distance of $x$ from $0$: $|x| = x$ for $x ≥ 0$ and $|x| = -x$ for $x < 0$.", "ar": "القيمة المطلقة $|x|$: المسافة غير السالبة للعدد $x$ عن الصفر.", "src": { "file": "calculus1-f03", "page": 10 } }
   ],
   "dontForget": [
-    { "text": "Never rush and write limit = 0 when you get 0/0; it is an indeterminate form requiring factoring or rationalizing.", "ar": "لا تتسرع وتكتب النهاية = 0 عند ظهور 0/0؛ بل هي صيغة عدم تعيين تتطلب التحليل أو المرافق.", "src": { "file": "calculus1-f06", "page": 3 } },
-    { "text": "For limits at infinity: (number)/∞ = 0; at a finite point: (non-zero number)/0 gives ±∞.", "ar": "في النهايات عند اللانهاية: عدد/∞ = 0، أما عند نقطة: عدد غير صفري / 0 يعطي ±∞.", "src": { "file": "calculus1-f05", "page": 4 } },
-    { "text": "Always check all three continuity conditions at split points of piecewise functions (value, right limit, left limit).", "ar": "تحقق من الشروط الثلاثة للاتصال عند نقاط التفرع في الدوال متعددة التعريف (القيمة، اليمنى، اليسرى).", "src": { "file": "calculus1-f04", "page": "1-4" } }
+    { "text": "Multiplying or dividing an inequality by a negative number ALWAYS reverses the inequality direction.", "ar": "الضرب أو القسمة على عدد سالب يقلب اتجاه المتباينة دائماً.", "src": { "file": "calculus1-f03", "page": 6 } },
+    { "text": "Never multiply a rational inequality by an unknown denominator like $x$; instead subtract to get $0$ on one side.", "ar": "لا تضرب متباينة كسرية في مقام مجهول الإشارة مثل $x$؛ انقل الحدود لطرف واحد بدلاً من ذلك.", "src": { "file": "calculus1-f03", "page": 8 } },
+    { "text": "Denominator zeros are ALWAYS excluded (open parenthesis) from the solution set, even when the inequality has $≤$ or $≥$.", "ar": "أصفار المقام مستبعدة دائماً (قوس مفتوح) حتى لو كانت المتباينة تحتوي على $≤$ أو $≥$.", "src": { "file": "calculus1-f03", "page": 7 } },
+    { "text": "$|X| ≤ a$ gives one bounded interval; $|X| ≥ a$ gives a union of two rays.", "ar": "$|X| ≤ a$ يعطي فترة واحدة محصورة، بينما $|X| ≥ a$ يعطي اتحاد فترتين غير محدودتين.", "src": { "file": "calculus1-f03", "page": 10 } }
   ],
   "questions": [
     {
       "id": "l03-q01",
       "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
       "origin": "exam",
-      "q": "What is the value of lim(x→0) sin(x) / (x(x + 2))?",
-      "qAr": "ما قيمة النهاية lim(x→0) sin(x) / (x(x + 2))؟",
-      "options": ["0", "1", "1/2", "2"],
-      "optionsAr": ["0", "1", "1/2", "2"],
-      "answer": 2,
-      "explain": "Write it as lim(x→0) [sin(x)/x] · lim(x→0) [1/(x + 2)] = 1 · (1/2) = 1/2.",
-      "explainAr": "نكتبها lim(x→0) [sin(x)/x] · lim(x→0) [1/(x + 2)] = 1 · (1/2) = 1/2.",
+      "q": "Solve $4x - 3 ≥ 2x + 5$.",
+      "qAr": "حل المتباينة $4x - 3 ≥ 2x + 5$.",
+      "options": ["$[3, ∞)$", "$[4, ∞)$", "$(-∞, 4]$", "$[5, ∞)$"],
+      "optionsAr": ["$[3, ∞)$", "$[4, ∞)$", "$(-∞, 4]$", "$[5, ∞)$"],
+      "answer": 1,
+      "explain": "Subtract $2x$ and add 3: $2x ≥ 8 ⇒ x ≥ 4$, which is $[4, ∞)$.",
+      "explainAr": "نطرح $2x$ ونضيف 3: $2x ≥ 8 ⇒ x ≥ 4$ أي $[4, ∞)$.",
       "whyWrong": {
-        "0": "lim(x→0) sin(x)/x = 1, not 0.",
-        "1": "Forgot to divide by (0 + 2) = 2.",
-        "3": "The factor 2 is in the denominator, not the numerator."
+        "0": "Arithmetic error: $(5+3)/2 = 4$, not 3.",
+        "2": "Reversed the inequality sign unnecessarily (divided by positive 2).",
+        "3": "Arithmetic error."
       },
-      "src": { "file": "calculus1-f02", "page": 19 }
+      "src": { "file": "calculus1-f02", "page": 9 }
     },
     {
       "id": "l03-q02",
       "type": "mcq",
-      "origin": "exam",
-      "q": "What is the value of lim(x→4⁺) 1 / (x - 4)?",
-      "qAr": "ما قيمة lim(x→4⁺) 1 / (x - 4)؟",
-      "options": ["0", "+∞", "-∞", "1/4"],
-      "optionsAr": ["0", "+∞", "-∞", "1/4"],
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Solve $2x² + 5x - 3 > 0$ (Exercise 13).",
+      "qAr": "حل المتباينة $2x² + 5x - 3 > 0$ (تمرين 13).",
+      "options": ["$(-3, 1/2)$", "$(-∞, -3) ∪ (1/2, ∞)$", "$(-∞, -1/2) ∪ (3, ∞)$", "$[-3, 1/2]$"],
+      "optionsAr": ["$(-3, 1/2)$", "$(-∞, -3) ∪ (1/2, ∞)$", "$(-∞, -1/2) ∪ (3, ∞)$", "$[-3, 1/2]$"],
       "answer": 1,
-      "explain": "As x approaches 4 from the right, (x - 4) → 0⁺, so 1/0⁺ = +∞.",
-      "explainAr": "عندما يقترب x من 4 من اليمين فإن (x - 4) يؤول إلى 0⁺، وبالتالي 1/0⁺ = +∞.",
+      "explain": "Factor as $(2x - 1)(x + 3) > 0$. The roots are $-3$ and $1/2$; the quadratic is positive outside the roots: $(-∞, -3) ∪ (1/2, ∞)$.",
+      "explainAr": "نحلل: $(2x - 1)(x + 3) > 0$، الجذران $-3$ و $1/2$، والمقدار موجب خارج الجذرين.",
       "whyWrong": {
-        "0": "1/0⁺ is not zero; it approaches +∞.",
-        "2": "-∞ is the left-hand limit (x → 4⁻).",
-        "3": "The denominator approaches 0, not 4."
+        "0": "That is where $2x² + 5x - 3 < 0$.",
+        "2": "Reversed the signs of the roots.",
+        "3": "Wrong region and wrong endpoint inclusion."
       },
-      "src": { "file": "calculus1-f02", "page": 17 }
+      "src": { "file": "calculus1-f03", "page": 7 }
     },
     {
       "id": "l03-q03",
       "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
       "origin": "exam",
-      "q": "On which interval is the function f(x) = √(x - 8) continuous?",
-      "qAr": "على أي فترة تكون الدالة f(x) = √(x - 8) متصلة؟",
-      "options": ["(-∞, ∞)", "(8, ∞)", "[8, ∞)", "(-∞, 8]"],
-      "optionsAr": ["(-∞, ∞)", "(8, ∞)", "[8, ∞)", "(-∞, 8]"],
+      "q": "Solve $(x + 3)/(x - 4) < 0$.",
+      "qAr": "حل المتباينة $(x + 3)/(x - 4) < 0$.",
+      "options": ["$(-∞, -3) ∪ (4, ∞)$", "$(-∞, -4) ∪ (3, ∞)$", "$(-3, 4)$", "$(-4, 3)$"],
+      "optionsAr": ["$(-∞, -3) ∪ (4, ∞)$", "$(-∞, -4) ∪ (3, ∞)$", "$(-3, 4)$", "$(-4, 3)$"],
       "answer": 2,
-      "explain": "The function is defined and continuous on its domain [8, ∞), including right-continuity at the endpoint x = 8.",
-      "explainAr": "الدالة معرّفة ومتصلة على مجالها [8, ∞)، وتكون متصلة من اليمين عند النقطة الطرفية x = 8.",
+      "explain": "Split points are $-3$ and $4$. Testing $x = 0$ gives $3/(-4) < 0$, so the solution is $(-3, 4)$.",
+      "explainAr": "نقاط التفرع $-3$ و $4$؛ بالتعويض بـ $x = 0$ نحصل على $-3/4 < 0$، إذن الحل $(-3, 4)$.",
       "whyWrong": {
-        "0": "The function is undefined for x < 8.",
-        "1": "It is also right-continuous at x = 8.",
-        "3": "Values less than 8 make the radicand negative."
+        "0": "Those are the intervals where the fraction is positive.",
+        "1": "Used wrong signs for the split points.",
+        "3": "Used wrong signs for the split points."
       },
-      "src": { "file": "calculus1-f02", "page": 20 }
+      "src": { "file": "calculus1-f02", "page": 10 }
     },
     {
       "id": "l03-q04",
       "type": "mcq",
-      "q": "For f(x) = (x² - 9)/(x - 3) when x ≠ 3 and f(3) = 5, which statement is true at x = 3?",
-      "qAr": "للدالة f(x) = (x² - 9)/(x - 3) عندما x ≠ 3 و f(3) = 5، أي عبارة صحيحة عند x = 3؟",
-      "options": [
-        "The function is continuous at x = 3",
-        "The limit does not exist at x = 3",
-        "The limit is 6, but f is discontinuous because f(3) = 5 ≠ 6",
-        "The limit is 5 and f is continuous"
-      ],
-      "optionsAr": [
-        "الدالة متصلة عند x = 3",
-        "النهاية غير موجودة عند x = 3",
-        "النهاية تساوي 6 لكن الدالة غير متصلة لأن f(3) = 5 ≠ 6",
-        "النهاية تساوي 5 والدالة متصلة"
-      ],
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "Solve $|3x - 4| > 2$.",
+      "qAr": "حل المتباينة $|3x - 4| > 2$.",
+      "options": ["$(-2, -2/3)$", "$(-∞, 2)$", "$(-∞, 2/3) ∪ (2, ∞)$", "$(2/3, 2)$"],
+      "optionsAr": ["$(-2, -2/3)$", "$(-∞, 2)$", "$(-∞, 2/3) ∪ (2, ∞)$", "$(2/3, 2)$"],
       "answer": 2,
-      "explain": "After factoring and canceling, lim(x→3) (x + 3) = 6. Since f(3) = 5 ≠ 6, the function is discontinuous at x = 3.",
-      "explainAr": "بعد التحليل والاختصار lim(x→3) (x + 3) = 6، وبما أن f(3) = 5 ≠ 6 فالدالة غير متصلة عند x = 3.",
+      "explain": "$3x - 4 < -2$ or $3x - 4 > 2 ⇒ x < 2/3$ or $x > 2 ⇒ (-∞, 2/3) ∪ (2, ∞)$.",
+      "explainAr": "$3x - 4 < -2$ أو $3x - 4 > 2 ⇒ x < 2/3$ أو $x > 2$.",
       "whyWrong": {
-        "0": "The third continuity condition fails because 6 ≠ 5.",
-        "1": "The limit exists and equals 6.",
-        "3": "The limit equals 6, not 5."
+        "0": "Sign error.",
+        "1": "Missed the $x > 2$ branch and included $(2/3, 2)$.",
+        "3": "That is the solution for $|3x - 4| < 2$."
       },
-      "src": { "file": "calculus1-f04", "page": 2 }
+      "src": { "file": "calculus1-f02", "page": 10 }
     },
     {
       "id": "l03-q05",
-      "type": "mcq",
-      "q": "When does a rational function have an oblique (slant) asymptote?",
-      "qAr": "متى يوجد خط تقارب مائل (Oblique Asymptote) لدالة كسرية؟",
-      "options": [
-        "When deg(numerator) < deg(denominator)",
-        "When deg(numerator) = deg(denominator)",
-        "When deg(numerator) exceeds deg(denominator) by 1",
-        "When the denominator equals zero"
-      ],
-      "optionsAr": [
-        "عندما درجة البسط < درجة المقام",
-        "عندما درجة البسط = درجة المقام",
-        "عندما تزيد درجة البسط عن درجة المقام بمقدار 1",
-        "عندما يكون المقام صفراً"
-      ],
-      "answer": 2,
-      "explain": "An oblique asymptote occurs when deg(numerator) = deg(denominator) + 1 and is found by polynomial long division.",
-      "explainAr": "يظهر خط التقارب المائل عندما تكون درجة البسط أكبر من درجة المقام بـ 1 ويُوجد بالقسمة المطولة.",
-      "whyWrong": {
-        "0": "This case gives the horizontal asymptote y = 0.",
-        "1": "This case gives a horizontal asymptote equal to the ratio of leading coefficients.",
-        "3": "Denominator zeros determine vertical asymptotes."
-      },
-      "src": { "file": "calculus1-f06", "page": 2 }
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "The solution set of $(x + 2)(x - 1)(x - 3) > 0$ (Exercise 21) is $(-2, 1) ∪ (3, ∞)$.",
+      "qAr": "مجموعة حل المتباينة $(x + 2)(x - 1)(x - 3) > 0$ (تمرين 21) هي $(-2, 1) ∪ (3, ∞)$.",
+      "answer": true,
+      "explain": "True: split points are $-2, 1, 3$, and testing signs yields positive on $(-2, 1)$ and $(3, ∞)$.",
+      "explainAr": "صحيح: نقاط التفرع $-2, 1, 3$ والإشارة موجبة على $(-2, 1)$ و $(3, ∞)$.",
+      "whyWrong": "Check $x = 0$: $(2)(-1)(-3) = +6 > 0$, and $x = 4$: $(6)(3)(1) = +18 > 0$.",
+      "src": { "file": "calculus1-f03", "page": 8 }
     },
     {
       "id": "l03-q06",
-      "type": "mcq",
-      "q": "What is the value of lim(x→∞) (3x² + 5) / (2x² - 1)?",
-      "qAr": "ما قيمة lim(x→∞) (3x² + 5) / (2x² - 1)؟",
-      "options": ["0", "3/2", "∞", "-5"],
-      "optionsAr": ["0", "3/2", "∞", "-5"],
-      "answer": 1,
-      "explain": "The degree of the numerator (2) equals the degree of the denominator (2), so the limit is the ratio of the x² coefficients: 3/2.",
-      "explainAr": "درجة البسط (2) تساوي درجة المقام (2)، إذن النهاية تساوي نسبة معاملي x² أي 3/2.",
-      "whyWrong": {
-        "0": "The limit is 0 only if deg(numerator) < deg(denominator).",
-        "2": "The limit is ∞ only if deg(numerator) > deg(denominator).",
-        "3": "Constant terms do not affect the limit as x → ∞."
-      },
-      "src": { "file": "calculus1-f05", "page": 4 }
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "In interval notation, the set $\\{x : x ≤ -2\\}$ is written as $[-∞, -2]$.",
+      "qAr": "في تدوين الفترات، تُكتب المجموعة $\\{x : x ≤ -2\\}$ على الصورة $[-∞, -2]$.",
+      "answer": false,
+      "explain": "False: $-∞$ is not a real number, so it must ALWAYS use a parenthesis: $(-∞, -2]$.",
+      "explainAr": "خطأ: $-∞$ ليس عدداً حقيقياً ولذلك يأخذ دائماً قوساً مفتوحاً: $(-∞, -2]$.",
+      "whyWrong": "Infinity ($±∞$) can never be enclosed in a square bracket.",
+      "src": { "file": "calculus1-f03", "page": 6 }
     },
     {
       "id": "l03-q07",
-      "type": "tf",
-      "q": "If f(x) = 5 - x for x ≤ 2 and f(x) = x + 1 for x > 2, then f is continuous at x = 2.",
-      "qAr": "إذا كانت f(x) = 5 - x عندما x ≤ 2 و f(x) = x + 1 عندما x > 2، فإن الدالة متصلة عند x = 2.",
-      "answer": true,
-      "explain": "True; f(2) = 3, the left-hand limit is 3, and the right-hand limit is 3, so all three match.",
-      "explainAr": "صحيح؛ لأن f(2) = 3 والنهاية اليسرى = 3 والنهاية اليمنى = 3، فتساوت القيم الثلاث.",
-      "whyWrong": "By direct substitution, 5 - 2 = 3 and 2 + 1 = 3, so the function is continuous at x = 2.",
-      "src": { "file": "calculus1-f04", "page": 4 }
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "The solution of $x - 7 < 2x - 5$ (Exercise 3) in interval notation is $($ ____ $, ∞)$.",
+      "qAr": "حل المتباينة $x - 7 < 2x - 5$ (تمرين 3) على صورة فترة هو $($ ____ $, ∞)$.",
+      "answers": ["-2"],
+      "explain": "$-7 + 5 < 2x - x ⇒ -2 < x$, so $(-2, ∞)$.",
+      "explainAr": "$-7 + 5 < 2x - x ⇒ -2 < x$ أي $(-2, ∞)$.",
+      "src": { "file": "calculus1-f03", "page": 7 }
     },
     {
       "id": "l03-q08",
-      "type": "tf",
-      "q": "If lim(x→a) f(x) exists, then f is necessarily continuous at x = a.",
-      "qAr": "إذا كانت lim(x→a) f(x) موجودة، فإن الدالة f تكون بالضرورة متصلة عند x = a.",
-      "answer": false,
-      "explain": "False; the limit may exist while f(a) is undefined or differs from the limit value.",
-      "explainAr": "خطأ؛ قد تكون النهاية موجودة لكن f(a) غير معرّفة أو لا تساوي قيمة النهاية.",
-      "whyWrong": "Existence of the limit is necessary but not sufficient; f(a) must also be defined and equal to the limit.",
-      "src": { "file": "calculus1-f04", "page": "1-2" }
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Factoring $x³ - 5x² - 6x < 0$ (Exercise 25) gives $x(x + 1)(x - 6) < 0$, whose solution is $(-∞, -1) ∪ (0,$ ____ $)$.",
+      "qAr": "بتحليل $x³ - 5x² - 6x < 0$ (تمرين 25) إلى $x(x + 1)(x - 6) < 0$ يكون الحل $(-∞, -1) ∪ (0,$ ____ $)$.",
+      "answers": ["6"],
+      "explain": "The split points are $-1, 0, 6$, and the cubic is negative on $(-∞, -1)$ and $(0, 6)$.",
+      "explainAr": "نقاط التفرع هي $-1, 0, 6$، والدالة التكعيبية سالبة على $(-∞, -1)$ و $(0, 6)$.",
+      "src": { "file": "calculus1-f03", "page": 8 }
     },
     {
       "id": "l03-q09",
-      "type": "fill",
-      "origin": "exam",
-      "q": "The fundamental trigonometric limit lim(x→0) (sin(x) / x) equals ____.",
-      "qAr": "قيمة النهاية المثلثية الأساسية lim(x→0) (sin(x) / x) تساوي ____.",
-      "answers": ["1"],
-      "explain": "The standard trigonometric limit is lim(x→0) sin(x)/x = 1.",
-      "explainAr": "النهاية المثلثية القياسية lim(x→0) sin(x)/x = 1.",
-      "src": { "file": "calculus1-f02", "page": 19 }
+      "type": "match",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Match each inequality with its solution set:",
+      "qAr": "طابق كل متباينة مع مجموعة حلها:",
+      "pairs": [
+        { "left": "$2x + 7 < 5x - 8$", "right": "$(5, ∞)$" },
+        { "left": "$(x + 3)/(x - 4) < 0$", "right": "$(-3, 4)$" },
+        { "left": "$|3x - 4| ≤ 2$", "right": "$[2/3, 2]$" },
+        { "left": "$x³ - 5x² - 6x < 0$", "right": "$(-∞, -1) ∪ (0, 6)$" }
+      ],
+      "explain": "Each pair matches a linear, rational, absolute value, or cubic inequality with its verified interval solution.",
+      "explainAr": "يطابق كل زوج متباينة خطية أو كسرية أو قيمة مطلقة أو تكعيبية مع مجموعة حلها الصحيحة.",
+      "src": [
+        { "file": "calculus1-f02", "page": "9-10" },
+        { "file": "calculus1-f03", "page": 8 }
+      ]
     },
     {
       "id": "l03-q10",
-      "type": "fill",
-      "q": "For limits at infinity of a rational function, if deg(numerator) < deg(denominator), the limit equals ____.",
-      "qAr": "عند حساب النهايات عند اللانهاية، إذا كانت درجة البسط أصغر من درجة المقام فإن النهاية تساوي ____.",
-      "answers": ["0", "zero", "صفر"],
-      "explain": "When deg(numerator) < deg(denominator), the fraction approaches 0 as x → ±∞.",
-      "explainAr": "عندما تكون درجة البسط < درجة المقام فإن قيمة الكسر تؤول إلى 0 عند x → ±∞.",
-      "src": { "file": "calculus1-f05", "page": 4 }
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Order the steps to solve the rational inequality $2/x < 5$ (Exercise 17):",
+      "qAr": "رتّب خطوات حل المتباينة الكسرية $2/x < 5$ (تمرين 17):",
+      "items": [
+        "Subtract 5 from both sides so RHS is zero: $2/x - 5 < 0$",
+        "Combine into a single fraction: $(2 - 5x)/x < 0$",
+        "Find split points $x = 0$ and $x = 2/5$ and test signs in each interval",
+        "Select negative intervals: $(-∞, 0) ∪ (2/5, ∞)$"
+      ],
+      "explain": "Always get 0 on one side, form a single fraction, find numerator and denominator zeros, and test signs.",
+      "explainAr": "نجعل الطرف الأيمن صفراً ثم نوحد المقامات ثم نحدد نقاط التفرع ونختبر الإشارات.",
+      "src": { "file": "calculus1-f03", "page": 8 }
     },
     {
       "id": "l03-q11",
-      "type": "match",
-      "q": "Match each limit form with its correct result:",
-      "qAr": "طابق كل حالة نهاية بالنتيجة الصحيحة:",
-      "pairs": [
-        { "left": "number / ∞", "right": "0" },
-        { "left": "0 / non-zero number", "right": "0" },
-        { "left": "0 / 0", "right": "Indeterminate form requiring simplification" },
-        { "left": "lim(x→a⁺) f(x) = ±∞", "right": "Vertical asymptote x = a" }
-      ],
-      "explain": "Distinguishing these four cases prevents the most common limit mistakes.",
-      "explainAr": "التفريق الدقيق بين هذه الحالات الأربع يمنع أكثر أخطاء النهايات شيوعاً.",
-      "src": { "file": "calculus1-f05", "page": 4 }
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Why is it incorrect to solve $2/x < 5$ by immediately multiplying both sides by $x$ to get $2 < 5x$?",
+      "qAr": "لماذا يُعد حل المتباينة $2/x < 5$ بالضرب المباشر في $x$ للحصول على $2 < 5x$ خطأً رياضياً؟",
+      "answer": "Because the sign of x is unknown: if x > 0 the inequality stays 2 < 5x, but if x < 0 multiplying by x reverses the inequality to 2 > 5x (which is true for all x < 0). Multiplying directly misses the entire interval (-∞, 0).",
+      "answerAr": "لأن إشارة المتغير x غير معروفة: إذا كان x > 0 تبقى الإشارة كما هي، أما إذا كان x < 0 فتُقلب الإشارة إلى 2 > 5x (المحققة لكل x < 0)، وبالتالي الضرب المباشر يُفقدنا الفترة (-∞, 0) كاملة.",
+      "keywords": ["sign", "unknown", "negative", "reverses", "(-∞, 0)"],
+      "explain": "You may only multiply an inequality by a quantity whose sign is known.",
+      "explainAr": "لا يجوز ضرب المتباينة إلا في كمية معروفة الإشارة.",
+      "src": { "file": "calculus1-f03", "page": 8 }
     },
     {
       "id": "l03-q12",
-      "type": "order",
-      "q": "Arrange the steps to check continuity of a piecewise function at a split point x = a:",
-      "qAr": "رتّب خطوات التحقق من اتصال دالة متعددة التعريف عند نقطة التفرع x = a:",
-      "items": [
-        "Compute f(a) and verify it is defined",
-        "Compute the right-hand limit lim(x→a⁺) f(x)",
-        "Compute the left-hand limit lim(x→a⁻) f(x)",
-        "Verify that both one-sided limits equal f(a): lim(x→a⁺) = lim(x→a⁻) = f(a)"
-      ],
-      "explain": "This is the standard sequence used in the post-midterm summary continuity examples.",
-      "explainAr": "هذا هو التسلسل المعتمد في أمثلة الاتصال بملخص ما بعد الميد.",
-      "src": { "file": "calculus1-f04", "page": "1-4" }
-    },
-    {
-      "id": "l03-q13",
-      "type": "short",
-      "q": "State the three conditions required for f(x) to be continuous at x = a.",
-      "qAr": "اذكر الشروط الثلاثة اللازمة لتكون الدالة f(x) متصلة عند النقطة x = a.",
-      "answer": "1) f(a) is defined, 2) lim(x→a) f(x) exists (right limit = left limit), and 3) lim(x→a) f(x) = f(a).",
-      "answerAr": "1) أن تكون f(a) معرّفة، 2) أن تكون النهاية lim(x→a) f(x) موجودة (اليمنى = اليسرى)، 3) أن تساوي النهاية قيمة الدالة lim(x→a) f(x) = f(a).",
-      "keywords": ["defined", "limit", "exists", "f(a)", "equals"],
-      "explain": "If any of these three conditions fails, the function is discontinuous at a.",
-      "explainAr": "غياب أي شرط من هذه الشروط الثلاثة يعني أن الدالة غير متصلة عند a.",
-      "src": { "file": "calculus1-f04", "page": 1 }
-    },
-    {
-      "id": "l03-q14",
       "type": "mcq",
-      "origin": "exam",
-      "q": "What is the value of lim(x→4⁻) 1 / (x - 4)?",
-      "qAr": "ما قيمة lim(x→4⁻) 1 / (x - 4)؟",
-      "options": ["+∞", "-∞", "0", "-1/4"],
-      "optionsAr": ["+∞", "-∞", "0", "-1/4"],
-      "answer": 1,
-      "explain": "As x → 4⁻, x < 4 so (x - 4) → 0⁻, and therefore 1/0⁻ = -∞.",
-      "explainAr": "عندما x → 4⁻ يكون x < 4، فالمقام (x - 4) سالب صغير جداً (0⁻)، ومن ثم 1/0⁻ = -∞.",
+      "difficulty": 3,
+      "skill": "applied",
+      "q": "What is the solution set of $x² + 2x - 12 < 0$ (Exercise 11)?",
+      "qAr": "ما مجموعة حل المتباينة $x² + 2x - 12 < 0$ (تمرين 11)؟",
+      "options": ["$(-1 - √13, -1 + √13)$", "$(-∞, -1 - √13) ∪ (-1 + √13, ∞)$", "$(-2 - √52, -2 + √52)$", "$[-1 - √13, -1 + √13]$"],
+      "optionsAr": ["$(-1 - √13, -1 + √13)$", "$(-∞, -1 - √13) ∪ (-1 + √13, ∞)$", "$(-2 - √52, -2 + √52)$", "$[-1 - √13, -1 + √13]$"],
+      "answer": 0,
+      "explain": "Roots are $x = (-2 ± √(4 + 48))/2 = -1 ± √13$. Since the parabola opens upward, it is strictly negative strictly between its roots: $(-1 - √13, -1 + √13)$.",
+      "explainAr": "الجذران هما $-1 ± √13$، وبما أن القطع مفتوح لأعلى فهو سالب تماماً بين الجذرين.",
       "whyWrong": {
-        "0": "+∞ is the right-hand limit (x → 4⁺).",
-        "2": "The numerator is 1 and the denominator approaches 0, so the limit is infinite, not 0.",
-        "3": "The denominator approaches 0, not -4."
+        "1": "That is where $x² + 2x - 12 > 0$.",
+        "2": "Forgot to divide by $2a = 2$.",
+        "3": "The inequality is strict ($<$), so endpoints are excluded."
       },
-      "src": { "file": "calculus1-f02", "page": 17 }
+      "src": { "file": "calculus1-f03", "page": 7 }
     }
   ]
 }

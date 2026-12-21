@@ -1,0 +1,790 @@
+{
+  "id": "l19",
+  "unitId": "u4",
+  "title": "4.4 The Second Fundamental Theorem of Calculus and the Method of Substitution",
+  "ar": "4.4 النظرية الأساسية الثانية للتكامل والتكامل بالتعويض",
+  "intro": [
+    {
+      "type": "p",
+      "text": "The **Second Fundamental Theorem of Calculus** bridges indefinite integration (antiderivatives) and definite integration (signed area), giving a fast, exact way to evaluate definite integrals without taking limits of Riemann sums. Combined with the **Method of Substitution** (the Chain Rule in reverse), it lets us evaluate both indefinite and definite integrals of composite functions.",
+      "ar": "تربط **النظرية الأساسية الثانية للتفاضل والتكامل** بين التكامل غير المحدود (الدوال الأصلية) والتكامل المحدود (المساحة الجبرية)، مما يمنحنا طريقة سريعة ودقيقة لحساب التكاملات المحدودة دون الحاجة لنهايات مجموع ريمان. وبدمجها مع **طريقة التعويض** (عكس قاعدة السلسلة)، نستطيع حساب التكاملات غير المحدودة والمحدودة للدوال المركّبة.",
+      "src": [
+        { "file": "calculus1-f07", "page": "138-145" },
+        { "file": "calculus1-f03", "page": "270-272" }
+      ]
+    },
+    {
+      "type": "note",
+      "variant": "important",
+      "title": "Syllabus Scope (Week 15 — Section 4.4)",
+      "titleAr": "المقرر حسب الخطة الدراسية (الأسبوع 15 — القسم 4.4)",
+      "text": "Required Textbook Examples: **1, 2, 3, 4, 5, 7, 8, 9, 10, and 12** (Purcell 9th ed., pp. 243–250 / PDF pp. 138–145). Note: **Examples 6 and 11 are NOT required**.\nRequired Problem Set 4.4 Exercises: **1, 3, 5, 7, 9, 11, 14, 17, and 21** (Notebook Solutions pp. 270–271).",
+      "ar": "الأمثلة المقررة من الكتاب: **1، 2، 3، 4، 5، 7، 8، 9، 10، 12** (كتاب بورسيل الطبعة التاسعة ص 243–250 / ملف المقرر ص 138–145). ملاحظة: **المثالان 6 و11 غير مقررين**.\nالتمارين المقررة من مجموعة المسائل 4.4: **1، 3، 5، 7، 9، 11، 14، 17، 21** (حل المذكرة ص 270–271).",
+      "src": { "file": "calculus1-f07", "page": 4 }
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "The Second Fundamental Theorem of Calculus (Theorem A)",
+      "ar": "النظرية الأساسية الثانية للتفاضل والتكامل (النظرية A)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Theorem A — Second Fundamental Theorem of Calculus",
+          "termAr": "النظرية A — النظرية الأساسية الثانية للتفاضل والتكامل",
+          "text": "Let $f$ be continuous (hence integrable) on $[a, b]$, and let $F$ be **any** antiderivative of $f$ on $[a, b]$. Then $∫ₐᵇ f(x) dx = F(b) − F(a)$. We write the evaluation bracket $[F(x)]ₐᵇ$ to mean $F(b) − F(a)$. Because any constant of integration $+ C$ cancels in $[F(b) + C] − [F(a) + C]$, we may always choose $C = 0$ when evaluating definite integrals.",
+          "ar": "لتكن $f$ دالة متصلة (وبالتالي قابلة للتكامل) على $[a, b]$، ولتكن $F$ **أي** دالة أصلية لـ $f$ على $[a, b]$. عندئذٍ $∫ₐᵇ f(x) dx = F(b) − F(a)$. ونستخدم قوس التعويض $[F(x)]ₐᵇ$ للدلالة على $F(b) − F(a)$. ولأن أي ثابت تكامل $+ C$ يُلغى عند الطرح $[F(b) + C] − [F(a) + C]$، نختار دائماً $C = 0$ في التكاملات المحدودة.",
+          "src": { "file": "calculus1-f07", "page": "138-139" }
+        },
+        {
+          "type": "math",
+          "text": "∫ₐᵇ f(x) dx = [ F(x) ]ₐᵇ = F(b) − F(a)\n\nEquivalent link with derivatives:   ∫ₐᵇ g'(x) dx = g(b) − g(a)\n\nTwo-step recipe:\n(1) Find an antiderivative F(x) of f(x).\n(2) Substitute the upper limit b and lower limit a, then compute F(b) − F(a).",
+          "caption": "Second Fundamental Theorem of Calculus and evaluation notation",
+          "captionAr": "النظرية الأساسية الثانية للتكامل وترميز التعويض بالحدود",
+          "src": { "file": "calculus1-f07", "page": "138-141" }
+        },
+        {
+          "type": "example",
+          "title": "Textbook Examples 1, 2 & 3 — Fundamental Definite Integral Formulas",
+          "titleAr": "أمثلة الكتاب 1 و2 و3 — الصيغ الأساسية للتكامل المحدود",
+          "text": "**Example 1:** Show that $∫ₐᵇ k dx = k(b − a)$ where $k$ is a constant.\nSolution: $F(x) = kx$ is an antiderivative of $f(x) = k$, so $∫ₐᵇ k dx = F(b) − F(a) = kb − ka = k(b − a)$.\n\n**Example 2:** Show that $∫ₐᵇ x dx = b²/2 − a²/2$.\nSolution: $F(x) = x²/2$ is an antiderivative of $f(x) = x$, so $∫ₐᵇ x dx = b²/2 − a²/2$.\n\n**Example 3:** Show that if $r$ is a rational number different from $−1$, then $∫ₐᵇ xʳ dx = bʳ⁺¹/(r + 1) − aʳ⁺¹/(r + 1)$.\nSolution: $F(x) = xʳ⁺¹/(r + 1)$ is an antiderivative of $xʳ$. (If $r < 0$, we require that $0 ∉ [a, b]$ so $xʳ$ is continuous on $[a, b]$.)\nIllustration with bracket notation: $∫₂⁵ x² dx = [x³/3]₂⁵ = 125/3 − 8/3 = 117/3 = 39$.",
+          "ar": "**مثال 1:** أثبت أن $∫ₐᵇ k dx = k(b − a)$ حيث $k$ ثابت.\nالحل: $F(x) = kx$ دالة أصلية للثابت $k$، إذن $∫ₐᵇ k dx = kb − ka = k(b − a)$.\n\n**مثال 2:** أثبت أن $∫ₐᵇ x dx = b²/2 − a²/2$.\nالحل: $F(x) = x²/2$ دالة أصلية لـ $x$، إذن $∫ₐᵇ x dx = b²/2 − a²/2$.\n\n**مثال 3:** أثبت أنه لكل عدد نسبي $r ≠ −1$: $∫ₐᵇ xʳ dx = bʳ⁺¹/(r + 1) − aʳ⁺¹/(r + 1)$ (وإذا كان $r < 0$ يُشترط ألا ينتمي الصفر إلى $[a, b]$).\nتطبيق بترميز الأقواس: $∫₂⁵ x² dx = [x³/3]₂⁵ = 125/3 − 8/3 = 39$.",
+          "src": { "file": "calculus1-f07", "page": 139 }
+        },
+        {
+          "type": "example",
+          "title": "Textbook Examples 4 & 5 — Evaluating Polynomial & Fractional-Power Definite Integrals",
+          "titleAr": "مثالا الكتاب 4 و5 — حساب التكاملات المحدودة لكثيرات الحدود والقوى الكسرية",
+          "text": "**Example 4:** Evaluate $∫₋₁² (4x − 6x²) dx$ in two ways:\n(a) Directly via 2nd FTC: $[2x² − 2x³]₋₁² = (8 − 16) − (2 + 2) = −8 − 4 = −12$.\n(b) Using linearity first: $4∫₋₁² x dx − 6∫₋₁² x² dx = 4[x²/2]₋₁² − 6[x³/3]₋₁² = 4(4/2 − 1/2) − 6(8/3 + 1/3) = 4(3/2) − 6(3) = 6 − 18 = −12$.\n\n**Example 5:** Evaluate $∫₁⁸ (x^(1/3) + x^(4/3)) dx$.\nSolution: Antiderivative is $(3/4)x^(4/3) + (3/7)x^(7/3)$.\nAt $x = 8$: $8^(4/3) = 2⁴ = 16$ and $8^(7/3) = 2⁷ = 128$.\nAt $x = 1$: $1^(4/3) = 1$ and $1^(7/3) = 1$.\nThus $[(3/4)(16) + (3/7)(128)] − [(3/4)(1) + (3/7)(1)] = 45/4 + 381/7 ≈ 65.68$.",
+          "ar": "**مثال 4:** احسب $∫₋₁² (4x − 6x²) dx$ بطريقتين:\n(a) مباشرة بالنظرية الأساسية الثانية: $[2x² − 2x³]₋₁² = (8 − 16) − (2 + 2) = −12$.\n(b) باستخدام الخطية أولاً: $4[x²/2]₋₁² − 6[x³/3]₋₁² = 4(3/2) − 6(3) = −12$.\n\n**مثال 5:** احسب $∫₁⁸ (x^(1/3) + x^(4/3)) dx$.\nالحل: الدالة الأصلية هي $(3/4)x^(4/3) + (3/7)x^(7/3)$. بالتعويض عند $8$ و$1$: $[(3/4)(16) + (3/7)(128)] − [3/4 + 3/7] = 45/4 + 381/7 ≈ 65.68$.",
+          "src": { "file": "calculus1-f07", "page": "139-140" }
+        }
+      ],
+      "check": [
+        {
+          "id": "l19-s1-c1",
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Evaluate $∫₋₁² (4x − 6x²) dx$ (Textbook Example 4):",
+          "qAr": "ما قيمة التكامل المحدود $∫₋₁² (4x − 6x²) dx$ (مثال الكتاب 4)؟",
+          "options": ["−12", "12", "−4", "−8"],
+          "optionsAr": ["−12", "12", "−4", "−8"],
+          "answer": 0,
+          "explain": "[2x² − 2x³]₋₁² = (2(4) − 2(8)) − (2(1) − 2(−1)) = (8 − 16) − (2 + 2) = −8 − 4 = −12.",
+          "explainAr": "[2x² − 2x³]₋₁² = (8 − 16) − (2 + 2) = −8 − 4 = −12.",
+          "whyWrong": {
+            "1": "Subtracted in the wrong order F(a) − F(b) instead of F(b) − F(a).",
+            "2": "At x = −1, −2(−1)³ = +2, so F(−1) = 2 + 2 = 4, not −4.",
+            "3": "−8 is only F(2); you must still subtract F(−1) = 4."
+          },
+          "src": { "file": "calculus1-f07", "page": "139-140" }
+        },
+        {
+          "id": "l19-s1-c2",
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "When applying the Second Fundamental Theorem of Calculus to $∫ₐᵇ f(x) dx$, the final answer always includes $+ C$.",
+          "qAr": "عند تطبيق النظرية الأساسية الثانية لحساب $∫ₐᵇ f(x) dx$، يحتوي الناتج النهائي دائماً على $+ C$.",
+          "answer": false,
+          "explain": "False; a definite integral evaluates to a specific real number F(b) − F(a) because (F(b) + C) − (F(a) + C) cancels C.",
+          "explainAr": "خطأ؛ التكامل المحدود يعطي عدداً حقيقياً محدداً F(b) − F(a) لأن الثابت C يُلغى عند الطرح.",
+          "whyWrong": "The constant + C appears only in indefinite integrals, never in definite integrals.",
+          "src": { "file": "calculus1-f07", "page": 142 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Substitution Rule for Indefinite Integrals (Theorem B)",
+      "ar": "قاعدة التعويض للتكاملات غير المحدودة (النظرية B)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Theorem B — Substitution Rule for Indefinite Integrals",
+          "termAr": "النظرية B — قاعدة التعويض للتكاملات غير المحدودة",
+          "text": "Let $g$ be a differentiable function and suppose that $F$ is an antiderivative of $f$. Then $∫ f(g(x)) g'(x) dx = F(g(x)) + C$. In differential form, setting $u = g(x)$ so $du = g'(x) dx$, the integral becomes $∫ f(u) du = F(u) + C = F(g(x)) + C$. This theorem extends the Generalized Power Rule (Section 3.8) to **any** outer function $f$, including trigonometric functions.",
+          "ar": "لتكن $g$ دالة قابلة للاشتقاق ولتكن $F$ دالة أصلية للدالة $f$. عندئذٍ $∫ f(g(x)) g'(x) dx = F(g(x)) + C$. وبوضع $u = g(x)$ و$du = g'(x) dx$ يصبح التكامل $∫ f(u) du = F(u) + C = F(g(x)) + C$. تعمّم هذه النظرية قاعدة القوة المعممة (القسم 3.8) لتشمل **أي** دالة خارجية $f$ مثل الدوال المثلثية.",
+          "src": { "file": "calculus1-f07", "page": 141 }
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "u-Substitution Procedure for Indefinite Integrals",
+          "titleAr": "خطوات التكامل بالتعويض للتكاملات غير المحدودة",
+          "steps": [
+            {
+              "label": "1. Choose u = g(x)",
+              "detail": "Pick the inner expression (angle of sin/cos, expression inside a root or power) whose derivative appears in the integrand."
+            },
+            {
+              "label": "2. Find du = g'(x) dx",
+              "detail": "Differentiate u with respect to x to express the remaining x-part and dx in terms of du."
+            },
+            {
+              "label": "3. Balance Constants",
+              "detail": "Multiply inside by any missing constant c and outside by 1/c."
+            },
+            {
+              "label": "4. Integrate ∫ f(u) du",
+              "detail": "Evaluate the simpler integral in u and add + C."
+            },
+            {
+              "label": "5. Substitute Back",
+              "detail": "Replace u with g(x) so the final answer is in terms of x."
+            }
+          ],
+          "src": { "file": "calculus1-f07", "page": "141-142" }
+        },
+        {
+          "type": "example",
+          "title": "Textbook Examples 7, 8 & 9 — Indefinite Integrals by Substitution",
+          "titleAr": "أمثلة الكتاب 7 و8 و9 — التكامل غير المحدود بالتعويض",
+          "text": "**Example 7:** Evaluate $∫ sin 3x dx$.\nSolution: Let $u = 3x$, so $du = 3 dx$. Multiply by $(1/3)·3$:\n$∫ sin 3x dx = (1/3) ∫ sin(3x)(3 dx) = (1/3) ∫ sin u du = −(1/3) cos u + C = −(1/3) cos 3x + C$.\n\n**Example 8:** Evaluate $∫ x sin(x²) dx$.\nSolution: Let $u = x²$, so $du = 2x dx$.\n$∫ x sin(x²) dx = (1/2) ∫ sin(x²)(2x dx) = (1/2) ∫ sin u du = −(1/2) cos u + C = −(1/2) cos(x²) + C$.\n\n**Example 9:** Evaluate $∫ x³ √(x⁴ + 11) dx$.\nSolution: Substitute $u = x⁴ + 11$, $du = 4x³ dx$:\n$∫ x³ √(x⁴ + 11) dx = (1/4) ∫ (x⁴ + 11)^(1/2) (4x³ dx) = (1/4)(2/3)(x⁴ + 11)^(3/2) + C = (1/6)(x⁴ + 11)^(3/2) + C$.",
+          "ar": "**مثال 7:** احسب $∫ sin 3x dx$.\nالحل: نضع $u = 3x$ فيكون $du = 3 dx$. إذن $(1/3) ∫ sin u du = −(1/3) cos 3x + C$.\n\n**مثال 8:** احسب $∫ x sin(x²) dx$.\nالحل: نضع $u = x²$ فيكون $du = 2x dx$. إذن $(1/2) ∫ sin u du = −(1/2) cos(x²) + C$.\n\n**مثال 9:** احسب $∫ x³ √(x⁴ + 11) dx$.\nالحل: نضع $u = x⁴ + 11$ فيكون $du = 4x³ dx$. إذن $(1/4) ∫ u^(1/2) du = (1/6)(x⁴ + 11)^(3/2) + C$.",
+          "src": { "file": "calculus1-f07", "page": "141-142" }
+        },
+        {
+          "type": "example",
+          "title": "Required Exercises 17 & 21 (Problem Set 4.4)",
+          "titleAr": "التمرينان المقرران 17 و21 (مجموعة المسائل 4.4)",
+          "text": "**Ex. 17:** Evaluate $∫ cos(3x + 2) dx$.\nSolution: Let $u = 3x + 2$, $du = 3 dx$.\n$(1/3) ∫ cos u du = (1/3) sin u + C = (1/3) sin(3x + 2) + C$.\n\n**Ex. 21:** Evaluate $∫ x √(x² + 4) dx$.\nSolution: Let $u = x² + 4$, $du = 2x dx$.\n$(1/2) ∫ u^(1/2) du = (1/2)(2/3) u^(3/2) + C = (1/3)(x² + 4)^(3/2) + C$.",
+          "ar": "**تمرين 17:** احسب $∫ cos(3x + 2) dx$.\nالحل: نضع $u = 3x + 2$ فيكون $du = 3 dx$. إذن $(1/3) ∫ cos u du = (1/3) sin(3x + 2) + C$.\n\n**تمرين 21:** احسب $∫ x √(x² + 4) dx$.\nالحل: نضع $u = x² + 4$ فيكون $du = 2x dx$. إذن $(1/2) ∫ u^(1/2) du = (1/3)(x² + 4)^(3/2) + C$.",
+          "src": [
+            { "file": "calculus1-f07", "page": 145 },
+            { "file": "calculus1-f03", "page": 271 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "l19-s2-c1",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Evaluate $∫ cos(3x + 2) dx$ (Required Exercise 17):",
+          "qAr": "ما ناتج $∫ cos(3x + 2) dx$ (التمرين المقرر 17)؟",
+          "options": [
+            "(1/3) sin(3x + 2) + C",
+            "−(1/3) sin(3x + 2) + C",
+            "3 sin(3x + 2) + C",
+            "sin(3x + 2) + C"
+          ],
+          "optionsAr": [
+            "(1/3) sin(3x + 2) + C",
+            "−(1/3) sin(3x + 2) + C",
+            "3 sin(3x + 2) + C",
+            "sin(3x + 2) + C"
+          ],
+          "answer": 0,
+          "explain": "With u = 3x + 2, du = 3 dx, so (1/3) ∫ cos u du = +(1/3) sin(3x + 2) + C.",
+          "explainAr": "بوضع u = 3x + 2 يكون du = 3 dx، إذن (1/3) ∫ cos u du = +(1/3) sin(3x + 2) + C.",
+          "whyWrong": {
+            "1": "∫ cos u du = +sin u, not −sin u.",
+            "2": "Divide by 3 (multiply by 1/3) instead of multiplying by 3.",
+            "3": "Forgot the factor 1/3 from du = 3 dx."
+          },
+          "src": { "file": "calculus1-f03", "page": 271 }
+        },
+        {
+          "id": "l19-s2-c2",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Evaluate $∫ x √(x² + 4) dx$ (Required Exercise 21):",
+          "qAr": "ما ناتج $∫ x √(x² + 4) dx$ (التمرين المقرر 21)؟",
+          "options": [
+            "(1/3)(x² + 4)^(3/2) + C",
+            "(2/3)(x² + 4)^(3/2) + C",
+            "(1/2)(x² + 4)^(3/2) + C",
+            "(4/3)(x² + 4)^(3/2) + C"
+          ],
+          "optionsAr": [
+            "(1/3)(x² + 4)^(3/2) + C",
+            "(2/3)(x² + 4)^(3/2) + C",
+            "(1/2)(x² + 4)^(3/2) + C",
+            "(4/3)(x² + 4)^(3/2) + C"
+          ],
+          "answer": 0,
+          "explain": "With u = x² + 4, du = 2x dx, so (1/2) ∫ u^(1/2) du = (1/2)(2/3)u^(3/2) + C = (1/3)(x² + 4)^(3/2) + C.",
+          "explainAr": "بوضع u = x² + 4 يكون du = 2x dx، إذن (1/2)(2/3)u^(3/2) + C = (1/3)(x² + 4)^(3/2) + C.",
+          "whyWrong": {
+            "1": "Forgot the compensating factor 1/2 from du = 2x dx.",
+            "2": "Forgot to multiply by 2/3 when integrating u^(1/2).",
+            "3": "Multiplied by 2 instead of 1/2."
+          },
+          "src": { "file": "calculus1-f03", "page": 271 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Substitution Rule for Definite Integrals (Theorem C)",
+      "ar": "قاعدة التعويض للتكاملات المحدودة (النظرية C)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Theorem C — Substitution Rule for Definite Integrals",
+          "termAr": "النظرية C — قاعدة التعويض للتكاملات المحدودة",
+          "text": "Let $g$ have a continuous derivative on $[a, b]$, and let $f$ be continuous on the range of $g$. Then $∫ₐᵇ f(g(x)) g'(x) dx = ∫_{g(a)}^{g(b)} f(u) du$, where $u = g(x)$. Making a substitution in a definite integral requires **three changes**: (1) substitute in the integrand, (2) change the differential $dx$ to $du$, and (3) change the limits from $a$ and $b$ to $g(a)$ and $g(b)$.",
+          "ar": "لتكن للدالة $g$ مشتقة متصلة على $[a, b]$، ولتكن $f$ متصلة على مدى $g$. عندئذٍ $∫ₐᵇ f(g(x)) g'(x) dx = ∫_{g(a)}^{g(b)} f(u) du$ حيث $u = g(x)$. يتطلب التعويض في التكامل المحدود **ثلاثة تغييرات**: (1) التعويض في الدالة المكامَلة، (2) تحويل التفاضل من $dx$ إلى $du$، و(3) تغيير حدي التكامل من $a, b$ إلى $g(a), g(b)$.",
+          "src": { "file": "calculus1-f07", "page": 143 }
+        },
+        {
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Two Valid Methods for Definite Integrals with Substitution",
+          "titleAr": "طريقتان صحيحتان للتعويض في التكاملات المحدودة",
+          "columns": ["Method 1: Two-Step (Example 10)", "Method 2: Change Limits (Theorem C, Example 12)"],
+          "rows": [
+            {
+              "label": "Limits of Integration",
+              "cells": ["Keep original x-limits a and b", "Transform to u-limits: u = g(a) and u = g(b)"]
+            },
+            {
+              "label": "Back-Substitution",
+              "cells": ["MUST substitute u = g(x) back before plugging in a and b", "No back-substitution needed; evaluate F(u) directly at g(b) and g(a)"]
+            },
+            {
+              "label": "Risk of Error",
+              "cells": ["Plugging x-limits into an expression still in u (WRONG!)", "Forgetting to transform both limits (both lower and upper must change)"]
+            }
+          ],
+          "src": { "file": "calculus1-f07", "page": "142-143" }
+        },
+        {
+          "type": "example",
+          "title": "Textbook Examples 10 & 12 — Definite Integrals by Substitution",
+          "titleAr": "مثالا الكتاب 10 و12 — التكامل المحدود بالتعويض",
+          "text": "**Example 10 (Two-Step Method):** Evaluate $∫₀⁴ √(x² + x) (2x + 1) dx$.\nSolution: First find the indefinite integral. Let $u = x² + x$, so $du = (2x + 1) dx$:\n$∫ √(x² + x)(2x + 1) dx = ∫ u^(1/2) du = (2/3)u^(3/2) + C = (2/3)(x² + x)^(3/2) + C$.\nNow apply the 2nd FTC with the original $x$-limits $0$ and $4$:\n$[(2/3)(x² + x)^(3/2)]₀⁴ = (2/3)(16 + 4)^(3/2) − 0 = (2/3)(20)^(3/2) ≈ 59.63$.\n\n**Example 12 (Change-of-Limits Method — Theorem C):** Evaluate $∫₀¹ (x + 1) / (x² + 2x + 6)² dx$.\nSolution: Let $u = x² + 2x + 6$, so $du = (2x + 2) dx = 2(x + 1) dx$.\nChange the limits: when $x = 0$, $u = 6$; when $x = 1$, $u = 1 + 2 + 6 = 9$.\n$∫₀¹ (x + 1)/(x² + 2x + 6)² dx = (1/2) ∫₆⁹ u⁻² du = [−1/(2u)]₆⁹ = −1/18 − (−1/12) = 1/36$.",
+          "ar": "**مثال 10 (طريقة الخطوتين):** احسب $∫₀⁴ √(x² + x)(2x + 1) dx$.\nالحل: نضع $u = x² + x$ فيكون $du = (2x + 1) dx$، فالتكامل غير المحدود هو $(2/3)(x² + x)^(3/2) + C$. وبالتعويض بحدود $x$ من $0$ إلى $4$: $(2/3)(20)^(3/2) − 0 ≈ 59.63$.\n\n**مثال 12 (طريقة تغيير الحدود — النظرية C):** احسب $∫₀¹ (x + 1) / (x² + 2x + 6)² dx$.\nالحل: نضع $u = x² + 2x + 6$ فيكون $du = 2(x + 1) dx$. نغيّر الحدود: عند $x = 0 ⇒ u = 6$، وعند $x = 1 ⇒ u = 9$. إذن $(1/2) ∫₆⁹ u⁻² du = [−1/(2u)]₆⁹ = −1/18 + 1/12 = 1/36$.",
+          "src": { "file": "calculus1-f07", "page": "142-143" }
+        },
+        {
+          "type": "note",
+          "variant": "warning",
+          "title": "Never Mix x-Limits with a u-Expression!",
+          "titleAr": "لا تخلط حدود x مع عبارة بدلالة u أبداً!",
+          "text": "When using u-substitution on a definite integral, either (a) change the limits to $g(a)$ and $g(b)$ immediately when switching to $u$ (Theorem C), or (b) return to $x$ completely before plugging in $a$ and $b$. Never evaluate $F(u)$ at the original $x$-limits!",
+          "ar": "عند استخدام التعويض في تكامل محدود، إما أن تغيّر الحدين فوراً إلى $g(a)$ و$g(b)$ عند الانتقال إلى $u$ (النظرية C)، أو تعود إلى المتغير $x$ قبل التعويض بالحدين $a$ و$b$. لا تعوّض أبداً بحدود $x$ داخل دالة مكتوبة بدلالة $u$!",
+          "src": { "file": "calculus1-f07", "page": "142-143" }
+        }
+      ],
+      "check": [
+        {
+          "id": "l19-s3-c1",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Under the substitution $u = x³ + 1$, what does the definite integral $∫₀¹ x²(x³ + 1)⁴ dx$ transform into (Concepts Review #4)?",
+          "qAr": "بالتعويض $u = x³ + 1$، يتحول التكامل المحدود $∫₀¹ x²(x³ + 1)⁴ dx$ إلى (مراجعة المفاهيم 4):",
+          "options": [
+            "(1/3) ∫₁² u⁴ du",
+            "(1/3) ∫₀¹ u⁴ du",
+            "3 ∫₁² u⁴ du",
+            "∫₁² u⁴ du"
+          ],
+          "optionsAr": [
+            "(1/3) ∫₁² u⁴ du",
+            "(1/3) ∫₀¹ u⁴ du",
+            "3 ∫₁² u⁴ du",
+            "∫₁² u⁴ du"
+          ],
+          "answer": 0,
+          "explain": "du = 3x² dx gives the factor 1/3; when x = 0, u = 1; when x = 1, u = 2. So (1/3) ∫₁² u⁴ du.",
+          "explainAr": "du = 3x² dx يعطي المعامل 1/3، وعند x = 0 تكون u = 1، وعند x = 1 تكون u = 2، فيصبح (1/3) ∫₁² u⁴ du.",
+          "whyWrong": {
+            "1": "Forgot to change the limits of integration from x = 0, 1 to u = 1, 2.",
+            "2": "x² dx = (1/3) du, not 3 du.",
+            "3": "Forgot the constant factor 1/3."
+          },
+          "src": [
+            { "file": "calculus1-f07", "page": 145 },
+            { "file": "calculus1-f03", "page": 270 }
+          ]
+        },
+        {
+          "id": "l19-s3-c2",
+          "type": "mcq",
+          "difficulty": 3,
+          "skill": "applied",
+          "q": "Evaluate $∫₀¹ (x + 1) / (x² + 2x + 6)² dx$ (Textbook Example 12):",
+          "qAr": "ما قيمة التكامل $∫₀¹ (x + 1) / (x² + 2x + 6)² dx$ (مثال الكتاب 12)؟",
+          "options": ["1/36", "1/18", "−1/36", "1/12"],
+          "optionsAr": ["1/36", "1/18", "−1/36", "1/12"],
+          "answer": 0,
+          "explain": "With u = x² + 2x + 6, du = 2(x + 1) dx, limits u = 6 to u = 9: (1/2) ∫₆⁹ u⁻² du = [−1/(2u)]₆⁹ = −1/18 + 1/12 = 1/36.",
+          "explainAr": "بوضع u = x² + 2x + 6 وdu = 2(x + 1) dx تتغير الحدود إلى 6 و9: [−1/(2u)]₆⁹ = −1/18 + 1/12 = 1/36.",
+          "whyWrong": {
+            "1": "Forgot the factor 1/2 from du = 2(x + 1) dx.",
+            "2": "Sign error: ∫ u⁻² du = −u⁻¹, so −1/18 − (−1/12) = +1/36.",
+            "3": "Evaluated only at the lower limit without subtracting the upper limit."
+          },
+          "src": { "file": "calculus1-f07", "page": 143 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Required Exercises Walkthrough (Problem Set 4.4)",
+      "ar": "حل التمارين المقررة (مجموعة المسائل 4.4)",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "All Required Exercises from Problem Set 4.4 (Syllabus p. 4 · Solutions pp. 270–271)",
+          "captionAr": "جميع التمارين المقررة من مجموعة المسائل 4.4 (الخطة ص 4 · حل المذكرة ص 270–271)",
+          "headers": ["Ex.", "Integral", "Antiderivative / Substitution", "Final Answer"],
+          "headersAr": ["التمرين", "التكامل", "الدالة الأصلية / التعويض", "الناتج النهائي"],
+          "rows": [
+            ["1", "∫₀² x³ dx", "[x⁴ / 4]₀²", "4"],
+            ["3", "∫₋₁² (3x² − 2x + 3) dx", "[x³ − x² + 3x]₋₁² = (8−4+6) − (−1−1−3)", "15"],
+            ["5", "∫₁⁴ (1/w²) dw", "[−1/w]₁⁴ = −1/4 − (−1)", "3/4"],
+            ["7", "∫₀⁴ √t dt", "[(2/3) t^(3/2)]₀⁴ = (2/3)(8) − 0", "16/3"],
+            ["9", "∫₋₄⁻² (y² + 1/y³) dy", "[y³/3 − 1/(2y²)]₋₄⁻²", "1783/96"],
+            ["11", "∫₀^(π/2) cos x dx", "[sin x]₀^(π/2) = 1 − 0", "1"],
+            ["14", "∫₀¹ (x^(4/3) − 2x^(1/3)) dx", "[(3/7)x^(7/3) − (3/2)x^(4/3)]₀¹ = 3/7 − 3/2", "−15/14"],
+            ["17", "∫ cos(3x + 2) dx", "u = 3x + 2, du = 3 dx", "(1/3) sin(3x + 2) + C"],
+            ["21", "∫ x √(x² + 4) dx", "u = x² + 4, du = 2x dx", "(1/3)(x² + 4)^(3/2) + C"]
+          ],
+          "rowsAr": [
+            ["1", "∫₀² x³ dx", "[x⁴ / 4]₀²", "4"],
+            ["3", "∫₋₁² (3x² − 2x + 3) dx", "[x³ − x² + 3x]₋₁² = 10 − (−5)", "15"],
+            ["5", "∫₁⁴ (1/w²) dw", "[−1/w]₁⁴ = −1/4 + 1", "3/4"],
+            ["7", "∫₀⁴ √t dt", "[(2/3) t^(3/2)]₀⁴ = (2/3)(8)", "16/3"],
+            ["9", "∫₋₄⁻² (y² + 1/y³) dy", "[y³/3 − 1/(2y²)]₋₄⁻²", "1783/96"],
+            ["11", "∫₀^(π/2) cos x dx", "[sin x]₀^(π/2) = 1 − 0", "1"],
+            ["14", "∫₀¹ (x^(4/3) − 2x^(1/3)) dx", "[(3/7)x^(7/3) − (3/2)x^(4/3)]₀¹", "−15/14"],
+            ["17", "∫ cos(3x + 2) dx", "u = 3x + 2, du = 3 dx", "(1/3) sin(3x + 2) + C"],
+            ["21", "∫ x √(x² + 4) dx", "u = x² + 4, du = 2x dx", "(1/3)(x² + 4)^(3/2) + C"]
+          ],
+          "src": [
+            { "file": "calculus1-f07", "page": 145 },
+            { "file": "calculus1-f03", "page": "270-271" }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Detailed Step-by-Step Solutions: Required Exercises 9 & 14",
+          "titleAr": "حل تفصيلي خطوة بخطوة: التمرينان المقرران 9 و14",
+          "text": "**Ex. 9:** Evaluate $∫₋₄⁻² (y² + 1/y³) dy$.\nSolution: Rewrite $1/y³ = y⁻³$. Antiderivative: $y³/3 + y⁻²/(−2) = y³/3 − 1/(2y²)$.\nAt $y = −2$: $(-8/3) − 1/8$.\nAt $y = −4$: $(-64/3) − 1/32$.\nSubtract: $(-8/3 − 1/8) − (-64/3 − 1/32) = 56/3 − 3/32 = (1792 − 9)/96 = 1783/96$.\n(Notice $0 ∉ [−4, −2]$, so $1/y³$ is continuous on the interval!)\n\n**Ex. 14:** Evaluate $∫₀¹ (x^(4/3) − 2x^(1/3)) dx$.\nSolution: Antiderivative: $(3/7)x^(7/3) − 2(3/4)x^(4/3) = (3/7)x^(7/3) − (3/2)x^(4/3)$.\nEvaluate from $0$ to $1$: $(3/7 − 3/2) − 0 = (6 − 21)/14 = −15/14$.",
+          "ar": "**تمرين 9:** احسب $∫₋₄⁻² (y² + 1/y³) dy$.\nالحل: نكتب $1/y³ = y⁻³$، فتكون الدالة الأصلية $y³/3 − 1/(2y²)$.\nبالتعويض عند $−2$ و$−4$: $(-8/3 − 1/8) − (-64/3 − 1/32) = 56/3 − 3/32 = 1783/96$. (لاحظ أن $0 ∉ [−4, −2]$).\n\n**تمرين 14:** احسب $∫₀¹ (x^(4/3) − 2x^(1/3)) dx$.\nالحل: الدالة الأصلية هي $(3/7)x^(7/3) − (3/2)x^(4/3)$، وبالتعويض من $0$ إلى $1$: $(3/7 − 3/2) − 0 = −15/14$.",
+          "src": [
+            { "file": "calculus1-f07", "page": 145 },
+            { "file": "calculus1-f03", "page": 270 }
+          ]
+        }
+      ],
+      "check": [
+        {
+          "id": "l19-s4-c1",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Evaluate $∫₁⁴ (1/w²) dw$ (Required Exercise 5):",
+          "qAr": "ما قيمة التكامل $∫₁⁴ (1/w²) dw$ (التمرين المقرر 5)؟",
+          "options": ["3/4", "−3/4", "5/4", "−15/16"],
+          "optionsAr": ["3/4", "−3/4", "5/4", "−15/16"],
+          "answer": 0,
+          "explain": "∫₁⁴ w⁻² dw = [−1/w]₁⁴ = −1/4 − (−1) = 3/4.",
+          "explainAr": "∫₁⁴ w⁻² dw = [−1/w]₁⁴ = −1/4 − (−1) = 3/4.",
+          "whyWrong": {
+            "1": "Subtracted in reverse or dropped the negative sign in −1/w.",
+            "2": "−1/4 − (−1) = −1/4 + 1 = 3/4, not 5/4.",
+            "3": "Used −1/w² instead of the antiderivative −1/w."
+          },
+          "src": { "file": "calculus1-f03", "page": 270 }
+        },
+        {
+          "id": "l19-s4-c2",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "Evaluate $∫₀¹ (x^(4/3) − 2x^(1/3)) dx$ (Required Exercise 14):",
+          "qAr": "ما قيمة التكامل $∫₀¹ (x^(4/3) − 2x^(1/3)) dx$ (التمرين المقرر 14)؟",
+          "options": ["−15/14", "15/14", "−3/14", "−27/14"],
+          "optionsAr": ["−15/14", "15/14", "−3/14", "−27/14"],
+          "answer": 0,
+          "explain": "[(3/7)x^(7/3) − (3/2)x^(4/3)]₀¹ = (3/7 − 3/2) − 0 = (6 − 21)/14 = −15/14.",
+          "explainAr": "[(3/7)x^(7/3) − (3/2)x^(4/3)]₀¹ = 3/7 − 3/2 = −15/14.",
+          "whyWrong": {
+            "1": "3/7 is smaller than 3/2, so the difference is negative.",
+            "2": "2 · (3/4) simplifies to 3/2, not 3/4.",
+            "3": "Added 3/7 and 3/2 with a minus sign instead of computing 3/7 − 3/2."
+          },
+          "src": { "file": "calculus1-f03", "page": 270 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "**Second Fundamental Theorem of Calculus (Theorem A)**: If $f$ is continuous on $[a, b]$ and $F' = f$, then $∫ₐᵇ f(x) dx = [F(x)]ₐᵇ = F(b) − F(a)$ (no $+ C$).",
+        "**Substitution for Indefinite Integrals (Theorem B)**: $∫ f(g(x)) g'(x) dx = ∫ f(u) du = F(u) + C = F(g(x)) + C$.",
+        "**Substitution for Definite Integrals (Theorem C)**: $∫ₐᵇ f(g(x)) g'(x) dx = ∫_{g(a)}^{g(b)} f(u) du$ — change integrand, differential, AND limits.",
+        "**Required Examples Covered**: Examples 1, 2, 3, 4, 5, 7, 8, 9, 10, 12 (Examples 6 and 11 skipped per syllabus).",
+        "**Required Exercises Covered**: Problem Set 4.4 Exercises 1, 3, 5, 7, 9, 11, 14, 17, 21."
+      ],
+      "itemsAr": [
+        "**النظرية الأساسية الثانية (النظرية A)**: إذا كانت $f$ متصلة على $[a, b]$ و$F' = f$ فإن $∫ₐᵇ f(x) dx = [F(x)]ₐᵇ = F(b) − F(a)$ بدون $+ C$.",
+        "**التعويض للتكامل غير المحدود (النظرية B)**: $∫ f(g(x)) g'(x) dx = ∫ f(u) du = F(g(x)) + C$.",
+        "**التعويض للتكامل المحدود (النظرية C)**: $∫ₐᵇ f(g(x)) g'(x) dx = ∫_{g(a)}^{g(b)} f(u) du$ — نغيّر الدالة والتفاضل وحدّي التكامل معاً.",
+        "**الأمثلة المقررة المغطاة**: الأمثلة 1، 2، 3، 4، 5، 7، 8، 9، 10، 12 (مع استبعاد 6 و11 حسب الخطة).",
+        "**التمارين المقررة المغطاة**: تمارين مجموعة 4.4 أرقام 1، 3، 5، 7، 9، 11، 14، 17، 21."
+      ],
+      "src": { "file": "calculus1-f07", "page": "138-145" }
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Second Fundamental Theorem of Calculus",
+      "ar": "النظرية الأساسية الثانية للتفاضل والتكامل",
+      "def": "For continuous f on [a, b] and any antiderivative F of f, ∫ₐᵇ f(x) dx = F(b) − F(a).",
+      "src": { "file": "calculus1-f07", "page": 138 }
+    },
+    {
+      "term": "Definite Integral",
+      "ar": "التكامل المحدود",
+      "def": "The signed area ∫ₐᵇ f(x) dx over [a, b], evaluated as a single real number F(b) − F(a).",
+      "src": [
+        { "file": "calculus1-f07", "page": 139 },
+        { "file": "calculus1-f01", "page": 1 }
+      ]
+    },
+    {
+      "term": "Evaluation Bracket [F(x)]ₐᵇ",
+      "ar": "قوس التعويض بالحدود",
+      "def": "Shorthand notation for F(b) − F(a), the upper-limit value minus the lower-limit value.",
+      "src": { "file": "calculus1-f07", "page": 139 }
+    },
+    {
+      "term": "Method of Substitution (u-Substitution)",
+      "ar": "طريقة التكامل بالتعويض",
+      "def": "Setting u = g(x) and du = g'(x) dx to reverse the Chain Rule when integrating composite functions.",
+      "src": { "file": "calculus1-f07", "page": 141 }
+    },
+    {
+      "term": "Change of Limits",
+      "ar": "تغيير حدود التكامل",
+      "def": "Transforming x-limits [a, b] to u-limits [g(a), g(b)] in Theorem C so back-substitution is unnecessary.",
+      "src": { "file": "calculus1-f07", "page": 143 }
+    },
+    {
+      "term": "Lower and Upper Limits of Integration",
+      "ar": "الحد السفلي والحد العلوي للتكامل",
+      "def": "The endpoints a (lower) and b (upper) of the interval [a, b] in ∫ₐᵇ f(x) dx.",
+      "src": { "file": "calculus1-f07", "page": 138 }
+    }
+  ],
+  "dontForget": [
+    {
+      "text": "Always subtract in the order F(upper) − F(lower) = F(b) − F(a), and use parentheses carefully when F(a) has negative terms.",
+      "ar": "اطرح دائماً بالترتيب F(الحد العلوي) − F(الحد السفلي) = F(b) − F(a)، واستخدم الأقواس بعناية عند وجود إشارات سالبة.",
+      "src": { "file": "calculus1-f07", "page": 139 }
+    },
+    {
+      "text": "Definite integrals produce a real number (no `+ C`); indefinite integrals produce a family of functions (always include `+ C`).",
+      "ar": "التكامل المحدود يعطي عدداً حقيقياً (بدون `+ C`)، بينما التكامل غير المحدود يعطي عائلة دوال (يجب إضافة `+ C`).",
+      "src": { "file": "calculus1-f07", "page": 142 }
+    },
+    {
+      "text": "To apply the 2nd FTC to ∫ₐᵇ xʳ dx when r < 0, verify that 0 is NOT inside [a, b].",
+      "ar": "لتطبيق النظرية الأساسية الثانية على ∫ₐᵇ xʳ dx عندما r < 0، تأكد أن الصفر لا يقع داخل الفترة [a, b].",
+      "src": { "file": "calculus1-f07", "page": 139 }
+    },
+    {
+      "text": "In definite-integral substitution (Theorem C), make ALL THREE changes: integrand, differential (du), and both limits g(a) and g(b).",
+      "ar": "في التعويض بالتكامل المحدود (النظرية C)، أجرِ التغييرات الثلاثة معاً: الدالة المكامَلة، والتفاضل du، وحدّي التكامل g(a) وg(b).",
+      "src": { "file": "calculus1-f07", "page": 143 }
+    },
+    {
+      "text": "Remember: ∫ sin(kx) dx = −(1/k) cos(kx) + C and ∫ cos(kx) dx = +(1/k) sin(kx) + C.",
+      "ar": "تذكّر: ∫ sin(kx) dx = −(1/k) cos(kx) + C و∫ cos(kx) dx = +(1/k) sin(kx) + C.",
+      "src": [
+        { "file": "calculus1-f07", "page": 141 },
+        { "file": "calculus1-f03", "page": 271 }
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "l19-q01",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Evaluate $∫₀² x³ dx$ (Required Exercise 1):",
+      "qAr": "ما قيمة التكامل $∫₀² x³ dx$ (التمرين المقرر 1)؟",
+      "options": ["4", "8", "16", "2"],
+      "optionsAr": ["4", "8", "16", "2"],
+      "answer": 0,
+      "explain": "∫₀² x³ dx = [x⁴/4]₀² = 2⁴/4 − 0 = 16/4 = 4.",
+      "explainAr": "∫₀² x³ dx = [x⁴/4]₀² = 16/4 − 0 = 4.",
+      "whyWrong": {
+        "1": "Evaluated x³ at 2 instead of integrating first.",
+        "2": "Forgot to divide x⁴ by 4.",
+        "3": "Divided by 8 instead of 4."
+      },
+      "src": { "file": "calculus1-f03", "page": 270 }
+    },
+    {
+      "id": "l19-q02",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Evaluate $∫₋₁² (3x² − 2x + 3) dx$ (Required Exercise 3):",
+      "qAr": "ما قيمة التكامل $∫₋₁² (3x² − 2x + 3) dx$ (التمرين المقرر 3)؟",
+      "options": ["15", "5", "10", "13"],
+      "optionsAr": ["15", "5", "10", "13"],
+      "answer": 0,
+      "explain": "[x³ − x² + 3x]₋₁² = (8 − 4 + 6) − (−1 − 1 − 3) = 10 − (−5) = 15.",
+      "explainAr": "[x³ − x² + 3x]₋₁² = (8 − 4 + 6) − (−1 − 1 − 3) = 10 − (−5) = 15.",
+      "whyWrong": {
+        "1": "Computed 10 + (−5) = 5 instead of 10 − (−5) = 15.",
+        "2": "10 is only F(2); forgot to subtract F(−1) = −5.",
+        "3": "Sign error when evaluating −(−1)² = −1."
+      },
+      "src": { "file": "calculus1-f03", "page": 270 }
+    },
+    {
+      "id": "l19-q03",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Evaluate $∫₀⁴ √t dt$ (Required Exercise 7):",
+      "qAr": "ما قيمة التكامل $∫₀⁴ √t dt$ (التمرين المقرر 7)؟",
+      "options": ["16/3", "8/3", "12", "4"],
+      "optionsAr": ["16/3", "8/3", "12", "4"],
+      "answer": 0,
+      "explain": "∫₀⁴ t^(1/2) dt = [(2/3)t^(3/2)]₀⁴ = (2/3)(4^(3/2)) − 0 = (2/3)(8) = 16/3.",
+      "explainAr": "∫₀⁴ t^(1/2) dt = [(2/3)t^(3/2)]₀⁴ = (2/3)(8) − 0 = 16/3.",
+      "whyWrong": {
+        "1": "Forgot the factor 2 in (2/3)t^(3/2).",
+        "2": "Multiplied by 3/2 instead of 2/3.",
+        "3": "Evaluated 4^(3/2) as 6 instead of 8."
+      },
+      "src": { "file": "calculus1-f03", "page": 270 }
+    },
+    {
+      "id": "l19-q04",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Evaluate $∫₀^(π/2) cos x dx$ (Required Exercise 11):",
+      "qAr": "ما قيمة التكامل $∫₀^(π/2) cos x dx$ (التمرين المقرر 11)؟",
+      "options": ["1", "−1", "0", "π/2"],
+      "optionsAr": ["1", "−1", "0", "π/2"],
+      "answer": 0,
+      "explain": "[sin x]₀^(π/2) = sin(π/2) − sin(0) = 1 − 0 = 1.",
+      "explainAr": "[sin x]₀^(π/2) = sin(π/2) − sin(0) = 1 − 0 = 1.",
+      "whyWrong": {
+        "1": "Used −sin x instead of +sin x as the antiderivative of cos x.",
+        "2": "sin(π/2) = 1, not 0.",
+        "3": "Integrated as if cos x were a constant 1."
+      },
+      "src": { "file": "calculus1-f03", "page": 270 }
+    },
+    {
+      "id": "l19-q05",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Evaluate $∫ sin 3x dx$ (Textbook Example 7):",
+      "qAr": "ما ناتج $∫ sin 3x dx$ (مثال الكتاب 7)؟",
+      "options": [
+        "−(1/3) cos 3x + C",
+        "(1/3) cos 3x + C",
+        "−3 cos 3x + C",
+        "−cos 3x + C"
+      ],
+      "optionsAr": [
+        "−(1/3) cos 3x + C",
+        "(1/3) cos 3x + C",
+        "−3 cos 3x + C",
+        "−cos 3x + C"
+      ],
+      "answer": 0,
+      "explain": "Let u = 3x, du = 3 dx: (1/3) ∫ sin u du = −(1/3) cos u + C = −(1/3) cos 3x + C.",
+      "explainAr": "بوضع u = 3x وdu = 3 dx يكون (1/3) ∫ sin u du = −(1/3) cos 3x + C.",
+      "whyWrong": {
+        "1": "∫ sin u du = −cos u (negative sign!).",
+        "2": "Dividing by 3 gives 1/3, not 3 (3 comes from differentiating, not integrating).",
+        "3": "Forgot the factor 1/3 from du = 3 dx."
+      },
+      "src": { "file": "calculus1-f07", "page": 141 }
+    },
+    {
+      "id": "l19-q06",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Evaluate $∫ x sin(x²) dx$ (Textbook Example 8):",
+      "qAr": "ما ناتج $∫ x sin(x²) dx$ (مثال الكتاب 8)؟",
+      "options": [
+        "−(1/2) cos(x²) + C",
+        "(1/2) cos(x²) + C",
+        "−2 cos(x²) + C",
+        "−(x²/2) cos(x²) + C"
+      ],
+      "optionsAr": [
+        "−(1/2) cos(x²) + C",
+        "(1/2) cos(x²) + C",
+        "−2 cos(x²) + C",
+        "−(x²/2) cos(x²) + C"
+      ],
+      "answer": 0,
+      "explain": "Let u = x², du = 2x dx: (1/2) ∫ sin u du = −(1/2) cos(x²) + C.",
+      "explainAr": "بوضع u = x² وdu = 2x dx يكون (1/2) ∫ sin u du = −(1/2) cos(x²) + C.",
+      "whyWrong": {
+        "1": "Forgot the minus sign in ∫ sin u du = −cos u.",
+        "2": "x dx = (1/2) du, not 2 du.",
+        "3": "The factor x is absorbed into du = 2x dx; do not integrate x separately."
+      },
+      "src": { "file": "calculus1-f07", "page": 141 }
+    },
+    {
+      "id": "l19-q07",
+      "type": "mcq",
+      "difficulty": 3,
+      "skill": "applied",
+      "q": "Evaluate $∫ x³ √(x⁴ + 11) dx$ (Textbook Example 9):",
+      "qAr": "ما ناتج $∫ x³ √(x⁴ + 11) dx$ (مثال الكتاب 9)؟",
+      "options": [
+        "(1/6)(x⁴ + 11)^(3/2) + C",
+        "(2/3)(x⁴ + 11)^(3/2) + C",
+        "(1/4)(x⁴ + 11)^(3/2) + C",
+        "(8/3)(x⁴ + 11)^(3/2) + C"
+      ],
+      "optionsAr": [
+        "(1/6)(x⁴ + 11)^(3/2) + C",
+        "(2/3)(x⁴ + 11)^(3/2) + C",
+        "(1/4)(x⁴ + 11)^(3/2) + C",
+        "(8/3)(x⁴ + 11)^(3/2) + C"
+      ],
+      "answer": 0,
+      "explain": "With u = x⁴ + 11, du = 4x³ dx: (1/4) ∫ u^(1/2) du = (1/4)(2/3)u^(3/2) + C = (1/6)(x⁴ + 11)^(3/2) + C.",
+      "explainAr": "بوضع u = x⁴ + 11 وdu = 4x³ dx يكون (1/4)(2/3)u^(3/2) + C = (1/6)(x⁴ + 11)^(3/2) + C.",
+      "whyWrong": {
+        "1": "Forgot the factor 1/4 from du = 4x³ dx.",
+        "2": "Forgot to multiply by 2/3 when integrating u^(1/2).",
+        "3": "Multiplied by 4 instead of 1/4."
+      },
+      "src": { "file": "calculus1-f07", "page": 142 }
+    },
+    {
+      "id": "l19-q08",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "By the Second Fundamental Theorem of Calculus, $∫_c^d F'(x) dx = F(d) − F(c)$.",
+      "qAr": "وفقاً للنظرية الأساسية الثانية للتفاضل والتكامل، فإن $∫_c^d F'(x) dx = F(d) − F(c)$.",
+      "answer": true,
+      "explain": "True; F is an antiderivative of F', so by Theorem A (and Concepts Review #3), ∫_c^d F'(x) dx = F(d) − F(c).",
+      "explainAr": "صحيح؛ الدالة F هي دالة أصلية لـ F'، وبالتالي حسب النظرية A ومراجعة المفاهيم 3 فإن ∫_c^d F'(x) dx = F(d) − F(c).",
+      "whyWrong": "Always evaluate the antiderivative F at the upper limit d minus the lower limit c.",
+      "src": [
+        { "file": "calculus1-f07", "page": 145 },
+        { "file": "calculus1-f03", "page": 270 }
+      ]
+    },
+    {
+      "id": "l19-q09",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "The formula $∫ₐᵇ xʳ dx = bʳ⁺¹/(r + 1) − aʳ⁺¹/(r + 1)$ can be applied to $∫₋₁¹ x⁻² dx$ directly.",
+      "qAr": "يمكن تطبيق الصيغة $∫ₐᵇ xʳ dx = bʳ⁺¹/(r + 1) − aʳ⁺¹/(r + 1)$ مباشرة على التكامل $∫₋₁¹ x⁻² dx$.",
+      "answer": false,
+      "explain": "False; Example 3 explicitly warns that when r < 0, we require 0 ∉ [a, b] because xʳ is not continuous at x = 0.",
+      "explainAr": "خطأ؛ يحذّر مثال 3 صراحةً أنه عندما r < 0 يُشترط ألا ينتمي الصفر إلى [a, b] لأن xʳ غير متصلة عند x = 0.",
+      "whyWrong": "The 2nd FTC requires f to be continuous on the entire closed interval [a, b].",
+      "src": { "file": "calculus1-f07", "page": 139 }
+    },
+    {
+      "id": "l19-q10",
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "The evaluation symbol $[F(x)]ₐᵇ$ stands for the expression ____.",
+      "qAr": "يمثّل الرمز $[F(x)]ₐᵇ$ المقدار ____.",
+      "answers": ["F(b) - F(a)", "F(b) − F(a)", "F(b)-F(a)"],
+      "explain": "By Concepts Review #2, [F(x)]ₐᵇ denotes F(b) − F(a).",
+      "explainAr": "وفق مراجعة المفاهيم 2، يدل الرمز [F(x)]ₐᵇ على F(b) − F(a).",
+      "src": [
+        { "file": "calculus1-f07", "page": 145 },
+        { "file": "calculus1-f03", "page": 270 }
+      ]
+    },
+    {
+      "id": "l19-q11",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "By Example 1, for any constant $k$, the definite integral $∫ₐᵇ k dx$ equals ____.",
+      "qAr": "وفقاً للمثال 1، لأي ثابت $k$ فإن التكامل المحدود $∫ₐᵇ k dx$ يساوي ____.",
+      "answers": ["k(b - a)", "k(b − a)", "kb - ka", "kb − ka"],
+      "explain": "F(x) = kx is an antiderivative of k, so F(b) − F(a) = kb − ka = k(b − a).",
+      "explainAr": "الدالة الأصلية للثابت k هي kx، ومن ثم F(b) − F(a) = kb − ka = k(b − a).",
+      "src": { "file": "calculus1-f07", "page": 139 }
+    },
+    {
+      "id": "l19-q12",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Match each definite integral from Required Exercises / Examples with its exact value:",
+      "qAr": "طابق كل تكامل محدود من التمارين والأمثلة المقررة بقيمته الدقيقة:",
+      "pairs": [
+        { "left": "∫₀² x³ dx (Ex. 1)", "right": "4" },
+        { "left": "∫₁⁴ (1/w²) dw (Ex. 5)", "right": "3/4" },
+        { "left": "∫₀^(π/2) cos x dx (Ex. 11)", "right": "1" },
+        { "left": "∫₂⁵ x² dx (Example 3)", "right": "39" }
+      ],
+      "explain": "Each value follows directly from Theorem A: F(b) − F(a).",
+      "explainAr": "تنتج كل قيمة مباشرة من النظرية الأساسية الثانية F(b) − F(a).",
+      "src": [
+        { "file": "calculus1-f07", "page": 139 },
+        { "file": "calculus1-f03", "page": 270 }
+      ]
+    },
+    {
+      "id": "l19-q13",
+      "type": "order",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Arrange the steps to evaluate $∫₀¹ (x + 1) / (x² + 2x + 6)² dx$ using Theorem C (Example 12):",
+      "qAr": "رتّب خطوات حساب $∫₀¹ (x + 1) / (x² + 2x + 6)² dx$ باستخدام النظرية C (مثال 12):",
+      "items": [
+        "Set u = x² + 2x + 6 and compute du = 2(x + 1) dx",
+        "Change the limits of integration: x = 0 ⇒ u = 6, and x = 1 ⇒ u = 9",
+        "Rewrite and integrate in u: (1/2) ∫₆⁹ u⁻² du = [−1/(2u)]₆⁹",
+        "Evaluate at upper and lower u-limits: −1/18 − (−1/12) = 1/36"
+      ],
+      "itemsAr": [
+        "نفرض u = x² + 2x + 6 ونحسب du = 2(x + 1) dx",
+        "نغيّر حدّي التكامل: عند x = 0 تكون u = 6، وعند x = 1 تكون u = 9",
+        "نعيد الكتابة ونكامل بدلالة u: (1/2) ∫₆⁹ u⁻² du = [−1/(2u)]₆⁹",
+        "نعوّض بالحد العلوي والسفلي: −1/18 − (−1/12) = 1/36"
+      ],
+      "explain": "Theorem C transforms the integrand, differential, and limits together so you evaluate directly in u.",
+      "explainAr": "تقوم النظرية C بتحويل الدالة والتفاضل والحدود معاً فنحسب القيمة النهائية مباشرة بدلالة u.",
+      "src": { "file": "calculus1-f07", "page": 143 }
+    },
+    {
+      "id": "l19-q14",
+      "type": "short",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "List the three required changes when applying the Substitution Rule for Definite Integrals (Theorem C), and explain why $+ C$ is not needed in definite integrals.",
+      "qAr": "اذكر التغييرات الثلاثة المطلوبة عند تطبيق قاعدة التعويض للتكاملات المحدودة (النظرية C)، وفسّر لماذا لا نحتاج إلى ثابت التكامل $+ C$ في التكاملات المحدودة.",
+      "answer": "The three changes are: (1) substitute u = g(x) in the integrand, (2) change the differential dx to du = g'(x) dx, and (3) change the limits from a and b to g(a) and g(b). We do not need + C because in F(b) − F(a), any constant C cancels out: (F(b) + C) − (F(a) + C) = F(b) − F(a).",
+      "answerAr": "التغييرات الثلاثة هي: (1) التعويض بـ u = g(x) في الدالة المكامَلة، (2) تحويل التفاضل dx إلى du = g'(x) dx، و(3) تغيير حدي التكامل من a, b إلى g(a), g(b). ولا نحتاج إلى + C لأنه يُلغى عند الطرح: (F(b) + C) − (F(a) + C) = F(b) − F(a).",
+      "keywords": ["integrand", "differential", "limits", "g(a)", "g(b)", "cancels"],
+      "explain": "All three parts of the definite integral must be expressed consistently in u, and C always cancels in the difference F(b) − F(a).",
+      "explainAr": "يجب تحويل جميع أجزاء التكامل المحدود بشكل متسق إلى المتغير u، ويلغى الثابت C دائماً في الفرق F(b) − F(a).",
+      "src": { "file": "calculus1-f07", "page": "142-143" }
+    }
+  ]
+}

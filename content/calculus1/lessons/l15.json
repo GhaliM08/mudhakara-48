@@ -1,0 +1,571 @@
+{
+  "id": "l15",
+  "unitId": "u3",
+  "title": "2.5 The Chain Rule",
+  "ar": "2.5 قاعدة السلسلة",
+  "intro": [
+    {
+      "type": "p",
+      "text": "Section 2.5 introduces the Chain Rule, the most frequently used differentiation rule in calculus. It tells us how to differentiate composite functions y = f(g(x))—such as (3 - 2x)⁵, sin(x² + x), and nested compositions like sin[cos(sin 2x)]—by multiplying the derivative of the outer function by the derivative of the inner function.",
+      "ar": "يقدّم القسم 2.5 قاعدة السلسلة، وهي أكثر قواعد الاشتقاق استخداماً في التفاضل؛ إذ تبيّن كيفية اشتقاق الدوال المركبة y = f(g(x)) — مثل (3 - 2x)⁵ و sin(x² + x) والتركيبات المتداخلة مثل sin[cos(sin 2x)] — بضرب مشتقة الدالة الخارجية في مشتقة الدالة الداخلية.",
+      "src": [
+        { "file": "calculus1-f07", "page": 4 },
+        { "file": "calculus1-f03", "page": "115-122" }
+      ]
+    },
+    {
+      "type": "note",
+      "variant": "info",
+      "title": "Required Syllabus Scope (Section 2.5)",
+      "text": "Required Textbook Examples: 1, 2, 3, 4, 5, 6, 7, 8, 9, and 10.\nRequired Exercises: 1, 3, 5, 7, 9, 11, 13, 15, 17, 21, 23, 33, and 39.",
+      "ar": "الأمثلة المقررة من الكتاب: 1 إلى 10.\nالتمارين المقررة: 1، 3، 5، 7، 9، 11، 13، 15، 17، 21، 23، 33، 39.",
+      "src": { "file": "calculus1-f07", "page": 4 }
+    }
+  ],
+  "sections": [
+    {
+      "id": "s1",
+      "title": "The Chain Rule for Composite Functions (Theorem A)",
+      "ar": "قاعدة السلسلة للدوال المركبة (النظرية A)",
+      "blocks": [
+        {
+          "type": "def",
+          "term": "Theorem A — The Chain Rule",
+          "text": "If y = f(u) and u = g(x) are differentiable functions, then the composite function y = (f ∘ g)(x) = f(g(x)) is differentiable, and its derivative is the derivative of the outer function evaluated at the inner function, multiplied by the derivative of the inner function.",
+          "ar": "إذا كانت y = f(u) و u = g(x) دالتين قابلتين للاشتقاق، فإن الدالة المركبة y = f(g(x)) قابلة للاشتقاق، ومشتقتها تساوي مشتقة الدالة الخارجية (عند الدالة الداخلية كما هي) مضروبةً في مشتقة الدالة الداخلية.",
+          "src": [
+            { "file": "calculus1-f03", "page": 115 },
+            { "file": "calculus1-f06", "page": 4 }
+          ]
+        },
+        {
+          "type": "math",
+          "text": "(f ∘ g)'(x) = f'(g(x)) · g'(x)\nLeibniz form: dy/dx = (dy/du) · (du/dx)\nOperator form: D_x y = D_u y · D_x u",
+          "caption": "Three equivalent forms of the Chain Rule",
+          "ar": "ثلاث صيغ متكافئة لقاعدة السلسلة",
+          "src": { "file": "calculus1-f03", "page": 115 }
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "Outside-In Strategy for the Chain Rule",
+          "titleAr": "استراتيجية الاشتقاق من الخارج إلى الداخل في قاعدة السلسلة",
+          "steps": [
+            { "label": "1. Identify Outer & Inner", "detail": "Write y = f(u) and u = g(x). Keep u intact inside the outer function.", "ar": "حدّد الدالة الخارجية f(u) والداخلية u = g(x)." },
+            { "label": "2. Differentiate Outer", "detail": "Compute f'(u) while leaving the inner expression u completely unchanged.", "ar": "اشتق الدالة الخارجية f'(u) مع إبقاء ما بداخلها u كما هو تماماً." },
+            { "label": "3. Multiply by Inner Derivative", "detail": "Multiply by u' = g'(x), the derivative of the inside.", "ar": "اضرب الناتج في مشتقة الداخل u' = g'(x)." },
+            { "label": "4. Substitute u Back & Simplify", "detail": "Replace u with g(x) and simplify coefficients and powers.", "ar": "أعد التعويض عن u بدلالة x وبسّط المعاملات والأسس." }
+          ],
+          "src": { "file": "calculus1-f03", "page": "115-116" }
+        },
+        {
+          "type": "example",
+          "title": "Generalized Power Rule Exercises (Ex. 1–4; Exer. 1, 3, 5, 7)",
+          "text": "1) Exercise 1 — y = (1 + x)¹⁵: Let y = u¹⁵, u = 1 + x.\nD_x y = (15u¹⁴)(1) = 15(1 + x)¹⁴.\n\n2) Exercise 3 — y = (3 - 2x)⁵: Let y = u⁵, u = 3 - 2x.\nD_x y = (5u⁴)(-2) = -10(3 - 2x)⁴.\n\n3) Exercise 5 — y = (x³ - 2x² + 3x + 1)¹¹:\nD_x y = 11(x³ - 2x² + 3x + 1)¹⁰ · (3x² - 4x + 3).\n\n4) Exercise 7 — y = 1 / (x + 3)⁵ = (x + 3)⁻⁵:\nD_x y = -5(x + 3)⁻⁶ · (1) = -5 / (x + 3)⁶.",
+          "ar": "1) تمرين 1: y = (1 + x)¹⁵ ← y' = 15(1 + x)¹⁴.\n2) تمرين 3: y = (3 - 2x)⁵ ← y' = 5(3 - 2x)⁴(-2) = -10(3 - 2x)⁴.\n3) تمرين 5: y = (x³ - 2x² + 3x + 1)¹¹ ← y' = 11(3x² - 4x + 3)(x³ - 2x² + 3x + 1)¹⁰.\n4) تمرين 7: y = (x + 3)⁻⁵ ← y' = -5/(x + 3)⁶.",
+          "src": { "file": "calculus1-f03", "page": "115-116" }
+        }
+      ],
+      "check": [
+        {
+          "id": "l15-s1-c1",
+          "type": "mcq",
+          "q": "Find D_x[(3 - 2x)⁵] (Exercise 3):",
+          "qAr": "أوجد D_x[(3 - 2x)⁵] (تمرين 3):",
+          "options": [
+            "-10(3 - 2x)⁴",
+            "5(3 - 2x)⁴",
+            "10(3 - 2x)⁴",
+            "5(-2)⁴"
+          ],
+          "optionsAr": [
+            "-10(3 - 2x)⁴",
+            "5(3 - 2x)⁴",
+            "10(3 - 2x)⁴",
+            "5(-2)⁴"
+          ],
+          "answer": 0,
+          "explain": "Outer derivative: 5(3 - 2x)⁴; inner derivative: D_x(3 - 2x) = -2. Product: -10(3 - 2x)⁴.",
+          "explainAr": "مشتقة القوس 5(3 - 2x)⁴ ضرب مشتقة ما بداخله (-2) يساوي -10(3 - 2x)⁴.",
+          "whyWrong": {
+            "1": "Forgot to multiply by the inner derivative -2.",
+            "2": "Sign error: D_x(3 - 2x) = -2, not +2.",
+            "3": "Keep the inner expression (3 - 2x) unchanged inside the outer derivative."
+          },
+          "src": { "file": "calculus1-f03", "page": 115 }
+        },
+        {
+          "id": "l15-s1-c2",
+          "type": "fill",
+          "q": "For y = 1 / (x + 3)⁵ (Exercise 7), D_x y = -5 / (x + 3)^____.",
+          "qAr": "للدالة y = 1 / (x + 3)⁵ (تمرين 7)، المشتقة هي -5 / (x + 3)^____.",
+          "answers": ["6"],
+          "explain": "Rewriting as (x + 3)⁻⁵ gives -5(x + 3)⁻⁶ = -5/(x + 3)⁶.",
+          "explainAr": "بإعادة الكتابة (x + 3)⁻⁵ تصبح المشتقة -5(x + 3)⁻⁶ = -5/(x + 3)⁶.",
+          "src": { "file": "calculus1-f03", "page": 116 }
+        }
+      ]
+    },
+    {
+      "id": "s2",
+      "title": "Chain Rule with Trigonometric & Square-Root Functions",
+      "ar": "قاعدة السلسلة مع الدوال المثلثية والجذر التربيعي",
+      "blocks": [
+        {
+          "type": "table",
+          "caption": "Chain Rule Formulas for Powers, Radicals & Trigonometric Functions (Summary p. 4)",
+          "headers": ["Composite Form", "Derivative (with u = g(x))"],
+          "rows": [
+            ["D_x[ uⁿ ]", "n · uⁿ⁻¹ · u'"],
+            ["D_x[ √u ]", "u' / (2√u)"],
+            ["D_x[ sin(u) ]", "cos(u) · u'"],
+            ["D_x[ cos(u) ]", "-sin(u) · u'"],
+            ["D_x[ tan(u) ]", "sec²(u) · u'"],
+            ["D_x[ cot(u) ]", "-csc²(u) · u'"],
+            ["D_x[ sec(u) ]", "sec(u) · tan(u) · u'"],
+            ["D_x[ csc(u) ]", "-csc(u) · cot(u) · u'"]
+          ],
+          "rowsAr": [
+            ["D_x[ uⁿ ]", "n · uⁿ⁻¹ · u'"],
+            ["D_x[ √u ]", "مشتقة ما تحت الجذر / (2 × الجذر نفسه)"],
+            ["D_x[ sin(u) ]", "cos(u) · u'"],
+            ["D_x[ cos(u) ]", "-sin(u) · u'"],
+            ["D_x[ tan(u) ]", "sec²(u) · u'"],
+            ["D_x[ cot(u) ]", "-csc²(u) · u'"],
+            ["D_x[ sec(u) ]", "sec(u) · tan(u) · u'"],
+            ["D_x[ csc(u) ]", "-csc(u) · cot(u) · u'"]
+          ],
+          "src": [
+            { "file": "calculus1-f06", "page": 4 },
+            { "file": "calculus1-f03", "page": 116 }
+          ]
+        },
+        {
+          "type": "example",
+          "title": "Trigonometric & Power Chain Rule Exercises (Ex. 5–7; Exer. 9, 11, 15, 21)",
+          "text": "1) Exercise 9 — y = sin(x² + x): Let y = sin u, u = x² + x.\nD_x y = cos(u) · (2x + 1) = (2x + 1) cos(x² + x).\n\n2) Exercise 11 — y = cos³x = (cos x)³: Let y = u³, u = cos x.\nD_x y = 3u² · (-sin x) = -3 sin x cos²x.\n\n3) Exercise 15 — y = cos(3x² / (x + 2)):\nLet u = 3x² / (x + 2). By the Quotient Rule, u' = [(x + 2)(6x) - (3x²)(1)] / (x + 2)² = (3x² + 12x) / (x + 2)².\nThus D_x y = -sin(3x² / (x + 2)) · [(3x² + 12x) / (x + 2)²].\n\n4) Exercise 21 — y = (x² + 4)²:\ny' = 2(x² + 4) · (2x) = 4x(x² + 4).",
+          "ar": "1) تمرين 9: y = sin(x² + x) ← y' = (2x + 1) cos(x² + x).\n2) تمرين 11: y = cos³x ← y' = 3 cos²x · (-sin x) = -3 sin x cos²x.\n3) تمرين 15: y = cos(3x²/(x + 2)) ← y' = -[(3x² + 12x)/(x + 2)²] sin(3x²/(x + 2)).\n4) تمرين 21: y = (x² + 4)² ← y' = 4x(x² + 4).",
+          "src": { "file": "calculus1-f03", "page": "116-117" }
+        }
+      ],
+      "check": [
+        {
+          "id": "l15-s2-c1",
+          "type": "mcq",
+          "q": "Find D_x(cos³x) (Exercise 11):",
+          "qAr": "أوجد D_x(cos³x) (تمرين 11):",
+          "options": ["-3 sin x cos²x", "3 cos²x", "3 sin x cos²x", "-sin³x"],
+          "optionsAr": ["-3 sin x cos²x", "3 cos²x", "3 sin x cos²x", "-sin³x"],
+          "answer": 0,
+          "explain": "Treat cos³x as (cos x)³: 3(cos x)² · D_x(cos x) = -3 sin x cos²x.",
+          "explainAr": "نكتبها (cos x)³ فتكون المشتقة 3 cos²x · (-sin x) = -3 sin x cos²x.",
+          "whyWrong": {
+            "1": "Forgot to multiply by D_x(cos x) = -sin x.",
+            "2": "Missing the minus sign from D_x(cos x) = -sin x.",
+            "3": "Do not differentiate inside the power without applying the Power Rule first."
+          },
+          "src": { "file": "calculus1-f03", "page": 116 }
+        },
+        {
+          "id": "l15-s2-c2",
+          "type": "fill",
+          "q": "For y = sin(x² + x) (Exercise 9), D_x y = (____) cos(x² + x).",
+          "qAr": "للدالة y = sin(x² + x) (تمرين 9)، المشتقة هي (____) cos(x² + x).",
+          "answers": ["2x + 1", "2x+1"],
+          "explain": "The derivative of the inner angle u = x² + x is u' = 2x + 1.",
+          "explainAr": "مشتقة الزاوية الداخلية u = x² + x هي 2x + 1.",
+          "src": { "file": "calculus1-f03", "page": 116 }
+        }
+      ]
+    },
+    {
+      "id": "s3",
+      "title": "Combining Chain Rule with Product & Quotient Rules",
+      "ar": "دمج قاعدة السلسلة مع قاعدتي الضرب والقسمة",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When a quotient or product is raised to a power, or when factors inside a product are themselves powers, determine which operation is outermost first—then apply the Chain Rule, Product Rule, or Quotient Rule layer by layer.",
+          "ar": "عندما يكون كسر مرفوعاً لأس، أو عندما تكون عوامل حاصل الضرب مرفوعة لأسس، حدّد العملية الخارجية أولاً ثم طبّق قاعدة السلسلة أو الضرب أو القسمة طبقةً بعد طبقة.",
+          "src": { "file": "calculus1-f03", "page": "116-117" }
+        },
+        {
+          "type": "example",
+          "title": "Combined Chain + Product/Quotient Exercises (Ex. 8; Exer. 13, 17, 23)",
+          "text": "1) Exercise 13 — Find D_x[ ((x + 1) / (x - 1))³ ]:\nOuter power first: 3[(x + 1)/(x - 1)]² · D_x[(x + 1)/(x - 1)]\nBy Quotient Rule, D_x[(x + 1)/(x - 1)] = [(x - 1)(1) - (x + 1)(1)] / (x - 1)² = -2 / (x - 1)².\nResult: -6(x + 1)² / (x - 1)⁴.\n\n2) Exercise 17 — Find D_x[ (3x - 2)²(3 - x²)² ]:\nProduct Rule first, then Chain Rule on each factor:\n= (3x - 2)² · [2(3 - x²)(-2x)] + (3 - x²)² · [2(3x - 2)(3)]\nFactor out 2(3x - 2)(3 - x²):\n= 2(3x - 2)(3 - x²)[ (3x - 2)(-2x) + 3(3 - x²) ]\n= 2(3x - 2)(3 - x²)(9 + 4x - 9x²).\n\n3) Exercise 23 — Find D_t[ ((3t - 2) / (t + 5))³ ]:\n= 3[(3t - 2)/(t + 5)]² · [(t + 5)(3) - (3t - 2)(1)] / (t + 5)²\n= 3[(3t - 2)² / (t + 5)²] · [17 / (t + 5)²] = 51(3t - 2)² / (t + 5)⁴.",
+          "ar": "1) تمرين 13: D_x[((x+1)/(x-1))³] = 3((x+1)/(x-1))² · (-2/(x-1)²) = -6(x+1)²/(x-1)⁴.\n2) تمرين 17: بقاعدة الضرب ثم السلسلة وإخراج العامل المشترك نحصل على 2(3x - 2)(3 - x²)(9 + 4x - 9x²).\n3) تمرين 23: D_t[((3t-2)/(t+5))³] = 3((3t-2)/(t+5))² · (17/(t+5)²) = 51(3t-2)²/(t+5)⁴.",
+          "src": { "file": "calculus1-f03", "page": "116-117" }
+        }
+      ],
+      "check": [
+        {
+          "id": "l15-s3-c1",
+          "type": "mcq",
+          "q": "Find D_x[ ((x + 1) / (x - 1))³ ] (Exercise 13):",
+          "qAr": "أوجد D_x[ ((x + 1) / (x - 1))³ ] (تمرين 13):",
+          "options": [
+            "-6(x + 1)² / (x - 1)⁴",
+            "3(x + 1)² / (x - 1)²",
+            "6(x + 1)² / (x - 1)⁴",
+            "-6(x + 1)² / (x - 1)²"
+          ],
+          "optionsAr": [
+            "-6(x + 1)² / (x - 1)⁴",
+            "3(x + 1)² / (x - 1)²",
+            "6(x + 1)² / (x - 1)⁴",
+            "-6(x + 1)² / (x - 1)²"
+          ],
+          "answer": 0,
+          "explain": "3[(x + 1)/(x - 1)]² · [-2/(x - 1)²] = -6(x + 1)² / (x - 1)⁴.",
+          "explainAr": "3[(x+1)/(x-1)]² · [-2/(x-1)²] = -6(x+1)²/(x-1)⁴.",
+          "whyWrong": {
+            "1": "Forgot to multiply by the derivative of the inner quotient -2/(x - 1)².",
+            "2": "Sign error: (x - 1) - (x + 1) = -2, not +2.",
+            "3": "Denominator powers add: (x - 1)² · (x - 1)² = (x - 1)⁴."
+          },
+          "src": { "file": "calculus1-f03", "page": 116 }
+        },
+        {
+          "id": "l15-s3-c2",
+          "type": "mcq",
+          "q": "In Exercise 23, D_t[ ((3t - 2) / (t + 5))³ ] simplifies to K(3t - 2)² / (t + 5)⁴. What is K?",
+          "qAr": "في تمرين 23، مشتقة ((3t - 2)/(t + 5))³ تتبسط إلى K(3t - 2)² / (t + 5)⁴. ما قيمة K؟",
+          "options": ["51", "17", "3", "39"],
+          "optionsAr": ["51", "17", "3", "39"],
+          "answer": 0,
+          "explain": "The Quotient Rule numerator gives 3(t + 5) - (3t - 2) = 15 + 2 = 17, and multiplying by the outer exponent 3 gives 3 × 17 = 51.",
+          "explainAr": "بسط قاعدة القسمة يعطي 3(t + 5) - (3t - 2) = 17، وبضربه في الأس الخارجي 3 نحصل على 51.",
+          "whyWrong": {
+            "1": "Forgot to multiply 17 by the outer exponent 3.",
+            "2": "Forgot the inner derivative numerator 17.",
+            "3": "Check the sign: 15 - (-2) = +17, not 13."
+          },
+          "src": { "file": "calculus1-f03", "page": 117 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Nested (Repeated) Chain Rule",
+      "ar": "قاعدة السلسلة المتكررة (المتداخلة)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When three or more functions are composed—such as y = f(g(h(x)))—apply the Chain Rule repeatedly from the outermost layer to the innermost layer: dy/dx = (dy/du)(du/dv)(dv/dx).",
+          "ar": "عندما تتركب ثلاث دوال أو أكثر — مثل y = f(g(h(x))) — نطبّق قاعدة السلسلة بشكل متكرر من الطبقة الخارجية إلى الداخلية: dy/dx = (dy/du)(du/dv)(dv/dx).",
+          "src": { "file": "calculus1-f03", "page": 118 }
+        },
+        {
+          "type": "example",
+          "title": "Nested Chain Rule Exercises (Ex. 9–10; Exer. 33, 39)",
+          "text": "1) Exercise 33 — Find D_x[ sin⁴(x² + 3x) ]:\n3 layers: (·)⁴ → sin(·) → (x² + 3x).\n= 4 sin³(x² + 3x) · D_x[sin(x² + 3x)]\n= 4 sin³(x² + 3x) · cos(x² + 3x) · D_x(x² + 3x)\n= 4(2x + 3) sin³(x² + 3x) cos(x² + 3x).\n\n2) Exercise 39 — Find D_x{ sin[ cos(sin 2x) ] }:\n4 layers: sin(·) → cos(·) → sin(·) → 2x.\n= cos[cos(sin 2x)] · (-sin(sin 2x)) · cos(2x) · 2\n= -2 cos[cos(sin 2x)] sin(sin 2x) cos(2x).",
+          "ar": "1) تمرين 33: ثلاث طبقات (الأس 4 ← sin ← x² + 3x)، فالناتج 4(2x + 3) sin³(x² + 3x) cos(x² + 3x).\n2) تمرين 39: أربع طبقات (sin ← cos ← sin ← 2x)، فالناتج -2 cos[cos(sin 2x)] sin(sin 2x) cos(2x).",
+          "src": { "file": "calculus1-f03", "page": 118 }
+        },
+        {
+          "type": "note",
+          "variant": "exam",
+          "title": "Exam Tip: Count the Layers!",
+          "text": "If a composite function has k nested layers, your final derivative MUST be a product of k factors. Never stop until you reach D_x(x) = 1.",
+          "ar": "نصيحة اختبارية: إذا كانت الدالة المركبة مكونة من k طبقة متداخلة، فيجب أن يكون ناتج الاشتقاق حاصل ضرب k عاملاً. لا تتوقف حتى تصل إلى مشتقة x.",
+          "src": { "file": "calculus1-f03", "page": 118 }
+        }
+      ],
+      "check": [
+        {
+          "id": "l15-s4-c1",
+          "type": "mcq",
+          "q": "Find D_x[ sin⁴(x² + 3x) ] (Exercise 33):",
+          "qAr": "أوجد D_x[ sin⁴(x² + 3x) ] (تمرين 33):",
+          "options": [
+            "4(2x + 3) sin³(x² + 3x) cos(x² + 3x)",
+            "4 sin³(x² + 3x) cos(x² + 3x)",
+            "4 cos³(x² + 3x) (2x + 3)",
+            "4(2x + 3) sin³(2x + 3)"
+          ],
+          "optionsAr": [
+            "4(2x + 3) sin³(x² + 3x) cos(x² + 3x)",
+            "4 sin³(x² + 3x) cos(x² + 3x)",
+            "4 cos³(x² + 3x) (2x + 3)",
+            "4(2x + 3) sin³(2x + 3)"
+          ],
+          "answer": 0,
+          "explain": "Three layers: 4 sin³(x² + 3x) · cos(x² + 3x) · (2x + 3).",
+          "explainAr": "ثلاث طبقات: مشتقة الأس 4 × مشتقة sin × مشتقة (x² + 3x).",
+          "whyWrong": {
+            "1": "Missed the innermost factor (2x + 3).",
+            "2": "Outer power derivative keeps sin³, not cos³.",
+            "3": "Never replace the argument inside sin³ with its derivative."
+          },
+          "src": { "file": "calculus1-f03", "page": 118 }
+        },
+        {
+          "id": "l15-s4-c2",
+          "type": "fill",
+          "q": "In Exercise 39, D_x{sin[cos(sin 2x)]} = ____ · cos[cos(sin 2x)] sin(sin 2x) cos(2x).",
+          "qAr": "في تمرين 39، D_x{sin[cos(sin 2x)]} = ____ · cos[cos(sin 2x)] sin(sin 2x) cos(2x).",
+          "answers": ["-2"],
+          "explain": "The minus sign comes from D_x(cos u) = -sin u, and the factor 2 comes from D_x(2x) = 2.",
+          "explainAr": "الإشارة السالبة من مشتقة cos، والعدد 2 من مشتقة 2x.",
+          "src": { "file": "calculus1-f03", "page": 118 }
+        }
+      ]
+    }
+  ],
+  "summary": [
+    {
+      "type": "list",
+      "items": [
+        "Chain Rule: D_x[f(g(x))] = f'(g(x)) · g'(x), or in Leibniz form dy/dx = (dy/du)(du/dx).",
+        "Generalized Power Rule: D_x[uⁿ] = n·uⁿ⁻¹·u'; Square-root shortcut: D_x[√u] = u'/(2√u).",
+        "Trigonometric Chain Rule: differentiate the trig function keeping the angle u intact, then multiply by u'.",
+        "For nested compositions f(g(h(x))), peel one layer at a time from outside to inside until reaching x."
+      ],
+      "itemsAr": [
+        "قاعدة السلسلة: D_x[f(g(x))] = f'(g(x)) · g'(x)، وبترميز لايبنتز dy/dx = (dy/du)(du/dx).",
+        "قاعدة القوة المعممة: D_x[uⁿ] = n·uⁿ⁻¹·u'، ومشتقة الجذر التربيعي: u'/(2√u).",
+        "الدوال المثلثية المركبة: اشتق الدالة المثلثية لنفس الزاوية u ثم اضرب في مشتقة الزاوية u'.",
+        "في التركيبات المتداخلة اشتق طبقة بعد طبقة من الخارج إلى الداخل."
+      ],
+      "src": [
+        { "file": "calculus1-f03", "page": "115-118" },
+        { "file": "calculus1-f06", "page": 4 }
+      ]
+    }
+  ],
+  "glossary": [
+    { "term": "Chain Rule", "def": "The rule D_x[f(g(x))] = f'(g(x))·g'(x) for differentiating composite functions.", "ar": "قاعدة السلسلة", "src": { "file": "calculus1-f03", "page": 115 } },
+    { "term": "Composite Function", "def": "A function of the form (f ∘ g)(x) = f(g(x)) formed by substituting g(x) into f.", "ar": "الدالة المركبة", "src": { "file": "calculus1-f03", "page": 115 } },
+    { "term": "Outer Function", "def": "The function f in f(g(x)) that is applied last and differentiated first in the Chain Rule.", "ar": "الدالة الخارجية", "src": { "file": "calculus1-f03", "page": 115 } },
+    { "term": "Inner Function", "def": "The function u = g(x) inside f(g(x)), whose derivative g'(x) multiplies the outer derivative.", "ar": "الدالة الداخلية", "src": { "file": "calculus1-f03", "page": 115 } },
+    { "term": "Generalized Power Rule", "def": "The Chain Rule applied to a power: D_x[g(x)ⁿ] = n·[g(x)]ⁿ⁻¹·g'(x).", "ar": "قاعدة القوة المعممة", "src": { "file": "calculus1-f03", "page": 115 } },
+    { "term": "Nested Composition", "def": "A composition of three or more functions requiring repeated application of the Chain Rule.", "ar": "التركيب المتداخل", "src": { "file": "calculus1-f03", "page": 118 } }
+  ],
+  "dontForget": [
+    { "text": "Never differentiate the inside expression WHILE differentiating the outside—keep u unchanged inside f'(u), then multiply by u'.", "ar": "لا تشتق الداخل أثناء اشتقاق الخارج؛ أبقِ u كما هي داخل f'(u) ثم اضرب في u'.", "src": { "file": "calculus1-f03", "page": 115 } },
+    { "text": "Distinguish cos³x = (cos x)³ (outer is power 3) from cos(x³) (outer is cos).", "ar": "فرّق بين cos³x = (cos x)³ (الخارجية هي الأس 3) وبين cos(x³) (الخارجية هي cos).", "src": { "file": "calculus1-f03", "page": 116 } },
+    { "text": "D_x[√u] = u' / (2√u) is a huge time-saver on exams.", "ar": "قاعدة مشتقة الجذر التربيعي D_x[√u] = u' / (2√u) توفّر وقتاً كبيراً في الاختبار.", "src": { "file": "calculus1-f06", "page": 4 } },
+    { "text": "For nested functions like sin⁴(x² + 3x), count the layers so no factor is dropped.", "ar": "في الدوال المتداخلة مثل sin⁴(x² + 3x) عُدّ الطبقات حتى لا تنسى أي عامل.", "src": { "file": "calculus1-f03", "page": 118 } }
+  ],
+  "questions": [
+    {
+      "id": "l15-q01",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "Find D_x[(1 + x)¹⁵] (Exercise 1):",
+      "qAr": "أوجد D_x[(1 + x)¹⁵] (تمرين 1):",
+      "options": ["15(1 + x)¹⁴", "15x¹⁴", "15(1 + x)¹⁵", "(1 + x)¹⁴"],
+      "optionsAr": ["15(1 + x)¹⁴", "15x¹⁴", "15(1 + x)¹⁵", "(1 + x)¹⁴"],
+      "answer": 0,
+      "explain": "15(1 + x)¹⁴ · D_x(1 + x) = 15(1 + x)¹⁴ · 1 = 15(1 + x)¹⁴.",
+      "explainAr": "15(1 + x)¹⁴ · (1) = 15(1 + x)¹⁴.",
+      "whyWrong": {
+        "1": "Do not drop the +1 inside the base.",
+        "2": "Subtract 1 from the exponent 15 to get 14.",
+        "3": "Multiply by the exponent 15."
+      },
+      "src": [
+        { "file": "calculus1-f03", "page": 115 },
+        { "file": "calculus1-f04", "page": 6 }
+      ]
+    },
+    {
+      "id": "l15-q02",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "Find D_x[(x³ - 2x² + 3x + 1)¹¹] (Exercise 5):",
+      "qAr": "أوجد D_x[(x³ - 2x² + 3x + 1)¹¹] (تمرين 5):",
+      "options": [
+        "11(3x² - 4x + 3)(x³ - 2x² + 3x + 1)¹⁰",
+        "11(x³ - 2x² + 3x + 1)¹⁰",
+        "11(3x² - 4x + 3)¹⁰",
+        "11(3x² - 2x + 3)(x³ - 2x² + 3x + 1)¹⁰"
+      ],
+      "optionsAr": [
+        "11(3x² - 4x + 3)(x³ - 2x² + 3x + 1)¹⁰",
+        "11(x³ - 2x² + 3x + 1)¹⁰",
+        "11(3x² - 4x + 3)¹⁰",
+        "11(3x² - 2x + 3)(x³ - 2x² + 3x + 1)¹⁰"
+      ],
+      "answer": 0,
+      "explain": "Outer: 11u¹⁰; inner derivative u' = 3x² - 4x + 3.",
+      "explainAr": "مشتقة القوس 11u¹⁰ مضروبة في مشتقة الداخل (3x² - 4x + 3).",
+      "whyWrong": {
+        "1": "Forgot to multiply by u' = 3x² - 4x + 3.",
+        "2": "Replaced u with u' inside the 10th power.",
+        "3": "D_x(-2x²) = -4x, not -2x."
+      },
+      "src": { "file": "calculus1-f03", "page": 116 }
+    },
+    {
+      "id": "l15-q03",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Find D_x(sin(x²)) (Concepts Review #4):",
+      "qAr": "أوجد D_x(sin(x²)) (مراجعة المفاهيم #4):",
+      "options": ["2x cos(x²)", "cos(2x)", "cos(x²)", "2x sin(x²)"],
+      "optionsAr": ["2x cos(x²)", "cos(2x)", "cos(x²)", "2x sin(x²)"],
+      "answer": 0,
+      "explain": "D_x[sin(x²)] = cos(x²) · D_x(x²) = 2x cos(x²).",
+      "explainAr": "مشتقة sin(x²) هي cos(x²) × 2x = 2x cos(x²).",
+      "whyWrong": {
+        "1": "Keep the angle x² unchanged inside cos.",
+        "2": "Forgot to multiply by D_x(x²) = 2x.",
+        "3": "The derivative of sin is cos, not sin."
+      },
+      "src": { "file": "calculus1-f03", "page": 115 }
+    },
+    {
+      "id": "l15-q04",
+      "type": "mcq",
+      "difficulty": 3,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "Find D_x[ cos(3x² / (x + 2)) ] (Exercise 15):",
+      "qAr": "أوجد D_x[ cos(3x² / (x + 2)) ] (تمرين 15):",
+      "options": [
+        "-[(3x² + 12x) / (x + 2)²] sin(3x² / (x + 2))",
+        "[(3x² + 12x) / (x + 2)²] sin(3x² / (x + 2))",
+        "-sin((3x² + 12x) / (x + 2)²)",
+        "-6x sin(3x² / (x + 2))"
+      ],
+      "optionsAr": [
+        "-[(3x² + 12x) / (x + 2)²] sin(3x² / (x + 2))",
+        "[(3x² + 12x) / (x + 2)²] sin(3x² / (x + 2))",
+        "-sin((3x² + 12x) / (x + 2)²)",
+        "-6x sin(3x² / (x + 2))"
+      ],
+      "answer": 0,
+      "explain": "D_x[cos u] = -sin(u)·u', where u' = [(x+2)(6x) - 3x²]/(x+2)² = (3x² + 12x)/(x+2)².",
+      "explainAr": "مشتقة cos u هي -sin(u)·u' مع u' = (3x² + 12x)/(x+2)².",
+      "whyWrong": {
+        "1": "Missing the minus sign from D_x(cos u) = -sin(u)·u'.",
+        "2": "Keep the original angle inside sin, and multiply by u' outside.",
+        "3": "Must apply the Quotient Rule to 3x²/(x + 2)."
+      },
+      "src": { "file": "calculus1-f03", "page": 116 }
+    },
+    {
+      "id": "l15-q05",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Find y' for y = (x² + 4)² (Exercise 21):",
+      "qAr": "أوجد y' للدالة y = (x² + 4)² (تمرين 21):",
+      "options": ["4x(x² + 4)", "2(x² + 4)", "4x", "2x(x² + 4)"],
+      "optionsAr": ["4x(x² + 4)", "2(x² + 4)", "4x", "2x(x² + 4)"],
+      "answer": 0,
+      "explain": "y' = 2(x² + 4)¹ · (2x) = 4x(x² + 4).",
+      "explainAr": "y' = 2(x² + 4)(2x) = 4x(x² + 4).",
+      "whyWrong": {
+        "1": "Forgot to multiply by the inner derivative 2x.",
+        "2": "Forgot to keep the factor (x² + 4).",
+        "3": "2 × 2x = 4x, not 2x."
+      },
+      "src": { "file": "calculus1-f03", "page": 117 }
+    },
+    {
+      "id": "l15-q06",
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "In Leibniz notation, the Chain Rule states dy/dx = (dy/du) · (du/dx).",
+      "qAr": "بترميز لايبنتز، تنص قاعدة السلسلة على أن dy/dx = (dy/du) · (du/dx).",
+      "answer": true,
+      "explain": "True; this is the standard Leibniz form of Theorem A.",
+      "explainAr": "صحيح؛ هذه هي صيغة لايبنتز القياسية لقاعدة السلسلة.",
+      "whyWrong": "The intermediate variable u links y and x by multiplication of derivatives.",
+      "src": { "file": "calculus1-f03", "page": 115 }
+    },
+    {
+      "id": "l15-q07",
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "D_x[sin(3x)] = cos(3x).",
+      "qAr": "مشتقة D_x[sin(3x)] تساوي cos(3x).",
+      "answer": false,
+      "explain": "False; by the Chain Rule, D_x[sin(3x)] = cos(3x) · D_x(3x) = 3 cos(3x).",
+      "explainAr": "خطأ؛ بقاعدة السلسلة يجب الضرب في مشتقة الزاوية 3، فالناتج 3 cos(3x).",
+      "whyWrong": "Forgetting to multiply by the inner derivative u' = 3 is the most common Chain Rule error.",
+      "src": { "file": "calculus1-f06", "page": 4 }
+    },
+    {
+      "id": "l15-q08",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Using the Chain Rule, D_x[(2x + 1)³] = ____(2x + 1)² (Concepts Review #4).",
+      "qAr": "بقاعدة السلسلة، D_x[(2x + 1)³] = ____(2x + 1)².",
+      "answers": ["6"],
+      "explain": "3(2x + 1)² · D_x(2x + 1) = 3(2x + 1)² · 2 = 6(2x + 1)².",
+      "explainAr": "3(2x + 1)² × 2 = 6(2x + 1)².",
+      "src": { "file": "calculus1-f03", "page": 115 }
+    },
+    {
+      "id": "l15-q09",
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "recall",
+      "q": "The Chain Rule formula for a square root D_x[√u] equals u' / (____).",
+      "qAr": "صيغة مشتقة الجذر التربيعي D_x[√u] هي u' / (____).",
+      "answers": ["2√u", "2sqrt(u)", "2*sqrt(u)"],
+      "explain": "Writing √u = u^(1/2) gives (1/2)u^(-1/2)·u' = u'/(2√u).",
+      "explainAr": "مشتقة الجذر التربيعي = مشتقة ما بداخل الجذر مقسوماً على 2√u.",
+      "src": { "file": "calculus1-f06", "page": 4 }
+    },
+    {
+      "id": "l15-q10",
+      "type": "match",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Match each composite function with its derivative:",
+      "qAr": "طابق كل دالة مركبة بمشتقتها:",
+      "pairs": [
+        { "left": "(3 - 2x)⁵", "right": "-10(3 - 2x)⁴" },
+        { "left": "sin(x² + x)", "right": "(2x + 1) cos(x² + x)" },
+        { "left": "cos³x", "right": "-3 sin x cos²x" },
+        { "left": "(x² + 4)²", "right": "4x(x² + 4)" }
+      ],
+      "explain": "These pairs correspond to Exercises 3, 9, 11, and 21 of Section 2.5.",
+      "explainAr": "هذه الأزواج مطابقة للتمارين 3 و 9 و 11 و 21 من القسم 2.5.",
+      "src": { "file": "calculus1-f03", "page": "115-117" }
+    },
+    {
+      "id": "l15-q11",
+      "type": "order",
+      "difficulty": 3,
+      "skill": "applied",
+      "q": "Arrange the layers in outside-to-inside order to differentiate y = sin⁴(x² + 3x) (Exercise 33):",
+      "qAr": "رتّب الطبقات من الخارج إلى الداخل لاشتقاق y = sin⁴(x² + 3x) (تمرين 33):",
+      "items": [
+        "Apply the Power Rule to the outer 4th power: 4 sin³(x² + 3x)",
+        "Multiply by the derivative of the middle sine layer: cos(x² + 3x)",
+        "Multiply by the derivative of the innermost polynomial: (2x + 3)",
+        "Combine factors to obtain 4(2x + 3) sin³(x² + 3x) cos(x² + 3x)"
+      ],
+      "explain": "Peeling outside-in guarantees every factor of the nested Chain Rule is included.",
+      "explainAr": "الاشتقاق من الخارج إلى الداخل يضمن عدم سقوط أي عامل في قاعدة السلسلة المتكررة.",
+      "src": { "file": "calculus1-f03", "page": 118 }
+    },
+    {
+      "id": "l15-q12",
+      "type": "short",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Explain the difference between differentiating cos³x and cos(x³) using the Chain Rule, and write both derivatives.",
+      "qAr": "وضّح الفرق بين اشتقاق cos³x واشتقاق cos(x³) باستخدام قاعدة السلسلة، واكتب المشتقتين.",
+      "answer": "In cos³x = (cos x)³, the outer function is u³ and the inner is cos x, giving 3 cos²x · (-sin x) = -3 sin x cos²x. In cos(x³), the outer function is cos u and the inner is x³, giving -sin(x³) · 3x² = -3x² sin(x³).",
+      "answerAr": "في cos³x = (cos x)³ الدالة الخارجية هي الأس 3 والداخلية cos x، فتكون المشتقة -3 sin x cos²x. أما في cos(x³) فالخارجية cos والداخلية x³، فتكون المشتقة -3x² sin(x³).",
+      "keywords": ["outer", "inner", "-3 sin x cos²x", "-3x² sin(x³)"],
+      "explain": "Identifying which function is outermost determines the first differentiation step.",
+      "explainAr": "تحديد الدالة الخارجية أولاً هو مفتاح تطبيق قاعدة السلسلة بشكل صحيح.",
+      "src": { "file": "calculus1-f03", "page": 116 }
+    }
+  ]
+}

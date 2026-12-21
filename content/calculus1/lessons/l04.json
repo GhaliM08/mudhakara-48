@@ -1,256 +1,244 @@
 {
   "id": "l04",
-  "unitId": "u2",
-  "title": "Basic Differentiation Rules & Derivatives of Trigonometric Functions",
-  "ar": "قواعد الاشتقاق الأساسية ومشتقات الدوال المثلثية",
+  "subjectId": "calculus1",
+  "unitId": "u1",
+  "title": "0.3 The Rectangular Coordinate System",
+  "ar": "0.3 نظام الإحداثيات الديكارتية",
   "intro": [
     {
       "type": "p",
-      "text": "This lesson covers the basic derivative rules: constant, variable, power, sum/difference, product, and quotient rules, along with the derivatives of all six trigonometric functions and their direct applications from the post-midterm summary and formula sheets.",
-      "ar": "يدرس هذا الدرس قواعد الاشتقاق الأساسية (The Derivative Rules): مشتقة الثابت، والمتغير، والقوة، والجمع والطرح، وحاصل الضرب، وحاصل القسمة، بالإضافة إلى مشتقات الدوال المثلثية الست وتطبيقاتها المباشرة كما وردت في ملخص ما بعد الميد وملخصات القوانين.",
+      "text": "Section 0.3 (Purcell Calculus, 9th Ed.) develops core analytic geometry tools in the Cartesian plane: the Distance Formula, Midpoint Formula, standard and general equations of a circle (by completing the square), slope of a line, point-slope and slope-intercept line equations, and parallel vs. perpendicular lines.",
+      "ar": "يعرض القسم 0.3 (بورسيل التفاضل والتكامل، الطبعة التاسعة) أدوات الهندسة التحليلية الأساسية في المستوى الديكارتي: قانون المسافة، ونقطة المنتصف، ومعادلة الدائرة القياسية والعامة (بإكمال المربع)، وميل المستقيم، ومعادلات المستقيم، وشرطي التوازي والتعامد.",
       "src": [
-        { "file": "calculus1-f04", "page": "5-9" },
-        { "file": "calculus1-f05", "page": "2-3" }
+        { "file": "calculus1-f07", "page": 3 },
+        { "file": "calculus1-f03", "page": "13-16" }
       ]
     },
     {
       "type": "note",
       "variant": "important",
-      "title": "Derivative Notations",
-      "text": "The derivative of y = f(x) with respect to x is written using several equivalent notations across the course files: f'(x), y', dy/dx, or D_x f(x).",
-      "ar": "تُكتب مشتقة الدالة y = f(x) بالنسبة إلى x بعدة رموز متكافئة في ملفات المقرر: f'(x) أو y' أو dy/dx أو D_x f(x).",
-      "src": [
-        { "file": "calculus1-f04", "page": 5 },
-        { "file": "calculus1-f05", "page": 2 }
-      ]
+      "title": "Required Syllabus Scope (MTH1101T / MTH1141T)",
+      "titleAr": "المقرر الرسمي المطلوب (MTH1101T / MTH1141T)",
+      "text": "Only the following items from Section 0.3 are required:\n• **Examples:** 1, 2, 3, 5, 6, and 7.\n• **Exercises:** 11, 13, 17, 23, 25, 29, 33, 35, and 39(a, b, c, d).",
+      "ar": "المطلوب رسمياً في القسم 0.3 فقط:\n• **الأمثلة:** 1، 2، 3، 5، 6، و7.\n• **التمارين:** 11، 13، 17، 23، 25، 29، 33، 35، و39(a, b, c, d).",
+      "src": { "file": "calculus1-f07", "page": 3 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "Basic Differentiation Rules: Constant, Power, Sum & Difference",
-      "ar": "قواعد الاشتقاق الأساسية: الثابت والقوة والجمع والطرح",
+      "title": "Distance, Midpoint & Equations of Circles",
+      "ar": "قانون المسافة ونقطة المنتصف ومعادلة الدائرة",
       "blocks": [
         {
-          "type": "table",
-          "caption": "Basic Differentiation Rules",
-          "headers": ["Rule", "Formula", "Example"],
-          "rows": [
-            ["Constant Rule", "D_x (k) = 0", "D_x (16) = 0"],
-            ["Identity Rule (x)", "D_x (x) = 1", "D_x (5x) = 5"],
-            ["Power Rule", "D_x (xⁿ) = n · xⁿ⁻¹", "D_x (x⁶) = 6x⁵"],
-            ["Constant Multiple", "D_x [c · f(x)] = c · f'(x)", "D_x (4x⁶) = 24x⁵"],
-            ["Sum & Difference", "D_x [f(x) ± g(x)] = f'(x) ± g'(x)", "D_x (5x² + 7x - 6) = 10x + 7"],
-            ["Special Case: Constant Over Function", "D_x (c / g(x)) = -c · g'(x) / [g(x)]²", "D_x (3 / x) = -3 / x²"]
-          ],
-          "rowsAr": [
-            ["مشتقة الثابت", "D_x (k) = 0", "D_x (16) = 0"],
-            ["مشتقة المتغير x", "D_x (x) = 1", "D_x (5x) = 5"],
-            ["قاعدة القوة", "D_x (xⁿ) = n · xⁿ⁻¹", "D_x (x⁶) = 6x⁵"],
-            ["المعامل الثابت", "D_x [c · f(x)] = c · f'(x)", "D_x (4x⁶) = 24x⁵"],
-            ["الجمع والطرح", "D_x [f(x) ± g(x)] = f'(x) ± g'(x)", "D_x (5x² + 7x - 6) = 10x + 7"],
-            ["حالة خاصة: ثابت على دالة", "D_x (c / g(x)) = -c · g'(x) / [g(x)]²", "D_x (3 / x) = -3 / x²"]
-          ],
-          "src": [
-            { "file": "calculus1-f04", "page": "5-6" },
-            { "file": "calculus1-f05", "page": 2 },
-            { "file": "calculus1-f06", "page": 4 }
-          ]
+          "type": "math",
+          "caption": "Distance, Midpoint, and Standard Circle Equation",
+          "captionAr": "قوانين المسافة والمنتصف ومعادلة الدائرة القياسية",
+          "text": "Distance between P(x₁, y₁) and Q(x₂, y₂):  d(P, Q) = √((x₂ - x₁)² + (y₂ - y₁)²)\nMidpoint of PQ:  M = ((x₁ + x₂)/2, (y₁ + y₂)/2)\nCircle with center (h, k) and radius r:  (x - h)² + (y - k)² = r²",
+          "src": { "file": "calculus1-f03", "page": 13 }
         },
         {
           "type": "example",
-          "title": "Differentiating Polynomials (Post-Midterm Summary)",
-          "text": "1) Find the derivative of f(x) = 5x² + 7x - 6:\nSolution: f'(x) = 5(2x) + 7(1) - 0 = 10x + 7.\n\n2) Find the derivative of f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16:\nSolution: f'(x) = 24x⁵ - 15x⁴ - 20x + 5.",
-          "ar": "1) مشتقة f(x) = 5x² + 7x - 6 هي 10x + 7.\n2) مشتقة f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16 هي 24x⁵ - 15x⁴ - 20x + 5.",
-          "src": { "file": "calculus1-f04", "page": 6 }
+          "title": "Syllabus Exercises 11, 13, 17 & Past Exams Q64–Q66 — Distance & Circles",
+          "titleAr": "تمارين المقرر 11، 13، 17 وأسئلة الاختبارات Q64–Q66 — المسافة والدائرة",
+          "text": "**Past Exam (Q64):** Distance between $P(2, -3)$ and $Q(3, -4)$:\n$d(P, Q) = √((3 - 2)² + (-4 - (-3))²) = √(1² + (-1)²) = √2$.\n\n**Exercise 11:** Circle with center $(1, 1)$ and radius $1$: $(x - 1)² + (y - 1)² = 1$.\n\n**Exercise 13:** Circle with center $(2, -1)$ passing through $(5, 3)$:\n$r² = (5 - 2)² + (3 - (-1))² = 9 + 16 = 25 ⇒ (x - 2)² + (y + 1)² = 25$.\n\n**Exercise 17 (Completing the Square):** Find center and radius of $x² + 2x + 10 + y² - 6y - 10 = 0$.\n1. Simplify constants: $x² + 2x + y² - 6y = 0$\n2. Complete squares: $(x² + 2x + 1) + (y² - 6y + 9) = 1 + 9$\n3. Standard form: $(x + 1)² + (y - 3)² = 10 ⇒$ **center $(-1, 3)$, radius $r = √10$**.",
+          "ar": "**سؤال Q64:** المسافة بين $P(2,-3)$ و $Q(3,-4)$ هي $√2$.\n**تمرين 11:** $(x - 1)² + (y - 1)² = 1$.\n**تمرين 13:** المركز $(2, -1)$ وتمر بـ $(5, 3)$: $r² = 25 ⇒ (x - 2)² + (y + 1)² = 25$.\n**تمرين 17:** بإكمال المربع نحصل على $(x + 1)² + (y - 3)² = 10$، إذن المركز $(-1, 3)$ ونصف القطر $√10$.",
+          "explain": "Watch the signs of $(h, k)$ in $(x - h)² + (y - k)² = r²$: $(x + 1)²$ means $h = -1$, and the right-hand side is $r²$ (not $r$).",
+          "explainAr": "انتبه لإشارات المركز في $(x - h)² + (y - k)² = r²$: المقدار $(x + 1)²$ يعني $h = -1$، والطرف الأيمن هو $r²$ وليس $r$.",
+          "src": [
+            { "file": "calculus1-f03", "page": "14-15" },
+            { "file": "calculus1-f02", "page": "10-11" }
+          ]
         }
       ],
       "check": [
         {
           "id": "l04-s1-c1",
           "type": "mcq",
-          "q": "What is the derivative of f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16?",
-          "qAr": "ما مشتقة الدالة f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16؟",
-          "options": [
-            "24x⁵ - 15x⁴ - 20x + 5",
-            "24x⁵ - 15x⁴ - 20x + 21",
-            "4x⁵ - 3x⁴ - 10x + 5",
-            "24x⁷ - 15x⁶ - 20x³ + 5x²"
-          ],
-          "optionsAr": [
-            "24x⁵ - 15x⁴ - 20x + 5",
-            "24x⁵ - 15x⁴ - 20x + 21",
-            "4x⁵ - 3x⁴ - 10x + 5",
-            "24x⁷ - 15x⁶ - 20x³ + 5x²"
-          ],
+          "difficulty": 2,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "Find the center $C$ and radius $r$ of the circle $x² + 4x + y² - 6y = 3$.",
+          "qAr": "أوجد مركز $C$ ونصف قطر $r$ الدائرة $x² + 4x + y² - 6y = 3$.",
+          "options": ["$C(-2, 3), r = 4$", "$C(-3, 2), r = 4$", "$C(-2, 3), r = 3$", "$C(4, -6), r = 3$"],
+          "optionsAr": ["$C(-2, 3), r = 4$", "$C(-3, 2), r = 4$", "$C(-2, 3), r = 3$", "$C(4, -6), r = 3$"],
           "answer": 0,
-          "explain": "Applying the power rule to each term and noting that the derivative of the constant 16 is 0 gives 24x⁵ - 15x⁴ - 20x + 5.",
-          "explainAr": "بتطبيق قاعدة القوة على كل حد ومشتقة الثابت 16 تساوي صفراً، نحصل على 24x⁵ - 15x⁴ - 20x + 5.",
+          "explain": "Complete the squares: $(x² + 4x + 4) + (y² - 6y + 9) = 3 + 4 + 9 = 16 ⇒ (x + 2)² + (y - 3)² = 16$, so $C(-2, 3)$ and $r = √16 = 4$.",
+          "explainAr": "بإكمال المربع: $(x + 2)² + (y - 3)² = 3 + 4 + 9 = 16$، إذن المركز $(-2, 3)$ ونصف القطر $r = 4$.",
           "whyWrong": {
-            "1": "The derivative of the constant 16 is 0, not 16.",
-            "2": "Forgot to multiply each coefficient by its old exponent.",
-            "3": "Differentiation subtracts 1 from the exponent rather than adding 1."
+            "1": "Swapped the $x$- and $y$-coordinates of the center.",
+            "2": "Forgot to add $4 + 9$ to the right-hand side before taking the square root.",
+            "3": "Did not divide the coefficients by $-2$."
           },
-          "src": { "file": "calculus1-f04", "page": 6 }
+          "src": { "file": "calculus1-f02", "page": 11 }
         },
         {
           "id": "l04-s1-c2",
-          "type": "tf",
-          "q": "The derivative of (3 / x) with respect to x equals -3 / x².",
-          "qAr": "مشتقة المقدار (3 / x) بالنسبة إلى x تساوي -3 / x².",
-          "answer": true,
-          "explain": "True; rewriting as 3x⁻¹ and differentiating gives 3(-1)x⁻² = -3/x², or by D_x(c/g) = -c·g'/g².",
-          "explainAr": "صحيح؛ بكتابتها 3x⁻¹ ثم الاشتقاق نحصل على 3(-1)x⁻² = -3/x²، أو بقاعدة D_x(c/g) = -c·g'/g².",
-          "whyWrong": "Applying the power rule to 3x⁻¹ yields -3x⁻² = -3/x².",
-          "src": [
-            { "file": "calculus1-f04", "page": 7 },
-            { "file": "calculus1-f06", "page": 4 }
-          ]
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "recall",
+          "origin": "exam",
+          "q": "What is the standard equation of a circle with center $(-2, 1)$ and radius $3$?",
+          "qAr": "ما المعادلة القياسية لدائرة مركزها $(-2, 1)$ ونصف قطرها $3$؟",
+          "options": ["$(x - 2)² + (y + 1)² = 3$", "$(x + 2)² + (y - 1)² = 3$", "$(x - 2)² + (y + 1)² = 9$", "$(x + 2)² + (y - 1)² = 9$"],
+          "optionsAr": ["$(x - 2)² + (y + 1)² = 3$", "$(x + 2)² + (y - 1)² = 3$", "$(x - 2)² + (y + 1)² = 9$", "$(x + 2)² + (y - 1)² = 9$"],
+          "answer": 3,
+          "explain": "$(x - (-2))² + (y - 1)² = 3² ⇒ (x + 2)² + (y - 1)² = 9$.",
+          "explainAr": "$(x - (-2))² + (y - 1)² = 3² ⇒ (x + 2)² + (y - 1)² = 9$.",
+          "whyWrong": {
+            "0": "Wrong signs for center and forgot to square $r = 3$.",
+            "1": "Forgot to square $r = 3$ ($r² = 9$).",
+            "2": "Wrong signs for $(h, k) = (-2, 1)$."
+          },
+          "src": { "file": "calculus1-f02", "page": 10 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "Product & Quotient Rules",
-      "ar": "قاعدتا حاصل الضرب وحاصل القسمة",
+      "title": "Slope & Equations of Lines",
+      "ar": "الميل ومعادلات الخط المستقيم",
       "blocks": [
         {
-          "type": "math",
-          "text": "Product Rule:  (f · g)' = f' · g + f · g'\nQuotient Rule:  (f / g)' = (f' · g - f · g') / g²",
-          "src": [
-            { "file": "calculus1-f04", "page": 5 },
-            { "file": "calculus1-f06", "page": 4 }
-          ]
+          "type": "def",
+          "term": "Slope of a Line",
+          "text": "The **slope** $m$ of the nonvertical line passing through $(x₁, y₁)$ and $(x₂, y₂)$ ($x₁ ≠ x₂$) is $m = (y₂ - y₁) / (x₂ - x₁)$. A horizontal line has slope $m = 0$, while a vertical line ($x = c$) has an **undefined** slope.",
+          "ar": "ميل المستقيم غير الرأسي المار بالنقطتين $(x₁, y₁)$ و $(x₂, y₂)$ هو $m = (y₂ - y₁) / (x₂ - x₁)$. ميل المستقيم الأفقي يساوي $0$، وميل المستقيم الرأسي غير معرّف.",
+          "src": { "file": "calculus1-f03", "page": 13 }
         },
         {
-          "type": "note",
-          "variant": "warning",
-          "title": "Avoid the Common Product & Quotient Mistake",
-          "text": "The derivative of a product is NOT (f' · g'), and the derivative of a quotient is NOT (f' / g')! Also, order in the numerator of the quotient rule is critical because of subtraction: start with (numerator' × denominator) minus (numerator × denominator').",
-          "ar": "مشتقة حاصل الضرب لا تساوي (f' · g')، ومشتقة حاصل القسمة لا تساوي (f' / g')! كما أن الترتيب في بسط قاعدة القسمة حاسم بسبب إشارة الطرح: نبدأ بمشتقة البسط × المقام ثم نطرح البسط × مشتقة المقام.",
-          "src": { "file": "calculus1-f04", "page": 5 }
+          "type": "table",
+          "caption": "Forms of the Equation of a Line",
+          "captionAr": "صور معادلة الخط المستقيم",
+          "headers": ["Form", "Equation", "Best Used When..."],
+          "rows": [
+            ["Point-Slope Form", "$y - y₁ = m(x - x₁)$", "Given a point $(x₁, y₁)$ and slope $m$ (or two points)"],
+            ["Slope-Intercept Form", "$y = mx + b$", "Reading slope $m$ and $y$-intercept $b$ directly"],
+            ["General Linear Form", "$Ax + By + C = 0$", "Standard form; solve for $y$ to read $m = -A/B$"],
+            ["Horizontal / Vertical", "$y = b$ (horizontal), $x = a$ (vertical)", "Zero slope ($y = b$) or undefined slope ($x = a$)"]
+          ],
+          "rowsAr": [
+            ["صيغة النقطة والميل", "$y - y₁ = m(x - x₁)$", "عند معرفة نقطة $(x₁, y₁)$ والميل $m$ (أو نقطتين)"],
+            ["صيغة الميل والمقطع الصادي", "$y = mx + b$", "لاستخراج الميل $m$ والمقطع الصادي $b$ مباشرة"],
+            ["الصورة العامة", "$Ax + By + C = 0$", "نحلها بالنسبة لـ $y$ لإيجاد الميل $m = -A/B$"],
+            ["الأفقي والرأسي", "$y = b$ (أفقي)، $x = a$ (رأسي)", "الميل صفري ($y = b$) أو غير معرّف ($x = a$)"]
+          ],
+          "src": { "file": "calculus1-f03", "page": "15-16" }
         },
         {
           "type": "example",
-          "title": "Applying the Product & Quotient Rules (Post-Midterm Summary)",
-          "text": "1) Find y' for y = (3x² - 5)(2x⁴ - x):\nBy the product rule:\ny' = (6x)(2x⁴ - x) + (3x² - 5)(8x³ - 1)\n   = 12x⁵ - 6x² + 24x⁵ - 3x² - 40x³ + 5\n   = 36x⁵ - 40x³ - 9x² + 5.\n\n2) Find y' for y = (3x - 5) / (x² + 7):\nBy the quotient rule:\ny' = [3(x² + 7) - (3x - 5)(2x)] / (x² + 7)²\n   = [3x² + 21 - (6x² - 10x)] / (x² + 7)²\n   = (-3x² + 10x + 21) / (x² + 7)².\n\n3) Find y' for y = 2/(x⁴ + 1) + 3/x:\nBy D_x(c/g) = -c·g'/g²:\ny' = -2(4x³) / (x⁴ + 1)² - 3/x² = -8x³ / (x⁴ + 1)² - 3/x².",
-          "ar": "1) بقاعدة الضرب: y' = 36x⁵ - 40x³ - 9x² + 5.\n2) بقاعدة القسمة: y' = (-3x² + 10x + 21) / (x² + 7)².\n3) بقاعدة ثابت على دالة: y' = -8x³ / (x⁴ + 1)² - 3/x².",
-          "src": { "file": "calculus1-f04", "page": "6-7" }
+          "title": "Syllabus Exercises 23, 25, 29, 33, 35 — Slope & Line Equations",
+          "titleAr": "تمارين المقرر 23، 25، 29، 33، 35 — الميل ومعادلات المستقيم",
+          "text": "**Exercise 23:** Slope through $(1, 1)$ and $(2, 2)$: $m = (2 - 1)/(2 - 1) = 1$.\n**Exercise 25:** Slope through $(2, 3)$ and $(-5, -6)$: $m = (-6 - 3)/(-5 - 2) = -9/(-7) = 9/7$.\n**Exercise 29:** Line through $(2, 2)$ with slope $-1$: $y - 2 = -1(x - 2) ⇒ x + y - 4 = 0$.\n**Exercise 33:** Line through $(2, 3)$ and $(4, 8)$:\n$m = (8 - 3)/(4 - 2) = 5/2 ⇒ y - 3 = (5/2)(x - 2) ⇒ 2y - 6 = 5x - 10 ⇒ 5x - 2y - 4 = 0$.\n**Exercise 35:** Find slope and $y$-intercept of $2x + 3y = 1$:\nSolve for $y$: $3y = -2x + 1 ⇒ y = (-2/3)x + 1/3 ⇒$ **slope $m = -2/3$, $y$-intercept $= 1/3$**.",
+          "ar": "**تمرين 23:** $m = 1$ | **تمرين 25:** $m = 9/7$.\n**تمرين 29:** $x + y - 4 = 0$.\n**تمرين 33:** $m = 5/2 ⇒ 5x - 2y - 4 = 0$.\n**تمرين 35:** $y = (-2/3)x + 1/3$، إذن الميل $-2/3$ والمقطع الصادي $1/3$.",
+          "explain": "Whenever given an equation like $Ax + By = C$, isolate $y$ into $y = mx + b$ so you can read the slope and $y$-intercept without sign mistakes.",
+          "explainAr": "عندما تُعطى معادلة على الصورة $Ax + By = C$، اعزل $y$ في طرف لتقرأ الميل والمقطع الصادي دون أخطاء إشارة.",
+          "src": { "file": "calculus1-f03", "page": "15-16" }
         }
       ],
       "check": [
         {
           "id": "l04-s2-c1",
           "type": "mcq",
-          "q": "What is the resulting numerator when differentiating y = (3x - 5) / (x² + 7) by the quotient rule?",
-          "qAr": "ما البسط الناتج عند اشتقاق y = (3x - 5) / (x² + 7) بقاعدة القسمة؟",
-          "options": ["-3x² + 10x + 21", "3x² - 10x + 21", "9x² - 10x + 21", "3 / 2x"],
-          "optionsAr": ["-3x² + 10x + 21", "3x² - 10x + 21", "9x² - 10x + 21", "3 / 2x"],
+          "difficulty": 1,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "Find the slope of the line $3y - 5x = 10$.",
+          "qAr": "أوجد ميل المستقيم $3y - 5x = 10$.",
+          "options": ["$5/3$", "$10/3$", "$-5/3$", "$3/5$"],
+          "optionsAr": ["$5/3$", "$10/3$", "$-5/3$", "$3/5$"],
           "answer": 0,
-          "explain": "3(x² + 7) - (3x - 5)(2x) = 3x² + 21 - 6x² + 10x = -3x² + 10x + 21.",
-          "explainAr": "3(x² + 7) - (3x - 5)(2x) = 3x² + 21 - 6x² + 10x = -3x² + 10x + 21.",
+          "explain": "Solve for $y$: $3y = 5x + 10 ⇒ y = (5/3)x + 10/3$, so the slope is $m = 5/3$.",
+          "explainAr": "بعزل $y$: $y = (5/3)x + 10/3$، إذن الميل $m = 5/3$.",
           "whyWrong": {
-            "1": "Sign error when subtracting (6x² - 10x).",
-            "2": "Added 3x² + 6x² instead of subtracting them.",
-            "3": "The derivative of a quotient is not numerator' divided by denominator'."
+            "1": "$10/3$ is the $y$-intercept, not the slope.",
+            "2": "Sign error when moving $-5x$ to the right side.",
+            "3": "Inverted the ratio of coefficients."
           },
-          "src": { "file": "calculus1-f04", "page": 7 }
+          "src": { "file": "calculus1-f02", "page": 11 }
         },
         {
           "id": "l04-s2-c2",
           "type": "fill",
-          "q": "By the product rule, the derivative of (f · g) equals f' · g + ____.",
-          "qAr": "وفق قاعدة حاصل الضرب، فإن مشتقة (f · g) تساوي f' · g + ____.",
-          "answers": ["f · g'", "f·g'", "f g'", "fg'"],
-          "explain": "Product rule: (first)' · second + first · (second)'.",
-          "explainAr": "قاعدة الضرب: مشتقة الأولى في الثانية + الأولى في مشتقة الثانية.",
-          "src": { "file": "calculus1-f04", "page": 5 }
+          "difficulty": 1,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "The slope of the line through $(2, -3)$ and $(6, 4)$ is $m =$ ____.",
+          "qAr": "ميل المستقيم المار بالنقطتين $(2, -3)$ و $(6, 4)$ هو $m =$ ____.",
+          "answers": ["7/4", "1.75"],
+          "explain": "$m = (4 - (-3)) / (6 - 2) = 7/4$.",
+          "explainAr": "$m = (4 - (-3)) / (6 - 2) = 7/4$.",
+          "src": { "file": "calculus1-f02", "page": 11 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "Derivatives of the Six Trigonometric Functions",
-      "ar": "مشتقات الدوال المثلثية الست",
+      "title": "Parallel and Perpendicular Lines",
+      "ar": "المستقيمات المتوازية والمتعامدة",
       "blocks": [
         {
           "type": "diagram",
-          "kind": "cards",
-          "title": "Derivatives of the Six Trigonometric Functions — Notice the Minus Sign on Every 'co-' Function",
-          "titleAr": "مشتقات الدوال المثلثية الست — لاحظ الإشارة السالبة لكل دالة تبدأ بـ co",
-          "items": [
-            { "label": "D_x [sin(x)]", "detail": "= cos(x)", "ar": "مشتقة sin(x) هي cos(x)" },
-            { "label": "D_x [cos(x)]", "detail": "= -sin(x)", "ar": "مشتقة cos(x) هي -sin(x)" },
-            { "label": "D_x [tan(x)]", "detail": "= sec²(x)", "ar": "مشتقة tan(x) هي sec²(x)" },
-            { "label": "D_x [cot(x)]", "detail": "= -csc²(x)", "ar": "مشتقة cot(x) هي -csc²(x)" },
-            { "label": "D_x [sec(x)]", "detail": "= sec(x) · tan(x)", "ar": "مشتقة sec(x) هي sec(x) · tan(x)" },
-            { "label": "D_x [csc(x)]", "detail": "= -csc(x) · cot(x)", "ar": "مشتقة csc(x) هي -csc(x) · cot(x)" }
+          "kind": "compare",
+          "title": "Parallel vs. Perpendicular Lines (Slopes m₁ and m₂)",
+          "titleAr": "المقارنة بين المستقيمات المتوازية والمتعامدة",
+          "columns": ["Relationship", "Slope Condition", "Example (Given m₁ = -3/2)"],
+          "rows": [
+            { "label": "Parallel (∥)", "cells": ["$m₂ = m₁$ (equal slopes)", "Same inclination, never intersect", "$m₂ = -3/2$"] },
+            { "label": "Perpendicular (⊥)", "cells": ["$m₁ · m₂ = -1$ ($m₂ = -1/m₁$)", "Negative reciprocal slopes, 90° angle", "$m₂ = +2/3$"] }
           ],
           "src": [
-            { "file": "calculus1-f04", "page": 8 },
-            { "file": "calculus1-f06", "page": 4 }
+            { "file": "calculus1-f03", "page": 16 },
+            { "file": "calculus1-f02", "page": 11 }
           ]
         },
         {
-          "type": "note",
-          "variant": "tip",
-          "title": "Quick Sign Memory Trick",
-          "text": "Every trigonometric function starting with 'co' (cos, cot, csc) has a negative (-) derivative, while the other three (sin, tan, sec) have positive (+) derivatives.",
-          "ar": "جميع الدوال المثلثية التي يبدأ اسمها بالحرفين (co) وهي cos و cot و csc تكون مشتقاتها سالبة (-)، بينما الدوال الثلاث الأخرى (sin و tan و sec) تكون مشتقاتها موجبة (+).",
-          "src": { "file": "calculus1-f04", "page": 8 }
-        },
-        {
           "type": "example",
-          "title": "Worked Examples on Trigonometric Derivatives (Post-Midterm Summary)",
-          "text": "1) Find y' for y = 3 sin(x) - 2 cos(x):\nSolution: y' = 3 cos(x) - 2(-sin(x)) = 3 cos(x) + 2 sin(x).\n\n2) Find y' for y = x² · sin(x):\nBy the product rule: y' = (2x) · sin(x) + x² · cos(x).\n\n3) Find y' for y = (1 + sin(x)) / cos(x):\nBy the quotient rule:\ny' = [cos(x) · cos(x) - (1 + sin(x))(-sin(x))] / cos²(x)\n   = [cos²(x) + sin(x) + sin²(x)] / cos²(x)\nUsing cos²(x) + sin²(x) = 1:\ny' = (1 + sin(x)) / cos²(x).",
-          "ar": "1) مشتقة 3 sin(x) - 2 cos(x) هي 3 cos(x) + 2 sin(x).\n2) بقاعدة الضرب: مشتقة x² sin(x) هي 2x sin(x) + x² cos(x).\n3) بقاعدة القسمة ومتطابقة فيثاغورس: مشتقة (1 + sin(x))/cos(x) هي (1 + sin(x))/cos²(x).",
-          "src": { "file": "calculus1-f04", "page": "8-9" }
+          "title": "Syllabus Exercise 39(a, b, c, d) & Past Exams Q70–Q71",
+          "titleAr": "تمرين المقرر 39(a, b, c, d) وأسئلة الاختبارات Q70–Q71",
+          "text": "**Exercise 39:** Find the equation of the line through $(3, -3)$ that is:\n(a) Parallel to $y = 2x + 5$: $m = 2 ⇒ y + 3 = 2(x - 3) ⇒ y = 2x - 9$.\n(b) Perpendicular to $y = 2x + 5$: $m = -1/2 ⇒ y + 3 = (-1/2)(x - 3) ⇒ y = (-1/2)x - 3/2$.\n(c) Parallel to $2x + 3y = 6$: first write $y = (-2/3)x + 2$, so $m = -2/3 ⇒ y + 3 = (-2/3)(x - 3) ⇒ y = (-2/3)x - 1$.\n(d) Perpendicular to $2x + 3y = 6$: $m = 3/2 ⇒ y + 3 = (3/2)(x - 3) ⇒ y = (3/2)x - 15/2$.\n\n**Past Exams (Q70 & Q71):** Line through $(-4, 2)$ relative to $2y + 3x = 7$ ($m = -3/2$):\n• Parallel (Q70): $y - 2 = (-3/2)(x + 4)$.\n• Perpendicular (Q71): $y - 2 = (2/3)(x + 4)$.",
+          "ar": "**تمرين 39 (يمر بالنقطة $(3, -3)$):**\n(a) موازٍ لميل $2$: $y = 2x - 9$.\n(b) عمودي على ميل $2$ ($m = -1/2$): $y = (-1/2)x - 3/2$.\n(c) موازٍ لـ $2x + 3y = 6$ ($m = -2/3$): $y = (-2/3)x - 1$.\n(d) عمودي على $2x + 3y = 6$ ($m = 3/2$): $y = (3/2)x - 15/2$.\n**سؤالا Q70 وQ71:** الموازي $y - 2 = (-3/2)(x + 4)$ والعمودي $y - 2 = (2/3)(x + 4)$.",
+          "explain": "Step 1: Find the slope $m₁$ of the reference line by solving for $y$. Step 2: Keep $m₂ = m₁$ for parallel, or flip and negate ($m₂ = -1/m₁$) for perpendicular. Step 3: Plug into $y - y₁ = m₂(x - x₁)$.",
+          "explainAr": "أولاً نوجد ميل المستقيم المرجعي بعزل $y$، ثانياً نُبقي الميل للتوازي أو نقلبه ونعكس إشارته للتعامد، ثالثاً نعوض في صيغة النقطة والميل.",
+          "src": [
+            { "file": "calculus1-f03", "page": 16 },
+            { "file": "calculus1-f02", "page": 11 }
+          ]
         }
       ],
       "check": [
         {
           "id": "l04-s3-c1",
           "type": "mcq",
-          "q": "What is the derivative of y = 3 sin(x) - 2 cos(x)?",
-          "qAr": "ما مشتقة الدالة y = 3 sin(x) - 2 cos(x)؟",
-          "options": [
-            "3 cos(x) - 2 sin(x)",
-            "3 cos(x) + 2 sin(x)",
-            "-3 cos(x) + 2 sin(x)",
-            "3 sin(x) + 2 cos(x)"
-          ],
-          "optionsAr": [
-            "3 cos(x) - 2 sin(x)",
-            "3 cos(x) + 2 sin(x)",
-            "-3 cos(x) + 2 sin(x)",
-            "3 sin(x) + 2 cos(x)"
-          ],
-          "answer": 1,
-          "explain": "D_x[sin(x)] = cos(x) and D_x[cos(x)] = -sin(x), so -2(-sin(x)) gives +2 sin(x).",
-          "explainAr": "مشتقة sin(x) هي cos(x)، ومشتقة cos(x) هي -sin(x)، وعند ضرب -2 × (-sin(x)) نحصل على +2 sin(x).",
+          "difficulty": 2,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "Find the equation of the line through $(-4, 2)$ perpendicular to $2y + 3x = 7$.",
+          "qAr": "أوجد معادلة المستقيم المار بالنقطة $(-4, 2)$ والعمودي على المستقيم $2y + 3x = 7$.",
+          "options": ["$y - 2 = (2/3)(x + 4)$", "$y - 2 = (-3/2)(x + 4)$", "$y + 2 = (2/3)(x - 4)$", "$y + 2 = (-3/2)(x - 4)$"],
+          "optionsAr": ["$y - 2 = (2/3)(x + 4)$", "$y - 2 = (-3/2)(x + 4)$", "$y + 2 = (2/3)(x - 4)$", "$y + 2 = (-3/2)(x - 4)$"],
+          "answer": 0,
+          "explain": "$2y + 3x = 7 ⇒ y = (-3/2)x + 7/2$, so $m₁ = -3/2$. The perpendicular slope is $m₂ = 2/3$, giving $y - 2 = (2/3)(x + 4)$.",
+          "explainAr": "ميل المستقيم المعطى $-3/2$، إذن ميل العمودي $+2/3$، والمعادلة $y - 2 = (2/3)(x + 4)$.",
           "whyWrong": {
-            "0": "Forgot that the derivative of cos(x) is negative (-sin x), which flips the sign of the second term.",
-            "2": "The derivative of sin(x) is positive, not negative.",
-            "3": "The trigonometric functions were not differentiated."
+            "1": "That is the parallel line, not the perpendicular line.",
+            "2": "Used $(4, -2)$ instead of $(-4, 2)$.",
+            "3": "Wrong slope and wrong point signs."
           },
-          "src": { "file": "calculus1-f04", "page": 8 }
+          "src": { "file": "calculus1-f02", "page": 11 }
         },
         {
           "id": "l04-s3-c2",
-          "type": "mcq",
-          "q": "What is the derivative of y = cot(x)?",
-          "qAr": "ما مشتقة الدالة y = cot(x)؟",
-          "options": ["csc²(x)", "-csc²(x)", "-sec²(x)", "-csc(x)cot(x)"],
-          "optionsAr": ["csc²(x)", "-csc²(x)", "-sec²(x)", "-csc(x)cot(x)"],
-          "answer": 1,
-          "explain": "The derivative of cot(x) is -csc²(x).",
-          "explainAr": "مشتقة cot(x) هي -csc²(x).",
-          "whyWrong": {
-            "0": "Forgot the minus sign (cot starts with 'co').",
-            "2": "sec²(x) is the derivative of tan(x), not cot(x).",
-            "3": "-csc(x)cot(x) is the derivative of csc(x), not cot(x)."
-          },
-          "src": { "file": "calculus1-f04", "page": 8 }
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Two nonvertical lines with slopes $m₁$ and $m₂$ are perpendicular if and only if $m₁ · m₂ = -1$.",
+          "qAr": "يتعامد مستقيمان غير رأسيين ميلاهما $m₁$ و $m₂$ إذا وفقط إذا كان $m₁ · m₂ = -1$.",
+          "answer": true,
+          "explain": "True: perpendicular slopes are negative reciprocals ($m₂ = -1/m₁ ⇔ m₁ · m₂ = -1$).",
+          "explainAr": "صحيح: ميلا المستقيمين المتعامدين يكون أحدهما المعكوس الجمعي لمقلوب الآخر.",
+          "whyWrong": "Equal slopes ($m₁ = m₂$) mean parallel; product $-1$ means perpendicular.",
+          "src": { "file": "calculus1-f03", "page": 16 }
         }
       ]
     }
@@ -259,278 +247,230 @@
     {
       "type": "list",
       "items": [
-        "Derivative of a constant = 0, derivative of x = 1, and Power Rule: D_x(xⁿ) = n·xⁿ⁻¹.",
-        "Product Rule: (f·g)' = f'g + fg'; Quotient Rule: (f/g)' = (f'g - fg') / g².",
-        "Constant over function: D_x(c/g) = -c·g' / g².",
-        "Derivatives of sin, tan, sec are positive (cos, sec², sec·tan); derivatives of cos, cot, csc are negative (-sin, -csc², -csc·cot)."
+        "**Distance & Midpoint:** $d = √((x₂ - x₁)² + (y₂ - y₁)²)$ and $M = ((x₁ + x₂)/2, (y₁ + y₂)/2)$.",
+        "**Circles:** $(x - h)² + (y - k)² = r²$; complete the square in both $x$ and $y$ to extract center $(h, k)$ and radius $r$ from expanded form.",
+        "**Lines:** $m = (y₂ - y₁)/(x₂ - x₁)$, point-slope $y - y₁ = m(x - x₁)$, and slope-intercept $y = mx + b$.",
+        "**Parallel vs. Perpendicular:** parallel lines have $m₁ = m₂$; perpendicular lines have $m₁ · m₂ = -1$."
       ],
       "itemsAr": [
-        "مشتقة الثابت = 0، ومشتقة x = 1، وقاعدة القوة D_x(xⁿ) = n·xⁿ⁻¹.",
-        "قاعدة الضرب: (f·g)' = f'g + fg'؛ وقاعدة القسمة: (f/g)' = (f'g - fg') / g².",
-        "مشتقة ثابت على دالة: D_x(c/g) = -c·g' / g².",
-        "مشتقات sin, tan, sec موجبة (cos, sec², sec·tan)، ومشتقات cos, cot, csc سالبة (-sin, -csc², -csc·cot)."
+        "**المسافة والمنتصف:** $d = √((x₂ - x₁)² + (y₂ - y₁)²)$ والمنتصف $((x₁ + x₂)/2, (y₁ + y₂)/2)$.",
+        "**الدائرة:** $(x - h)² + (y - k)² = r²$، ونكمل المربع في $x$ و $y$ لاستخراج المركز ونصف القطر.",
+        "**المستقيم:** الميل $(y₂ - y₁)/(x₂ - x₁)$، وصيغة النقطة والميل $y - y₁ = m(x - x₁)$، والميل والمقطع $y = mx + b$.",
+        "**التوازي والتعامد:** التوازي $m₁ = m₂$ والتعامد $m₁ · m₂ = -1$."
       ],
-      "src": [
-        { "file": "calculus1-f04", "page": "5-9" },
-        { "file": "calculus1-f06", "page": 4 }
-      ]
+      "src": { "file": "calculus1-f03", "page": "13-16" }
     }
   ],
   "glossary": [
-    { "term": "Derivative", "def": "The instantaneous rate of change of a function and the slope of its tangent line, denoted f'(x) or dy/dx.", "ar": "المشتقة: معدل التغير اللحظي للدالة وميل المماس لمنحناها، ويُرمز لها بـ f'(x) أو dy/dx.", "src": { "file": "calculus1-f04", "page": 5 } },
-    { "term": "Product Rule", "def": "Rule for differentiating a product of two functions: (f · g)' = f'g + fg'.", "ar": "قاعدة الضرب: قاعدة اشتقاق حاصل ضرب دالتين: (f · g)' = f'g + fg'.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Quotient Rule", "def": "Rule for differentiating a quotient of two functions: (f / g)' = (f'g - fg') / g².", "ar": "قاعدة القسمة: قاعدة اشتقاق حاصل قسمة دالتين: (f / g)' = (f'g - fg') / g².", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Velocity", "def": "The first derivative of the position function with respect to time.", "ar": "السرعة اللحظية: المشتقة الأولى لدالة الموضع بالنسبة للزمن.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Acceleration", "def": "The derivative of velocity (the second derivative of position).", "ar": "التسارع: مشتقة السرعة اللحظية (المشتقة الثانية للموضع).", "src": { "file": "calculus1-f01", "page": 2 } }
+    { "term": "Distance Formula", "def": "The Euclidean distance between $(x₁, y₁)$ and $(x₂, y₂)$: $d = √((x₂ - x₁)² + (y₂ - y₁)²)$.", "ar": "قانون المسافة: المسافة بين نقطتين في المستوى الديكارتي.", "src": { "file": "calculus1-f03", "page": 13 } },
+    { "term": "Midpoint Formula", "def": "The point halfway between $(x₁, y₁)$ and $(x₂, y₂)$: $((x₁ + x₂)/2, (y₁ + y₂)/2)$.", "ar": "قانون نقطة المنتصف: متوسط الإحداثيات السينية والصادية للنقطتين.", "src": { "file": "calculus1-f03", "page": 13 } },
+    { "term": "Standard Equation of a Circle", "def": "$(x - h)² + (y - k)² = r²$ for center $(h, k)$ and radius $r > 0$.", "ar": "المعادلة القياسية للدائرة: $(x - h)² + (y - k)² = r²$.", "src": { "file": "calculus1-f03", "page": 13 } },
+    { "term": "Slope ($m$)", "def": "Rate of vertical change per unit horizontal change: $m = (y₂ - y₁)/(x₂ - x₁)$.", "ar": "الميل: نسبة التغير الرأسي إلى التغير الأفقي.", "src": { "file": "calculus1-f03", "page": 13 } },
+    { "term": "Point-Slope Form", "def": "The equation $y - y₁ = m(x - x₁)$ of a line with slope $m$ through $(x₁, y₁)$.", "ar": "صيغة النقطة والميل: $y - y₁ = m(x - x₁)$.", "src": { "file": "calculus1-f03", "page": 15 } },
+    { "term": "Perpendicular Lines", "def": "Two nonvertical lines meeting at $90°$, satisfying $m₁ · m₂ = -1$.", "ar": "المستقيمان المتعامدان: حاصل ضرب ميليهما يساوي $-1$.", "src": { "file": "calculus1-f03", "page": 16 } }
   ],
   "dontForget": [
-    { "text": "The derivative of any constant is always 0, and the derivative of ax is simply a.", "ar": "مشتقة الثابت دائماً صفر، ومشتقة ax هي a فقط.", "src": { "file": "calculus1-f05", "page": 2 } },
-    { "text": "Every trigonometric function starting with 'co' (cos, cot, csc) has a negative sign in its derivative.", "ar": "كل دالة مثلثية تبدأ بـ co (cos, cot, csc) تحمل إشارة سالبة في مشتقتها.", "src": { "file": "calculus1-f04", "page": 8 } },
-    { "text": "In the quotient rule, never forget to square the denominator g².", "ar": "في قاعدة القسمة لا تنسَ تربيع المقام g² في النهاية.", "src": { "file": "calculus1-f04", "page": 5 } }
+    { "text": "In $(x - h)² + (y - k)² = r²$, the right-hand side is $r²$ — always take its square root to get the radius $r$.", "ar": "في معادلة الدائرة الطرف الأيمن هو $r²$؛ خذ جذره التربيعي لإيجاد نصف القطر $r$.", "src": { "file": "calculus1-f03", "page": 15 } },
+    { "text": "When completing the square for a circle, add BOTH $(bₓ/2)²$ and $(bᵧ/2)²$ to the right-hand side.", "ar": "عند إكمال المربع لمعادلة الدائرة أضف مربعي نصفي معاملي $x$ و $y$ معاً إلى الطرف الأيمن.", "src": { "file": "calculus1-f03", "page": 15 } },
+    { "text": "To find the slope of $Ax + By = C$, solve for $y$ first — do NOT read $A$ directly as the slope.", "ar": "لإيجاد ميل $Ax + By = C$ اعزل $y$ أولاً ولا تأخذ معامل $x$ مباشرة.", "src": { "file": "calculus1-f03", "page": 16 } },
+    { "text": "For perpendicular lines, BOTH invert the fraction AND change its sign: $m₂ = -1/m₁$.", "ar": "لميل العمودي اقلب الكسر واعكس إشارته معاً: $m₂ = -1/m₁$.", "src": { "file": "calculus1-f03", "page": 16 } }
   ],
   "questions": [
     {
       "id": "l04-q01",
       "type": "mcq",
-      "q": "What is the derivative of f(x) = 5x² + 7x - 6?",
-      "qAr": "ما مشتقة الدالة f(x) = 5x² + 7x - 6؟",
-      "options": ["10x + 7", "10x + 1", "5x + 7", "10x² + 7"],
-      "optionsAr": ["10x + 7", "10x + 1", "5x + 7", "10x² + 7"],
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "Find the distance between $P(2, -3)$ and $Q(3, -4)$.",
+      "qAr": "أوجد المسافة بين النقطتين $P(2, -3)$ و $Q(3, -4)$.",
+      "options": ["$√2$", "$√10$", "$√5$", "$√17$"],
+      "optionsAr": ["$√2$", "$√10$", "$√5$", "$√17$"],
       "answer": 0,
-      "explain": "By the power rule: D_x(5x²) = 10x, D_x(7x) = 7, and D_x(-6) = 0.",
-      "explainAr": "بتطبيق قاعدة القوة: مشتقة 5x² هي 10x، ومشتقة 7x هي 7، ومشتقة -6 هي 0.",
+      "explain": "$d = √((3 - 2)² + (-4 + 3)²) = √(1 + 1) = √2$.",
+      "explainAr": "$d = √((3 - 2)² + (-4 + 3)²) = √(1 + 1) = √2$.",
       "whyWrong": {
-        "1": "The derivative of -6 is 0; do not subtract 6 from 7.",
-        "2": "Forgot to multiply 5 by the exponent 2.",
-        "3": "Subtract 1 from the exponent of x² to get x."
+        "1": "Incorrect difference of coordinates.",
+        "2": "Incorrect difference of coordinates.",
+        "3": "Added instead of subtracting coordinates."
       },
-      "src": { "file": "calculus1-f04", "page": 6 }
+      "src": { "file": "calculus1-f02", "page": 10 }
     },
     {
       "id": "l04-q02",
       "type": "mcq",
-      "q": "What is the derivative of y = x² · sin(x)?",
-      "qAr": "ما مشتقة الدالة y = x² · sin(x)؟",
-      "options": [
-        "2x · cos(x)",
-        "2x · sin(x) + x² · cos(x)",
-        "2x · sin(x) - x² · cos(x)",
-        "x² · sin(x) + 2x · cos(x)"
-      ],
-      "optionsAr": [
-        "2x · cos(x)",
-        "2x · sin(x) + x² · cos(x)",
-        "2x · sin(x) - x² · cos(x)",
-        "x² · sin(x) + 2x · cos(x)"
-      ],
-      "answer": 1,
-      "explain": "By the product rule: (2x)·sin(x) + x²·cos(x).",
-      "explainAr": "بقاعدة الضرب: مشتقة x² هي 2x نضربها في sin(x)، زائد x² مضروبة في مشتقة sin(x) وهي cos(x).",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "Find the equation of the line through $(-2, 3)$ and $(1, 4)$.",
+      "qAr": "أوجد معادلة المستقيم المار بالنقطتين $(-2, 3)$ و $(1, 4)$.",
+      "options": ["$y - 4 = (1/3)(x - 1)$", "$y - 4 = 3(x - 1)$", "$y - 3 = (-1/3)(x + 2)$", "$y + 3 = (1/3)(x - 2)$"],
+      "optionsAr": ["$y - 4 = (1/3)(x - 1)$", "$y - 4 = 3(x - 1)$", "$y - 3 = (-1/3)(x + 2)$", "$y + 3 = (1/3)(x - 2)$"],
+      "answer": 0,
+      "explain": "$m = (4 - 3)/(1 - (-2)) = 1/3$. Using point $(1, 4)$ gives $y - 4 = (1/3)(x - 1)$.",
+      "explainAr": "الميل $m = (4 - 3)/(1 + 2) = 1/3$، وباستخدام النقطة $(1, 4)$ تكون المعادلة $y - 4 = (1/3)(x - 1)$.",
       "whyWrong": {
-        "0": "The derivative of a product is not the product of the derivatives.",
-        "2": "The product rule uses addition (+), not subtraction.",
-        "3": "The functions and their derivatives were swapped."
+        "1": "Inverted the slope ($3$ instead of $1/3$).",
+        "2": "Wrong sign on the slope.",
+        "3": "Swapped the signs of the point $(-2, 3)$."
       },
-      "src": { "file": "calculus1-f04", "page": 9 }
+      "src": { "file": "calculus1-f02", "page": 11 }
     },
     {
       "id": "l04-q03",
       "type": "mcq",
-      "q": "What is the simplified derivative of y = (1 + sin(x)) / cos(x)?",
-      "qAr": "ما مشتقة الدالة y = (1 + sin(x)) / cos(x) بعد التبسيط؟",
-      "options": [
-        "(1 + sin(x)) / cos²(x)",
-        "(1 - sin(x)) / cos²(x)",
-        "cos(x) / (-sin(x))",
-        "1 / cos(x)"
-      ],
-      "optionsAr": [
-        "(1 + sin(x)) / cos²(x)",
-        "(1 - sin(x)) / cos²(x)",
-        "cos(x) / (-sin(x))",
-        "1 / cos(x)"
-      ],
-      "answer": 0,
-      "explain": "By the quotient rule: [cos²(x) + sin(x) + sin²(x)] / cos²(x) = (1 + sin(x)) / cos²(x) since sin²x + cos²x = 1.",
-      "explainAr": "بقاعدة القسمة: [cos²(x) + sin(x) + sin²(x)] / cos²(x) = (1 + sin(x)) / cos²(x) لأن sin²x + cos²x = 1.",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "Find the equation of the line through $(-4, 2)$ parallel to $2y + 3x = 7$.",
+      "qAr": "أوجد معادلة المستقيم المار بالنقطة $(-4, 2)$ والموازي للمستقيم $2y + 3x = 7$.",
+      "options": ["$y - 2 = (2/3)(x + 4)$", "$y - 2 = (-3/2)(x + 4)$", "$y + 2 = (2/3)(x - 4)$", "$y + 2 = (-3/2)(x - 4)$"],
+      "optionsAr": ["$y - 2 = (2/3)(x + 4)$", "$y - 2 = (-3/2)(x + 4)$", "$y + 2 = (2/3)(x - 4)$", "$y + 2 = (-3/2)(x - 4)$"],
+      "answer": 1,
+      "explain": "Slope of $2y + 3x = 7$ is $m = -3/2$. Parallel lines keep the same slope: $y - 2 = (-3/2)(x + 4)$.",
+      "explainAr": "ميل المستقيم المعطى $-3/2$ والموازي له نفس الميل، إذن $y - 2 = (-3/2)(x + 4)$.",
       "whyWrong": {
-        "1": "Subtracting (-sin x) gives +sin(x), not -sin(x).",
-        "2": "The derivative of a quotient is not the quotient of the derivatives.",
-        "3": "The sin(x) term in the numerator was dropped."
+        "0": "That is the perpendicular slope.",
+        "2": "Wrong slope and wrong point signs.",
+        "3": "Used $(4, -2)$ instead of $(-4, 2)$."
       },
-      "src": { "file": "calculus1-f04", "page": 9 }
+      "src": { "file": "calculus1-f02", "page": 11 }
     },
     {
       "id": "l04-q04",
       "type": "mcq",
-      "q": "What is the derivative of y = 2 / (x⁴ + 1) + 3 / x?",
-      "qAr": "ما مشتقة الدالة y = 2 / (x⁴ + 1) + 3 / x؟",
-      "options": [
-        "-8x³ / (x⁴ + 1)² - 3 / x²",
-        "8x³ / (x⁴ + 1)² + 3 / x²",
-        "2 / (4x³) + 3",
-        "-2 / (x⁴ + 1)² - 3 / x²"
-      ],
-      "optionsAr": [
-        "-8x³ / (x⁴ + 1)² - 3 / x²",
-        "8x³ / (x⁴ + 1)² + 3 / x²",
-        "2 / (4x³) + 3",
-        "-2 / (x⁴ + 1)² - 3 / x²"
-      ],
-      "answer": 0,
-      "explain": "Using D_x(c/g) = -c·g'/g² on both terms: -2(4x³)/(x⁴+1)² - 3(1)/x².",
-      "explainAr": "باستخدام قاعدة D_x(c/g) = -c·g'/g² للحدين: -2(4x³)/(x⁴+1)² - 3(1)/x².",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Find the center and radius of $x² + 2x + 10 + y² - 6y - 10 = 0$ (Exercise 17).",
+      "qAr": "أوجد مركز ونصف قطر الدائرة $x² + 2x + 10 + y² - 6y - 10 = 0$ (تمرين 17).",
+      "options": ["Center $(1, -3)$, $r = 10$", "Center $(-1, 3)$, $r = √10$", "Center $(-1, 3)$, $r = 10$", "Center $(2, -6)$, $r = √10$"],
+      "optionsAr": ["المركز $(1, -3)$، $r = 10$", "المركز $(-1, 3)$، $r = √10$", "المركز $(-1, 3)$، $r = 10$", "المركز $(2, -6)$، $r = √10$"],
+      "answer": 1,
+      "explain": "$(x + 1)² + (y - 3)² = 1 + 9 = 10$, so center is $(-1, 3)$ and $r = √10$.",
+      "explainAr": "$(x + 1)² + (y - 3)² = 10$، إذن المركز $(-1, 3)$ ونصف القطر $√10$.",
       "whyWrong": {
-        "1": "Forgot the minus sign in the constant-over-function rule.",
-        "2": "You cannot simply differentiate the denominator in place.",
-        "3": "Forgot to multiply the numerator by the derivative of the denominator (4x³)."
+        "0": "Wrong signs for center and did not take square root of 10.",
+        "2": "$10$ is $r²$, not $r$.",
+        "3": "Forgot to divide coefficients by $-2$."
       },
-      "src": { "file": "calculus1-f04", "page": 7 }
+      "src": { "file": "calculus1-f03", "page": 15 }
     },
     {
       "id": "l04-q05",
-      "type": "mcq",
-      "q": "What is the derivative of y = sec(x)?",
-      "qAr": "ما مشتقة الدالة y = sec(x)؟",
-      "options": ["sec²(x)", "sec(x) · tan(x)", "-sec(x) · tan(x)", "csc(x) · cot(x)"],
-      "optionsAr": ["sec²(x)", "sec(x) · tan(x)", "-sec(x) · tan(x)", "csc(x) · cot(x)"],
-      "answer": 1,
-      "explain": "The derivative of sec(x) is +sec(x) · tan(x).",
-      "explainAr": "مشتقة sec(x) هي sec(x) · tan(x) بإشارة موجبة.",
-      "whyWrong": {
-        "0": "sec²(x) is the derivative of tan(x).",
-        "2": "The sign is positive because sec does not start with 'co'.",
-        "3": "csc(x)·cot(x) (with a minus sign) is the derivative of csc(x)."
-      },
-      "src": { "file": "calculus1-f04", "page": 8 }
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "The circle with center $(2, -1)$ passing through $(5, 3)$ (Exercise 13) has equation $(x - 2)² + (y + 1)² = 25$.",
+      "qAr": "معادلة الدائرة التي مركزها $(2, -1)$ وتمر بالنقطة $(5, 3)$ (تمرين 13) هي $(x - 2)² + (y + 1)² = 25$.",
+      "answer": true,
+      "explain": "True: $r² = (5 - 2)² + (3 - (-1))² = 9 + 16 = 25$.",
+      "explainAr": "صحيح: $r² = (5 - 2)² + (3 + 1)² = 9 + 16 = 25$.",
+      "whyWrong": "Compute $r²$ using the distance formula between center and the point on the circle.",
+      "src": { "file": "calculus1-f03", "page": 14 }
     },
     {
       "id": "l04-q06",
-      "type": "mcq",
-      "q": "What is the derivative of y = csc(x)?",
-      "qAr": "ما مشتقة الدالة y = csc(x)؟",
-      "options": ["-csc²(x)", "csc(x) · cot(x)", "-csc(x) · cot(x)", "-sec(x) · tan(x)"],
-      "optionsAr": ["-csc²(x)", "csc(x) · cot(x)", "-csc(x) · cot(x)", "-sec(x) · tan(x)"],
-      "answer": 2,
-      "explain": "The derivative of csc(x) is -csc(x) · cot(x).",
-      "explainAr": "مشتقة csc(x) هي -csc(x) · cot(x).",
-      "whyWrong": {
-        "0": "-csc²(x) is the derivative of cot(x).",
-        "1": "Forgot the minus sign.",
-        "3": "sec and tan belong to the derivative of sec(x)."
-      },
-      "src": { "file": "calculus1-f04", "page": 8 }
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "The slope of a vertical line is $0$.",
+      "qAr": "ميل المستقيم الرأسي يساوي $0$.",
+      "answer": false,
+      "explain": "False: a horizontal line has slope $0$; a vertical line has $x₂ - x₁ = 0$, so its slope is undefined.",
+      "explainAr": "خطأ: المستقيم الأفقي ميله $0$، أما المستقيم الرأسي فميله غير معرّف لأن $x₂ - x₁ = 0$.",
+      "whyWrong": "Division by zero makes vertical slope undefined.",
+      "src": { "file": "calculus1-f03", "page": 13 }
     },
     {
       "id": "l04-q07",
-      "type": "tf",
-      "q": "The derivative of a product of two functions equals the product of their derivatives: (f · g)' = f' · g'.",
-      "qAr": "مشتقة حاصل ضرب دالتين تساوي حاصل ضرب مشتقتيهما: (f · g)' = f' · g'.",
-      "answer": false,
-      "explain": "False; the correct product rule is (f · g)' = f' · g + f · g'.",
-      "explainAr": "خطأ؛ الصيغة الصحيحة لقاعدة الضرب هي (f · g)' = f' · g + f · g'.",
-      "whyWrong": "Distributing differentiation directly across multiplication is a common error; you must apply the product rule.",
-      "src": { "file": "calculus1-f04", "page": 5 }
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "The slope of the line $2x + 3y = 1$ (Exercise 35) is $m =$ ____.",
+      "qAr": "ميل المستقيم $2x + 3y = 1$ (تمرين 35) هو $m =$ ____.",
+      "answers": ["-2/3"],
+      "explain": "$3y = -2x + 1 ⇒ y = (-2/3)x + 1/3$, so $m = -2/3$.",
+      "explainAr": "$3y = -2x + 1 ⇒ y = (-2/3)x + 1/3$، إذن $m = -2/3$.",
+      "src": { "file": "calculus1-f03", "page": 16 }
     },
     {
       "id": "l04-q08",
-      "type": "tf",
-      "q": "The derivative of y = tan(x) is sec²(x).",
-      "qAr": "مشتقة الدالة y = tan(x) هي sec²(x).",
-      "answer": true,
-      "explain": "True; D_x[tan(x)] = sec²(x).",
-      "explainAr": "صحيح؛ D_x[tan(x)] = sec²(x).",
-      "whyWrong": "From the table of trigonometric derivatives, D_x[tan(x)] = sec²(x).",
-      "src": { "file": "calculus1-f04", "page": 8 }
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "In Exercise 33, the slope of the line through $(2, 3)$ and $(4, 8)$ is $m =$ ____.",
+      "qAr": "في تمرين 33، ميل المستقيم المار بالنقطتين $(2, 3)$ و $(4, 8)$ هو $m =$ ____.",
+      "answers": ["5/2", "2.5"],
+      "explain": "$m = (8 - 3)/(4 - 2) = 5/2$.",
+      "explainAr": "$m = (8 - 3)/(4 - 2) = 5/2$.",
+      "src": { "file": "calculus1-f03", "page": 16 }
     },
     {
       "id": "l04-q09",
-      "type": "fill",
-      "q": "The derivative of f(x) = cos(x) is ____.",
-      "qAr": "مشتقة الدالة f(x) = cos(x) هي ____.",
-      "answers": ["-sin(x)", "-sin x"],
-      "explain": "D_x[cos(x)] = -sin(x).",
-      "explainAr": "D_x[cos(x)] = -sin(x).",
-      "src": { "file": "calculus1-f04", "page": 8 }
+      "type": "match",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Match each condition for a line through $(3, -3)$ (Exercise 39) with its equation:",
+      "qAr": "طابق كل شرط لمستقيم يمر بالنقطة $(3, -3)$ (تمرين 39) بمعادلته:",
+      "pairs": [
+        { "left": "Parallel to slope $2$ (39a)", "right": "$y = 2x - 9$" },
+        { "left": "Perpendicular to slope $2$ (39b)", "right": "$y = (-1/2)x - 3/2$" },
+        { "left": "Parallel to $2x + 3y = 6$ (39c)", "right": "$y = (-2/3)x - 1$" },
+        { "left": "Perpendicular to $2x + 3y = 6$ (39d)", "right": "$y = (3/2)x - 15/2$" }
+      ],
+      "explain": "Apply point-slope form $y + 3 = m(x - 3)$ with the parallel or negative-reciprocal slope.",
+      "explainAr": "نطبق صيغة النقطة والميل $y + 3 = m(x - 3)$ باستخدام الميل الموازي أو العمودي.",
+      "src": { "file": "calculus1-f03", "page": 16 }
     },
     {
       "id": "l04-q10",
-      "type": "fill",
-      "q": "By the power rule, D_x(xⁿ) = ____.",
-      "qAr": "وفق قاعدة القوة، فإن D_x(xⁿ) = ____.",
-      "answers": ["n·xⁿ⁻¹", "n xⁿ⁻¹", "nxⁿ⁻¹", "n*x^(n-1)", "nx^(n-1)"],
-      "explain": "Bring down the exponent n as a coefficient and subtract 1 from the exponent.",
-      "explainAr": "ننزل الأس n كمعامل ونطرح من الأس القديم 1.",
-      "src": { "file": "calculus1-f05", "page": 2 }
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Order the steps to find the center and radius of $x² + 4x + y² - 6y = 3$:",
+      "qAr": "رتّب خطوات إيجاد مركز ونصف قطر الدائرة $x² + 4x + y² - 6y = 3$:",
+      "items": [
+        "Group $x$-terms and $y$-terms: $(x² + 4x) + (y² - 6y) = 3$",
+        "Add $(4/2)² = 4$ and $(-6/2)² = 9$ to both sides: $(x² + 4x + 4) + (y² - 6y + 9) = 16$",
+        "Factor into standard form: $(x + 2)² + (y - 3)² = 16$",
+        "Read center $(-2, 3)$ and radius $r = √16 = 4$"
+      ],
+      "explain": "Group variables, complete both squares while balancing the RHS, write in standard form, and read $(h, k)$ and $r$.",
+      "explainAr": "نجمع حدود $x$ و $y$ ثم نكمل المربعين مع موازنة الطرف الأيمن ثم نقرأ المركز ونصف القطر.",
+      "src": { "file": "calculus1-f02", "page": 11 }
     },
     {
       "id": "l04-q11",
-      "type": "match",
-      "q": "Match each trigonometric function with its derivative:",
-      "qAr": "طابق كل دالة مثلثية بمشتقتها الصحيحة:",
-      "pairs": [
-        { "left": "sin(x)", "right": "cos(x)" },
-        { "left": "cos(x)", "right": "-sin(x)" },
-        { "left": "tan(x)", "right": "sec²(x)" },
-        { "left": "cot(x)", "right": "-csc²(x)" }
-      ],
-      "explain": "Always remember that functions starting with 'co' carry a minus sign in their derivatives.",
-      "explainAr": "تذكر دائماً أن الدوال التي تبدأ بـ co تحمل إشارة سالبة في مشتقاتها.",
-      "src": { "file": "calculus1-f04", "page": 8 }
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "How do you determine whether two lines given in general form $A₁x + B₁y = C₁$ and $A₂x + B₂y = C₂$ ($B₁, B₂ ≠ 0$) are parallel, perpendicular, or neither?",
+      "qAr": "كيف تحدد ما إذا كان مستقيمان معطيان بالصورة العامة $A₁x + B₁y = C₁$ و $A₂x + B₂y = C₂$ متوازيين أم متعامدين أم لا هذا ولا ذاك؟",
+      "answer": "Solve each equation for y to get slope-intercept form and extract their slopes m₁ = -A₁/B₁ and m₂ = -A₂/B₂. If m₁ = m₂, they are parallel; if m₁ · m₂ = -1, they are perpendicular; otherwise neither.",
+      "answerAr": "نعزل y في كل معادلة لاستخراج الميلين m₁ = -A₁/B₁ و m₂ = -A₂/B₂؛ إذا كان m₁ = m₂ فهما متوازيان، وإذا كان m₁ · m₂ = -1 فهما متعامدان، وإلا فلا.",
+      "keywords": ["slope", "m₁ = m₂", "parallel", "m₁ · m₂ = -1", "perpendicular"],
+      "explain": "Comparing slopes in $y = mx + b$ form immediately classifies the relationship between two lines.",
+      "explainAr": "مقارنة الميلين بعد العزل تصنّف العلاقة بين المستقيمين مباشرة.",
+      "src": { "file": "calculus1-f03", "page": 16 }
     },
     {
       "id": "l04-q12",
-      "type": "order",
-      "q": "Arrange the steps to differentiate and simplify y = (1 + sin(x)) / cos(x):",
-      "qAr": "رتّب خطوات اشتقاق الدالة y = (1 + sin(x)) / cos(x) وتبسيطها:",
-      "items": [
-        "Apply the quotient rule: [cos(x)·cos(x) - (1 + sin(x))(-sin(x))] / cos²(x)",
-        "Expand the numerator: [cos²(x) + sin(x) + sin²(x)] / cos²(x)",
-        "Apply the Pythagorean identity cos²(x) + sin²(x) = 1 in the numerator",
-        "Write the simplified result: (1 + sin(x)) / cos²(x)"
-      ],
-      "explain": "Combining the quotient rule with the Pythagorean identity yields the simplest form.",
-      "explainAr": "الجمع بين قاعدة القسمة ومتطابقة فيثاغورس يعطي أبسط صورة للمشتقة.",
-      "src": { "file": "calculus1-f04", "page": 9 }
-    },
-    {
-      "id": "l04-q13",
-      "type": "short",
-      "q": "What is the shortcut rule for differentiating a fraction with a constant numerator c and a function denominator g(x)?",
-      "qAr": "ما القاعدة المختصرة لاشتقاق كسر بسطه ثابت c ومقامه دالة g(x)؟",
-      "answer": "D_x (c / g(x)) = -c · g'(x) / [g(x)]² — negative the constant times the derivative of the denominator divided by the denominator squared.",
-      "answerAr": "D_x (c / g(x)) = -c · g'(x) / [g(x)]²، أي سالب الثابت مضروباً في مشتقة المقام مقسوماً على مربع المقام.",
-      "keywords": ["-c", "g'(x)", "g²", "denominator squared"],
-      "explain": "This shortcut appears in the lessons summary (p. 4) and saves time on exams.",
-      "explainAr": "هذه القاعدة المختصرة واردة في ملخص لبعض دروس التفاضل (ص4) وتوفر الوقت في الاختبار.",
-      "src": { "file": "calculus1-f06", "page": 4 }
-    },
-    {
-      "id": "l04-q14",
       "type": "mcq",
-      "q": "What is the simplified derivative of y = (3x² - 5)(2x⁴ - x)?",
-      "qAr": "ما مشتقة الدالة y = (3x² - 5)(2x⁴ - x) بعد التبسيط؟",
-      "options": [
-        "36x⁵ - 40x³ - 9x² + 5",
-        "48x⁴ - 6x",
-        "36x⁵ + 40x³ - 9x² + 5",
-        "12x⁵ - 6x²"
-      ],
-      "optionsAr": [
-        "36x⁵ - 40x³ - 9x² + 5",
-        "48x⁴ - 6x",
-        "36x⁵ + 40x³ - 9x² + 5",
-        "12x⁵ - 6x²"
-      ],
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Find the equation of the line through $(2, 2)$ with slope $-1$ (Exercise 29).",
+      "qAr": "أوجد معادلة المستقيم المار بالنقطة $(2, 2)$ وميله $-1$ (تمرين 29).",
+      "options": ["$x + y - 4 = 0$", "$x - y = 0$", "$x + y + 4 = 0$", "$x - y - 4 = 0$"],
+      "optionsAr": ["$x + y - 4 = 0$", "$x - y = 0$", "$x + y + 4 = 0$", "$x - y - 4 = 0$"],
       "answer": 0,
-      "explain": "By the product rule: (6x)(2x⁴ - x) + (3x² - 5)(8x³ - 1) = 12x⁵ - 6x² + 24x⁵ - 3x² - 40x³ + 5 = 36x⁵ - 40x³ - 9x² + 5.",
-      "explainAr": "بقاعدة الضرب: (6x)(2x⁴ - x) + (3x² - 5)(8x³ - 1) = 12x⁵ - 6x² + 24x⁵ - 3x² - 40x³ + 5 = 36x⁵ - 40x³ - 9x² + 5.",
+      "explain": "$y - 2 = -1(x - 2) ⇒ y - 2 = -x + 2 ⇒ x + y - 4 = 0$.",
+      "explainAr": "$y - 2 = -1(x - 2) ⇒ x + y - 4 = 0$.",
       "whyWrong": {
-        "1": "This is only the product of the derivatives (6x)(8x³ - 1), which is incorrect.",
-        "2": "The 40x³ term is negative because (-5)(8x³) = -40x³.",
-        "3": "This is only the first part (f'·g) of the product rule."
+        "1": "That has slope $+1$, not $-1$.",
+        "2": "Does not pass through $(2, 2)$.",
+        "3": "Wrong slope and does not pass through $(2, 2)$."
       },
-      "src": { "file": "calculus1-f04", "page": 6 }
+      "src": { "file": "calculus1-f03", "page": 15 }
     }
   ]
 }

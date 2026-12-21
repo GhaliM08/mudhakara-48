@@ -1,271 +1,257 @@
 {
   "id": "l07",
-  "unitId": "u3",
-  "title": "Antiderivatives, Indefinite & Definite Integrals & u-Substitution",
-  "ar": "الدوال الأصلية والتكامل غير المحدود والمحدود والتعويض",
+  "subjectId": "calculus1",
+  "unitId": "u1",
+  "title": "0.7 Trigonometric Functions",
+  "ar": "0.7 الدوال المثلثية",
   "intro": [
     {
       "type": "p",
-      "text": "This final lesson of Calculus 1 moves from differentiation to its inverse process, integration: antiderivatives and indefinite integrals with their basic rules, integration by u-substitution, Riemann sums and definite integrals, and the Fundamental Theorem of Calculus.",
-      "ar": "يختتم هذا الدرس مقرر تفاضل وتكامل 1 بالانتقال من الاشتقاق إلى العملية العكسية له وهي التكامل: الدوال الأصلية (Antiderivatives) والتكامل غير المحدود (Indefinite Integral) وقواعده الأساسية، والتكامل بالتعويض (Substitution)، ومجموع ريمان والتكامل المحدود (Definite Integral) والنظرية الأساسية للتفاضل والتكامل.",
+      "text": "Section 0.7 (Purcell Calculus, 9th Ed.) reviews the six trigonometric functions in radians, their domains, ranges, periods, and even/odd parities, exact values at special angles, and fundamental Pythagorean, cofunction, and reciprocal identities.",
+      "ar": "يراجع القسم 0.7 (بورسيل التفاضل والتكامل، الطبعة التاسعة) الدوال المثلثية الست بالراديان، ومجالاتها ومداها ودوريتها وزوجيتها وفرديتها، والقيم الدقيقة للزوايا الخاصة، والمتطابقات المثلثية الأساسية.",
       "src": [
-        { "file": "calculus1-f01", "page": 1 },
-        { "file": "calculus1-f05", "page": 1 },
-        { "file": "calculus1-f03", "page": "226-272" }
+        { "file": "calculus1-f07", "page": 3 },
+        { "file": "calculus1-f03", "page": "43-48" }
       ]
+    },
+    {
+      "type": "note",
+      "variant": "important",
+      "title": "Required Syllabus Scope (MTH1101T / MTH1141T)",
+      "titleAr": "المقرر الرسمي المطلوب (MTH1101T / MTH1141T)",
+      "text": "Only the following items from Section 0.7 are required:\n• **Examples:** 5 and 6.\n• **Exercises:** 9, 11, 27, and 29.",
+      "ar": "المطلوب رسمياً في القسم 0.7 فقط:\n• **الأمثلة:** 5 و6.\n• **التمارين:** 9، 11، 27، و29.",
+      "src": { "file": "calculus1-f07", "page": 3 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "Antiderivatives & the Indefinite Integral",
-      "ar": "الدوال الأصلية والتكامل غير المحدود",
+      "title": "The Six Trigonometric Functions, Periods & Parity",
+      "ar": "الدوال المثلثية الست والدورية والزوجية/الفردية",
       "blocks": [
         {
           "type": "def",
-          "term": "Antiderivative, Indefinite Integral & Constant of Integration",
-          "text": "An antiderivative F(x) of f(x) is a function satisfying F'(x) = f(x). The indefinite integral is written ∫ f(x) dx = F(x) + C, where C is called the Constant of Integration.",
-          "ar": "الدالة الأصلية (Antiderivative) F(x) للدالة f(x) هي الدالة التي تحقق F'(x) = f(x). ويُكتب التكامل غير المحدود (Indefinite Integral) بالصورة ∫ f(x) dx = F(x) + C، حيث يُسمى C ثابت التكامل (Constant of Integration).",
-          "src": { "file": "calculus1-f01", "page": 1 }
+          "term": "Quotient and Reciprocal Definitions",
+          "text": "From $\\sin t$ and $\\cos t$ (both with domain $(-∞, ∞)$, range $[-1, 1]$, and period $2π$), the other four trigonometric functions are defined by:\n$\\tan t = \\sin t / \\cos t$, $\\cot t = \\cos t / \\sin t$, $\\sec t = 1 / \\cos t$, and $\\csc t = 1 / \\sin t$.",
+          "ar": "انطلاقاً من $\\sin t$ و $\\cos t$ (مجالهما $ℝ$ ومداهما $[-1, 1]$ ودورتهما $2π$) تُعرّف الدوال الأربع الأخرى: $\\tan t = \\sin t / \\cos t$، $\\cot t = \\cos t / \\sin t$، $\\sec t = 1 / \\cos t$، $\\csc t = 1 / \\sin t$.",
+          "src": { "file": "calculus1-f03", "page": "43-45" }
         },
         {
-          "type": "table",
-          "caption": "Basic Indefinite Integration Rules",
-          "headers": ["Rule", "Formula", "Condition / Note"],
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Even vs. Odd Trigonometric Functions & Periods",
+          "titleAr": "مقارنة الزوجية والفردية والدورية للدوال المثلثية",
+          "columns": ["Function", "Parity", "Identity for (-t)", "Period"],
           "rows": [
-            ["Constant Rule", "∫ k dx = kx + C", "k is a constant"],
-            ["Power Rule for Integration", "∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C", "Provided n ≠ -1"],
-            ["Generalized Power Rule", "∫ uⁿ · u' dx = uⁿ⁺¹ / (n + 1) + C", "Provided n ≠ -1"],
-            ["Integral of sin", "∫ sin(u) · u' dx = -cos(u) + C", "Negative sign since D_x[cos] is negative"],
-            ["Integral of cos", "∫ cos(u) · u' dx = +sin(u) + C", "Positive sign since D_x[sin] is positive"],
-            ["Linearity (Sum & Constant Multiple)", "∫ [a·f(x) ± b·g(x)] dx = a∫f(x)dx ± b∫g(x)dx", "Integrals distribute over sums and differences"]
-          ],
-          "rowsAr": [
-            ["تكامل الثابت", "∫ k dx = kx + C", "k عدد ثابت"],
-            ["قاعدة القوة في التكامل", "∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C", "بشرط n ≠ -1"],
-            ["قاعدة القوة المعممة (بالتعويض)", "∫ uⁿ · u' dx = uⁿ⁺¹ / (n + 1) + C", "بشرط n ≠ -1"],
-            ["تكامل الجيب sin", "∫ sin(u) · u' dx = -cos(u) + C", "الإشارة سالبة لأن مشتقة cos سالبة"],
-            ["تكامل جيب التمام cos", "∫ cos(u) · u' dx = +sin(u) + C", "الإشارة موجبة لأن مشتقة sin موجبة"],
-            ["الخطية (الجمع والمعامل الثابت)", "∫ [a·f(x) ± b·g(x)] dx = a∫f(x)dx ± b∫g(x)dx", "يتوزع التكامل على الجمع والطرح"]
+            { "label": "cos t, sec t", "cells": ["**Even**", "$\\cos(-t) = \\cos t$, $\\sec(-t) = \\sec t$", "$2π$"] },
+            { "label": "sin t, csc t", "cells": ["**Odd**", "$\\sin(-t) = -\\sin t$, $\\csc(-t) = -\\csc t$", "$2π$"] },
+            { "label": "tan t, cot t", "cells": ["**Odd**", "$\\tan(-t) = -\\tan t$, $\\cot(-t) = -\\cot t$", "$π$"] }
           ],
           "src": [
-            { "file": "calculus1-f05", "page": 1 },
-            { "file": "calculus1-f03", "page": "226-227" }
+            { "file": "calculus1-f03", "page": "43, 48" },
+            { "file": "calculus1-f02", "page": "13-14" }
           ]
         },
         {
           "type": "note",
-          "variant": "conflict",
-          "title": "Important Source Conflict on the Sign of ∫ cos(u)·u' dx",
-          "text": "The Formula Summary (p. 1) states ∫ cos(u)·u' dx = -sin(u) + C with a minus sign, which is a typo. The correct formula verified in the Notebook Solutions (p. 227 Problem 26, and p. 271 Problems 17 & 20) is ∫ cos(u)·u' dx = +sin(u) + C because D_x[sin(u)] = +cos(u)·u'.",
-          "ar": "ورد في ملخص لبعض القوانين (ص1) أن ∫ cos(u)·u' dx = -sin(u) + C بإشارة سالبة، وهو خطأ مطبعي/كتابي؛ فالصحيح المثبت في حل مذكرة التفاضل والتكامل (ص227 مسألة 26، وص271 مسألة 17 و 20) هو ∫ cos(u)·u' dx = +sin(u) + C لأن مشتقة sin(u) هي +cos(u)·u'.",
-          "src": [
-            { "file": "calculus1-f05", "page": 1 },
-            { "file": "calculus1-f03", "page": 227 },
-            { "file": "calculus1-f03", "page": 271 }
-          ]
-        },
-        {
-          "type": "example",
-          "title": "Worked Examples on Indefinite Integrals (Notebook Solutions pp. 226–227)",
-          "text": "1) Evaluate: ∫ (4x⁵ - x³) dx\nSolution: 4 · (x⁶/6) - (x⁴/4) + C = (2/3)x⁶ - (1/4)x⁴ + C.\n\n2) Evaluate: ∫ (3/x² - 2/x³) dx\nSolution: Rewrite with negative exponents: ∫ (3x⁻² - 2x⁻³) dx = 3(x⁻¹ / -1) - 2(x⁻² / -2) + C = -3/x + 1/x² + C.\n\n3) Evaluate: ∫ (t² - 2 cos(t)) dt\nSolution: t³/3 - 2 sin(t) + C.",
-          "ar": "1) ∫ (4x⁵ - x³) dx = (2/3)x⁶ - (1/4)x⁴ + C.\n2) ∫ (3/x² - 2/x³) dx = -3/x + 1/x² + C.\n3) ∫ (t² - 2 cos(t)) dt = t³/3 - 2 sin(t) + C.",
-          "src": { "file": "calculus1-f03", "page": "226-227" }
+          "variant": "exam",
+          "title": "Frequently Tested Parity & Cofunction Facts",
+          "titleAr": "علاقات متكررة في الاختبارات السابقة",
+          "text": "• Only $\\cos x$ and $\\sec x$ are **even**; the other four ($\\sin, \\tan, \\csc, \\cot$) are **odd**.\n• Because $\\tan x$ is odd, $\\tan x + \\tan(-x) = \\tan x - \\tan x = 0$ (Past Exam Q82).\n• Cofunction identity: $\\cos(π/2 - x) = \\sin x$ and $\\sin(π/2 - x) = \\cos x$ (Past Exam Q88).\n• Periodicity + oddness: $\\sin(2π - x) = \\sin(-x) = -\\sin x$ (Past Exam Q87).",
+          "ar": "• الدالتان $\\cos x$ و $\\sec x$ فقط هما **الزوجيتان**، والأربع الباقية **فردية**.\n• لأن $\\tan x$ فردية فإن $\\tan x + \\tan(-x) = 0$ (Q82).\n• الزوايا المتتامة: $\\cos(π/2 - x) = \\sin x$ (Q88)، وكذلك $\\sin(2π - x) = -\\sin x$ (Q87).",
+          "src": { "file": "calculus1-f02", "page": "13-14" }
         }
       ],
       "check": [
         {
           "id": "l07-s1-c1",
           "type": "mcq",
-          "q": "Evaluate ∫ (t² - 2 cos(t)) dt (Notebook Solutions p. 227):",
-          "qAr": "ما ناتج التكامل ∫ (t² - 2 cos(t)) dt (من حل المذكرة ص227)؟",
-          "options": [
-            "t³/3 - 2 sin(t) + C",
-            "t³/3 + 2 sin(t) + C",
-            "2t + 2 sin(t) + C",
-            "t³/3 - 2 cos(t) + C"
-          ],
-          "optionsAr": [
-            "t³/3 - 2 sin(t) + C",
-            "t³/3 + 2 sin(t) + C",
-            "2t + 2 sin(t) + C",
-            "t³/3 - 2 cos(t) + C"
-          ],
-          "answer": 0,
-          "explain": "∫ t² dt = t³/3 and ∫ cos(t) dt = +sin(t), so the minus sign before 2 stays unchanged: t³/3 - 2 sin(t) + C.",
-          "explainAr": "تكامل t² هو t³/3، وتكامل cos(t) هو +sin(t)، فتبقى الإشارة السالبة أمام 2 كما هي: t³/3 - 2 sin(t) + C.",
+          "difficulty": 1,
+          "skill": "recall",
+          "origin": "exam",
+          "q": "Which of the following statements is TRUE?",
+          "qAr": "أي العبارات التالية صحيحة؟",
+          "options": ["$\\sin x$ is an even function", "$\\cot x$ is an even function", "$\\cos x$ is an odd function", "$\\tan x$ is an odd function"],
+          "optionsAr": ["$\\sin x$ دالة زوجية", "$\\cot x$ دالة زوجية", "$\\cos x$ دالة فردية", "$\\tan x$ دالة فردية"],
+          "answer": 3,
+          "explain": "$\\tan(-x) = \\sin(-x)/\\cos(-x) = -\\sin x / \\cos x = -\\tan x$, so $\\tan x$ is odd.",
+          "explainAr": "$\\tan(-x) = -\\tan x$، إذن $\\tan x$ دالة فردية.",
           "whyWrong": {
-            "1": "∫ cos(t) dt = +sin(t), not -sin(t) (watch out for the typo in Formula Summary p. 1).",
-            "2": "2t is the derivative of t², not its integral.",
-            "3": "The integral of cos(t) is sin(t), not cos(t)."
+            "0": "$\\sin x$ is odd.",
+            "1": "$\\cot x$ is odd.",
+            "2": "$\\cos x$ is even."
           },
-          "src": { "file": "calculus1-f03", "page": 227 }
+          "src": { "file": "calculus1-f02", "page": 14 }
         },
         {
           "id": "l07-s1-c2",
-          "type": "fill",
-          "q": "In the power rule ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C, we require n ≠ ____.",
-          "qAr": "في التكامل غير المحدود ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C، يُشترط أن يكون n ≠ ____.",
-          "answers": ["-1"],
-          "explain": "If n = -1, the denominator (n + 1) becomes 0, which is undefined.",
-          "explainAr": "إذا كان n = -1 يصبح المقام (n + 1) = 0 وهو غير معرّف.",
-          "src": { "file": "calculus1-f05", "page": 1 }
+          "type": "mcq",
+          "difficulty": 1,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "What does $\\tan x + \\tan(-x)$ equal?",
+          "qAr": "ما قيمة المقدار $\\tan x + \\tan(-x)$؟",
+          "options": ["$2\\tan x$", "$-2\\tan x$", "$0$", "$1$"],
+          "optionsAr": ["$2\\tan x$", "$-2\\tan x$", "$0$", "$1$"],
+          "answer": 2,
+          "explain": "Since $\\tan x$ is odd, $\\tan(-x) = -\\tan x$, so $\\tan x + (-\\tan x) = 0$.",
+          "explainAr": "لأن $\\tan x$ فردية فإن $\\tan(-x) = -\\tan x$، فيكون المجموع $0$.",
+          "whyWrong": {
+            "0": "That would hold if $\\tan x$ were even.",
+            "1": "Incorrect sign.",
+            "3": "Adding opposites gives $0$, not $1$."
+          },
+          "src": { "file": "calculus1-f02", "page": 13 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "Integration by Substitution (u-Substitution)",
-      "ar": "التكامل بالتعويض",
+      "title": "Special Angles & Evaluating Trigonometric Powers",
+      "ar": "الزوايا الخاصة وحساب القوى المثلثية",
       "blocks": [
         {
-          "type": "diagram",
-          "kind": "flow",
-          "title": "Steps for Integration by u-Substitution",
-          "titleAr": "خطوات التكامل بالتعويض (u-Substitution)",
-          "steps": [
-            { "label": "1. Choose u", "detail": "Let u = g(x) be the inner expression (inside parentheses, a radical, or an angle).", "ar": "اختر الدالة الداخلية u = g(x) (ما داخل القوس أو الجذر أو الزاوية)." },
-            { "label": "2. Compute du", "detail": "Differentiate u to get du = g'(x) dx and adjust any missing constant factor.", "ar": "اشتق u لإيجاد du = g'(x) dx واضبط أي معامل عددي ناقص بالضرب والقسمة عليه." },
-            { "label": "3. Integrate w.r.t. u", "detail": "Rewrite the entire integral in terms of u and du, then integrate using basic rules.", "ar": "حوّل التكامل بالكامل بدلالة u و du ثم كامل بالقواعد الأساسية." },
-            { "label": "4. Substitute Back (or Change Limits)", "detail": "For indefinite integrals, substitute x back and add + C; for definite integrals, change the limits to u-values.", "ar": "في غير المحدود أعد التعويض بـ x ولا تنسَ + C؛ وفي المحدود بدّل حدود التكامل إلى قيم u." }
+          "type": "table",
+          "caption": "Exact Trigonometric Values at Special Angles (Radians)",
+          "captionAr": "القيم الدقيقة للدوال المثلثية عند الزوايا الخاصة (بالراديان)",
+          "headers": ["Angle θ", "sin θ", "cos θ", "tan θ"],
+          "rows": [
+            ["$0$", "$0$", "$1$", "$0$"],
+            ["$π/6$ ($30°$)", "$1/2$", "$√3/2$", "$√3/3$"],
+            ["$π/4$ ($45°$)", "$√2/2$", "$√2/2$", "$1$"],
+            ["$π/3$ ($60°$)", "$√3/2$", "$1/2$", "$√3$"],
+            ["$π/2$ ($90°$)", "$1$", "$0$", "undefined"],
+            ["$π$ ($180°$)", "$0$", "$-1$", "$0$"]
           ],
-          "src": { "file": "calculus1-f03", "page": "271-272" }
+          "rowsAr": [
+            ["$0$", "$0$", "$1$", "$0$"],
+            ["$π/6$ ($30°$)", "$1/2$", "$√3/2$", "$√3/3$"],
+            ["$π/4$ ($45°$)", "$√2/2$", "$√2/2$", "$1$"],
+            ["$π/3$ ($60°$)", "$√3/2$", "$1/2$", "$√3$"],
+            ["$π/2$ ($90°$)", "$1$", "$0$", "غير معرّفة"],
+            ["$π$ ($180°$)", "$0$", "$-1$", "$0$"]
+          ],
+          "src": [
+            { "file": "calculus1-f03", "page": "44-45" },
+            { "file": "calculus1-f02", "page": 14 }
+          ]
         },
         {
           "type": "example",
-          "title": "Worked Examples on u-Substitution (Notebook Solutions pp. 227 & 271)",
-          "text": "1) Evaluate: ∫ (5x² + 1)(5x³ + 3x - 8)⁶ dx\nSolution:\nLet u = 5x³ + 3x - 8  ⇒  du = (15x² + 3) dx = 3(5x² + 1) dx  ⇒  (5x² + 1) dx = (1/3) du.\nIntegral = (1/3) ∫ u⁶ du = (1/3) · (u⁷ / 7) + C = (5x³ + 3x - 8)⁷ / 21 + C.\n\n2) Evaluate: ∫ cos(3x + 2) dx\nSolution:\nLet u = 3x + 2  ⇒  du = 3 dx  ⇒  dx = (1/3) du.\nIntegral = (1/3) ∫ cos(u) du = (1/3) sin(u) + C = (1/3) sin(3x + 2) + C.\n\n3) Evaluate: ∫ sin(2x - 4) dx\nSolution:\nLet u = 2x - 4  ⇒  du = 2 dx.\nIntegral = (1/2) ∫ sin(u) du = -(1/2) cos(2x - 4) + C.",
-          "ar": "1) بفرض u = 5x³ + 3x - 8 نحصل على (5x³ + 3x - 8)⁷ / 21 + C.\n2) ∫ cos(3x + 2) dx = (1/3) sin(3x + 2) + C.\n3) ∫ sin(2x - 4) dx = -(1/2) cos(2x - 4) + C.",
-          "src": [
-            { "file": "calculus1-f03", "page": 227 },
-            { "file": "calculus1-f03", "page": 271 }
-          ]
+          "title": "Syllabus Exercises 9, 27, and 29 — Exact Evaluations",
+          "titleAr": "تمارين المقرر 9 و27 و29 — حساب القيم الدقيقة",
+          "text": "**Exercise 9:**\n(a) $\\tan(π/6) = \\sin(π/6)/\\cos(π/6) = (1/2)/(√3/2) = √3/3$\n(b) $\\sec(π) = 1/\\cos(π) = 1/(-1) = -1$\n(c) $\\sec(3π/4) = 1/\\cos(3π/4) = 1/(-√2/2) = -√2$\n(d) $\\csc(π/2) = 1/\\sin(π/2) = 1/1 = 1$\n(e) $\\cot(π/4) = \\cos(π/4)/\\sin(π/4) = 1$\n(f) $\\tan(-π/4) = -\\tan(π/4) = -1$\n\n**Exercise 27:** $\\cos²(π/3) = (\\cos(π/3))² = (1/2)² = 1/4$.\n**Exercise 29:** $\\sin³(π/6) = (\\sin(π/6))³ = (1/2)³ = 1/8$.",
+          "ar": "**تمرين 9:** (a) $√3/3$، (b) $-1$، (c) $-√2$، (d) $1$، (e) $1$، (f) $-1$.\n**تمرين 27:** $\\cos²(π/3) = (1/2)² = 1/4$.\n**تمرين 29:** $\\sin³(π/6) = (1/2)³ = 1/8$.",
+          "explain": "Recall the notation $\\cosⁿ(θ) = (\\cos θ)ⁿ$: evaluate the trigonometric ratio first, then raise the resulting number to the power $n$.",
+          "explainAr": "تذكّر أن $\\cosⁿ(θ) = (\\cos θ)ⁿ$: نحسب قيمة الدالة المثلثية أولاً ثم نرفع الناتج للأس $n$.",
+          "src": { "file": "calculus1-f03", "page": "44-45, 48" }
         }
       ],
       "check": [
         {
           "id": "l07-s2-c1",
           "type": "mcq",
-          "q": "Evaluate ∫ cos(3x + 2) dx (Notebook Solutions p. 271):",
-          "qAr": "ما ناتج التكامل ∫ cos(3x + 2) dx (من حل المذكرة ص271)؟",
-          "options": [
-            "sin(3x + 2) + C",
-            "(1/3) sin(3x + 2) + C",
-            "-(1/3) sin(3x + 2) + C",
-            "3 sin(3x + 2) + C"
-          ],
-          "optionsAr": [
-            "sin(3x + 2) + C",
-            "(1/3) sin(3x + 2) + C",
-            "-(1/3) sin(3x + 2) + C",
-            "3 sin(3x + 2) + C"
-          ],
+          "difficulty": 1,
+          "skill": "recall",
+          "origin": "exam",
+          "q": "Which of the following is FALSE?",
+          "qAr": "أي مما يلي خاطئ؟",
+          "options": ["$\\sin(π/4) = √2/2$", "$\\cos(π/2) = 1$", "$\\tan(π/3) = √3$", "$\\sin(π/6) = 1/2$"],
+          "optionsAr": ["$\\sin(π/4) = √2/2$", "$\\cos(π/2) = 1$", "$\\tan(π/3) = √3$", "$\\sin(π/6) = 1/2$"],
           "answer": 1,
-          "explain": "With u = 3x + 2, dx = (1/3)du, so (1/3) ∫ cos(u) du = (1/3) sin(3x + 2) + C.",
-          "explainAr": "بفرض u = 3x + 2 يكون dx = (1/3)du، ومن ثم (1/3) ∫ cos(u) du = (1/3) sin(3x + 2) + C.",
+          "explain": "$\\cos(π/2) = 0$, NOT $1$ ($\\sin(π/2) = 1$).",
+          "explainAr": "$\\cos(π/2) = 0$ وليس $1$ (بينما $\\sin(π/2) = 1$).",
           "whyWrong": {
-            "0": "Forgot to divide by the derivative of the angle (3).",
-            "2": "The integral of cos is +sin, with a positive sign.",
-            "3": "We multiply by 3 when differentiating, but divide by 3 when integrating."
+            "0": "True: $\\sin(45°) = √2/2$.",
+            "2": "True: $\\tan(60°) = √3$.",
+            "3": "True: $\\sin(30°) = 1/2$."
           },
-          "src": { "file": "calculus1-f03", "page": 271 }
+          "src": { "file": "calculus1-f02", "page": 14 }
         },
         {
           "id": "l07-s2-c2",
-          "type": "mcq",
-          "q": "Evaluate ∫ sin(2x - 4) dx (Notebook Solutions p. 271):",
-          "qAr": "ما ناتج التكامل ∫ sin(2x - 4) dx (من حل المذكرة ص271)؟",
-          "options": [
-            "(1/2) cos(2x - 4) + C",
-            "-(1/2) cos(2x - 4) + C",
-            "-2 cos(2x - 4) + C",
-            "-cos(2x - 4) + C"
-          ],
-          "optionsAr": [
-            "(1/2) cos(2x - 4) + C",
-            "-(1/2) cos(2x - 4) + C",
-            "-2 cos(2x - 4) + C",
-            "-cos(2x - 4) + C"
-          ],
-          "answer": 1,
-          "explain": "With u = 2x - 4, dx = (1/2)du and ∫ sin(u) du = -cos(u), giving -(1/2) cos(2x - 4) + C.",
-          "explainAr": "بفرض u = 2x - 4 يكون dx = (1/2)du وتكامل sin(u) هو -cos(u)، فالناتج -(1/2) cos(2x - 4) + C.",
-          "whyWrong": {
-            "0": "Forgot the minus sign in ∫ sin(u) du = -cos(u).",
-            "2": "Divide by 2 when integrating, do not multiply by 2.",
-            "3": "Forgot the substitution factor 1/2."
-          },
-          "src": { "file": "calculus1-f03", "page": 271 }
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "Evaluate $\\sin³(π/6)$ (Exercise 29) as a fraction: ____.",
+          "qAr": "احسب قيمة $\\sin³(π/6)$ (تمرين 29) على صورة كسر: ____.",
+          "answers": ["1/8", "0.125"],
+          "explain": "$\\sin(π/6) = 1/2$, so $(1/2)³ = 1/8$.",
+          "explainAr": "$\\sin(π/6) = 1/2$، إذن $(1/2)³ = 1/8$.",
+          "src": { "file": "calculus1-f03", "page": 48 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "The Definite Integral & Changing Limits in Substitution",
-      "ar": "التكامل المحدود والتعويض في الحدود",
+      "title": "Fundamental Trigonometric Identities",
+      "ar": "المتطابقات المثلثية الأساسية",
       "blocks": [
         {
-          "type": "def",
-          "term": "Definite Integral & Fundamental Theorem of Calculus",
-          "text": "The definite integral of f on [a, b] is defined as the limit of a Riemann sum ∫ₐᵇ f(x) dx = A_up - A_down (net signed area), and is evaluated via the Fundamental Theorem of Calculus using an antiderivative F(x): ∫ₐᵇ f(x) dx = F(b) - F(a).",
-          "ar": "يُعرّف التكامل المحدود للدالة f على [a, b] كنهاية مجموع ريمان ∫ₐᵇ f(x) dx = A_up - A_down (صافي المساحة)، ويُحسب عملياً عبر النظرية الأساسية للتفاضل والتكامل بإيجاد دالة أصلية F(x) والتعويض: ∫ₐᵇ f(x) dx = F(b) - F(a).",
-          "src": [
-            { "file": "calculus1-f03", "page": 259 },
-            { "file": "calculus1-f03", "page": 272 }
-          ]
-        },
-        {
           "type": "math",
-          "text": "∫ₐᵇ f(x) dx = [ F(x) ]ₐᵇ = F(b) - F(a)   ,   Average Value:  f_avg = [1 / (b - a)] · ∫ₐᵇ f(x) dx",
+          "caption": "Pythagorean Identities (Memorize All Three!)",
+          "captionAr": "متطابقات فيثاغورس المثلثية الثلاث",
+          "text": "1. sin²x + cos²x = 1\n2. 1 + tan²x = sec²x   ⇔   sec²x - tan²x = 1\n3. 1 + cot²x = csc²x   ⇔   csc²x - cot²x = 1",
           "src": [
-            { "file": "calculus1-f03", "page": 272 },
-            { "file": "calculus1-f03", "page": 276 }
+            { "file": "calculus1-f03", "page": 45 },
+            { "file": "calculus1-f02", "page": 14 }
           ]
         },
         {
           "type": "example",
-          "title": "Definite Integrals with u-Substitution & Changed Limits (Notebook Solutions p. 272)",
-          "text": "1) Evaluate: ∫₀¹ (x² + 1)¹⁰ · (2x) dx\nSolution:\nLet u = x² + 1  ⇒  du = 2x dx.\nChange the limits:\n• When x = 0 ⇒ u = 0² + 1 = 1.\n• When x = 1 ⇒ u = 1² + 1 = 2.\nIntegral = ∫₁² u¹⁰ du = [u¹¹ / 11]₁² = (2¹¹ - 1¹¹) / 11 = (2048 - 1) / 11 = 2047 / 11.\n\n2) Evaluate: ∫₂¹⁰ √(y - 1) dy\nSolution:\nLet u = y - 1 ⇒ du = dy.\nNew limits: y = 2 ⇒ u = 1; y = 10 ⇒ u = 9.\nIntegral = ∫₁⁹ u^(1/2) du = [(2/3) u^(3/2)]₁⁹ = (2/3)(27) - (2/3)(1) = 52 / 3.",
-          "ar": "1) بفرض u = x² + 1 تصبح الحدود من 1 إلى 2، والناتج (2¹¹ - 1¹¹)/11 = 2047/11.\n2) بفرض u = y - 1 تصبح الحدود من 1 إلى 9، والناتج (2/3)(27 - 1) = 52/3.",
-          "src": { "file": "calculus1-f03", "page": 272 }
-        },
-        {
-          "type": "note",
-          "variant": "tip",
-          "title": "Symmetry Property on [-a, a]",
-          "text": "When integrating over a symmetric interval [-a, a]: if f is odd, ∫₋ₐᵃ f(x) dx = 0; if f is even, ∫₋ₐᵃ f(x) dx = 2 ∫₀ᵃ f(x) dx.",
-          "ar": "عند التكامل على فترة متماثلة [-a, a]: إذا كانت الدالة فردية (Odd) فإن ∫₋ₐᵃ f(x) dx = 0، وإذا كانت زوجية (Even) فإن ∫₋ₐᵃ f(x) dx = 2 ∫₀ᵃ f(x) dx.",
-          "src": { "file": "calculus1-f03", "page": 276 }
+          "title": "Syllabus Exercise 11(a–d) & Past Exams Q83, Q85, Q86 — Verifying Identities",
+          "titleAr": "تمرين المقرر 11(a–d) وأسئلة الاختبارات Q83 وQ85 وQ86 — إثبات المتطابقات",
+          "text": "**Exercise 11 (Verify each identity):**\n(a) $(1 + \\sin z)(1 - \\sin z) = 1 - \\sin²z = \\cos²z = 1 / \\sec²z$.\n(b) $(\\sec t - 1)(\\sec t + 1) = \\sec²t - 1 = \\tan²t$.\n(c) $\\sec t - \\sin t \\tan t = 1/\\cos t - \\sin²t/\\cos t = (1 - \\sin²t)/\\cos t = \\cos²t/\\cos t = \\cos t$.\n(d) $(\\sec²t - 1)/\\sec²t = \\tan²t / \\sec²t = (\\sin²t/\\cos²t) · \\cos²t = \\sin²t$.\n\n**Past Exams:**\n• Q83: $\\sin x · \\cot x = \\sin x · (\\cos x / \\sin x) = \\cos x$.\n• Q86: $\\csc²x - \\cot²x = 1 = \\sin²x + \\cos²x$.",
+          "ar": "**تمرين 11:** (a) $1/\\sec²z$، (b) $\\tan²t$، (c) $\\cos t$، (d) $\\sin²t$.\n**اختبارات سابقة:** Q83: $\\sin x · \\cot x = \\cos x$؛ وQ86: $\\csc²x - \\cot²x = \\sin²x + \\cos²x = 1$.",
+          "explain": "When simplifying or proving trig identities, convert everything to $\\sin$ and $\\cos$, use difference of squares $(a - b)(a + b) = a² - b²$, and apply the Pythagorean identities.",
+          "explainAr": "عند تبسيط أو إثبات المتطابقات المثلثية، حوّل الدوال إلى $\\sin$ و $\\cos$، واستفد من الفرق بين مربعين ومتطابقات فيثاغورس.",
+          "src": [
+            { "file": "calculus1-f03", "page": 45 },
+            { "file": "calculus1-f02", "page": "13-14" }
+          ]
         }
       ],
       "check": [
         {
           "id": "l07-s3-c1",
           "type": "mcq",
-          "q": "What is the value of the definite integral ∫₂¹⁰ √(y - 1) dy (Notebook Solutions p. 272)?",
-          "qAr": "ما قيمة التكامل المحدود ∫₂¹⁰ √(y - 1) dy (من حل المذكرة ص272)؟",
-          "options": ["26/3", "52/3", "54/3", "18"],
-          "optionsAr": ["26/3", "52/3", "54/3", "18"],
-          "answer": 1,
-          "explain": "With u = y - 1, limits become 1 to 9, giving (2/3)(9^(3/2) - 1^(3/2)) = (2/3)(27 - 1) = 52/3.",
-          "explainAr": "بتعويض u = y - 1 تصبح الحدود من 1 إلى 9، والناتج (2/3)(9^(3/2) - 1^(3/2)) = (2/3)(27 - 1) = 52/3.",
+          "difficulty": 2,
+          "skill": "recall",
+          "origin": "exam",
+          "q": "Which of the following identities is TRUE?",
+          "qAr": "أي من المتطابقات التالية صحيحة؟",
+          "options": ["$\\sin²x - \\cos²x = 1$", "$\\csc²x + \\cot²x = 1$", "$\\sec²x - \\tan²x = 1$", "$\\tan²x + \\cot²x = 1$"],
+          "optionsAr": ["$\\sin²x - \\cos²x = 1$", "$\\csc²x + \\cot²x = 1$", "$\\sec²x - \\tan²x = 1$", "$\\tan²x + \\cot²x = 1$"],
+          "answer": 2,
+          "explain": "From $1 + \\tan²x = \\sec²x$, subtracting $\\tan²x$ gives $\\sec²x - \\tan²x = 1$.",
+          "explainAr": "من $1 + \\tan²x = \\sec²x$ نجد أن $\\sec²x - \\tan²x = 1$.",
           "whyWrong": {
-            "0": "Forgot to multiply (27 - 1) by 2.",
-            "2": "Forgot to subtract the lower limit 1^(3/2) = 1.",
-            "3": "18 = 54/3 comes from ignoring the lower limit."
+            "0": "It is $\\sin²x + \\cos²x = 1$ (plus, not minus).",
+            "1": "It is $\\csc²x - \\cot²x = 1$ (minus, not plus).",
+            "3": "$\\tan x · \\cot x = 1$, not $\\tan²x + \\cot²x = 1$."
           },
-          "src": { "file": "calculus1-f03", "page": 272 }
+          "src": { "file": "calculus1-f02", "page": 14 }
         },
         {
           "id": "l07-s3-c2",
-          "type": "tf",
-          "q": "On a symmetric interval [-a, a], if f is an odd function, then ∫₋ₐᵃ f(x) dx = 0.",
-          "qAr": "في التكامل المحدود على فترة متماثلة [-a, a]، إذا كانت الدالة f فردية فإن ∫₋ₐᵃ f(x) dx = 0.",
-          "answer": true,
-          "explain": "True; the area above the x-axis cancels the equal area below the x-axis for odd functions.",
-          "explainAr": "صحيح؛ المساحة فوق المحور تلغي المساحة المساوية لها تحت المحور في الدوال الفردية.",
-          "whyWrong": "By the symmetry property in Section 4.5 (p. 276), the integral of an odd function over [-a, a] is 0.",
-          "src": { "file": "calculus1-f03", "page": 276 }
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "Simplify $\\sin(x) · \\cot(x)$.",
+          "qAr": "بسّط المقدار $\\sin(x) · \\cot(x)$.",
+          "options": ["$0$", "$\\sec(x)$", "$\\cos(x)$", "$1$"],
+          "optionsAr": ["$0$", "$\\sec(x)$", "$\\cos(x)$", "$1$"],
+          "answer": 2,
+          "explain": "$\\sin x · (\\cos x / \\sin x) = \\cos x$.",
+          "explainAr": "$\\sin x · (\\cos x / \\sin x) = \\cos x$.",
+          "whyWrong": {
+            "0": "The factors cancel to $\\cos x$, not $0$.",
+            "1": "$\\sec x = 1/\\cos x$.",
+            "3": "$\\sin x · \\csc x = 1$, not $\\sin x · \\cot x$."
+          },
+          "src": { "file": "calculus1-f02", "page": 13 }
         }
       ]
     }
@@ -274,291 +260,230 @@
     {
       "type": "list",
       "items": [
-        "Indefinite integration is the inverse of differentiation and always includes the constant of integration + C.",
-        "Power rule: ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C for n ≠ -1.",
-        "∫ sin(u)·u' dx = -cos(u) + C, and ∫ cos(u)·u' dx = +sin(u) + C.",
-        "In u-substitution, choose u and compute du; for definite integrals, change the limits of integration to u-values."
+        "**Six trig functions:** $\\sin t, \\cos t$ have domain $ℝ$, range $[-1, 1]$, period $2π$; $\\tan t, \\cot t$ have period $π$.",
+        "**Parity:** $\\cos t$ and $\\sec t$ are **even**; $\\sin t, \\csc t, \\tan t, \\cot t$ are **odd**.",
+        "**Special angles:** memorize exact values for $0, π/6, π/4, π/3, π/2, π$ and evaluate powers as $(\\sin θ)ⁿ$.",
+        "**Pythagorean identities:** $\\sin²x + \\cos²x = 1$, $\\sec²x - \\tan²x = 1$, $\\csc²x - \\cot²x = 1$."
       ],
       "itemsAr": [
-        "التكامل غير المحدود هو العملية العكسية للاشتقاق ويضاف إليه دائماً ثابت التكامل + C.",
-        "قاعدة القوة: ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C بشرط n ≠ -1.",
-        "تكامل sin(u)·u' هو -cos(u) + C، وتكامل cos(u)·u' هو +sin(u) + C.",
-        "في التكامل بالتعويض نختار u ونوجد du، وفي التكامل المحدود نبدّل حدود التكامل لقيم u."
+        "**الدوال الست:** $\\sin, \\cos$ مجالهما $ℝ$ ومداهما $[-1, 1]$ ودورتهما $2π$، و $\\tan, \\cot$ دورتهما $π$.",
+        "**الزوجية والفردية:** $\\cos, \\sec$ زوجيتان، والأربع الباقية فردية.",
+        "**الزوايا الخاصة:** احفظ القيم الدقيقة عند $0, π/6, π/4, π/3, π/2, π$.",
+        "**متطابقات فيثاغورس:** $\\sin²x + \\cos²x = 1$ و $\\sec²x - \\tan²x = 1$ و $\\csc²x - \\cot²x = 1$."
       ],
-      "src": [
-        { "file": "calculus1-f05", "page": 1 },
-        { "file": "calculus1-f03", "page": "226-272" }
-      ]
+      "src": { "file": "calculus1-f03", "page": "43-48" }
     }
   ],
   "glossary": [
-    { "term": "Antiderivative", "def": "A function F(x) whose derivative equals the given function f(x).", "ar": "الدالة الأصلية: دالة F(x) مشتقتها تساوي الدالة المعطاة f(x).", "src": { "file": "calculus1-f01", "page": 1 } },
-    { "term": "Indefinite Integral", "def": "The family of all antiderivatives of f(x), written ∫ f(x) dx = F(x) + C.", "ar": "التكامل غير المحدود: عائلة جميع الدوال الأصلية للدالة f(x) وتُكتب ∫ f(x) dx = F(x) + C.", "src": { "file": "calculus1-f01", "page": 1 } },
-    { "term": "Constant of Integration", "def": "The arbitrary constant C added at the end of every indefinite integral.", "ar": "ثابت التكامل: الثابت الاختياري C المضاف في نهاية كل تكامل غير محدود.", "src": { "file": "calculus1-f01", "page": 1 } },
-    { "term": "Riemann Sum", "def": "A sum of approximating rectangle areas under a curve whose limit defines the definite integral.", "ar": "مجموع ريمان: مجموع مساحات مستطيلات تقريبية تحت المنحنى يؤول إلى التكامل المحدود.", "src": { "file": "calculus1-f03", "page": 259 } },
-    { "term": "Definite Integral", "def": "A number ∫ₐᵇ f(x) dx representing the net signed area between the curve and the x-axis on [a, b].", "ar": "التكامل المحدود: قيمة عددية ∫ₐᵇ f(x) dx تمثل صافي المساحة بين المنحنى ومحور x على [a, b].", "src": { "file": "calculus1-f03", "page": 259 } }
+    { "term": "Radian Measure", "def": "Angle measure where $π$ radians $= 180°$ and $2π$ radians $= 360°$.", "ar": "قياس الراديان: حيث $π$ راديان $= 180°$.", "src": { "file": "calculus1-f03", "page": 43 } },
+    { "term": "Period", "def": "Smallest positive $p$ with $f(t + p) = f(t)$: $2π$ for $\\sin, \\cos, \\sec, \\csc$ and $π$ for $\\tan, \\cot$.", "ar": "الدورة: أصغر عدد موجب $p$ يحقق $f(t + p) = f(t)$.", "src": { "file": "calculus1-f03", "page": 43 } },
+    { "term": "Pythagorean Identity", "def": "$\\sin²t + \\cos²t = 1$, together with its $\\sec/\\tan$ and $\\csc/\\cot$ forms.", "ar": "متطابقة فيثاغورس: $\\sin²t + \\cos²t = 1$ وصورتاها المكافئتان.", "src": { "file": "calculus1-f03", "page": 44 } },
+    { "term": "Cofunction Identity", "def": "Identities relating complementary angles: $\\cos(π/2 - x) = \\sin x$ and $\\sin(π/2 - x) = \\cos x$.", "ar": "متطابقة الزوايا المتتامة: $\\cos(π/2 - x) = \\sin x$.", "src": { "file": "calculus1-f02", "page": 14 } },
+    { "term": "Reciprocal Functions", "def": "$\\sec t = 1/\\cos t$, $\\csc t = 1/\\sin t$, and $\\cot t = 1/\\tan t$.", "ar": "دوال المقلوب: $\\sec$ مقلوب $\\cos$، و $\\csc$ مقلوب $\\sin$، و $\\cot$ مقلوب $\\tan$.", "src": { "file": "calculus1-f03", "page": 44 } },
+    { "term": "Even / Odd Trig Parity", "def": "$\\cos(-t) = \\cos t$ (even) and $\\sin(-t) = -\\sin t$ (odd).", "ar": "الزوجية والفردية المثلثية: $\\cos$ زوجية و $\\sin$ فردية.", "src": { "file": "calculus1-f03", "page": 43 } }
   ],
   "dontForget": [
-    { "text": "Never forget to write the constant of integration (+ C) at the end of every indefinite integral.", "ar": "لا تنسَ كتابة ثابت التكامل (+ C) في نهاية كل تكامل غير محدود.", "src": { "file": "calculus1-f01", "page": 1 } },
-    { "text": "Remember the correction: ∫ cos(u)·u' dx = +sin(u) + C (positive, NOT negative as mistakenly printed in Formula Summary p. 1).", "ar": "تذكر التصحيح: ∫ cos(u)·u' dx = +sin(u) + C (موجبة وليست سالبة كما ورد سهواً في ملخص القوانين ص1).", "src": { "file": "calculus1-f03", "page": 227 } },
-    { "text": "When using substitution in a definite integral, either change the limits to u-values or substitute x back before evaluating.", "ar": "عند التعويض في التكامل المحدود، إما أن تبدّل حدود التكامل إلى قيم u أو تعيد u إلى x قبل التعويض بالحدود الأصلية.", "src": { "file": "calculus1-f03", "page": 272 } }
+    { "text": "Always use **radians** in Calculus 1 ($π = 180°$, $π/2 = 90°$, $π/3 = 60°$, $π/4 = 45°$, $π/6 = 30°$).", "ar": "استخدم **الراديان** دائماً في التفاضل والتكامل ($π = 180°$).", "src": { "file": "calculus1-f03", "page": 43 } },
+    { "text": "Only $\\cos x$ and $\\sec x$ are even; $\\sin x, \\csc x, \\tan x, \\cot x$ are all odd.", "ar": "فقط $\\cos x$ و $\\sec x$ زوجيتان، أما باقي الدوال المثلثية الأربع ففردية.", "src": { "file": "calculus1-f02", "page": 14 } },
+    { "text": "Do not swap $\\sec$ and $\\csc$: $\\sec x = 1/\\cos x$ and $\\csc x = 1/\\sin x$.", "ar": "لا تخلط بين $\\sec$ و $\\csc$: فـ $\\sec$ مقلوب $\\cos$ و $\\csc$ مقلوب $\\sin$.", "src": { "file": "calculus1-f03", "page": 44 } },
+    { "text": "Both $\\sec²x - \\tan²x$ and $\\csc²x - \\cot²x$ equal $1 = \\sin²x + \\cos²x$.", "ar": "كل من $\\sec²x - \\tan²x$ و $\\csc²x - \\cot²x$ يساوي $1 = \\sin²x + \\cos²x$.", "src": { "file": "calculus1-f02", "page": 14 } }
   ],
   "questions": [
     {
       "id": "l07-q01",
       "type": "mcq",
-      "q": "Evaluate ∫ (x¹⁰⁰ + x⁹⁹) dx (Notebook Solutions p. 226):",
-      "qAr": "ما ناتج التكامل ∫ (x¹⁰⁰ + x⁹⁹) dx (من حل المذكرة ص226)؟",
-      "options": [
-        "100x⁹⁹ + 99x⁹⁸ + C",
-        "x¹⁰¹/101 + x¹⁰⁰/100 + C",
-        "x¹⁰¹ + x¹⁰⁰ + C",
-        "x⁹⁹/99 + x⁹⁸/98 + C"
-      ],
-      "optionsAr": [
-        "100x⁹⁹ + 99x⁹⁸ + C",
-        "x¹⁰¹/101 + x¹⁰⁰/100 + C",
-        "x¹⁰¹ + x¹⁰⁰ + C",
-        "x⁹⁹/99 + x⁹⁸/98 + C"
-      ],
+      "difficulty": 2,
+      "skill": "recall",
+      "origin": "exam",
+      "q": "Which of the following is TRUE?",
+      "qAr": "أي مما يلي صحيح؟",
+      "options": ["$\\csc²x + \\cot²x = \\sin²x + \\cos²x$", "$\\csc²x - \\cot²x = \\sin²x + \\cos²x$", "$\\csc²x + \\cot²x = \\sin²x - \\cos²x$", "$\\csc²x - \\cot²x = \\sin²x - \\cos²x$"],
+      "optionsAr": ["$\\csc²x + \\cot²x = \\sin²x + \\cos²x$", "$\\csc²x - \\cot²x = \\sin²x + \\cos²x$", "$\\csc²x + \\cot²x = \\sin²x - \\cos²x$", "$\\csc²x - \\cot²x = \\sin²x - \\cos²x$"],
       "answer": 1,
-      "explain": "Applying the power rule ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C to each term gives x¹⁰¹/101 + x¹⁰⁰/100 + C.",
-      "explainAr": "بتطبيق قاعدة القوة ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C على كل حد نحصل على x¹⁰¹/101 + x¹⁰⁰/100 + C.",
+      "explain": "Both sides equal $1$: $\\csc²x - \\cot²x = 1$ and $\\sin²x + \\cos²x = 1$.",
+      "explainAr": "كلا الطرفين يساوي $1$: $\\csc²x - \\cot²x = 1$ و $\\sin²x + \\cos²x = 1$.",
       "whyWrong": {
-        "0": "This is the derivative, not the integral.",
-        "2": "Forgot to divide by the new exponents (101 and 100).",
-        "3": "Subtracted 1 from the exponent instead of adding 1."
+        "0": "$\\csc²x + \\cot²x ≠ 1$.",
+        "2": "Neither side equals $1$.",
+        "3": "$\\sin²x - \\cos²x = -\\cos(2x) ≠ 1$."
       },
-      "src": { "file": "calculus1-f03", "page": 226 }
+      "src": { "file": "calculus1-f02", "page": 14 }
     },
     {
       "id": "l07-q02",
       "type": "mcq",
-      "q": "Evaluate ∫ (3/x² - 2/x³) dx (Notebook Solutions p. 226):",
-      "qAr": "ما ناتج التكامل ∫ (3/x² - 2/x³) dx (من حل المذكرة ص226)؟",
-      "options": [
-        "-3/x + 1/x² + C",
-        "3/x - 1/x² + C",
-        "-3/x - 1/x² + C",
-        "-6/x³ + 6/x⁴ + C"
-      ],
-      "optionsAr": [
-        "-3/x + 1/x² + C",
-        "3/x - 1/x² + C",
-        "-3/x - 1/x² + C",
-        "-6/x³ + 6/x⁴ + C"
-      ],
-      "answer": 0,
-      "explain": "Rewrite as ∫ (3x⁻² - 2x⁻³) dx = 3(x⁻¹ / -1) - 2(x⁻² / -2) + C = -3/x + 1/x² + C.",
-      "explainAr": "نكتبها ∫ (3x⁻² - 2x⁻³) dx = 3(x⁻¹ / -1) - 2(x⁻² / -2) + C = -3/x + 1/x² + C.",
+      "difficulty": 2,
+      "skill": "understanding",
+      "origin": "exam",
+      "q": "Which of the following is TRUE?",
+      "qAr": "أي من المتطابقات التالية صحيحة؟",
+      "options": ["$\\sin(2π - x) = \\sin x$", "$\\sin(2π + x) = \\cos x$", "$\\sin(2π - x) = -\\sin x$", "$\\sin(2π + x) = -\\cos x$"],
+      "optionsAr": ["$\\sin(2π - x) = \\sin x$", "$\\sin(2π + x) = \\cos x$", "$\\sin(2π - x) = -\\sin x$", "$\\sin(2π + x) = -\\cos x$"],
+      "answer": 2,
+      "explain": "By period $2π$ and oddness of $\\sin$: $\\sin(2π - x) = \\sin(-x) = -\\sin x$.",
+      "explainAr": "بدورية $2π$ وفردية $\\sin$: $\\sin(2π - x) = \\sin(-x) = -\\sin x$.",
       "whyWrong": {
-        "1": "Sign errors when dividing by -1 and -2.",
-        "2": "-2 / -2 = +1, not -1.",
-        "3": "This is the derivative, not the integral."
+        "0": "Missed the negative sign from $\\sin(-x) = -\\sin x$.",
+        "1": "$\\sin(2π + x) = \\sin x$, not $\\cos x$.",
+        "3": "$\\sin(2π + x) = \\sin x$."
       },
-      "src": { "file": "calculus1-f03", "page": 226 }
+      "src": { "file": "calculus1-f02", "page": 14 }
     },
     {
       "id": "l07-q03",
       "type": "mcq",
-      "q": "Evaluate ∫ (2x + 1)³ · 2 dx (Notebook Solutions p. 227):",
-      "qAr": "ما ناتج التكامل ∫ (2x + 1)³ · 2 dx (من حل المذكرة ص227)؟",
-      "options": [
-        "(2x + 1)⁴ / 4 + C",
-        "(2x + 1)⁴ / 8 + C",
-        "(2x + 1)⁴ + C",
-        "6(2x + 1)² + C"
-      ],
-      "optionsAr": [
-        "(2x + 1)⁴ / 4 + C",
-        "(2x + 1)⁴ / 8 + C",
-        "(2x + 1)⁴ + C",
-        "6(2x + 1)² + C"
-      ],
-      "answer": 0,
-      "explain": "With u = 2x + 1, du = 2 dx is already present, so ∫ u³ du = u⁴/4 + C = (2x + 1)⁴ / 4 + C.",
-      "explainAr": "بفرض u = 2x + 1 فإن du = 2 dx متوفرة بالكامل، إذن ∫ u³ du = u⁴/4 + C = (2x + 1)⁴ / 4 + C.",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "exam",
+      "q": "Which of the following is TRUE?",
+      "qAr": "أي مما يلي صحيح؟",
+      "options": ["$\\cos(π/2 + x) = \\sin x$", "$\\cos(π/2 + x) = \\cos x$", "$\\cos(π/2 - x) = \\sin x$", "$\\cos(π/2 - x) = \\cos x$"],
+      "optionsAr": ["$\\cos(π/2 + x) = \\sin x$", "$\\cos(π/2 + x) = \\cos x$", "$\\cos(π/2 - x) = \\sin x$", "$\\cos(π/2 - x) = \\cos x$"],
+      "answer": 2,
+      "explain": "By the cofunction identity, $\\cos(π/2 - x) = \\sin x$.",
+      "explainAr": "بمتطابقة الزوايا المتتامة: $\\cos(π/2 - x) = \\sin x$.",
       "whyWrong": {
-        "1": "The factor 2 is already inside the integral as du; do not divide by 2 again.",
-        "2": "Forgot to divide by the new exponent 4.",
-        "3": "Differentiated instead of integrating."
+        "0": "$\\cos(π/2 + x) = -\\sin x$.",
+        "1": "Shifting by $π/2$ changes $\\cos$ to $±\\sin$.",
+        "3": "Confused with $\\cos(2π - x) = \\cos x$."
       },
-      "src": { "file": "calculus1-f03", "page": 227 }
+      "src": { "file": "calculus1-f02", "page": 14 }
     },
     {
       "id": "l07-q04",
       "type": "mcq",
-      "q": "Evaluate the definite integral ∫₀¹ (x² + 1)¹⁰ · (2x) dx (Notebook Solutions p. 272):",
-      "qAr": "ما قيمة التكامل المحدود ∫₀¹ (x² + 1)¹⁰ · (2x) dx (من حل المذكرة ص272)؟",
-      "options": ["2048 / 11", "2047 / 11", "1023 / 11", "1 / 11"],
-      "optionsAr": ["2048 / 11", "2047 / 11", "1023 / 11", "1 / 11"],
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Evaluate $\\sec(3π/4)$ (Exercise 9c).",
+      "qAr": "احسب قيمة $\\sec(3π/4)$ (تمرين 9c).",
+      "options": ["$√2$", "$-√2$", "$-√2/2$", "$1$"],
+      "optionsAr": ["$√2$", "$-√2$", "$-√2/2$", "$1$"],
       "answer": 1,
-      "explain": "With u = x² + 1, the limits become 1 to 2, giving (2¹¹ - 1¹¹)/11 = (2048 - 1)/11 = 2047/11.",
-      "explainAr": "بفرض u = x² + 1 تصبح الحدود من 1 إلى 2، فيكون الناتج (2¹¹ - 1¹¹)/11 = (2048 - 1)/11 = 2047/11.",
+      "explain": "$\\cos(3π/4) = -√2/2$, so $\\sec(3π/4) = 1/(-√2/2) = -√2$.",
+      "explainAr": "$\\cos(3π/4) = -√2/2$، إذن $\\sec(3π/4) = -√2$.",
       "whyWrong": {
-        "0": "Forgot to subtract the lower limit 1¹¹/11 = 1/11.",
-        "2": "2¹¹ = 2048, not 1024.",
-        "3": "Did not evaluate at the upper limit u = 2."
+        "0": "In Quadrant II, cosine and secant are negative.",
+        "2": "That is $\\cos(3π/4)$, not $\\sec(3π/4)$.",
+        "3": "Incorrect value."
       },
-      "src": { "file": "calculus1-f03", "page": 272 }
+      "src": { "file": "calculus1-f03", "page": 44 }
     },
     {
       "id": "l07-q05",
-      "type": "mcq",
-      "q": "Evaluate ∫ (5x² + 1)(5x³ + 3x - 8)⁶ dx (Notebook Solutions p. 227):",
-      "qAr": "ما ناتج التكامل ∫ (5x² + 1)(5x³ + 3x - 8)⁶ dx (من حل المذكرة ص227)؟",
-      "options": [
-        "(5x³ + 3x - 8)⁷ / 7 + C",
-        "(5x³ + 3x - 8)⁷ / 21 + C",
-        "3(5x³ + 3x - 8)⁷ / 7 + C",
-        "(5x³ + 3x - 8)⁷ / 3 + C"
-      ],
-      "optionsAr": [
-        "(5x³ + 3x - 8)⁷ / 7 + C",
-        "(5x³ + 3x - 8)⁷ / 21 + C",
-        "3(5x³ + 3x - 8)⁷ / 7 + C",
-        "(5x³ + 3x - 8)⁷ / 3 + C"
-      ],
-      "answer": 1,
-      "explain": "u = 5x³ + 3x - 8 ⇒ du = 3(5x² + 1) dx, so multiply by 1/3 and divide by 7: (1/3)(u⁷/7) = u⁷/21 + C.",
-      "explainAr": "u = 5x³ + 3x - 8 ⇒ du = 3(5x² + 1) dx، لذا نضرب في 1/3 ثم نقسم على 7: (1/3)(u⁷/7) = u⁷/21 + C.",
-      "whyWrong": {
-        "0": "Forgot the substitution factor 1/3.",
-        "2": "Multiply by 1/3, not by 3.",
-        "3": "Forgot to divide by the new exponent 7."
-      },
-      "src": { "file": "calculus1-f03", "page": 227 }
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "The period of $\\tan t$ is $2π$.",
+      "qAr": "دورة الدالة $\\tan t$ تساوي $2π$.",
+      "answer": false,
+      "explain": "False: the period of $\\tan t$ (and $\\cot t$) is $π$, whereas $\\sin t$ and $\\cos t$ have period $2π$.",
+      "explainAr": "خطأ: دورة $\\tan t$ (و $\\cot t$) هي $π$، بينما دورة $\\sin t$ و $\\cos t$ هي $2π$.",
+      "whyWrong": "$\\tan(t + π) = \\tan t$.",
+      "src": { "file": "calculus1-f03", "page": 43 }
     },
     {
       "id": "l07-q06",
-      "type": "mcq",
-      "q": "Evaluate the definite integral ∫₋₁⁰ √(x³ + 1) · (3x²) dx (Notebook Solutions p. 272):",
-      "qAr": "ما قيمة التكامل المحدود ∫₋₁⁰ √(x³ + 1) · (3x²) dx (من حل المذكرة ص272)؟",
-      "options": ["2/3", "3/2", "1/3", "0"],
-      "optionsAr": ["2/3", "3/2", "1/3", "0"],
-      "answer": 0,
-      "explain": "With u = x³ + 1 ⇒ du = 3x² dx; x = -1 gives u = 0 and x = 0 gives u = 1, so ∫₀¹ u^(1/2) du = [(2/3)u^(3/2)]₀¹ = 2/3.",
-      "explainAr": "بفرض u = x³ + 1 ⇒ du = 3x² dx، وعند x = -1 تكون u = 0، وعند x = 0 تكون u = 1، فالتكامل ∫₀¹ u^(1/2) du = [(2/3)u^(3/2)]₀¹ = 2/3.",
-      "whyWrong": {
-        "1": "The reciprocal of 3/2 is 2/3, not 3/2.",
-        "2": "Integrating u^(1/2) gives a factor of 2/3, not 1/3.",
-        "3": "The upper limit yields 2/3, not 0."
-      },
-      "src": { "file": "calculus1-f03", "page": 272 }
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "The identity $\\sec t - \\sin t \\tan t = \\cos t$ (Exercise 11c) is valid wherever $\\cos t ≠ 0$.",
+      "qAr": "المتطابقة $\\sec t - \\sin t \\tan t = \\cos t$ (تمرين 11c) صحيحة حيثما $\\cos t ≠ 0$.",
+      "answer": true,
+      "explain": "True: $1/\\cos t - \\sin²t/\\cos t = (1 - \\sin²t)/\\cos t = \\cos²t/\\cos t = \\cos t$.",
+      "explainAr": "صحيح: $1/\\cos t - \\sin²t/\\cos t = \\cos²t/\\cos t = \\cos t$.",
+      "whyWrong": "Rewrite $\\sec t = 1/\\cos t$ and $\\tan t = \\sin t/\\cos t$ and combine fractions.",
+      "src": { "file": "calculus1-f03", "page": 45 }
     },
     {
       "id": "l07-q07",
-      "type": "tf",
-      "q": "The correct rule for integrating cosine is ∫ cos(u) · u' dx = sin(u) + C.",
-      "qAr": "القاعدة الصحيحة لتكامل جيب التمام هي ∫ cos(u) · u' dx = sin(u) + C.",
-      "answer": true,
-      "explain": "True; because the derivative of sin(u) + C is +cos(u) · u'.",
-      "explainAr": "صحيح؛ لأن مشتقة sin(u) + C هي cos(u) · u'.",
-      "whyWrong": "The minus sign in Formula Summary p. 1 is a typo; the correct result is +sin(u) + C as proven in Notebook Solutions.",
-      "src": { "file": "calculus1-f03", "page": 271 }
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Evaluate $\\cos²(π/3)$ (Exercise 27) as a fraction: ____.",
+      "qAr": "احسب قيمة $\\cos²(π/3)$ (تمرين 27) على صورة كسر: ____.",
+      "answers": ["1/4", "0.25"],
+      "explain": "$\\cos(π/3) = 1/2$, so $\\cos²(π/3) = (1/2)² = 1/4$.",
+      "explainAr": "$\\cos(π/3) = 1/2$، إذن $\\cos²(π/3) = 1/4$.",
+      "src": { "file": "calculus1-f03", "page": 48 }
     },
     {
       "id": "l07-q08",
-      "type": "tf",
-      "q": "The value of a definite integral ∫ₐᵇ f(x) dx includes the arbitrary constant of integration + C.",
-      "qAr": "قيمة التكامل المحدود ∫ₐᵇ f(x) dx تحتوي على ثابت التكامل الاختياري + C.",
-      "answer": false,
-      "explain": "False; a definite integral evaluates to a specific real number F(b) - F(a), where C cancels out.",
-      "explainAr": "خطأ؛ التكامل المحدود يعطي عدداً حقيقياً محدداً F(b) - F(a) حيث يُلغى الثابت C بالطرح.",
-      "whyWrong": "The constant + C appears only in indefinite integrals.",
-      "src": { "file": "calculus1-f03", "page": 272 }
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "Evaluate $\\sec(π)$ (Exercise 9b): ____.",
+      "qAr": "احسب قيمة $\\sec(π)$ (تمرين 9b): ____.",
+      "answers": ["-1"],
+      "explain": "$\\sec(π) = 1 / \\cos(π) = 1 / (-1) = -1$.",
+      "explainAr": "$\\sec(π) = 1 / \\cos(π) = -1$.",
+      "src": { "file": "calculus1-f03", "page": 44 }
     },
     {
       "id": "l07-q09",
-      "type": "fill",
-      "q": "The indefinite integral of a constant ∫ k dx equals ____.",
-      "qAr": "تكامل الدالة الثابتة ∫ k dx يساوي ____.",
-      "answers": ["kx + C", "k·x + C", "kx+C"],
-      "explain": "The derivative of kx + C with respect to x is k.",
-      "explainAr": "مشتقة kx + C بالنسبة إلى x هي k.",
-      "src": { "file": "calculus1-f05", "page": 1 }
+      "type": "match",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Match each expression from Exercise 11 with its simplified form:",
+      "qAr": "طابق كل مقدار من تمرين 11 مع صورته المبسطة:",
+      "pairs": [
+        { "left": "$(1 + \\sin z)(1 - \\sin z)$ (11a)", "right": "$1 / \\sec²z$ (i.e., $\\cos²z$)" },
+        { "left": "$(\\sec t - 1)(\\sec t + 1)$ (11b)", "right": "$\\tan²t$" },
+        { "left": "$\\sec t - \\sin t \\tan t$ (11c)", "right": "$\\cos t$" },
+        { "left": "$(\\sec²t - 1)/\\sec²t$ (11d)", "right": "$\\sin²t$" }
+      ],
+      "explain": "All four identities follow from difference of squares and the Pythagorean identities.",
+      "explainAr": "جميع المتطابقات الأربع تنتج من الفرق بين مربعين ومتطابقات فيثاغورس.",
+      "src": { "file": "calculus1-f03", "page": 45 }
     },
     {
       "id": "l07-q10",
-      "type": "fill",
-      "q": "The average value of f on [a, b] is given by [1 / (____)] · ∫ₐᵇ f(x) dx.",
-      "qAr": "القيمة المتوسطة للدالة f على الفترة [a, b] تُحسب بالصيغة [1 / (____)] · ∫ₐᵇ f(x) dx.",
-      "answers": ["b - a"],
-      "explain": "By Section 4.5 (p. 276), the average value is the definite integral divided by the interval length (b - a).",
-      "explainAr": "وفق Section 4.5 (ص276)، القيمة المتوسطة تساوي التكامل المحدود مقسوماً على طول الفترة (b - a).",
-      "src": { "file": "calculus1-f03", "page": 276 }
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Order the steps to verify $(\\sec²t - 1)/\\sec²t = \\sin²t$ (Exercise 11d):",
+      "qAr": "رتّب خطوات إثبات المتطابقة $(\\sec²t - 1)/\\sec²t = \\sin²t$ (تمرين 11d):",
+      "items": [
+        "Replace $\\sec²t - 1$ using the Pythagorean identity: $\\tan²t / \\sec²t$",
+        "Rewrite in terms of sine and cosine: $(\\sin²t / \\cos²t) / (1 / \\cos²t)$",
+        "Multiply by the reciprocal of the denominator: $(\\sin²t / \\cos²t) · \\cos²t$",
+        "Cancel $\\cos²t$ to obtain $\\sin²t$"
+      ],
+      "explain": "Apply $\\sec²t - 1 = \\tan²t$, express in terms of $\\sin$ and $\\cos$, and cancel $\\cos²t$.",
+      "explainAr": "نعوض بـ $\\tan²t$ ثم نحول إلى $\\sin$ و $\\cos$ ونختصر $\\cos²t$.",
+      "src": { "file": "calculus1-f03", "page": 45 }
     },
     {
       "id": "l07-q11",
-      "type": "match",
-      "q": "Match each English Calculus term with its definition:",
-      "qAr": "طابق كل مصطلح إنجليزي من ملف أهم كلمات التفاضل وحل المذكرة بمعناه العربي:",
-      "pairs": [
-        { "left": "Antiderivative", "right": "A function F(x) with F'(x) = f(x)" },
-        { "left": "Indefinite integral", "right": "Family of all antiderivatives F(x) + C" },
-        { "left": "Constant of integration", "right": "The arbitrary constant C" },
-        { "left": "Definite integral", "right": "Net signed area ∫ₐᵇ f(x) dx = F(b) - F(a)" }
-      ],
-      "explain": "These four terms are the key vocabulary for reading integration problems.",
-      "explainAr": "هذه المصطلحات الأربعة هي مفاتيح قراءة مسائل التكامل في المنهج.",
-      "src": [
-        { "file": "calculus1-f01", "page": 1 },
-        { "file": "calculus1-f03", "page": 259 }
-      ]
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain how to derive the two additional Pythagorean identities ($1 + \\tan²x = \\sec²x$ and $1 + \\cot²x = \\csc²x$) from $\\sin²x + \\cos²x = 1$.",
+      "qAr": "اشرح كيف نشتق متطابقتي فيثاغورس ($1 + \\tan²x = \\sec²x$ و $1 + \\cot²x = \\csc²x$) من $\\sin²x + \\cos²x = 1$.",
+      "answer": "Divide every term of sin²x + cos²x = 1 by cos²x to get tan²x + 1 = sec²x. Divide every term of sin²x + cos²x = 1 by sin²x to get 1 + cot²x = csc²x.",
+      "answerAr": "بقسمة جميع حدود sin²x + cos²x = 1 على cos²x نحصل على tan²x + 1 = sec²x، وبقسمتها على sin²x نحصل على 1 + cot²x = csc²x.",
+      "keywords": ["divide", "cos²x", "sin²x", "tan²x", "cot²x"],
+      "explain": "Dividing $\\sin²x + \\cos²x = 1$ by $\\cos²x$ or $\\sin²x$ immediately produces the other two Pythagorean identities so you never have to guess their signs.",
+      "explainAr": "القسمة على $\\cos²x$ أو $\\sin²x$ تعطيك المتطابقتين الأخريين فوراً دون احتمال خطأ في الإشارة.",
+      "src": { "file": "calculus1-f03", "page": 45 }
     },
     {
       "id": "l07-q12",
-      "type": "order",
-      "q": "Arrange the steps to evaluate the definite integral ∫₂¹⁰ √(y - 1) dy by substitution:",
-      "qAr": "رتّب خطوات حساب التكامل المحدود بالتعويض ∫₂¹⁰ √(y - 1) dy:",
-      "items": [
-        "Set u = y - 1 and compute du = dy",
-        "Change the limits: y = 2 ⇒ u = 1, and y = 10 ⇒ u = 9",
-        "Integrate with respect to u: ∫₁⁹ u^(1/2) du = [(2/3) u^(3/2)]₁⁹",
-        "Evaluate at upper and lower limits: (2/3)(27) - (2/3)(1) = 52/3"
-      ],
-      "explain": "Changing the limits with substitution avoids needing to convert back to y.",
-      "explainAr": "تبديل الحدود مع التعويض يغني عن الرجوع إلى المتغير الأصلي y.",
-      "src": { "file": "calculus1-f03", "page": 272 }
-    },
-    {
-      "id": "l07-q13",
-      "type": "short",
-      "q": "What is the relationship between an antiderivative F(x) and the indefinite integral ∫ f(x) dx, and why do we add + C?",
-      "qAr": "ما العلاقة بين الدالة الأصلية F(x) والتكامل غير المحدود ∫ f(x) dx، ولماذا نضيف ثابت التكامل C؟",
-      "answer": "An antiderivative F(x) satisfies F'(x) = f(x), and the indefinite integral represents all antiderivatives as F(x) + C; we add C because the derivative of any constant is 0.",
-      "answerAr": "الدالة الأصلية F(x) تحقق F'(x) = f(x)، والتكامل غير المحدود يمثل جميع الدوال الأصلية بصورة F(x) + C؛ ونضيف C لأن مشتقة أي عدد ثابت تساوي صفراً.",
-      "keywords": ["F'(x) = f(x)", "constant", "derivative", "zero", "C"],
-      "explain": "The indefinite integral represents an entire family of functions differing only by a constant.",
-      "explainAr": "التكامل غير المحدود يعبر عن عائلة كاملة من الدوال تختلف عن بعضها بثابت فقط.",
-      "src": { "file": "calculus1-f01", "page": 1 }
-    },
-    {
-      "id": "l07-q14",
       "type": "mcq",
-      "q": "Evaluate ∫ (4x⁵ - x³) dx (Notebook Solutions p. 226):",
-      "qAr": "ما ناتج التكامل ∫ (4x⁵ - x³) dx (من حل المذكرة ص226)؟",
-      "options": [
-        "(2/3)x⁶ - (1/4)x⁴ + C",
-        "20x⁴ - 3x² + C",
-        "4x⁶ - x⁴ + C",
-        "(4/5)x⁶ - (1/3)x⁴ + C"
-      ],
-      "optionsAr": [
-        "(2/3)x⁶ - (1/4)x⁴ + C",
-        "20x⁴ - 3x² + C",
-        "4x⁶ - x⁴ + C",
-        "(4/5)x⁶ - (1/3)x⁴ + C"
-      ],
-      "answer": 0,
-      "explain": "4(x⁶/6) - x⁴/4 + C = (2/3)x⁶ - (1/4)x⁴ + C.",
-      "explainAr": "4(x⁶/6) - x⁴/4 + C = (2/3)x⁶ - (1/4)x⁴ + C.",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "What is the exact value of $\\tan(π/6)$ (Exercise 9a)?",
+      "qAr": "ما القيمة الدقيقة لـ $\\tan(π/6)$ (تمرين 9a)؟",
+      "options": ["$√3$", "$√3/3$", "$1/2$", "$√3/2$"],
+      "optionsAr": ["$√3$", "$√3/3$", "$1/2$", "$√3/2$"],
+      "answer": 1,
+      "explain": "$\\tan(π/6) = \\sin(π/6)/\\cos(π/6) = (1/2)/(√3/2) = 1/√3 = √3/3$.",
+      "explainAr": "$\\tan(π/6) = (1/2)/(√3/2) = 1/√3 = √3/3$.",
       "whyWrong": {
-        "1": "This is the derivative, not the integral.",
-        "2": "Forgot to divide by the new exponents 6 and 4.",
-        "3": "Divide by the new exponent (n + 1), not the old exponent n."
+        "0": "$√3$ is $\\tan(π/3)$, not $\\tan(π/6)$.",
+        "2": "$1/2$ is $\\sin(π/6)$.",
+        "3": "$√3/2$ is $\\cos(π/6)$."
       },
-      "src": { "file": "calculus1-f03", "page": 226 }
+      "src": { "file": "calculus1-f03", "page": 44 }
     }
   ]
 }

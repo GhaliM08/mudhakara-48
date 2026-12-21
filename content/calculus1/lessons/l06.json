@@ -1,207 +1,251 @@
 {
   "id": "l06",
-  "unitId": "u3",
-  "title": "Applications of Derivatives: Extrema, Monotonicity, Concavity & MVT",
-  "ar": "تطبيقات الاشتقاق: القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة",
+  "subjectId": "calculus1",
+  "unitId": "u1",
+  "title": "0.6 Operations on Functions",
+  "ar": "0.6 العمليات على الدوال",
   "intro": [
     {
       "type": "p",
-      "text": "This lesson uses the first and second derivatives to analyze function behavior: identifying critical points and absolute extrema on a closed interval, finding increasing and decreasing intervals (monotonicity), determining concavity and inflection points, and applying the Mean Value Theorem (MVT).",
-      "ar": "يوظّف هذا الدرس المشتقة الأولى والثانية لدراسة سلوك الدوال: تحديد النقاط الحرجة وإيجاد القيم العظمى والصغرى المطلقة على فترة مغلقة، فترات التزايد والتناقص (Monotonicity)، فترات التقعر لأعلى ولأسفل ونقاط الانقلاب (Concavity & Inflection Points)، وأخيراً نظرية القيمة المتوسطة (Mean Value Theorem).",
-      "src": { "file": "calculus1-f04", "page": "16-21" }
+      "text": "Section 0.6 (Purcell Calculus, 9th Ed.) shows how to build new functions from existing ones via sums, differences, products, quotients, and composition $(f ∘ g)(x) = f(g(x))$, how to find their domains, how to decompose composite functions, and how to translate graphs horizontally and vertically.",
+      "ar": "يوضح القسم 0.6 (بورسيل التفاضل والتكامل، الطبعة التاسعة) كيفية تكوين دوال جديدة عبر الجمع والطرح والضرب والقسمة والتركيب $(f ∘ g)(x) = f(g(x))$، وإيجاد مجالاتها، وتفكيك الدوال المركبة، وإزاحة المنحنيات أفقياً ورأسياً.",
+      "src": [
+        { "file": "calculus1-f07", "page": 3 },
+        { "file": "calculus1-f03", "page": "37-39" }
+      ]
+    },
+    {
+      "type": "note",
+      "variant": "important",
+      "title": "Required Syllabus Scope (MTH1101T / MTH1141T)",
+      "titleAr": "المقرر الرسمي المطلوب (MTH1101T / MTH1141T)",
+      "text": "Only the following items from Section 0.6 are required:\n• **Examples:** 1, 2, 3, and 4.\n• **Exercises:** 1, 11, and 15.",
+      "ar": "المطلوب رسمياً في القسم 0.6 فقط:\n• **الأمثلة:** 1، 2، 3، و4.\n• **التمارين:** 1، 11، و15.",
+      "src": { "file": "calculus1-f07", "page": 3 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "Critical Points & Absolute Maxima and Minima",
-      "ar": "النقاط الحرجة والقيم العظمى والصغرى",
+      "title": "Sums, Differences, Products, Quotients & Domains",
+      "ar": "جمع وطرح وضرب وقسمة الدوال ومجالاتها",
       "blocks": [
         {
-          "type": "def",
-          "term": "Critical Points",
-          "text": "Candidate points for absolute maxima or minima on a closed interval [a, b], divided into three types:\n1) Endpoints: x = a and x = b.\n2) Stationary Points: where f'(x) = 0.\n3) Singular Points: where f'(x) does not exist (DNE).",
-          "ar": "هي النقاط المرشحة لوجود قيم عظمى أو صغرى مطلقة على فترة مغلقة [a, b]، وتنقسم إلى ثلاثة أنواع: 1) النقاط الطرفية (Endpoints)، 2) النقاط الساكنة (Stationary: f'(x) = 0)، 3) النقاط الشاذة (Singular: f'(x) DNE).",
-          "src": { "file": "calculus1-f04", "page": 16 }
-        },
-        {
-          "type": "diagram",
-          "kind": "flow",
-          "title": "Steps to Find Absolute Maxima & Minima on [a, b]",
-          "titleAr": "خطوات إيجاد القيم العظمى والصغرى المطلقة على [a, b]",
-          "steps": [
-            { "label": "1. Differentiate f(x)", "detail": "Compute the first derivative f'(x).", "ar": "احسب المشتقة الأولى f'(x)." },
-            { "label": "2. Find Critical Points", "detail": "List the endpoints a, b, solve f'(x) = 0, and check where f'(x) DNE in (a, b).", "ar": "حدّد النقاط الطرفية a, b، وحل f'(x) = 0، وتحقق من نقاط عدم وجود f'(x) داخل (a, b)." },
-            { "label": "3. Evaluate Original f(x)", "detail": "Substitute every critical point into the original function f(x) (NOT into f'(x)).", "ar": "احسب قيمة f(x) عند كل نقطة حرجة في الدالة الأصلية (وليس في المشتقة)." },
-            { "label": "4. Compare Values", "detail": "The largest value is the absolute maximum (Max), and the smallest is the absolute minimum (Min).", "ar": "أكبر قيمة ناتجة هي القيمة العظمى المطلقة (Max)، وأصغر قيمة هي الصغرى المطلقة (Min)." }
+          "type": "table",
+          "caption": "Arithmetic Operations on Functions f and g",
+          "captionAr": "العمليات الحسابية على الدالتين f و g",
+          "headers": ["Operation", "Formula", "Domain"],
+          "rows": [
+            ["Sum", "$(f + g)(x) = f(x) + g(x)$", "$D_f ∩ D_g$"],
+            ["Difference", "$(f - g)(x) = f(x) - g(x)$", "$D_f ∩ D_g$"],
+            ["Product", "$(f · g)(x) = f(x) · g(x)$", "$D_f ∩ D_g$"],
+            ["Quotient", "$(f / g)(x) = f(x) / g(x)$", "$\\{x ∈ D_f ∩ D_g : g(x) ≠ 0\\}$"]
           ],
-          "src": { "file": "calculus1-f04", "page": "16-18" }
+          "rowsAr": [
+            ["الجمع", "$(f + g)(x) = f(x) + g(x)$", "$D_f ∩ D_g$"],
+            ["الطرح", "$(f - g)(x) = f(x) - g(x)$", "$D_f ∩ D_g$"],
+            ["الضرب", "$(f · g)(x) = f(x) · g(x)$", "$D_f ∩ D_g$"],
+            ["القسمة", "$(f / g)(x) = f(x) / g(x)$", "$\\{x ∈ D_f ∩ D_g : g(x) ≠ 0\\}$"]
+          ],
+          "src": [
+            { "file": "calculus1-f03", "page": "37-38" },
+            { "file": "calculus1-f02", "page": 12 }
+          ]
         },
         {
           "type": "example",
-          "title": "Finding Absolute Maxima & Minima (Post-Midterm Summary)",
-          "text": "1) Find the absolute extrema of f(x) = x³ on [-2, 2]:\nSolution:\n• Endpoints: x = -2 and x = 2.\n• Stationary: f'(x) = 3x² = 0 ⇒ x = 0.\n• Evaluate f(x): f(-2) = -8, f(0) = 0, f(2) = 8.\nThus: Absolute Max = 8 at x = 2, and Absolute Min = -8 at x = -2.\n\n2) Find the absolute extrema of f(x) = -2x³ + 3x² on [-1/2, 2]:\nSolution:\n• Endpoints: x = -1/2 and x = 2.\n• Stationary: f'(x) = -6x² + 6x = -6x(x - 1) = 0 ⇒ x = 0 and x = 1.\n• Evaluate f(x):\n  f(-1/2) = -2(-1/8) + 3(1/4) = 1/4 + 3/4 = 1\n  f(0) = 0\n  f(1) = -2(1) + 3(1) = 1\n  f(2) = -2(8) + 3(4) = -16 + 12 = -4.\nThus: Absolute Max = 1 (attained at both x = -1/2 and x = 1), and Absolute Min = -4 at x = 2.",
-          "ar": "1) للدالة x³ على [-2, 2]: العظمى المطلقة 8 عند x = 2 والصغرى -8 عند x = -2.\n2) للدالة -2x³ + 3x² على [-1/2, 2]: العظمى المطلقة 1 (عند x = -1/2 و x = 1) والصغرى المطلقة -4 عند x = 2.",
-          "src": { "file": "calculus1-f04", "page": "17-18" }
+          "title": "Syllabus Exercise 1(a–c) & Past Exam Q76 — Combined Functions & Domains",
+          "titleAr": "تمرين المقرر 1(a–c) وسؤال الاختبار Q76 — الدوال المركبة ومجالاتها",
+          "text": "**Exercise 1:** Let $f(x) = x + 3$ and $g(x) = x²$.\n(a) $(f + g)(2) = (2 + 3) + 2² = 5 + 4 = 9$.\n(b) $(f · g)(0) = (0 + 3)(0²) = 0$.\n(c) $(g / f)(3) = 3² / (3 + 3) = 9/6 = 3/2$.\n\n**Past Exam (Q76):** Find the natural domain of $f / g$ where $f(x) = √(x - 2)$ and $g(x) = √(16 - x²)$:\n• $D_f$: $x - 2 ≥ 0 ⇒ [2, ∞)$.\n• $D_g$ with $g(x) ≠ 0$: $16 - x² > 0 ⇒ (-4, 4)$.\n• Intersection: $[2, ∞) ∩ (-4, 4) = [2, 4)$.",
+          "ar": "**تمرين 1:** لـ $f(x) = x + 3$ و $g(x) = x²$: (a) $9$، (b) $0$، (c) $3/2$.\n**سؤال Q76:** مجال $f/g$ حيث $f(x) = √(x - 2)$ و $g(x) = √(16 - x²)$ هو تقاطع $[2, ∞)$ مع $(-4, 4)$ (بعد استبعاد $x = ±4$ التي تصفر المقام)، فالناتج $[2, 4)$.",
+          "explain": "For a quotient $f/g$, take the intersection of $D_f$ and $D_g$ and strictly exclude any $x$ where $g(x) = 0$.",
+          "explainAr": "لمجال القسمة $f/g$ نأخذ تقاطع المجالين ونستبعد القيم التي تجعل $g(x) = 0$.",
+          "src": [
+            { "file": "calculus1-f03", "page": 37 },
+            { "file": "calculus1-f02", "page": 12 }
+          ]
         }
       ],
       "check": [
         {
           "id": "l06-s1-c1",
           "type": "mcq",
-          "q": "What is the absolute minimum value of f(x) = -2x³ + 3x² on [-1/2, 2]?",
-          "qAr": "ما القيمة الصغرى المطلقة للدالة f(x) = -2x³ + 3x² على الفترة [-1/2, 2]؟",
-          "options": ["0", "1", "-4", "-1/2"],
-          "optionsAr": ["0", "1", "-4", "-1/2"],
-          "answer": 2,
-          "explain": "Evaluating at critical points {-1/2, 0, 1, 2} gives {1, 0, 1, -4}; the smallest value is -4 at x = 2.",
-          "explainAr": "بتعويض النقاط الحرجة {-1/2, 0, 1, 2} نجد القيم {1, 0, 1, -4}، فأصغرها هي -4 عند x = 2.",
+          "difficulty": 2,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "Find the natural domain of $f / g$ where $f(x) = √(x - 2)$ and $g(x) = √(16 - x²)$.",
+          "qAr": "أوجد المجال الطبيعي للدالة $f / g$ حيث $f(x) = √(x - 2)$ و $g(x) = √(16 - x²)$.",
+          "options": ["$[2, 4)$", "$[2, 4]$", "$(-∞, 2) ∪ (4, ∞)$", "$(-∞, 2] ∪ [4, ∞)$"],
+          "optionsAr": ["$[2, 4)$", "$[2, 4]$", "$(-∞, 2) ∪ (4, ∞)$", "$(-∞, 2] ∪ [4, ∞)$"],
+          "answer": 0,
+          "explain": "$x ≥ 2$ from $f$, and $-4 < x < 4$ from $g(x) > 0$ (denominator cannot be $0$ at $x = 4$). Intersection: $[2, 4)$.",
+          "explainAr": "$x ≥ 2$ من $f$ و $-4 < x < 4$ من $g(x) > 0$، والتقاطع $[2, 4)$.",
           "whyWrong": {
-            "0": "0 is f(0), and f(2) = -4 is smaller.",
-            "1": "1 is the absolute maximum, not the minimum.",
-            "3": "-1/2 is an x-endpoint, not a function value."
+            "1": "$x = 4$ makes $g(4) = 0$, causing division by zero.",
+            "2": "Opposite of the valid interval.",
+            "3": "Opposite of the valid interval."
           },
-          "src": { "file": "calculus1-f04", "page": 18 }
+          "src": { "file": "calculus1-f02", "page": 12 }
         },
         {
           "id": "l06-s1-c2",
-          "type": "tf",
-          "q": "Critical points include endpoints, stationary points, and singular points.",
-          "qAr": "النقاط الحرجة (Critical Points) تشمل النقاط الطرفية والساكنة والشاذة.",
-          "answer": true,
-          "explain": "True; critical points on [a, b] consist of Endpoints, Stationary Points (f'=0), and Singular Points (f' DNE).",
-          "explainAr": "صحيح؛ النقاط الحرجة على [a, b] هي Endpoints و Stationary Points (f'=0) و Singular Points (f' DNE).",
-          "whyWrong": "Checking all three types ensures we never miss an extreme value at an endpoint or singular point.",
-          "src": { "file": "calculus1-f04", "page": 16 }
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "For $f(x) = x + 3$ and $g(x) = x²$ (Exercise 1c), $(g / f)(3) =$ ____.",
+          "qAr": "للدالتين $f(x) = x + 3$ و $g(x) = x²$ (تمرين 1c)، فإن $(g / f)(3) =$ ____.",
+          "answers": ["3/2", "1.5"],
+          "explain": "$g(3)/f(3) = 3²/(3 + 3) = 9/6 = 3/2$.",
+          "explainAr": "$g(3)/f(3) = 9/6 = 3/2$.",
+          "src": { "file": "calculus1-f03", "page": 37 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "Monotonicity, Concavity, Local Extrema & Inflection Points",
-      "ar": "الاطراد والتقعر والقيم القصوى المحلية ونقاط الانقلاب",
+      "title": "Composition of Functions (f ∘ g) & Decomposition",
+      "ar": "تركيب الدوال (f ∘ g) وتفكيكها",
       "blocks": [
         {
-          "type": "table",
-          "caption": "Geometric Meaning of Signs of f'(x) and f''(x)",
-          "headers": ["Derivative", "Sign / Condition", "Geometric Meaning & Behavior"],
-          "rows": [
-            ["f'(x)", "f'(x) > 0 (positive)", "Function is Increasing"],
-            ["f'(x)", "f'(x) < 0 (negative)", "Function is Decreasing"],
-            ["f'(x)", "Changes from (+) to (-)", "Local Maximum"],
-            ["f'(x)", "Changes from (-) to (+)", "Local Minimum"],
-            ["f''(x)", "f''(x) > 0 (positive)", "Concave Up (∪)"],
-            ["f''(x)", "f''(x) < 0 (negative)", "Concave Down (∩)"],
-            ["f''(x)", "f''(x) = 0 with sign change of f''", "Inflection Point"]
+          "type": "def",
+          "term": "Composite Function f ∘ g",
+          "text": "The **composition** of $f$ with $g$ is defined by $(f ∘ g)(x) = f(g(x))$: first apply the inner function $g$ to $x$, then apply the outer function $f$ to $g(x)$. In general, composition is **NOT commutative**: $(f ∘ g)(x) ≠ (g ∘ f)(x)$.",
+          "ar": "تركيب الدالة $f$ مع $g$ يُعرّف بـ $(f ∘ g)(x) = f(g(x))$: نطبق الدالة الداخلية $g$ أولاً ثم الدالة الخارجية $f$. وبوجه عام التركيب غير إبدالي: $(f ∘ g)(x) ≠ (g ∘ f)(x)$.",
+          "src": [
+            { "file": "calculus1-f03", "page": 37 },
+            { "file": "calculus1-f02", "page": 13 }
+          ]
+        },
+        {
+          "type": "diagram",
+          "kind": "flow",
+          "title": "How Composition (f ∘ g)(x) = f(g(x)) Works",
+          "titleAr": "آلية عمل تركيب الدوال (f ∘ g)(x) = f(g(x))",
+          "steps": [
+            { "label": "1. Input x", "detail": "Start with $x$ in the domain of the inner function $g$." },
+            { "label": "2. Apply Inner Function g", "detail": "Compute intermediate output $u = g(x)$ (must lie in the domain of $f$)." },
+            { "label": "3. Apply Outer Function f", "detail": "Feed $u = g(x)$ into $f$ to produce the final output $f(g(x))$." }
           ],
-          "rowsAr": [
-            ["f'(x)", "f'(x) > 0 (موجبة)", "الدالة متزايدة"],
-            ["f'(x)", "f'(x) < 0 (سالبة)", "الدالة متناقصة"],
-            ["f'(x)", "تتغير من (+) إلى (-)", "قيمة عظمى محلية"],
-            ["f'(x)", "تتغير من (-) إلى (+)", "قيمة صغرى محلية"],
-            ["f''(x)", "f''(x) > 0 (موجبة)", "الدالة مقعرة لأعلى (∪)"],
-            ["f''(x)", "f''(x) < 0 (سالبة)", "الدالة مقعرة لأسفل (∩)"],
-            ["f''(x)", "f''(x) = 0 مع تغير إشارة f''", "نقطة انقلاب"]
-          ],
-          "src": { "file": "calculus1-f04", "page": 19 }
+          "src": { "file": "calculus1-f03", "page": 37 }
         },
         {
           "type": "example",
-          "title": "Full Analysis of f(x) = 2x³ - 3x² - 12x + 7 (Post-Midterm Summary)",
-          "text": "Find increasing/decreasing intervals, local extrema, concavity intervals, and inflection point of:\nf(x) = 2x³ - 3x² - 12x + 7\n\nPart 1 — First Derivative:\nf'(x) = 6x² - 6x - 12 = 6(x² - x - 2) = 6(x - 2)(x + 1) = 0  ⇒  x = -1  or  x = 2.\nTesting signs of f'(x):\n• On (-∞, -1): f' > 0 (increasing).\n• On (-1, 2): f' < 0 (decreasing).\n• On (2, ∞): f' > 0 (increasing).\nThus:\n• Local Max at x = -1: f(-1) = 2(-1) - 3(1) + 12 + 7 = 14 → (-1, 14).\n• Local Min at x = 2: f(2) = 16 - 12 - 24 + 7 = -13 → (2, -13).\n\nPart 2 — Second Derivative:\nf''(x) = 12x - 6 = 0  ⇒  x = 1/2.\n• On (-∞, 1/2): f'' < 0 (concave down).\n• On (1/2, ∞): f'' > 0 (concave up).\n• Inflection Point: at x = 1/2, f(1/2) = 2(1/8) - 3(1/4) - 6 + 7 = 1/2 → (1/2, 1/2).",
-          "ar": "دراسة الدالة f(x) = 2x³ - 3x² - 12x + 7: متناقصة على (-1, 2) ومتزايدة خارجها؛ عظمى محلية (-1, 14) وصغرى محلية (2, -13)؛ مقعرة لأسفل على (-∞, 1/2) ولأعلى على (1/2, ∞) ونقطة الانقلاب (1/2, 1/2).",
-          "src": { "file": "calculus1-f04", "page": "19-20" }
+          "title": "Syllabus Exercises 1(d–f), 11 & Past Exams Q78–Q79",
+          "titleAr": "تمارين المقرر 1(d–f) و11 وأسئلة الاختبارات Q78–Q79",
+          "text": "**Exercise 1(d–f)** ($f(x) = x + 3$, $g(x) = x²$):\n(d) $(f ∘ g)(1) = f(g(1)) = f(1²) = f(1) = 4$.\n(e) $(g ∘ f)(1) = g(f(1)) = g(4) = 16$. (Notice $4 ≠ 16$!)\n(f) $(g ∘ f)(-8) = g(-8 + 3) = g(-5) = 25$.\n\n**Exercise 11 (Decompose $p = g ∘ f$):**\n(a) $p(x) = √(x + 7)$: let inner $f(x) = x + 7$ and outer $g(x) = √x$.\n(b) $p(x) = (x² + x)¹⁵$: let inner $f(x) = x² + x$ and outer $g(x) = x¹⁵$.\n\n**Past Exams:**\n• Q78: $f(x) = 2x/(x² - 3)$, $g(x) = √(2x + 5) ⇒ (f ∘ g)(2) = f(√9) = f(3) = 6/(9 - 3) = 1$.\n• Q79: $f(x) = (2x + 3)⁷$, $p(x) = (2x³ + 3)⁷ ⇒ p = f ∘ g$ with $g(x) = x³$.",
+          "ar": "**تمرين 1(d–f):** $(f ∘ g)(1) = 4$، $(g ∘ f)(1) = 16$، $(g ∘ f)(-8) = 25$.\n**تمرين 11 (تفكيك):** (a) $f(x) = x + 7, g(x) = √x$؛ (b) $f(x) = x² + x, g(x) = x¹⁵$.\n**اختبارات سابقة:** Q78 الناتج $f(3) = 1$؛ Q79 الدالة الداخلية $g(x) = x³$.",
+          "explain": "Work from the inside out when evaluating $(f ∘ g)(a)$, and identify the 'innermost expression' when decomposing a composite function.",
+          "explainAr": "عند حساب $(f ∘ g)(a)$ نبدأ من الداخل للخارج، وعند التفكيك نحدد العبارة الداخلية أولاً.",
+          "src": [
+            { "file": "calculus1-f03", "page": "37-38" },
+            { "file": "calculus1-f02", "page": "12-13" }
+          ]
         }
       ],
       "check": [
         {
           "id": "l06-s2-c1",
           "type": "mcq",
-          "q": "For f(x) = 2x³ - 3x² - 12x + 7, on which interval is the function decreasing?",
-          "qAr": "للدالة f(x) = 2x³ - 3x² - 12x + 7، على أي فترة تكون الدالة متناقصة (Decreasing)؟",
-          "options": ["(-∞, -1)", "(-1, 2)", "(2, ∞)", "(-∞, 1/2)"],
-          "optionsAr": ["(-∞, -1)", "(-1, 2)", "(2, ∞)", "(-∞, 1/2)"],
-          "answer": 1,
-          "explain": "f'(x) = 6(x - 2)(x + 1) is negative between the roots -1 and 2, so f is decreasing on (-1, 2).",
-          "explainAr": "f'(x) = 6(x - 2)(x + 1) تكون سالبة بين الجذرين -1 و 2، فتكون الدالة متناقصة على (-1, 2).",
+          "difficulty": 2,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "If $f(x) = 2x/(x² - 3)$ and $g(x) = √(2x + 5)$, what is $(f ∘ g)(2)$?",
+          "qAr": "إذا كانت $f(x) = 2x/(x² - 3)$ و $g(x) = √(2x + 5)$، فما قيمة $(f ∘ g)(2)$؟",
+          "options": ["$1$", "$2$", "$3$", "$4$"],
+          "optionsAr": ["$1$", "$2$", "$3$", "$4$"],
+          "answer": 0,
+          "explain": "$g(2) = √(4 + 5) = 3$, then $f(3) = 2(3)/(3² - 3) = 6/6 = 1$.",
+          "explainAr": "$g(2) = √9 = 3$، ثم $f(3) = 6/6 = 1$.",
           "whyWrong": {
-            "0": "On (-∞, -1), f'(x) > 0 (increasing).",
-            "2": "On (2, ∞), f'(x) > 0 (increasing).",
-            "3": "(-∞, 1/2) is the concave-down interval, not the decreasing interval."
+            "1": "Arithmetic error.",
+            "2": "$3$ is $g(2)$, before applying $f$.",
+            "3": "Evaluated in wrong order."
           },
-          "src": { "file": "calculus1-f04", "page": 19 }
+          "src": { "file": "calculus1-f02", "page": 12 }
         },
         {
           "id": "l06-s2-c2",
-          "type": "fill",
-          "q": "A function is concave up on an interval where the second derivative satisfies f''(x) ____ 0.",
-          "qAr": "تكون الدالة مقعرة لأعلى (Concave Up) على الفترة التي تحقق فيها المشتقة الثانية الشرط f''(x) ____ 0.",
-          "answers": [">", "greater than", "أكبر من"],
-          "explain": "Concave up corresponds to a positive second derivative: f''(x) > 0.",
-          "explainAr": "التقعر لأعلى يرتبط بإشارة موجبة للمشتقة الثانية: f''(x) > 0.",
-          "src": { "file": "calculus1-f04", "page": 19 }
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "origin": "exam",
+          "q": "For any two functions $f$ and $g$, $(f ∘ g)(x) = (g ∘ f)(x)$.",
+          "qAr": "لأي دالتين $f$ و $g$ فإن $(f ∘ g)(x) = (g ∘ f)(x)$.",
+          "answer": false,
+          "explain": "False: function composition is not commutative in general (e.g., in Exercise 1, $(f ∘ g)(1) = 4$ while $(g ∘ f)(1) = 16$).",
+          "explainAr": "خطأ: تركيب الدوال ليس إبدالياً بوجه عام (في تمرين 1: $(f ∘ g)(1) = 4$ بينما $(g ∘ f)(1) = 16$).",
+          "whyWrong": "Addition and multiplication of functions are commutative, but composition is not.",
+          "src": { "file": "calculus1-f02", "page": 13 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "The Mean Value Theorem (MVT)",
-      "ar": "نظرية القيمة المتوسطة",
+      "title": "Graph Translations (Shifting Graphs)",
+      "ar": "إزاحة المنحنيات البيانية",
       "blocks": [
         {
-          "type": "def",
-          "term": "Mean Value Theorem (MVT)",
-          "text": "If f is continuous on the closed interval [a, b] and differentiable on the open interval (a, b), then there exists at least one number c ∈ (a, b) where the slope of the tangent line equals the slope of the secant line connecting the endpoints:",
-          "ar": "إذا كانت الدالة f متصلة على الفترة المغلقة [a, b] وقابلة للاشتقاق على الفترة المفتوحة (a, b)، فإنه يوجد عدد واحد على الأقل c ∈ (a, b) يحقق أن ميل المماس عند c يساوي ميل القاطع الواصل بين طرفي الفترة:",
-          "src": [
-            { "file": "calculus1-f04", "page": 21 },
-            { "file": "calculus1-f06", "page": 2 }
-          ]
-        },
-        {
-          "type": "math",
-          "text": "f'(c) = (f(b) - f(a)) / (b - a)   ,   where  c ∈ (a, b)",
-          "src": [
-            { "file": "calculus1-f04", "page": 21 },
-            { "file": "calculus1-f06", "page": 2 }
-          ]
+          "type": "table",
+          "caption": "Horizontal and Vertical Graph Shifts (h > 0, k > 0)",
+          "captionAr": "قواعد الإزاحة الأفقية والرأسية (h > 0, k > 0)",
+          "headers": ["Transformation", "Direction of Shift", "Example from Exercise 15"],
+          "rows": [
+            ["$y = f(x - h)$", "Shift **right** $h$ units", "$√(x - 2)$ shifts $√x$ right 2"],
+            ["$y = f(x + h)$", "Shift **left** $h$ units", "Concepts Review: $f(x + 2)$ shifts left 2"],
+            ["$y = f(x) + k$", "Shift **up** $k$ units", "$f(x) + 1$ shifts up 1"],
+            ["$y = f(x) - k$", "Shift **down** $k$ units", "$√(x - 2) - 3$ shifts right 2 and down 3"]
+          ],
+          "rowsAr": [
+            ["$y = f(x - h)$", "إزاحة **لليمين** بمقدار $h$", "$√(x - 2)$ يزيح $√x$ لليمين 2"],
+            ["$y = f(x + h)$", "إزاحة **لليسار** بمقدار $h$", "$f(x + 2)$ يزيح لليسار 2"],
+            ["$y = f(x) + k$", "إزاحة **للأعلى** بمقدار $k$", "$f(x) + 1$ يزيح للأعلى 1"],
+            ["$y = f(x) - k$", "إزاحة **للأسفل** بمقدار $k$", "$√(x - 2) - 3$ يزيح يميناً 2 وأسفل 3"]
+          ],
+          "src": { "file": "calculus1-f03", "page": "37, 39" }
         },
         {
           "type": "example",
-          "title": "Applying the Mean Value Theorem to f(x) = 2√x (Post-Midterm Summary)",
-          "text": "Find the value of c guaranteed by the Mean Value Theorem for f(x) = 2√x on [1, 4]:\nSolution:\n1) Verify hypotheses: f(x) = 2√x is continuous on [1, 4] and differentiable on (1, 4).\n2) Compute the secant slope:\n(f(4) - f(1)) / (4 - 1) = (2√4 - 2√1) / 3 = (4 - 2) / 3 = 2/3.\n3) Differentiate: f'(x) = 2 · (1 / (2√x)) = 1 / √x  ⇒  f'(c) = 1 / √c.\n4) Set tangent slope equal to secant slope:\n1 / √c = 2/3  ⇒  √c = 3/2  ⇒  squaring both sides: c = 9/4 = 2.25.\nSince 9/4 ∈ (1, 4), c = 9/4 is the valid solution.",
-          "ar": "أوجد c وفق نظرية القيمة المتوسطة للدالة f(x) = 2√x على [1, 4]: ميل القاطع 2/3 والمشتقة 1/√c، وبالمساواة نجد √c = 3/2 ومنها c = 9/4 ∈ (1, 4).",
-          "src": { "file": "calculus1-f04", "page": 21 }
+          "title": "Syllabus Exercise 15 — Translating g(x) = √x",
+          "titleAr": "تمرين المقرر 15 — إزاحة منحنى g(x) = √x",
+          "text": "**Exercise 15:** To graph $y = √(x - 2) - 3$, start with the basic graph $g(x) = √x$ and:\n1. Translate **right 2 units** (because of $x - 2$ inside the root).\n2. Translate **down 3 units** (because of $-3$ outside the root).\nThe starting point moves from $(0, 0)$ to $(2, -3)$.",
+          "ar": "**تمرين 15:** لرسم $y = √(x - 2) - 3$ نبدأ بمنحنى $g(x) = √x$ ثم نزيحه وحدتين لليمين وثلاث وحدات للأسفل، فتنتقل نقطة البداية من $(0, 0)$ إلى $(2, -3)$.",
+          "explain": "Horizontal shifts inside $f(x ± h)$ act opposite to the visible sign ($-h$ moves right, $+h$ moves left), while vertical shifts outside $f(x) ± k$ follow the visible sign.",
+          "explainAr": "الإزاحة الأفقية داخل القوس عكس الإشارة الظاهرة ($-$ لليمين و$+$ لليسار)، أما الرأسية خارج القوس فتتبع الإشارة مباشرة.",
+          "src": { "file": "calculus1-f03", "page": 39 }
         }
       ],
       "check": [
         {
           "id": "l06-s3-c1",
           "type": "mcq",
-          "q": "What value of c satisfies the Mean Value Theorem for f(x) = 2√x on [1, 4]?",
-          "qAr": "ما قيمة c التي تحقق نظرية القيمة المتوسطة للدالة f(x) = 2√x على الفترة [1, 4]؟",
-          "options": ["3/2", "9/4", "2/3", "4/9"],
-          "optionsAr": ["3/2", "9/4", "2/3", "4/9"],
-          "answer": 1,
-          "explain": "1/√c = (f(4) - f(1))/(4 - 1) = 2/3 ⇒ √c = 3/2 ⇒ c = 9/4.",
-          "explainAr": "1/√c = (f(4) - f(1))/(4 - 1) = 2/3 ⇒ √c = 3/2 ⇒ c = 9/4.",
+          "difficulty": 1,
+          "skill": "understanding",
+          "q": "How is the graph of $y = √(x - 2) - 3$ obtained from $y = √x$ (Exercise 15)?",
+          "qAr": "كيف نحصل على منحنى $y = √(x - 2) - 3$ من منحنى $y = √x$ (تمرين 15)؟",
+          "options": ["Right 2 units, down 3 units", "Left 2 units, down 3 units", "Right 2 units, up 3 units", "Left 2 units, up 3 units"],
+          "optionsAr": ["يميناً وحدتين، وأسفل 3 وحدات", "يساراً وحدتين، وأسفل 3 وحدات", "يميناً وحدتين، وأعلى 3 وحدات", "يساراً وحدتين، وأعلى 3 وحدات"],
+          "answer": 0,
+          "explain": "$x - 2$ shifts right 2 units, and $-3$ shifts down 3 units.",
+          "explainAr": "$x - 2$ يزيح لليمين وحدتين، و $-3$ يزيح للأسفل 3 وحدات.",
           "whyWrong": {
-            "0": "3/2 is √c before squaring both sides.",
-            "2": "2/3 is the secant slope f'(c), not c.",
-            "3": "4/9 is (2/3)² from failing to take the reciprocal first."
+            "1": "$x - 2$ shifts right, not left.",
+            "2": "$-3$ shifts down, not up.",
+            "3": "Both directions are reversed."
           },
-          "src": { "file": "calculus1-f04", "page": 21 }
+          "src": { "file": "calculus1-f03", "page": 39 }
         },
         {
           "id": "l06-s3-c2",
           "type": "tf",
-          "q": "The Mean Value Theorem requires f to be continuous on [a, b] and differentiable on (a, b).",
-          "qAr": "من شروط نظرية القيمة المتوسطة أن تكون الدالة متصلة على [a, b] وقابلة للاشتقاق على (a, b).",
-          "answer": true,
-          "explain": "True; continuity on the closed interval and differentiability on the open interval are the two MVT hypotheses.",
-          "explainAr": "صحيح؛ الاتصال على الفترة المغلقة وقابلية الاشتقاق على المفتوحة هما شرطا تطبيق MVT.",
-          "whyWrong": "These are the exact two hypotheses guaranteeing a c ∈ (a, b) with f'(c) = (f(b)-f(a))/(b-a).",
-          "src": { "file": "calculus1-f04", "page": 21 }
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "Replacing $x$ by $x + 2$ in $y = f(x)$ shifts the graph 2 units to the right.",
+          "qAr": "استبدال $x$ بـ $x + 2$ في $y = f(x)$ يزيح المنحنى وحدتين إلى اليمين.",
+          "answer": false,
+          "explain": "False: $y = f(x + 2)$ shifts the graph 2 units to the **left**.",
+          "explainAr": "خطأ: $y = f(x + 2)$ يزيح المنحنى وحدتين إلى **اليسار**.",
+          "whyWrong": "Horizontal shifts move in the opposite direction of the sign inside the parentheses.",
+          "src": { "file": "calculus1-f03", "page": 37 }
         }
       ]
     }
@@ -210,235 +254,232 @@
     {
       "type": "list",
       "items": [
-        "To find absolute extrema on [a, b], evaluate the original function f(x) at all critical points: endpoints, stationary points (f'=0), and singular points (f' DNE).",
-        "The sign of f'(x) determines increasing (+), decreasing (-), and local extrema.",
-        "The sign of f''(x) determines concave up (+), concave down (-), and inflection points where the sign changes.",
-        "The Mean Value Theorem guarantees c ∈ (a, b) such that f'(c) = (f(b) - f(a)) / (b - a)."
+        "**Sum, difference, product:** domain is $D_f ∩ D_g$. **Quotient $f/g$:** domain is $D_f ∩ D_g$ excluding $g(x) = 0$.",
+        "**Composition:** $(f ∘ g)(x) = f(g(x))$; apply $g$ first, then $f$. In general $f ∘ g ≠ g ∘ f$.",
+        "**Decomposition:** write a complex formula as $g(f(x))$ by identifying the inner and outer operations.",
+        "**Translations:** $f(x - h) + k$ shifts right $h$ and up $k$; $f(x + h) - k$ shifts left $h$ and down $k$."
       ],
       "itemsAr": [
-        "لإيجاد القيم العظمى والصغرى المطلقة على [a, b] نختبر النقاط الحرجة الثلاث: الطرفية والساكنة (f'=0) والشاذة (f' DNE) في الدالة الأصلية.",
-        "إشارة f'(x) تحدد التزايد (+) والتناقص (-) والقيم القصوى المحلية.",
-        "إشارة f''(x) تحدد التقعر لأعلى (+) ولأسفل (-) ونقاط الانقلاب حيث تنقلب الإشارة.",
-        "نظرية القيمة المتوسطة تنص على وجود c ∈ (a, b) يحقق f'(c) = (f(b) - f(a)) / (b - a)."
+        "**الجمع والطرح والضرب:** المجال $D_f ∩ D_g$. **القسمة $f/g$:** نستبعد أيضاً أصفار $g(x)$.",
+        "**التركيب:** $(f ∘ g)(x) = f(g(x))$ نطبق $g$ ثم $f$، وهو غير إبدالي عموماً.",
+        "**التفكيك:** كتابة الدالة المركبة على صورة $g(f(x))$ بتحديد العملية الداخلية والخارجية.",
+        "**الإزاحة:** $f(x - h) + k$ يمين $h$ وأعلى $k$؛ و $f(x + h) - k$ يسار $h$ وأسفل $k$."
       ],
-      "src": { "file": "calculus1-f04", "page": "16-21" }
+      "src": { "file": "calculus1-f03", "page": "37-39" }
     }
   ],
   "glossary": [
-    { "term": "Critical Points", "def": "Endpoints, stationary points (f'=0), and singular points (f' DNE) where extrema may occur.", "ar": "النقاط الحرجة: النقاط الطرفية والساكنة (f'=0) والشاذة (f' DNE) التي قد تظهر عندها قيم قصوى.", "src": { "file": "calculus1-f04", "page": 16 } },
-    { "term": "Increasing / Decreasing", "def": "A function is increasing where f'(x) > 0 and decreasing where f'(x) < 0.", "ar": "التزايد والتناقص: تزايد الدالة عندما f'(x) > 0 وتناقصها عندما f'(x) < 0.", "src": { "file": "calculus1-f04", "page": 19 } },
-    { "term": "Concave Up / Down", "def": "A curve is concave up where f''(x) > 0 and concave down where f''(x) < 0.", "ar": "التقعر لأعلى ولأسفل: تقعر المنحنى لأعلى عندما f''(x) > 0 ولأسفل عندما f''(x) < 0.", "src": { "file": "calculus1-f04", "page": 19 } },
-    { "term": "Inflection Point", "def": "A point on the curve where concavity changes from up to down or vice versa.", "ar": "نقطة الانقلاب: نقطة على المنحنى يتغير عندها اتجاه التقعر من أعلى لأسفل أو العكس.", "src": { "file": "calculus1-f04", "page": 20 } },
-    { "term": "Mean Value Theorem", "def": "Theorem guaranteeing c ∈ (a, b) where the tangent slope f'(c) equals the secant slope.", "ar": "نظرية القيمة المتوسطة: نظرية تضمن وجود c ∈ (a, b) يتساوى عنده ميل المماس f'(c) مع ميل القاطع.", "src": { "file": "calculus1-f04", "page": 21 } }
+    { "term": "Sum / Product of Functions", "def": "$(f + g)(x) = f(x) + g(x)$ and $(f · g)(x) = f(x)g(x)$ on $D_f ∩ D_g$.", "ar": "مجموع وحاصل ضرب دالتين: يُعرّفان على تقاطع مجالي الدالتين.", "src": { "file": "calculus1-f03", "page": 37 } },
+    { "term": "Quotient of Functions", "def": "$(f / g)(x) = f(x) / g(x)$ on $D_f ∩ D_g$ with $g(x) ≠ 0$.", "ar": "خارج قسمة دالتين: يُعرّف على تقاطع المجالين مع استبعاد أصفار المقام.", "src": { "file": "calculus1-f03", "page": 37 } },
+    { "term": "Function Composition", "def": "$(f ∘ g)(x) = f(g(x))$, applying $g$ first and then $f$.", "ar": "تركيب الدوال: تطبيق الدالة الداخلية $g$ أولاً ثم الخارجية $f$.", "src": { "file": "calculus1-f03", "page": 37 } },
+    { "term": "Decomposition", "def": "Expressing a given function $p(x)$ as a composition $g(f(x))$ of simpler functions.", "ar": "تفكيك الدالة: كتابة دالة مركبة على صورة تركيب دالتين أبسط.", "src": { "file": "calculus1-f03", "page": 38 } },
+    { "term": "Horizontal Translation", "def": "Shifting a graph right ($f(x - h)$) or left ($f(x + h)$) for $h > 0$.", "ar": "الإزاحة الأفقية: تحريك المنحنى يميناً أو يساراً.", "src": { "file": "calculus1-f03", "page": 39 } },
+    { "term": "Rational Function", "def": "A function that is a quotient of two polynomial functions.", "ar": "الدالة الكسرية (النسبية): خارج قسمة دالتين كثيرتي حدود.", "src": { "file": "calculus1-f03", "page": 37 } }
   ],
   "dontForget": [
-    { "text": "When finding absolute maxima and minima, plug critical points into the original function f(x), NOT into f'(x).", "ar": "عند إيجاد القيم العظمى والصغرى المطلقة، عوّض النقاط الحرجة في الدالة الأصلية f(x) وليس في المشتقة f'(x).", "src": { "file": "calculus1-f04", "page": 17 } },
-    { "text": "In the Mean Value Theorem, always verify that your value of c lies strictly inside the open interval (a, b).", "ar": "في نظرية القيمة المتوسطة، تأكد دائماً أن قيمة c التي حصلت عليها تقع داخل الفترة المفتوحة (a, b).", "src": { "file": "calculus1-f04", "page": 21 } },
-    { "text": "f''(x) = 0 alone is not enough for an inflection point; the sign of f''(x) must actually change across it.", "ar": "لا يكفي أن تكون f''(x) = 0 لتسمى النقطة نقطة انقلاب؛ بل يجب أن تتغير إشارة f''(x) حولها.", "src": { "file": "calculus1-f04", "page": 20 } }
+    { "text": "In $(f / g)(x)$, NEVER forget to exclude values where $g(x) = 0$ from $D_f ∩ D_g$.", "ar": "في مجال القسمة $f/g$ لا تنسَ استبعاد أصفار المقام $g(x) = 0$.", "src": { "file": "calculus1-f02", "page": 12 } },
+    { "text": "$(f ∘ g)(x) = f(g(x))$ is NOT the same as $(g ∘ f)(x) = g(f(x))$!", "ar": "التركيب غير إبدالي: $(f ∘ g)(x)$ لا يساوي $(g ∘ f)(x)$ عموماً.", "src": { "file": "calculus1-f02", "page": 13 } },
+    { "text": "Do not confuse composition $(f ∘ g)(x) = f(g(x))$ with multiplication $(f · g)(x) = f(x)g(x)$.", "ar": "لا تخلط بين التركيب $f(g(x))$ والضرب $f(x)·g(x)$.", "src": { "file": "calculus1-f03", "page": 37 } },
+    { "text": "Inside $f(x - h)$, minus moves **right** and plus moves **left**.", "ar": "داخل القوس $f(x - h)$ الإشارة السالبة تزيح لليمين والموجبة لليسار.", "src": { "file": "calculus1-f03", "page": 39 } }
   ],
   "questions": [
     {
       "id": "l06-q01",
       "type": "mcq",
-      "q": "What is the absolute maximum value of f(x) = x³ on [-2, 2]?",
-      "qAr": "ما القيمة العظمى المطلقة للدالة f(x) = x³ على الفترة [-2, 2]؟",
-      "options": ["0", "2", "8", "-8"],
-      "optionsAr": ["0", "2", "8", "-8"],
-      "answer": 2,
-      "explain": "Values at critical points {-2, 0, 2} are {-8, 0, 8}; the largest is 8 at x = 2.",
-      "explainAr": "قيم الدالة عند النقاط الحرجة {-2, 0, 2} هي {-8, 0, 8}، فأكبرها 8 عند x = 2.",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "For $f(x) = x + 3$ and $g(x) = x²$ (Exercise 1a), what is $(f + g)(2)$?",
+      "qAr": "للدالتين $f(x) = x + 3$ و $g(x) = x²$ (تمرين 1a)، ما قيمة $(f + g)(2)$؟",
+      "options": ["$7$", "$9$", "$10$", "$20$"],
+      "optionsAr": ["$7$", "$9$", "$10$", "$20$"],
+      "answer": 1,
+      "explain": "$f(2) + g(2) = (2 + 3) + 2² = 5 + 4 = 9$.",
+      "explainAr": "$f(2) + g(2) = 5 + 4 = 9$.",
       "whyWrong": {
-        "0": "0 is f(0), not the maximum.",
-        "1": "2 is the x-coordinate, not the function value f(2).",
-        "3": "-8 is the absolute minimum, not the maximum."
+        "0": "Used $g(2) = 2$ instead of $4$.",
+        "2": "Arithmetic error.",
+        "3": "Multiplied $5 · 4 = 20$ instead of adding."
       },
-      "src": { "file": "calculus1-f04", "page": 17 }
+      "src": { "file": "calculus1-f03", "page": 37 }
     },
     {
       "id": "l06-q02",
       "type": "mcq",
-      "q": "For f(x) = 2x³ - 3x² - 12x + 7, what are the coordinates of the inflection point?",
-      "qAr": "للدالة f(x) = 2x³ - 3x² - 12x + 7، ما إحداثيات نقطة الانقلاب (Inflection Point)؟",
-      "options": ["(-1, 14)", "(2, -13)", "(1/2, 1/2)", "(0, 7)"],
-      "optionsAr": ["(-1, 14)", "(2, -13)", "(1/2, 1/2)", "(0, 7)"],
-      "answer": 2,
-      "explain": "f''(x) = 12x - 6 = 0 ⇒ x = 1/2 with a sign change, and f(1/2) = 1/2.",
-      "explainAr": "f''(x) = 12x - 6 = 0 ⇒ x = 1/2 وتتغير الإشارة حولها، وبالتعويض f(1/2) = 1/2.",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "Let $f(x) = (2x + 3)⁷$ and $p(x) = (2x³ + 3)⁷$. Then $p = f ∘ g$ if $g(x) =$",
+      "qAr": "إذا كان $f(x) = (2x + 3)⁷$ و $p(x) = (2x³ + 3)⁷$، فإن $p = f ∘ g$ عندما $g(x) =$",
+      "options": ["$2x³ + 3$", "$x³$", "$x⁷$", "$2x + 3$"],
+      "optionsAr": ["$2x³ + 3$", "$x³$", "$x⁷$", "$2x + 3$"],
+      "answer": 1,
+      "explain": "Substituting $g(x) = x³$ into $f(x) = (2x + 3)⁷$ yields $f(x³) = (2x³ + 3)⁷ = p(x)$.",
+      "explainAr": "بتعويض $g(x) = x³$ في $f(x) = (2x + 3)⁷$ نحصل على $(2x³ + 3)⁷$.",
       "whyWrong": {
-        "0": "(-1, 14) is a local maximum.",
-        "1": "(2, -13) is a local minimum.",
-        "3": "(0, 7) is the y-intercept, not an inflection point."
+        "0": "That would give $(2(2x³ + 3) + 3)⁷$.",
+        "2": "That would give $(2x⁷ + 3)⁷$.",
+        "3": "That would give $(2(2x + 3) + 3)⁷$."
       },
-      "src": { "file": "calculus1-f04", "page": 20 }
+      "src": { "file": "calculus1-f02", "page": 13 }
     },
     {
       "id": "l06-q03",
       "type": "mcq",
-      "q": "For f(x) = 2x³ - 3x² - 12x + 7, what is the local maximum?",
-      "qAr": "للدالة f(x) = 2x³ - 3x² - 12x + 7، ما القيمة العظمى المحلية (Local Maximum)؟",
-      "options": ["14 at x = -1", "-13 at x = 2", "1/2 at x = 1/2", "7 at x = 0"],
-      "optionsAr": ["14 عند x = -1", "-13 عند x = 2", "1/2 عند x = 1/2", "7 عند x = 0"],
-      "answer": 0,
-      "explain": "f'(x) changes from positive to negative at x = -1, and f(-1) = 14.",
-      "explainAr": "تتغير إشارة f'(x) من موجبة إلى سالبة عند x = -1، وقيمة الدالة f(-1) = 14.",
+      "difficulty": 1,
+      "skill": "recall",
+      "origin": "exam",
+      "q": "Which of the following statements is FALSE?",
+      "qAr": "أي من العبارات التالية خاطئة؟",
+      "options": ["$(f + g)(x) = (g + f)(x)$", "$(f · g)(x) = (g · f)(x)$", "$(f ∘ g)(x) = f(g(x))$", "$(f ∘ g)(x) = (g ∘ f)(x)$"],
+      "optionsAr": ["$(f + g)(x) = (g + f)(x)$", "$(f · g)(x) = (g · f)(x)$", "$(f ∘ g)(x) = f(g(x))$", "$(f ∘ g)(x) = (g ∘ f)(x)$"],
+      "answer": 3,
+      "explain": "Composition is NOT commutative in general, so $(f ∘ g)(x) ≠ (g ∘ f)(x)$.",
+      "explainAr": "التركيب ليس إبدالياً بوجه عام، إذن $(f ∘ g)(x) = (g ∘ f)(x)$ خاطئة.",
       "whyWrong": {
-        "1": "-13 at x = 2 is the local minimum.",
-        "2": "(1/2, 1/2) is the inflection point.",
-        "3": "x = 0 is not a critical point."
+        "0": "Function addition is commutative.",
+        "1": "Function multiplication is commutative.",
+        "2": "This is the definition of composition."
       },
-      "src": { "file": "calculus1-f04", "page": 19 }
+      "src": { "file": "calculus1-f02", "page": 13 }
     },
     {
       "id": "l06-q04",
       "type": "mcq",
-      "q": "If f''(x) < 0 on an interval, then the graph of f on that interval is:",
-      "qAr": "إذا كانت f''(x) < 0 على فترة معينة، فإن منحنى الدالة على هذه الفترة يكون:",
-      "options": ["Increasing", "Decreasing", "Concave up", "Concave down"],
-      "optionsAr": ["متزايداً", "متناقصاً", "مقعراً لأعلى", "مقعراً لأسفل"],
-      "answer": 3,
-      "explain": "A negative second derivative (f'' < 0) means the graph is concave down.",
-      "explainAr": "إشارة المشتقة الثانية السالبة (f'' < 0) تعني التقعر لأسفل (Concave Down).",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "For $f(x) = x + 3$ and $g(x) = x²$ (Exercise 1f), evaluate $(g ∘ f)(-8)$.",
+      "qAr": "للدالتين $f(x) = x + 3$ و $g(x) = x²$ (تمرين 1f)، احسب $(g ∘ f)(-8)$.",
+      "options": ["$67$", "$25$", "$-25$", "$121$"],
+      "optionsAr": ["$67$", "$25$", "$-25$", "$121$"],
+      "answer": 1,
+      "explain": "$f(-8) = -8 + 3 = -5$, then $g(-5) = (-5)² = 25$.",
+      "explainAr": "$f(-8) = -5$، ثم $g(-5) = (-5)² = 25$.",
       "whyWrong": {
-        "0": "Increasing is determined by f' > 0.",
-        "1": "Decreasing is determined by f' < 0.",
-        "2": "Concave up corresponds to f'' > 0."
+        "0": "Computed $(f ∘ g)(-8) = (-8)² + 3 = 67$ instead of $(g ∘ f)(-8)$.",
+        "2": "Squaring $-5$ gives $+25$, not $-25$.",
+        "3": "Computed $(-8 - 3)² = 121$."
       },
-      "src": { "file": "calculus1-f04", "page": 19 }
+      "src": { "file": "calculus1-f03", "page": 37 }
     },
     {
       "id": "l06-q05",
-      "type": "mcq",
-      "q": "At which x-value(s) does f(x) = -2x³ + 3x² attain its absolute maximum (= 1) on [-1/2, 2]?",
-      "qAr": "عند أي قيم لـ x تتحقق القيمة العظمى المطلقة (= 1) للدالة f(x) = -2x³ + 3x² على [-1/2, 2]؟",
-      "options": ["x = 1 only", "x = -1/2 only", "Both x = -1/2 and x = 1", "x = 2"],
-      "optionsAr": ["x = 1 فقط", "x = -1/2 فقط", "عند x = -1/2 و x = 1 معاً", "عند x = 2"],
-      "answer": 2,
-      "explain": "Direct evaluation gives f(-1/2) = 1 and f(1) = 1, so the absolute maximum is attained at both points.",
-      "explainAr": "بالتعويض نجد f(-1/2) = 1 و f(1) = 1، فتتحقق القيمة العظمى المطلقة عند النقطتين معاً.",
-      "whyWrong": {
-        "0": "The endpoint x = -1/2 also yields the maximum value 1.",
-        "1": "The stationary point x = 1 also yields the maximum value 1.",
-        "3": "At x = 2, f(2) = -4, which is the absolute minimum."
-      },
-      "src": { "file": "calculus1-f04", "page": 18 }
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "understanding",
+      "q": "If $p(x) = (x² + x)¹⁵$ (Exercise 11b), we can decompose $p = g ∘ f$ with $f(x) = x² + x$ and $g(x) = x¹⁵$.",
+      "qAr": "إذا كانت $p(x) = (x² + x)¹⁵$ (تمرين 11b)، يمكن تفكيكها $p = g ∘ f$ بوضع $f(x) = x² + x$ و $g(x) = x¹⁵$.",
+      "answer": true,
+      "explain": "True: $(g ∘ f)(x) = g(f(x)) = g(x² + x) = (x² + x)¹⁵$.",
+      "explainAr": "صحيح: $g(f(x)) = (x² + x)¹⁵$.",
+      "whyWrong": "Check by substituting $f(x)$ into $g$.",
+      "src": { "file": "calculus1-f03", "page": 38 }
     },
     {
       "id": "l06-q06",
-      "type": "mcq",
-      "q": "On which interval is f(x) = 2x³ - 3x² - 12x + 7 concave up?",
-      "qAr": "ما فترة التقعر لأعلى (Concave Up) للدالة f(x) = 2x³ - 3x² - 12x + 7؟",
-      "options": ["(-∞, 1/2)", "(1/2, ∞)", "(-1, 2)", "(2, ∞)"],
-      "optionsAr": ["(-∞, 1/2)", "(1/2, ∞)", "(-1, 2)", "(2, ∞)"],
-      "answer": 1,
-      "explain": "f''(x) = 12x - 6 > 0 ⇔ x > 1/2, which is the interval (1/2, ∞).",
-      "explainAr": "f''(x) = 12x - 6 > 0 ⇔ x > 1/2، أي الفترة (1/2, ∞).",
-      "whyWrong": {
-        "0": "On (-∞, 1/2), f''(x) < 0 (concave down).",
-        "2": "(-1, 2) is the decreasing interval.",
-        "3": "Concave up begins at x = 1/2, not x = 2."
-      },
-      "src": { "file": "calculus1-f04", "page": 20 }
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "The domain of $(f / g)(x)$ is always identical to the domain of $(f · g)(x)$.",
+      "qAr": "مجال الدالة $(f / g)(x)$ يطابق دائماً مجال الدالة $(f · g)(x)$.",
+      "answer": false,
+      "explain": "False: $(f / g)(x)$ must additionally exclude every $x$ for which $g(x) = 0$.",
+      "explainAr": "خطأ: مجال القسمة يستبعد بالإضافة إلى ذلك جميع القيم التي تجعل $g(x) = 0$.",
+      "whyWrong": "Division by zero is undefined.",
+      "src": { "file": "calculus1-f02", "page": 12 }
     },
     {
       "id": "l06-q07",
-      "type": "tf",
-      "q": "If f'(x) changes sign from negative to positive at a critical point c, then f has a local minimum at c.",
-      "qAr": "إذا تغيرت إشارة f'(x) من سالبة إلى موجبة عند نقطة حرجة c، فإن للدالة قيمة صغرى محلية عند c.",
-      "answer": true,
-      "explain": "True; the function decreases before c and increases after c, forming a local minimum.",
-      "explainAr": "صحيح؛ الدالة تتناقص قبل c ثم تتزايد بعدها، مما يشكل قاعاً (صغرى محلية).",
-      "whyWrong": "Changing from decreasing (-) to increasing (+) produces a local minimum.",
-      "src": { "file": "calculus1-f04", "page": 19 }
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "For $f(x) = x + 3$ and $g(x) = x²$ (Exercise 1d), $(f ∘ g)(1) =$ ____.",
+      "qAr": "للدالتين $f(x) = x + 3$ و $g(x) = x²$ (تمرين 1d)، فإن $(f ∘ g)(1) =$ ____.",
+      "answers": ["4"],
+      "explain": "$g(1) = 1² = 1$, then $f(1) = 1 + 3 = 4$.",
+      "explainAr": "$g(1) = 1$، ثم $f(1) = 1 + 3 = 4$.",
+      "src": { "file": "calculus1-f03", "page": 37 }
     },
     {
       "id": "l06-q08",
-      "type": "tf",
-      "q": "A point where f'(x) = 0 is called a singular point.",
-      "qAr": "النقطة التي تكون عندها f'(x) = 0 تُسمى نقطة شاذة (Singular Point).",
-      "answer": false,
-      "explain": "False; a point where f'(x) = 0 is a stationary point, whereas a singular point is where f'(x) does not exist.",
-      "explainAr": "خطأ؛ النقطة التي عندها f'(x) = 0 تُسمى نقطة ساكنة (Stationary Point)، أما النقطة الشاذة فهي التي لا توجد عندها f'(x).",
-      "whyWrong": "f'(x) = 0 defines a stationary point; f'(x) DNE defines a singular point.",
-      "src": { "file": "calculus1-f04", "page": 16 }
+      "type": "fill",
+      "difficulty": 1,
+      "skill": "applied",
+      "q": "For $f(x) = x + 3$ and $g(x) = x²$ (Exercise 1e), $(g ∘ f)(1) =$ ____.",
+      "qAr": "للدالتين $f(x) = x + 3$ و $g(x) = x²$ (تمرين 1e)، فإن $(g ∘ f)(1) =$ ____.",
+      "answers": ["16"],
+      "explain": "$f(1) = 1 + 3 = 4$, then $g(4) = 4² = 16$.",
+      "explainAr": "$f(1) = 4$، ثم $g(4) = 4² = 16$.",
+      "src": { "file": "calculus1-f03", "page": 37 }
     },
     {
       "id": "l06-q09",
-      "type": "fill",
-      "q": "The formula for the Mean Value Theorem on [a, b] is f'(c) = (f(b) - f(a)) / (____).",
-      "qAr": "الصيغة الرياضية لنظرية القيمة المتوسطة على الفترة [a, b] هي f'(c) = (f(b) - f(a)) / (____).",
-      "answers": ["b - a"],
-      "explain": "(f(b) - f(a)) / (b - a) is the slope of the secant line joining the endpoints.",
-      "explainAr": "يمثل (f(b) - f(a)) / (b - a) ميل القاطع الواصل بين نقطتي طرفي الفترة.",
-      "src": { "file": "calculus1-f04", "page": 21 }
+      "type": "match",
+      "difficulty": 2,
+      "skill": "recall",
+      "q": "Match each shifted function with its geometric translation of $y = f(x)$:",
+      "qAr": "طابق كل دالة مزاحة مع إزاحتها الهندسية لمنحنى $y = f(x)$:",
+      "pairs": [
+        { "left": "$y = f(x - 2) - 3$", "right": "Right 2, down 3" },
+        { "left": "$y = f(x + 2) + 1$", "right": "Left 2, up 1" },
+        { "left": "$y = f(x - 2) + 1$", "right": "Right 2, up 1" },
+        { "left": "$y = f(x + 2) - 1$", "right": "Left 2, down 1" }
+      ],
+      "explain": "Horizontal shifts inside $f(x ± h)$ reverse the sign; vertical shifts outside $±k$ keep the sign.",
+      "explainAr": "الإزاحة الأفقية تعكس الإشارة داخل القوس، والرأسية تحافظ على الإشارة خارج القوس.",
+      "src": [
+        { "file": "calculus1-f03", "page": 39 },
+        { "file": "calculus1-f02", "page": 13 }
+      ]
     },
     {
       "id": "l06-q10",
-      "type": "fill",
-      "q": "Points where f'(x) = 0 are called ____ points.",
-      "qAr": "النقاط التي تكون عندها f'(x) = 0 تُسمى نقاطاً ____ (Stationary Points).",
-      "answers": ["stationary", "Stationary", "ساكنة"],
-      "explain": "The second type of critical points are stationary points, where the tangent slope is zero.",
-      "explainAr": "النوع الثاني من النقاط الحرجة هو النقاط الساكنة حيث ينعدم ميل المماس.",
-      "src": { "file": "calculus1-f04", "page": 16 }
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Order the steps to find the natural domain of $(f / g)(x)$ for $f(x) = √(x - 2)$ and $g(x) = √(16 - x²)$:",
+      "qAr": "رتّب خطوات إيجاد المجال الطبيعي للدالة $f / g$ حيث $f(x) = √(x - 2)$ و $g(x) = √(16 - x²)$:",
+      "items": [
+        "Find domain of $f$: $x - 2 ≥ 0 ⇒ [2, ∞)$",
+        "Find domain of $g$: $16 - x² ≥ 0 ⇒ [-4, 4]$",
+        "Exclude zeros of $g$ ($x = ±4$) so denominator is nonzero: $(-4, 4)$",
+        "Take the intersection $[2, ∞) ∩ (-4, 4) = [2, 4)$"
+      ],
+      "explain": "Find each domain, remove denominator zeros, and intersect.",
+      "explainAr": "نوجد مجال كل دالة، نستبعد أصفار المقام، ثم نأخذ التقاطع.",
+      "src": { "file": "calculus1-f02", "page": 12 }
     },
     {
       "id": "l06-q11",
-      "type": "match",
-      "q": "Match each derivative condition with its meaning for the graph of f:",
-      "qAr": "طابق كل شرط تفاضلي بدلالته على منحنى الدالة f:",
-      "pairs": [
-        { "left": "f'(x) > 0", "right": "Increasing" },
-        { "left": "f'(x) < 0", "right": "Decreasing" },
-        { "left": "f''(x) > 0", "right": "Concave Up" },
-        { "left": "f''(x) < 0", "right": "Concave Down" }
-      ],
-      "explain": "The first derivative controls direction (increasing/decreasing), and the second controls curvature (concavity).",
-      "explainAr": "المشتقة الأولى تتحكم في الاتجاه (تزايد/تناقص)، والثانية في الانحناء (تقعر).",
-      "src": { "file": "calculus1-f04", "page": 19 }
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Explain the difference between $(f · g)(x)$ and $(f ∘ g)(x)$, and illustrate with $f(x) = x + 3$ and $g(x) = x²$.",
+      "qAr": "اشرح الفرق بين $(f · g)(x)$ و $(f ∘ g)(x)$ مع التوضيح باستخدام $f(x) = x + 3$ و $g(x) = x²$.",
+      "answer": "(f · g)(x) multiplies the two outputs: f(x)·g(x) = (x + 3)x² = x³ + 3x². In contrast, (f ∘ g)(x) = f(g(x)) substitutes g(x) as the input of f: f(x²) = x² + 3.",
+      "answerAr": "(f · g)(x) هو ضرب قيمتي الدالتين: (x + 3)x² = x³ + 3x²، أما (f ∘ g)(x) = f(g(x)) فهو تعويض g(x) داخل الدالة f فنحصل على x² + 3.",
+      "keywords": ["multiply", "substitute", "f(g(x))", "x² + 3"],
+      "explain": "Multiplication combines outputs algebraically, while composition chains one function's output into the other's input.",
+      "explainAr": "الضرب يضرب المخرجين معاً، بينما التركيب يجعل مخرج الأولى مدخلاً للثانية.",
+      "src": { "file": "calculus1-f03", "page": 37 }
     },
     {
       "id": "l06-q12",
-      "type": "order",
-      "q": "Arrange the steps to find c by the Mean Value Theorem for f(x) = 2√x on [1, 4]:",
-      "qAr": "رتّب خطوات إيجاد قيمة c حسب نظرية القيمة المتوسطة للدالة f(x) = 2√x على [1, 4]:",
-      "items": [
-        "Compute the secant slope: (f(4) - f(1)) / (4 - 1) = (4 - 2) / 3 = 2/3",
-        "Find the first derivative: f'(x) = 1 / √x",
-        "Set the derivative equal to the secant slope: 1 / √c = 2/3",
-        "Solve by taking the reciprocal and squaring: c = 9/4 ∈ (1, 4)"
-      ],
-      "explain": "Compute the secant slope and derivative, equate them, and solve for c inside (a, b).",
-      "explainAr": "نتحقق أولاً من ميل القاطع ثم المشتقة ثم نساويهما ونحل لإيجاد c داخل الفترة.",
-      "src": { "file": "calculus1-f04", "page": 21 }
-    },
-    {
-      "id": "l06-q13",
-      "type": "short",
-      "q": "List the three types of critical points when finding absolute maxima and minima on a closed interval [a, b].",
-      "qAr": "اذكر الأنواع الثلاثة للنقاط الحرجة (Critical Points) عند البحث عن القيم العظمى والصغرى المطلقة على فترة مغلقة [a, b].",
-      "answer": "1) Endpoints (a and b), 2) Stationary points (where f'(x) = 0), and 3) Singular points (where f'(x) does not exist).",
-      "answerAr": "1) النقاط الطرفية (Endpoints: a و b)، 2) النقاط الساكنة (Stationary Points: حيث f'(x) = 0)، 3) النقاط الشاذة (Singular Points: حيث f'(x) غير موجودة).",
-      "keywords": ["endpoints", "stationary", "singular", "f'(x) = 0", "DNE"],
-      "explain": "Checking all three types guarantees finding the true absolute extrema.",
-      "explainAr": "حصر هذه الأنواع الثلاثة يضمن إيجاد القيم القصوى المطلقة بدقة.",
-      "src": { "file": "calculus1-f04", "page": 16 }
-    },
-    {
-      "id": "l06-q14",
       "type": "mcq",
-      "q": "For f(x) = 2x³ - 3x² - 12x + 7, what is the local minimum?",
-      "qAr": "للدالة f(x) = 2x³ - 3x² - 12x + 7، ما القيمة الصغرى المحلية (Local Minimum)؟",
-      "options": ["14 at x = -1", "-13 at x = 2", "-12 at x = 2", "0 at x = 1/2"],
-      "optionsAr": ["14 عند x = -1", "-13 عند x = 2", "-12 عند x = 2", "0 عند x = 1/2"],
-      "answer": 1,
-      "explain": "At x = 2, f'(x) changes from negative to positive, and f(2) = 16 - 12 - 24 + 7 = -13.",
-      "explainAr": "عند x = 2 تتغير إشارة f'(x) من سالبة إلى موجبة، وقيمة الدالة f(2) = 16 - 12 - 24 + 7 = -13.",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "Decompose $p(x) = √(x + 7)$ as $p = g ∘ f$ (Exercise 11a).",
+      "qAr": "فكّك الدالة $p(x) = √(x + 7)$ على الصورة $p = g ∘ f$ (تمرين 11a).",
+      "options": ["$f(x) = x + 7$, $g(x) = √x$", "$f(x) = √x$, $g(x) = x + 7$", "$f(x) = x$, $g(x) = 7$", "$f(x) = √x$, $g(x) = √7$"],
+      "optionsAr": ["$f(x) = x + 7$, $g(x) = √x$", "$f(x) = √x$, $g(x) = x + 7$", "$f(x) = x$, $g(x) = 7$", "$f(x) = √x$, $g(x) = √7$"],
+      "answer": 0,
+      "explain": "$g(f(x)) = g(x + 7) = √(x + 7)$.",
+      "explainAr": "$g(f(x)) = g(x + 7) = √(x + 7)$.",
       "whyWrong": {
-        "0": "14 at x = -1 is the local maximum.",
-        "2": "Correct evaluation gives -13, not -12.",
-        "3": "x = 1/2 is an inflection point, not a local minimum."
+        "1": "Gives $√x + 7$, not $√(x + 7)$.",
+        "2": "Constant function.",
+        "3": "Constant function."
       },
-      "src": { "file": "calculus1-f04", "page": 19 }
+      "src": { "file": "calculus1-f03", "page": 38 }
     }
   ]
 }

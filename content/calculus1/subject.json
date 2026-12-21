@@ -5,8 +5,8 @@
   "bilingual": true,
   "icon": "sigma",
   "color": "#10b981",
-  "description": "University Calculus 1 curriculum built from the course files: algebraic preliminaries & analytic geometry, functions & trigonometry, limits, asymptotes & continuity, differentiation rules, the chain rule & implicit differentiation, applications of derivatives (extrema, monotonicity, concavity, MVT), and antiderivatives, indefinite/definite integrals & u-substitution.",
-  "descriptionAr": "منهج تفاضل وتكامل 1 المبني على ملفات المقرر: التمهيدات الجبرية والهندسة التحليلية، الدوال والدوال المثلثية، النهايات وخطوط التقارب والاتصال، قواعد الاشتقاق وقاعدة السلسلة والاشتقاق الضمني، تطبيقات الاشتقاق (القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة)، والدوال الأصلية والتكامل غير المحدود والمحدود والتعويض.",
+  "description": "Complete Calculus 1 curriculum (MTH1101T / MTH1141T) aligned strictly with the 19 required sections, examples, and exercises: Fundamentals, Preliminaries, Limits & Continuity, Differentiation, and Integration.",
+  "descriptionAr": "منهج تفاضل وتكامل 1 الكامل (MTH1101T / MTH1141T) مطابقاً للخطة الدراسية بـ 19 درساً وأمثلتها وتمارينها المقررة فقط: الأساسيات والتمهيدات، النهايات والاتصال، الاشتقاق، والتكامل.",
   "driveFolder": "تفاضل وتكامل 1",
   "sources": [
     {
@@ -50,117 +50,76 @@
       "path": "تفاضل وتكامل 1/ملخص لبعض دروس التفاضل.pdf",
       "url": "https://drive.google.com/file/d/1n8l_dv4HDLGgz9ezhsxODXoNQCZFZ4-k/view",
       "kind": "summary"
+    },
+    {
+      "id": "calculus1-f07",
+      "name": "Calc1_MTH1101T_MTH1141T.pdf",
+      "path": "تفاضل وتكامل 1/Calc1_MTH1101T_MTH1141T.pdf",
+      "url": "https://drive.google.com/drive/folders/1PLzBE92FHqAdoZ4n6qbOKi6YQk-xQiSV",
+      "kind": "book"
     }
   ],
   "units": [
     {
       "id": "u1",
-      "title": "Unit 1: Preliminaries, Functions & Limits",
-      "ar": "الوحدة 1: التمهيدات والدوال والنهايات",
-      "lessons": ["l01", "l02", "l03"]
+      "title": "Unit 1: Fundamentals & Preliminaries (Weeks 1–6)",
+      "ar": "الوحدة 1: الأساسيات والتمهيدات (الأسابيع 1–6)",
+      "lessons": ["l01", "l02", "l03", "l04", "l05", "l06", "l07"]
     },
     {
       "id": "u2",
-      "title": "Unit 2: Differentiation & Its Rules",
-      "ar": "الوحدة 2: الاشتقاق وقواعده",
-      "lessons": ["l04", "l05"]
+      "title": "Unit 2: Limits & Continuity (Weeks 6–8 · Midterm)",
+      "ar": "الوحدة 2: النهايات والاتصال (الأسابيع 6–8 · الميد)",
+      "lessons": ["l08", "l09", "l10", "l11"]
     },
     {
       "id": "u3",
-      "title": "Unit 3: Applications of Derivatives & Integration",
-      "ar": "الوحدة 3: تطبيقات الاشتقاق والتكامل",
-      "lessons": ["l06", "l07"]
+      "title": "Unit 3: The Derivative (Weeks 10–14)",
+      "ar": "الوحدة 3: الاشتقاق وقواعده (الأسابيع 10–14)",
+      "lessons": ["l12", "l13", "l14", "l15", "l16", "l17"]
+    },
+    {
+      "id": "u4",
+      "title": "Unit 4: Integration (Week 15)",
+      "ar": "الوحدة 4: التكامل (الأسبوع 15)",
+      "lessons": ["l18", "l19"]
     }
   ],
   "lessons": [
-    {
-      "id": "l01",
-      "unitId": "u1",
-      "title": "Exponents, Radicals, Equations, Inequalities & Analytic Geometry",
-      "ar": "الأسس والجذور والمعادلات والمتباينات والهندسة التحليلية",
-      "summary": "Laws of exponents and radicals, linear & quadratic equations, the discriminant, inequalities & absolute values, distance, circles, and lines.",
-      "status": "ready",
-      "minutes": 35,
-      "estimatedMinutes": 35
-    },
-    {
-      "id": "l02",
-      "unitId": "u1",
-      "title": "Functions, Natural Domain, Composition & Trigonometric Functions",
-      "ar": "الدوال والمجال والتركيب والدوال المثلثية",
-      "summary": "Functions, natural domain rules, even/odd symmetry, function composition, greatest integer function, graph translations, and trigonometric identities.",
-      "status": "ready",
-      "minutes": 35,
-      "estimatedMinutes": 35
-    },
-    {
-      "id": "l03",
-      "unitId": "u1",
-      "title": "Limits, Asymptotes & Continuity of Functions",
-      "ar": "النهايات وخطوط التقارب واتصال الدوال",
-      "summary": "Evaluating limits, one-sided limits, trigonometric limits, limits at infinity, vertical/horizontal/oblique asymptotes, and continuity conditions.",
-      "status": "ready",
-      "minutes": 40,
-      "estimatedMinutes": 40
-    },
-    {
-      "id": "l04",
-      "unitId": "u2",
-      "title": "Basic Differentiation Rules & Derivatives of Trigonometric Functions",
-      "ar": "قواعد الاشتقاق الأساسية ومشتقات الدوال المثلثية",
-      "summary": "Constant, power, sum/difference, product, and quotient rules, plus derivatives of all six trigonometric functions.",
-      "status": "ready",
-      "minutes": 35,
-      "estimatedMinutes": 35
-    },
-    {
-      "id": "l05",
-      "unitId": "u2",
-      "title": "The Chain Rule, Higher-Order Derivatives & Implicit Differentiation",
-      "ar": "قاعدة السلسلة والمشتقات العليا والاشتقاق الضمني",
-      "summary": "Differentiating composite functions with the chain rule, higher-order derivatives, and implicit differentiation of equations in x and y.",
-      "status": "ready",
-      "minutes": 40,
-      "estimatedMinutes": 40
-    },
-    {
-      "id": "l06",
-      "unitId": "u3",
-      "title": "Applications of Derivatives: Extrema, Monotonicity, Concavity & MVT",
-      "ar": "تطبيقات الاشتقاق: القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة",
-      "summary": "Critical points, absolute and local extrema, increasing/decreasing intervals, concavity, inflection points, and the Mean Value Theorem.",
-      "status": "ready",
-      "minutes": 40,
-      "estimatedMinutes": 40
-    },
-    {
-      "id": "l07",
-      "unitId": "u3",
-      "title": "Antiderivatives, Indefinite & Definite Integrals & u-Substitution",
-      "ar": "الدوال الأصلية والتكامل غير المحدود والمحدود والتعويض",
-      "summary": "Antiderivatives, indefinite integration rules, integration by u-substitution, Riemann sums, definite integrals, symmetry, and average value.",
-      "status": "ready",
-      "minutes": 40,
-      "estimatedMinutes": 40
-    }
+    { "id": "l01", "unitId": "u1", "title": "1.2 Exponents and Radicals", "ar": "1.2 الأسس والجذور", "minutes": 30, "summary": "Integer, zero, negative, and rational exponents, radicals, and rationalizing denominators (Examples 1,2,3,5,8,10).", "status": "ready" },
+    { "id": "l02", "unitId": "u1", "title": "1.5 Equations", "ar": "1.5 المعادلات", "minutes": 30, "summary": "Linear, quadratic (factoring, completing the square, quadratic formula), discriminant, and radical/fractional equations (Examples 1,4,5,6,7,8).", "status": "ready" },
+    { "id": "l03", "unitId": "u1", "title": "0.2 Inequalities and Absolute Values", "ar": "0.2 المتباينات والقيمة المطلقة", "minutes": 30, "summary": "Intervals, linear/quadratic/rational inequalities, and absolute value inequalities (Examples 1–5,8,9,13).", "status": "ready" },
+    { "id": "l04", "unitId": "u1", "title": "0.3 The Rectangular Coordinate System", "ar": "0.3 نظام الإحداثيات الديكارتية", "minutes": 30, "summary": "Distance formula, circle equation, midpoint, slope, equations of lines, parallel & perpendicular lines (Examples 1–3,5–7).", "status": "ready" },
+    { "id": "l05", "unitId": "u1", "title": "0.5 Functions and Their Graphs", "ar": "0.5 الدوال وتمثيلها البياني", "minutes": 25, "summary": "Function definition, domain & range, evaluating functions, even/odd symmetry, absolute value & greatest integer functions (Examples 1,2,4a,5).", "status": "ready" },
+    { "id": "l06", "unitId": "u1", "title": "0.6 Operations on Functions", "ar": "0.6 العمليات على الدوال", "minutes": 25, "summary": "Sum, difference, product, quotient, composition f∘g, and domains of combined functions (Examples 1–4).", "status": "ready" },
+    { "id": "l07", "unitId": "u1", "title": "0.7 Trigonometric Functions", "ar": "0.7 الدوال المثلثية", "minutes": 25, "summary": "Unit circle definitions, special angles, fundamental identities, and evaluating trigonometric functions (Examples 5,6).", "status": "ready" },
+    { "id": "l08", "unitId": "u2", "title": "1.1 Introduction to Limits", "ar": "1.1 مقدمة في النهايات", "minutes": 25, "summary": "Intuitive definition of limits, graphical/numerical evaluation, one-sided limits, and when limits fail to exist (Examples 1,2,5).", "status": "ready" },
+    { "id": "l09", "unitId": "u2", "title": "1.3 Limit Theorems", "ar": "1.3 نظريات النهايات", "minutes": 30, "summary": "Main Limit Theorem, substitution theorem, algebraic simplification (factoring/conjugates), and Squeeze Theorem (Examples 1–9).", "status": "ready" },
+    { "id": "l10", "unitId": "u2", "title": "1.5 Limits at Infinity and Infinite Limits", "ar": "1.5 النهايات عند اللانهاية والنهايات اللانهائية", "minutes": 30, "summary": "Limits as x→±∞, horizontal asymptotes, infinite limits, and vertical asymptotes (Examples 1–3,5–7).", "status": "ready" },
+    { "id": "l11", "unitId": "u2", "title": "1.6 Continuity of Functions", "ar": "1.6 اتصال الدوال", "minutes": 30, "summary": "Three conditions of continuity at a point, removable/non-removable discontinuities, continuity on intervals, and IVT (Examples 1–7).", "status": "ready" },
+    { "id": "l12", "unitId": "u3", "title": "2.2 The Derivative", "ar": "2.2 المشتقة", "minutes": 30, "summary": "Limit definition of the derivative f'(x), tangent line slope, equivalent forms, and differentiability implies continuity (Examples 1–6).", "status": "ready" },
+    { "id": "l13", "unitId": "u3", "title": "2.3 Rules for Finding Derivatives", "ar": "2.3 قواعد إيجاد المشتقات", "minutes": 30, "summary": "Constant, power, constant multiple, sum/difference, product, and quotient rules (Examples 1–6).", "status": "ready" },
+    { "id": "l14", "unitId": "u3", "title": "2.4 Derivatives of Trigonometric Functions", "ar": "2.4 مشتقات الدوال المثلثية", "minutes": 30, "summary": "Derivatives of sin x, cos x, tan x, cot x, sec x, csc x and combined product/quotient applications (Examples 1–8).", "status": "ready" },
+    { "id": "l15", "unitId": "u3", "title": "2.5 The Chain Rule", "ar": "2.5 قاعدة السلسلة", "minutes": 35, "summary": "Differentiating composite functions, generalized power rule, nested chain rule, and trigonometric compositions (Examples 1–10).", "status": "ready" },
+    { "id": "l16", "unitId": "u3", "title": "2.6 Higher-Order Derivatives", "ar": "2.6 المشتقات من الرتب العليا", "minutes": 25, "summary": "Second, third, and nth derivatives, notation (y'', d²y/dx²), and velocity/acceleration applications (Examples 1–4).", "status": "ready" },
+    { "id": "l17", "unitId": "u3", "title": "2.7 Implicit Differentiation", "ar": "2.7 الاشتقاق الضمني", "minutes": 30, "summary": "Differentiating equations where y is defined implicitly in terms of x, tangent lines to implicit curves, and rational power rule (Examples 1–4).", "status": "ready" },
+    { "id": "l18", "unitId": "u4", "title": "3.8 Antiderivatives", "ar": "3.8 الدوال الأصلية (التكامل غير المحدود)", "minutes": 30, "summary": "Definition of antiderivative F'(x)=f(x), Power Rule for integrals, trigonometric antiderivatives, linearity, and generalized power rule (Examples 1–6).", "status": "ready" },
+    { "id": "l19", "unitId": "u4", "title": "4.4 The Second Fundamental Theorem of Calculus & Substitution", "ar": "4.4 النظرية الأساسية الثانية للتكامل والتكامل بالتعويض", "minutes": 35, "summary": "Evaluating definite integrals via F(b)−F(a), linearity, and u-substitution for indefinite and definite integrals (Examples 1–5,7–10,12).", "status": "ready" }
   ],
   "conflicts": [
     {
-      "topic": "مشتقة الدالة sec(u) بقاعدة السلسلة",
-      "detail": "ورد في ملخص لبعض القوانين (ص3) كتابة مشتقة sec(u) كـ sec(u)·u' · tan(u)·u' بتكرار العامل u' مرتين، بينما الصحيح وفق ملخص تفاضل ما بعد الميد (ص8) وملخص لبعض دروس التفاضل (ص4) هو sec(u)·tan(u)·u' بضرب المشتقة الداخلية مرة واحدة فقط.",
+      "text": "ملخص لبعض القوانين (ص 3) يكتب مشتقة sec u بصيغة (sec u · tan u · u' · u') بتكرار u' خطأً، بينما الكتاب الرسمي (Calc1_MTH1101T_MTH1141T.pdf) وملخص ما بعد الميد (ص 8) يكتبانها بشكل صحيح: D_x[sec(u)] = sec(u)·tan(u)·u'.",
       "sources": [
         { "file": "calculus1-f05", "page": 3 },
         { "file": "calculus1-f04", "page": 8 },
-        { "file": "calculus1-f06", "page": 4 }
+        { "file": "calculus1-f07", "page": 100 }
       ]
     },
     {
-      "topic": "إشارة تكامل الدالة cos(u)·u'",
-      "detail": "ورد في ملخص لبعض القوانين (ص1) أن ∫ cos(u)·u' dx = -sin(u) + C بإشارة سالبة، بينما الصحيح في حل مذكرة التفاضل والتكامل (ص227 وص271) هو ∫ cos(u)·u' dx = +sin(u) + C لأن مشتقة sin(u) هي +cos(u)·u'.",
+      "text": "ملخص لبعض القوانين (ص 1) يكتب ∫ cos(u)·u' dx = −sin(u) + c بإشارة سالبة خاطئة، بينما الكتاب الرسمي (Calc1_MTH1101T_MTH1141T.pdf) وحل المذكرة (ص 227 و271) يؤكدان أن ∫ cos(u)·u' dx = +sin(u) + C.",
       "sources": [
         { "file": "calculus1-f05", "page": 1 },
-        { "file": "calculus1-f03", "page": 227 },
-        { "file": "calculus1-f03", "page": 271 }
+        { "file": "calculus1-f03", "page": 227 }
       ]
     }
   ]

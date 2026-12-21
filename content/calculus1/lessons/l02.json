@@ -1,279 +1,303 @@
 {
   "id": "l02",
+  "subjectId": "calculus1",
   "unitId": "u1",
-  "title": "Functions, Natural Domain, Composition & Trigonometric Functions",
-  "ar": "الدوال والمجال والتركيب والدوال المثلثية",
+  "title": "1.5 Equations",
+  "ar": "1.5 المعادلات",
   "intro": [
     {
       "type": "p",
-      "text": "This lesson covers the concept of a function, finding the natural domain of various function types, classifying even and odd functions, the greatest integer function, function composition and graph translations, and trigonometric functions with their fundamental identities.",
-      "ar": "يتناول هذا الدرس مفهوم الدالة (Function) وإيجاد المجال الطبيعي (Natural Domain) لمختلف أنواع الدوال، وتصنيف الدوال إلى زوجية وفردية، ودالة أكبر عدد صحيح، وتركيب الدوال والانسحابات البيانية، ثم الدوال المثلثية ومتطابقاتها الأساسية.",
-      "src": [
-        { "file": "calculus1-f02", "page": "12-14" },
-        { "file": "calculus1-f06", "page": "2-3" }
-      ]
+      "text": "Section 1.5 (Stewart Precalculus, 8th Ed.) covers solving linear equations, solving quadratic equations by factoring, taking square roots, completing the square, and using the Quadratic Formula, analyzing solutions with the discriminant, and solving fractional equations that reduce to quadratics.",
+      "ar": "يغطي القسم 1.5 (ستيوارت ما قبل التفاضل، الطبعة الثامنة) حل المعادلات الخطية، وحل المعادلات التربيعية بالتحليل أو أخذ الجذر التربيعي أو إكمال المربع أو القانون العام، وتحليل عدد الحلول باستخدام المميز، وحل المعادلات الكسرية التي تؤول إلى معادلات تربيعية.",
+      "src": { "file": "calculus1-f07", "page": "17-29" }
     },
     {
       "type": "note",
-      "variant": "exam",
-      "title": "Frequently Tested Topics in Past Exams",
-      "text": "Natural domain questions for radicals and rational functions, even/odd tests, evaluating the greatest integer function [[x]], Pythagorean trigonometric identities, and quadrant sign rules (ASTC) appear repeatedly in Calculus 1 exams.",
-      "ar": "أسئلة المجال الطبيعي للجذور والكسور، واختبار الزوجية والفردية، وقيمة دالة أكبر عدد صحيح [[x]]، ومتطابقات فيثاغورس المثلثية وإشارات الأرباع (ASTC) تتكرر بكثرة في اختبارات تفاضل وتكامل 1.",
-      "src": { "file": "calculus1-f02", "page": "12-14" }
+      "variant": "important",
+      "title": "Required Syllabus Scope (MTH1101T / MTH1141T)",
+      "titleAr": "المقرر الرسمي المطلوب (MTH1101T / MTH1141T)",
+      "text": "Only the following items from Section 1.5 are required:\n• **Examples:** 1, 4, 5, 6, 7, and 8.\n• **Exercises:** 15, 43, 51, 53, 55, 59, 65, 69, 79, and 80.\nNon-syllabus examples (2, 3, and 9–14) are excluded.",
+      "ar": "المطلوب رسمياً في القسم 1.5 فقط:\n• **الأمثلة:** 1، 4، 5، 6، 7، و8.\n• **التمارين:** 15، 43، 51، 53، 55، 59، 65، 69، 79، و80.\nالأمثلة غير المقررة (2، 3، و9–14) مستبعدة.",
+      "src": { "file": "calculus1-f07", "page": 3 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "Definition of a Function & Finding the Natural Domain",
-      "ar": "تعريف الدالة وإيجاد المجال الطبيعي",
+      "title": "Properties of Equality & Linear Equations",
+      "ar": "خواص المساواة والمعادلات الخطية",
       "blocks": [
         {
           "type": "def",
-          "term": "Function, Domain & Range",
-          "text": "A function f is a rule that assigns to each element x (the independent variable) in the domain a unique element y = f(x) (the dependent variable) in the range.",
-          "ar": "الدالة f هي قاعدة تربط كل عنصر x (المتغير المستقل) في المجال بعنصر وحيد y = f(x) (المتغير التابع) في المدى.",
-          "src": { "file": "calculus1-f01", "page": 2 }
+          "term": "Linear Equation in One Variable",
+          "text": "A **linear (first-degree) equation** in one variable is an equation equivalent to $ax + b = 0$, where $a$ and $b$ are real numbers ($a ≠ 0$) and $x$ is the variable. Two equations with the exact same solutions are called **equivalent equations**.",
+          "ar": "المعادلة الخطية (من الدرجة الأولى) في متغير واحد هي معادلة مكافئة للصورة $ax + b = 0$ حيث $a, b ∈ ℝ$ ($a ≠ 0$). والمعادلتان اللتان لهما نفس مجموعة الحل تُسميان معادلتين متكافئتين.",
+          "src": { "file": "calculus1-f07", "page": "17-18" }
         },
         {
           "type": "table",
-          "caption": "Rules for Finding the Natural Domain",
-          "headers": ["Function Type", "Domain Condition", "Example"],
+          "caption": "Properties of Equality & Linear vs. Nonlinear Equations",
+          "captionAr": "خواص المساواة والفرق بين المعادلات الخطية وغير الخطية",
+          "headers": ["Concept", "Rule / Example", "Key Detail"],
           "rows": [
-            ["Polynomial", "All real numbers ℝ = (-∞, ∞)", "f(x) = x² + 3x - 1  →  Domain: ℝ"],
-            ["Rational p(x)/q(x)", "Denominator ≠ 0: q(x) ≠ 0", "f(x) = 1/(x - 3)  →  Domain: ℝ - {3}"],
-            ["Square (or Even) Root √g(x)", "Radicand ≥ 0: g(x) ≥ 0", "f(x) = √(x - 8)  →  Domain: [8, ∞)"],
-            ["Even Root in Denominator 1/√g(x)", "Radicand > 0: g(x) > 0", "f(x) = 1/√(x - 2)  →  Domain: (2, ∞)"],
-            ["Odd Root ³√g(x)", "All real numbers ℝ (unless a denominator exists)", "f(x) = ³√(x - 8)  →  Domain: (-∞, ∞)"]
+            ["Addition Property", "$A = B ⇔ A + C = B + C$", "Adding the same quantity preserves solutions"],
+            ["Multiplication Property", "$A = B ⇔ CA = CB$ ($C ≠ 0$)", "Multiplying by a nonzero constant preserves solutions"],
+            ["Linear Examples", "$4x - 5 = 3$, $x - 6 = x/3$", "Variable appears only to the first power"],
+            ["Nonlinear Examples", "$x² + 2x = 8$, $√x - 6x = 0$, $3/x - 2x = 1$", "Contains squares, roots, or reciprocals of $x$"]
           ],
           "rowsAr": [
-            ["كثيرة حدود", "جميع الأعداد الحقيقية ℝ = (-∞, ∞)", "f(x) = x² + 3x - 1 ← مجاله ℝ"],
-            ["دالة كسرية p(x)/q(x)", "المقام لا يساوي صفراً: q(x) ≠ 0", "f(x) = 1/(x - 3) ← مجاله ℝ - {3}"],
-            ["جذر تربيعي (أو زوجي) √g(x)", "ما تحت الجذر أكبر من أو يساوي صفراً: g(x) ≥ 0", "f(x) = √(x - 8) ← مجاله [8, ∞)"],
-            ["جذر زوجي في المقام 1/√g(x)", "ما تحت الجذر أكبر تماماً من الصفر: g(x) > 0", "f(x) = 1/√(x - 2) ← مجاله (2, ∞)"],
-            ["جذر فردي ³√g(x)", "جميع الأعداد الحقيقية ℝ (ما لم يوجد مقام)", "f(x) = ³√(x - 8) ← مجاله (-∞, ∞)"]
+            ["خاصية الجمع", "$A = B ⇔ A + C = B + C$", "إضافة نفس الكمية للطرفين تعطي معادلة مكافئة"],
+            ["خاصية الضرب", "$A = B ⇔ CA = CB$ ($C ≠ 0$)", "الضرب في عدد غير صفري يعطي معادلة مكافئة"],
+            ["أمثلة خطية", "$4x - 5 = 3$، $x - 6 = x/3$", "المتغير مرفوع للأس 1 فقط"],
+            ["أمثلة غير خطية", "$x² + 2x = 8$، $√x - 6x = 0$، $3/x - 2x = 1$", "تحتوي على تربيع أو جذر أو مقلوب المتغير"]
           ],
-          "src": [
-            { "file": "calculus1-f06", "page": 2 },
-            { "file": "calculus1-f02", "page": 12 }
-          ]
+          "src": { "file": "calculus1-f07", "page": "17-18" }
         },
         {
           "type": "example",
-          "title": "Finding the Domain of a Quotient (f/g)",
-          "text": "The domain of (f/g)(x) is the intersection of Dom(f) and Dom(g), excluding the zeros of the denominator g(x) = 0:\nDom(f/g) = (Dom(f) ∩ Dom(g)) - {x : g(x) = 0}.\nFor example, if f(x) = √x (domain [0, ∞)) and g(x) = x - 2 (domain ℝ, zero at x = 2), then Dom(f/g) = [0, 2) ∪ (2, ∞).",
-          "ar": "مجال الدالة (f/g)(x) يساوي تقاطع مجالي f و g مستثنىً منه أصفار المقام g(x) = 0. مثلاً إذا كانت f(x) = √x و g(x) = x - 2، فإن مجال f/g هو [0, 2) ∪ (2, ∞).",
-          "src": { "file": "calculus1-f02", "page": 12 }
+          "title": "Syllabus Example 1 & Exercise 15 — Solving Linear Equations",
+          "titleAr": "مثال المقرر 1 وتمرين 15 — حل المعادلات الخطية",
+          "text": "**Example 1:** Solve $7x - 4 = 3x + 8$.\n1. Add 4 to both sides: $7x = 3x + 12$\n2. Subtract $3x$: $4x = 12$\n3. Multiply by $1/4$: $x = 3$\nCheck: $\\text{LHS} = 7(3) - 4 = 17$, $\\text{RHS} = 3(3) + 8 = 17$.\n\n**Exercise 15:** Solve $(1/2)x - 8 = 1$.\n1. Add 8: $(1/2)x = 9$\n2. Multiply by 2: $x = 18$.",
+          "ar": "**مثال 1:** حل $7x - 4 = 3x + 8$: نضيف 4 فنحصل على $7x = 3x + 12$، ثم نطرح $3x$ فنحصل على $4x = 12$، إذن $x = 3$.\n**تمرين 15:** حل $(1/2)x - 8 = 1$: نضيف 8 فنحصل على $(1/2)x = 9$، نضرب في 2 فنجد $x = 18$.",
+          "explain": "Collect all variable terms on one side and constants on the other, then isolate $x$ by dividing by its coefficient.",
+          "explainAr": "نجمع حدود المتغير في طرف والثوابت في الطرف الآخر ثم نقسم على معامل المتغير.",
+          "src": { "file": "calculus1-f07", "page": "18, 28" }
         }
       ],
       "check": [
         {
           "id": "l02-s1-c1",
           "type": "mcq",
-          "q": "What is the natural domain of f(x) = 1 / √(x - 5)?",
-          "qAr": "ما المجال الطبيعي للدالة f(x) = 1 / √(x - 5)؟",
-          "options": ["[5, ∞)", "(5, ∞)", "(-∞, 5)", "ℝ - {5}"],
-          "optionsAr": ["[5, ∞)", "(5, ∞)", "(-∞, 5)", "ℝ - {5}"],
+          "difficulty": 1,
+          "skill": "recall",
+          "origin": "exam",
+          "q": "Which of the following is a linear equation?",
+          "qAr": "أي مما يلي يُعد معادلة خطية؟",
+          "options": ["$2√x + x = 7$", "$3x + 2 = 8$", "$7x² - x - 9 = 0$", "$3/x + x = -1$"],
+          "optionsAr": ["$2√x + x = 7$", "$3x + 2 = 8$", "$7x² - x - 9 = 0$", "$3/x + x = -1$"],
           "answer": 1,
-          "explain": "Since the square root is in the denominator, the radicand must be strictly positive: x - 5 > 0 ⇔ x > 5, i.e. (5, ∞).",
-          "explainAr": "بما أن الجذر التربيعي في المقام، يجب أن يكون ما تحته أكبر تماماً من الصفر: x - 5 > 0 ⇔ x > 5، أي (5, ∞).",
+          "explain": "$3x + 2 = 8$ is equivalent to $3x - 6 = 0$, which has the linear form $ax + b = 0$.",
+          "explainAr": "$3x + 2 = 8$ تكافئ $3x - 6 = 0$ وهي على الصورة الخطية $ax + b = 0$.",
           "whyWrong": {
-            "0": "x = 5 makes the denominator zero, so it must be excluded with an open parenthesis.",
-            "2": "Values less than 5 make the radicand negative.",
-            "3": "Values less than 5 are not allowed under a square root."
+            "0": "Contains $√x$, so it is nonlinear.",
+            "2": "Contains $x²$, so it is quadratic.",
+            "3": "Contains $3/x$ (reciprocal of $x$), so it is nonlinear."
           },
-          "src": { "file": "calculus1-f06", "page": 2 }
+          "src": { "file": "calculus1-f02", "page": 6 }
         },
         {
           "id": "l02-s1-c2",
-          "type": "tf",
-          "q": "The natural domain of f(x) = ³√(x - 8) is [8, ∞).",
-          "qAr": "المجال الطبيعي للدالة f(x) = ³√(x - 8) هو [8, ∞).",
-          "answer": false,
-          "explain": "False; the index 3 is odd, and the cube root is defined for all positive and negative real numbers, so its domain is (-∞, ∞).",
-          "explainAr": "خطأ؛ دليل الجذر 3 فردي، والجذر التكعيبي معرف لجميع الأعداد الحقيقية الموجبة والسالبة، فمجاله (-∞, ∞).",
-          "whyWrong": "The interval [8, ∞) is the domain of the square root √(x - 8), not the cube root.",
-          "src": { "file": "calculus1-f02", "page": 20 }
+          "type": "fill",
+          "difficulty": 1,
+          "skill": "applied",
+          "q": "The solution of $(1/2)x - 8 = 1$ (Exercise 15) is $x =$ ____.",
+          "qAr": "حل المعادلة $(1/2)x - 8 = 1$ (تمرين 15) هو $x =$ ____.",
+          "answers": ["18"],
+          "explain": "$(1/2)x = 9 ⇒ x = 18$.",
+          "explainAr": "$(1/2)x = 9 ⇒ x = 18$.",
+          "src": { "file": "calculus1-f07", "page": 28 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "Even & Odd Functions, Composition & Graph Translations",
-      "ar": "الدوال الزوجية والفردية وتركيب الدوال والانسحابات",
+      "title": "Quadratic Equations: Factoring, Square Roots & Completing the Square",
+      "ar": "المعادلات التربيعية: التحليل والجذر التربيعي وإكمال المربع",
       "blocks": [
         {
-          "type": "diagram",
-          "kind": "compare",
-          "title": "Comparison Between Even and Odd Functions",
-          "titleAr": "مقارنة بين الدالة الزوجية والفردية",
-          "columns": ["Even Function", "Odd Function"],
-          "rows": [
-            { "label": "Algebraic Condition", "cells": ["f(-x) = f(x)", "f(-x) = -f(x)"] },
-            { "label": "Graph Symmetry", "cells": ["Symmetric about the y-axis", "Symmetric about the origin (0, 0)"] },
-            { "label": "Examples", "cells": ["cos(x), sec(x), x², |x|", "sin(x), tan(x), csc(x), cot(x), x³"] }
-          ],
-          "src": [
-            { "file": "calculus1-f06", "page": "2-3" },
-            { "file": "calculus1-f02", "page": 12 }
-          ]
-        },
-        {
           "type": "def",
-          "term": "Composite Function",
-          "text": "The composition of f with g is denoted (f ∘ g)(x) and defined as f(g(x)), where the inner function g is applied first and then the outer function f. In general, f ∘ g ≠ g ∘ f.",
-          "ar": "تركيب الدالة f مع الدالة g يُرمز له بـ (f ∘ g)(x) ويُعرّف بأنه f(g(x))، حيث تُطبق الدالة الداخلية g أولاً ثم الدالة الخارجية f. وعموماً f ∘ g ≠ g ∘ f.",
-          "src": [
-            { "file": "calculus1-f01", "page": 2 },
-            { "file": "calculus1-f02", "page": 13 }
-          ]
+          "term": "Quadratic Equation & Zero-Product Property",
+          "text": "A **quadratic equation** has the form $ax² + bx + c = 0$ ($a ≠ 0$). By the **Zero-Product Property**, $AB = 0 ⇔ A = 0$ or $B = 0$ (this requires one side to be $0$ first!). For a simple quadratic $x² = c$ ($c > 0$), the solutions are $x = ±√c$.",
+          "ar": "المعادلة التربيعية هي على الصورة $ax² + bx + c = 0$ ($a ≠ 0$). وبخاصية الضرب الصفري: $AB = 0 ⇔ A = 0$ أو $B = 0$ (بشرط أن يكون أحد الطرفين صفراً). وحل المعادلة البسيطة $x² = c$ هو $x = ±√c$.",
+          "src": { "file": "calculus1-f07", "page": 20 }
         },
         {
-          "type": "def",
-          "term": "Greatest Integer Function [[x]]",
-          "text": "[[x]] is defined as the greatest integer less than or equal to x. For example, [[2.7]] = 2, and [[-1.3]] = -2 (not -1, since -2 ≤ -1.3).",
-          "ar": "تُعرّف [[x]] بأنها أكبر عدد صحيح أصغر من أو يساوي x. مثلاً [[2.7]] = 2، و [[-1.3]] = -2 (وليس -1 لأن -2 ≤ -1.3).",
-          "src": { "file": "calculus1-f02", "page": 13 }
+          "type": "math",
+          "caption": "Completing the Square Rule",
+          "captionAr": "قاعدة إكمال المربع",
+          "text": "x² + bx + (b/2)² = (x + b/2)²\nIf a ≠ 1, first factor out a: ax² + bx = a(x² + (b/a)x)",
+          "src": { "file": "calculus1-f07", "page": 21 }
         },
         {
-          "type": "table",
-          "caption": "Graph Translation Rules for y = f(x) (where c > 0)",
-          "headers": ["New Equation", "Direction of Shift"],
-          "rows": [
-            ["y = f(x) + c", "Shift upward by c units"],
-            ["y = f(x) - c", "Shift downward by c units"],
-            ["y = f(x - c)", "Shift to the right by c units"],
-            ["y = f(x + c)", "Shift to the left by c units"]
-          ],
-          "rowsAr": [
-            ["y = f(x) + c", "إزاحة للأعلى بمقدار c وحدة"],
-            ["y = f(x) - c", "إزاحة للأسفل بمقدار c وحدة"],
-            ["y = f(x - c)", "إزاحة لليمين بمقدار c وحدة"],
-            ["y = f(x + c)", "إزاحة لليسار بمقدار c وحدة"]
-          ],
-          "src": { "file": "calculus1-f06", "page": 2 }
+          "type": "example",
+          "title": "Syllabus Examples 4, 5, 6 & Exercises 43, 51, 53, 55, 59",
+          "titleAr": "أمثلة المقرر 4، 5، 6 وتمارين 43، 51، 53، 55، 59",
+          "text": "**Example 4 (Factoring):** $x² + 5x = 24 ⇒ x² + 5x - 24 = 0 ⇒ (x - 3)(x + 8) = 0 ⇒ x = 3$ or $x = -8$.\n**Exercise 43:** $x² + 13x - 30 = 0 ⇒ (x + 15)(x - 2) = 0 ⇒ x = -15, 2$.\n\n**Example 5 (Simple Quadratics):** (a) $x² = 5 ⇒ x = ±√5$; (b) $(x - 4)² = 5 ⇒ x - 4 = ±√5 ⇒ x = 4 ± √5$.\n**Exercise 51:** $8(x + 5)² = 16 ⇒ (x + 5)² = 2 ⇒ x = -5 ± √2$.\n\n**Example 6 (Completing the Square):**\n(a) $x² - 8x + 13 = 0 ⇒ x² - 8x = -13 ⇒ x² - 8x + 16 = 3 ⇒ (x - 4)² = 3 ⇒ x = 4 ± √3$.\n(b) $3x² - 12x + 6 = 0 ⇒ 3(x² - 4x) = -6 ⇒ 3(x² - 4x + 4) = -6 + 3·4 = 6 ⇒ (x - 2)² = 2 ⇒ x = 2 ± √2$.\n**Exercise 53:** $x² + 10x + 2 = 0 ⇒ (x + 5)² = 23 ⇒ x = -5 ± √23$.\n**Exercise 55:** $x² - 6x - 11 = 0 ⇒ (x - 3)² = 20 ⇒ x = 3 ± 2√5$.\n**Exercise 59:** $4x² - x = 0 ⇒ 4(x - 1/8)² = 1/16 ⇒ x = 0$ or $x = 1/4$.",
+          "ar": "**مثال 4:** $x = 3, -8$ | **تمرين 43:** $x = -15, 2$.\n**مثال 5:** (a) $x = ±√5$، (b) $x = 4 ± √5$ | **تمرين 51:** $x = -5 ± √2$.\n**مثال 6 (إكمال المربع):** (a) $x = 4 ± √3$، (b) نخرج 3 عاملاً مشتركاً ثم نضيف $3·4 = 12$ للطرف الأيمن فنحصل على $x = 2 ± √2$.\n**تمارين 53 و55 و59:** $x = -5 ± √23$، $x = 3 ± 2√5$، $x = 0, 1/4$.",
+          "explain": "When completing the square with $a ≠ 1$ (Example 6b), remember that adding $k$ inside $a(…)$ actually adds $a·k$ to the left-hand side, so you must add $a·k$ to the right-hand side too.",
+          "explainAr": "عند إكمال المربع ومعامل $x²$ لا يساوي 1 (مثال 6b)، تذكّر أن إضافة عدد داخل القوس المضروب في $a$ تعني إضافة $a$ ضعف ذلك العدد للطرف الآخر.",
+          "src": { "file": "calculus1-f07", "page": "20-22, 28" }
         }
       ],
       "check": [
         {
           "id": "l02-s2-c1",
           "type": "mcq",
-          "q": "What is the value of the greatest integer function [[-2.4]]?",
-          "qAr": "ما قيمة دالة أكبر عدد صحيح [[-2.4]]؟",
-          "options": ["-2", "-3", "2", "3"],
-          "optionsAr": ["-2", "-3", "2", "3"],
+          "difficulty": 1,
+          "skill": "recall",
+          "origin": "exam",
+          "q": "To make $x² - 6x$ a perfect square, what constant must we add?",
+          "qAr": "لجعل المقدار $x² - 6x$ مربعاً كاملاً، ما العدد الذي يجب إضافته؟",
+          "options": ["3", "9", "6", "36"],
+          "optionsAr": ["3", "9", "6", "36"],
           "answer": 1,
-          "explain": "The greatest integer less than or equal to -2.4 is -3 (since -3 ≤ -2.4 < -2).",
-          "explainAr": "أكبر عدد صحيح أقل من أو يساوي -2.4 هو -3 (لأن -3 ≤ -2.4 < -2).",
+          "explain": "Add $(b/2)² = (-6/2)² = (-3)² = 9$, giving $x² - 6x + 9 = (x - 3)²$.",
+          "explainAr": "نضيف $(b/2)² = (-6/2)² = 9$ ليصبح $(x - 3)²$.",
           "whyWrong": {
-            "0": "-2 is greater than -2.4, not less than it.",
-            "2": "The greatest integer function does not make negative numbers positive.",
-            "3": "The result must be negative and less than -2.4."
+            "0": "3 is $|b/2|$, not $(b/2)²$.",
+            "2": "6 is $|b|$, not $(b/2)²$.",
+            "3": "36 is $b²$, forgetting to divide by 2 first."
           },
-          "src": { "file": "calculus1-f02", "page": 13 }
+          "src": { "file": "calculus1-f02", "page": 7 }
         },
         {
           "id": "l02-s2-c2",
-          "type": "tf",
-          "q": "The graph of y = f(x - 3) is the graph of y = f(x) shifted 3 units to the right.",
-          "qAr": "التمثيل البياني للدالة y = f(x - 3) هو إزاحة للتمثيل البياني للدالة y = f(x) بمقدار 3 وحدات إلى اليمين.",
-          "answer": true,
-          "explain": "True; subtracting c inside the function f(x - c) shifts the graph c units to the right.",
-          "explainAr": "صحيح؛ الطرح داخل الدالة f(x - c) يزيح المنحنى لليمين بمقدار c وحدة.",
-          "whyWrong": "Horizontal shifts go opposite to the sign inside the parentheses: (x - 3) shifts right, (x + 3) shifts left.",
-          "src": { "file": "calculus1-f06", "page": 2 }
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "If $(x + 3)² = 16$, what are the solutions for $x$?",
+          "qAr": "إذا كان $(x + 3)² = 16$، فما حلول $x$؟",
+          "options": ["$x = 1$ or $x = -7$", "$x = 3$ or $x = 16$", "$x = -1$ or $x = 7$", "$x = -3$ or $x = -16$"],
+          "optionsAr": ["$x = 1$ أو $x = -7$", "$x = 3$ أو $x = 16$", "$x = -1$ أو $x = 7$", "$x = -3$ أو $x = -16$"],
+          "answer": 0,
+          "explain": "Take square roots: $x + 3 = ±4$, so $x = -3 + 4 = 1$ or $x = -3 - 4 = -7$.",
+          "explainAr": "نأخذ الجذر التربيعي: $x + 3 = ±4$، إذن $x = 1$ أو $x = -7$.",
+          "whyWrong": {
+            "1": "Did not take the square root of 16.",
+            "2": "Added 3 instead of subtracting 3.",
+            "3": "Did not take the square root of 16."
+          },
+          "src": { "file": "calculus1-f02", "page": 7 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "Trigonometric Functions & Fundamental Identities",
-      "ar": "الدوال المثلثية ومتطابقاتها الأساسية",
+      "title": "The Quadratic Formula & The Discriminant",
+      "ar": "القانون العام والمميز",
       "blocks": [
         {
-          "type": "p",
-          "text": "The six trigonometric functions are defined on a right triangle (using Opposite, Adjacent, and Hypotenuse) and on the Unit Circle. They exhibit boundedness (|sin x| ≤ 1 and |cos x| ≤ 1) and periodicity.",
-          "ar": "تُعرّف الدوال المثلثية الست على المثلث القائم الزاوية (باستخدام المقابل والمجاور والوتر) وعلى دائرة الوحدة، وتتسم بخاصيتي المحدودية (|sin x| ≤ 1 و |cos x| ≤ 1) والدورية.",
-          "src": [
-            { "file": "calculus1-f01", "page": 2 },
-            { "file": "calculus1-f02", "page": 14 }
-          ]
+          "type": "math",
+          "caption": "The Quadratic Formula & Discriminant D",
+          "captionAr": "القانون العام والمميز D",
+          "text": "For ax² + bx + c = 0 (a ≠ 0):\nx = (-b ± √(b² - 4ac)) / (2a)\nDiscriminant: D = b² - 4ac",
+          "src": { "file": "calculus1-f07", "page": "22-23" }
         },
         {
-          "type": "table",
-          "caption": "Fundamental Trigonometric Identities, Periodicity & Parity",
-          "headers": ["Category", "Identities / Rules"],
+          "type": "diagram",
+          "kind": "compare",
+          "title": "Number of Real Solutions by Discriminant D = b² − 4ac",
+          "titleAr": "عدد الحلول الحقيقية حسب إشارة المميز D = b² − 4ac",
+          "columns": ["Condition on D", "Number of Real Solutions", "Example 8 Case"],
           "rows": [
-            ["Reciprocal & Quotient Identities", "tan(x) = sin(x)/cos(x) , cot(x) = cos(x)/sin(x) , sec(x) = 1/cos(x) , csc(x) = 1/sin(x)"],
-            ["Pythagorean Identities", "sin²(x) + cos²(x) = 1  ,  1 + tan²(x) = sec²(x)  ,  1 + cot²(x) = csc²(x)"],
-            ["Even & Odd Identities", "cos(-x) = cos(x) and sec(-x) = sec(x) (even); sin, tan, csc, cot are odd"],
-            ["Co-function Identities", "cos(π/2 - x) = sin(x)  ,  sin(π/2 - x) = cos(x)"],
-            ["Periodicity", "Period of sin, cos, sec, csc is 2π  ;  Period of tan, cot is π"]
+            { "label": "Positive", "cells": ["$D > 0$", "Two distinct real solutions", "$x² + 4x - 1 = 0 ⇒ D = 20 > 0$"] },
+            { "label": "Zero", "cells": ["$D = 0$", "Exactly one real solution", "$4x² + 12x + 9 = 0 ⇒ D = 0$"] },
+            { "label": "Negative", "cells": ["$D < 0$", "No real solution", "$(1/3)x² - 2x + 4 = 0 ⇒ D = -4/3 < 0$"] }
           ],
-          "rowsAr": [
-            ["متطابقات المقلوب والنسبة", "tan(x) = sin(x)/cos(x) ، cot(x) = cos(x)/sin(x) ، sec(x) = 1/cos(x) ، csc(x) = 1/sin(x)"],
-            ["متطابقات فيثاغورس", "sin²(x) + cos²(x) = 1  ،  1 + tan²(x) = sec²(x)  ،  1 + cot²(x) = csc²(x)"],
-            ["الدوال الزوجية والفردية", "cos(-x) = cos(x) و sec(-x) = sec(x) (زوجية)؛ البقية (sin, tan, csc, cot) فردية"],
-            ["الزاوية المتممة", "cos(π/2 - x) = sin(x)  ،  sin(π/2 - x) = cos(x)"],
-            ["الدورية", "دورة sin, cos, sec, csc هي 2π  ؛  ودورة tan, cot هي π"]
-          ],
-          "src": [
-            { "file": "calculus1-f06", "page": 3 },
-            { "file": "calculus1-f02", "page": 14 }
-          ]
+          "src": { "file": "calculus1-f07", "page": "23-24" }
         },
         {
-          "type": "note",
-          "variant": "tip",
-          "title": "Quadrant Sign Rule (ASTC)",
-          "text": "Quadrant I (A — All): all trigonometric functions are positive. Quadrant II (S — Sin): only sin and csc are positive. Quadrant III (T — Tan): only tan and cot are positive. Quadrant IV (C — Cos): only cos and sec are positive.",
-          "ar": "الربع الأول (A — All): جميع الدوال موجبة. الربع الثاني (S — Sin): دالتا sin و csc موجبتان فقط. الربع الثالث (T — Tan): دالتا tan و cot موجبتان فقط. الربع الرابع (C — Cos): دالتا cos و sec موجبتان فقط.",
-          "src": { "file": "calculus1-f06", "page": 3 }
-        },
-        {
-          "type": "table",
-          "caption": "Trigonometric Values for Special Angles (in Radians)",
-          "headers": ["Angle θ", "0", "π/6 (30°)", "π/4 (45°)", "π/3 (60°)", "π/2 (90°)"],
-          "rows": [
-            ["sin(θ)", "0", "1/2", "√2 / 2", "√3 / 2", "1"],
-            ["cos(θ)", "1", "√3 / 2", "√2 / 2", "1/2", "0"],
-            ["tan(θ)", "0", "1 / √3", "1", "√3", "Undefined"]
-          ],
-          "rowsAr": [
-            ["sin(θ)", "0", "1/2", "√2 / 2", "√3 / 2", "1"],
-            ["cos(θ)", "1", "√3 / 2", "√2 / 2", "1/2", "0"],
-            ["tan(θ)", "0", "1 / √3", "1", "√3", "غير معرّف"]
-          ],
-          "src": { "file": "calculus1-f02", "page": 14 }
+          "type": "example",
+          "title": "Syllabus Examples 7 & 8 + Exercises 65, 69",
+          "titleAr": "مثالا المقرر 7 و8 وتمارينا 65 و69",
+          "text": "**Example 7 (Quadratic Formula):**\n(a) $3x² - 5x - 1 = 0$ ($a=3, b=-5, c=-1$): $x = (5 ± √(25 + 12))/6 = (5 ± √37)/6$.\n(b) $4x² + 12x + 9 = 0$: $x = (-12 ± √0)/8 = -3/2$ (one solution).\n(c) $x² + 2x = -2 ⇒ x² + 2x + 2 = 0$: $D = 4 - 8 = -4 < 0 ⇒$ no real solution.\n\n**Exercise 65:** $3x² + 6x - 5 = 0 ⇒ x = (-6 ± √(36 + 60))/6 = (-6 ± 4√6)/6 = (-3 ± 2√6)/3$.\n**Exercise 69:** $4x² + 16x = 9 ⇒ 4x² + 16x - 9 = 0 ⇒ x = (-16 ± √400)/8 = (-16 ± 20)/8 ⇒ x = 1/2$ or $x = -9/2$.",
+          "ar": "**مثال 7:** (a) $(5 ± √37)/6$، (b) $-3/2$ (حل وحيد)، (c) لا يوجد حل حقيقي ($D = -4 < 0$).\n**تمرين 65:** $(-3 ± 2√6)/3$.\n**تمرين 69:** $x = 1/2$ أو $x = -9/2$.",
+          "explain": "Always rewrite the equation in standard form $ax² + bx + c = 0$ before reading $a, b, c$ so the signs are accurate.",
+          "explainAr": "أعد كتابة المعادلة دائماً على الصورة القياسية $ax² + bx + c = 0$ قبل تحديد قيم $a, b, c$ لتفادي أخطاء الإشارات.",
+          "src": { "file": "calculus1-f07", "page": "23-24, 28" }
         }
       ],
       "check": [
         {
           "id": "l02-s3-c1",
           "type": "mcq",
-          "q": "Which of the following trigonometric identities is always true?",
-          "qAr": "أيٌّ من المتطابقات الآتية صحيحة دائماً؟",
-          "options": ["sec²(x) - tan²(x) = 1", "sec²(x) + tan²(x) = 1", "sin²(x) - cos²(x) = 1", "csc²(x) + cot²(x) = 1"],
-          "optionsAr": ["sec²(x) - tan²(x) = 1", "sec²(x) + tan²(x) = 1", "sin²(x) - cos²(x) = 1", "csc²(x) + cot²(x) = 1"],
-          "answer": 0,
-          "explain": "From the Pythagorean identity 1 + tan²(x) = sec²(x), subtracting tan²(x) gives sec²(x) - tan²(x) = 1.",
-          "explainAr": "من متطابقة فيثاغورس 1 + tan²(x) = sec²(x) نحصل مباشرة على sec²(x) - tan²(x) = 1.",
+          "difficulty": 2,
+          "skill": "applied",
+          "origin": "exam",
+          "q": "How many real solutions does the equation $x² - 6x = 9$ have?",
+          "qAr": "كم عدد الحلول الحقيقية للمعادلة $x² - 6x = 9$؟",
+          "options": ["No real solutions", "Two distinct real solutions", "Exactly one real solution", "Three distinct real solutions"],
+          "optionsAr": ["لا توجد حلول حقيقية", "حلان حقيقيان مختلفان", "حل حقيقي واحد فقط", "ثلاثة حلول حقيقية"],
+          "answer": 1,
+          "explain": "Rewrite as $x² - 6x - 9 = 0$. Then $D = (-6)² - 4(1)(-9) = 36 + 36 = 72 > 0$, so there are two distinct real solutions.",
+          "explainAr": "نكتبها $x² - 6x - 9 = 0$، فيكون المميز $D = 36 - 4(1)(-9) = 72 > 0$، إذن يوجد حلان حقيقيان مختلفان.",
           "whyWrong": {
-            "1": "The correct relation is subtraction sec²(x) - tan²(x) = 1, not addition.",
-            "2": "The correct identity is sin²(x) + cos²(x) = 1.",
-            "3": "The correct identity is csc²(x) - cot²(x) = 1."
+            "0": "$c = -9$ (not $+9$), so $-4ac = +36$, making $D = 72 > 0$.",
+            "2": "$D = 0$ occurs for $x² - 6x + 9 = 0$, not $x² - 6x = 9$.",
+            "3": "A quadratic equation has at most 2 real solutions."
           },
-          "src": { "file": "calculus1-f02", "page": 14 }
+          "src": { "file": "calculus1-f02", "page": 9 }
         },
         {
           "id": "l02-s3-c2",
-          "type": "fill",
-          "q": "By the co-function identity, cos(π/2 - x) equals ____.",
-          "qAr": "حسب متطابقة الزاوية المتممة، فإن cos(π/2 - x) يساوي ____.",
-          "answers": ["sin(x)", "sin x"],
-          "explain": "cos(π/2 - x) = sin(x) is one of the co-function identities from the past exams.",
-          "explainAr": "cos(π/2 - x) = sin(x) وهي من متطابقات الزوايا المتممة الواردة في التجميعات.",
-          "src": { "file": "calculus1-f02", "page": 14 }
+          "type": "tf",
+          "difficulty": 1,
+          "skill": "recall",
+          "q": "If the discriminant $D = b² - 4ac$ is zero, the quadratic equation has no real solution.",
+          "qAr": "إذا كان المميز $D = b² - 4ac$ مساوياً للصفر، فلا توجد حلول حقيقية للمعادلة التربيعية.",
+          "answer": false,
+          "explain": "False: $D = 0$ means there is exactly one real solution ($x = -b/(2a)$). No real solution occurs when $D < 0$.",
+          "explainAr": "خطأ: عندما $D = 0$ يوجد حل حقيقي واحد بالضبط، أما عدم وجود حل حقيقي فيحدث عندما $D < 0$.",
+          "whyWrong": "$D = 0$ gives one repeated real root; $D < 0$ gives no real roots.",
+          "src": { "file": "calculus1-f07", "page": 23 }
+        }
+      ]
+    },
+    {
+      "id": "s4",
+      "title": "Fractional Equations & Extraneous Solutions (Exercises 79 & 80)",
+      "ar": "المعادلات الكسرية والحلول الدخيلة (تمارين 79 و80)",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To solve an equation involving fractional expressions, multiply both sides by the **lowest common denominator (LCD)** to clear denominators, solve the resulting polynomial equation, and **always check** that no candidate solution makes an original denominator equal to $0$ (an **extraneous solution**).",
+          "ar": "لحل معادلة تحتوي على كسور جبرية، نضرب الطرفين في المضاعف المشترك الأصغر للمقامات (LCD) للتخلص من المقامات، ثم نحل المعادلة الناتجة ونتحقق دائماً أن أي حل مرشح لا يجعل مقاماً في المعادلة الأصلية صفراً (حل دخيل).",
+          "src": { "file": "calculus1-f07", "page": "25-26" }
+        },
+        {
+          "type": "example",
+          "title": "Syllabus Exercises 79 & 80 — Fractional Equations",
+          "titleAr": "تمارينا المقرر 79 و80 — المعادلات الكسرية",
+          "text": "**Exercise 79:** Solve $x² / (x + 100) = 50$.\n1. Multiply by $(x + 100)$ ($x ≠ -100$): $x² = 50(x + 100) = 50x + 5000$\n2. Standard form: $x² - 50x - 5000 = 0$\n3. Factor: $(x - 100)(x + 50) = 0 ⇒ x = 100$ or $x = -50$.\nCheck: Neither equals $-100$, so both $x = 100$ and $x = -50$ are valid solutions.\n\n**Exercise 80:** Solve $1/(x - 1) - 2/x² = 0$.\n1. Multiply by LCD $x²(x - 1)$ ($x ≠ 0, 1$): $x² - 2(x - 1) = 0 ⇒ x² - 2x + 2 = 0$.\n2. Compute discriminant: $D = (-2)² - 4(1)(2) = 4 - 8 = -4 < 0$.\nConclusion: **No real solution**.",
+          "ar": "**تمرين 79:** نضرب في $(x + 100)$ فنحصل على $x² - 50x - 5000 = 0 ⇒ (x - 100)(x + 50) = 0$، والحلان $100$ و $-50$ مقبولان.\n**تمرين 80:** نضرب في $x²(x - 1)$ فنحصل على $x² - 2x + 2 = 0$ ومميزها $D = -4 < 0$، إذن لا يوجد حل حقيقي.",
+          "explain": "Multiplying by a variable LCD turns fractional equations into quadratics, which can then be solved by factoring or analyzed with the discriminant.",
+          "explainAr": "الضرب في المقام المشترك يحول المعادلة الكسرية إلى معادلة تربيعية نُحلّها بالتحليل أو نختبرها بالمميز.",
+          "src": { "file": "calculus1-f07", "page": 29 }
+        }
+      ],
+      "check": [
+        {
+          "id": "l02-s4-c1",
+          "type": "mcq",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "What are the real solutions of $x² / (x + 100) = 50$ (Exercise 79)?",
+          "qAr": "ما الحلول الحقيقية للمعادلة $x² / (x + 100) = 50$ (تمرين 79)؟",
+          "options": ["$x = 100$ and $x = -50$", "$x = -100$ and $x = 50$", "$x = 50$ only", "No real solutions"],
+          "optionsAr": ["$x = 100$ و $x = -50$", "$x = -100$ و $x = 50$", "$x = 50$ فقط", "لا توجد حلول حقيقية"],
+          "answer": 0,
+          "explain": "$x² - 50x - 5000 = (x - 100)(x + 50) = 0 ⇒ x = 100, -50$; neither makes $x + 100 = 0$.",
+          "explainAr": "$x² - 50x - 5000 = (x - 100)(x + 50) = 0$، وكلاهما لا يصفر المقام.",
+          "whyWrong": {
+            "1": "Reversed the signs of the factors, and $x = -100$ would make the denominator 0.",
+            "2": "50 does not satisfy the equation: $2500/150 ≠ 50$.",
+            "3": "$D = 2500 + 20000 > 0$, so real solutions exist."
+          },
+          "src": { "file": "calculus1-f07", "page": 29 }
+        },
+        {
+          "id": "l02-s4-c2",
+          "type": "tf",
+          "difficulty": 2,
+          "skill": "applied",
+          "q": "The equation $1/(x - 1) - 2/x² = 0$ (Exercise 80) has two real solutions.",
+          "qAr": "للمعادلة $1/(x - 1) - 2/x² = 0$ (تمرين 80) حلان حقيقيان.",
+          "answer": false,
+          "explain": "False: clearing denominators yields $x² - 2x + 2 = 0$, whose discriminant is $D = (-2)² - 4(1)(2) = -4 < 0$, so it has no real solution.",
+          "explainAr": "خطأ: بعد التخلص من المقامات نحصل على $x² - 2x + 2 = 0$ ومميزها $D = -4 < 0$ فلا توجد حلول حقيقية.",
+          "whyWrong": "A negative discriminant means no real solutions exist.",
+          "src": { "file": "calculus1-f07", "page": 29 }
         }
       ]
     }
@@ -282,256 +306,231 @@
     {
       "type": "list",
       "items": [
-        "The natural domain excludes denominator zeros and values that make an even-root radicand negative.",
-        "An even function satisfies f(-x) = f(x) (y-axis symmetry), and an odd function satisfies f(-x) = -f(x) (origin symmetry).",
-        "Function composition is (f ∘ g)(x) = f(g(x)), and the greatest integer function [[x]] returns the largest integer ≤ x.",
-        "The three Pythagorean trigonometric identities are sin²x + cos²x = 1, sec²x - tan²x = 1, and csc²x - cot²x = 1."
+        "**Linear equations** ($ax + b = 0$) are solved using the Addition and Multiplication Properties of Equality.",
+        "**Quadratic equations** ($ax² + bx + c = 0$, $a ≠ 0$) can be solved by factoring (Zero-Product Property), taking square roots, completing the square (adding $(b/2)²$), or the Quadratic Formula $x = (-b ± √(b² - 4ac))/(2a)$.",
+        "**Discriminant $D = b² - 4ac$:** $D > 0$ (2 real solutions), $D = 0$ (1 real solution), $D < 0$ (no real solution).",
+        "**Fractional equations:** multiply by the LCD and always check for extraneous solutions that make any denominator zero."
       ],
       "itemsAr": [
-        "المجال الطبيعي يستبعد أصفار المقام والقيم التي تجعل ما تحت الجذر الزوجي سالباً.",
-        "الدالة الزوجية تحقق f(-x) = f(x) ومتماثلة حول محور y، والفردية تحقق f(-x) = -f(x) ومتماثلة حول نقطة الأصل.",
-        "تركيب الدوال (f ∘ g)(x) = f(g(x))، ودالة أكبر عدد صحيح [[x]] تعطي أكبر عدد صحيح ≤ x.",
-        "الدوال المثلثية ترتبط بمتطابقات فيثاغورس الثلاث: sin²x + cos²x = 1، sec²x - tan²x = 1، csc²x - cot²x = 1."
+        "**المعادلات الخطية** ($ax + b = 0$) تُحل بخاصيتي الجمع والضرب للمساواة.",
+        "**المعادلات التربيعية** ($ax² + bx + c = 0$) تُحل بالتحليل أو الجذر التربيعي أو إكمال المربع أو القانون العام.",
+        "**المميز $D = b² - 4ac$:** موجب (حلان)، صفر (حل واحد)، سالب (لا يوجد حل حقيقي).",
+        "**المعادلات الكسرية:** نضرب في المقام المشترك ونتحقق دائماً من استبعاد الحلول الدخيلة."
       ],
-      "src": [
-        { "file": "calculus1-f02", "page": "12-14" },
-        { "file": "calculus1-f06", "page": "2-3" }
-      ]
+      "src": { "file": "calculus1-f07", "page": "17-29" }
     }
   ],
   "glossary": [
-    { "term": "Domain", "def": "The set of all values of the independent variable x for which a function is defined.", "ar": "المجال: مجموعة جميع قيم المتغير المستقل x التي تكون عندها الدالة معرّفة.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Range", "def": "The set of all output values y = f(x) produced by applying the function to its domain.", "ar": "المدى: مجموعة جميع قيم المخرجات y = f(x) الناتجة عن تطبيق الدالة على المجال.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Composite Function", "def": "A function formed by applying one function to the output of another, written (f ∘ g)(x) = f(g(x)).", "ar": "الدالة المركبة: دالة ناتجة عن تطبيق دالة على مخرجات دالة أخرى وتُكتب (f ∘ g)(x) = f(g(x)).", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Periodic", "def": "A property of a function that repeats its values every fixed period p, so f(x + p) = f(x).", "ar": "دوري: صفة للدالة التي تكرر قيمها بانتظام كل فترة ثابتة p بحيث f(x + p) = f(x).", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Bounded", "def": "A function whose values never exceed a fixed bound, such as |sin(x)| ≤ 1 and |cos(x)| ≤ 1.", "ar": "محدودة: دالة لا تتجاوز قيمها حداً معيناً، مثل |sin(x)| ≤ 1 و |cos(x)| ≤ 1.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Unit Circle", "def": "A circle centered at the origin with radius 1, used to define the trigonometric functions.", "ar": "دائرة الوحدة: دائرة مركزها نقطة الأصل ونصف قطرها 1 تُستخدم لتعريف الدوال المثلثية.", "src": { "file": "calculus1-f01", "page": 2 } }
+    { "term": "Equivalent Equations", "def": "Two equations that have the exact same solution set.", "ar": "معادلتان متكافئتان: معادلتان لهما نفس مجموعة الحل تماماً.", "src": { "file": "calculus1-f07", "page": 17 } },
+    { "term": "Linear Equation", "def": "A first-degree equation equivalent to $ax + b = 0$ ($a ≠ 0$).", "ar": "معادلة خطية: معادلة من الدرجة الأولى تكافئ $ax + b = 0$.", "src": { "file": "calculus1-f07", "page": 18 } },
+    { "term": "Zero-Product Property", "def": "$AB = 0$ if and only if $A = 0$ or $B = 0$.", "ar": "خاصية الضرب الصفري: $AB = 0$ إذا وفقط إذا كان $A = 0$ أو $B = 0$.", "src": { "file": "calculus1-f07", "page": 20 } },
+    { "term": "Completing the Square", "def": "Adding $(b/2)²$ to $x² + bx$ to form the perfect square $(x + b/2)²$.", "ar": "إكمال المربع: إضافة $(b/2)²$ إلى $x² + bx$ لتكوين المربع الكامل $(x + b/2)²$.", "src": { "file": "calculus1-f07", "page": 21 } },
+    { "term": "Discriminant", "def": "The quantity $D = b² - 4ac$ under the square root in the Quadratic Formula.", "ar": "المميز: المقدار $D = b² - 4ac$ الذي يحدد عدد الحلول الحقيقية.", "src": { "file": "calculus1-f07", "page": 23 } },
+    { "term": "Extraneous Solution", "def": "A candidate solution obtained during solving that does not satisfy the original equation (e.g., makes a denominator zero).", "ar": "الحل الدخيل: قيمة تنتج أثناء الحل لكنها لا تحقق المعادلة الأصلية.", "src": { "file": "calculus1-f07", "page": 26 } }
   ],
   "dontForget": [
-    { "text": "For a square root in the denominator, require > 0 (strictly positive, no equality) because division by zero is undefined.", "ar": "عند إيجاد مجال الجذر التربيعي في المقام نضع شرط > 0 (بدون مساواة) لأن القسمة على صفر ممنوعة.", "src": { "file": "calculus1-f06", "page": 2 } },
-    { "text": "The only two even trigonometric functions are cos(x) and its reciprocal sec(x); the other four are odd.", "ar": "الدالتان المثلثيتان الزوجيتان الوحيدتان هما cos(x) ومقلوبها sec(x)، أما الأربع الباقيات ففردية.", "src": { "file": "calculus1-f06", "page": 3 } },
-    { "text": "For horizontal shifts: f(x - c) shifts the graph right and f(x + c) shifts it left (opposite to the sign).", "ar": "في الانسحاب الأفقي: f(x - c) يزيح المنحنى لليمين و f(x + c) يزيحه لليسار (عكس الإشارة).", "src": { "file": "calculus1-f06", "page": 2 } }
+    { "text": "To factor a quadratic equation, one side MUST be $0$ first before applying the Zero-Product Property.", "ar": "لحل معادلة تربيعية بالتحليل يجب جعل أحد الطرفين صفراً أولاً.", "src": { "file": "calculus1-f07", "page": 20 } },
+    { "text": "When taking square roots of $(x - a)² = c$, never forget the $±$ sign: $x - a = ±√c$.", "ar": "عند أخذ الجذر التربيعي للطرفين لا تنسَ إشارة $±$.", "src": { "file": "calculus1-f07", "page": 21 } },
+    { "text": "When completing the square on $ax² + bx$ with $a ≠ 1$, factor out $a$ first and multiply the added constant by $a$ on the other side.", "ar": "عند إكمال المربع وكان $a ≠ 1$، أخرج $a$ عاملاً مشتركاً واضرب العدد المضاف في $a$ في الطرف الآخر.", "src": { "file": "calculus1-f07", "page": "21-22" } },
+    { "text": "Always substitute answers back into fractional equations to reject any extraneous solution that zeros a denominator.", "ar": "تحقق دائماً من حلول المعادلات الكسرية لاستبعاد أي قيمة تصفر المقام.", "src": { "file": "calculus1-f07", "page": 26 } }
   ],
   "questions": [
     {
       "id": "l02-q01",
       "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
       "origin": "exam",
-      "q": "Which of the following is an even function?",
-      "qAr": "أيٌّ من الدوال الآتية دالة زوجية (Even function)؟",
-      "options": ["f(x) = sin(x)", "f(x) = x³ + x", "f(x) = cos(x)", "f(x) = tan(x)"],
-      "optionsAr": ["f(x) = sin(x)", "f(x) = x³ + x", "f(x) = cos(x)", "f(x) = tan(x)"],
-      "answer": 2,
-      "explain": "Because cos(-x) = cos(x), the cosine function cos(x) is an even function symmetric about the y-axis.",
-      "explainAr": "لأن cos(-x) = cos(x)، فإن دالة جيب التمام cos(x) دالة زوجية متماثلة حول محور y.",
+      "q": "Solve the linear equation $3x + 2 = 10 - x$.",
+      "qAr": "حل المعادلة الخطية $3x + 2 = 10 - x$.",
+      "options": ["$x = 2$", "$x = 6$", "$x = 4$", "$x = 8$"],
+      "optionsAr": ["$x = 2$", "$x = 6$", "$x = 4$", "$x = 8$"],
+      "answer": 0,
+      "explain": "Add $x$ and subtract 2: $4x = 8 ⇒ x = 2$.",
+      "explainAr": "نجمع $x$ ونطرح 2: $4x = 8 ⇒ x = 2$.",
       "whyWrong": {
-        "0": "sin(-x) = -sin(x), so it is odd.",
-        "1": "f(-x) = -x³ - x = -f(x), so it is odd.",
-        "3": "tan(-x) = -tan(x), so it is odd."
+        "1": "Subtracted $x$ instead of adding $x$ ($2x = 12$).",
+        "2": "Divided 8 by 2 instead of 4.",
+        "3": "Forgot to divide by 4."
       },
-      "src": { "file": "calculus1-f02", "page": 14 }
+      "src": { "file": "calculus1-f02", "page": 6 }
     },
     {
       "id": "l02-q02",
       "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
       "origin": "exam",
-      "q": "What is the value of csc²(x) - cot²(x)?",
-      "qAr": "ما قيمة csc²(x) - cot²(x)؟",
-      "options": ["0", "1", "-1", "sin²(x)"],
-      "optionsAr": ["0", "1", "-1", "sin²(x)"],
+      "q": "Factor the left-hand side of $x² - 2x - 15 = 0$.",
+      "qAr": "حلّل الطرف الأيسر من المعادلة $x² - 2x - 15 = 0$.",
+      "options": ["$(x - 2)(x - 15) = 0$", "$(x + 3)(x - 5) = 0$", "$(x - 3)(x + 5) = 0$", "$(x + 2)(x + 15) = 0$"],
+      "optionsAr": ["$(x - 2)(x - 15) = 0$", "$(x + 3)(x - 5) = 0$", "$(x - 3)(x + 5) = 0$", "$(x + 2)(x + 15) = 0$"],
       "answer": 1,
-      "explain": "From the third Pythagorean identity 1 + cot²(x) = csc²(x), it follows that csc²(x) - cot²(x) = 1.",
-      "explainAr": "من متطابقة فيثاغورس الثالثة 1 + cot²(x) = csc²(x) ينتج أن csc²(x) - cot²(x) = 1.",
+      "explain": "We need two numbers whose product is $-15$ and sum is $-2$: $+3$ and $-5$, giving $(x + 3)(x - 5) = 0$.",
+      "explainAr": "نبحث عن عددين حاصل ضربهما $-15$ ومجموعهما $-2$ وهما $+3$ و $-5$.",
       "whyWrong": {
-        "0": "The difference equals 1, not 0.",
-        "2": "Reversing the order to cot²(x) - csc²(x) would give -1.",
-        "3": "The result is the constant 1."
+        "0": "Expands to $x² - 17x + 30$.",
+        "2": "Expands to $x² + 2x - 15$ (wrong sign on middle term).",
+        "3": "Expands to $x² + 17x + 30$."
       },
-      "src": { "file": "calculus1-f02", "page": 14 }
+      "src": { "file": "calculus1-f02", "page": 6 }
     },
     {
       "id": "l02-q03",
       "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
       "origin": "exam",
-      "q": "If f(x) = 2x + 1 and g(x) = x², what is (f ∘ g)(3)?",
-      "qAr": "إذا كانت f(x) = 2x + 1 و g(x) = x²، فما قيمة (f ∘ g)(3)؟",
-      "options": ["49", "19", "13", "37"],
-      "optionsAr": ["49", "19", "13", "37"],
-      "answer": 1,
-      "explain": "(f ∘ g)(3) = f(g(3)) = f(3²) = f(9) = 2(9) + 1 = 19.",
-      "explainAr": "(f ∘ g)(3) = f(g(3)) = f(3²) = f(9) = 2(9) + 1 = 19.",
+      "q": "To solve $x² - 6x = 2$ by completing the square, we rewrite it as:",
+      "qAr": "لحل المعادلة $x² - 6x = 2$ بإكمال المربع، نعيد كتابتها على الصورة:",
+      "options": ["$(x - 3)² = 2$", "$(x - 6)² = 2$", "$(x - 3)² = 11$", "$(x - 6)² = 11$"],
+      "optionsAr": ["$(x - 3)² = 2$", "$(x - 6)² = 2$", "$(x - 3)² = 11$", "$(x - 6)² = 11$"],
+      "answer": 2,
+      "explain": "Add $(-6/2)² = 9$ to both sides: $x² - 6x + 9 = 2 + 9 ⇒ (x - 3)² = 11$.",
+      "explainAr": "نضيف $(-6/2)² = 9$ للطرفين فنحصل على $(x - 3)² = 11$.",
       "whyWrong": {
-        "0": "49 is (g ∘ f)(3) = g(7) = 49, not (f ∘ g)(3).",
-        "2": "Incorrect arithmetic; compute g(3) = 9 first, then f(9) = 19.",
-        "3": "f(9) = 2(9) + 1 = 19, not 37."
+        "0": "Forgot to add 9 to the right-hand side.",
+        "1": "Used $-6$ instead of $-3$ and forgot to add 9 to RHS.",
+        "3": "Used $-6$ instead of $b/2 = -3$."
       },
-      "src": { "file": "calculus1-f02", "page": 13 }
+      "src": { "file": "calculus1-f02", "page": 8 }
     },
     {
       "id": "l02-q04",
       "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
       "origin": "exam",
-      "q": "What is the value of sin(π/3)?",
-      "qAr": "ما قيمة sin(π/3)؟",
-      "options": ["1/2", "√2 / 2", "√3 / 2", "1"],
-      "optionsAr": ["1/2", "√2 / 2", "√3 / 2", "1"],
+      "q": "Find all real solutions of $x² - 2x - 1 = 0$.",
+      "qAr": "أوجد جميع الحلول الحقيقية للمعادلة $x² - 2x - 1 = 0$.",
+      "options": ["$x = -1 ± √2$", "$x = 1$", "$x = 1 ± √2$", "No real solution"],
+      "optionsAr": ["$x = -1 ± √2$", "$x = 1$", "$x = 1 ± √2$", "لا يوجد حل حقيقي"],
       "answer": 2,
-      "explain": "The angle π/3 corresponds to 60°, and sin(π/3) = √3 / 2.",
-      "explainAr": "الزاوية π/3 تقابل 60° وجيبها sin(π/3) = √3 / 2.",
+      "explain": "By the Quadratic Formula, $x = (2 ± √(4 + 4))/2 = (2 ± 2√2)/2 = 1 ± √2$.",
+      "explainAr": "بالقانون العام: $x = (2 ± √8)/2 = 1 ± √2$.",
       "whyWrong": {
-        "0": "1/2 is sin(π/6) or cos(π/3).",
-        "1": "√2 / 2 is sin(π/4).",
-        "3": "1 is sin(π/2)."
+        "0": "Sign error in $-b = -(-2) = +2$.",
+        "1": "$x = 1$ is the solution of $x² - 2x + 1 = 0$, not $x² - 2x - 1 = 0$.",
+        "3": "The discriminant is $D = 8 > 0$, so two real solutions exist."
       },
-      "src": { "file": "calculus1-f02", "page": 14 }
+      "src": { "file": "calculus1-f02", "page": 8 }
     },
     {
       "id": "l02-q05",
-      "type": "mcq",
-      "origin": "exam",
-      "q": "What is the period of y = tan(x)?",
-      "qAr": "ما دورة (Period) الدالة y = tan(x)؟",
-      "options": ["π/2", "π", "2π", "4π"],
-      "optionsAr": ["π/2", "π", "2π", "4π"],
-      "answer": 1,
-      "explain": "The period of tan(x) and cot(x) is π, unlike sin(x) and cos(x) whose period is 2π.",
-      "explainAr": "دورة دالتي الظل tan(x) وظل التمام cot(x) هي π، بخلاف sin و cos اللتين دورتهما 2π.",
-      "whyWrong": {
-        "0": "π/2 is the location of the first positive vertical asymptote of tan(x), not its period.",
-        "2": "2π is the period of sin(x) and cos(x).",
-        "3": "4π is not the fundamental period of tan(x)."
-      },
-      "src": { "file": "calculus1-f02", "page": 14 }
+      "type": "tf",
+      "difficulty": 1,
+      "skill": "recall",
+      "q": "The equation $x² - 3x = -4$ has two distinct real solutions.",
+      "qAr": "للمعادلة $x² - 3x = -4$ حلان حقيقيان مختلفان.",
+      "answer": false,
+      "explain": "False: rewriting as $x² - 3x + 4 = 0$ gives $D = (-3)² - 4(1)(4) = 9 - 16 = -7 < 0$, so there are no real solutions.",
+      "explainAr": "خطأ: بكتابتها $x² - 3x + 4 = 0$ يكون المميز $D = 9 - 16 = -7 < 0$، إذن لا توجد حلول حقيقية.",
+      "whyWrong": "Do not confuse $x² - 3x = -4$ ($D = -7$) with $x² - 3x = 4$ ($D = 25$).",
+      "src": { "file": "calculus1-f02", "page": 9 }
     },
     {
       "id": "l02-q06",
-      "type": "mcq",
-      "q": "In which quadrant are only tan(x) and cot(x) positive (by the ASTC rule)?",
-      "qAr": "في أي ربع تكون الدالتان tan(x) و cot(x) فقط موجبتين (حسب قاعدة ASTC)؟",
-      "options": ["Quadrant I", "Quadrant II", "Quadrant III", "Quadrant IV"],
-      "optionsAr": ["الربع الأول", "الربع الثاني", "الربع الثالث", "الربع الرابع"],
-      "answer": 2,
-      "explain": "By the ASTC rule, in Quadrant III (T) only tan and cot are positive because both sin and cos are negative.",
-      "explainAr": "وفق قاعدة ASTC: الربع الثالث (T) تكون فيه tan و cot موجبتين فقط لأن sin و cos سالبتان معاً.",
-      "whyWrong": {
-        "0": "In Quadrant I (A), all trigonometric functions are positive.",
-        "1": "In Quadrant II (S), only sin and csc are positive.",
-        "3": "In Quadrant IV (C), only cos and sec are positive."
-      },
-      "src": { "file": "calculus1-f06", "page": 3 }
+      "type": "tf",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Multiplying both sides of an equation by a nonzero constant always yields an equivalent equation.",
+      "qAr": "ضرب طرفي المعادلة في عدد ثابت غير صفري يعطي دائماً معادلة مكافئة.",
+      "answer": true,
+      "explain": "True: this is Property 2 of Equality ($A = B ⇔ CA = CB$ for $C ≠ 0$).",
+      "explainAr": "صحيح: هذه هي الخاصية الثانية للمساواة ($C ≠ 0$).",
+      "whyWrong": "Only multiplying by $0$ or by a variable expression that can be $0$ can break equivalence.",
+      "src": { "file": "calculus1-f07", "page": 17 }
     },
     {
       "id": "l02-q07",
-      "type": "tf",
-      "q": "For any two functions f and g, it is always true that (f ∘ g)(x) = (g ∘ f)(x).",
-      "qAr": "لأي دالتين f و g، يكون دائماً (f ∘ g)(x) = (g ∘ f)(x).",
-      "answer": false,
-      "explain": "False; function composition is not commutative in general, so f(g(x)) ≠ g(f(x)).",
-      "explainAr": "خطأ؛ عملية تركيب الدوال ليست إبدالية عموماً، أي f(g(x)) ≠ g(f(x)) في الغالب.",
-      "whyWrong": "Composition depends on order: applying g first then f generally differs from applying f first then g.",
-      "src": { "file": "calculus1-f02", "page": 13 }
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "The discriminant of $4x² + 12x + 9 = 0$ (Example 8b) is $D =$ ____.",
+      "qAr": "قيمة المميز للمعادلة $4x² + 12x + 9 = 0$ (مثال 8b) هي $D =$ ____.",
+      "answers": ["0"],
+      "explain": "$D = 12² - 4(4)(9) = 144 - 144 = 0$, indicating exactly one real solution ($x = -3/2$).",
+      "explainAr": "$D = 12² - 4(4)(9) = 144 - 144 = 0$، أي يوجد حل حقيقي وحيد.",
+      "src": { "file": "calculus1-f07", "page": 24 }
     },
     {
       "id": "l02-q08",
-      "type": "tf",
-      "origin": "exam",
-      "q": "The function f(x) = sin(x) is bounded because -1 ≤ sin(x) ≤ 1 for all x ∈ ℝ.",
-      "qAr": "الدالة f(x) = sin(x) محدودة (Bounded) لأن -1 ≤ sin(x) ≤ 1 لكل x ∈ ℝ.",
-      "answer": true,
-      "explain": "True; sine values always lie between -1 and 1 on the unit circle.",
-      "explainAr": "صحيح؛ قيم الجيب محصورة دائماً بين -1 و 1 على دائرة الوحدة.",
-      "whyWrong": "Because |sin(x)| ≤ 1 for all real numbers, sin(x) is a bounded function.",
-      "src": { "file": "calculus1-f02", "page": 14 }
+      "type": "fill",
+      "difficulty": 2,
+      "skill": "applied",
+      "q": "The solutions of $4x² - x = 0$ (Exercise 59) are $x = 0$ and $x =$ ____.",
+      "qAr": "حلا المعادلة $4x² - x = 0$ (تمرين 59) هما $x = 0$ و $x =$ ____.",
+      "answers": ["1/4", "0.25"],
+      "explain": "Factor out $x$: $x(4x - 1) = 0 ⇒ x = 0$ or $x = 1/4$.",
+      "explainAr": "نخرج $x$ عاملاً مشتركاً: $x(4x - 1) = 0 ⇒ x = 0$ أو $x = 1/4$.",
+      "src": { "file": "calculus1-f07", "page": 28 }
     },
     {
       "id": "l02-q09",
-      "type": "fill",
-      "origin": "exam",
-      "q": "The natural domain of f(x) = √(x - 8) is the interval ____.",
-      "qAr": "المجال الطبيعي للدالة f(x) = √(x - 8) هو الفترة ____.",
-      "answers": ["[8, ∞)", "[8,∞)", "[8, +∞)"],
-      "explain": "We require x - 8 ≥ 0, i.e., x ≥ 8, which is the half-closed interval [8, ∞).",
-      "explainAr": "نشترط x - 8 ≥ 0 أي x ≥ 8، فتكون الفترة المغلقة من اليسار [8, ∞).",
-      "src": { "file": "calculus1-f02", "page": 20 }
+      "type": "match",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Match each quadratic equation with its number of real solutions:",
+      "qAr": "طابق كل معادلة تربيعية بعدد حلولها الحقيقية:",
+      "pairs": [
+        { "left": "$x² + 4x - 1 = 0$ ($D = 20$)", "right": "Two distinct real solutions" },
+        { "left": "$4x² + 12x + 9 = 0$ ($D = 0$)", "right": "Exactly one real solution" },
+        { "left": "$(1/3)x² - 2x + 4 = 0$ ($D = -4/3$)", "right": "No real solution" },
+        { "left": "$x² - 2x + 1 = 0$", "right": "One repeated real solution ($x = 1$)" }
+      ],
+      "explain": "The sign of $D = b² - 4ac$ determines the number of real solutions immediately.",
+      "explainAr": "إشارة المميز $D = b² - 4ac$ تحدد مباشرة عدد الحلول الحقيقية.",
+      "src": { "file": "calculus1-f07", "page": 24 }
     },
     {
       "id": "l02-q10",
-      "type": "fill",
-      "q": "A function f is odd if for every x in its domain, f(-x) = ____.",
-      "qAr": "تكون الدالة f فردية (Odd) إذا حققت لكل x في مجالها: f(-x) = ____.",
-      "answers": ["-f(x)"],
-      "explain": "The algebraic condition for an odd function is f(-x) = -f(x).",
-      "explainAr": "الشرط الجبري للدالة الفردية هو f(-x) = -f(x).",
-      "src": { "file": "calculus1-f06", "page": 2 }
+      "type": "order",
+      "difficulty": 2,
+      "skill": "understanding",
+      "q": "Order the steps to solve $3x² - 12x + 6 = 0$ by completing the square (Example 6b):",
+      "qAr": "رتّب خطوات حل المعادلة $3x² - 12x + 6 = 0$ بإكمال المربع (مثال 6b):",
+      "items": [
+        "Subtract 6 and factor out 3: $3(x² - 4x) = -6$",
+        "Complete the square inside parentheses and add $3·4 = 12$ to RHS: $3(x² - 4x + 4) = 6$",
+        "Write as a square and divide by 3: $(x - 2)² = 2$",
+        "Take square roots and add 2: $x = 2 ± √2$"
+      ],
+      "explain": "Always isolate the $x$-terms, factor out the leading coefficient $a$, balance both sides carefully, and then take square roots.",
+      "explainAr": "نعزل حدود $x$ ثم نخرج معامل $x²$ ونوازن الطرفين بإضافة $a·(b/2)²$ ثم نأخذ الجذر التربيعي.",
+      "src": { "file": "calculus1-f07", "page": "21-22" }
     },
     {
       "id": "l02-q11",
-      "type": "match",
-      "q": "Match each trigonometric function with its reciprocal or quotient definition:",
-      "qAr": "طابق كل دالة مثلثية بمقلوبها أو تعريفها المكافئ:",
-      "pairs": [
-        { "left": "sec(x)", "right": "1 / cos(x)" },
-        { "left": "csc(x)", "right": "1 / sin(x)" },
-        { "left": "tan(x)", "right": "sin(x) / cos(x)" },
-        { "left": "cot(x)", "right": "cos(x) / sin(x)" }
-      ],
-      "explain": "Reciprocal and quotient identities are essential for simplifying trigonometric limits and derivatives.",
-      "explainAr": "متطابقات المقلوب والنسبة أساسية في تبسيط النهايات والمشتقات المثلثية.",
-      "src": { "file": "calculus1-f06", "page": 3 }
+      "type": "short",
+      "difficulty": 3,
+      "skill": "understanding",
+      "q": "Why must we rewrite $x² + 5x = 24$ as $x² + 5x - 24 = 0$ before factoring, rather than factoring $x(x + 5) = 24$?",
+      "qAr": "لماذا يجب إعادة كتابة $x² + 5x = 24$ على الصورة $x² + 5x - 24 = 0$ قبل التحليل، بدلاً من كتابتها $x(x + 5) = 24$؟",
+      "answer": "Because the Zero-Product Property (AB = 0 ⇔ A = 0 or B = 0) works ONLY when the product equals 0. A nonzero number like 24 can be factored in infinitely many ways, so x(x + 5) = 24 does not determine x.",
+      "answerAr": "لأن خاصية الضرب الصفري (AB = 0 ⇔ A = 0 أو B = 0) تعمل فقط عندما يساوي حاصل الضرب صفراً، بينما العدد 24 يمكن تحليله بعدد لا نهائي من الطرق.",
+      "keywords": ["Zero-Product Property", "0", "infinitely many", "factors"],
+      "explain": "Only zero has the property that a product vanishes if and only if at least one factor vanishes.",
+      "explainAr": "الصفر وحده يمتلك خاصية أن حاصل الضرب يساوي صفراً إذا وفقط إذا كان أحد العاملين صفراً.",
+      "src": { "file": "calculus1-f07", "page": 20 }
     },
     {
       "id": "l02-q12",
-      "type": "order",
-      "q": "Arrange the steps to find the natural domain of f(x) = √(x - 1) / (x - 4):",
-      "qAr": "رتّب خطوات إيجاد المجال الطبيعي للدالة الكسرية الجذرية f(x) = √(x - 1) / (x - 4):",
-      "items": [
-        "Find the numerator's radical domain by setting x - 1 ≥ 0, giving [1, ∞)",
-        "Find the denominator's zeros by solving x - 4 = 0, giving x = 4",
-        "Exclude the denominator's zeros from the numerator's domain",
-        "Write the final domain as [1, 4) ∪ (4, ∞)"
-      ],
-      "explain": "Take the intersection of the numerator and denominator domains, then exclude any zeros of the denominator.",
-      "explainAr": "نأخذ تقاطع مجال البسط والمقام ثم نستثني أصفار المقام.",
-      "src": { "file": "calculus1-f06", "page": 2 }
-    },
-    {
-      "id": "l02-q13",
-      "type": "short",
-      "q": "How do you test algebraically whether a function is even, odd, or neither?",
-      "qAr": "كيف نتحقق جبرياً مما إذا كانت دالة ما زوجية أم فردية أم غير ذلك؟",
-      "answer": "Substitute -x for x and evaluate f(-x): if f(-x) = f(x) it is even; if f(-x) = -f(x) it is odd; otherwise it is neither.",
-      "answerAr": "نعوّض -x مكان x ونحسب f(-x): إذا كان f(-x) = f(x) فهي زوجية، وإذا كان f(-x) = -f(x) فهي فردية، وإلا فليست زوجية ولا فردية.",
-      "keywords": ["f(-x)", "f(x)", "-f(x)", "even", "odd"],
-      "explain": "This algebraic test is the standard criterion used in the course summaries.",
-      "explainAr": "هذا الاختبار الجبري هو المعيار المباشر المعتمد في ملخصات المقرر.",
-      "src": { "file": "calculus1-f06", "page": 2 }
-    },
-    {
-      "id": "l02-q14",
       "type": "mcq",
-      "q": "How is the graph of y = f(x + 2) - 5 obtained from the graph of y = f(x)?",
-      "qAr": "كيف ينتج التمثيل البياني للدالة y = f(x + 2) - 5 من التمثيل البياني للدالة y = f(x)؟",
-      "options": [
-        "Shift 2 units right and 5 units up",
-        "Shift 2 units left and 5 units down",
-        "Shift 2 units right and 5 units down",
-        "Shift 2 units left and 5 units up"
-      ],
-      "optionsAr": [
-        "إزاحة وحدتين لليمين و 5 وحدات للأعلى",
-        "إزاحة وحدتين لليسار و 5 وحدات للأسفل",
-        "إزاحة وحدتين لليمين و 5 وحدات للأسفل",
-        "إزاحة وحدتين لليسار و 5 وحدات للأعلى"
-      ],
-      "answer": 1,
-      "explain": "Adding 2 inside the function (x + 2) shifts the graph 2 units left, and subtracting 5 outside shifts it 5 units down.",
-      "explainAr": "إضافة 2 داخل الدالة (x + 2) تزيح المنحنى وحدتين لليسار، وطرح 5 خارج الدالة يزيحه 5 وحدات للأسفل.",
+      "difficulty": 3,
+      "skill": "applied",
+      "q": "Solve $4x² + 16x = 9$ using the Quadratic Formula (Exercise 69).",
+      "qAr": "حل المعادلة $4x² + 16x = 9$ باستخدام القانون العام (تمرين 69).",
+      "options": ["$x = 1/2$ or $x = -9/2$", "$x = -1/2$ or $x = 9/2$", "$x = 1$ or $x = -9$", "No real solution"],
+      "optionsAr": ["$x = 1/2$ أو $x = -9/2$", "$x = -1/2$ أو $x = 9/2$", "$x = 1$ أو $x = -9$", "لا يوجد حل حقيقي"],
+      "answer": 0,
+      "explain": "Rewrite as $4x² + 16x - 9 = 0$. Then $x = (-16 ± √(256 + 144))/8 = (-16 ± 20)/8$, giving $4/8 = 1/2$ and $-36/8 = -9/2$.",
+      "explainAr": "بكتابتها $4x² + 16x - 9 = 0$ نجد $x = (-16 ± 20)/8$ أي $1/2$ و $-9/2$.",
       "whyWrong": {
-        "0": "Both shift directions are reversed.",
-        "2": "(x + 2) shifts left, not right.",
-        "3": "- 5 outside the function shifts down, not up."
+        "1": "Used $+16$ instead of $-b = -16$.",
+        "2": "Divided by $a = 4$ instead of $2a = 8$.",
+        "3": "$D = 400 > 0$, so two real solutions exist."
       },
-      "src": { "file": "calculus1-f06", "page": 2 }
+      "src": { "file": "calculus1-f07", "page": 28 }
     }
   ]
 }
