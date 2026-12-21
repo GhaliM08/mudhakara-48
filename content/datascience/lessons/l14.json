@@ -1,11 +1,13 @@
 {
   "id": "l14",
   "subjectId": "datascience",
-  "title": "تأمين علم البيانات - المحاضرة 14",
+  "title": "Lecture 14: Securing Data Science",
+  "ar": "تأمين علم البيانات - المحاضرة 14",
   "intro": [
     {
       "type": "p",
-      "text": "تُعنى هذه المحاضرة بـ **تأمين علم البيانات (Securing Data Science): المخاطر والمسؤوليات وتحديات المستقبل**، وتستعرض كيف تُجمع بياناتنا وتُتبع، ولماذا يُعد الأمن حاسماً في حماية البيانات الحساسة ومنع تسميم نماذج الذكاء الاصطناعي، ثم تحلل أشهر خروقات الخصوصية والأنظمة القانونية، ودور عالم البيانات، والتهديدات الشائعة، وأفضل الممارسات، والاتجاهات المستقبلية، والأخلاقيات.",
+      "text": "This lecture focuses on **Securing Data Science: Risks, Responsibilities, and Future Challenges**. It examines how our data is collected and tracked, why security is critical for protecting sensitive data and preventing poisoned AI models, famous privacy breaches and legal regulations, the data scientist's role, common threats, best practices, future trends, and ethics.",
+      "ar": "تُعنى هذه المحاضرة بـ **تأمين علم البيانات (Securing Data Science): المخاطر والمسؤوليات وتحديات المستقبل**، وتستعرض كيف تُجمع بياناتنا وتُتبع، ولماذا يُعد الأمن حاسماً في حماية البيانات الحساسة ومنع تسميم نماذج الذكاء الاصطناعي، ثم تحلل أشهر خروقات الخصوصية والأنظمة القانونية، ودور عالم البيانات، والتهديدات الشائعة، وأفضل الممارسات، والاتجاهات المستقبلية، والأخلاقيات.",
       "src": [
         { "file": "datascience-f09", "page": "1-4" },
         { "file": "datascience-f30", "page": 1 }
@@ -14,6 +16,12 @@
     {
       "type": "list",
       "items": [
+        "Data sources, website and browser tracking, and why security matters for sensitive data and preventing model poisoning.",
+        "Famous privacy breaches and their consequences, and the intersection of security, privacy, and compliance (GDPR, HIPAA, SDAIA/PDPL).",
+        "The data scientist's role in security, consequences of weak security, common threats, and the 6 security best practices.",
+        "The four future trends in data security and the five ethical principles."
+      ],
+      "itemsAr": [
         "مصادر البيانات وتتبّع المواقع والمتصفحات، وأهمية الأمن في حماية البيانات الحساسة ومنع تسميم النماذج.",
         "خروقات الخصوصية الشهيرة وعواقبها، وتقاطع الأمن والخصوصية والامتثال (GDPR، HIPAA، SDAIA/PDPL).",
         "دور عالم البيانات في الأمن، وعواقب ضعف الأمن، والتهديدات الشائعة، وأفضل 6 ممارسات أمنية.",
@@ -25,11 +33,13 @@
   "sections": [
     {
       "id": "s1",
-      "title": "تتبع البيانات، أهمية الأمن في علم البيانات، وخروقات الخصوصية الشهيرة",
+      "title": "Data Tracking, Why Security Matters & Famous Privacy Breaches",
+      "ar": "تتبع البيانات، أهمية الأمن في علم البيانات، وخروقات الخصوصية الشهيرة",
       "blocks": [
         {
           "type": "p",
-          "text": "تأتي البيانات من **9 مصادر** تشمل: مسوح التعداد السكاني، وسجلات مصلحة الضرائب الأمريكية (IRS)، والسجلات الطبية، و**سجلات التأمين (Insurance records)**، وسجلات البحث، وسجلات التصفح، وسجلات التسوق، والصور، والفيديوهات. ورغم أن المستخدم يستطيع **أحياناً** التحكم فيمن يرى معلوماته عبر إعدادات الخصوصية وأذونات التطبيقات، إلا أن ذلك **لا يتحقق دائماً**؛ كما يوضح مثال موقع **Please Rob Me** الذي يرفع الوعي بخطر **الإفراط في المشاركة (Over-sharing)** عند نشر الموقع الجغرافي.",
+          "text": "Data comes from **9 sources**: census surveys, IRS records, medical records, **insurance records**, search logs, browsing logs, shopping histories, photos, and videos. Although users can **sometimes** control who sees their information via privacy settings and app permissions, this is **not always** possible—illustrated by the **Please Rob Me** example, which raises awareness about the risk of **over-sharing** geographic location.",
+          "ar": "تأتي البيانات من **9 مصادر** تشمل: مسوح التعداد السكاني، وسجلات مصلحة الضرائب الأمريكية (IRS)، والسجلات الطبية، و**سجلات التأمين (Insurance records)**، وسجلات البحث، وسجلات التصفح، وسجلات التسوق، والصور، والفيديوهات. ورغم أن المستخدم يستطيع **أحياناً** التحكم فيمن يرى معلوماته عبر إعدادات الخصوصية وأذونات التطبيقات، إلا أن ذلك **لا يتحقق دائماً**؛ كما يوضح مثال موقع **Please Rob Me** الذي يرفع الوعي بخطر **الإفراط في المشاركة (Over-sharing)** عند نشر الموقع الجغرافي.",
           "src": [
             { "file": "datascience-f09", "page": "5-10" },
             { "file": "datascience-f30", "page": "1-3" }
@@ -38,6 +48,11 @@
         {
           "type": "list",
           "items": [
+            "**Website Tracking (Wall Street Journal — What They Know):** Even everyday websites heavily track your behavior; **dictionary.com** had the highest exposure with a **Very High** rating and **234 trackers**.",
+            "**Browser Testing (Panopticlick):** Even when a browser blocks tracking ads and invisible trackers and honors Do Not Track, it may still fail to protect against **fingerprinting** because the browser has a unique fingerprint.",
+            "**Server Tracking:** A server collects individuals' records in a database and then either **releases the dataset** or provides **answers to queries**—both options can reveal individuals' identities without proper safeguards."
+          ],
+          "itemsAr": [
             "**تتبع المواقع (Wall Street Journal — What They Know):** حتى المواقع العادية تتتبع سلوكك بكثافة؛ وكان موقع **dictionary.com** الأعلى تعرضاً بمؤشر **مرتفع جداً (Very High)** وبعدد **234 متتبعاً (Trackers)**.",
             "**فحص المتصفح (Panopticlick):** حتى عندما يحجب المتصفح إعلانات التتبع والمتتبعات المخفية ويحترم Do Not Track، فإنه قد يفشل في الحماية من **البصمة الرقمية (Fingerprinting)** لأن للمتصفح بصمة فريدة.",
             "**تتبع الخوادم (Servers):** يجمع الخادم سجلات الأفراد في قاعدة بيانات، ثم إما أن **ينشر مجموعة البيانات (Release the dataset)** أو **يجيب على الاستعلامات (Answers to queries)** — وكلا الخيارين قد يكشف هوية الأفراد دون حماية مناسبة."
@@ -49,12 +64,17 @@
         },
         {
           "type": "h",
-          "text": "لماذا يُعد الأمن مهماً في علم البيانات؟"
+          "text": "Why Is Security Important in Data Science?",
+          "ar": "لماذا يُعد الأمن مهماً في علم البيانات؟"
         },
         {
           "type": "list",
           "ordered": true,
           "items": [
+            "**Protects Sensitive Data:** Data science handles research data (universities and labs), healthcare data (patient records), and financial data (transactions, credit scores, account details). Leaking it causes **privacy violations, financial losses, and reputational harm**.",
+            "**Prevents Biased or Poisoned AI Models:** Attackers can manipulate training data to **poison** AI models, resulting in biased, incorrect, or dangerous outputs. Example: a fraud detection system trained on tampered data may allow real fraud to pass undetected."
+          ],
+          "itemsAr": [
             "**حماية البيانات الحساسة (Protects Sensitive Data):** يتعامل علم البيانات مع بيانات بحثية (الجامعات والمختبرات)، وبيانات رعاية صحية (سجلات المرضى)، وبيانات مالية (المعاملات ودرجات الائتمان وتفاصيل الحسابات). وتسريبها يسبب **انتهاك الخصوصية وخسائر مالية وضرراً بالسمعة**.",
             "**منع النماذج المنحازة أو المسمّمة (Prevents Biased or Poisoned AI Models):** يمكن للمهاجمين التلاعب ببيانات التدريب لـ **تسميم (Poison)** نماذج الذكاء الاصطناعي، مما يؤدي إلى مخرجات منحازة أو خاطئة أو خطيرة. مثال: نظام كشف الاحتيال المُدرَّب على بيانات متلاعب بها قد يسمح بمرور عمليات احتيال حقيقية دون اكتشافها."
           ],
@@ -65,9 +85,29 @@
         },
         {
           "type": "table",
-          "caption": "خروقات الخصوصية الشهيرة وأسبابها ودروسها",
-          "headers": ["الحالة", "ما الذي حدث؟", "السبب الرئيسي للخرق", "الدرس المستفاد"],
+          "caption": "Famous Privacy Breaches, Root Causes & Lessons Learned",
+          "headers": ["Case", "What Happened?", "Primary Root Cause", "Lesson Learned"],
           "rows": [
+            [
+              "Massachusetts Governor Re-Identification",
+              "Researchers uncovered the 'anonymized' medical record of the state's governor by combining **ZIP code + birthdate + sex**",
+              "Weak anonymization",
+              "Even partial data can reveal identity, requiring stronger anonymization techniques and safeguards"
+            ],
+            [
+              "Facebook Default Settings",
+              "In Facebook's early years, default settings exposed users' data (friends, photos, contacts) to strangers and third parties without their awareness",
+              "Bad default settings",
+              "Privacy should be the default setting (**Privacy by Design**)"
+            ],
+            [
+              "Cambridge Analytica Scandal",
+              "A political consulting firm harvested data from millions of Facebook users via a **third-party quiz app** for psychological profiling and political ads without informed consent",
+              "Abuse of trust by third parties",
+              "Danger of granting broad access to third parties; the scandal led to stricter regulations such as **GDPR**"
+            ]
+          ],
+          "rowsAr": [
             [
               "إعادة تحديد هوية حاكم ماساتشوستس (Massachusetts Governor)",
               "تمكّن الباحثون من كشف السجل الطبي «مجهول الهوية» لحاكم الولاية بدمج **الرمز البريدي (ZIP code) + تاريخ الميلاد (Birthdate) + الجنس (Sex)**",
@@ -95,6 +135,9 @@
         {
           "type": "list",
           "items": [
+            "**Consequences of Data Breaches:** Massive financial losses such as the **Yahoo** breach affecting **3 billion accounts**, **identity theft and loss of trust**, and **regulatory penalties** such as **GDPR** fines of up to **€20M**."
+          ],
+          "itemsAr": [
             "**عواقب خروقات البيانات:** خسائر مالية ضخمة مثل اختراق **ياهو (Yahoo)** الذي شمل **3 مليارات حساب**، و**سرقة الهوية وفقدان الثقة**، و**العقوبات التنظيمية** مثل غرامات **GDPR** التي تصل إلى **20 مليون يورو (€20M)**."
           ],
           "src": [
@@ -105,8 +148,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقاط اختبار متكررة في الكويز",
-          "text": "احفظ الأزواج بدقة: حالة ماساتشوستس = **ضعف إخفاء الهوية** (الرمز البريدي + تاريخ الميلاد + الجنس)؛ إعدادات فيسبوك = **إعدادات افتراضية سيئة** (Privacy by Design)؛ كامبريدج أناليتيكا = **أطراف ثالثة** (تطبيق اختبار) وأدت إلى **GDPR**. وتذكّر أن غرامة GDPR تصل إلى **€20M** (باليورو) واختراق Yahoo أثّر على **3 مليار حساب**.",
+          "title": "Frequently Tested Quiz Points",
+          "text": "Memorize the exact pairings: Massachusetts Governor = **weak anonymization** (ZIP code + birthdate + sex); Facebook settings = **bad default settings** (Privacy by Design); Cambridge Analytica = **third parties** (quiz app) leading to **GDPR**. Also remember GDPR fines reach **€20M** (euros) and the Yahoo breach affected **3 billion accounts**.",
+          "ar": "احفظ الأزواج بدقة: حالة ماساتشوستس = **ضعف إخفاء الهوية** (الرمز البريدي + تاريخ الميلاد + الجنس)؛ إعدادات فيسبوك = **إعدادات افتراضية سيئة** (Privacy by Design)؛ كامبريدج أناليتيكا = **أطراف ثالثة** (تطبيق اختبار) وأدت إلى **GDPR**. وتذكّر أن غرامة GDPR تصل إلى **€20M** (باليورو) واختراق Yahoo أثّر على **3 مليار حساب**.",
           "src": [
             { "file": "datascience-f21", "page": "2-3" },
             { "file": "datascience-f30", "page": "7-8" }
@@ -119,8 +163,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "أي سبب من أسباب خروقات الخصوصية ينطبق على حالة إعدادات فيسبوك الافتراضية؟",
+          "q": "Which root cause of privacy breaches applies to the Facebook Default Settings case?",
+          "qAr": "أي سبب من أسباب خروقات الخصوصية ينطبق على حالة إعدادات فيسبوك الافتراضية؟",
           "options": [
+            "Weak anonymization",
+            "Bad default settings",
+            "Data poisoning",
+            "Hardware failure"
+          ],
+          "optionsAr": [
             "ضعف إخفاء الهوية (Weak anonymization)",
             "إعدادات افتراضية سيئة (Bad default settings)",
             "تسميم البيانات (Data poisoning)",
@@ -128,11 +179,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "ضعف إخفاء الهوية هو سبب حالة حاكم ماساتشوستس.",
-            "2": "تسميم البيانات يتعلق بالتلاعب ببيانات تدريب نماذج الذكاء الاصطناعي.",
-            "3": "لم يكن عطل العتاد سبباً في حالة إعدادات فيسبوك."
+            "0": "Weak anonymization was the cause of the Massachusetts Governor case.",
+            "2": "Data poisoning relates to tampering with AI training data.",
+            "3": "Hardware failure was not the cause in the Facebook settings case."
           },
-          "explain": "أثبتت حالة إعدادات فيسبوك الافتراضية أن خروقات الخصوصية قد تحدث بسبب إعدادات افتراضية سيئة، ولهذا يجب تطبيق مبدأ الخصوصية بالتصميم (Privacy by Design).",
+          "explain": "The Facebook Default Settings case showed that privacy breaches can stem from bad default settings, underscoring the need for Privacy by Design.",
+          "explainAr": "أثبتت حالة إعدادات فيسبوك الافتراضية أن خروقات الخصوصية قد تحدث بسبب إعدادات افتراضية سيئة، ولهذا يجب تطبيق مبدأ الخصوصية بالتصميم (Privacy by Design).",
           "src": { "file": "datascience-f09", "page": "19-22" }
         },
         {
@@ -140,21 +192,25 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "السجلات الطبية التي تمت إزالة أسماء أصحابها («مجهولة الهوية») يستحيل إعادة تحديد هوية أصحابها.",
+          "q": "Medical records that have had names removed ('anonymized') can never be re-identified.",
+          "qAr": "السجلات الطبية التي تمت إزالة أسماء أصحابها («مجهولة الهوية») يستحيل إعادة تحديد هوية أصحابها.",
           "answer": false,
-          "whyWrong": "أثبت الباحثون في قضية حاكم ماساتشوستس إمكانية إعادة تحديد الهوية بدمج الرمز البريدي وتاريخ الميلاد والجنس فقط.",
-          "explain": "العبارة خاطئة؛ قضية حاكم ماساتشوستس أثبتت أن ضعف إخفاء الهوية يسمح بإعادة تحديد الهوية عبر البيانات الجزئية.",
+          "whyWrong": "In the Massachusetts Governor case, researchers proved re-identification was possible by combining just ZIP code, birthdate, and sex.",
+          "explain": "False; the Massachusetts Governor case proved that weak anonymization allows re-identification using partial data.",
+          "explainAr": "العبارة خاطئة؛ قضية حاكم ماساتشوستس أثبتت أن ضعف إخفاء الهوية يسمح بإعادة تحديد الهوية عبر البيانات الجزئية.",
           "src": { "file": "datascience-f09", "page": "19-20" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "تقاطع الأمن والخصوصية والامتثال، ودور عالم البيانات وعواقب ضعف الأمن",
+      "title": "Security, Privacy & Compliance, Data Scientist's Role & Weak Security Consequences",
+      "ar": "تقاطع الأمن والخصوصية والامتثال، ودور عالم البيانات وعواقب ضعف الأمن",
       "blocks": [
         {
           "type": "p",
-          "text": "يبني الأمن الثقة لدى الأفراد والشركات والحكومات عبر حماية البيانات من التسريب وسوء الاستخدام. ولأن الأمن ليس تقنياً فقط بل يشمل **الامتثال القانوني (Compliance)**، فإن عدم الالتزام بقوانين الخصوصية يعرّض الشركات لـ **دعاوى قضائية، غرامات مالية، حظر، وفقدان السمعة**.",
+          "text": "Security builds trust among individuals, businesses, and governments by protecting data from leaks and misuse. Because security is not purely technical—it also involves **legal compliance**—failing to adhere to privacy laws exposes companies to **lawsuits, financial fines, bans, and reputational loss**.",
+          "ar": "يبني الأمن الثقة لدى الأفراد والشركات والحكومات عبر حماية البيانات من التسريب وسوء الاستخدام. ولأن الأمن ليس تقنياً فقط بل يشمل **الامتثال القانوني (Compliance)**، فإن عدم الالتزام بقوانين الخصوصية يعرّض الشركات لـ **دعاوى قضائية، غرامات مالية، حظر، وفقدان السمعة**.",
           "src": [
             { "file": "datascience-f09", "page": "25-26" },
             { "file": "datascience-f30", "page": "8-9" }
@@ -162,9 +218,14 @@
         },
         {
           "type": "table",
-          "caption": "أبرز قوانين ولوائح حماية البيانات والخصوصية في المحاضرة",
-          "headers": ["النظام / القانون", "النطاق الجغرافي", "مجال الحماية"],
+          "caption": "Key Data Protection & Privacy Regulations in the Lecture",
+          "headers": ["Regulation / Law", "Jurisdiction", "Scope of Protection"],
           "rows": [
+            ["GDPR", "European Union (EU)", "Protects personal data and privacy of EU citizens"],
+            ["HIPAA", "United States (US)", "Protects healthcare data in the United States"],
+            ["SDAIA / PDPL", "Saudi Arabia", "Saudi Personal Data Protection Law overseen by SDAIA"]
+          ],
+          "rowsAr": [
             ["GDPR", "الاتحاد الأوروبي (EU)", "حماية البيانات الشخصية وخصوصية مواطني الاتحاد الأوروبي"],
             ["HIPAA", "الولايات المتحدة الأمريكية (US)", "حماية بيانات الرعاية الصحية في الولايات المتحدة"],
             ["SDAIA / PDPL", "المملكة العربية السعودية", "الأنظمة السعودية لحماية البيانات الشخصية (نظام حماية البيانات الشخصية تحت إشراف سدايا)"]
@@ -177,23 +238,28 @@
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "الأدوار الأربعة لعالم البيانات في الأمن (اضغط على كل بطاقة)",
+          "title": "The Four Roles of a Data Scientist in Security (Click each card)",
+          "titleAr": "الأدوار الأربعة لعالم البيانات في الأمن (اضغط على كل بطاقة)",
           "items": [
             {
-              "label": "1. التحقق من النزاهة وتنظيف البيانات",
-              "detail": "التأكد من أن البيانات دقيقة ومتسقة ولم يُتلاعب بها، وإزالة الأخطاء والتكرارات والقيم التالفة التي قد تؤدي إلى نتائج خاطئة."
+              "label": "1. Validate Integrity & Clean Data",
+              "detail": "Ensure data is accurate, consistent, and untampered with, removing errors, duplicates, and corrupted values that could cause wrong results.",
+              "ar": "1. التحقق من النزاهة وتنظيف البيانات: التأكد من أن البيانات دقيقة ومتسقة ولم يُتلاعب بها، وإزالة الأخطاء والتكرارات والقيم التالفة."
             },
             {
-              "label": "2. تطبيق إخفاء الهوية والخصوصية التفاضلية",
-              "detail": "إخفاء الهوية (Anonymization) بإزالة المعرّفات الشخصية، والخصوصية التفاضلية (Differential Privacy) بإضافة «ضوضاء» لاستخراج الرؤى دون كشف الأفراد."
+              "label": "2. Apply Anonymization & Differential Privacy",
+              "detail": "Anonymization removes personal identifiers; Differential Privacy adds 'noise' so insights can be extracted without revealing individuals.",
+              "ar": "2. تطبيق إخفاء الهوية والخصوصية التفاضلية: إزالة المعرّفات الشخصية، وإضافة «ضوضاء» لاستخراج الرؤى دون كشف الأفراد."
             },
             {
-              "label": "3. التعاون مع فرق تقنية المعلومات والقانون",
-              "detail": "الأمن ليس تقنياً فحسب؛ بل يتطلب التعاون مع خبراء تقنية المعلومات (للتشفير والتحكم في الوصول) والفرق القانونية (للامتثال لأنظمة مثل GDPR وHIPAA)."
+              "label": "3. Collaborate with IT & Legal Teams",
+              "detail": "Security is not purely technical; it requires collaborating with IT experts (for encryption and access control) and legal teams (for compliance with GDPR, HIPAA, etc.).",
+              "ar": "3. التعاون مع فرق تقنية المعلومات والقانون: التعاون مع خبراء تقنية المعلومات (للتشفير والتحكم في الوصول) والفرق القانونية (للامتثال لأنظمة مثل GDPR وHIPAA)."
             },
             {
-              "label": "4. احترام مبادئ الخصوصية الثلاثة",
-              "detail": "الشفافية (Transparency: الوضوح بشأن استخدام البيانات)، الموافقة (Consent: عدم الاستخدام إلا بموافقة المستخدم)، والمساءلة (Accountability: تحمل المسؤولية عند إساءة الاستخدام)."
+              "label": "4. Respect the Three Privacy Principles",
+              "detail": "Transparency (clarity on data use), Consent (no use without user permission), and Accountability (taking responsibility for misuse).",
+              "ar": "4. احترام مبادئ الخصوصية الثلاثة: الشفافية (Transparency)، والموافقة (Consent)، والمساءلة (Accountability)."
             }
           ],
           "src": [
@@ -203,8 +269,9 @@
         },
         {
           "type": "def",
-          "term": "إخفاء الهوية (Anonymization) مقابل الخصوصية التفاضلية (Differential Privacy)",
-          "text": "**إخفاء الهوية (Anonymization):** إزالة المعرّفات الشخصية مثل الاسم ورقم الهوية والعنوان حتى لا يمكن تتبع الأفراد.\n**الخصوصية التفاضلية (Differential Privacy):** إضافة «ضوضاء (Noise)» إلى البيانات بحيث يمكن استخراج الرؤى والتحليلات دون كشف هوية الأفراد.",
+          "term": "Anonymization vs. Differential Privacy",
+          "text": "**Anonymization:** Removing personal identifiers such as name, ID number, and address so individuals cannot be traced.\n**Differential Privacy:** Adding 'noise' to data so insights and analytics can be extracted without revealing individual identities.",
+          "ar": "**إخفاء الهوية (Anonymization):** إزالة المعرّفات الشخصية مثل الاسم ورقم الهوية والعنوان حتى لا يمكن تتبع الأفراد.\n**الخصوصية التفاضلية (Differential Privacy):** إضافة «ضوضاء (Noise)» إلى البيانات بحيث يمكن استخراج الرؤى والتحليلات دون كشف هوية الأفراد.",
           "src": [
             { "file": "datascience-f09", "page": "29-30" },
             { "file": "datascience-f30", "page": 10 }
@@ -212,9 +279,11 @@
         },
         {
           "type": "example",
-          "title": "عواقب ضعف أمن البيانات: مثال أنظمة التوظيف بالذكاء الاصطناعي",
-          "text": "يؤدي ضعف أمن البيانات إلى عاقبتين رئيسيتين: **(1) نتائج بحث منحازة وغير موثوقة** (بسبب تسميم البيانات أو نقصها)، و**(2) فقدان الثقة العامة** في العلم والشركات والتقنية.\nومثال ذلك **أنظمة التوظيف بالذكاء الاصطناعي (AI Recruitment Systems)** المُدرَّبة على بيانات توظيف سابقة متحيزة (تفضّل الرجال) دون تأمين أو تنظيف أو تدقيق للبيانات؛ فهي تميّز ضد النساء أو الأقليات.",
-          "explain": "النتيجة هي: توظيف غير عادل، دعاوى قضائية، أضرار بالسمعة، وانخفاض الثقة في الذكاء الاصطناعي.",
+          "title": "Consequences of Weak Data Security: AI Recruitment Systems Example",
+          "text": "Weak data security leads to two major consequences: **(1) biased and unreliable research results** (due to poisoned or incomplete data), and **(2) loss of public trust** in science, companies, and technology.\nFor example, **AI Recruitment Systems** trained on biased historical hiring data (favoring men) without securing, cleaning, or auditing the data end up discriminating against women or minorities.",
+          "ar": "يؤدي ضعف أمن البيانات إلى عاقبتين رئيسيتين: **(1) نتائج بحث منحازة وغير موثوقة** (بسبب تسميم البيانات أو نقصها)، و**(2) فقدان الثقة العامة** في العلم والشركات والتقنية.\nومثال ذلك **أنظمة التوظيف بالذكاء الاصطناعي (AI Recruitment Systems)** المُدرَّبة على بيانات توظيف سابقة متحيزة (تفضّل الرجال) دون تأمين أو تنظيف أو تدقيق للبيانات؛ فهي تميّز ضد النساء أو الأقليات.",
+          "explain": "The outcome is unfair hiring, lawsuits, reputational damage, and declining trust in AI.",
+          "explainAr": "النتيجة هي: توظيف غير عادل، دعاوى قضائية، أضرار بالسمعة، وانخفاض الثقة في الذكاء الاصطناعي.",
           "src": [
             { "file": "datascience-f09", "page": "31-32" },
             { "file": "datascience-f30", "page": 11 }
@@ -223,8 +292,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقطة اختبار نهائي",
-          "text": "ورد دور عالم البيانات في الأمن في الاختبار النهائي، كما يكثر التفريق بين **Anonymization** (إزالة المعرّفات) و**Differential Privacy** (إضافة الضوضاء)، وبين **HIPAA** (صحة في أمريكا) و**GDPR** (بيانات شخصية في أوروبا) و**SDAIA/PDPL** (السعودية).",
+          "title": "Final Exam Point",
+          "text": "The data scientist's role in security appeared on the final exam. Also distinguish clearly between **Anonymization** (removing identifiers) and **Differential Privacy** (adding noise), and between **HIPAA** (US healthcare), **GDPR** (EU personal data), and **SDAIA/PDPL** (Saudi Arabia).",
+          "ar": "ورد دور عالم البيانات في الأمن في الاختبار النهائي، كما يكثر التفريق بين **Anonymization** (إزالة المعرّفات) و**Differential Privacy** (إضافة الضوضاء)، وبين **HIPAA** (صحة في أمريكا) و**GDPR** (بيانات شخصية في أوروبا) و**SDAIA/PDPL** (السعودية).",
           "src": [
             { "file": "datascience-f15", "page": "5-6" },
             { "file": "datascience-f21", "page": "3-4" }
@@ -237,15 +307,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي قانون أو نظام يحمي بيانات الرعاية الصحية في الولايات المتحدة الأمريكية؟",
+          "q": "Which law or regulation protects healthcare data in the United States?",
+          "qAr": "أي قانون أو نظام يحمي بيانات الرعاية الصحية في الولايات المتحدة الأمريكية؟",
           "options": ["GDPR", "HIPAA", "PDPL", "DLP"],
+          "optionsAr": ["GDPR", "HIPAA", "PDPL", "DLP"],
           "answer": 1,
           "whyWrong": {
-            "0": "GDPR يحمي البيانات الشخصية لمواطني الاتحاد الأوروبي.",
-            "2": "PDPL هو نظام حماية البيانات الشخصية في المملكة العربية السعودية.",
-            "3": "DLP هو نظام تقني لمنع فقدان البيانات وليس قانوناً."
+            "0": "GDPR protects personal data of European Union citizens.",
+            "2": "PDPL is the Personal Data Protection Law in Saudi Arabia.",
+            "3": "DLP is a technical system for Data Loss Prevention, not a law."
           },
-          "explain": "قانون HIPAA هو القانون الأمريكي المختص بحماية بيانات الرعاية الصحية في الولايات المتحدة.",
+          "explain": "HIPAA is the US law dedicated to protecting healthcare data in the United States.",
+          "explainAr": "قانون HIPAA هو القانون الأمريكي المختص بحماية بيانات الرعاية الصحية في الولايات المتحدة.",
           "src": { "file": "datascience-f09", "page": "25-26" }
         },
         {
@@ -253,23 +326,52 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "أمن البيانات مسألة تقنية بحتة ولا علاقة لها بالامتثال للقوانين واللوائح.",
+          "q": "Data security is purely a technical matter with no connection to legal and regulatory compliance.",
+          "qAr": "أمن البيانات مسألة تقنية بحتة ولا علاقة لها بالامتثال للقوانين واللوائح.",
           "answer": false,
-          "whyWrong": "تنص المحاضرة على أن الأمن ليس تقنياً فقط بل يشمل الامتثال للقوانين مثل GDPR وHIPAA بالتعاون مع الفرق القانونية.",
-          "explain": "العبارة خاطئة؛ يجب أن يتعاون علماء البيانات مع خبراء تقنية المعلومات ومع الفرق القانونية لضمان الامتثال للأنظمة.",
+          "whyWrong": "The lecture states that security is not purely technical; it includes compliance with laws such as GDPR and HIPAA in collaboration with legal teams.",
+          "explain": "False; data scientists must collaborate with both IT experts and legal teams to ensure regulatory compliance.",
+          "explainAr": "العبارة خاطئة؛ يجب أن يتعاون علماء البيانات مع خبراء تقنية المعلومات ومع الفرق القانونية لضمان الامتثال للأنظمة.",
           "src": { "file": "datascience-f09", "page": "29-30" }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "التهديدات الشائعة وأفضل الممارسات في أمن البيانات",
+      "title": "Common Threats & Data Security Best Practices",
+      "ar": "التهديدات الشائعة وأفضل الممارسات في أمن البيانات",
       "blocks": [
         {
           "type": "table",
-          "caption": "التهديدات الأمنية الأربعة الشائعة في المحاضرة",
-          "headers": ["التهديد", "التعريف", "المثال من المحاضرة", "الأثر"],
+          "caption": "The Four Common Security Threats Covered in the Lecture",
+          "headers": ["Threat", "Definition", "Lecture Example", "Impact"],
           "rows": [
+            [
+              "Hacking & Data Breaches",
+              "Cybercriminals breaking into databases or networks to steal sensitive data",
+              "**Equifax (2017):** Data of ~147 million people stolen (including Social Security numbers).\n**Target (2013):** Credit card data of ~40 million customers accessed.",
+              "Identity theft, financial fraud, and massive financial and legal costs for companies"
+            ],
+            [
+              "Phishing Attacks",
+              "Emails or text messages pretending to be from trusted institutions (banks, universities, IT teams) to trick users into revealing passwords",
+              "A fake email stating: 'Your bank account is locked — click here to log in'",
+              "Handing over login credentials, account takeover, and financial losses"
+            ],
+            [
+              "Social Engineering",
+              "Tricking **people rather than systems** by manipulating human psychology",
+              "A caller pretending to be 'tech support' asking for your password to 'fix' your device",
+              "Unknowingly granting attackers access to private systems or data"
+            ],
+            [
+              "Oversharing on Social Media",
+              "Posting excessive personal information online (birthdate, location, workplace, family details)",
+              "A hacker using your public birthday post to reset your bank account password",
+              "Facilitating identity theft, stalking, and targeted fraud"
+            ]
+          ],
+          "rowsAr": [
             [
               "القرصنة وتسريبات البيانات (Hacking & Data Breaches)",
               "اختراق مجرمي الإنترنت لقواعد البيانات أو الشبكات لسرقة بيانات حساسة",
@@ -302,12 +404,21 @@
         },
         {
           "type": "h",
-          "text": "أفضل 6 ممارسات في أمن البيانات (Best Practices)"
+          "text": "Top 6 Data Security Best Practices",
+          "ar": "أفضل 6 ممارسات في أمن البيانات (Best Practices)"
         },
         {
           "type": "list",
           "ordered": true,
           "items": [
+            "**Encryption Across All Three States (At Rest, In Transit, In Use):** Converting data into unreadable code without the right key—At Rest (storage/cloud), In Transit (HTTPS/TLS or VPN), and In Use (during processing in memory)—so stolen data cannot be read.",
+            "**Access Control + Multi-Factor Authentication (MFA):** Granting users only the data they actually need (**Principle of Least Privilege**), and adding an extra verification step (e.g., password + phone code) to reduce unauthorized access even if a password is stolen.",
+            "**Backup & Recovery:** Maintaining secure, regularly updated copies in safe locations to protect against **Ransomware**, hardware failures, and accidental deletion.",
+            "**Data Minimization & Masking:** Collecting only necessary data (don't hoard), and masking sensitive fields (e.g., displaying only the last 4 digits of a credit card) to minimize damage in a breach.",
+            "**Secure Email & Data Loss Prevention (DLP):** Using encryption and spam filters to stop phishing, and deploying **DLP** systems to monitor and block unauthorized sharing of sensitive data outside the organization (stopping accidental leaks and intentional exfiltration).",
+            "**Privacy Settings in Apps & Social Media:** Configuring controls so personal information is not publicly visible by default, protecting against oversharing, tracking, and targeted fraud."
+          ],
+          "itemsAr": [
             "**التشفير في الحالات الثلاث (Encryption: At Rest, In Transit, In Use):** تحويل البيانات إلى رمز غير مقروء دون المفتاح الصحيح — في السكون (التخزين/السحابة)، وأثناء النقل (HTTPS/TLS أو VPN)، وقيد الاستخدام (أثناء المعالجة في الذاكرة) — لمنع قراءة البيانات المسروقة.",
             "**التحكم في الوصول + المصادقة متعددة العوامل (Access Control + MFA):** منح المستخدمين فقط البيانات التي يحتاجونها فعلاً (**مبدأ أقل صلاحية Principle of Least Privilege**)، وإضافة خطوة تحقق إضافية (مثل كلمة المرور + رمز الهاتف) لتقليل الوصول غير المصرّح به حتى لو سُرقت كلمة المرور.",
             "**النسخ الاحتياطي والاستعادة (Backup & Recovery):** الاحتفاظ بنسخ آمنة ومحدّثة بانتظام في مواقع آمنة للحماية من **برامج الفدية (Ransomware)** وأعطال الأجهزة والحذف العرضي.",
@@ -323,8 +434,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "تفاصيل اختبارية دقيقة في التهديدات والممارسات",
-          "text": "لا تخلط بين الأرقام والسنوات: **Equifax (2017) ~ 147 مليون شخص**، **Target (2013) ~ 40 مليون عميل**، **Yahoo ~ 3 مليار حساب**. وتذكّر أن **التشفير يُطبّق على الحالات الثلاث** (وليس السكون فقط)، وأن **النسخ الاحتياطي** يحمي ضد **Ransomware**، وأن **مبدأ أقل صلاحية** تابع للتحكم في الوصول.",
+          "title": "Precise Exam Details on Threats & Best Practices",
+          "text": "Do not mix up the numbers and years: **Equifax (2017) ~ 147 million people**, **Target (2013) ~ 40 million customers**, **Yahoo ~ 3 billion accounts**. Remember that **Encryption applies to all three states** (not just At Rest), **Backup** protects against **Ransomware**, and the **Principle of Least Privilege** belongs under Access Control.",
+          "ar": "لا تخلط بين الأرقام والسنوات: **Equifax (2017) ~ 147 مليون شخص**، **Target (2013) ~ 40 مليون عميل**، **Yahoo ~ 3 مليار حساب**. وتذكّر أن **التشفير يُطبّق على الحالات الثلاث** (وليس السكون فقط)، وأن **النسخ الاحتياطي** يحمي ضد **Ransomware**، وأن **مبدأ أقل صلاحية** تابع للتحكم في الوصول.",
           "src": [
             { "file": "datascience-f15", "page": "2-5" },
             { "file": "datascience-f21", "page": "4-6" },
@@ -338,8 +450,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "يُعد عرض آخر 4 أرقام فقط من بطاقة الائتمان مثالاً على أي ممارسة أمنية؟",
+          "q": "Displaying only the last 4 digits of a credit card is an example of which security best practice?",
+          "qAr": "يُعد عرض آخر 4 أرقام فقط من بطاقة الائتمان مثالاً على أي ممارسة أمنية؟",
           "options": [
+            "Encryption in Transit",
+            "Data Masking / Anonymization",
+            "Multi-Factor Authentication (MFA)",
+            "Backup"
+          ],
+          "optionsAr": [
             "التشفير أثناء النقل (Encryption in Transit)",
             "إخفاء البيانات (Masking / Anonymization)",
             "المصادقة متعددة العوامل (MFA)",
@@ -347,11 +466,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "التشفير أثناء النقل يستخدم HTTPS/TLS أو VPN لتأمين البيانات عبر الشبكات.",
-            "2": "MFA هي خطوة تحقق إضافية مثل كلمة المرور مع رمز الهاتف.",
-            "3": "النسخ الاحتياطي يحفظ نسخاً ضد الفدية والأعطال والحذف."
+            "0": "Encryption in Transit uses HTTPS/TLS or VPN to secure data over networks.",
+            "2": "MFA is an extra verification step such as a password plus a phone code.",
+            "3": "Backup keeps copies to protect against ransomware, failures, and deletion."
           },
-          "explain": "إخفاء أو تشويش الحقول الحساسة (مثل إظهار آخر 4 أرقام فقط من البطاقة) هو مثال المحاضرة على إخفاء البيانات (Masking).",
+          "explain": "Hiding or obfuscating sensitive fields (such as showing only the last 4 digits of a card) is the lecture's example of Data Masking.",
+          "explainAr": "إخفاء أو تشويش الحقول الحساسة (مثل إظهار آخر 4 أرقام فقط من البطاقة) هو مثال المحاضرة على إخفاء البيانات (Masking).",
           "src": { "file": "datascience-f09", "page": "39-40" }
         },
         {
@@ -359,39 +479,47 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "في اختراق Target عام 2013، وصل المخترقون إلى بيانات بطاقات الائتمان لحوالي 40 مليون عميل.",
+          "q": "In the 2013 Target breach, hackers accessed credit card data for approximately 40 million customers.",
+          "qAr": "في اختراق Target عام 2013، وصل المخترقون إلى بيانات بطاقات الائتمان لحوالي 40 مليون عميل.",
           "answer": true,
-          "whyWrong": "اختراق Target (2013) شمل نحو 40 مليون عميل، بينما Equifax (2017) شمل نحو 147 مليون شخص، وYahoo شمل 3 مليار حساب.",
-          "explain": "صحيح، وفقاً لشريحة التهديدات الشائعة، شمل اختراق Target عام 2013 نحو 40 مليون عميل.",
+          "whyWrong": "Target (2013) affected ~40 million customers, whereas Equifax (2017) affected ~147 million people and Yahoo affected 3 billion accounts.",
+          "explain": "True; according to the Common Threats slide, the 2013 Target breach affected approximately 40 million customers.",
+          "explainAr": "صحيح، وفقاً لشريحة التهديدات الشائعة، شمل اختراق Target عام 2013 نحو 40 مليون عميل.",
           "src": { "file": "datascience-f09", "page": "33-34" }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "الاتجاهات المستقبلية وأخلاقيات علم البيانات والأمن",
+      "title": "Future Trends & Ethics in Data Science and Security",
+      "ar": "الاتجاهات المستقبلية وأخلاقيات علم البيانات والأمن",
       "blocks": [
         {
           "type": "diagram",
           "kind": "mindmap",
-          "title": "الاتجاهات المستقبلية الأربعة في أمن البيانات (اضغط على كل فرع للتفاصيل)",
-          "center": "الاتجاهات المستقبلية في أمن البيانات",
+          "title": "The Four Future Trends in Data Security (Click each branch for details)",
+          "titleAr": "الاتجاهات المستقبلية الأربعة في أمن البيانات (اضغط على كل فرع للتفاصيل)",
+          "center": "Future Trends in Data Security",
           "branches": [
             {
-              "label": "1. أمن الذكاء الاصطناعي (Adversarial Defense)",
-              "detail": "تطوير نماذج ذكاء اصطناعي متينة (Robust) تكتشف وتقاوم الهجمات العدائية (Adversarial Attacks) وهي تغييرات صغيرة ومخفية في بيانات الإدخال — مثل تعديل بكسلات قليلة في صورة إشارة «قف» فتقرؤها السيارة ذاتية القيادة بشكل خاطئ."
+              "label": "1. AI Security (Adversarial Defense)",
+              "detail": "Developing robust AI models that detect and resist Adversarial Attacks—small, hidden changes to input data, such as altering a few pixels on a 'Stop' sign so a self-driving car misreads it.",
+              "ar": "1. أمن الذكاء الاصطناعي (Adversarial Defense): تطوير نماذج ذكاء اصطناعي متينة تكتشف وتقاوم الهجمات العدائية (تغييرات صغيرة مخفية في المدخلات مثل تعديل بكسلات في إشارة «قف»)."
             },
             {
-              "label": "2. أمن البيانات الضخمة (Big Data 3 Vs)",
-              "detail": "بناء أنظمة أمن تتعامل مع التحديات الثلاثة: الحجم (Volume: كميات هائلة يصعب مراقبتها كلها)، السرعة (Velocity: تدفق لحظي فائق السرعة)، والتنوع (Variety: بيانات مهيكلة وصور وإشارات IoT)."
+              "label": "2. Big Data Security (3 Vs)",
+              "detail": "Building security systems that handle the three challenges: Volume (massive amounts hard to monitor completely), Velocity (ultra-fast real-time streams), and Variety (structured data, images, IoT signals).",
+              "ar": "2. أمن البيانات الضخمة (Big Data 3 Vs): بناء أنظمة أمن تتعامل مع الحجم (Volume) والسرعة (Velocity) والتنوع (Variety)."
             },
             {
-              "label": "3. حماية أجهزة IoT و5G",
-              "detail": "مليارات أجهزة إنترنت الأشياء (المنازل الذكية، الأجهزة القابلة للارتداء، السيارات) المتصلة عبر 5G يعاني كثير منها من ضعف الأمن مما يجعلها نقاط دخول سهلة؛ والحل المستقبلي: مصادقة أقوى وتشفير ومراقبة للأجهزة."
+              "label": "3. Protecting IoT & 5G Devices",
+              "detail": "Billions of IoT devices (smart homes, wearables, cars) connected via 5G often suffer from weak security, making them easy entry points; future solution: stronger authentication, encryption, and device monitoring.",
+              "ar": "3. حماية أجهزة IoT و5G: تأمين مليارات أجهزة إنترنت الأشياء المتصلة عبر 5G عبر مصادقة أقوى وتشفير ومراقبة."
             },
             {
-              "label": "4. كشف الشذوذ بالذكاء الاصطناعي (AI-driven Anomaly Detection)",
-              "detail": "استخدام الذكاء الاصطناعي نفسه لحماية البيانات برصد الأنماط غير الطبيعية (أوقات دخول غريبة، ارتفاع مفاجئ في الوصول للبيانات، حركة شبكة مشبوهة) عبر أنظمة أمن سيبراني ذاتية التعلم تتكيف أسرع من البشر."
+              "label": "4. AI-driven Anomaly Detection",
+              "detail": "Using AI itself to protect data by spotting abnormal patterns (unusual login times, sudden spikes in data access, suspicious network traffic) through self-learning cybersecurity systems that adapt faster than humans.",
+              "ar": "4. كشف الشذوذ بالذكاء الاصطناعي (AI-driven Anomaly Detection): استخدام الذكاء الاصطناعي لرصد الأنماط غير الطبيعية عبر أنظمة أمن سيبراني ذاتية التعلم."
             }
           ],
           "src": [
@@ -401,11 +529,19 @@
         },
         {
           "type": "h",
-          "text": "الأخلاقيات الخمس في علم البيانات والأمن (Ethics)"
+          "text": "The Five Ethical Principles in Data Science & Security",
+          "ar": "الأخلاقيات الخمس في علم البيانات والأمن (Ethics)"
         },
         {
           "type": "list",
           "items": [
+            "**Transparency:** Being completely clear about how data is collected and used.",
+            "**Consent:** Never using personal data without permission.",
+            "**Fairness:** Avoiding biased algorithms or unfair outcomes.",
+            "**Accountability:** Taking responsibility for models and their results.",
+            "**Beneficence:** Ensuring that data use benefits society and does not cause harm."
+          ],
+          "itemsAr": [
             "**الشفافية (Transparency):** الوضوح التام بشأن كيفية جمع البيانات واستخدامها.",
             "**الموافقة (Consent):** عدم استخدام البيانات الشخصية دون إذن.",
             "**العدالة (Fairness):** تجنب الخوارزميات المنحازة أو النتائج غير العادلة.",
@@ -420,8 +556,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "فروق مهمة لا تخلط بينها",
-          "text": "1) **تسميم البيانات (Data Poisoning)** يحدث بالتلاعب في **بيانات التدريب**، بينما **الهجوم العدائي (Adversarial Attack)** يحدث بتغيير صغير مخفي في **بيانات الإدخال** وقت الاستخدام.\n2) مبادئ الخصوصية لعالم البيانات (3): الشفافية والموافقة والمساءلة؛ أما مبادئ الأخلاقيات (5) فتضيف إليها **العدالة (Fairness)** و**النفع العام (Beneficence)**.",
+          "title": "Important Distinctions Not to Confuse",
+          "text": "1) **Data Poisoning** happens by tampering with **training data**, whereas an **Adversarial Attack** happens via small, hidden changes to **input data** at inference/use time.\n2) The data scientist's privacy principles (3) are Transparency, Consent, and Accountability; the ethical principles (5) add **Fairness** and **Beneficence**.",
+          "ar": "1) **تسميم البيانات (Data Poisoning)** يحدث بالتلاعب في **بيانات التدريب**، بينما **الهجوم العدائي (Adversarial Attack)** يحدث بتغيير صغير مخفي في **بيانات الإدخال** وقت الاستخدام.\n2) مبادئ الخصوصية لعالم البيانات (3): الشفافية والموافقة والمساءلة؛ أما مبادئ الأخلاقيات (5) فتضيف إليها **العدالة (Fairness)** و**النفع العام (Beneficence)**.",
           "src": { "file": "datascience-f30", "page": "16-18" }
         }
       ],
@@ -431,8 +568,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "ما التحديات الثلاثة لأمن البيانات الضخمة (3 Vs) المذكورة في الاتجاهات المستقبلية؟",
+          "q": "What are the three challenges of Big Data security (3 Vs) mentioned under Future Trends?",
+          "qAr": "ما التحديات الثلاثة لأمن البيانات الضخمة (3 Vs) المذكورة في الاتجاهات المستقبلية؟",
           "options": [
+            "Confidentiality, Integrity, Availability",
+            "Volume, Velocity, Variety",
+            "At Rest, In Transit, In Use",
+            "Transparency, Consent, Fairness"
+          ],
+          "optionsAr": [
             "السرية، النزاهة، التوافر",
             "الحجم (Volume)، السرعة (Velocity)، التنوع (Variety)",
             "السكون، النقل، الاستخدام",
@@ -440,11 +584,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "هذه مبادئ مثلث CIA.",
-            "2": "هذه حالات البيانات الثلاث.",
-            "3": "هذه من مبادئ الأخلاقيات."
+            "0": "These are the principles of the CIA Triad.",
+            "2": "These are the three data states.",
+            "3": "These are ethical principles."
           },
-          "explain": "تحديات أمن البيانات الضخمة الثلاثة هي: Volume (الحجم الهائل)، Velocity (السرعة الفائقة)، وVariety (التنوع الكبير في أنواع البيانات).",
+          "explain": "The three Big Data security challenges are Volume (massive scale), Velocity (high speed), and Variety (diverse data types).",
+          "explainAr": "تحديات أمن البيانات الضخمة الثلاثة هي: Volume (الحجم الهائل)، Velocity (السرعة الفائقة)، وVariety (التنوع الكبير في أنواع البيانات).",
           "src": { "file": "datascience-f09", "page": "41-42" }
         },
         {
@@ -452,10 +597,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "تعني العدالة (Fairness) في أخلاقيات علم البيانات عدم استخدام البيانات الشخصية دون إذن المستخدم.",
+          "q": "In data science ethics, Fairness means not using personal data without the user's permission.",
+          "qAr": "تعني العدالة (Fairness) في أخلاقيات علم البيانات عدم استخدام البيانات الشخصية دون إذن المستخدم.",
           "answer": false,
-          "whyWrong": "عدم استخدام البيانات دون إذن هو مبدأ الموافقة (Consent)، أما العدالة (Fairness) فتعني تجنب الخوارزميات المنحازة والنتائج غير العادلة.",
-          "explain": "العبارة خاطئة؛ العدالة (Fairness) تختص بتجنب الانحياز والنتائج الظالمة، بينما الإذن يختص بمبدأ الموافقة (Consent).",
+          "whyWrong": "Not using data without permission is the principle of Consent, whereas Fairness means avoiding biased algorithms and unfair outcomes.",
+          "explain": "False; Fairness concerns avoiding bias and unfair outcomes, while permission belongs to Consent.",
+          "explainAr": "العبارة خاطئة؛ العدالة (Fairness) تختص بتجنب الانحياز والنتائج الظالمة، بينما الإذن يختص بمبدأ الموافقة (Consent).",
           "src": { "file": "datascience-f09", "page": "45-46" }
         }
       ]
@@ -464,7 +611,8 @@
   "summary": [
     {
       "type": "p",
-      "text": "يتطلب تأمين علم البيانات منظومة متكاملة تجمع بين الحماية التقنية، والالتزام بالقوانين، وأفضل الممارسات الأمنية، والأخلاقيات؛ لضمان عدم تحول البيانات والنماذج إلى مصدر ضرر أو فقدان للثقة.",
+      "text": "Securing data science requires an integrated framework combining technical protection, legal compliance, security best practices, and ethics—ensuring data and models do not become sources of harm or lost trust.",
+      "ar": "يتطلب تأمين علم البيانات منظومة متكاملة تجمع بين الحماية التقنية، والالتزام بالقوانين، وأفضل الممارسات الأمنية، والأخلاقيات؛ لضمان عدم تحول البيانات والنماذج إلى مصدر ضرر أو فقدان للثقة.",
       "src": [
         { "file": "datascience-f09", "page": "47-48" },
         { "file": "datascience-f30", "page": 18 }
@@ -473,6 +621,11 @@
     {
       "type": "list",
       "items": [
+        "**Risks of Ignoring Security:** Data breaches, biased or poisoned AI, and loss of trust.",
+        "**Best Practices:** Encryption, access control & MFA, backups, data minimization & anonymization, secure email & DLP, and Privacy-by-Design.",
+        "**Future Trends:** AI security (adversarial defense), Big Data protection (3 Vs), IoT & 5G protection, and AI-driven anomaly detection."
+      ],
+      "itemsAr": [
         "**مخاطر تجاهل الأمن:** خروقات البيانات، الذكاء الاصطناعي المنحاز أو المسمّم، وفقدان الثقة.",
         "**أفضل الممارسات:** التشفير، التحكم في الوصول وMFA، النسخ الاحتياطي، تقليل البيانات وإخفاء الهوية، البريد الآمن وDLP، والخصوصية بالتصميم (Privacy-by-Design).",
         "**الاتجاهات المستقبلية:** أمن الذكاء الاصطناعي (الدفاع العدائي)، حماية البيانات الضخمة (3 Vs)، حماية IoT و5G، وكشف الشذوذ بالذكاء الاصطناعي."
@@ -482,78 +635,94 @@
   ],
   "glossary": [
     {
-      "term": "Data Poisoning (تسميم البيانات)",
-      "def": "تلاعب المهاجمين ببيانات التدريب لإفساد نماذج الذكاء الاصطناعي وإنتاج مخرجات منحازة أو خاطئة أو خطيرة.",
+      "term": "Data Poisoning",
+      "def": "Attackers tampering with training data to corrupt AI models and produce biased, wrong, or dangerous outputs.",
+      "ar": "تسميم البيانات: تلاعب المهاجمين ببيانات التدريب لإفساد نماذج الذكاء الاصطناعي وإنتاج مخرجات منحازة أو خاطئة أو خطيرة.",
       "src": { "file": "datascience-f09", "page": "17-18" }
     },
     {
-      "term": "Re-Identification (إعادة تحديد الهوية)",
-      "def": "كشف هوية أفراد داخل بيانات «مجهولة الهوية» عبر دمج بيانات جزئية (مثل الرمز البريدي وتاريخ الميلاد والجنس في قضية حاكم ماساتشوستس).",
+      "term": "Re-Identification",
+      "def": "Uncovering individuals' identities inside 'anonymized' data by combining partial attributes (such as ZIP code, birthdate, and sex in the Massachusetts Governor case).",
+      "ar": "إعادة تحديد الهوية: كشف هوية أفراد داخل بيانات «مجهولة الهوية» عبر دمج بيانات جزئية (مثل الرمز البريدي وتاريخ الميلاد والجنس في قضية حاكم ماساتشوستس).",
       "src": { "file": "datascience-f09", "page": "19-20" }
     },
     {
-      "term": "Privacy by Design (الخصوصية بالتصميم)",
-      "def": "مبدأ ينص على أن تكون الخصوصية هي الإعداد الافتراضي في الأنظمة والتطبيقات، وليست خياراً يضطر المستخدم للبحث عنه وتفعيله.",
+      "term": "Privacy by Design",
+      "def": "The principle that privacy must be the default setting in systems and apps rather than an option users have to hunt for and enable.",
+      "ar": "الخصوصية بالتصميم: مبدأ ينص على أن تكون الخصوصية هي الإعداد الافتراضي في الأنظمة والتطبيقات، وليست خياراً يضطر المستخدم للبحث عنه وتفعيله.",
       "src": { "file": "datascience-f09", "page": "19-20" }
     },
     {
-      "term": "Differential Privacy (الخصوصية التفاضلية)",
-      "def": "تقنية تقوم على إضافة «ضوضاء (Noise)» إلى البيانات بحيث يمكن استخراج الرؤى والتحليلات دون الكشف عن هوية الأفراد.",
+      "term": "Differential Privacy",
+      "def": "A technique that adds 'noise' to data so analytical insights can be extracted without revealing individual identities.",
+      "ar": "الخصوصية التفاضلية: تقنية تقوم على إضافة «ضوضاء (Noise)» إلى البيانات بحيث يمكن استخراج الرؤى والتحليلات دون الكشف عن هوية الأفراد.",
       "src": { "file": "datascience-f09", "page": "29-30" }
     },
     {
       "term": "GDPR / HIPAA / PDPL",
-      "def": "أنظمة حماية البيانات والخصوصية: GDPR للبيانات الشخصية في الاتحاد الأوروبي، HIPAA للبيانات الصحية في أمريكا، وSDAIA/PDPL للبيانات الشخصية في السعودية.",
+      "def": "Data protection and privacy regulations: GDPR for EU personal data, HIPAA for US healthcare data, and SDAIA/PDPL for personal data in Saudi Arabia.",
+      "ar": "أنظمة حماية البيانات والخصوصية: GDPR للبيانات الشخصية في الاتحاد الأوروبي، HIPAA للبيانات الصحية في أمريكا، وSDAIA/PDPL للبيانات الشخصية في السعودية.",
       "src": { "file": "datascience-f09", "page": "25-26" }
     },
     {
-      "term": "Social Engineering (الهندسة الاجتماعية)",
-      "def": "خداع الأشخاص (وليس الأنظمة) بالتلاعب بالنفسية البشرية للحصول على صلاحيات أو بيانات خاصة.",
+      "term": "Social Engineering",
+      "def": "Tricking people (rather than systems) by manipulating human psychology to obtain access or private data.",
+      "ar": "الهندسة الاجتماعية: خداع الأشخاص (وليس الأنظمة) بالتلاعب بالنفسية البشرية للحصول على صلاحيات أو بيانات خاصة.",
       "src": { "file": "datascience-f09", "page": "35-36" }
     },
     {
-      "term": "Principle of Least Privilege (مبدأ أقل صلاحية)",
-      "def": "مبدأ ضمن التحكم في الوصول يقضي بمنح المستخدمين فقط البيانات والصلاحيات التي يحتاجونها فعلاً لأداء عملهم.",
+      "term": "Principle of Least Privilege",
+      "def": "An access control principle granting users only the data and permissions they actually need to perform their job.",
+      "ar": "مبدأ أقل صلاحية: مبدأ ضمن التحكم في الوصول يقضي بمنح المستخدمين فقط البيانات والصلاحيات التي يحتاجونها فعلاً لأداء عملهم.",
       "src": { "file": "datascience-f09", "page": "37-38" }
     },
     {
-      "term": "DLP (Data Loss Prevention — منع فقدان البيانات)",
-      "def": "أنظمة تراقب وتمنع مشاركة البيانات الحساسة بشكل غير مصرّح به خارج المؤسسة لإيقاف التسريبات العرضية والتهريب المتعمّد.",
+      "term": "DLP (Data Loss Prevention)",
+      "def": "Systems that monitor and block unauthorized sharing of sensitive data outside an organization to stop accidental leaks and intentional exfiltration.",
+      "ar": "منع فقدان البيانات (DLP): أنظمة تراقب وتمنع مشاركة البيانات الحساسة بشكل غير مصرّح به خارج المؤسسة لإيقاف التسريبات العرضية والتهريب المتعمّد.",
       "src": { "file": "datascience-f09", "page": "39-40" }
     },
     {
-      "term": "Adversarial Attacks (الهجمات العدائية)",
-      "def": "تغييرات صغيرة ومخفية في بيانات الإدخال تخدع نماذج الذكاء الاصطناعي (مثل تعديل بكسلات قليلة في صورة إشارة «قف» فتقرؤها السيارة الذاتية بشكل خاطئ).",
+      "term": "Adversarial Attacks",
+      "def": "Small, hidden changes to input data that deceive AI models (e.g., altering a few pixels on a 'Stop' sign so a self-driving car misreads it).",
+      "ar": "الهجمات العدائية: تغييرات صغيرة ومخفية في بيانات الإدخال تخدع نماذج الذكاء الاصطناعي (مثل تعديل بكسلات قليلة في صورة إشارة «قف» فتقرؤها السيارة الذاتية بشكل خاطئ).",
       "src": { "file": "datascience-f09", "page": "41-42" }
     }
   ],
   "dontForget": [
     {
-      "text": "الموقع الأعلى تتبعاً في جدول WSJ هو dictionary.com (مؤشر Very High بـ 234 متتبعاً)، وفي اختبار Panopticlick فشل المتصفح في الحماية من البصمة الرقمية (Fingerprinting).",
+      "text": "The most heavily tracked site in the WSJ table is dictionary.com (Very High exposure, 234 trackers), and in the Panopticlick test the browser failed to protect against fingerprinting.",
+      "ar": "الموقع الأعلى تتبعاً في جدول WSJ هو dictionary.com (مؤشر Very High بـ 234 متتبعاً)، وفي اختبار Panopticlick فشل المتصفح في الحماية من البصمة الرقمية (Fingerprinting).",
       "src": { "file": "datascience-f30", "page": "3-4" }
     },
     {
-      "text": "أسباب الخروقات الشهيرة الثلاثة: ماساتشوستس (ضعف إخفاء الهوية: ZIP + تاريخ الميلاد + الجنس)، فيسبوك (إعدادات افتراضية سيئة)، كامبريدج أناليتيكا (أطراف ثالثة عبر تطبيق اختبار).",
+      "text": "Root causes of the 3 famous breaches: Massachusetts Governor (weak anonymization: ZIP + birthdate + sex), Facebook (bad default settings), Cambridge Analytica (third parties via a quiz app).",
+      "ar": "أسباب الخروقات الشهيرة الثلاثة: ماساتشوستس (ضعف إخفاء الهوية: ZIP + تاريخ الميلاد + الجنس)، فيسبوك (إعدادات افتراضية سيئة)، كامبريدج أناليتيكا (أطراف ثالثة عبر تطبيق اختبار).",
       "src": { "file": "datascience-f30", "page": "6-7" }
     },
     {
-      "text": "الأرقام المهمة: Yahoo (3 مليار حساب)، Equifax 2017 (~147 مليون شخص)، Target 2013 (~40 مليون بطاقة)، غرامات GDPR تصل إلى €20M.",
+      "text": "Key numbers: Yahoo (3 billion accounts), Equifax 2017 (~147 million people), Target 2013 (~40 million cards), GDPR fines up to €20M.",
+      "ar": "الأرقام المهمة: Yahoo (3 مليار حساب)، Equifax 2017 (~147 مليون شخص)، Target 2013 (~40 مليون بطاقة)، غرامات GDPR تصل إلى €20M.",
       "src": { "file": "datascience-f30", "page": 19 }
     },
     {
-      "text": "فرّق بين Anonymization (إزالة المعرّفات كالاسم والهوية والعنوان) وDifferential Privacy (إضافة ضوضاء لاستخراج الرؤى دون كشف الأفراد).",
+      "text": "Distinguish Anonymization (removing identifiers like name, ID, address) from Differential Privacy (adding noise to extract insights without revealing individuals).",
+      "ar": "فرّق بين Anonymization (إزالة المعرّفات كالاسم والهوية والعنوان) وDifferential Privacy (إضافة ضوضاء لاستخراج الرؤى دون كشف الأفراد).",
       "src": { "file": "datascience-f30", "page": 10 }
     },
     {
-      "text": "التشفير يُطبّق في الحالات الثلاث (السكون والنقل والاستخدام)، والنسخ الاحتياطي يحمي ضد برامج الفدية (Ransomware) والأعطال والحذف العرضي، وDLP يمنع تسريب البيانات خارج المؤسسة.",
+      "text": "Encryption applies across all three states (At Rest, In Transit, In Use); backups protect against Ransomware, failures, and accidental deletion; DLP blocks unauthorized external sharing.",
+      "ar": "التشفير يُطبّق في الحالات الثلاث (السكون والنقل والاستخدام)، والنسخ الاحتياطي يحمي ضد برامج الفدية (Ransomware) والأعطال والحذف العرضي، وDLP يمنع تسريب البيانات خارج المؤسسة.",
       "src": { "file": "datascience-f30", "page": "14-15" }
     },
     {
-      "text": "فرّق بين Data Poisoning (تلاعب في بيانات التدريب) وAdversarial Attack (تغيير صغير مخفي في بيانات الإدخال كإشارة «قف»).",
+      "text": "Distinguish Data Poisoning (tampering with training data) from Adversarial Attack (small, hidden input changes such as a 'Stop' sign).",
+      "ar": "فرّق بين Data Poisoning (تلاعب في بيانات التدريب) وAdversarial Attack (تغيير صغير مخفي في بيانات الإدخال كإشارة «قف»).",
       "src": { "file": "datascience-f30", "page": 16 }
     },
     {
-      "text": "أخلاقيات علم البيانات والأمن خمسة: الشفافية، الموافقة، العدالة، المساءلة، والنفع العام (Beneficence).",
+      "text": "The five ethical principles of data science and security are Transparency, Consent, Fairness, Accountability, and Beneficence.",
+      "ar": "أخلاقيات علم البيانات والأمن خمسة: الشفافية، الموافقة، العدالة، المساءلة، والنفع العام (Beneficence).",
       "src": { "file": "datascience-f30", "page": "17-18" }
     }
   ],
@@ -564,8 +733,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "الرسائل الإلكترونية التي تتظاهر بأنها صادرة من مؤسسات موثوقة (مثل البنوك أو الجامعات) لخداع المستخدمين وكشف كلمات مرورهم تُسمى:",
+      "q": "Emails pretending to be from trusted institutions (such as banks or universities) to trick users into revealing their passwords are called:",
+      "qAr": "الرسائل الإلكترونية التي تتظاهر بأنها صادرة من مؤسسات موثوقة (مثل البنوك أو الجامعات) لخداع المستخدمين وكشف كلمات مرورهم تُسمى:",
       "options": [
+        "Phishing Attacks",
+        "Hacking",
+        "Phone-based Social Engineering",
+        "Oversharing"
+      ],
+      "optionsAr": [
         "هجمات التصيد الاحتيالي (Phishing Attacks)",
         "القرصنة (Hacking)",
         "الهندسة الاجتماعية عبر الهاتف (Social Engineering)",
@@ -573,11 +749,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "القرصنة هي اختراق قواعد البيانات أو الشبكات مباشرة.",
-        "2": "في تصنيف المحاضرة، الرسائل الإلكترونية المزيفة تُصنَّف تحديداً كهجمات تصيد (Phishing).",
-        "3": "الإفراط في المشاركة هو قيام المستخدم نفسه بنشر معلوماته الشخصية على وسائل التواصل."
+        "1": "Hacking refers to breaking directly into databases or networks.",
+        "2": "In the lecture's classification, fake emails are specifically categorized as Phishing attacks.",
+        "3": "Oversharing is when users themselves post excessive personal info on social media."
       },
-      "explain": "تُعرِّف المحاضرة هجمات التصيد الاحتيالي (Phishing) بأنها رسائل إلكترونية أو نصية تنتحل صفة مؤسسات موثوقة لخداع المستخدمين وسرقة بيانات الدخول.",
+      "explain": "The lecture defines Phishing attacks as emails or text messages impersonating trusted institutions to trick users and steal login credentials.",
+      "explainAr": "تُعرِّف المحاضرة هجمات التصيد الاحتيالي (Phishing) بأنها رسائل إلكترونية أو نصية تنتحل صفة مؤسسات موثوقة لخداع المستخدمين وسرقة بيانات الدخول.",
       "src": [
         { "file": "datascience-f15", "page": 5 },
         { "file": "datascience-f09", "page": "33-34" }
@@ -589,8 +766,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "أي مما يلي يُعد من أدوار عالم البيانات في الأمن؟",
+      "q": "Which of the following is part of the data scientist's role in security?",
+      "qAr": "أي مما يلي يُعد من أدوار عالم البيانات في الأمن؟",
       "options": [
+        "Validating data integrity and cleaning data",
+        "Applying anonymization and differential privacy",
+        "Respecting privacy principles (transparency, consent, accountability)",
+        "All of the above"
+      ],
+      "optionsAr": [
         "التحقق من نزاهة البيانات وتنظيفها",
         "تطبيق إخفاء الهوية والخصوصية التفاضلية",
         "احترام مبادئ الخصوصية (الشفافية والموافقة والمساءلة)",
@@ -598,11 +782,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "هذا صحيح لكنه ليس الدور الوحيد المذكور ضمن الخيارات.",
-        "1": "هذا صحيح لكنه ليس الدور الوحيد المذكور ضمن الخيارات.",
-        "2": "هذا صحيح لكنه ليس الدور الوحيد المذكور ضمن الخيارات."
+        "0": "This is correct, but it is not the only listed role.",
+        "1": "This is correct, but it is not the only listed role.",
+        "2": "This is correct, but it is not the only listed role."
       },
-      "explain": "تشمل أدوار عالم البيانات في الأمن جميع النقاط الثلاث إضافةً إلى التعاون مع فرق تقنية المعلومات والفرق القانونية.",
+      "explain": "The data scientist's role in security encompasses all three points in addition to collaborating with IT and legal teams.",
+      "explainAr": "تشمل أدوار عالم البيانات في الأمن جميع النقاط الثلاث إضافةً إلى التعاون مع فرق تقنية المعلومات والفرق القانونية.",
       "src": [
         { "file": "datascience-f15", "page": "5-6" },
         { "file": "datascience-f09", "page": "27-28" }
@@ -614,10 +799,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "يعني التشفير (Encryption) تحويل البيانات إلى رمز غير قابل للقراءة ما لم يُستخدم المفتاح الصحيح.",
+      "q": "Encryption means converting data into unreadable code unless the correct key is used.",
+      "qAr": "يعني التشفير (Encryption) تحويل البيانات إلى رمز غير قابل للقراءة ما لم يُستخدم المفتاح الصحيح.",
       "answer": true,
-      "whyWrong": "هذا هو التعريف الحرفي للتشفير في شريحة أفضل الممارسات والاختبار النهائي.",
-      "explain": "صحيح، التشفير يحوّل البيانات إلى صيغة غير مقروءة لمنع المخترقين من قراءة البيانات المسروقة دون المفتاح الصحيح.",
+      "whyWrong": "This is the verbatim definition of encryption on the Best Practices slide and final exam.",
+      "explain": "True; encryption transforms data into an unreadable format so hackers cannot read stolen data without the right key.",
+      "explainAr": "صحيح، التشفير يحوّل البيانات إلى صيغة غير مقروءة لمنع المخترقين من قراءة البيانات المسروقة دون المفتاح الصحيح.",
       "src": [
         { "file": "datascience-f15", "page": 2 },
         { "file": "datascience-f09", "page": "37-38" }
@@ -629,8 +816,15 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "في قضية حاكم ولاية ماساتشوستس، أي تركيبة من البيانات الجزئية أعادت تحديد هوية السجلات الطبية «مجهولة الهوية»؟",
+      "q": "In the Massachusetts Governor case, which combination of partial attributes re-identified the 'anonymized' medical records?",
+      "qAr": "في قضية حاكم ولاية ماساتشوستس، أي تركيبة من البيانات الجزئية أعادت تحديد هوية السجلات الطبية «مجهولة الهوية»؟",
       "options": [
+        "ZIP code + birthdate + sex",
+        "Name + email address",
+        "Phone number + address",
+        "Credit card number + PIN"
+      ],
+      "optionsAr": [
         "الرمز البريدي + تاريخ الميلاد + الجنس (ZIP code + birthdate + sex)",
         "الاسم + البريد الإلكتروني",
         "رقم الجوال + العنوان",
@@ -638,11 +832,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "الاسم كان محذوفاً من السجلات المجهولة.",
-        "2": "لم تُستخدم هذه التركيبة في قضية حاكم ماساتشوستس.",
-        "3": "كانت السجلات طبية وليست بيانات بطاقات ائتمانية."
+        "1": "The name had been removed from the anonymized records.",
+        "2": "This combination was not used in the Massachusetts Governor case.",
+        "3": "The records were medical records, not credit card data."
       },
-      "explain": "تمكّن الباحثون من إعادة تحديد هوية السجل الطبي لحاكم ماساتشوستس بدمج ثلاث بيانات جزئية فقط: الرمز البريدي وتاريخ الميلاد والجنس.",
+      "explain": "Researchers re-identified the Massachusetts Governor's medical record by combining just three partial attributes: ZIP code, birthdate, and sex.",
+      "explainAr": "تمكّن الباحثون من إعادة تحديد هوية السجل الطبي لحاكم ماساتشوستس بدمج ثلاث بيانات جزئية فقط: الرمز البريدي وتاريخ الميلاد والجنس.",
       "src": [
         { "file": "datascience-f21", "page": 2 },
         { "file": "datascience-f09", "page": "19-20" }
@@ -654,8 +849,15 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "كيف جمعت شركة Cambridge Analytica بيانات ملايين مستخدمي فيسبوك؟",
+      "q": "How did Cambridge Analytica collect data from millions of Facebook users?",
+      "qAr": "كيف جمعت شركة Cambridge Analytica بيانات ملايين مستخدمي فيسبوك؟",
       "options": [
+        "By directly hacking Facebook's servers",
+        "Through a third-party quiz app",
+        "Through phishing emails",
+        "From public census data"
+      ],
+      "optionsAr": [
         "عبر اختراق خوادم فيسبوك مباشرة",
         "عبر تطبيق اختبار تابع لطرف ثالث (Third-party quiz app)",
         "عبر رسائل بريد تصيّدي",
@@ -663,11 +865,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "لم تخترق الخوادم، بل استغلت صلاحيات وصول واسعة مُنحت لطرف ثالث.",
-        "2": "لم يكن الهجوم عبر رسائل تصيد.",
-        "3": "البيانات جُمعت من مستخدمي فيسبوك وليس من التعداد السكاني."
+        "0": "They did not hack the servers; they abused broad access granted to a third party.",
+        "2": "The incident did not involve phishing emails.",
+        "3": "The data was collected from Facebook users, not census records."
       },
-      "explain": "جمعت Cambridge Analytica البيانات عبر تطبيق اختبار من طرف ثالث واستخدمتها للتنميط النفسي والإعلانات السياسية دون موافقة واعية.",
+      "explain": "Cambridge Analytica collected data via a third-party quiz app and used it for psychological profiling and political ads without informed consent.",
+      "explainAr": "جمعت Cambridge Analytica البيانات عبر تطبيق اختبار من طرف ثالث واستخدمتها للتنميط النفسي والإعلانات السياسية دون موافقة واعية.",
       "src": [
         { "file": "datascience-f21", "page": 3 },
         { "file": "datascience-f09", "page": "19-20" }
@@ -679,8 +882,15 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "ماذا تعني الخصوصية التفاضلية (Differential Privacy)؟",
+      "q": "What does Differential Privacy mean?",
+      "qAr": "ماذا تعني الخصوصية التفاضلية (Differential Privacy)؟",
       "options": [
+        "Adding 'noise' to data so insights can be extracted without revealing individual identities",
+        "Deleting all data before analysis",
+        "Publishing data publicly without restrictions",
+        "Encrypting using two different keys"
+      ],
+      "optionsAr": [
         "إضافة «ضوضاء (Noise)» للبيانات بحيث يمكن استخراج الرؤى دون كشف هوية الأفراد",
         "حذف جميع البيانات قبل التحليل",
         "نشر البيانات للعامة دون قيود",
@@ -688,11 +898,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "حذف كل البيانات يمنع استخراج الرؤى.",
-        "2": "الهدف هو حماية هوية الأفراد وليس نشر بياناتهم للعامة.",
-        "3": "هذا يصف نوعاً من التشفير وليس الخصوصية التفاضلية."
+        "1": "Deleting all data prevents extracting any insights.",
+        "2": "The goal is protecting individual identity, not publishing data openly.",
+        "3": "That describes a type of encryption, not differential privacy."
       },
-      "explain": "تعتمد الخصوصية التفاضلية على إضافة «ضوضاء» مدروسة إلى البيانات لتمكين التحليل واستخراج الرؤى دون إمكانية تتبع أو كشف الأفراد.",
+      "explain": "Differential Privacy adds controlled 'noise' to data to enable analysis and insights without exposing or tracing individuals.",
+      "explainAr": "تعتمد الخصوصية التفاضلية على إضافة «ضوضاء» مدروسة إلى البيانات لتمكين التحليل واستخراج الرؤى دون إمكانية تتبع أو كشف الأفراد.",
       "src": [
         { "file": "datascience-f21", "page": 4 },
         { "file": "datascience-f09", "page": "29-30" }
@@ -704,8 +915,15 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "لماذا تُستخدم أنظمة منع فقدان البيانات (DLP Systems)؟",
+      "q": "What are Data Loss Prevention (DLP) systems used for?",
+      "qAr": "لماذا تُستخدم أنظمة منع فقدان البيانات (DLP Systems)؟",
       "options": [
+        "Speeding up databases",
+        "Training AI models",
+        "Monitoring and blocking unauthorized sharing of sensitive data outside the organization",
+        "Creating data visualization dashboards"
+      ],
+      "optionsAr": [
         "لتسريع قواعد البيانات",
         "لتدريب نماذج الذكاء الاصطناعي",
         "لمراقبة ومنع مشاركة البيانات الحساسة بشكل غير مصرّح به خارج المؤسسة",
@@ -713,11 +931,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "ليست أداة لتحسين أداء قواعد البيانات.",
-        "1": "لا تُستخدم لتدريب النماذج.",
-        "3": "لوحات المعلومات من مهام أدوات التصور البياني وليس DLP."
+        "0": "DLP is not a database performance optimization tool.",
+        "1": "DLP is not used for training models.",
+        "3": "Dashboards are built with visualization tools, not DLP."
       },
-      "explain": "تراقب أنظمة DLP وتمنع مشاركة البيانات الحساسة دون تصريح خارج المؤسسة لإيقاف التسريبات العرضية والتهريب المتعمّد.",
+      "explain": "DLP systems monitor and block unauthorized sharing of sensitive data outside an organization to stop accidental leaks and intentional exfiltration.",
+      "explainAr": "تراقب أنظمة DLP وتمنع مشاركة البيانات الحساسة دون تصريح خارج المؤسسة لإيقاف التسريبات العرضية والتهريب المتعمّد.",
       "src": [
         { "file": "datascience-f21", "page": 4 },
         { "file": "datascience-f09", "page": "39-40" }
@@ -729,8 +948,15 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تُسمى التغييرات الصغيرة والمخفية في بيانات الإدخال التي تخدع نماذج الذكاء الاصطناعي (مثل تعديل بكسلات قليلة في صورة إشارة «قف»):",
+      "q": "Small, hidden changes to input data that trick AI models (such as modifying a few pixels on a 'Stop' sign image) are called:",
+      "qAr": "تُسمى التغييرات الصغيرة والمخفية في بيانات الإدخال التي تخدع نماذج الذكاء الاصطناعي (مثل تعديل بكسلات قليلة في صورة إشارة «قف»):",
       "options": [
+        "Phishing",
+        "Data Masking",
+        "Backup",
+        "Adversarial Attacks"
+      ],
+      "optionsAr": [
         "التصيد الاحتيالي (Phishing)",
         "إخفاء البيانات (Data Masking)",
         "النسخ الاحتياطي (Backup)",
@@ -738,11 +964,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "التصيد يستهدف المستخدمين برسائل مزيفة.",
-        "1": "إخفاء البيانات وسيلة حماية وليس هجوماً.",
-        "2": "النسخ الاحتياطي وسيلة حماية ضد الفقدان والفدية."
+        "0": "Phishing targets users with fake messages.",
+        "1": "Data masking is a protection technique, not an attack.",
+        "2": "Backup is a safeguard against data loss and ransomware."
       },
-      "explain": "الهجمات العدائية (Adversarial Attacks) تُدخل تغييرات صغيرة مخفية في المدخلات لخداع نماذج الذكاء الاصطناعي كالسيارات ذاتية القيادة.",
+      "explain": "Adversarial Attacks introduce small, hidden modifications to inputs to deceive AI models such as self-driving cars.",
+      "explainAr": "الهجمات العدائية (Adversarial Attacks) تُدخل تغييرات صغيرة مخفية في المدخلات لخداع نماذج الذكاء الاصطناعي كالسيارات ذاتية القيادة.",
       "src": [
         { "file": "datascience-f21", "page": 5 },
         { "file": "datascience-f09", "page": "41-42" }
@@ -754,10 +981,12 @@
       "difficulty": 1,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "يجب تطبيق التشفير (Encryption) على البيانات في حالة السكون (At Rest) فقط.",
+      "q": "Encryption should only be applied to Data at Rest.",
+      "qAr": "يجب تطبيق التشفير (Encryption) على البيانات في حالة السكون (At Rest) فقط.",
       "answer": false,
-      "whyWrong": "تنص شريحة أفضل الممارسات على تطبيق التشفير في الحالات الثلاث: في حالة السكون وأثناء النقل وقيد الاستخدام.",
-      "explain": "العبارة خاطئة؛ التشفير يُطبّق على البيانات في السكون (التخزين/السحابة)، وأثناء النقل (HTTPS/TLS أو VPN)، وقيد الاستخدام (في الذاكرة).",
+      "whyWrong": "The Best Practices slide states that encryption applies across all three states: At Rest, In Transit, and In Use.",
+      "explain": "False; encryption is applied to Data at Rest (storage/cloud), Data in Transit (HTTPS/TLS or VPN), and Data in Use (in memory).",
+      "explainAr": "العبارة خاطئة؛ التشفير يُطبّق على البيانات في السكون (التخزين/السحابة)، وأثناء النقل (HTTPS/TLS أو VPN)، وقيد الاستخدام (في الذاكرة).",
       "src": [
         { "file": "datascience-f21", "page": 6 },
         { "file": "datascience-f09", "page": "37-38" }
@@ -768,9 +997,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "recall",
-      "q": "يُسمى مبدأ منح المستخدمين فقط البيانات التي يحتاجونها فعلاً ضمن التحكم في الوصول بمبدأ ____.",
-      "answers": ["أقل صلاحية", "أقل الامتيازات", "أقل االمتيازات", "least privilege", "principle of least privilege"],
-      "explain": "مبدأ أقل صلاحية / أقل الامتيازات (Principle of Least Privilege) هو الأساس في التحكم بالوصول لتقليل مخاطر الوصول غير المصرّح به.",
+      "q": "In access control, granting users only the data they actually need is called the Principle of ____.",
+      "qAr": "يُسمى مبدأ منح المستخدمين فقط البيانات التي يحتاجونها فعلاً ضمن التحكم في الوصول بمبدأ ____.",
+      "answers": ["Least Privilege", "least privilege", "Principle of Least Privilege"],
+      "explain": "The Principle of Least Privilege is the foundation of access control for minimizing unauthorized access risks.",
+      "explainAr": "مبدأ أقل صلاحية / أقل الامتيازات (Principle of Least Privilege) هو الأساس في التحكم بالوصول لتقليل مخاطر الوصول غير المصرّح به.",
       "src": [
         { "file": "datascience-f09", "page": "37-38" },
         { "file": "datascience-f21", "page": 4 }
@@ -781,9 +1012,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "recall",
-      "q": "يُعرف المبدأ الأخلاقي الذي يعني ضمان أن استخدام البيانات يفيد المجتمع ولا يضره بمبدأ ____.",
-      "answers": ["النفع العام", "الخير العام", "النفع", "Beneficence"],
-      "explain": "النفع العام أو الخير العام (Beneficence) هو المبدأ الأخلاقي الخامس في المحاضرة ويضمن أن يخدم استخدام البيانات مصلحة المجتمع.",
+      "q": "The ethical principle that ensures data use benefits society and does not harm it is known as ____.",
+      "qAr": "يُعرف المبدأ الأخلاقي الذي يعني ضمان أن استخدام البيانات يفيد المجتمع ولا يضره بمبدأ ____.",
+      "answers": ["Beneficence", "beneficence"],
+      "explain": "Beneficence is the fifth ethical principle in the lecture, ensuring that data usage serves the public good.",
+      "explainAr": "النفع العام أو الخير العام (Beneficence) هو المبدأ الأخلاقي الخامس في المحاضرة ويضمن أن يخدم استخدام البيانات مصلحة المجتمع.",
       "src": [
         { "file": "datascience-f09", "page": "45-46" },
         { "file": "datascience-f21", "page": 5 }
@@ -794,14 +1027,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "طابق كل حالة أو قانون بما يرتبط به من سبب أو مجال حماية:",
+      "q": "Match each case or regulation with its corresponding cause or scope of protection:",
+      "qAr": "طابق كل حالة أو قانون بما يرتبط به من سبب أو مجال حماية:",
       "pairs": [
-        { "left": "قضية حاكم ماساتشوستس", "right": "ضعف إخفاء الهوية (الرمز البريدي + تاريخ الميلاد + الجنس)" },
-        { "left": "إعدادات فيسبوك الافتراضية", "right": "إعدادات افتراضية سيئة وأهمية الخصوصية بالتصميم (Privacy by Design)" },
-        { "left": "فضيحة كامبريدج أناليتيكا", "right": "إساءة استغلال الثقة من طرف ثالث عبر تطبيق اختبار" },
-        { "left": "نظام SDAIA / PDPL", "right": "الأنظمة السعودية لحماية البيانات الشخصية" }
+        { "left": "Massachusetts Governor Case", "right": "Weak anonymization (ZIP code + birthdate + sex)" },
+        { "left": "Facebook Default Settings", "right": "Bad default settings & importance of Privacy by Design" },
+        { "left": "Cambridge Analytica Scandal", "right": "Abuse of trust by a third party via a quiz app" },
+        { "left": "SDAIA / PDPL", "right": "Saudi Personal Data Protection regulations" }
       ],
-      "explain": "يربط هذا التمرين أشهر خروقات الخصوصية بأسبابها الدقيقة، مع التمييز الصحيح لنظام حماية البيانات الشخصية السعودي (SDAIA/PDPL).",
+      "explain": "This exercise pairs famous privacy breaches with their exact causes and distinguishes Saudi Arabia's personal data regulation (SDAIA/PDPL).",
+      "explainAr": "يربط هذا التمرين أشهر خروقات الخصوصية بأسبابها الدقيقة، مع التمييز الصحيح لنظام حماية البيانات الشخصية السعودي (SDAIA/PDPL).",
       "src": { "file": "datascience-f09", "page": "19-26" }
     },
     {
@@ -809,14 +1044,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "recall",
-      "q": "رتّب الأدوار الأربعة لعالم البيانات في الأمن بالتسلسل الوارد في المحاضرة:",
+      "q": "Order the four roles of a data scientist in security in the sequence presented in the lecture:",
+      "qAr": "رتّب الأدوار الأربعة لعالم البيانات في الأمن بالتسلسل الوارد في المحاضرة:",
       "items": [
-        "التحقق من النزاهة وتنظيف البيانات (Validate integrity & clean data)",
-        "تطبيق إخفاء الهوية والخصوصية التفاضلية (Apply anonymization & differential privacy)",
-        "التعاون مع فرق تقنية المعلومات والفرق القانونية (Collaborate with IT & legal teams)",
-        "احترام مبادئ الخصوصية: الشفافية والموافقة والمساءلة (Respect privacy principles)"
+        "Validate integrity & clean data",
+        "Apply anonymization & differential privacy",
+        "Collaborate with IT & legal teams",
+        "Respect privacy principles: transparency, consent, accountability"
       ],
-      "explain": "هذا هو الترتيب المعتمد في شريحة دور عالم البيانات في الأمن (من 1 إلى 4).",
+      "explain": "This is the sequence presented on the Data Scientist's Role in Security slide (1 through 4).",
+      "explainAr": "هذا هو الترتيب المعتمد في شريحة دور عالم البيانات في الأمن (من 1 إلى 4).",
       "src": { "file": "datascience-f09", "page": "27-30" }
     },
     {
@@ -824,10 +1061,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "قارن بين تسميم البيانات (Data Poisoning) والهجمات العدائية (Adversarial Attacks) من حيث التوقيت والآلية، مع ذكر مثال لكل منهما من المحاضرة.",
-      "answer": "تسميم البيانات (Data Poisoning) يحدث أثناء مرحلة التدريب عبر التلاعب ببيانات التدريب لإفساد النموذج، ومثاله نظام كشف احتيال مُدرَّب على بيانات متلاعب بها فيسمح بمرور احتيال حقيقي دون اكتشافه. أما الهجوم العدائي (Adversarial Attack) فيحدث في مرحلة الإدخال عبر تغييرات صغيرة ومخفية في بيانات الإدخال لخداع النموذج، ومثاله تعديل بكسلات قليلة في صورة إشارة «قف» فتقرؤها السيارة ذاتية القيادة بشكل خاطئ.",
-      "keywords": ["بيانات التدريب", "كشف الاحتيال", "بيانات الإدخال", "بكسلات", "إشارة قف", "السيارة ذاتية القيادة"],
-      "explain": "يختبر هذا السؤال التمييز الدقيق بين التهديدين الموجهين لنماذج الذكاء الاصطناعي في المحاضرة 14.",
+      "q": "Compare Data Poisoning and Adversarial Attacks in terms of timing and mechanism, giving one lecture example for each.",
+      "qAr": "قارن بين تسميم البيانات (Data Poisoning) والهجمات العدائية (Adversarial Attacks) من حيث التوقيت والآلية، مع ذكر مثال لكل منهما من المحاضرة.",
+      "answer": "Data Poisoning occurs during the training phase by tampering with training data to corrupt the model; an example is a fraud detection system trained on manipulated data that allows real fraud to pass undetected. An Adversarial Attack occurs at the input stage through small, hidden changes to input data to deceive the model; an example is modifying a few pixels in a 'Stop' sign image so a self-driving car misreads it.",
+      "answerAr": "تسميم البيانات (Data Poisoning) يحدث أثناء مرحلة التدريب عبر التلاعب ببيانات التدريب لإفساد النموذج، ومثاله نظام كشف احتيال مُدرَّب على بيانات متلاعب بها فيسمح بمرور احتيال حقيقي دون اكتشافه. أما الهجوم العدائي (Adversarial Attack) فيحدث في مرحلة الإدخال عبر تغييرات صغيرة ومخفية في بيانات الإدخال لخداع النموذج، ومثاله تعديل بكسلات قليلة في صورة إشارة «قف» فتقرؤها السيارة ذاتية القيادة بشكل خاطئ.",
+      "keywords": ["training data", "fraud detection", "input data", "pixels", "stop sign", "self-driving car"],
+      "explain": "This question tests the precise distinction between the two AI-targeted threats covered in Lecture 14.",
+      "explainAr": "يختبر هذا السؤال التمييز الدقيق بين التهديدين الموجهين لنماذج الذكاء الاصطناعي في المحاضرة 14.",
       "src": [
         { "file": "datascience-f09", "page": "17-18" },
         { "file": "datascience-f09", "page": "41-42" },

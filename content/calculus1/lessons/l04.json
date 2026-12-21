@@ -1,11 +1,13 @@
 {
   "id": "l04",
   "unitId": "u2",
-  "title": "قواعد الاشتقاق الأساسية ومشتقات الدوال المثلثية",
+  "title": "Basic Differentiation Rules & Derivatives of Trigonometric Functions",
+  "ar": "قواعد الاشتقاق الأساسية ومشتقات الدوال المثلثية",
   "intro": [
     {
       "type": "p",
-      "text": "يدرس هذا الدرس قواعد الاشتقاق الأساسية (The Derivative Rules): مشتقة الثابت، والمتغير، والقوة، والجمع والطرح، وحاصل الضرب، وحاصل القسمة، بالإضافة إلى مشتقات الدوال المثلثية الست وتطبيقاتها المباشرة كما وردت في ملخص ما بعد الميد وملخصات القوانين.",
+      "text": "This lesson covers the basic derivative rules: constant, variable, power, sum/difference, product, and quotient rules, along with the derivatives of all six trigonometric functions and their direct applications from the post-midterm summary and formula sheets.",
+      "ar": "يدرس هذا الدرس قواعد الاشتقاق الأساسية (The Derivative Rules): مشتقة الثابت، والمتغير، والقوة، والجمع والطرح، وحاصل الضرب، وحاصل القسمة، بالإضافة إلى مشتقات الدوال المثلثية الست وتطبيقاتها المباشرة كما وردت في ملخص ما بعد الميد وملخصات القوانين.",
       "src": [
         { "file": "calculus1-f04", "page": "5-9" },
         { "file": "calculus1-f05", "page": "2-3" }
@@ -14,8 +16,9 @@
     {
       "type": "note",
       "variant": "important",
-      "title": "رموز المشتقة",
-      "text": "تُكتب مشتقة الدالة y = f(x) بالنسبة إلى x بعدة رموز متكافئة في ملفات المقرر: f'(x) أو y' أو dy/dx أو D_x f(x).",
+      "title": "Derivative Notations",
+      "text": "The derivative of y = f(x) with respect to x is written using several equivalent notations across the course files: f'(x), y', dy/dx, or D_x f(x).",
+      "ar": "تُكتب مشتقة الدالة y = f(x) بالنسبة إلى x بعدة رموز متكافئة في ملفات المقرر: f'(x) أو y' أو dy/dx أو D_x f(x).",
       "src": [
         { "file": "calculus1-f04", "page": 5 },
         { "file": "calculus1-f05", "page": 2 }
@@ -25,16 +28,25 @@
   "sections": [
     {
       "id": "s1",
-      "title": "قواعد الاشتقاق الأساسية: الثابت والقوة والجمع والطرح",
+      "title": "Basic Differentiation Rules: Constant, Power, Sum & Difference",
+      "ar": "قواعد الاشتقاق الأساسية: الثابت والقوة والجمع والطرح",
       "blocks": [
         {
           "type": "table",
-          "caption": "قواعد الاشتقاق الأساسية (Basic Differentiation Rules)",
-          "headers": ["القاعدة", "الصيغة الرياضية", "مثال"],
+          "caption": "Basic Differentiation Rules",
+          "headers": ["Rule", "Formula", "Example"],
           "rows": [
-            ["مشتقة الثابت (Constant)", "D_x (k) = 0", "D_x (16) = 0"],
+            ["Constant Rule", "D_x (k) = 0", "D_x (16) = 0"],
+            ["Identity Rule (x)", "D_x (x) = 1", "D_x (5x) = 5"],
+            ["Power Rule", "D_x (xⁿ) = n · xⁿ⁻¹", "D_x (x⁶) = 6x⁵"],
+            ["Constant Multiple", "D_x [c · f(x)] = c · f'(x)", "D_x (4x⁶) = 24x⁵"],
+            ["Sum & Difference", "D_x [f(x) ± g(x)] = f'(x) ± g'(x)", "D_x (5x² + 7x - 6) = 10x + 7"],
+            ["Special Case: Constant Over Function", "D_x (c / g(x)) = -c · g'(x) / [g(x)]²", "D_x (3 / x) = -3 / x²"]
+          ],
+          "rowsAr": [
+            ["مشتقة الثابت", "D_x (k) = 0", "D_x (16) = 0"],
             ["مشتقة المتغير x", "D_x (x) = 1", "D_x (5x) = 5"],
-            ["قاعدة القوة (Power Rule)", "D_x (xⁿ) = n · xⁿ⁻¹", "D_x (x⁶) = 6x⁵"],
+            ["قاعدة القوة", "D_x (xⁿ) = n · xⁿ⁻¹", "D_x (x⁶) = 6x⁵"],
             ["المعامل الثابت", "D_x [c · f(x)] = c · f'(x)", "D_x (4x⁶) = 24x⁵"],
             ["الجمع والطرح", "D_x [f(x) ± g(x)] = f'(x) ± g'(x)", "D_x (5x² + 7x - 6) = 10x + 7"],
             ["حالة خاصة: ثابت على دالة", "D_x (c / g(x)) = -c · g'(x) / [g(x)]²", "D_x (3 / x) = -3 / x²"]
@@ -47,8 +59,9 @@
         },
         {
           "type": "example",
-          "title": "اشتقاق كثيرات الحدود (من ملخص ما بعد الميد)",
-          "text": "1) أوجد مشتقة f(x) = 5x² + 7x - 6:\nالحل: f'(x) = 5(2x) + 7(1) - 0 = 10x + 7.\n\n2) أوجد مشتقة f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16:\nالحل: f'(x) = 24x⁵ - 15x⁴ - 20x + 5.",
+          "title": "Differentiating Polynomials (Post-Midterm Summary)",
+          "text": "1) Find the derivative of f(x) = 5x² + 7x - 6:\nSolution: f'(x) = 5(2x) + 7(1) - 0 = 10x + 7.\n\n2) Find the derivative of f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16:\nSolution: f'(x) = 24x⁵ - 15x⁴ - 20x + 5.",
+          "ar": "1) مشتقة f(x) = 5x² + 7x - 6 هي 10x + 7.\n2) مشتقة f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16 هي 24x⁵ - 15x⁴ - 20x + 5.",
           "src": { "file": "calculus1-f04", "page": 6 }
         }
       ],
@@ -56,31 +69,39 @@
         {
           "id": "l04-s1-c1",
           "type": "mcq",
-          "q": "ما مشتقة الدالة f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16؟",
+          "q": "What is the derivative of f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16?",
+          "qAr": "ما مشتقة الدالة f(x) = 4x⁶ - 3x⁵ - 10x² + 5x + 16؟",
           "options": [
             "24x⁵ - 15x⁴ - 20x + 5",
             "24x⁵ - 15x⁴ - 20x + 21",
             "4x⁵ - 3x⁴ - 10x + 5",
             "24x⁷ - 15x⁶ - 20x³ + 5x²"
           ],
+          "optionsAr": [
+            "24x⁵ - 15x⁴ - 20x + 5",
+            "24x⁵ - 15x⁴ - 20x + 21",
+            "4x⁵ - 3x⁴ - 10x + 5",
+            "24x⁷ - 15x⁶ - 20x³ + 5x²"
+          ],
           "answer": 0,
-          "explain": "بتطبيق قاعدة القوة على كل حد ومشتقة الثابت 16 تساوي صفراً، نحصل على 24x⁵ - 15x⁴ - 20x + 5.",
+          "explain": "Applying the power rule to each term and noting that the derivative of the constant 16 is 0 gives 24x⁵ - 15x⁴ - 20x + 5.",
+          "explainAr": "بتطبيق قاعدة القوة على كل حد ومشتقة الثابت 16 تساوي صفراً، نحصل على 24x⁵ - 15x⁴ - 20x + 5.",
           "whyWrong": {
-            "1": "مشتقة الثابت 16 هي 0 وليست 16.",
-            "2": "تم نسيان ضرب كل معامل في الأس القديم.",
-            "3": "في الاشتقاق نطرح 1 من الأس ولا نضيف 1."
+            "1": "The derivative of the constant 16 is 0, not 16.",
+            "2": "Forgot to multiply each coefficient by its old exponent.",
+            "3": "Differentiation subtracts 1 from the exponent rather than adding 1."
           },
           "src": { "file": "calculus1-f04", "page": 6 }
         },
         {
           "id": "l04-s1-c2",
           "type": "tf",
-          "q": "مشتقة المقدار (3 / x) بالنسبة إلى x تساوي -3 / x².",
+          "q": "The derivative of (3 / x) with respect to x equals -3 / x².",
+          "qAr": "مشتقة المقدار (3 / x) بالنسبة إلى x تساوي -3 / x².",
           "answer": true,
-          "explain": "صحيح؛ بكتابتها 3x⁻¹ ثم الاشتقاق نحصل على 3(-1)x⁻² = -3/x²، أو بقاعدة D_x(c/g) = -c·g'/g².",
-          "whyWrong": {
-            "false": "بتطبيق قاعدة القوة على 3x⁻¹ ينتج -3x⁻² = -3/x²."
-          },
+          "explain": "True; rewriting as 3x⁻¹ and differentiating gives 3(-1)x⁻² = -3/x², or by D_x(c/g) = -c·g'/g².",
+          "explainAr": "صحيح؛ بكتابتها 3x⁻¹ ثم الاشتقاق نحصل على 3(-1)x⁻² = -3/x²، أو بقاعدة D_x(c/g) = -c·g'/g².",
+          "whyWrong": "Applying the power rule to 3x⁻¹ yields -3x⁻² = -3/x².",
           "src": [
             { "file": "calculus1-f04", "page": 7 },
             { "file": "calculus1-f06", "page": 4 }
@@ -90,11 +111,12 @@
     },
     {
       "id": "s2",
-      "title": "قاعدتا حاصل الضرب وحاصل القسمة (Product & Quotient Rules)",
+      "title": "Product & Quotient Rules",
+      "ar": "قاعدتا حاصل الضرب وحاصل القسمة",
       "blocks": [
         {
           "type": "math",
-          "text": "قاعدة الضرب (Product Rule):  (f · g)' = f' · g + f · g'\nقاعدة القسمة (Quotient Rule):  (f / g)' = (f' · g - f · g') / g²",
+          "text": "Product Rule:  (f · g)' = f' · g + f · g'\nQuotient Rule:  (f / g)' = (f' · g - f · g') / g²",
           "src": [
             { "file": "calculus1-f04", "page": 5 },
             { "file": "calculus1-f06", "page": 4 }
@@ -103,14 +125,16 @@
         {
           "type": "note",
           "variant": "warning",
-          "title": "احذر الخطأ الشائع في الضرب والقسمة",
-          "text": "مشتقة حاصل الضرب لا تساوي (f' · g')، ومشتقة حاصل القسمة لا تساوي (f' / g')! كما أن الترتيب في بسط قاعدة القسمة حاسم بسبب إشارة الطرح: نبدأ بمشتقة البسط × المقام ثم نطرح البسط × مشتقة المقام.",
+          "title": "Avoid the Common Product & Quotient Mistake",
+          "text": "The derivative of a product is NOT (f' · g'), and the derivative of a quotient is NOT (f' / g')! Also, order in the numerator of the quotient rule is critical because of subtraction: start with (numerator' × denominator) minus (numerator × denominator').",
+          "ar": "مشتقة حاصل الضرب لا تساوي (f' · g')، ومشتقة حاصل القسمة لا تساوي (f' / g')! كما أن الترتيب في بسط قاعدة القسمة حاسم بسبب إشارة الطرح: نبدأ بمشتقة البسط × المقام ثم نطرح البسط × مشتقة المقام.",
           "src": { "file": "calculus1-f04", "page": 5 }
         },
         {
           "type": "example",
-          "title": "تطبيق قاعدتي الضرب والقسمة (من ملخص ما بعد الميد)",
-          "text": "1) أوجد مشتقة y = (3x² - 5)(2x⁴ - x):\nالحل بقاعدة الضرب:\ny' = (6x)(2x⁴ - x) + (3x² - 5)(8x³ - 1)\n   = 12x⁵ - 6x² + 24x⁵ - 3x² - 40x³ + 5\n   = 36x⁵ - 40x³ - 9x² + 5.\n\n2) أوجد مشتقة y = (3x - 5) / (x² + 7):\nالحل بقاعدة القسمة:\ny' = [3(x² + 7) - (3x - 5)(2x)] / (x² + 7)²\n   = [3x² + 21 - (6x² - 10x)] / (x² + 7)²\n   = (-3x² + 10x + 21) / (x² + 7)².\n\n3) أوجد مشتقة y = 2/(x⁴ + 1) + 3/x:\nالحل بقاعدة D_x(c/g) = -c·g'/g²:\ny' = -2(4x³) / (x⁴ + 1)² - 3/x² = -8x³ / (x⁴ + 1)² - 3/x².",
+          "title": "Applying the Product & Quotient Rules (Post-Midterm Summary)",
+          "text": "1) Find y' for y = (3x² - 5)(2x⁴ - x):\nBy the product rule:\ny' = (6x)(2x⁴ - x) + (3x² - 5)(8x³ - 1)\n   = 12x⁵ - 6x² + 24x⁵ - 3x² - 40x³ + 5\n   = 36x⁵ - 40x³ - 9x² + 5.\n\n2) Find y' for y = (3x - 5) / (x² + 7):\nBy the quotient rule:\ny' = [3(x² + 7) - (3x - 5)(2x)] / (x² + 7)²\n   = [3x² + 21 - (6x² - 10x)] / (x² + 7)²\n   = (-3x² + 10x + 21) / (x² + 7)².\n\n3) Find y' for y = 2/(x⁴ + 1) + 3/x:\nBy D_x(c/g) = -c·g'/g²:\ny' = -2(4x³) / (x⁴ + 1)² - 3/x² = -8x³ / (x⁴ + 1)² - 3/x².",
+          "ar": "1) بقاعدة الضرب: y' = 36x⁵ - 40x³ - 9x² + 5.\n2) بقاعدة القسمة: y' = (-3x² + 10x + 21) / (x² + 7)².\n3) بقاعدة ثابت على دالة: y' = -8x³ / (x⁴ + 1)² - 3/x².",
           "src": { "file": "calculus1-f04", "page": "6-7" }
         }
       ],
@@ -118,42 +142,49 @@
         {
           "id": "l04-s2-c1",
           "type": "mcq",
-          "q": "ما البسط الناتج عند اشتقاق y = (3x - 5) / (x² + 7) بقاعدة القسمة؟",
+          "q": "What is the resulting numerator when differentiating y = (3x - 5) / (x² + 7) by the quotient rule?",
+          "qAr": "ما البسط الناتج عند اشتقاق y = (3x - 5) / (x² + 7) بقاعدة القسمة؟",
           "options": ["-3x² + 10x + 21", "3x² - 10x + 21", "9x² - 10x + 21", "3 / 2x"],
+          "optionsAr": ["-3x² + 10x + 21", "3x² - 10x + 21", "9x² - 10x + 21", "3 / 2x"],
           "answer": 0,
           "explain": "3(x² + 7) - (3x - 5)(2x) = 3x² + 21 - 6x² + 10x = -3x² + 10x + 21.",
+          "explainAr": "3(x² + 7) - (3x - 5)(2x) = 3x² + 21 - 6x² + 10x = -3x² + 10x + 21.",
           "whyWrong": {
-            "1": "خطأ في إشارات طرح 6x² - 10x.",
-            "2": "تم جمع 3x² + 6x² بدلاً من طرحهما.",
-            "3": "مشتقة القسمة لا تساوي مشتقة البسط مقسومة على مشتقة المقام."
+            "1": "Sign error when subtracting (6x² - 10x).",
+            "2": "Added 3x² + 6x² instead of subtracting them.",
+            "3": "The derivative of a quotient is not numerator' divided by denominator'."
           },
           "src": { "file": "calculus1-f04", "page": 7 }
         },
         {
           "id": "l04-s2-c2",
           "type": "fill",
-          "q": "وفق قاعدة حاصل الضرب، فإن مشتقة (f · g) تساوي f' · g + ____.",
+          "q": "By the product rule, the derivative of (f · g) equals f' · g + ____.",
+          "qAr": "وفق قاعدة حاصل الضرب، فإن مشتقة (f · g) تساوي f' · g + ____.",
           "answers": ["f · g'", "f·g'", "f g'", "fg'"],
-          "explain": "قاعدة الضرب: مشتقة الأولى في الثانية + الأولى في مشتقة الثانية.",
+          "explain": "Product rule: (first)' · second + first · (second)'.",
+          "explainAr": "قاعدة الضرب: مشتقة الأولى في الثانية + الأولى في مشتقة الثانية.",
           "src": { "file": "calculus1-f04", "page": 5 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "مشتقات الدوال المثلثية الست (Derivatives of Trigonometric Functions)",
+      "title": "Derivatives of the Six Trigonometric Functions",
+      "ar": "مشتقات الدوال المثلثية الست",
       "blocks": [
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "مشتقات الدوال المثلثية الست — لاحظ الإشارة السالبة لكل دالة تبدأ بـ co",
+          "title": "Derivatives of the Six Trigonometric Functions — Notice the Minus Sign on Every 'co-' Function",
+          "titleAr": "مشتقات الدوال المثلثية الست — لاحظ الإشارة السالبة لكل دالة تبدأ بـ co",
           "items": [
-            { "title": "D_x [sin(x)]", "body": "= cos(x)" },
-            { "title": "D_x [cos(x)]", "body": "= -sin(x)" },
-            { "title": "D_x [tan(x)]", "body": "= sec²(x)" },
-            { "title": "D_x [cot(x)]", "body": "= -csc²(x)" },
-            { "title": "D_x [sec(x)]", "body": "= sec(x) · tan(x)" },
-            { "title": "D_x [csc(x)]", "body": "= -csc(x) · cot(x)" }
+            { "label": "D_x [sin(x)]", "detail": "= cos(x)", "ar": "مشتقة sin(x) هي cos(x)" },
+            { "label": "D_x [cos(x)]", "detail": "= -sin(x)", "ar": "مشتقة cos(x) هي -sin(x)" },
+            { "label": "D_x [tan(x)]", "detail": "= sec²(x)", "ar": "مشتقة tan(x) هي sec²(x)" },
+            { "label": "D_x [cot(x)]", "detail": "= -csc²(x)", "ar": "مشتقة cot(x) هي -csc²(x)" },
+            { "label": "D_x [sec(x)]", "detail": "= sec(x) · tan(x)", "ar": "مشتقة sec(x) هي sec(x) · tan(x)" },
+            { "label": "D_x [csc(x)]", "detail": "= -csc(x) · cot(x)", "ar": "مشتقة csc(x) هي -csc(x) · cot(x)" }
           ],
           "src": [
             { "file": "calculus1-f04", "page": 8 },
@@ -163,14 +194,16 @@
         {
           "type": "note",
           "variant": "tip",
-          "title": "حيلة سريعة لتذكر الإشارات",
-          "text": "جميع الدوال المثلثية التي يبدأ اسمها بالحرفين (co) وهي cos و cot و csc تكون مشتقاتها سالبة (-)، بينما الدوال الثلاث الأخرى (sin و tan و sec) تكون مشتقاتها موجبة (+).",
+          "title": "Quick Sign Memory Trick",
+          "text": "Every trigonometric function starting with 'co' (cos, cot, csc) has a negative (-) derivative, while the other three (sin, tan, sec) have positive (+) derivatives.",
+          "ar": "جميع الدوال المثلثية التي يبدأ اسمها بالحرفين (co) وهي cos و cot و csc تكون مشتقاتها سالبة (-)، بينما الدوال الثلاث الأخرى (sin و tan و sec) تكون مشتقاتها موجبة (+).",
           "src": { "file": "calculus1-f04", "page": 8 }
         },
         {
           "type": "example",
-          "title": "أمثلة محلولة على مشتقات الدوال المثلثية (من ملخص ما بعد الميد)",
-          "text": "1) أوجد مشتقة y = 3 sin(x) - 2 cos(x):\nالحل: y' = 3 cos(x) - 2(-sin(x)) = 3 cos(x) + 2 sin(x).\n\n2) أوجد مشتقة y = x² · sin(x):\nالحل بقاعدة الضرب: y' = (2x) · sin(x) + x² · cos(x).\n\n3) أوجد مشتقة y = (1 + sin(x)) / cos(x):\nالحل بقاعدة القسمة:\ny' = [cos(x) · cos(x) - (1 + sin(x))(-sin(x))] / cos²(x)\n   = [cos²(x) + sin(x) + sin²(x)] / cos²(x)\nوباستخدام المتطابقة cos²(x) + sin²(x) = 1:\ny' = (1 + sin(x)) / cos²(x).",
+          "title": "Worked Examples on Trigonometric Derivatives (Post-Midterm Summary)",
+          "text": "1) Find y' for y = 3 sin(x) - 2 cos(x):\nSolution: y' = 3 cos(x) - 2(-sin(x)) = 3 cos(x) + 2 sin(x).\n\n2) Find y' for y = x² · sin(x):\nBy the product rule: y' = (2x) · sin(x) + x² · cos(x).\n\n3) Find y' for y = (1 + sin(x)) / cos(x):\nBy the quotient rule:\ny' = [cos(x) · cos(x) - (1 + sin(x))(-sin(x))] / cos²(x)\n   = [cos²(x) + sin(x) + sin²(x)] / cos²(x)\nUsing cos²(x) + sin²(x) = 1:\ny' = (1 + sin(x)) / cos²(x).",
+          "ar": "1) مشتقة 3 sin(x) - 2 cos(x) هي 3 cos(x) + 2 sin(x).\n2) بقاعدة الضرب: مشتقة x² sin(x) هي 2x sin(x) + x² cos(x).\n3) بقاعدة القسمة ومتطابقة فيثاغورس: مشتقة (1 + sin(x))/cos(x) هي (1 + sin(x))/cos²(x).",
           "src": { "file": "calculus1-f04", "page": "8-9" }
         }
       ],
@@ -178,33 +211,44 @@
         {
           "id": "l04-s3-c1",
           "type": "mcq",
-          "q": "ما مشتقة الدالة y = 3 sin(x) - 2 cos(x)؟",
+          "q": "What is the derivative of y = 3 sin(x) - 2 cos(x)?",
+          "qAr": "ما مشتقة الدالة y = 3 sin(x) - 2 cos(x)؟",
           "options": [
             "3 cos(x) - 2 sin(x)",
             "3 cos(x) + 2 sin(x)",
             "-3 cos(x) + 2 sin(x)",
             "3 sin(x) + 2 cos(x)"
           ],
+          "optionsAr": [
+            "3 cos(x) - 2 sin(x)",
+            "3 cos(x) + 2 sin(x)",
+            "-3 cos(x) + 2 sin(x)",
+            "3 sin(x) + 2 cos(x)"
+          ],
           "answer": 1,
-          "explain": "مشتقة sin(x) هي cos(x)، ومشتقة cos(x) هي -sin(x)، وعند ضرب -2 × (-sin(x)) نحصل على +2 sin(x).",
+          "explain": "D_x[sin(x)] = cos(x) and D_x[cos(x)] = -sin(x), so -2(-sin(x)) gives +2 sin(x).",
+          "explainAr": "مشتقة sin(x) هي cos(x)، ومشتقة cos(x) هي -sin(x)، وعند ضرب -2 × (-sin(x)) نحصل على +2 sin(x).",
           "whyWrong": {
-            "0": "نسيان أن مشتقة cos(x) سالبة (-sin x) مما يعكس إشارة الحد الثاني.",
-            "2": "مشتقة sin(x) موجبة وليست سالبة.",
-            "3": "لم يتم اشتقاق الدوال المثلثية."
+            "0": "Forgot that the derivative of cos(x) is negative (-sin x), which flips the sign of the second term.",
+            "2": "The derivative of sin(x) is positive, not negative.",
+            "3": "The trigonometric functions were not differentiated."
           },
           "src": { "file": "calculus1-f04", "page": 8 }
         },
         {
           "id": "l04-s3-c2",
           "type": "mcq",
-          "q": "ما مشتقة الدالة y = cot(x)؟",
+          "q": "What is the derivative of y = cot(x)?",
+          "qAr": "ما مشتقة الدالة y = cot(x)؟",
           "options": ["csc²(x)", "-csc²(x)", "-sec²(x)", "-csc(x)cot(x)"],
+          "optionsAr": ["csc²(x)", "-csc²(x)", "-sec²(x)", "-csc(x)cot(x)"],
           "answer": 1,
-          "explain": "مشتقة cot(x) هي -csc²(x).",
+          "explain": "The derivative of cot(x) is -csc²(x).",
+          "explainAr": "مشتقة cot(x) هي -csc²(x).",
           "whyWrong": {
-            "0": "نسيان الإشارة السالبة (الدالة تبدأ بـ co).",
-            "2": "sec²(x) هي مشتقة tan(x) وليس cot(x).",
-            "3": "-csc(x)cot(x) هي مشتقة csc(x) وليس cot(x)."
+            "0": "Forgot the minus sign (cot starts with 'co').",
+            "2": "sec²(x) is the derivative of tan(x), not cot(x).",
+            "3": "-csc(x)cot(x) is the derivative of csc(x), not cot(x)."
           },
           "src": { "file": "calculus1-f04", "page": 8 }
         }
@@ -215,6 +259,12 @@
     {
       "type": "list",
       "items": [
+        "Derivative of a constant = 0, derivative of x = 1, and Power Rule: D_x(xⁿ) = n·xⁿ⁻¹.",
+        "Product Rule: (f·g)' = f'g + fg'; Quotient Rule: (f/g)' = (f'g - fg') / g².",
+        "Constant over function: D_x(c/g) = -c·g' / g².",
+        "Derivatives of sin, tan, sec are positive (cos, sec², sec·tan); derivatives of cos, cot, csc are negative (-sin, -csc², -csc·cot)."
+      ],
+      "itemsAr": [
         "مشتقة الثابت = 0، ومشتقة x = 1، وقاعدة القوة D_x(xⁿ) = n·xⁿ⁻¹.",
         "قاعدة الضرب: (f·g)' = f'g + fg'؛ وقاعدة القسمة: (f/g)' = (f'g - fg') / g².",
         "مشتقة ثابت على دالة: D_x(c/g) = -c·g' / g².",
@@ -227,206 +277,258 @@
     }
   ],
   "glossary": [
-    { "term": "Derivative (المشتقة)", "def": "معدل التغير اللحظي للدالة وميل المماس لمنحناها، ويُرمز لها بـ f'(x) أو dy/dx.", "src": { "file": "calculus1-f04", "page": 5 } },
-    { "term": "Product Rule (قاعدة الضرب)", "def": "قاعدة اشتقاق حاصل ضرب دالتين: (f · g)' = f'g + fg'.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Quotient Rule (قاعدة القسمة)", "def": "قاعدة اشتقاق حاصل قسمة دالتين: (f / g)' = (f'g - fg') / g².", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Velocity (السرعة اللحظية)", "def": "المشتقة الأولى لدالة الموضع بالنسبة للزمن.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Acceleration (التسارع)", "def": "مشتقة السرعة اللحظية (المشتقة الثانية للموضع).", "src": { "file": "calculus1-f01", "page": 2 } }
+    { "term": "Derivative", "def": "The instantaneous rate of change of a function and the slope of its tangent line, denoted f'(x) or dy/dx.", "ar": "المشتقة: معدل التغير اللحظي للدالة وميل المماس لمنحناها، ويُرمز لها بـ f'(x) أو dy/dx.", "src": { "file": "calculus1-f04", "page": 5 } },
+    { "term": "Product Rule", "def": "Rule for differentiating a product of two functions: (f · g)' = f'g + fg'.", "ar": "قاعدة الضرب: قاعدة اشتقاق حاصل ضرب دالتين: (f · g)' = f'g + fg'.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Quotient Rule", "def": "Rule for differentiating a quotient of two functions: (f / g)' = (f'g - fg') / g².", "ar": "قاعدة القسمة: قاعدة اشتقاق حاصل قسمة دالتين: (f / g)' = (f'g - fg') / g².", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Velocity", "def": "The first derivative of the position function with respect to time.", "ar": "السرعة اللحظية: المشتقة الأولى لدالة الموضع بالنسبة للزمن.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Acceleration", "def": "The derivative of velocity (the second derivative of position).", "ar": "التسارع: مشتقة السرعة اللحظية (المشتقة الثانية للموضع).", "src": { "file": "calculus1-f01", "page": 2 } }
   ],
   "dontForget": [
-    { "text": "مشتقة الثابت دائماً صفر، ومشتقة ax هي a فقط.", "src": { "file": "calculus1-f05", "page": 2 } },
-    { "text": "كل دالة مثلثية تبدأ بـ co (cos, cot, csc) تحمل إشارة سالبة في مشتقتها.", "src": { "file": "calculus1-f04", "page": 8 } },
-    { "text": "في قاعدة القسمة لا تنسَ تربيع المقام g² في النهاية.", "src": { "file": "calculus1-f04", "page": 5 } }
+    { "text": "The derivative of any constant is always 0, and the derivative of ax is simply a.", "ar": "مشتقة الثابت دائماً صفر، ومشتقة ax هي a فقط.", "src": { "file": "calculus1-f05", "page": 2 } },
+    { "text": "Every trigonometric function starting with 'co' (cos, cot, csc) has a negative sign in its derivative.", "ar": "كل دالة مثلثية تبدأ بـ co (cos, cot, csc) تحمل إشارة سالبة في مشتقتها.", "src": { "file": "calculus1-f04", "page": 8 } },
+    { "text": "In the quotient rule, never forget to square the denominator g².", "ar": "في قاعدة القسمة لا تنسَ تربيع المقام g² في النهاية.", "src": { "file": "calculus1-f04", "page": 5 } }
   ],
   "questions": [
     {
       "id": "l04-q01",
       "type": "mcq",
-      "q": "ما مشتقة الدالة f(x) = 5x² + 7x - 6؟",
+      "q": "What is the derivative of f(x) = 5x² + 7x - 6?",
+      "qAr": "ما مشتقة الدالة f(x) = 5x² + 7x - 6؟",
       "options": ["10x + 7", "10x + 1", "5x + 7", "10x² + 7"],
+      "optionsAr": ["10x + 7", "10x + 1", "5x + 7", "10x² + 7"],
       "answer": 0,
-      "explain": "بتطبيق قاعدة القوة: مشتقة 5x² هي 10x، ومشتقة 7x هي 7، ومشتقة -6 هي 0.",
+      "explain": "By the power rule: D_x(5x²) = 10x, D_x(7x) = 7, and D_x(-6) = 0.",
+      "explainAr": "بتطبيق قاعدة القوة: مشتقة 5x² هي 10x، ومشتقة 7x هي 7، ومشتقة -6 هي 0.",
       "whyWrong": {
-        "1": "مشتقة -6 هي 0 ولا تُطرح من 7.",
-        "2": "تم نسيان ضرب 5 في الأس 2.",
-        "3": "يجب طرح 1 من أس x² ليصبح x."
+        "1": "The derivative of -6 is 0; do not subtract 6 from 7.",
+        "2": "Forgot to multiply 5 by the exponent 2.",
+        "3": "Subtract 1 from the exponent of x² to get x."
       },
       "src": { "file": "calculus1-f04", "page": 6 }
     },
     {
       "id": "l04-q02",
       "type": "mcq",
-      "q": "ما مشتقة الدالة y = x² · sin(x)؟",
+      "q": "What is the derivative of y = x² · sin(x)?",
+      "qAr": "ما مشتقة الدالة y = x² · sin(x)؟",
       "options": [
         "2x · cos(x)",
         "2x · sin(x) + x² · cos(x)",
         "2x · sin(x) - x² · cos(x)",
         "x² · sin(x) + 2x · cos(x)"
       ],
+      "optionsAr": [
+        "2x · cos(x)",
+        "2x · sin(x) + x² · cos(x)",
+        "2x · sin(x) - x² · cos(x)",
+        "x² · sin(x) + 2x · cos(x)"
+      ],
       "answer": 1,
-      "explain": "بقاعدة الضرب: مشتقة x² هي 2x نضربها في sin(x)، زائد x² مضروبة في مشتقة sin(x) وهي cos(x).",
+      "explain": "By the product rule: (2x)·sin(x) + x²·cos(x).",
+      "explainAr": "بقاعدة الضرب: مشتقة x² هي 2x نضربها في sin(x)، زائد x² مضروبة في مشتقة sin(x) وهي cos(x).",
       "whyWrong": {
-        "0": "مشتقة الضرب ليست حاصل ضرب المشتقتين.",
-        "2": "الإشارة بين الحدين في قاعدة الضرب هي الجمع (+) وليس الطرح.",
-        "3": "تم تبديل مواقع الدوال ومشتقاتها."
+        "0": "The derivative of a product is not the product of the derivatives.",
+        "2": "The product rule uses addition (+), not subtraction.",
+        "3": "The functions and their derivatives were swapped."
       },
       "src": { "file": "calculus1-f04", "page": 9 }
     },
     {
       "id": "l04-q03",
       "type": "mcq",
-      "q": "ما مشتقة الدالة y = (1 + sin(x)) / cos(x) بعد التبسيط؟",
+      "q": "What is the simplified derivative of y = (1 + sin(x)) / cos(x)?",
+      "qAr": "ما مشتقة الدالة y = (1 + sin(x)) / cos(x) بعد التبسيط؟",
       "options": [
         "(1 + sin(x)) / cos²(x)",
         "(1 - sin(x)) / cos²(x)",
         "cos(x) / (-sin(x))",
         "1 / cos(x)"
       ],
+      "optionsAr": [
+        "(1 + sin(x)) / cos²(x)",
+        "(1 - sin(x)) / cos²(x)",
+        "cos(x) / (-sin(x))",
+        "1 / cos(x)"
+      ],
       "answer": 0,
-      "explain": "بقاعدة القسمة: [cos²(x) + sin(x) + sin²(x)] / cos²(x) = (1 + sin(x)) / cos²(x) لأن sin²x + cos²x = 1.",
+      "explain": "By the quotient rule: [cos²(x) + sin(x) + sin²(x)] / cos²(x) = (1 + sin(x)) / cos²(x) since sin²x + cos²x = 1.",
+      "explainAr": "بقاعدة القسمة: [cos²(x) + sin(x) + sin²(x)] / cos²(x) = (1 + sin(x)) / cos²(x) لأن sin²x + cos²x = 1.",
       "whyWrong": {
-        "1": "طرح (-sin x) يعطي +sin(x) وليس -sin(x).",
-        "2": "مشتقة القسمة لا تساوي قسمة المشتقتين.",
-        "3": "تم إهمال الحد sin(x) في البسط."
+        "1": "Subtracting (-sin x) gives +sin(x), not -sin(x).",
+        "2": "The derivative of a quotient is not the quotient of the derivatives.",
+        "3": "The sin(x) term in the numerator was dropped."
       },
       "src": { "file": "calculus1-f04", "page": 9 }
     },
     {
       "id": "l04-q04",
       "type": "mcq",
-      "q": "ما مشتقة الدالة y = 2 / (x⁴ + 1) + 3 / x؟",
+      "q": "What is the derivative of y = 2 / (x⁴ + 1) + 3 / x?",
+      "qAr": "ما مشتقة الدالة y = 2 / (x⁴ + 1) + 3 / x؟",
       "options": [
         "-8x³ / (x⁴ + 1)² - 3 / x²",
         "8x³ / (x⁴ + 1)² + 3 / x²",
         "2 / (4x³) + 3",
         "-2 / (x⁴ + 1)² - 3 / x²"
       ],
+      "optionsAr": [
+        "-8x³ / (x⁴ + 1)² - 3 / x²",
+        "8x³ / (x⁴ + 1)² + 3 / x²",
+        "2 / (4x³) + 3",
+        "-2 / (x⁴ + 1)² - 3 / x²"
+      ],
       "answer": 0,
-      "explain": "باستخدام قاعدة D_x(c/g) = -c·g'/g² للحدين: -2(4x³)/(x⁴+1)² - 3(1)/x².",
+      "explain": "Using D_x(c/g) = -c·g'/g² on both terms: -2(4x³)/(x⁴+1)² - 3(1)/x².",
+      "explainAr": "باستخدام قاعدة D_x(c/g) = -c·g'/g² للحدين: -2(4x³)/(x⁴+1)² - 3(1)/x².",
       "whyWrong": {
-        "1": "نسيان الإشارة السالبة في قاعدة مشتقة الثابت على دالة.",
-        "2": "لا نشتق المقام بمفرده داخل الكسر.",
-        "3": "نسيان ضرب البسط في مشتقة المقام (4x³)."
+        "1": "Forgot the minus sign in the constant-over-function rule.",
+        "2": "You cannot simply differentiate the denominator in place.",
+        "3": "Forgot to multiply the numerator by the derivative of the denominator (4x³)."
       },
       "src": { "file": "calculus1-f04", "page": 7 }
     },
     {
       "id": "l04-q05",
       "type": "mcq",
-      "q": "ما مشتقة الدالة y = sec(x)؟",
+      "q": "What is the derivative of y = sec(x)?",
+      "qAr": "ما مشتقة الدالة y = sec(x)؟",
       "options": ["sec²(x)", "sec(x) · tan(x)", "-sec(x) · tan(x)", "csc(x) · cot(x)"],
+      "optionsAr": ["sec²(x)", "sec(x) · tan(x)", "-sec(x) · tan(x)", "csc(x) · cot(x)"],
       "answer": 1,
-      "explain": "مشتقة sec(x) هي sec(x) · tan(x) بإشارة موجبة.",
+      "explain": "The derivative of sec(x) is +sec(x) · tan(x).",
+      "explainAr": "مشتقة sec(x) هي sec(x) · tan(x) بإشارة موجبة.",
       "whyWrong": {
-        "0": "sec²(x) هي مشتقة tan(x).",
-        "2": "الإشارة موجبة لأن sec لا تبدأ بـ co.",
-        "3": "هذه مشتقة csc(x) (مع الإشارة السالبة)."
+        "0": "sec²(x) is the derivative of tan(x).",
+        "2": "The sign is positive because sec does not start with 'co'.",
+        "3": "csc(x)·cot(x) (with a minus sign) is the derivative of csc(x)."
       },
       "src": { "file": "calculus1-f04", "page": 8 }
     },
     {
       "id": "l04-q06",
       "type": "mcq",
-      "q": "ما مشتقة الدالة y = csc(x)؟",
+      "q": "What is the derivative of y = csc(x)?",
+      "qAr": "ما مشتقة الدالة y = csc(x)؟",
       "options": ["-csc²(x)", "csc(x) · cot(x)", "-csc(x) · cot(x)", "-sec(x) · tan(x)"],
+      "optionsAr": ["-csc²(x)", "csc(x) · cot(x)", "-csc(x) · cot(x)", "-sec(x) · tan(x)"],
       "answer": 2,
-      "explain": "مشتقة csc(x) هي -csc(x) · cot(x).",
+      "explain": "The derivative of csc(x) is -csc(x) · cot(x).",
+      "explainAr": "مشتقة csc(x) هي -csc(x) · cot(x).",
       "whyWrong": {
-        "0": "-csc²(x) هي مشتقة cot(x).",
-        "1": "نسيان الإشارة السالبة.",
-        "3": "sec و tan ترتبطان بمشتقة sec(x)."
+        "0": "-csc²(x) is the derivative of cot(x).",
+        "1": "Forgot the minus sign.",
+        "3": "sec and tan belong to the derivative of sec(x)."
       },
       "src": { "file": "calculus1-f04", "page": 8 }
     },
     {
       "id": "l04-q07",
       "type": "tf",
-      "q": "مشتقة حاصل ضرب دالتين تساوي حاصل ضرب مشتقتيهما: (f · g)' = f' · g'.",
+      "q": "The derivative of a product of two functions equals the product of their derivatives: (f · g)' = f' · g'.",
+      "qAr": "مشتقة حاصل ضرب دالتين تساوي حاصل ضرب مشتقتيهما: (f · g)' = f' · g'.",
       "answer": false,
-      "explain": "خطأ؛ الصيغة الصحيحة لقاعدة الضرب هي (f · g)' = f' · g + f · g'.",
-      "whyWrong": {
-        "true": "توزيع الاشتقاق مباشرة على الضرب خطأ رياضي شائع؛ يجب تطبيق قاعدة الضرب."
-      },
+      "explain": "False; the correct product rule is (f · g)' = f' · g + f · g'.",
+      "explainAr": "خطأ؛ الصيغة الصحيحة لقاعدة الضرب هي (f · g)' = f' · g + f · g'.",
+      "whyWrong": "Distributing differentiation directly across multiplication is a common error; you must apply the product rule.",
       "src": { "file": "calculus1-f04", "page": 5 }
     },
     {
       "id": "l04-q08",
       "type": "tf",
-      "q": "مشتقة الدالة y = tan(x) هي sec²(x).",
+      "q": "The derivative of y = tan(x) is sec²(x).",
+      "qAr": "مشتقة الدالة y = tan(x) هي sec²(x).",
       "answer": true,
-      "explain": "صحيح؛ D_x[tan(x)] = sec²(x).",
-      "whyWrong": {
-        "false": "من الجدول الأساسي لمشتقات الدوال المثلثية: مشتقة tan(x) تساوي sec²(x)."
-      },
+      "explain": "True; D_x[tan(x)] = sec²(x).",
+      "explainAr": "صحيح؛ D_x[tan(x)] = sec²(x).",
+      "whyWrong": "From the table of trigonometric derivatives, D_x[tan(x)] = sec²(x).",
       "src": { "file": "calculus1-f04", "page": 8 }
     },
     {
       "id": "l04-q09",
       "type": "fill",
-      "q": "مشتقة الدالة f(x) = cos(x) هي ____.",
+      "q": "The derivative of f(x) = cos(x) is ____.",
+      "qAr": "مشتقة الدالة f(x) = cos(x) هي ____.",
       "answers": ["-sin(x)", "-sin x"],
       "explain": "D_x[cos(x)] = -sin(x).",
+      "explainAr": "D_x[cos(x)] = -sin(x).",
       "src": { "file": "calculus1-f04", "page": 8 }
     },
     {
       "id": "l04-q10",
       "type": "fill",
-      "q": "وفق قاعدة القوة، فإن D_x(xⁿ) = ____.",
+      "q": "By the power rule, D_x(xⁿ) = ____.",
+      "qAr": "وفق قاعدة القوة، فإن D_x(xⁿ) = ____.",
       "answers": ["n·xⁿ⁻¹", "n xⁿ⁻¹", "nxⁿ⁻¹", "n*x^(n-1)", "nx^(n-1)"],
-      "explain": "ننزل الأس n كمعامل ونطرح من الأس القديم 1.",
+      "explain": "Bring down the exponent n as a coefficient and subtract 1 from the exponent.",
+      "explainAr": "ننزل الأس n كمعامل ونطرح من الأس القديم 1.",
       "src": { "file": "calculus1-f05", "page": 2 }
     },
     {
       "id": "l04-q11",
       "type": "match",
-      "q": "طابق كل دالة مثلثية بمشتقتها الصحيحة:",
+      "q": "Match each trigonometric function with its derivative:",
+      "qAr": "طابق كل دالة مثلثية بمشتقتها الصحيحة:",
       "pairs": [
         { "left": "sin(x)", "right": "cos(x)" },
         { "left": "cos(x)", "right": "-sin(x)" },
         { "left": "tan(x)", "right": "sec²(x)" },
         { "left": "cot(x)", "right": "-csc²(x)" }
       ],
-      "explain": "تذكر دائماً أن الدوال التي تبدأ بـ co تحمل إشارة سالبة في مشتقاتها.",
+      "explain": "Always remember that functions starting with 'co' carry a minus sign in their derivatives.",
+      "explainAr": "تذكر دائماً أن الدوال التي تبدأ بـ co تحمل إشارة سالبة في مشتقاتها.",
       "src": { "file": "calculus1-f04", "page": 8 }
     },
     {
       "id": "l04-q12",
       "type": "order",
-      "q": "رتّب خطوات اشتقاق الدالة y = (1 + sin(x)) / cos(x) وتبسيطها:",
+      "q": "Arrange the steps to differentiate and simplify y = (1 + sin(x)) / cos(x):",
+      "qAr": "رتّب خطوات اشتقاق الدالة y = (1 + sin(x)) / cos(x) وتبسيطها:",
       "items": [
-        "تطبيق قاعدة القسمة: [cos(x)·cos(x) - (1 + sin(x))(-sin(x))] / cos²(x)",
-        "فك الأقواس في البسط: [cos²(x) + sin(x) + sin²(x)] / cos²(x)",
-        "تطبيق متطابقة فيثاغورس cos²(x) + sin²(x) = 1 في البسط",
-        "كتابة الناتج المبسط: (1 + sin(x)) / cos²(x)"
+        "Apply the quotient rule: [cos(x)·cos(x) - (1 + sin(x))(-sin(x))] / cos²(x)",
+        "Expand the numerator: [cos²(x) + sin(x) + sin²(x)] / cos²(x)",
+        "Apply the Pythagorean identity cos²(x) + sin²(x) = 1 in the numerator",
+        "Write the simplified result: (1 + sin(x)) / cos²(x)"
       ],
-      "explain": "الجمع بين قاعدة القسمة ومتطابقة فيثاغورس يعطي أبسط صورة للمشتقة.",
+      "explain": "Combining the quotient rule with the Pythagorean identity yields the simplest form.",
+      "explainAr": "الجمع بين قاعدة القسمة ومتطابقة فيثاغورس يعطي أبسط صورة للمشتقة.",
       "src": { "file": "calculus1-f04", "page": 9 }
     },
     {
       "id": "l04-q13",
       "type": "short",
-      "q": "ما القاعدة المختصرة لاشتقاق كسر بسطه ثابت c ومقامه دالة g(x)؟",
-      "answer": "D_x (c / g(x)) = -c · g'(x) / [g(x)]²، أي سالب الثابت مضروباً في مشتقة المقام مقسوماً على مربع المقام.",
-      "keywords": ["-c", "g'(x)", "g²", "مربع المقام", "مشتقة المقام"],
-      "explain": "هذه القاعدة المختصرة واردة في ملخص لبعض دروس التفاضل (ص4) وتوفر الوقت في الاختبار.",
+      "q": "What is the shortcut rule for differentiating a fraction with a constant numerator c and a function denominator g(x)?",
+      "qAr": "ما القاعدة المختصرة لاشتقاق كسر بسطه ثابت c ومقامه دالة g(x)؟",
+      "answer": "D_x (c / g(x)) = -c · g'(x) / [g(x)]² — negative the constant times the derivative of the denominator divided by the denominator squared.",
+      "answerAr": "D_x (c / g(x)) = -c · g'(x) / [g(x)]²، أي سالب الثابت مضروباً في مشتقة المقام مقسوماً على مربع المقام.",
+      "keywords": ["-c", "g'(x)", "g²", "denominator squared"],
+      "explain": "This shortcut appears in the lessons summary (p. 4) and saves time on exams.",
+      "explainAr": "هذه القاعدة المختصرة واردة في ملخص لبعض دروس التفاضل (ص4) وتوفر الوقت في الاختبار.",
       "src": { "file": "calculus1-f06", "page": 4 }
     },
     {
       "id": "l04-q14",
       "type": "mcq",
-      "q": "ما مشتقة الدالة y = (3x² - 5)(2x⁴ - x) بعد التبسيط؟",
+      "q": "What is the simplified derivative of y = (3x² - 5)(2x⁴ - x)?",
+      "qAr": "ما مشتقة الدالة y = (3x² - 5)(2x⁴ - x) بعد التبسيط؟",
       "options": [
         "36x⁵ - 40x³ - 9x² + 5",
         "48x⁴ - 6x",
         "36x⁵ + 40x³ - 9x² + 5",
         "12x⁵ - 6x²"
       ],
+      "optionsAr": [
+        "36x⁵ - 40x³ - 9x² + 5",
+        "48x⁴ - 6x",
+        "36x⁵ + 40x³ - 9x² + 5",
+        "12x⁵ - 6x²"
+      ],
       "answer": 0,
-      "explain": "بقاعدة الضرب: (6x)(2x⁴ - x) + (3x² - 5)(8x³ - 1) = 12x⁵ - 6x² + 24x⁵ - 3x² - 40x³ + 5 = 36x⁵ - 40x³ - 9x² + 5.",
+      "explain": "By the product rule: (6x)(2x⁴ - x) + (3x² - 5)(8x³ - 1) = 12x⁵ - 6x² + 24x⁵ - 3x² - 40x³ + 5 = 36x⁵ - 40x³ - 9x² + 5.",
+      "explainAr": "بقاعدة الضرب: (6x)(2x⁴ - x) + (3x² - 5)(8x³ - 1) = 12x⁵ - 6x² + 24x⁵ - 3x² - 40x³ + 5 = 36x⁵ - 40x³ - 9x² + 5.",
       "whyWrong": {
-        "1": "هذا ناتج ضرب المشتقتين فقط (6x)(8x³ - 1) وهو غير صحيح.",
-        "2": "إشارة الحد 40x³ سالبة لأن (-5)(8x³) = -40x³.",
-        "3": "هذا الجزء الأول فقط من قاعدة الضرب (f'·g)."
+        "1": "This is only the product of the derivatives (6x)(8x³ - 1), which is incorrect.",
+        "2": "The 40x³ term is negative because (-5)(8x³) = -40x³.",
+        "3": "This is only the first part (f'·g) of the product rule."
       },
       "src": { "file": "calculus1-f04", "page": 6 }
     }

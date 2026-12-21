@@ -1,23 +1,27 @@
 {
   "id": "l05",
   "unitId": "u2",
-  "title": "قاعدة السلسلة والمشتقات العليا والاشتقاق الضمني",
+  "title": "The Chain Rule, Higher-Order Derivatives & Implicit Differentiation",
+  "ar": "قاعدة السلسلة والمشتقات العليا والاشتقاق الضمني",
   "intro": [
     {
       "type": "p",
-      "text": "توسّع هذه المحاضرة أدوات الاشتقاق لتشمل الدوال المركبة عبر قاعدة السلسلة (Chain Rule)، وحساب المشتقات ذات الرتب العليا (Higher-Order Derivatives)، واشتقاق المعادلات التي يصعب فيها فصل y صراحةً عبر الاشتقاق الضمني (Implicit Differentiation).",
+      "text": "This lesson extends our differentiation toolkit to composite functions via the Chain Rule, computing Higher-Order Derivatives, and differentiating equations where y is not isolated explicitly using Implicit Differentiation.",
+      "ar": "توسّع هذه المحاضرة أدوات الاشتقاق لتشمل الدوال المركبة عبر قاعدة السلسلة (Chain Rule)، وحساب المشتقات ذات الرتب العليا (Higher-Order Derivatives)، واشتقاق المعادلات التي يصعب فيها فصل y صراحةً عبر الاشتقاق الضمني (Implicit Differentiation).",
       "src": { "file": "calculus1-f04", "page": "10-15" }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "قاعدة السلسلة (The Chain Rule)",
+      "title": "The Chain Rule",
+      "ar": "قاعدة السلسلة",
       "blocks": [
         {
           "type": "def",
-          "term": "قاعدة السلسلة (Chain Rule)",
-          "text": "لاشتقاق دالة مركبة y = f(g(x)) نشتق الدالة الخارجية بالنسبة للداخلية ثم نضرب في مشتقة الدالة الداخلية: (f(g(x)))' = f'(g(x)) · g'(x). وفي حالة القوى: D_x [u(x)]ⁿ = n · [u(x)]ⁿ⁻¹ · u'(x).",
+          "term": "The Chain Rule",
+          "text": "To differentiate a composite function y = f(g(x)), differentiate the outer function at the inner function and multiply by the derivative of the inner function: (f(g(x)))' = f'(g(x)) · g'(x). For powers: D_x [u(x)]ⁿ = n · [u(x)]ⁿ⁻¹ · u'(x).",
+          "ar": "لاشتقاق دالة مركبة y = f(g(x)) نشتق الدالة الخارجية بالنسبة للداخلية ثم نضرب في مشتقة الدالة الداخلية: (f(g(x)))' = f'(g(x)) · g'(x). وفي حالة القوى: D_x [u(x)]ⁿ = n · [u(x)]ⁿ⁻¹ · u'(x).",
           "src": [
             { "file": "calculus1-f04", "page": 10 },
             { "file": "calculus1-f06", "page": 4 }
@@ -25,9 +29,19 @@
         },
         {
           "type": "table",
-          "caption": "صور قاعدة السلسلة مع الجذور والدوال المثلثية",
-          "headers": ["الدالة", "المشتقة بقاعدة السلسلة"],
+          "caption": "Chain Rule Forms for Powers, Square Roots & Trigonometric Functions",
+          "headers": ["Function", "Derivative by the Chain Rule"],
           "rows": [
+            ["[u(x)]ⁿ", "n · [u(x)]ⁿ⁻¹ · u'(x)"],
+            ["√(u(x))", "u'(x) / (2 · √(u(x)))"],
+            ["sin(u)", "cos(u) · u'"],
+            ["cos(u)", "-sin(u) · u'"],
+            ["tan(u)", "sec²(u) · u'"],
+            ["cot(u)", "-csc²(u) · u'"],
+            ["sec(u)", "sec(u) · tan(u) · u'"],
+            ["csc(u)", "-csc(u) · cot(u) · u'"]
+          ],
+          "rowsAr": [
             ["[u(x)]ⁿ", "n · [u(x)]ⁿ⁻¹ · u'(x)"],
             ["√(u(x))", "u'(x) / (2 · √(u(x)))"],
             ["sin(u)", "cos(u) · u'"],
@@ -45,8 +59,9 @@
         {
           "type": "note",
           "variant": "conflict",
-          "title": "تعارض في كتابة مشتقة sec(u) بين الملخصات",
-          "text": "ورد في ملخص لبعض القوانين (ص3) كتابة D_x[sec(u)] = sec(u)·u' · tan(u)·u' بتكرار u' مرتين، وهو سهو كتابي؛ فالصحيح وفق قاعدة السلسلة وملخص تفاضل ما بعد الميد (ص8) وملخص لبعض دروس التفاضل (ص4) هو sec(u)·tan(u)·u' بضرب u' مرة واحدة فقط.",
+          "title": "Source Conflict on D_x[sec(u)]",
+          "text": "The Formula Summary (p. 3) writes D_x[sec(u)] = sec(u)·u' · tan(u)·u', repeating u' twice — a typographical error. The correct formula per the Chain Rule, the Post-Midterm Summary (p. 8), and the Lessons Summary (p. 4) is sec(u)·tan(u)·u', multiplying by u' only once.",
+          "ar": "ورد في ملخص لبعض القوانين (ص3) كتابة D_x[sec(u)] = sec(u)·u' · tan(u)·u' بتكرار u' مرتين، وهو سهو كتابي؛ فالصحيح وفق قاعدة السلسلة وملخص تفاضل ما بعد الميد (ص8) وملخص لبعض دروس التفاضل (ص4) هو sec(u)·tan(u)·u' بضرب u' مرة واحدة فقط.",
           "src": [
             { "file": "calculus1-f05", "page": 3 },
             { "file": "calculus1-f04", "page": 8 },
@@ -55,8 +70,9 @@
         },
         {
           "type": "example",
-          "title": "أمثلة محلولة على قاعدة السلسلة (من ملخص ما بعد الميد)",
-          "text": "1) أوجد مشتقة y = (2x² - 4x + 1)⁶⁰:\nالحل: y' = 60(2x² - 4x + 1)⁵⁹ · (4x - 4).\n\n2) أوجد مشتقة y = 1 / (2x⁵ - 7)³:\nالحل: نكتبها y = (2x⁵ - 7)⁻³، ثم نشتق:\ny' = -3(2x⁵ - 7)⁻⁴ · (10x⁴) = -30x⁴ / (2x⁵ - 7)⁴.\n\n3) أوجد مشتقة y = sin(2x):\nالحل: y' = cos(2x) · 2 = 2 cos(2x).\n\n4) أوجد مشتقة y = sin³(4x) = [sin(4x)]³:\nالحل: نطبق السلسلة مرتين (للقوة ثم للزاوية):\ny' = 3 sin²(4x) · cos(4x) · 4 = 12 sin²(4x) cos(4x).",
+          "title": "Worked Examples on the Chain Rule (Post-Midterm Summary)",
+          "text": "1) Find y' for y = (2x² - 4x + 1)⁶⁰:\nSolution: y' = 60(2x² - 4x + 1)⁵⁹ · (4x - 4).\n\n2) Find y' for y = 1 / (2x⁵ - 7)³:\nSolution: Rewrite as y = (2x⁵ - 7)⁻³, then differentiate:\ny' = -3(2x⁵ - 7)⁻⁴ · (10x⁴) = -30x⁴ / (2x⁵ - 7)⁴.\n\n3) Find y' for y = sin(2x):\nSolution: y' = cos(2x) · 2 = 2 cos(2x).\n\n4) Find y' for y = sin³(4x) = [sin(4x)]³:\nSolution: Apply the chain rule twice (for the power, then the angle):\ny' = 3 sin²(4x) · cos(4x) · 4 = 12 sin²(4x) cos(4x).",
+          "ar": "1) y' = 60(2x² - 4x + 1)⁵⁹ · (4x - 4).\n2) نكتبها بأس سالب -3 فنحصل على -30x⁴ / (2x⁵ - 7)⁴.\n3) مشتقة sin(2x) هي 2 cos(2x).\n4) مشتقة sin³(4x) هي 12 sin²(4x) cos(4x).",
           "src": { "file": "calculus1-f04", "page": "10-11" }
         }
       ],
@@ -64,52 +80,66 @@
         {
           "id": "l05-s1-c1",
           "type": "mcq",
-          "q": "ما مشتقة الدالة y = sin³(4x)؟",
+          "q": "What is the derivative of y = sin³(4x)?",
+          "qAr": "ما مشتقة الدالة y = sin³(4x)؟",
           "options": [
             "3 sin²(4x)",
             "3 sin²(4x) cos(4x)",
             "12 sin²(4x) cos(4x)",
             "12 cos²(4x)"
           ],
+          "optionsAr": [
+            "3 sin²(4x)",
+            "3 sin²(4x) cos(4x)",
+            "12 sin²(4x) cos(4x)",
+            "12 cos²(4x)"
+          ],
           "answer": 2,
-          "explain": "نشتق القوة 3 → 3 sin²(4x)، ثم نضرب في مشتقة sin(4x) وهي cos(4x) · 4، فيكون الناتج 12 sin²(4x) cos(4x).",
+          "explain": "Differentiate the power 3 → 3 sin²(4x), then multiply by D_x[sin(4x)] = cos(4x) · 4, giving 12 sin²(4x) cos(4x).",
+          "explainAr": "نشتق القوة 3 → 3 sin²(4x)، ثم نضرب في مشتقة sin(4x) وهي cos(4x) · 4، فيكون الناتج 12 sin²(4x) cos(4x).",
           "whyWrong": {
-            "0": "نسيان الضرب في مشتقة الدالة الداخلية sin(4x) ومشتقة 4x.",
-            "1": "نسيان الضرب في مشتقة الزاوية 4x وهي 4.",
-            "3": "مشتقة [sin(4x)]³ ليست 12 cos²(4x)."
+            "0": "Forgot to multiply by the derivatives of sin(4x) and 4x.",
+            "1": "Forgot to multiply by the derivative of the angle 4x, which is 4.",
+            "3": "The derivative of [sin(4x)]³ is not 12 cos²(4x)."
           },
           "src": { "file": "calculus1-f04", "page": 11 }
         },
         {
           "id": "l05-s1-c2",
           "type": "fill",
-          "q": "مشتقة الدالة الجذرية √(u(x)) بقاعدة السلسلة هي u'(x) / (____).",
+          "q": "By the chain rule, the derivative of √(u(x)) is u'(x) / (____).",
+          "qAr": "مشتقة الدالة الجذرية √(u(x)) بقاعدة السلسلة هي u'(x) / (____).",
           "answers": ["2√u", "2√(u(x))", "2 √(u(x))", "2·√(u(x))"],
-          "explain": "D_x(√u) = u' / (2√u) وهي قاعدة مختصرة بالغة الأهمية من ملخص الدروس (ص4).",
+          "explain": "D_x(√u) = u' / (2√u) is a key shortcut rule from the Lessons Summary (p. 4).",
+          "explainAr": "D_x(√u) = u' / (2√u) وهي قاعدة مختصرة بالغة الأهمية من ملخص الدروس (ص4).",
           "src": { "file": "calculus1-f06", "page": 4 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "المشتقات ذات الرتب العليا (Higher-Order Derivatives)",
+      "title": "Higher-Order Derivatives",
+      "ar": "المشتقات ذات الرتب العليا",
       "blocks": [
         {
           "type": "p",
-          "text": "المشتقة الثانية f''(x) هي مشتقة المشتقة الأولى، والمشتقة الثالثة f'''(x) هي مشتقة الثانية، وهكذا للمشتقة من الرتبة n التي يُرمز لها بـ f⁽ⁿ⁾(x) أو dⁿy/dxⁿ.",
+          "text": "The second derivative f''(x) is the derivative of the first derivative, the third derivative f'''(x) is the derivative of the second, and in general the nth derivative is denoted f⁽ⁿ⁾(x) or dⁿy/dxⁿ.",
+          "ar": "المشتقة الثانية f''(x) هي مشتقة المشتقة الأولى، والمشتقة الثالثة f'''(x) هي مشتقة الثانية، وهكذا للمشتقة من الرتبة n التي يُرمز لها بـ f⁽ⁿ⁾(x) أو dⁿy/dxⁿ.",
           "src": { "file": "calculus1-f04", "page": 12 }
         },
         {
           "type": "note",
           "variant": "important",
-          "title": "قاعدة سريعة لمشتقات كثيرات الحدود العليا",
-          "text": "في كثيرة الحدود من الدرجة n: إذا كانت رتبة المشتقة المطلوبة أكبر من درجة كثيرة الحدود، فإن ناتج المشتقة يساوي صفراً (0) مباشرة دون الحاجة لاشتقاق متكرر.",
+          "title": "Quick Rule for Higher Derivatives of Polynomials",
+          "text": "For a polynomial of degree n: if the requested derivative order is strictly greater than n, the derivative equals 0 immediately without repeated differentiation.",
+          "ar": "في كثيرة الحدود من الدرجة n: إذا كانت رتبة المشتقة المطلوبة أكبر من درجة كثيرة الحدود، فإن ناتج المشتقة يساوي صفراً (0) مباشرة دون الحاجة لاشتقاق متكرر.",
           "src": { "file": "calculus1-f06", "page": 4 }
         },
         {
           "type": "example",
-          "title": "أمثلة محلولة على المشتقات العليا (من ملخص ما بعد الميد)",
-          "text": "1) أوجد d³y/dx³ و d⁴y/dx⁴ للدالة y = sin(2x):\nالحل:\n• y' = 2 cos(2x)\n• y'' = -4 sin(2x)\n• y''' = -8 cos(2x)\n• y⁽⁴⁾ = 16 sin(2x).\n\n2) أوجد المشتقة الخامسة d⁵y/dx⁵ للدالة y = x⁴ + 3x³ - 5x² + 2x - 7:\nالحل:\nبما أن درجة كثيرة الحدود هي 4 والمشتقة المطلوبة من الرتبة 5 (أكبر من 4)، فإن d⁵y/dx⁵ = 0.",
+          "title": "Worked Examples on Higher-Order Derivatives (Post-Midterm Summary)",
+          "text": "1) Find d³y/dx³ and d⁴y/dx⁴ for y = sin(2x):\nSolution:\n• y' = 2 cos(2x)\n• y'' = -4 sin(2x)\n• y''' = -8 cos(2x)\n• y⁽⁴⁾ = 16 sin(2x).\n\n2) Find the 5th derivative d⁵y/dx⁵ of y = x⁴ + 3x³ - 5x² + 2x - 7:\nSolution:\nSince the polynomial has degree 4 and the derivative order is 5 (> 4), d⁵y/dx⁵ = 0.",
+          "ar": "1) للدالة y = sin(2x): المشتقة الثالثة -8 cos(2x) والرابعة 16 sin(2x).\n2) المشتقة الخامسة لكثيرة حدود من الدرجة الرابعة تساوي 0 مباشرة.",
           "src": { "file": "calculus1-f04", "page": "12-13" }
         }
       ],
@@ -117,50 +147,56 @@
         {
           "id": "l05-s2-c1",
           "type": "mcq",
-          "q": "ما المشتقة الرابعة d⁴y/dx⁴ للدالة y = sin(2x)؟",
+          "q": "What is the fourth derivative d⁴y/dx⁴ of y = sin(2x)?",
+          "qAr": "ما المشتقة الرابعة d⁴y/dx⁴ للدالة y = sin(2x)؟",
           "options": ["-16 sin(2x)", "16 sin(2x)", "8 cos(2x)", "-8 cos(2x)"],
+          "optionsAr": ["-16 sin(2x)", "16 sin(2x)", "8 cos(2x)", "-8 cos(2x)"],
           "answer": 1,
-          "explain": "y' = 2cos(2x) ← y'' = -4sin(2x) ← y''' = -8cos(2x) ← y⁽⁴⁾ = 16sin(2x).",
+          "explain": "y' = 2cos(2x) → y'' = -4sin(2x) → y''' = -8cos(2x) → y⁽⁴⁾ = 16sin(2x).",
+          "explainAr": "y' = 2cos(2x) ← y'' = -4sin(2x) ← y''' = -8cos(2x) ← y⁽⁴⁾ = 16sin(2x).",
           "whyWrong": {
-            "0": "مشتقة -8cos(2x) هي -8(-2sin(2x)) = +16sin(2x) وليست سالبة.",
-            "2": "المشتقة الرابعة لـ sin تعود إلى sin وليست cos.",
-            "3": "-8cos(2x) هي المشتقة الثالثة وليست الرابعة."
+            "0": "The derivative of -8cos(2x) is -8(-2sin(2x)) = +16sin(2x), not negative.",
+            "2": "The fourth derivative of sin returns to sin, not cos.",
+            "3": "-8cos(2x) is the third derivative, not the fourth."
           },
           "src": { "file": "calculus1-f04", "page": 12 }
         },
         {
           "id": "l05-s2-c2",
           "type": "tf",
-          "q": "المشتقة الخامسة للدالة y = x⁴ + 3x³ - 5x² + 2x - 7 تساوي 24.",
+          "q": "The fifth derivative of y = x⁴ + 3x³ - 5x² + 2x - 7 equals 24.",
+          "qAr": "المشتقة الخامسة للدالة y = x⁴ + 3x³ - 5x² + 2x - 7 تساوي 24.",
           "answer": false,
-          "explain": "خطأ؛ المشتقة الرابعة تساوي 24 (ثابت)، وبالتالي المشتقة الخامسة تساوي صفراً.",
-          "whyWrong": {
-            "true": "24 هي المشتقة الرابعة (4!)، وعند اشتقاق الثابت 24 مرة خامسة نحصل على 0."
-          },
+          "explain": "False; the fourth derivative equals the constant 24, so the fifth derivative equals 0.",
+          "explainAr": "خطأ؛ المشتقة الرابعة تساوي 24 (ثابت)، وبالتالي المشتقة الخامسة تساوي صفراً.",
+          "whyWrong": "24 is the fourth derivative (4!); differentiating the constant 24 a fifth time gives 0.",
           "src": { "file": "calculus1-f04", "page": 13 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "الاشتقاق الضمني (Implicit Differentiation)",
+      "title": "Implicit Differentiation",
+      "ar": "الاشتقاق الضمني",
       "blocks": [
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "خطوات الاشتقاق الضمني لإيجاد y' = dy/dx",
+          "title": "Steps for Implicit Differentiation to Find y' = dy/dx",
+          "titleAr": "خطوات الاشتقاق الضمني لإيجاد y' = dy/dx",
           "steps": [
-            { "label": "1. اشتقاق الطرفين بالنسبة إلى x", "detail": "نشتق كل حد في الطرفين، وعند اشتقاق أي حد يحتوي على y نضرب في y' (مثل D_x(yⁿ) = n·yⁿ⁻¹·y')." },
-            { "label": "2. تطبيق قاعدة الضرب على حدود x·y", "detail": "أي حد من الصورة xᵐ·yⁿ يُشتق كحاصل ضرب دالتين." },
-            { "label": "3. تجميع حدود y' في طرف واحد", "detail": "ننقل جميع الحدود التي تحتوي على y' إلى طرف وباقي الحدود إلى الطرف الآخر." },
-            { "label": "4. إخراج y' عاملاً مشتركاً والقسمة", "detail": "نستخرج y' عاملاً مشتركاً ثم نقسم على معامله لإيجاد y' (ونعوّض النقطة إن طُلبت)." }
+            { "label": "1. Differentiate Both Sides w.r.t. x", "detail": "Differentiate every term; whenever you differentiate a term containing y, multiply by y' (e.g., D_x(yⁿ) = n·yⁿ⁻¹·y').", "ar": "نشتق كل حد في الطرفين، وعند اشتقاق أي حد يحتوي على y نضرب في y'." },
+            { "label": "2. Apply Product Rule to x·y Terms", "detail": "Any term of the form xᵐ·yⁿ must be differentiated as a product of two functions.", "ar": "أي حد من الصورة xᵐ·yⁿ يُشتق كحاصل ضرب دالتين." },
+            { "label": "3. Group y' Terms on One Side", "detail": "Move all terms containing y' to one side and all other terms to the opposite side.", "ar": "ننقل جميع الحدود التي تحتوي على y' إلى طرف وباقي الحدود إلى الطرف الآخر." },
+            { "label": "4. Factor Out y' & Divide", "detail": "Factor y' out and divide by its coefficient to solve for y' (then substitute a point if asked).", "ar": "نستخرج y' عاملاً مشتركاً ثم نقسم على معامله لإيجاد y' (ونعوّض النقطة إن طُلبت)." }
           ],
           "src": { "file": "calculus1-f04", "page": "14-15" }
         },
         {
           "type": "example",
-          "title": "أمثلة محلولة على الاشتقاق الضمني (من ملخص ما بعد الميد وحل المذكرة)",
-          "text": "1) أوجد y' عند النقطة (1, 1) للمعادلة: x² + 5y³ = x + 9\nالحل:\nنشتق الطرفين بالنسبة إلى x:\n2x + 15y² · y' = 1 + 0\n15y² · y' = 1 - 2x\ny' = (1 - 2x) / (15y²).\nبالتعويض عند (1, 1): y' = (1 - 2) / (15 · 1²) = -1/15.\n\n2) أوجد y' للمعادلة: 4x²y - 3y = x³ - 1\nالحل:\nنشتق الطرفين (مع تطبيق قاعدة الضرب على 4x²y):\n(8x · y + 4x² · y') - 3y' = 3x²\nنجمع حدود y': (4x² - 3) y' = 3x² - 8xy\nإذن: y' = (3x² - 8xy) / (4x² - 3).\n(وعند x = 1, y = 0 يكون y' = 3 / (4 - 3) = 3).\n\n3) اشتقاق دالة ذات أسس كسرية وجذور (ملخص ما بعد الميد ص15):\ny = 2x^(5/3) + √(x² + 1)\nالحل: y' = 2(5/3)x^(2/3) + 2x / (2√(x² + 1)) = (10/3)x^(2/3) + x / √(x² + 1).",
+          "title": "Worked Examples on Implicit Differentiation (Post-Midterm Summary & Notebook Solutions)",
+          "text": "1) Find y' at (1, 1) for: x² + 5y³ = x + 9\nSolution:\nDifferentiate both sides w.r.t. x:\n2x + 15y² · y' = 1 + 0\n15y² · y' = 1 - 2x\ny' = (1 - 2x) / (15y²).\nAt (1, 1): y' = (1 - 2) / (15 · 1²) = -1/15.\n\n2) Find y' for: 4x²y - 3y = x³ - 1\nSolution:\nDifferentiate both sides (product rule on 4x²y):\n(8x · y + 4x² · y') - 3y' = 3x²\nGroup y' terms: (4x² - 3) y' = 3x² - 8xy\nSo: y' = (3x² - 8xy) / (4x² - 3).\n(At x = 1, y = 0: y' = 3 / (4 - 3) = 3).\n\n3) Differentiating rational exponents & radicals (Post-Midterm Summary p. 15):\ny = 2x^(5/3) + √(x² + 1)\nSolution: y' = 2(5/3)x^(2/3) + 2x / (2√(x² + 1)) = (10/3)x^(2/3) + x / √(x² + 1).",
+          "ar": "1) للمعادلة x² + 5y³ = x + 9: نجد y' = (1 - 2x)/(15y²)، وعند (1, 1) تساوي -1/15.\n2) للمعادلة 4x²y - 3y = x³ - 1: نجد y' = (3x² - 8xy)/(4x² - 3).\n3) مشتقة y = 2x^(5/3) + √(x² + 1) هي (10/3)x^(2/3) + x / √(x² + 1).",
           "src": [
             { "file": "calculus1-f04", "page": "14-15" },
             { "file": "calculus1-f03", "page": 128 }
@@ -171,23 +207,28 @@
         {
           "id": "l05-s3-c1",
           "type": "mcq",
-          "q": "في المعادلة الضمنية x² + 5y³ = x + 9، ما قيمة y' عند النقطة (1, 1)؟",
+          "q": "For the implicit equation x² + 5y³ = x + 9, what is y' at the point (1, 1)?",
+          "qAr": "في المعادلة الضمنية x² + 5y³ = x + 9، ما قيمة y' عند النقطة (1, 1)؟",
           "options": ["1/15", "-1/15", "-1/5", "3/15"],
+          "optionsAr": ["1/15", "-1/15", "-1/5", "3/15"],
           "answer": 1,
-          "explain": "بعد الاشتقاق: 2x + 15y²·y' = 1 ⇒ y' = (1 - 2x)/(15y²)، وعند (1, 1) تصبح (1 - 2)/15 = -1/15.",
+          "explain": "Differentiating gives 2x + 15y²·y' = 1 ⇒ y' = (1 - 2x)/(15y²). At (1, 1), this equals (1 - 2)/15 = -1/15.",
+          "explainAr": "بعد الاشتقاق: 2x + 15y²·y' = 1 ⇒ y' = (1 - 2x)/(15y²)، وعند (1, 1) تصبح (1 - 2)/15 = -1/15.",
           "whyWrong": {
-            "0": "1 - 2(1) = -1 وليس +1.",
-            "2": "مشتقة 5y³ هي 15y²·y' وليس 5y²·y'.",
-            "3": "عند نقل 2x للطرف الآخر تُطرح من 1 ولا تُجمع معه."
+            "0": "1 - 2(1) = -1, not +1.",
+            "2": "The derivative of 5y³ is 15y²·y', not 5y²·y'.",
+            "3": "Moving 2x to the other side subtracts it from 1 rather than adding it."
           },
           "src": { "file": "calculus1-f04", "page": 15 }
         },
         {
           "id": "l05-s3-c2",
           "type": "fill",
-          "q": "عند اشتقاق الحد y³ ضمنياً بالنسبة إلى x نحصل على ____.",
+          "q": "Differentiating y³ implicitly with respect to x yields ____.",
+          "qAr": "عند اشتقاق الحد y³ ضمنياً بالنسبة إلى x نحصل على ____.",
           "answers": ["3y²·y'", "3y²y'", "3y² dy/dx", "3y^2 y'"],
-          "explain": "وفق قاعدة السلسلة في الاشتقاق الضمني: D_x(yⁿ) = n·yⁿ⁻¹·y'.",
+          "explain": "By the chain rule in implicit differentiation: D_x(yⁿ) = n·yⁿ⁻¹·y'.",
+          "explainAr": "وفق قاعدة السلسلة في الاشتقاق الضمني: D_x(yⁿ) = n·yⁿ⁻¹·y'.",
           "src": { "file": "calculus1-f03", "page": 128 }
         }
       ]
@@ -197,6 +238,12 @@
     {
       "type": "list",
       "items": [
+        "Chain Rule: differentiate the outer function, then multiply by the derivative of the inner function.",
+        "Square root chain rule: D_x(√u) = u' / (2√u).",
+        "Higher derivatives of polynomials: if derivative order > polynomial degree, the result is 0.",
+        "Implicit differentiation: every derivative of y is multiplied by y'; then collect y' terms and factor out y'."
+      ],
+      "itemsAr": [
         "قاعدة السلسلة: نشتق الدالة الخارجية ثم نضرب في مشتقة الدالة الداخلية.",
         "مشتقة الجذر التربيعي لدالة: D_x(√u) = u' / (2√u).",
         "في المشتقات العليا لكثيرات الحدود: إذا كانت رتبة المشتقة > درجة كثيرة الحدود فالناتج 0.",
@@ -209,117 +256,155 @@
     }
   ],
   "glossary": [
-    { "term": "Chain Rule (قاعدة السلسلة)", "def": "قاعدة اشتقاق الدالة المركبة (f(g(x)))' = f'(g(x)) · g'(x).", "src": { "file": "calculus1-f04", "page": 10 } },
-    { "term": "Higher-Order Derivatives (المشتقات العليا)", "def": "المشتقات المتتالية من الرتبة الثانية والثالثة والنونية (f'', f''', f⁽ⁿ⁾).", "src": { "file": "calculus1-f04", "page": 12 } },
-    { "term": "Implicit Differentiation (الاشتقاق الضمني)", "def": "اشتقاق معادلة تربط x و y دون فصل y صراحةً، مع ضرب كل مشتقة لـ y في y'.", "src": { "file": "calculus1-f04", "page": 14 } }
+    { "term": "Chain Rule", "def": "Rule for differentiating a composite function: (f(g(x)))' = f'(g(x)) · g'(x).", "ar": "قاعدة السلسلة: قاعدة اشتقاق الدالة المركبة (f(g(x)))' = f'(g(x)) · g'(x).", "src": { "file": "calculus1-f04", "page": 10 } },
+    { "term": "Higher-Order Derivatives", "def": "Successive derivatives of order 2, 3, ..., n (denoted f'', f''', f⁽ⁿ⁾).", "ar": "المشتقات العليا: المشتقات المتتالية من الرتبة الثانية والثالثة والنونية (f'', f''', f⁽ⁿ⁾).", "src": { "file": "calculus1-f04", "page": 12 } },
+    { "term": "Implicit Differentiation", "def": "Differentiating an equation relating x and y without solving explicitly for y, multiplying each y-derivative by y'.", "ar": "الاشتقاق الضمني: اشتقاق معادلة تربط x و y دون فصل y صراحةً، مع ضرب كل مشتقة لـ y في y'.", "src": { "file": "calculus1-f04", "page": 14 } }
   ],
   "dontForget": [
-    { "text": "في قاعدة السلسلة لا تنسَ الضرب في مشتقة ما داخل القوس أو الزاوية (u').", "src": { "file": "calculus1-f04", "page": 10 } },
-    { "text": "تذكر أن مشتقة sec(u) هي sec(u)·tan(u)·u' بضرب u' مرة واحدة فقط (صحّح السهو في ملخص القوانين ص3).", "src": { "file": "calculus1-f05", "page": 3 } },
-    { "text": "في الاشتقاق الضمني، الحد مثل 4x²y هو حاصل ضرب دالتين فيجب تطبيق قاعدة الضرب عليه.", "src": { "file": "calculus1-f04", "page": 14 } }
+    { "text": "In the chain rule, never forget to multiply by the derivative of the inside expression or angle (u').", "ar": "في قاعدة السلسلة لا تنسَ الضرب في مشتقة ما داخل القوس أو الزاوية (u').", "src": { "file": "calculus1-f04", "page": 10 } },
+    { "text": "Remember: D_x[sec(u)] = sec(u)·tan(u)·u' with u' multiplied once only (correcting the typo in Formula Summary p. 3).", "ar": "تذكر أن مشتقة sec(u) هي sec(u)·tan(u)·u' بضرب u' مرة واحدة فقط (صحّح السهو في ملخص القوانين ص3).", "src": { "file": "calculus1-f05", "page": 3 } },
+    { "text": "In implicit differentiation, a mixed term like 4x²y is a product of two functions and requires the product rule.", "ar": "في الاشتقاق الضمني، الحد مثل 4x²y هو حاصل ضرب دالتين فيجب تطبيق قاعدة الضرب عليه.", "src": { "file": "calculus1-f04", "page": 14 } }
   ],
   "questions": [
     {
       "id": "l05-q01",
       "type": "mcq",
-      "q": "ما مشتقة الدالة y = (2x² - 4x + 1)⁶⁰؟",
+      "q": "What is the derivative of y = (2x² - 4x + 1)⁶⁰?",
+      "qAr": "ما مشتقة الدالة y = (2x² - 4x + 1)⁶⁰؟",
       "options": [
         "60(2x² - 4x + 1)⁵⁹",
         "60(2x² - 4x + 1)⁵⁹ · (4x - 4)",
         "60(4x - 4)⁵⁹",
         "(2x² - 4x + 1)⁵⁹ · (4x - 4)"
       ],
+      "optionsAr": [
+        "60(2x² - 4x + 1)⁵⁹",
+        "60(2x² - 4x + 1)⁵⁹ · (4x - 4)",
+        "60(4x - 4)⁵⁹",
+        "(2x² - 4x + 1)⁵⁹ · (4x - 4)"
+      ],
       "answer": 1,
-      "explain": "بقاعدة السلسلة للقوى: ننزل 60 ونطرح 1 من الأس ثم نضرب في مشتقة الداخل (4x - 4).",
+      "explain": "By the power chain rule: bring down 60, decrease the exponent by 1, and multiply by the inner derivative (4x - 4).",
+      "explainAr": "بقاعدة السلسلة للقوى: ننزل 60 ونطرح 1 من الأس ثم نضرب في مشتقة الداخل (4x - 4).",
       "whyWrong": {
-        "0": "نسيان الضرب في مشتقة ما داخل القوس (4x - 4).",
-        "2": "ما داخل القوس المرفوع للأس 59 يبقى كما هو دون اشتقاقه داخله.",
-        "3": "نسيان المعامل 60."
+        "0": "Forgot to multiply by the inner derivative (4x - 4).",
+        "2": "The expression inside the 59th power stays unchanged.",
+        "3": "Forgot the coefficient 60."
       },
       "src": { "file": "calculus1-f04", "page": 10 }
     },
     {
       "id": "l05-q02",
       "type": "mcq",
-      "q": "ما مشتقة الدالة y = 1 / (2x⁵ - 7)³؟",
+      "q": "What is the derivative of y = 1 / (2x⁵ - 7)³?",
+      "qAr": "ما مشتقة الدالة y = 1 / (2x⁵ - 7)³؟",
       "options": [
         "-30x⁴ / (2x⁵ - 7)⁴",
         "-3 / (2x⁵ - 7)⁴",
         "30x⁴ / (2x⁵ - 7)⁴",
         "-30x⁴ / (2x⁵ - 7)²"
       ],
+      "optionsAr": [
+        "-30x⁴ / (2x⁵ - 7)⁴",
+        "-3 / (2x⁵ - 7)⁴",
+        "30x⁴ / (2x⁵ - 7)⁴",
+        "-30x⁴ / (2x⁵ - 7)²"
+      ],
       "answer": 0,
-      "explain": "نكتبها (2x⁵ - 7)⁻³، فمشتقتها -3(2x⁵ - 7)⁻⁴ · (10x⁴) = -30x⁴ / (2x⁵ - 7)⁴.",
+      "explain": "Rewrite as (2x⁵ - 7)⁻³; its derivative is -3(2x⁵ - 7)⁻⁴ · (10x⁴) = -30x⁴ / (2x⁵ - 7)⁴.",
+      "explainAr": "نكتبها (2x⁵ - 7)⁻³، فمشتقتها -3(2x⁵ - 7)⁻⁴ · (10x⁴) = -30x⁴ / (2x⁵ - 7)⁴.",
       "whyWrong": {
-        "1": "نسيان الضرب في مشتقة الداخل 10x⁴.",
-        "2": "الأس السالب -3 يعطي إشارة سالبة في البسط.",
-        "3": "عند طرح 1 من -3 يصبح الأس -4 وليس -2."
+        "1": "Forgot to multiply by the inner derivative 10x⁴.",
+        "2": "The negative exponent -3 produces a negative sign in the numerator.",
+        "3": "Subtracting 1 from -3 gives -4, not -2."
       },
       "src": { "file": "calculus1-f04", "page": 11 }
     },
     {
       "id": "l05-q03",
       "type": "mcq",
-      "q": "ما المشتقة الثالثة d³y/dx³ للدالة y = sin(2x)؟",
+      "q": "What is the third derivative d³y/dx³ of y = sin(2x)?",
+      "qAr": "ما المشتقة الثالثة d³y/dx³ للدالة y = sin(2x)؟",
       "options": ["8 cos(2x)", "-8 cos(2x)", "-8 sin(2x)", "4 sin(2x)"],
+      "optionsAr": ["8 cos(2x)", "-8 cos(2x)", "-8 sin(2x)", "4 sin(2x)"],
       "answer": 1,
-      "explain": "y' = 2 cos(2x)، ثم y'' = -4 sin(2x)، ثم y''' = -8 cos(2x).",
+      "explain": "y' = 2 cos(2x), then y'' = -4 sin(2x), then y''' = -8 cos(2x).",
+      "explainAr": "y' = 2 cos(2x)، ثم y'' = -4 sin(2x)، ثم y''' = -8 cos(2x).",
       "whyWrong": {
-        "0": "الإشارة سالبة لأن مشتقة -4 sin(2x) هي -8 cos(2x).",
-        "2": "مشتقة sin هي cos وليست sin.",
-        "3": "المعامل يتضاعف ×2 في كل مرة ليصل إلى 8."
+        "0": "The sign is negative because D_x[-4 sin(2x)] = -8 cos(2x).",
+        "2": "The derivative of sin is cos, not sin.",
+        "3": "Each differentiation multiplies the coefficient by 2, reaching 8."
       },
       "src": { "file": "calculus1-f04", "page": 12 }
     },
     {
       "id": "l05-q04",
       "type": "mcq",
-      "q": "ما قيمة dy/dx للمعادلة الضمنية x² - y² = 0 (من حل المذكرة ص128)؟",
+      "q": "What is dy/dx for the implicit equation x² - y² = 0 (Notebook Solutions p. 128)?",
+      "qAr": "ما قيمة dy/dx للمعادلة الضمنية x² - y² = 0 (من حل المذكرة ص128)؟",
       "options": ["x / y", "-x / y", "y / x", "2x / y"],
+      "optionsAr": ["x / y", "-x / y", "y / x", "2x / y"],
       "answer": 0,
-      "explain": "باشتقاق الطرفين: 2x - 2y·y' = 0 ⇒ 2y·y' = 2x ⇒ y' = x/y.",
+      "explain": "Differentiating both sides: 2x - 2y·y' = 0 ⇒ 2y·y' = 2x ⇒ y' = x/y.",
+      "explainAr": "باشتقاق الطرفين: 2x - 2y·y' = 0 ⇒ 2y·y' = 2x ⇒ y' = x/y.",
       "whyWrong": {
-        "1": "إشارة -2y·y' تصبح موجبة عند نقلها للطرف الآخر.",
-        "2": "المقام هو y وليس x.",
-        "3": "العدد 2 يُختصر من البسط والمقام."
+        "1": "Moving -2y·y' to the other side makes it positive.",
+        "2": "The denominator is y, not x.",
+        "3": "The factor 2 cancels from numerator and denominator."
       },
       "src": { "file": "calculus1-f03", "page": 128 }
     },
     {
       "id": "l05-q05",
       "type": "mcq",
-      "q": "ما مشتقة الدالة y = 2x^(5/3) + √(x² + 1)؟",
+      "q": "What is the derivative of y = 2x^(5/3) + √(x² + 1)?",
+      "qAr": "ما مشتقة الدالة y = 2x^(5/3) + √(x² + 1)؟",
       "options": [
         "(10/3)x^(2/3) + x / √(x² + 1)",
         "(10/3)x^(2/3) + 1 / (2√(x² + 1))",
         "(5/3)x^(2/3) + x / √(x² + 1)",
         "(10/3)x^(8/3) + 2x / √(x² + 1)"
       ],
+      "optionsAr": [
+        "(10/3)x^(2/3) + x / √(x² + 1)",
+        "(10/3)x^(2/3) + 1 / (2√(x² + 1))",
+        "(5/3)x^(2/3) + x / √(x² + 1)",
+        "(10/3)x^(8/3) + 2x / √(x² + 1)"
+      ],
       "answer": 0,
-      "explain": "الحد الأول: 2·(5/3)x^(5/3 - 1) = (10/3)x^(2/3)، والحد الثاني: 2x / (2√(x²+1)) = x / √(x²+1).",
+      "explain": "First term: 2·(5/3)x^(5/3 - 1) = (10/3)x^(2/3); second term: 2x / (2√(x²+1)) = x / √(x²+1).",
+      "explainAr": "الحد الأول: 2·(5/3)x^(5/3 - 1) = (10/3)x^(2/3)، والحد الثاني: 2x / (2√(x²+1)) = x / √(x²+1).",
       "whyWrong": {
-        "1": "نسيان الضرب في مشتقة ما تحت الجذر 2x.",
-        "2": "نسيان ضرب الكسر 5/3 في المعامل 2.",
-        "3": "في الاشتقاق نطرح 1 من الأس (5/3 - 1 = 2/3) ولا نضيف 1."
+        "1": "Forgot to multiply by the inner derivative 2x.",
+        "2": "Forgot to multiply 5/3 by the coefficient 2.",
+        "3": "Subtract 1 from the exponent (5/3 - 1 = 2/3), do not add 1."
       },
       "src": { "file": "calculus1-f04", "page": 15 }
     },
     {
       "id": "l05-q06",
       "type": "mcq",
-      "q": "ما الصيغة الصحيحة لمشتقة sec(u) بقاعدة السلسلة؟",
+      "q": "What is the correct formula for the derivative of sec(u) by the chain rule?",
+      "qAr": "ما الصيغة الصحيحة لمشتقة sec(u) بقاعدة السلسلة؟",
       "options": [
         "sec(u) · tan(u) · u'",
         "sec(u)·u' · tan(u)·u'",
         "-sec(u) · tan(u) · u'",
         "sec²(u) · u'"
       ],
+      "optionsAr": [
+        "sec(u) · tan(u) · u'",
+        "sec(u)·u' · tan(u)·u'",
+        "-sec(u) · tan(u) · u'",
+        "sec²(u) · u'"
+      ],
       "answer": 0,
-      "explain": "وفق قاعدة السلسلة نشتق الدالة الخارجية sec(u) → sec(u)tan(u) ونضرب في u' مرة واحدة فقط.",
+      "explain": "By the chain rule, differentiate the outer function sec(u) → sec(u)tan(u) and multiply by u' once only.",
+      "explainAr": "وفق قاعدة السلسلة نشتق الدالة الخارجية sec(u) → sec(u)tan(u) ونضرب في u' مرة واحدة فقط.",
       "whyWrong": {
-        "1": "هذا هو السهو الكتابي الوارد في ملخص القوانين ص3 حيث كُرّر u' مرتين.",
-        "2": "مشتقة sec موجبة وليست سالبة.",
-        "3": "sec²(u)·u' هي مشتقة tan(u)."
+        "1": "This is the typographical error in Formula Summary p. 3 where u' was repeated twice.",
+        "2": "The derivative of sec is positive, not negative.",
+        "3": "sec²(u)·u' is the derivative of tan(u)."
       },
       "src": [
         { "file": "calculus1-f04", "page": 8 },
@@ -329,87 +414,101 @@
     {
       "id": "l05-q07",
       "type": "tf",
-      "q": "إذا كانت f(x) كثيرة حدود من الدرجة السادسة، فإن مشتقتها السابعة f⁽⁷⁾(x) تساوي صفراً.",
+      "q": "If f(x) is a degree-6 polynomial, then its seventh derivative f⁽⁷⁾(x) equals 0.",
+      "qAr": "إذا كانت f(x) كثيرة حدود من الدرجة السادسة، فإن مشتقتها السابعة f⁽⁷⁾(x) تساوي صفراً.",
       "answer": true,
-      "explain": "صحيح؛ عندما تكون رتبة المشتقة أكبر من درجة كثيرة الحدود يكون الناتج صفراً دائماً.",
-      "whyWrong": {
-        "false": "المشتقة السادسة تعطي عدداً ثابتاً، وعند اشتقاقه مرة سابعة ينتج 0."
-      },
+      "explain": "True; whenever the derivative order exceeds the degree of a polynomial, the derivative is identically 0.",
+      "explainAr": "صحيح؛ عندما تكون رتبة المشتقة أكبر من درجة كثيرة الحدود يكون الناتج صفراً دائماً.",
+      "whyWrong": "The 6th derivative is a constant, and differentiating that constant a 7th time yields 0.",
       "src": { "file": "calculus1-f06", "page": 4 }
     },
     {
       "id": "l05-q08",
       "type": "tf",
-      "q": "مشتقة الدالة y = sin(2x) هي cos(2x).",
+      "q": "The derivative of y = sin(2x) is cos(2x).",
+      "qAr": "مشتقة الدالة y = sin(2x) هي cos(2x).",
       "answer": false,
-      "explain": "خطأ؛ يجب الضرب في مشتقة الزاوية 2x وهي 2، فيكون الناتج 2 cos(2x).",
-      "whyWrong": {
-        "true": "تم إهمال قاعدة السلسلة ونسيان الضرب في مشتقة الزاوية 2."
-      },
+      "explain": "False; you must multiply by the derivative of the angle 2x, which is 2, giving 2 cos(2x).",
+      "explainAr": "خطأ؛ يجب الضرب في مشتقة الزاوية 2x وهي 2، فيكون الناتج 2 cos(2x).",
+      "whyWrong": "The chain rule factor of 2 (the derivative of 2x) was omitted.",
       "src": { "file": "calculus1-f04", "page": 11 }
     },
     {
       "id": "l05-q09",
       "type": "fill",
-      "q": "مشتقة الدالة y = cos(u) بقاعدة السلسلة هي ____.",
+      "q": "By the chain rule, the derivative of y = cos(u) is ____.",
+      "qAr": "مشتقة الدالة y = cos(u) بقاعدة السلسلة هي ____.",
       "answers": ["-sin(u)·u'", "-sin(u) u'", "-u' sin(u)", "-u'·sin(u)"],
-      "explain": "نشتق cos(u) إلى -sin(u) ثم نضرب في مشتقة الزاوية u'.",
+      "explain": "Differentiate cos(u) to -sin(u) and multiply by the derivative of the angle u'.",
+      "explainAr": "نشتق cos(u) إلى -sin(u) ثم نضرب في مشتقة الزاوية u'.",
       "src": { "file": "calculus1-f06", "page": 4 }
     },
     {
       "id": "l05-q10",
       "type": "fill",
-      "q": "في المعادلة الضمنية 4x²y - 3y = x³ - 1، تكون y' = (3x² - 8xy) / (____).",
+      "q": "For the implicit equation 4x²y - 3y = x³ - 1, we obtain y' = (3x² - 8xy) / (____).",
+      "qAr": "في المعادلة الضمنية 4x²y - 3y = x³ - 1، تكون y' = (3x² - 8xy) / (____).",
       "answers": ["4x² - 3", "4x^2 - 3"],
-      "explain": "بعد الاشتقاق 8xy + 4x²y' - 3y' = 3x²، نخرج y' عاملاً مشتركاً فيكون معامله (4x² - 3).",
+      "explain": "From 8xy + 4x²y' - 3y' = 3x², factoring out y' gives coefficient (4x² - 3).",
+      "explainAr": "بعد الاشتقاق 8xy + 4x²y' - 3y' = 3x²، نخرج y' عاملاً مشتركاً فيكون معامله (4x² - 3).",
       "src": { "file": "calculus1-f04", "page": 14 }
     },
     {
       "id": "l05-q11",
       "type": "match",
-      "q": "طابق كل دالة بمشتقتها وفق قاعدة السلسلة:",
+      "q": "Match each composite function with its chain-rule derivative:",
+      "qAr": "طابق كل دالة بمشتقتها وفق قاعدة السلسلة:",
       "pairs": [
         { "left": "[u(x)]ⁿ", "right": "n·[u(x)]ⁿ⁻¹ · u'(x)" },
         { "left": "√(u(x))", "right": "u'(x) / (2√(u(x)))" },
         { "left": "tan(u)", "right": "sec²(u) · u'" },
         { "left": "csc(u)", "right": "-csc(u) · cot(u) · u'" }
       ],
-      "explain": "كل قاعدة سلسلة تضرب مشتقة الدالة الخارجية في u'.",
+      "explain": "Every chain-rule formula multiplies the outer derivative by u'.",
+      "explainAr": "كل قاعدة سلسلة تضرب مشتقة الدالة الخارجية في u'.",
       "src": { "file": "calculus1-f06", "page": 4 }
     },
     {
       "id": "l05-q12",
       "type": "order",
-      "q": "رتّب خطوات إيجاد y' للمعادلة الضمنية 4x²y - 3y = x³ - 1:",
+      "q": "Arrange the steps to find y' for the implicit equation 4x²y - 3y = x³ - 1:",
+      "qAr": "رتّب خطوات إيجاد y' للمعادلة الضمنية 4x²y - 3y = x³ - 1:",
       "items": [
-        "اشتقاق الطرفين بالنسبة إلى x مع تطبيق قاعدة الضرب على 4x²y: 8xy + 4x²y' - 3y' = 3x²",
-        "عزل الحدود المحتوية على y' في طرف واحد: 4x²y' - 3y' = 3x² - 8xy",
-        "إخراج y' عاملاً مشتركاً: (4x² - 3) y' = 3x² - 8xy",
-        "القسمة على (4x² - 3) للحصول على y' = (3x² - 8xy) / (4x² - 3)"
+        "Differentiate both sides w.r.t. x using the product rule on 4x²y: 8xy + 4x²y' - 3y' = 3x²",
+        "Isolate terms containing y' on one side: 4x²y' - 3y' = 3x² - 8xy",
+        "Factor out y': (4x² - 3) y' = 3x² - 8xy",
+        "Divide by (4x² - 3) to get y' = (3x² - 8xy) / (4x² - 3)"
       ],
-      "explain": "هذا هو الترتيب القياسي المعتمد لحل أي مسألة اشتقاق ضمني.",
+      "explain": "This is the standard workflow for solving any implicit differentiation problem.",
+      "explainAr": "هذا هو الترتيب القياسي المعتمد لحل أي مسألة اشتقاق ضمني.",
       "src": { "file": "calculus1-f04", "page": 14 }
     },
     {
       "id": "l05-q13",
       "type": "short",
-      "q": "لماذا نضرب في y' (أو dy/dx) عند اشتقاق أي حد يحتوي على y في الاشتقاق الضمني؟",
-      "answer": "لأن y يُعامل كدالة ضمنية في المتغير المستقل x، فبتطبيق قاعدة السلسلة تكون مشتقة yⁿ بالنسبة إلى x هي n·yⁿ⁻¹·(dy/dx).",
-      "keywords": ["دالة", "قاعدة السلسلة", "x", "dy/dx", "y'"],
-      "explain": "الاشتقاق الضمني هو تطبيق مباشر لقاعدة السلسلة باعتبار y = y(x).",
+      "q": "Why do we multiply by y' (or dy/dx) when differentiating any term containing y in implicit differentiation?",
+      "qAr": "لماذا نضرب في y' (أو dy/dx) عند اشتقاق أي حد يحتوي على y في الاشتقاق الضمني؟",
+      "answer": "Because y is treated as an implicit function of x; by the chain rule, D_x(yⁿ) = n·yⁿ⁻¹·(dy/dx).",
+      "answerAr": "لأن y يُعامل كدالة ضمنية في المتغير المستقل x، فبتطبيق قاعدة السلسلة تكون مشتقة yⁿ بالنسبة إلى x هي n·yⁿ⁻¹·(dy/dx).",
+      "keywords": ["function", "chain rule", "x", "dy/dx", "y'"],
+      "explain": "Implicit differentiation is a direct application of the chain rule viewing y = y(x).",
+      "explainAr": "الاشتقاق الضمني هو تطبيق مباشر لقاعدة السلسلة باعتبار y = y(x).",
       "src": { "file": "calculus1-f04", "page": 14 }
     },
     {
       "id": "l05-q14",
       "type": "mcq",
-      "q": "للمعادلة الضمنية 9x² + 4y² = 36 (مشتقتها 18x + 8y·y' = 0 من حل المذكرة ص128)، ما قيمة dy/dx؟",
+      "q": "For the implicit equation 9x² + 4y² = 36 (whose derivative is 18x + 8y·y' = 0, Notebook Solutions p. 128), what is dy/dx?",
+      "qAr": "للمعادلة الضمنية 9x² + 4y² = 36 (مشتقتها 18x + 8y·y' = 0 من حل المذكرة ص128)، ما قيمة dy/dx؟",
       "options": ["-9x / (4y)", "9x / (4y)", "-4y / (9x)", "-18x / y"],
+      "optionsAr": ["-9x / (4y)", "9x / (4y)", "-4y / (9x)", "-18x / y"],
       "answer": 0,
       "explain": "18x + 8y·y' = 0 ⇒ y' = -18x / (8y) = -9x / (4y).",
+      "explainAr": "18x + 8y·y' = 0 ⇒ y' = -18x / (8y) = -9x / (4y).",
       "whyWrong": {
-        "1": "عند نقل 18x للطرف الآخر تصبح سالبة.",
-        "2": "تم عكس البسط والمقام.",
-        "3": "تم نسيان المعامل 8 وتبسيط الكسر."
+        "1": "Moving 18x to the other side makes it negative.",
+        "2": "Numerator and denominator are inverted.",
+        "3": "Forgot the factor 8 and simplification."
       },
       "src": { "file": "calculus1-f03", "page": 128 }
     }

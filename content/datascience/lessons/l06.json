@@ -1,11 +1,13 @@
 {
   "id": "l06",
   "subjectId": "datascience",
-  "title": "تصميم بنية بيانات جيدة - المحاضرة 6",
+  "title": "Lecture 6: Designing Good Data Architecture",
+  "ar": "تصميم بنية بيانات جيدة - المحاضرة 6",
   "intro": [
     {
       "type": "p",
-      "text": "تُعدّ **بنية البيانات الجيدة (Good Data Architecture)** ضرورية لأي مؤسسة تسعى إلى إدارة بياناتها واستخدامها بفاعلية؛ فهي ترفع جودة البيانات وتزيد الكفاءة التشغيلية وتدعم اتخاذ قرارات أسرع وأكثر استنارة.",
+      "text": "**Good Data Architecture** is essential for any organization seeking to manage and utilize its data effectively; it improves data quality, increases operational efficiency, and supports faster, more informed decision-making.",
+      "ar": "تُعدّ **بنية البيانات الجيدة (Good Data Architecture)** ضرورية لأي مؤسسة تسعى إلى إدارة بياناتها واستخدامها بفاعلية؛ فهي ترفع جودة البيانات وتزيد الكفاءة التشغيلية وتدعم اتخاذ قرارات أسرع وأكثر استنارة.",
       "src": [
         { "file": "datascience-f35", "page": 1 },
         { "file": "datascience-f02", "page": 122 }
@@ -13,7 +15,8 @@
     },
     {
       "type": "p",
-      "text": "تغطّي هذه المحاضرة فوائد بنية البيانات الجيدة، ومقارنة بين **أساليب بنية البيانات الثلاثة** (المركزية واللامركزية والهجينة)، و**خطوات التصميم الجيد** (فهم المتطلبات، إشراك أصحاب المصلحة، التخطيط للقابلية للتوسع)، ثم **التحديات الرئيسية** وأبرز **الاتجاهات المستقبلية** (الذكاء الاصطناعي، التعلّم الآلي، وإدارة البيانات السحابية).",
+      "text": "This lecture covers the benefits of good data architecture, a comparison of the **three data architecture approaches** (Centralized, Decentralized, and Hybrid), the **steps for designing good architecture** (understanding requirements, involving stakeholders, and planning for scalability), the **key challenges**, and major **future trends** (Artificial Intelligence, Machine Learning, and Cloud-Based Data Management).",
+      "ar": "تغطّي هذه المحاضرة فوائد بنية البيانات الجيدة، ومقارنة بين **أساليب بنية البيانات الثلاثة** (المركزية واللامركزية والهجينة)، و**خطوات التصميم الجيد** (فهم المتطلبات، إشراك أصحاب المصلحة، التخطيط للقابلية للتوسع)، ثم **التحديات الرئيسية** وأبرز **الاتجاهات المستقبلية** (الذكاء الاصطناعي، التعلّم الآلي، وإدارة البيانات السحابية).",
       "src": [
         { "file": "datascience-f35", "page": "1-13" },
         { "file": "datascience-f02", "page": "122-134" }
@@ -23,15 +26,21 @@
   "sections": [
     {
       "id": "s1",
-      "title": "فوائد البنية الجيدة وأساليب بنية البيانات الثلاثة",
+      "title": "Benefits of Good Architecture and the Three Data Architecture Approaches",
+      "ar": "فوائد البنية الجيدة وأساليب بنية البيانات الثلاثة",
       "blocks": [
         {
           "type": "h",
-          "text": "فوائد تصميم بنية بيانات جيدة"
+          "text": "Benefits of Designing Good Data Architecture",
+          "ar": "فوائد تصميم بنية بيانات جيدة"
         },
         {
           "type": "list",
           "items": [
+            "**Improved Data Quality:** Organizing data in a logical, consistent manner ensures it is accurate and up to date, leading to better decisions.",
+            "**Increased Efficiency:** When data is well-organized and easily accessible, employees spend less time searching for information and more time analyzing it—leading to faster, more informed decisions, higher productivity, and cost savings."
+          ],
+          "itemsAr": [
             "**تحسين جودة البيانات (Improved Data Quality):** تنظيم البيانات بطريقة منطقية ومتسقة يضمن دقتها وحداثتها، مما يؤدي إلى اتخاذ قرارات أفضل.",
             "**زيادة الكفاءة (Increased Efficiency):** عندما تكون البيانات منظّمة وسهلة الوصول، يقضي الموظفون وقتاً أقل في البحث عن المعلومات ووقتاً أكبر في تحليلها؛ مما يؤدي إلى قرارات أسرع وأكثر استنارة، وزيادة الإنتاجية، وتوفير التكاليف."
           ],
@@ -42,45 +51,51 @@
         },
         {
           "type": "h",
-          "text": "أساليب بنية البيانات (Data Architecture Approaches)"
+          "text": "Data Architecture Approaches",
+          "ar": "أساليب بنية البيانات (Data Architecture Approaches)"
         },
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة بين البنية المركزية واللامركزية والهجينة",
-          "columns": ["البنية المركزية (Centralized)", "البنية اللامركزية (Decentralized)", "البنية الهجينة (Hybrid)"],
+          "title": "Comparison of Centralized, Decentralized, and Hybrid Architectures",
+          "titleAr": "مقارنة بين البنية المركزية واللامركزية والهجينة",
+          "columns": ["Centralized Architecture", "Decentralized Architecture", "Hybrid Architecture"],
           "rows": [
             {
-              "label": "المفهوم",
+              "label": "Concept",
               "cells": [
-                "قاعدة بيانات مركزية واحدة يديرها فريق تقنية معلومات مركزي.",
-                "قواعد بيانات متعددة تديرها فرق أو أقسام مختلفة داخل المؤسسة.",
-                "مزيج من إدارة البيانات المركزية واللامركزية معاً."
-              ]
+                "A single central database managed by a central IT team.",
+                "Multiple databases managed by different teams or departments within the organization.",
+                "A combination of both centralized and decentralized data management."
+              ],
+              "ar": "المفهوم: قاعدة مركزية واحدة (المركزية)، قواعد متعددة لفرق مختلفة (اللامركزية)، مزيج منهما (الهجينة)."
             },
             {
-              "label": "الاستخدام الشائع",
+              "label": "Common Use",
               "cells": [
-                "المؤسسات الكبيرة التي تحتاج رقابة وإدارة صارمة للبيانات.",
-                "المؤسسات الأصغر التي تحتاج مرونة واستقلالية (Autonomy) أكبر.",
-                "المؤسسات التي تحتاج قابلية التوسع والكفاءة (مركزي) مع المرونة والرشاقة (لامركزي)."
-              ]
+                "Large organizations requiring strict control and management of data.",
+                "Smaller organizations requiring greater flexibility and autonomy.",
+                "Organizations needing scalability and efficiency (centralized) alongside flexibility and agility (decentralized)."
+              ],
+              "ar": "الاستخدام الشائع: المؤسسات الكبيرة (مركزية)، المؤسسات الأصغر (لامركزية)، المؤسسات التي تجمع بين التوسع والمرونة (هجينة)."
             },
             {
-              "label": "المزايا",
+              "label": "Advantages",
               "cells": [
-                "تحسين أمن البيانات وسهولة إدارتها.",
-                "سرعة اتخاذ القرار، رشاقة أعلى (Agility)، وأقل تكلفة لعدم الحاجة لاستثمار ضخم في البنية.",
-                "تحسين استراتيجية البيانات حسب الحاجة (مثلاً: مركزي للبيانات الأساسية، ولامركزي للبيانات الأقل أهمية أو كثيرة التحديث)."
-              ]
+                "Improved data security and easier management.",
+                "Faster decision-making, higher agility, and lower cost since no massive infrastructure investment is needed.",
+                "Optimizes data strategy by need (e.g., centralized for core data, decentralized for less critical or frequently updated data)."
+              ],
+              "ar": "المزايا: أمن وإدارة أسهل (مركزية)؛ قرار أسرع ورشاقة وتكلفة أقل (لامركزية)؛ تخصيص الاستراتيجية حسب الحاجة (هجينة)."
             },
             {
-              "label": "العيوب",
+              "label": "Disadvantages",
               "cells": [
-                "قد تنشئ جزراً معزولة للبيانات (Data Silos) وتكون أقل مرونة.",
-                "قد تؤدي لتناقض البيانات (Inconsistencies) وتكرارها (Duplication)، وإدارتها وصيانتها أعقد لتطلّبها تنسيقاً بين فرق وأنظمة متعددة.",
-                "قد تؤدي لزيادة التعقيد واحتمال تناقض البيانات إذا لم تُدَر بشكل صحيح."
-              ]
+                "Can create data silos and be less flexible.",
+                "Can lead to data inconsistencies and duplication, and is harder to manage and maintain due to coordination across multiple teams and systems.",
+                "Can increase complexity and risk data inconsistencies if not managed properly."
+              ],
+              "ar": "العيوب: جزر بيانات ومرونة أقل (مركزية)؛ تناقض وتكرار وتعقيد تنسيق (لامركزية)؛ تعقيد واحتمال تناقض إن لم تُدَر جيداً (هجينة)."
             }
           ],
           "src": [
@@ -90,9 +105,11 @@
         },
         {
           "type": "example",
-          "title": "تطبيق البنية الهجينة (Hybrid Architecture)",
-          "text": "قد تختار مؤسسة استخدام **الأسلوب المركزي** لإدارة **بيانات الأعمال الأساسية (Core Business Data)** لضمان الرقابة والكفاءة، بينما تستخدم **الأسلوب اللامركزي** لإدارة **البيانات الأقل أهمية أو التي تتطلّب تحديثات متكررة** لتحقيق المرونة والسرعة.",
-          "explain": "هذا المثال يوضّح كيف تتيح البنية الهجينة تخصيص استراتيجية إدارة البيانات وفقاً لاحتياجات كل نوع من البيانات.",
+          "title": "Applying Hybrid Architecture",
+          "text": "An organization may choose a **centralized approach** to manage **core business data** for control and efficiency, while using a **decentralized approach** for **less critical data or data requiring frequent updates** to gain flexibility and speed.",
+          "ar": "قد تختار مؤسسة استخدام **الأسلوب المركزي** لإدارة **بيانات الأعمال الأساسية (Core Business Data)** لضمان الرقابة والكفاءة، بينما تستخدم **الأسلوب اللامركزي** لإدارة **البيانات الأقل أهمية أو التي تتطلّب تحديثات متكررة** لتحقيق المرونة والسرعة.",
+          "explain": "This example illustrates how hybrid architecture allows organizations to tailor their data management strategy to the needs of each type of data.",
+          "explainAr": "هذا المثال يوضّح كيف تتيح البنية الهجينة تخصيص استراتيجية إدارة البيانات وفقاً لاحتياجات كل نوع من البيانات.",
           "src": [
             { "file": "datascience-f35", "page": 4 },
             { "file": "datascience-f02", "page": 125 }
@@ -105,8 +122,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي أسلوب لبنية البيانات يتضمّن قواعد بيانات متعددة تديرها فرق أو أقسام مختلفة داخل المؤسسة؟",
+          "q": "Which data architecture approach involves multiple databases managed by different teams or departments within an organization?",
+          "qAr": "أي أسلوب لبنية البيانات يتضمّن قواعد بيانات متعددة تديرها فرق أو أقسام مختلفة داخل المؤسسة؟",
           "options": [
+            "Decentralized Architecture",
+            "Centralized Architecture",
+            "Hybrid Architecture",
+            "All of the above"
+          ],
+          "optionsAr": [
             "البنية اللامركزية (Decentralized)",
             "البنية المركزية (Centralized)",
             "البنية الهجينة (Hybrid)",
@@ -114,11 +138,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "المركزية تستخدم قاعدة بيانات واحدة يديرها فريق تقنية مركزي.",
-            "2": "الهجينة تمزج بين المركزي واللامركزي.",
-            "3": "الوصف خاص بالبنية اللامركزية فقط."
+            "1": "Centralized architecture uses a single database managed by a central IT team.",
+            "2": "Hybrid architecture combines centralized and decentralized approaches.",
+            "3": "This description applies specifically to decentralized architecture."
           },
-          "explain": "البنية اللامركزية تتضمّن عدة قواعد بيانات تديرها فرق وأقسام مختلفة.",
+          "explain": "Decentralized architecture involves multiple databases managed by different teams or departments.",
+          "explainAr": "البنية اللامركزية تتضمّن عدة قواعد بيانات تديرها فرق وأقسام مختلفة.",
           "origin": "exam",
           "src": [
             { "file": "datascience-f39", "page": "5-6" },
@@ -130,10 +155,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "البنية اللامركزية مخصّصة للمؤسسات الكبيرة وتتميز بسهولة إدارتها.",
+          "q": "Decentralized architecture is designed for large organizations and is characterized by easy management.",
+          "qAr": "البنية اللامركزية مخصّصة للمؤسسات الكبيرة وتتميز بسهولة إدارتها.",
           "answer": false,
-          "whyWrong": "البنية اللامركزية تُستخدم عادةً في المؤسسات الأصغر، وإدارتها وصيانتها أكثر تعقيداً لتطلّبها تنسيقاً بين عدة فرق وأنظمة.",
-          "explain": "ورد هذا السؤال في اختبار منتصف الفصل: المؤسسات الكبيرة والإدارة الأسهل من سمات البنية المركزية وليس اللامركزية.",
+          "whyWrong": "Decentralized architecture is typically used in smaller organizations, and managing and maintaining it is more complex because it requires coordination across multiple teams and systems.",
+          "explain": "This question appeared on the Midterm exam: large organizations and easier management are characteristics of centralized architecture, not decentralized.",
+          "explainAr": "ورد هذا السؤال في اختبار منتصف الفصل: المؤسسات الكبيرة والإدارة الأسهل من سمات البنية المركزية وليس اللامركزية.",
           "origin": "exam",
           "src": [
             { "file": "datascience-f01", "page": 8 },
@@ -144,11 +171,13 @@
     },
     {
       "id": "s2",
-      "title": "خطوات تصميم بنية بيانات جيدة",
+      "title": "Steps for Designing Good Data Architecture",
+      "ar": "خطوات تصميم بنية بيانات جيدة",
       "blocks": [
         {
           "type": "p",
-          "text": "لتصميم بنية بيانات جيدة تُمكّن المؤسسة من إدارة بياناتها واستخدامها بفاعلية، تحدّد المحاضرة **ثلاث خطوات رئيسية** متكاملة:",
+          "text": "To design a good data architecture that enables an organization to manage and use its data effectively, the lecture outlines **three interconnected core steps**:",
+          "ar": "لتصميم بنية بيانات جيدة تُمكّن المؤسسة من إدارة بياناتها واستخدامها بفاعلية، تحدّد المحاضرة **ثلاث خطوات رئيسية** متكاملة:",
           "src": [
             { "file": "datascience-f35", "page": 5 },
             { "file": "datascience-f02", "page": 126 }
@@ -157,19 +186,23 @@
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "الخطوات الثلاث لتصميم بنية بيانات جيدة",
+          "title": "The Three Steps for Designing Good Data Architecture",
+          "titleAr": "الخطوات الثلاث لتصميم بنية بيانات جيدة",
           "steps": [
             {
-              "label": "1. فهم متطلبات البيانات (Understand Data Requirements)",
-              "detail": "تحديد أنواع البيانات ومصادرها، بالبدء بتحديد الأهداف التجارية، ومراعاة احتياجات أصحاب المصلحة (التنفيذيين والمحللين والتشغيليين)، وتقييم جودة المصادر الحالية."
+              "label": "1. Understand Data Requirements",
+              "detail": "Identify data types and sources by starting with business goals, considering stakeholder needs (executives, analysts, operational staff), and evaluating the quality of existing sources.",
+              "ar": "1. فهم متطلبات البيانات: تحديد أنواع البيانات ومصادرها بالبدء بالأهداف التجارية ومراعاة احتياجات أصحاب المصلحة وتقييم جودة المصادر الحالية."
             },
             {
-              "label": "2. إشراك أصحاب المصلحة (Involve Stakeholders)",
-              "detail": "إشراك مستخدمي الأعمال وفريق التقنية والتنفيذيين مبكراً لضمان أخذ كل وجهات النظر، وبناء القبول والدعم (Buy-in and Support) للحل النهائي، ومواءمة البنية مع أهداف المؤسسة."
+              "label": "2. Involve Stakeholders",
+              "detail": "Engage business users, IT staff, and executives early to ensure all perspectives are heard, build buy-in and support for the final solution, and align architecture with organizational goals.",
+              "ar": "2. إشراك أصحاب المصلحة: إشراك مستخدمي الأعمال وفريق التقنية والتنفيذيين مبكراً لضمان أخذ كل وجهات النظر وبناء القبول والدعم."
             },
             {
-              "label": "3. التخطيط للقابلية للتوسع (Plan for Scalability)",
-              "detail": "توقّع النمو المستقبلي منذ البداية عبر نماذج بيانات مرنة، وعتاد وبرمجيات قابلة للتوسع، وقدرات التكرار الاحتياطي (Redundancy) والتحويل التلقائي عند الفشل (Failover) دون التضحية بالأداء أو الدقة."
+              "label": "3. Plan for Scalability",
+              "detail": "Anticipate future growth from the outset using flexible data models, scalable hardware/software, and redundancy and failover capabilities without sacrificing performance or accuracy.",
+              "ar": "3. التخطيط للقابلية للتوسع: توقّع النمو المستقبلي منذ البداية عبر نماذج مرنة وعتاد وبرمجيات قابلة للتوسع وقدرات التكرار الاحتياطي والتحويل عند الفشل."
             }
           ],
           "src": [
@@ -180,6 +213,12 @@
         {
           "type": "list",
           "items": [
+            "**Risk of not understanding requirements:** Organizations risk collecting irrelevant or inaccurate data, leading to poor decisions and wasted resources.",
+            "**Where to start:** Begin by identifying **business goals and objectives** to determine which data is most relevant to operations.",
+            "**Who are the stakeholders?** Everyone with a direct stake in the data, such as **Business Users**, **IT Staff**, and **Executives**.",
+            "**Scalability from the outset:** Ensures the architecture remains effective and efficient over time and can absorb growing data volumes without losing performance or accuracy."
+          ],
+          "itemsAr": [
             "**خطر غياب فهم المتطلبات:** تخاطر المؤسسة بجمع بيانات غير ذات صلة أو غير دقيقة، مما يؤدي إلى قرارات ضعيفة وهدر للموارد.",
             "**البدء في فهم المتطلبات:** يجب البدء بتحديد **الأهداف والغايات التجارية (Business Goals and Objectives)** لتحديد البيانات الأكثر ارتباطاً بالعمليات.",
             "**من هم أصحاب المصلحة؟** كل شخص له مصلحة مباشرة في البيانات، مثل: مستخدمي الأعمال (Business Users)، وفريق تقنية المعلومات (IT Staff)، والتنفيذيين (Executives).",
@@ -193,8 +232,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "فرّق بين التكرار الاحتياطي وتكرار البيانات كعيب",
-          "text": "**التكرار الاحتياطي (Redundancy)** في التخطيط للتوسع هو إجراء مقصود للحماية والاستمرارية مع **التحويل التلقائي عند الفشل (Failover)**، وهو يختلف عن **تكرار البيانات (Duplication)** غير المنضبط الذي يُعدّ عيباً في البنية اللامركزية.",
+          "title": "Distinguish Redundancy from Uncontrolled Data Duplication",
+          "text": "**Redundancy** in scalability planning is an intentional safeguard for reliability and continuity alongside **failover**, which differs from uncontrolled **data duplication**, a drawback of decentralized architecture.",
+          "ar": "**التكرار الاحتياطي (Redundancy)** في التخطيط للتوسع هو إجراء مقصود للحماية والاستمرارية مع **التحويل التلقائي عند الفشل (Failover)**، وهو يختلف عن **تكرار البيانات (Duplication)** غير المنضبط الذي يُعدّ عيباً في البنية اللامركزية.",
           "src": [
             { "file": "datascience-f35", "page": "3, 8" },
             { "file": "datascience-f02", "page": "124, 129" }
@@ -207,8 +247,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ما الخطوة الأولى في تصميم بنية بيانات جيدة؟",
+          "q": "What is the first step in designing good data architecture?",
+          "qAr": "ما الخطوة الأولى في تصميم بنية بيانات جيدة؟",
           "options": [
+            "Understanding Data Requirements",
+            "Involving Stakeholders",
+            "Planning for Scalability",
+            "Purchasing hardware and servers"
+          ],
+          "optionsAr": [
             "فهم متطلبات البيانات (Understanding Data Requirements)",
             "إشراك أصحاب المصلحة",
             "التخطيط للقابلية للتوسع",
@@ -216,11 +263,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "إشراك أصحاب المصلحة هي الخطوة الثانية.",
-            "2": "التخطيط للقابلية للتوسع هي الخطوة الثالثة.",
-            "3": "شراء العتاد لا يسبق فهم المتطلبات."
+            "1": "Involving stakeholders is the second step.",
+            "2": "Planning for scalability is the third step.",
+            "3": "Purchasing hardware does not precede understanding requirements."
           },
-          "explain": "الخطوة الأولى هي فهم متطلبات البيانات، تليها إشراك أصحاب المصلحة، ثم التخطيط للقابلية للتوسع.",
+          "explain": "The first step is understanding data requirements, followed by involving stakeholders, and then planning for scalability.",
+          "explainAr": "الخطوة الأولى هي فهم متطلبات البيانات، تليها إشراك أصحاب المصلحة، ثم التخطيط للقابلية للتوسع.",
           "origin": "exam",
           "src": [
             { "file": "datascience-f01", "page": 7 },
@@ -232,10 +280,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "لا حاجة لإشراك أصحاب المصلحة (Stakeholders) عند تصميم بنية البيانات.",
+          "q": "There is no need to involve stakeholders when designing data architecture.",
+          "qAr": "لا حاجة لإشراك أصحاب المصلحة (Stakeholders) عند تصميم بنية البيانات.",
           "answer": false,
-          "whyWrong": "إشراك أصحاب المصلحة خطوة أساسية لضمان أخذ جميع وجهات النظر وبناء القبول والدعم للحل النهائي.",
-          "explain": "ورد هذا السؤال في اختبار منتصف الفصل: إشراك أصحاب المصلحة مبكراً ضروري لنجاح التنفيذ ومواءمة البنية مع أهداف المؤسسة.",
+          "whyWrong": "Involving stakeholders is an essential step to ensure all perspectives are considered and to build buy-in and support for the final solution.",
+          "explain": "This question appeared on the Midterm exam: involving stakeholders early is essential for successful implementation and alignment with organizational goals.",
+          "explainAr": "ورد هذا السؤال في اختبار منتصف الفصل: إشراك أصحاب المصلحة مبكراً ضروري لنجاح التنفيذ ومواءمة البنية مع أهداف المؤسسة.",
           "origin": "exam",
           "src": [
             { "file": "datascience-f39", "page": 2 },
@@ -246,11 +296,13 @@
     },
     {
       "id": "s3",
-      "title": "تحديات تصميم بنية البيانات",
+      "title": "Challenges in Designing Data Architecture",
+      "ar": "تحديات تصميم بنية البيانات",
       "blocks": [
         {
           "type": "p",
-          "text": "رغم أهمية تصميم بنية بيانات جيدة، تواجه المؤسسات **ثلاثة تحديات رئيسية** يجب معالجتها وتطبيق أفضل الممارسات بشأنها لضمان بنية آمنة ومتوافقة وكفؤة:",
+          "text": "Despite the importance of designing good data architecture, organizations face **three major challenges** that must be addressed using best practices to ensure a secure, compliant, and efficient architecture:",
+          "ar": "رغم أهمية تصميم بنية بيانات جيدة، تواجه المؤسسات **ثلاثة تحديات رئيسية** يجب معالجتها وتطبيق أفضل الممارسات بشأنها لضمان بنية آمنة ومتوافقة وكفؤة:",
           "src": [
             { "file": "datascience-f35", "page": "9, 13" },
             { "file": "datascience-f02", "page": "130, 134" }
@@ -259,19 +311,23 @@
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "التحديات الثلاثة الرئيسية في تصميم بنية البيانات",
+          "title": "The Three Major Challenges in Designing Data Architecture",
+          "titleAr": "التحديات الثلاثة الرئيسية في تصميم بنية البيانات",
           "items": [
             {
-              "label": "1. أمن البيانات (Data Security)",
-              "detail": "مع تزايد كمية البيانات المجمّعة والمخزّنة، يصبح من الأصعب حماية المعلومات الحساسة من التهديدات السيبرانية (Cyber Threats)."
+              "label": "1. Data Security",
+              "detail": "As the volume of collected and stored data grows, it becomes harder to protect sensitive information from cyber threats.",
+              "ar": "1. أمن البيانات: مع تزايد كمية البيانات المجمّعة والمخزّنة، يصبح من الأصعب حماية المعلومات الحساسة من التهديدات السيبرانية."
             },
             {
-              "label": "2. خصوصية البيانات (Data Privacy)",
-              "detail": "تحتاج المؤسسات إلى التأكد من استخدام البيانات بطريقة متوافقة مع اللوائح (Compliant with Regulations) وتحترم خصوصية الأفراد."
+              "label": "2. Data Privacy",
+              "detail": "Organizations must ensure data is used in a way that is compliant with regulations and respects individual privacy.",
+              "ar": "2. خصوصية البيانات: تحتاج المؤسسات للتأكد من استخدام البيانات بطريقة متوافقة مع اللوائح وتحترم خصوصية الأفراد."
             },
             {
-              "label": "3. تعقيد البيانات (Data Complexity)",
-              "detail": "مع تنوّع البيانات وضخامة حجمها، يصعب إدارتها وتحليلها بفعالية؛ مما يتطلّب تنظيماً وهيكلةً صحيحة، وفهماً عميقاً للبيانات، وتقنيات نمذجة متقدمة."
+              "label": "3. Data Complexity",
+              "detail": "As data grows in variety and volume, managing and analyzing it effectively becomes difficult—requiring proper organization and structure, deep data understanding, and advanced modeling techniques.",
+              "ar": "3. تعقيد البيانات: مع تنوّع البيانات وضخامة حجمها، يصعب إدارتها وتحليلها بفعالية مما يتطلّب تنظيماً وهيكلةً صحيحة وتقنيات نمذجة متقدمة."
             }
           ],
           "src": [
@@ -282,8 +338,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "تقنيات النمذجة المتقدمة لمعالجة تعقيد البيانات",
-          "text": "تذكر المحاضرة تقنيتين متقدمتين للنمذجة تساعدان المؤسسات على تكوين رؤية واضحة وشاملة لبياناتها المعقّدة وتسهيل إدارتها وتحليلها: **نمذجة الكيان والعلاقات (Entity-Relationship Modeling)** و**النمذجة الأبعادية (Dimensional Modeling)**.",
+          "title": "Advanced Modeling Techniques for Handling Data Complexity",
+          "text": "The lecture highlights two advanced modeling techniques that help organizations build a clear, comprehensive view of complex data and simplify management and analysis: **Entity-Relationship Modeling** and **Dimensional Modeling**.",
+          "ar": "تذكر المحاضرة تقنيتين متقدمتين للنمذجة تساعدان المؤسسات على تكوين رؤية واضحة وشاملة لبياناتها المعقّدة وتسهيل إدارتها وتحليلها: **نمذجة الكيان والعلاقات (Entity-Relationship Modeling)** و**النمذجة الأبعادية (Dimensional Modeling)**.",
           "src": [
             { "file": "datascience-f35", "page": 9 },
             { "file": "datascience-f02", "page": 130 },
@@ -297,8 +354,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "أي تقنيات نمذجة متقدمة ذُكرت في المحاضرة للتعامل مع تحدي تعقيد البيانات (Data Complexity)؟",
+          "q": "Which advanced modeling techniques are mentioned in the lecture to handle Data Complexity?",
+          "qAr": "أي تقنيات نمذجة متقدمة ذُكرت في المحاضرة للتعامل مع تحدي تعقيد البيانات (Data Complexity)؟",
           "options": [
+            "Clustering & Regression",
+            "Encryption & Hashing",
+            "ETL & ELT",
+            "Entity-Relationship Modeling & Dimensional Modeling"
+          ],
+          "optionsAr": [
             "التجميع والانحدار (Clustering & Regression)",
             "التشفير والتجزئة (Encryption & Hashing)",
             "ETL و ELT",
@@ -306,11 +370,12 @@
           ],
           "answer": 3,
           "whyWrong": {
-            "0": "التجميع والانحدار من تقنيات تعلّم الآلة وليست تقنيات النمذجة المذكورة هنا.",
-            "1": "التشفير من تقنيات الأمان وليس نمذجة البيانات.",
-            "2": "ETL هي عمليات تكامل ونقل بيانات."
+            "0": "Clustering and regression are machine learning techniques, not the data modeling techniques cited here.",
+            "1": "Encryption is a security technique, not a data modeling technique.",
+            "2": "ETL/ELT are data integration and movement processes."
           },
-          "explain": "للتعامل مع تعقيد البيانات تذكر المحاضرة: نمذجة الكيان والعلاقات (Entity-Relationship Modeling) والنمذجة الأبعادية (Dimensional Modeling).",
+          "explain": "To address data complexity, the lecture cites Entity-Relationship Modeling and Dimensional Modeling.",
+          "explainAr": "للتعامل مع تعقيد البيانات تذكر المحاضرة: نمذجة الكيان والعلاقات (Entity-Relationship Modeling) والنمذجة الأبعادية (Dimensional Modeling).",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 10 },
@@ -322,10 +387,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "تُعنى خصوصية البيانات (Data Privacy) باستخدام البيانات بطريقة متوافقة مع اللوائح وتحترم خصوصية الأفراد.",
+          "q": "Data Privacy is concerned with using data in a manner compliant with regulations while respecting individual privacy.",
+          "qAr": "تُعنى خصوصية البيانات (Data Privacy) باستخدام البيانات بطريقة متوافقة مع اللوائح وتحترم خصوصية الأفراد.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة؛ فبينما يركّز الأمن على الحماية من الاختراق السيبراني، تركّز الخصوصية على الاستخدام القانوني الذي يحترم خصوصية الأفراد.",
-          "explain": "الخصوصية تضمن امتثال المؤسسة للوائح واحترام خصوصية الأفراد عند استخدام بياناتهم.",
+          "whyWrong": "This statement is true; while security focuses on protection from cyber threats, privacy focuses on lawful use that respects individual privacy.",
+          "explain": "Data privacy ensures organizational compliance with regulations and respect for individuals' privacy when using their data.",
+          "explainAr": "الخصوصية تضمن امتثال المؤسسة للوائح واحترام خصوصية الأفراد عند استخدام بياناتهم.",
           "src": [
             { "file": "datascience-f35", "page": 9 },
             { "file": "datascience-f02", "page": 130 }
@@ -335,11 +402,13 @@
     },
     {
       "id": "s4",
-      "title": "الاتجاهات المستقبلية في بنية البيانات",
+      "title": "Future Trends in Data Architecture",
+      "ar": "الاتجاهات المستقبلية في بنية البيانات",
       "blocks": [
         {
           "type": "p",
-          "text": "تُعدّ **الذكاء الاصطناعي (AI)**، و**التعلّم الآلي (Machine Learning)**، و**إدارة البيانات السحابية (Cloud-Based Data Management)** من أكثر الاتجاهات إثارة في بنية البيانات اليوم، وتقدّم فوائد واسعة للأعمال بجميع أحجامها.",
+          "text": "**Artificial Intelligence (AI)**, **Machine Learning (ML)**, and **Cloud-Based Data Management** are among the most exciting trends in data architecture today, offering wide-ranging benefits to businesses of all sizes.",
+          "ar": "تُعدّ **الذكاء الاصطناعي (AI)**، و**التعلّم الآلي (Machine Learning)**، و**إدارة البيانات السحابية (Cloud-Based Data Management)** من أكثر الاتجاهات إثارة في بنية البيانات اليوم، وتقدّم فوائد واسعة للأعمال بجميع أحجامها.",
           "src": [
             { "file": "datascience-f35", "page": "10-13" },
             { "file": "datascience-f02", "page": "131-134" }
@@ -347,8 +416,25 @@
         },
         {
           "type": "table",
-          "headers": ["الاتجاه المستقبلي", "الدور والمهام في بنية البيانات", "أبرز الفوائد"],
+          "headers": ["Future Trend", "Role & Tasks in Data Architecture", "Key Benefits"],
           "rows": [
+            [
+              "Artificial Intelligence (AI)",
+              "Automating complex tasks such as data integration, data modeling, and data governance; uncovering patterns and trends difficult for humans to detect.",
+              "Saving time and resources, improving data accuracy and reliability, and delivering advanced analytics and insights for better-informed decisions."
+            ],
+            [
+              "Machine Learning (ML)",
+              "A subset of AI that trains algorithms to make predictions or decisions; used to automate data cleansing (identifying and fixing inconsistencies), integration, and automatic data model generation from patterns.",
+              "Saving time, reducing errors, and decreasing the need for manual cleansing and manual modeling."
+            ],
+            [
+              "Cloud-Based Data Management",
+              "Storing and managing data in the cloud and making it accessible over the internet with the flexibility to add or remove resources.",
+              "(1) Cost reduction (no expensive hardware or maintenance), (2) Improved scalability, (3) Improved accessibility, collaboration, and remote work, (4) Better security and disaster recovery options in case of breaches or outages."
+            ]
+          ],
+          "rowsAr": [
             [
               "الذكاء الاصطناعي (AI)",
               "أتمتة المهام المعقّدة مثل: تكامل البيانات، ونمذجة البيانات، وحوكمة البيانات؛ واكتشاف الأنماط والاتجاهات التي يصعب على البشر ملاحظتها.",
@@ -365,7 +451,7 @@
               "(1) خفض التكاليف (لا عتاد باهظ ولا صيانة)، (2) قابلية توسع أفضل، (3) تحسين الوصول والتعاون والعمل عن بُعد، (4) أمن أفضل وخيارات التعافي من الكوارث (Disaster Recovery) عند الاختراق أو الانقطاع."
             ]
           ],
-          "caption": "ملخص الاتجاهات المستقبلية الثلاثة في بنية البيانات",
+          "caption": "Summary of the Three Future Trends in Data Architecture",
           "src": [
             { "file": "datascience-f35", "page": "10-12" },
             { "file": "datascience-f02", "page": "131-133" }
@@ -378,8 +464,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "كيف يمكن للذكاء الاصطناعي (AI) تحسين بنية البيانات؟",
+          "q": "How can Artificial Intelligence (AI) improve data architecture?",
+          "qAr": "كيف يمكن للذكاء الاصطناعي (AI) تحسين بنية البيانات؟",
           "options": [
+            "By automating integration, modeling, and governance tasks",
+            "By completely replacing all human roles",
+            "By eliminating all data security risks",
+            "By making data less accurate"
+          ],
+          "optionsAr": [
             "بأتمتة مهام التكامل والنمذجة والحوكمة",
             "باستبدال جميع الأدوار البشرية بالكامل",
             "بإلغاء جميع مخاطر أمن البيانات",
@@ -387,11 +480,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "الذكاء الاصطناعي يساعد ويؤتمت ولا يُذكر أنه يستبدل كل الأدوار البشرية.",
-            "2": "لا يلغي جميع المخاطر الأمنية.",
-            "3": "بالعكس، يحسّن دقة البيانات وموثوقيتها."
+            "1": "AI assists and automates tasks; it is not stated to replace all human roles.",
+            "2": "AI does not eliminate all security risks.",
+            "3": "On the contrary, AI improves data accuracy and reliability."
           },
-          "explain": "من أهم فوائد الذكاء الاصطناعي في بنية البيانات أتمتة المهام المعقّدة مثل التكامل والنمذجة والحوكمة، واكتشاف الأنماط الخفية.",
+          "explain": "Key benefits of AI in data architecture include automating complex tasks like integration, modeling, and governance, and uncovering hidden patterns.",
+          "explainAr": "من أهم فوائد الذكاء الاصطناعي في بنية البيانات أتمتة المهام المعقّدة مثل التكامل والنمذجة والحوكمة، واكتشاف الأنماط الخفية.",
           "origin": "exam",
           "src": [
             { "file": "datascience-f01", "page": 6 },
@@ -403,10 +497,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "تتيح الحوسبة وإدارة البيانات السحابية سهولة وصول الموظفين إلى البيانات والعمل عن بُعد.",
+          "q": "Cloud-based data management enables employees to easily access data and work remotely.",
+          "qAr": "تتيح الحوسبة وإدارة البيانات السحابية سهولة وصول الموظفين إلى البيانات والعمل عن بُعد.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة؛ إذ يمكن للموظفين الوصول إلى البيانات المخزّنة في السحابة من أي مكان يتوفر فيه اتصال بالإنترنت.",
-          "explain": "تحسين إمكانية الوصول (Improved Accessibility) والتعاون والعمل عن بُعد من الفوائد الأربع الرئيسية لإدارة البيانات السحابية.",
+          "whyWrong": "This statement is true; employees can access cloud-stored data from anywhere with an internet connection.",
+          "explain": "Improved accessibility, collaboration, and remote work are among the four main benefits of cloud-based data management.",
+          "explainAr": "تحسين إمكانية الوصول (Improved Accessibility) والتعاون والعمل عن بُعد من الفوائد الأربع الرئيسية لإدارة البيانات السحابية.",
           "origin": "exam",
           "src": [
             { "file": "datascience-f01", "page": 7 },
@@ -419,7 +515,8 @@
   "summary": [
     {
       "type": "p",
-      "text": "تحقّق **بنية البيانات الجيدة** فائدتين أساسيتين هما **تحسين جودة البيانات** و**زيادة الكفاءة**. وتختار المؤسسات بين ثلاثة أساليب: **المركزية** (رقابة وأمن أعلى لكنها أقل مرونة وقد تنشئ جزراً معزولة)، و**اللامركزية** (مرونة وتكلفة أقل لكنها قد تسبّب تناقضاً وتكراراً وتعقيداً في التنسيق)، و**الهجينة** (تجمع مزايا الاثنين وتتطلّب إدارة دقيقة).",
+      "text": "**Good Data Architecture** delivers two primary benefits: **improved data quality** and **increased efficiency**. Organizations choose among three approaches: **Centralized** (stronger control and security, but less flexible and prone to data silos), **Decentralized** (more flexible and lower cost, but prone to inconsistencies, duplication, and coordination complexity), and **Hybrid** (combines both advantages, though it requires careful management).",
+      "ar": "تحقّق **بنية البيانات الجيدة** فائدتين أساسيتين هما **تحسين جودة البيانات** و**زيادة الكفاءة**. وتختار المؤسسات بين ثلاثة أساليب: **المركزية** (رقابة وأمن أعلى لكنها أقل مرونة وقد تنشئ جزراً معزولة)، و**اللامركزية** (مرونة وتكلفة أقل لكنها قد تسبّب تناقضاً وتكراراً وتعقيداً في التنسيق)، و**الهجينة** (تجمع مزايا الاثنين وتتطلّب إدارة دقيقة).",
       "src": [
         { "file": "datascience-f35", "page": "1-4, 13" },
         { "file": "datascience-f02", "page": "122-125, 134" }
@@ -427,7 +524,8 @@
     },
     {
       "type": "p",
-      "text": "يقوم التصميم الجيد على ثلاث خطوات: **فهم متطلبات البيانات**، **إشراك أصحاب المصلحة**، و**التخطيط للقابلية للتوسع** منذ البداية، مع مواجهة تحديات **الأمن والخصوصية والتعقيد** والاستفادة من الاتجاهات المستقبلية: **الذكاء الاصطناعي والتعلّم الآلي وإدارة البيانات السحابية**.",
+      "text": "Good design follows three steps: **understanding data requirements**, **involving stakeholders**, and **planning for scalability** from the outset, while addressing **security, privacy, and complexity** challenges and leveraging future trends: **AI, Machine Learning, and Cloud-Based Data Management**.",
+      "ar": "يقوم التصميم الجيد على ثلاث خطوات: **فهم متطلبات البيانات**، **إشراك أصحاب المصلحة**، و**التخطيط للقابلية للتوسع** منذ البداية، مع مواجهة تحديات **الأمن والخصوصية والتعقيد** والاستفادة من الاتجاهات المستقبلية: **الذكاء الاصطناعي والتعلّم الآلي وإدارة البيانات السحابية**.",
       "src": [
         { "file": "datascience-f35", "page": "5-13" },
         { "file": "datascience-f02", "page": "126-134" }
@@ -436,64 +534,72 @@
   ],
   "glossary": [
     {
-      "term": "البنية المركزية (Centralized Architecture)",
-      "def": "تخزين جميع البيانات والتحكم بها في نظام مركزي واحد يديره فريق تقنية معلومات مركزي.",
+      "term": "Centralized Architecture",
+      "def": "Storing and controlling all data in a single central system managed by a central IT team.",
+      "ar": "البنية المركزية: تخزين جميع البيانات والتحكم بها في نظام مركزي واحد يديره فريق تقنية معلومات مركزي.",
       "src": [
         { "file": "datascience-f35", "page": "2, 14" },
         { "file": "datascience-f02", "page": 135 }
       ]
     },
     {
-      "term": "البنية اللامركزية (Decentralized Architecture)",
-      "def": "توزيع البيانات عبر أنظمة وقواعد بيانات مستقلة متعددة تديرها فرق أو أقسام مختلفة.",
+      "term": "Decentralized Architecture",
+      "def": "Distributing data across multiple independent systems and databases managed by different teams or departments.",
+      "ar": "البنية اللامركزية: توزيع البيانات عبر أنظمة وقواعد بيانات مستقلة متعددة تديرها فرق أو أقسام مختلفة.",
       "src": [
         { "file": "datascience-f35", "page": "3, 14" },
         { "file": "datascience-f02", "page": 135 }
       ]
     },
     {
-      "term": "البنية الهجينة (Hybrid Architecture)",
-      "def": "مزيج من النموذجين المركزي واللامركزي لتحقيق التوازن بين الكفاءة والمرونة.",
+      "term": "Hybrid Architecture",
+      "def": "A combination of centralized and decentralized models to balance efficiency and flexibility.",
+      "ar": "البنية الهجينة: مزيج من النموذجين المركزي واللامركزي لتحقيق التوازن بين الكفاءة والمرونة.",
       "src": [
         { "file": "datascience-f35", "page": "4, 14" },
         { "file": "datascience-f02", "page": 135 }
       ]
     },
     {
-      "term": "القابلية للتوسع (Scalability)",
-      "def": "قدرة النظام على التعامل بكفاءة مع نمو البيانات المستقبلي دون التضحية بالأداء أو الدقة.",
+      "term": "Scalability",
+      "def": "The ability of a system to handle future data growth efficiently without sacrificing performance or accuracy.",
+      "ar": "القابلية للتوسع: قدرة النظام على التعامل بكفاءة مع نمو البيانات المستقبلي دون التضحية بالأداء أو الدقة.",
       "src": [
         { "file": "datascience-f35", "page": "8, 14" },
         { "file": "datascience-f02", "page": "129, 135" }
       ]
     },
     {
-      "term": "متطلبات البيانات (Data Requirements)",
-      "def": "البيانات المحددة ومصادرها التي تحتاج المؤسسة إلى جمعها وتخزينها وتحليلها.",
+      "term": "Data Requirements",
+      "def": "The specific data and data sources an organization needs to collect, store, and analyze.",
+      "ar": "متطلبات البيانات: البيانات المحددة ومصادرها التي تحتاج المؤسسة إلى جمعها وتخزينها وتحليلها.",
       "src": [
         { "file": "datascience-f35", "page": "6, 14" },
         { "file": "datascience-f02", "page": "127, 135" }
       ]
     },
     {
-      "term": "إشراك أصحاب المصلحة (Stakeholder Engagement)",
-      "def": "إشراك المستخدمين والفرق الرئيسية (مستخدمي الأعمال وفريق التقنية والتنفيذيين) في تصميم البنية.",
+      "term": "Stakeholder Engagement",
+      "def": "Involving key users and teams (business users, IT staff, executives) in designing the data architecture.",
+      "ar": "إشراك أصحاب المصلحة: إشراك المستخدمين والفرق الرئيسية (مستخدمي الأعمال وفريق التقنية والتنفيذيين) في تصميم البنية.",
       "src": [
         { "file": "datascience-f35", "page": "7, 14" },
         { "file": "datascience-f02", "page": "128, 135" }
       ]
     },
     {
-      "term": "التحويل التلقائي عند الفشل (Failover)",
-      "def": "قدرة النظام على الانتقال تلقائياً إلى بديل عند تعطل جزء منه لضمان الاستمرارية والتوسع.",
+      "term": "Failover",
+      "def": "A system's ability to automatically switch to a backup upon component failure to ensure continuity and scalability.",
+      "ar": "التحويل التلقائي عند الفشل: قدرة النظام على الانتقال تلقائياً إلى بديل عند تعطل جزء منه لضمان الاستمرارية والتوسع.",
       "src": [
         { "file": "datascience-f35", "page": 8 },
         { "file": "datascience-f02", "page": 129 }
       ]
     },
     {
-      "term": "التعلّم الآلي (Machine Learning)",
-      "def": "فرع من الذكاء الاصطناعي يتضمّن تدريب الخوارزميات لإجراء تنبؤات أو قرارات بناءً على البيانات، ويؤتمت التنظيف والتكامل والنمذجة.",
+      "term": "Machine Learning",
+      "def": "A subset of AI involving training algorithms to make predictions or decisions based on data, automating cleansing, integration, and modeling.",
+      "ar": "التعلّم الآلي: فرع من الذكاء الاصطناعي يتضمّن تدريب الخوارزميات لإجراء تنبؤات أو قرارات بناءً على البيانات، ويؤتمت التنظيف والتكامل والنمذجة.",
       "src": [
         { "file": "datascience-f35", "page": 11 },
         { "file": "datascience-f02", "page": 132 }
@@ -502,42 +608,48 @@
   ],
   "dontForget": [
     {
-      "text": "الخطوة الأولى لتصميم بنية بيانات جيدة هي فهم متطلبات البيانات، وتبدأ بتحديد الأهداف التجارية للمؤسسة.",
+      "text": "The first step in designing good data architecture is understanding data requirements, starting with identifying business goals.",
+      "ar": "الخطوة الأولى لتصميم بنية بيانات جيدة هي فهم متطلبات البيانات، وتبدأ بتحديد الأهداف التجارية للمؤسسة.",
       "src": [
         { "file": "datascience-f35", "page": "5-6" },
         { "file": "datascience-f02", "page": "126-127" }
       ]
     },
     {
-      "text": "المركزية = رقابة وأمن أعلى لكنها أقل مرونة وقد تنشئ جزر بيانات (Data Silos)؛ اللامركزية = مرونة وتكلفة أقل لكنها قد تسبّب تناقضاً وتكراراً للبيانات.",
+      "text": "Centralized = higher control & security, less flexible, risk of data silos; Decentralized = more flexible & lower cost, risk of inconsistencies & duplication.",
+      "ar": "المركزية = رقابة وأمن أعلى لكنها أقل مرونة وقد تنشئ جزر بيانات (Data Silos)؛ اللامركزية = مرونة وتكلفة أقل لكنها قد تسبّب تناقضاً وتكراراً للبيانات.",
       "src": [
         { "file": "datascience-f35", "page": "2-3" },
         { "file": "datascience-f02", "page": "123-124" }
       ]
     },
     {
-      "text": "في البنية الهجينة: يُستخدم المركزي عادةً لبيانات الأعمال الأساسية، واللامركزي للبيانات الأقل أهمية أو كثيرة التحديث.",
+      "text": "In Hybrid Architecture, a centralized approach is typically used for core business data and a decentralized approach for less critical or frequently updated data.",
+      "ar": "في البنية الهجينة: يُستخدم المركزي عادةً لبيانات الأعمال الأساسية، واللامركزي للبيانات الأقل أهمية أو كثيرة التحديث.",
       "src": [
         { "file": "datascience-f35", "page": 4 },
         { "file": "datascience-f02", "page": 125 }
       ]
     },
     {
-      "text": "التخطيط للقابلية للتوسع يبدأ «منذ البداية» (From the outset) وليس بعد تعطل النظام.",
+      "text": "Planning for scalability must happen \"from the outset,\" not after the system fails.",
+      "ar": "التخطيط للقابلية للتوسع يبدأ «منذ البداية» (From the outset) وليس بعد تعطل النظام.",
       "src": [
         { "file": "datascience-f35", "page": 8 },
         { "file": "datascience-f18", "page": "11, 13" }
       ]
     },
     {
-      "text": "التعلّم الآلي (ML) فرع من الذكاء الاصطناعي (AI) وليس العكس.",
+      "text": "Machine Learning (ML) is a subset of Artificial Intelligence (AI), not the other way around.",
+      "ar": "التعلّم الآلي (ML) فرع من الذكاء الاصطناعي (AI) وليس العكس.",
       "src": [
         { "file": "datascience-f35", "page": 11 },
         { "file": "datascience-f02", "page": 132 }
       ]
     },
     {
-      "text": "فوائد الإدارة السحابية الأربع: خفض التكاليف، قابلية توسع أفضل، سهولة الوصول والعمل عن بُعد، وأمن أفضل وتعافٍ من الكوارث.",
+      "text": "Four benefits of Cloud-Based Data Management: cost reduction, improved scalability, improved accessibility & remote work, and better security & disaster recovery.",
+      "ar": "فوائد الإدارة السحابية الأربع: خفض التكاليف، قابلية توسع أفضل، سهولة الوصول والعمل عن بُعد، وأمن أفضل وتعافٍ من الكوارث.",
       "src": [
         { "file": "datascience-f35", "page": 12 },
         { "file": "datascience-f02", "page": 133 }
@@ -550,8 +662,15 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "أيٌّ مما يلي يُعدّ من فوائد تصميم بنية بيانات جيدة؟",
+      "q": "Which of the following is a benefit of designing good data architecture?",
+      "qAr": "أيٌّ مما يلي يُعدّ من فوائد تصميم بنية بيانات جيدة؟",
       "options": [
+        "Higher costs",
+        "More data silos",
+        "Improved data quality",
+        "Lower security"
+      ],
+      "optionsAr": [
         "تكاليف أعلى",
         "مزيد من الجزر المعزولة للبيانات (Silos)",
         "تحسين جودة البيانات",
@@ -559,11 +678,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "البنية الجيدة تساعد على توفير التكاليف وليس زيادتها.",
-        "1": "جزر البيانات من العيوب التي يجب تجنبها.",
-        "3": "البنية الجيدة تدعم الأمان ولا تُضعفه."
+        "0": "Good architecture helps save costs rather than increase them.",
+        "1": "Data silos are a disadvantage to be avoided.",
+        "3": "Good architecture supports security rather than weakening it."
       },
-      "explain": "الفائدتان الأساسيتان لبنية البيانات الجيدة هما تحسين جودة البيانات وزيادة الكفاءة.",
+      "explain": "The two primary benefits of good data architecture are improved data quality and increased efficiency.",
+      "explainAr": "الفائدتان الأساسيتان لبنية البيانات الجيدة هما تحسين جودة البيانات وزيادة الكفاءة.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 2 },
@@ -575,8 +695,15 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "أيٌّ مما يلي يصف البنية المركزية للبيانات (Centralized Architecture)؟",
+      "q": "Which of the following describes Centralized Data Architecture?",
+      "qAr": "أيٌّ مما يلي يصف البنية المركزية للبيانات (Centralized Architecture)؟",
       "options": [
+        "Increased data inconsistencies",
+        "Very high flexibility",
+        "A single database managed by a central team",
+        "Multiple teams managing independent databases"
+      ],
+      "optionsAr": [
         "زيادة التناقضات في البيانات",
         "مرونة عالية جداً",
         "قاعدة بيانات واحدة يديرها فريق مركزي",
@@ -584,11 +711,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "زيادة التناقضات من عيوب اللامركزية.",
-        "1": "المركزية أقل مرونة مقارنة باللامركزية.",
-        "3": "الفرق المتعددة تدير قواعد بيانات مستقلة في البنية اللامركزية."
+        "0": "Increased inconsistencies are a drawback of decentralized architecture.",
+        "1": "Centralized architecture is less flexible compared to decentralized.",
+        "3": "Multiple teams managing independent databases describes decentralized architecture."
       },
-      "explain": "البنية المركزية تقوم على قاعدة بيانات مركزية واحدة يديرها فريق تقنية معلومات مركزي.",
+      "explain": "Centralized architecture is based on a single central database managed by a central IT team.",
+      "explainAr": "البنية المركزية تقوم على قاعدة بيانات مركزية واحدة يديرها فريق تقنية معلومات مركزي.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 3 },
@@ -600,8 +728,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "ما أحد عيوب البنية اللامركزية للبيانات (Decentralized Architecture)؟",
+      "q": "What is a disadvantage of Decentralized Data Architecture?",
+      "qAr": "ما أحد عيوب البنية اللامركزية للبيانات (Decentralized Architecture)؟",
       "options": [
+        "Lower cost",
+        "Faster decision-making",
+        "Data inconsistencies and duplication",
+        "Increased agility"
+      ],
+      "optionsAr": [
         "انخفاض التكلفة",
         "سرعة اتخاذ القرار",
         "تناقض البيانات وتكرارها (Data Inconsistencies)",
@@ -609,11 +744,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "انخفاض التكلفة من مزايا اللامركزية.",
-        "1": "سرعة اتخاذ القرار من مزايا اللامركزية.",
-        "3": "زيادة الرشاقة من مزايا اللامركزية."
+        "0": "Lower cost is an advantage of decentralized architecture.",
+        "1": "Faster decision-making is an advantage of decentralized architecture.",
+        "3": "Increased agility is an advantage of decentralized architecture."
       },
-      "explain": "من عيوب البنية اللامركزية احتمال تناقض البيانات وتكرارها وصعوبة التنسيق بين الفرق والأنظمة المتعددة.",
+      "explain": "Disadvantages of decentralized architecture include potential data inconsistencies, duplication, and coordination difficulty across multiple teams and systems.",
+      "explainAr": "من عيوب البنية اللامركزية احتمال تناقض البيانات وتكرارها وصعوبة التنسيق بين الفرق والأنظمة المتعددة.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 5 },
@@ -625,8 +761,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "لفهم متطلبات البيانات، ينبغي للمؤسسات أن تبدأ بـ:",
+      "q": "To understand data requirements, organizations should start by:",
+      "qAr": "لفهم متطلبات البيانات، ينبغي للمؤسسات أن تبدأ بـ:",
       "options": [
+        "Identifying their business goals and objectives",
+        "Purchasing hardware and servers",
+        "Deleting old data",
+        "Hiring more employees"
+      ],
+      "optionsAr": [
         "تحديد أهدافها وغاياتها التجارية (Business Goals & Objectives)",
         "شراء العتاد والخوادم",
         "حذف البيانات القديمة",
@@ -634,11 +777,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "اختيار العتاد يأتي بعد فهم المتطلبات.",
-        "2": "حذف البيانات ليس خطوة لفهم المتطلبات.",
-        "3": "التوظيف لا يحدّد متطلبات البيانات."
+        "1": "Selecting hardware comes after understanding requirements.",
+        "2": "Deleting data is not a step for understanding requirements.",
+        "3": "Hiring does not define data requirements."
       },
-      "explain": "تبدأ المؤسسة بتحديد أهدافها التجارية لتحديد أنواع البيانات الأكثر ارتباطاً بعملياتها.",
+      "explain": "An organization starts by identifying its business goals and objectives to determine which types of data are most relevant to its operations.",
+      "explainAr": "تبدأ المؤسسة بتحديد أهدافها التجارية لتحديد أنواع البيانات الأكثر ارتباطاً بعملياتها.",
       "origin": "quiz",
       "src": [
         { "file": "datascience-f18", "page": 10 },
@@ -650,8 +794,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "يتضمّن التخطيط للقابلية للتوسع (Planning for Scalability):",
+      "q": "Planning for Scalability involves:",
+      "qAr": "يتضمّن التخطيط للقابلية للتوسع (Planning for Scalability):",
       "options": [
+        "Anticipating future growth and designing a system capable of handling it",
+        "Completely avoiding redundancy",
+        "Excluding stakeholders",
+        "Focusing solely on current needs"
+      ],
+      "optionsAr": [
         "توقّع النمو المستقبلي وتصميم نظام قادر على استيعابه",
         "تجنّب التكرار الاحتياطي تماماً",
         "استبعاد أصحاب المصلحة",
@@ -659,11 +810,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "التكرار الاحتياطي (Redundancy) جزء مهم من التخطيط للتوسع.",
-        "2": "إشراك أصحاب المصلحة ضروري ولا يُستبعدون.",
-        "3": "القابلية للتوسع تركّز على المستقبل وليس الحاضر فقط."
+        "1": "Redundancy is an important part of planning for scalability.",
+        "2": "Stakeholder involvement is essential and they should not be excluded.",
+        "3": "Scalability focuses on future growth, not just current needs."
       },
-      "explain": "التخطيط للتوسع يعني توقّع النمو المستقبلي وبناء نماذج مرنة وقدرات تكرار احتياطي وتحويل تلقائي عند الفشل.",
+      "explain": "Planning for scalability means anticipating future growth and building flexible data models with redundancy and failover capabilities.",
+      "explainAr": "التخطيط للتوسع يعني توقّع النمو المستقبلي وبناء نماذج مرنة وقدرات تكرار احتياطي وتحويل تلقائي عند الفشل.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": "6-7" },
@@ -675,8 +827,15 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ما إحدى فوائد إدارة البيانات السحابية (Cloud-Based Data Management)؟",
+      "q": "What is one benefit of Cloud-Based Data Management?",
+      "qAr": "ما إحدى فوائد إدارة البيانات السحابية (Cloud-Based Data Management)؟",
       "options": [
+        "Limited resources",
+        "Improved scalability",
+        "Reduced accessibility",
+        "Higher hardware and maintenance costs"
+      ],
+      "optionsAr": [
         "موارد محدودة",
         "قابلية توسع أفضل (Improved Scalability)",
         "تقليل إمكانية الوصول",
@@ -684,11 +843,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "السحابة تمنح مرونة في إضافة الموارد أو إزالتها حسب الحاجة.",
-        "2": "السحابة تحسّن الوصول من أي مكان عبر الإنترنت.",
-        "3": "السحابة تخفض التكاليف وتلغي الحاجة لعتاد باهظ."
+        "0": "The cloud provides flexibility to add or remove resources as needed.",
+        "2": "The cloud improves accessibility from anywhere via the internet.",
+        "3": "The cloud reduces costs and eliminates the need for expensive hardware."
       },
-      "explain": "من أبرز فوائد الإدارة السحابية خفض التكاليف، وقابلية التوسع الأفضل، وسهولة الوصول، والأمن والتعافي من الكوارث.",
+      "explain": "Key benefits of cloud-based data management include cost reduction, improved scalability, easier accessibility, and better security and disaster recovery.",
+      "explainAr": "من أبرز فوائد الإدارة السحابية خفض التكاليف، وقابلية التوسع الأفضل، وسهولة الوصول، والأمن والتعافي من الكوارث.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 4 },
@@ -700,10 +860,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "تجمع البنية الهجينة (Hybrid Architecture) بين مزايا النظامين المركزي واللامركزي.",
+      "q": "Hybrid Architecture combines the advantages of both centralized and decentralized systems.",
+      "qAr": "تجمع البنية الهجينة (Hybrid Architecture) بين مزايا النظامين المركزي واللامركزي.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة؛ البنية الهجينة تمزج قابلية التوسع والكفاءة المركزية مع المرونة والرشاقة اللامركزية.",
-      "explain": "البنية الهجينة مزيج من المركزية واللامركزية لتخصيص استراتيجية إدارة البيانات حسب الحاجة.",
+      "whyWrong": "This statement is true; hybrid architecture combines centralized scalability and efficiency with decentralized flexibility and agility.",
+      "explain": "Hybrid architecture blends centralized and decentralized approaches to tailor data management strategy to specific needs.",
+      "explainAr": "البنية الهجينة مزيج من المركزية واللامركزية لتخصيص استراتيجية إدارة البيانات حسب الحاجة.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 5 },
@@ -715,10 +877,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "تتضمّن البنية المركزية للبيانات قواعد بيانات متعددة تديرها فرق مختلفة.",
+      "q": "Centralized Data Architecture involves multiple databases managed by different teams.",
+      "qAr": "تتضمّن البنية المركزية للبيانات قواعد بيانات متعددة تديرها فرق مختلفة.",
       "answer": false,
-      "whyWrong": "هذا تعريف البنية اللامركزية؛ أما البنية المركزية فتتضمّن قاعدة بيانات واحدة يديرها فريق تقنية مركزي.",
-      "explain": "ورد هذا السؤال في اختبار منتصف الفصل: القاعدة الواحدة للمركزية، والقواعد المتعددة للامركزية.",
+      "whyWrong": "That is the definition of decentralized architecture; centralized architecture involves a single database managed by a central IT team.",
+      "explain": "This question appeared on the Midterm exam: a single database is centralized, whereas multiple databases are decentralized.",
+      "explainAr": "ورد هذا السؤال في اختبار منتصف الفصل: القاعدة الواحدة للمركزية، والقواعد المتعددة للامركزية.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 2 },
@@ -730,10 +894,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "يساعد الذكاء الاصطناعي (AI) في اكتشاف الأنماط والاتجاهات في البيانات التي يصعب على البشر ملاحظتها.",
+      "q": "Artificial Intelligence (AI) helps uncover patterns and trends in data that are difficult for humans to detect.",
+      "qAr": "يساعد الذكاء الاصطناعي (AI) في اكتشاف الأنماط والاتجاهات في البيانات التي يصعب على البشر ملاحظتها.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة؛ فبالإضافة إلى أتمتة المهام المعقّدة، يكشف الذكاء الاصطناعي الأنماط والاتجاهات الخفية في البيانات.",
-      "explain": "ورد هذا السؤال في اختبار منتصف الفصل وهو نص مباشر من شريحة الذكاء الاصطناعي في بنية البيانات.",
+      "whyWrong": "This statement is true; in addition to automating complex tasks, AI uncovers hidden patterns and trends in data.",
+      "explain": "This question appeared on the Midterm exam and comes directly from the AI in Data Architecture slide.",
+      "explainAr": "ورد هذا السؤال في اختبار منتصف الفصل وهو نص مباشر من شريحة الذكاء الاصطناعي في بنية البيانات.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f39", "page": 2 },
@@ -745,10 +911,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "التعلّم الآلي هو فرع من الذكاء الاصطناعي يتضمّن تدريب الخوارزميات لإجراء تنبؤات أو قرارات بناءً على البيانات.",
+      "q": "Machine Learning is a subset of Artificial Intelligence that involves training algorithms to make predictions or decisions based on data.",
+      "qAr": "التعلّم الآلي هو فرع من الذكاء الاصطناعي يتضمّن تدريب الخوارزميات لإجراء تنبؤات أو قرارات بناءً على البيانات.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة تماماً؛ هذا هو التعريف الحرفي للتعلّم الآلي في المحاضرة.",
-      "explain": "ورد هذا التعريف في اختبار منتصف الفصل وفي شريحة التعلّم الآلي بالمحاضرة السادسة.",
+      "whyWrong": "This statement is completely true; it is the verbatim definition of Machine Learning in the lecture.",
+      "explain": "This definition appeared on the Midterm exam and on the Machine Learning slide of Lecture 6.",
+      "explainAr": "ورد هذا التعريف في اختبار منتصف الفصل وفي شريحة التعلّم الآلي بالمحاضرة السادسة.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f39", "page": 3 },
@@ -760,9 +928,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "recall",
-      "q": "التحديات الثلاثة الرئيسية في تصميم بنية البيانات هي: أمن البيانات، خصوصية البيانات، و ____.",
-      "answers": ["تعقيد البيانات", "التعقيد", "data complexity", "complexity"],
-      "explain": "تحديات تصميم بنية البيانات الثلاثة هي: أمن البيانات (Security)، خصوصية البيانات (Privacy)، وتعقيد البيانات (Complexity).",
+      "q": "The three main challenges in designing data architecture are Data Security, Data Privacy, and ____.",
+      "qAr": "التحديات الثلاثة الرئيسية في تصميم بنية البيانات هي: أمن البيانات، خصوصية البيانات، و ____.",
+      "answers": ["Data Complexity", "data complexity", "Complexity", "complexity"],
+      "explain": "The three challenges in designing data architecture are Data Security, Data Privacy, and Data Complexity.",
+      "explainAr": "تحديات تصميم بنية البيانات الثلاثة هي: أمن البيانات (Security)، خصوصية البيانات (Privacy)، وتعقيد البيانات (Complexity).",
       "src": [
         { "file": "datascience-f35", "page": "9, 13" },
         { "file": "datascience-f02", "page": "130, 134" }
@@ -773,14 +943,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "صل بين كل أسلوب أو تقنية وبين أبرز ميزة أو عيب يرتبط بها:",
+      "q": "Match each approach or technology with the key advantage or disadvantage associated with it:",
+      "qAr": "صل بين كل أسلوب أو تقنية وبين أبرز ميزة أو عيب يرتبط بها:",
       "pairs": [
-        { "left": "البنية المركزية", "right": "أمن وإدارة أسهل لكنها قد تنشئ جزر بيانات (Data Silos)" },
-        { "left": "البنية اللامركزية", "right": "أقل تكلفة وأسرع قراراً لكنها قد تسبّب تناقض البيانات وتكرارها" },
-        { "left": "التعلّم الآلي في البنية", "right": "أتمتة تنظيف البيانات وتوليد نماذج البيانات تلقائياً" },
-        { "left": "إدارة البيانات السحابية", "right": "خفض تكاليف العتاد وتوفير خيارات التعافي من الكوارث" }
+        { "left": "Centralized Architecture", "right": "Easier security and management, but can create data silos" },
+        { "left": "Decentralized Architecture", "right": "Lower cost and faster decisions, but can cause data inconsistencies and duplication" },
+        { "left": "Machine Learning in Architecture", "right": "Automating data cleansing and automatically generating data models" },
+        { "left": "Cloud-Based Data Management", "right": "Reducing hardware costs and providing disaster recovery options" }
       ],
-      "explain": "لكل أسلوب وتقنية خصائصه المحددة كما وردت في المحاضرة السادسة.",
+      "explain": "Each approach and technology has its distinct characteristics as presented in Lecture 6.",
+      "explainAr": "لكل أسلوب وتقنية خصائصه المحددة كما وردت في المحاضرة السادسة.",
       "src": [
         { "file": "datascience-f35", "page": "2-3, 11-12" },
         { "file": "datascience-f02", "page": "123-124, 132-133" }
@@ -791,13 +963,15 @@
       "type": "order",
       "difficulty": 1,
       "skill": "recall",
-      "q": "رتّب الخطوات الثلاث لتصميم بنية بيانات جيدة كما وردت في المحاضرة:",
+      "q": "Order the three steps for designing good data architecture as presented in the lecture:",
+      "qAr": "رتّب الخطوات الثلاث لتصميم بنية بيانات جيدة كما وردت في المحاضرة:",
       "items": [
-        "فهم متطلبات البيانات للمؤسسة (Understand Data Requirements)",
-        "إشراك أصحاب المصلحة في تصميم البنية (Involve Stakeholders)",
-        "التخطيط للقابلية للتوسع (Plan for Scalability)"
+        "Understand the organization's data requirements",
+        "Involve stakeholders in designing the architecture",
+        "Plan for scalability"
       ],
-      "explain": "الترتيب المعتمد هو: فهم متطلبات البيانات ← إشراك أصحاب المصلحة ← التخطيط للقابلية للتوسع.",
+      "explain": "The canonical order is: Understand Data Requirements → Involve Stakeholders → Plan for Scalability.",
+      "explainAr": "الترتيب المعتمد هو: فهم متطلبات البيانات ← إشراك أصحاب المصلحة ← التخطيط للقابلية للتوسع.",
       "src": [
         { "file": "datascience-f35", "page": 5 },
         { "file": "datascience-f02", "page": 126 }
@@ -808,10 +982,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "applied",
-      "q": "اذكر أربع فوائد رئيسية لإدارة البيانات السحابية (Cloud-Based Data Management) في بنية البيانات.",
-      "answer": "الفوائد الأربع هي: (1) خفض التكاليف بإلغاء الحاجة لعتاد باهظ وتكاليف صيانة، (2) قابلية توسع أفضل بمرونة إضافة الموارد أو إزالتها بسرعة، (3) تحسين إمكانية الوصول من أي مكان عبر الإنترنت مما يسهّل التعاون والعمل عن بُعد، (4) خيارات أفضل للأمن والتعافي من الكوارث (Disaster Recovery) عند الاختراق أو الانقطاع.",
-      "keywords": ["خفض التكاليف", "قابلية التوسع", "سهولة الوصول", "العمل عن بُعد", "الأمن", "التعافي من الكوارث"],
-      "explain": "تجمع الإدارة السحابية بين التوفير المالي والمرونة والوصول عن بُعد والحماية واستعادة البيانات.",
+      "q": "List four major benefits of Cloud-Based Data Management in data architecture.",
+      "qAr": "اذكر أربع فوائد رئيسية لإدارة البيانات السحابية (Cloud-Based Data Management) في بنية البيانات.",
+      "answer": "The four benefits are: (1) Cost reduction by eliminating expensive hardware and maintenance costs, (2) Improved scalability with the flexibility to add or remove resources quickly, (3) Improved accessibility from anywhere over the internet facilitating collaboration and remote work, and (4) Better security and disaster recovery options in the event of a breach or outage.",
+      "answerAr": "الفوائد الأربع هي: (1) خفض التكاليف بإلغاء الحاجة لعتاد باهظ وتكاليف صيانة، (2) قابلية توسع أفضل بمرونة إضافة الموارد أو إزالتها بسرعة، (3) تحسين إمكانية الوصول من أي مكان عبر الإنترنت مما يسهّل التعاون والعمل عن بُعد، (4) خيارات أفضل للأمن والتعافي من الكوارث (Disaster Recovery) عند الاختراق أو الانقطاع.",
+      "keywords": ["cost reduction", "scalability", "accessibility", "remote work", "security", "disaster recovery"],
+      "explain": "Cloud-based data management combines cost savings, flexibility, remote access, and data protection and recovery.",
+      "explainAr": "تجمع الإدارة السحابية بين التوفير المالي والمرونة والوصول عن بُعد والحماية واستعادة البيانات.",
       "src": [
         { "file": "datascience-f35", "page": 12 },
         { "file": "datascience-f02", "page": 133 }

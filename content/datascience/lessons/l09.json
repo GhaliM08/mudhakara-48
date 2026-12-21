@@ -1,11 +1,13 @@
 {
   "id": "l09",
   "subjectId": "datascience",
-  "title": "مهام علم البيانات - المحاضرة 9",
+  "title": "Lecture 9: Data Science Tasks",
+  "ar": "مهام علم البيانات - المحاضرة 9",
   "intro": [
     {
       "type": "p",
-      "text": "تستعرض هذه المحاضرة ست مهام وتقنيات محورية في علم البيانات، تجيب كل منها عن سؤال عملي مختلف: اكتشاف **التكرارات المشتركة والارتباطات (Co-occurrences & Associations)**، و**التوصيف (Profiling)**، و**التنبؤ بالروابط (Link Prediction)**، و**تقليل البيانات والمعلومات الكامنة (Data Reduction & Latent Information)**، و**الانحياز والتباين وطرق التجميع (Bias, Variance & Ensemble Methods)**، وأخيرًا **التفسير السببي المعتمد على البيانات (Data-Driven Causal Explanation)**.",
+      "text": "This lecture covers six core Data Science tasks and techniques, each answering a distinct practical question: discovering **Co-occurrences & Associations**, **Profiling**, **Link Prediction**, **Data Reduction & Latent Information**, **Bias, Variance & Ensemble Methods**, and finally **Data-Driven Causal Explanation**.",
+      "ar": "تستعرض هذه المحاضرة ست مهام وتقنيات محورية في علم البيانات، تجيب كل منها عن سؤال عملي مختلف: اكتشاف **التكرارات المشتركة والارتباطات (Co-occurrences & Associations)**، و**التوصيف (Profiling)**، و**التنبؤ بالروابط (Link Prediction)**، و**تقليل البيانات والمعلومات الكامنة (Data Reduction & Latent Information)**، و**الانحياز والتباين وطرق التجميع (Bias, Variance & Ensemble Methods)**، وأخيرًا **التفسير السببي المعتمد على البيانات (Data-Driven Causal Explanation)**.",
       "src": [
         { "file": "datascience-f11", "page": "3-4" },
         { "file": "datascience-f38", "page": 11 }
@@ -14,32 +16,48 @@
     {
       "type": "note",
       "variant": "info",
-      "title": "خريطة الأسئلة التي تجيب عنها المحاضرة",
-      "text": "• ماذا يظهر معًا؟ ← **Co-occurrence**\n• ما السلوك المعتاد؟ ← **Profiling**\n• من يرتبط بمن؟ ← **Link Prediction**\n• كيف نختصر البيانات ونكشف المخفي؟ ← **Data Reduction**\n• لماذا يخطئ النموذج وكيف نحسّنه؟ ← **Bias / Variance / Ensemble**\n• هل A يسبب B حقًا؟ ← **Causal Explanation**",
+      "title": "Map of Questions Answered by This Lecture",
+      "text": "• What appears together? → **Co-occurrence**\n• What is typical behavior? → **Profiling**\n• Who is connected to whom? → **Link Prediction**\n• How do we condense data and reveal hidden traits? → **Data Reduction**\n• Why does a model make errors and how do we improve it? → **Bias / Variance / Ensemble**\n• Does A truly cause B? → **Causal Explanation**",
+      "ar": "• ماذا يظهر معًا؟ ← **Co-occurrence**\n• ما السلوك المعتاد؟ ← **Profiling**\n• من يرتبط بمن؟ ← **Link Prediction**\n• كيف نختصر البيانات ونكشف المخفي؟ ← **Data Reduction**\n• لماذا يخطئ النموذج وكيف نحسّنه؟ ← **Bias / Variance / Ensemble**\n• هل A يسبب B حقًا؟ ← **Causal Explanation**",
       "src": { "file": "datascience-f38", "page": 11 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "التكرارات المشتركة والارتباطات (Co-occurrences and Associations)",
+      "title": "Co-occurrences and Associations",
+      "ar": "التكرارات المشتركة والارتباطات (Co-occurrences and Associations)",
       "blocks": [
         {
           "type": "def",
-          "term": "تجميع التكرارات المشتركة / اكتشاف الارتباطات (Co-occurrence Grouping / Association Discovery)",
-          "text": "تقنية تهدف إلى إيجاد ارتباطات بين الكيانات (Entities) بناءً على **المعاملات (Transactions)** التي تجمعها، وتُصاغ كقاعدة: **«إذا حدث A، فمن المحتمل حدوث B أيضًا»**.",
+          "term": "Co-occurrence Grouping / Association Discovery",
+          "text": "A technique aimed at finding associations between entities based on the **transactions** involving them, formulated as a rule: **\"If A occurs, then B is also likely to occur.\"**",
+          "ar": "تقنية تهدف إلى إيجاد ارتباطات بين الكيانات (Entities) بناءً على **المعاملات (Transactions)** التي تجمعها، وتُصاغ كقاعدة: **«إذا حدث A، فمن المحتمل حدوث B أيضًا»**.",
           "src": { "file": "datascience-f11", "page": "5-6" }
         },
         {
           "type": "p",
-          "text": "عند اكتشاف الارتباطات يجب مراعاة **التحكم في التعقيد (Complexity Control)**؛ لأن هناك عددًا هائلًا من التكرارات المشتركة التي قد يكون كثير منها ناتجًا عن **الصدفة فقط** وليس نمطًا قابلًا للتعميم (Generalizable Pattern). ولضبط ذلك نستخدم مقياسين أساسيين:",
+          "text": "When discovering associations, **complexity control** must be considered because there is a huge number of co-occurrences, many of which may occur merely by **chance** rather than representing a **generalizable pattern**. To control this, we use two key metrics:",
+          "ar": "عند اكتشاف الارتباطات يجب مراعاة **التحكم في التعقيد (Complexity Control)**؛ لأن هناك عددًا هائلًا من التكرارات المشتركة التي قد يكون كثير منها ناتجًا عن **الصدفة فقط** وليس نمطًا قابلًا للتعميم (Generalizable Pattern). ولضبط ذلك نستخدم مقياسين أساسيين:",
           "src": { "file": "datascience-f11", "page": "5-6" }
         },
         {
           "type": "table",
-          "caption": "مقياسا قواعد الارتباط: الدعم (Support) وقوة القاعدة (Strength)",
-          "headers": ["المقياس", "التعريف", "المعنى والتمييز"],
+          "caption": "Association Rule Metrics: Support and Strength",
+          "headers": ["Metric", "Definition", "Meaning & Distinction"],
           "rows": [
+            [
+              "Support",
+              "A constraint requiring a rule to apply to a **minimum percentage of the data**",
+              "Controls complexity and filters out chance; measured as a proportion of **all data**"
+            ],
+            [
+              "Strength of the Rule",
+              "The probability that B occurs given that A occurs, denoted $p(B|A)$",
+              "Measures how likely the rule is; measured as a proportion of **cases where A occurs only**"
+            ]
+          ],
+          "rowsAr": [
             [
               "الدعم (Support)",
               "وضع قيد يشترط انطباق القاعدة على **نسبة دنيا من البيانات**",
@@ -58,21 +76,25 @@
         },
         {
           "type": "p",
-          "text": "تشمل الخوارزميات والتقنيات المستخدمة لإيجاد العناصر التي تظهر معًا: **Apriori** و **FP-Growth** و**تنقيب قواعد الارتباط (Association Rule Mining)**، وتعمل على خطوتين: تحديد **مجموعات العناصر المتكررة (Frequent Itemsets)** ثم توليد قواعد تصف العلاقات بينها.",
+          "text": "Algorithms and techniques used to find items that appear together include **Apriori**, **FP-Growth**, and **Association Rule Mining**. They work in two steps: identifying **frequent itemsets** and then generating rules that describe the relationships between them.",
+          "ar": "تشمل الخوارزميات والتقنيات المستخدمة لإيجاد العناصر التي تظهر معًا: **Apriori** و **FP-Growth** و**تنقيب قواعد الارتباط (Association Rule Mining)**، وتعمل على خطوتين: تحديد **مجموعات العناصر المتكررة (Frequent Itemsets)** ثم توليد قواعد تصف العلاقات بينها.",
           "src": { "file": "datascience-f11", "page": "7-8" }
         },
         {
           "type": "example",
-          "title": "تطبيقات وأمثلة عملية للتكرارات المشتركة والارتباطات",
-          "text": "• **التسويق والبيع المتقاطع (Cross-selling):** إذا كان مشترو **الحفاضات (Diapers)** يميلون لشراء **مناديل الأطفال (Baby Wipes)**، نوصي لهم بالمناديل.\n• **متجر البقالة:** اكتشاف أزواج مثل **الرقائق والصلصة (Chips & Salsa)** أو **الخبز والزبدة (Bread & Butter)** لتحسين **ترتيب المنتجات في المتجر (Product Placement)** وتصميم حملات تسويقية موجهة.\n• **تطبيقات واقعية أخرى:** أنظمة التوصية للمتاجر الإلكترونية، كشف الاحتيال في المعاملات المالية، واكتشاف الأنماط في البيانات الطبية لتحسين نتائج المرضى.\n• **وسائل التواصل الاجتماعي:** تحليل الأنماط في **الوسوم (Hashtags)** و**عمليات الذكر (Mentions)** والبيانات الوصفية (Metadata) لتتبع الاتجاهات وفهم المشاعر العامة وحتى التنبؤ بأحداث مستقبلية.",
-          "explain": "تتغير طبيعة المعاملة (Transaction) باختلاف المجال، لكن الهدف واحد: استكشاف العناصر المرتبطة معًا لدعم التوصيات والقرارات.",
+          "title": "Practical Applications and Examples of Co-occurrences and Associations",
+          "text": "• **Marketing & Cross-selling:** If buyers of **diapers** tend to buy **baby wipes**, we recommend baby wipes to them.\n• **Grocery Store:** Discovering pairs like **chips & salsa** or **bread & butter** to optimize **product placement** and design targeted marketing campaigns.\n• **Other Real-World Applications:** E-commerce recommendation systems, financial fraud detection, and pattern discovery in medical data to improve patient outcomes.\n• **Social Media:** Analyzing patterns in **hashtags**, **mentions**, and **metadata** to track trends, understand public sentiment, and even predict future events.",
+          "ar": "• **التسويق والبيع المتقاطع (Cross-selling):** إذا كان مشترو **الحفاضات (Diapers)** يميلون لشراء **مناديل الأطفال (Baby Wipes)**، نوصي لهم بالمناديل.\n• **متجر البقالة:** اكتشاف أزواج مثل **الرقائق والصلصة (Chips & Salsa)** أو **الخبز والزبدة (Bread & Butter)** لتحسين **ترتيب المنتجات في المتجر (Product Placement)** وتصميم حملات تسويقية موجهة.\n• **تطبيقات واقعية أخرى:** أنظمة التوصية للمتاجر الإلكترونية، كشف الاحتيال في المعاملات المالية، واكتشاف الأنماط في البيانات الطبية لتحسين نتائج المرضى.\n• **وسائل التواصل الاجتماعي:** تحليل الأنماط في **الوسوم (Hashtags)** و**عمليات الذكر (Mentions)** والبيانات الوصفية (Metadata) لتتبع الاتجاهات وفهم المشاعر العامة وحتى التنبؤ بأحداث مستقبلية.",
+          "explain": "While the nature of a transaction varies by domain, the goal remains the same: discovering items that co-occur to support recommendations and decision-making.",
+          "explainAr": "تتغير طبيعة المعاملة (Transaction) باختلاف المجال، لكن الهدف واحد: استكشاف العناصر المرتبطة معًا لدعم التوصيات والقرارات.",
           "src": { "file": "datascience-f11", "page": "7-10" }
         },
         {
           "type": "note",
           "variant": "exam",
-          "title": "فخ اختبار مهم",
-          "text": "ميّز بدقة بين **Support** (نسبة دنيا من كل البيانات للتحكم في التعقيد) و **Strength of the rule** ($p(B|A)$: احتمال B عند حدوث A). وتذكّر أن $p(B|A) ≠ p(A|B)$.",
+          "title": "Important Exam Trap",
+          "text": "Carefully distinguish between **Support** (a minimum percentage of all data to control complexity) and **Strength of the rule** ($p(B|A)$: probability of B given A). Remember that $p(B|A) ≠ p(A|B)$.",
+          "ar": "ميّز بدقة بين **Support** (نسبة دنيا من كل البيانات للتحكم في التعقيد) و **Strength of the rule** ($p(B|A)$: احتمال B عند حدوث A). وتذكّر أن $p(B|A) ≠ p(A|B)$.",
           "src": [
             { "file": "datascience-f19", "page": 8 },
             { "file": "datascience-f38", "page": 1 }
@@ -85,8 +107,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "يُعرف احتمال حدوث B عندما يحدث A، أي $p(B|A)$، في قواعد الارتباط بـ:",
+          "q": "In association rules, the probability of B occurring given that A occurs, denoted $p(B|A)$, is known as:",
+          "qAr": "يُعرف احتمال حدوث B عندما يحدث A، أي $p(B|A)$، في قواعد الارتباط بـ:",
           "options": [
+            "Support",
+            "Strength of the Rule",
+            "Variance",
+            "Bias"
+          ],
+          "optionsAr": [
             "الدعم (Support)",
             "قوة القاعدة (Strength of the Rule)",
             "التباين (Variance)",
@@ -94,11 +123,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "الدعم (Support) هو النسبة الدنيا من البيانات التي تنطبق عليها القاعدة.",
-            "2": "التباين يخص تذبذب تنبؤات نماذج التعلم الآلي.",
-            "3": "الانحياز يخص الفرق بين القيم المتوقعة والحقيقية."
+            "0": "Support is the minimum percentage of all data to which the rule applies.",
+            "2": "Variance refers to the variability of predictions in machine learning models.",
+            "3": "Bias refers to the difference between predicted and true values."
           },
-          "explain": "الاحتمال الشرطي $p(B|A)$ يُسمى قوة القاعدة (Strength of the Rule).",
+          "explain": "The conditional probability $p(B|A)$ is called the Strength of the Rule.",
+          "explainAr": "الاحتمال الشرطي $p(B|A)$ يُسمى قوة القاعدة (Strength of the Rule).",
           "src": { "file": "datascience-f11", "page": "5-6" }
         },
         {
@@ -106,8 +136,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي من الخوارزميات التالية تُستخدم لإيجاد مجموعات العناصر المتكررة وتوليد قواعد الارتباط؟",
+          "q": "Which of the following algorithms are used to find frequent itemsets and generate association rules?",
+          "qAr": "أي من الخوارزميات التالية تُستخدم لإيجاد مجموعات العناصر المتكررة وتوليد قواعد الارتباط؟",
           "options": [
+            "K-Means and DBSCAN",
+            "Apriori and FP-Growth",
+            "Bagging and Boosting",
+            "Linear and Logistic Regression"
+          ],
+          "optionsAr": [
             "K-Means و DBSCAN",
             "Apriori و FP-Growth",
             "Bagging و Boosting",
@@ -115,39 +152,61 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "K-Means و DBSCAN خوارزميات تجميع (Clustering).",
-            "2": "Bagging و Boosting طرق تجميعية لتحسين نماذج التعلم الآلي.",
-            "3": "الانحدار الخطي واللوجستي للتنبؤ بالعلاقات بين المتغيرات."
+            "0": "K-Means and DBSCAN are clustering algorithms.",
+            "2": "Bagging and Boosting are ensemble methods for improving ML models.",
+            "3": "Linear and Logistic Regression model relationships between variables."
           },
-          "explain": "ذكرت المحاضرة Apriori و FP-Growth و Association Rule Mining لاكتشاف العناصر التي تظهر معًا.",
+          "explain": "The lecture mentions Apriori, FP-Growth, and Association Rule Mining for discovering items that appear together.",
+          "explainAr": "ذكرت المحاضرة Apriori و FP-Growth و Association Rule Mining لاكتشاف العناصر التي تظهر معًا.",
           "src": { "file": "datascience-f11", "page": "7-8" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "التوصيف (Profiling) والتنبؤ بالروابط (Link Prediction)",
+      "title": "Profiling and Link Prediction",
+      "ar": "التوصيف (Profiling) والتنبؤ بالروابط (Link Prediction)",
       "blocks": [
         {
           "type": "h",
-          "text": "أولًا: التوصيف (Profiling: Finding Typical Behavior)"
+          "text": "1. Profiling: Finding Typical Behavior",
+          "ar": "أولًا: التوصيف (Profiling: Finding Typical Behavior)"
         },
         {
           "type": "def",
-          "term": "التوصيف / التنميط (Profiling)",
-          "text": "تقنية لتحليل البيانات تُستخدم لإيجاد **السلوك المعتاد/النموذجي (Typical Behavior)** والأنماط في البيانات، عبر تحديد الخصائص أو السمات الشائعة لأفراد أو مجموعات داخل مجموعة البيانات بفحص المتغيرات والبحث عن الارتباطات والاتجاهات، ويمكن استخدامه **للتنبؤ بالسلوك المستقبلي**.",
+          "term": "Profiling",
+          "text": "A data analysis technique used to find **typical behavior** and patterns in data by identifying common characteristics or traits of individuals or groups within a dataset through examining variables and searching for correlations and trends. It can also be used to **predict future behavior**.",
+          "ar": "تقنية لتحليل البيانات تُستخدم لإيجاد **السلوك المعتاد/النموذجي (Typical Behavior)** والأنماط في البيانات، عبر تحديد الخصائص أو السمات الشائعة لأفراد أو مجموعات داخل مجموعة البيانات بفحص المتغيرات والبحث عن الارتباطات والاتجاهات، ويمكن استخدامه **للتنبؤ بالسلوك المستقبلي**.",
           "src": { "file": "datascience-f11", "page": "11-12" }
         },
         {
           "type": "p",
-          "text": "تُستخدم عدة خوارزميات وتقنيات في التوصيف، منها: **التجميع (Clustering)**، و**أشجار القرار (Decision Trees)**، و**الشبكات العصبية (Neural Networks)**.",
+          "text": "Several algorithms and techniques are used in profiling, including **Clustering**, **Decision Trees**, and **Neural Networks**.",
+          "ar": "تُستخدم عدة خوارزميات وتقنيات في التوصيف، منها: **التجميع (Clustering)**، و**أشجار القرار (Decision Trees)**، و**الشبكات العصبية (Neural Networks)**.",
           "src": { "file": "datascience-f11", "page": "11-12" }
         },
         {
           "type": "table",
-          "caption": "أمثلة تطبيقية على التوصيف (Profiling)",
-          "headers": ["المجال", "ما يتم تحليله", "الهدف / النتيجة"],
+          "caption": "Practical Examples of Profiling",
+          "headers": ["Domain", "What Is Analyzed", "Goal / Outcome"],
           "rows": [
+            [
+              "Marketing",
+              "Customer data and purchasing behavior patterns",
+              "Developing targeted marketing campaigns and offers"
+            ],
+            [
+              "Law Enforcement",
+              "Characteristics such as age, gender, and location",
+              "Identifying potential suspects"
+            ],
+            [
+              "Fraud Detection",
+              "Financial transaction patterns such as frequency and amounts",
+              "Profiling normal behavior first, then looking for cases that **deviate substantially** from it as indicators of fraudulent activity"
+            ]
+          ],
+          "rowsAr": [
             [
               "التسويق (Marketing)",
               "بيانات العملاء وأنماط سلوك الشراء",
@@ -171,26 +230,31 @@
         },
         {
           "type": "h",
-          "text": "ثانيًا: التنبؤ بالروابط والتوصية الاجتماعية (Link Prediction)"
+          "text": "2. Link Prediction and Social Recommendation",
+          "ar": "ثانيًا: التنبؤ بالروابط والتوصية الاجتماعية (Link Prediction)"
         },
         {
           "type": "def",
-          "term": "التنبؤ بالروابط (Link Prediction)",
-          "text": "بدلًا من التنبؤ بخاصية أو قيمة مستهدفة (Property / Target Value) لعنصر بيانات واحد، يقوم التنبؤ بالروابط بالتنبؤ بـ **الصلات/الروابط بين عناصر البيانات (Connections Between Data Items)**، كما يمكنه **تقدير قوة الرابط (Strength of a Link)**.",
+          "term": "Link Prediction",
+          "text": "Instead of predicting a property or target value for a single data item, Link Prediction predicts **connections between data items**, and can also estimate the **strength of a link**.",
+          "ar": "بدلًا من التنبؤ بخاصية أو قيمة مستهدفة (Property / Target Value) لعنصر بيانات واحد، يقوم التنبؤ بالروابط بالتنبؤ بـ **الصلات/الروابط بين عناصر البيانات (Connections Between Data Items)**، كما يمكنه **تقدير قوة الرابط (Strength of a Link)**.",
           "src": { "file": "datascience-f11", "page": "15-16" }
         },
         {
           "type": "example",
-          "title": "مثال التنبؤ بالروابط في الشبكات الاجتماعية",
-          "text": "يُعد التنبؤ بوجود رابط بين شخصين أكثر استخدامات التنبؤ بالروابط شيوعًا في **أنظمة الشبكات الاجتماعية (Social Networking Systems)**؛ مثل رسالة: **«أنت وكارين تشتركان في 10 أصدقاء، ربما ترغب في أن تكون صديقًا لكارين؟»**",
-          "explain": "كلما زادت الروابط المشتركة بين عنصرين زاد احتمال وجود علاقة بينهما وقوتها.",
+          "title": "Link Prediction Example in Social Networks",
+          "text": "Predicting a link between two people is the most common use of Link Prediction in **social networking systems**; for example: **\"You and Karen share 10 friends, maybe you'd like to be Karen's friend?\"**",
+          "ar": "يُعد التنبؤ بوجود رابط بين شخصين أكثر استخدامات التنبؤ بالروابط شيوعًا في **أنظمة الشبكات الاجتماعية (Social Networking Systems)**؛ مثل رسالة: **«أنت وكارين تشتركان في 10 أصدقاء، ربما ترغب في أن تكون صديقًا لكارين؟»**",
+          "explain": "The more shared connections two items have, the higher the likelihood and strength of a link between them.",
+          "explainAr": "كلما زادت الروابط المشتركة بين عنصرين زاد احتمال وجود علاقة بينهما وقوتها.",
           "src": { "file": "datascience-f11", "page": "15-16" }
         },
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقاط اختبار متكررة",
-          "text": "• ورد في الاختبار النهائي أن **Profiling** يُستخدم لإيجاد السلوك المعتاد (**Find Typical Behavior**)، وأن **Link Prediction** يُستخدم بشكل أكثر شيوعًا في **الشبكات الاجتماعية (Social Networking)**.\n• لا تخلط بين **Strength of a link** (قوة علاقة بين عنصرين في شبكة) و **Strength of a rule** ($p(B|A)$ في قواعد الارتباط).",
+          "title": "Recurring Exam Points",
+          "text": "• The final exam highlights that **Profiling** is used to **find typical behavior**, and **Link Prediction** is most commonly used in **Social Networking**.\n• Do not confuse **Strength of a link** (strength of a connection between two items in a network) with **Strength of a rule** ($p(B|A)$ in association rules).",
+          "ar": "• ورد في الاختبار النهائي أن **Profiling** يُستخدم لإيجاد السلوك المعتاد (**Find Typical Behavior**)، وأن **Link Prediction** يُستخدم بشكل أكثر شيوعًا في **الشبكات الاجتماعية (Social Networking)**.\n• لا تخلط بين **Strength of a link** (قوة علاقة بين عنصرين في شبكة) و **Strength of a rule** ($p(B|A)$ في قواعد الارتباط).",
           "src": [
             { "file": "datascience-f15", "page": 3 },
             { "file": "datascience-f38", "page": 5 }
@@ -203,10 +267,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "لا يمكن استخدام التوصيف (Profiling) لإجراء تنبؤات حول السلوك المستقبلي.",
+          "q": "Profiling cannot be used to make predictions about future behavior.",
+          "qAr": "لا يمكن استخدام التوصيف (Profiling) لإجراء تنبؤات حول السلوك المستقبلي.",
           "answer": false,
-          "whyWrong": "تنص المحاضرة صراحةً على أن التوصيف يمكن استخدامه للتنبؤ بالسلوك المستقبلي.",
-          "explain": "بعد اكتشاف السلوك المعتاد والأنماط في البيانات، يُستخدم التوصيف للتنبؤ بالسلوك المستقبلي أو كشف الانحرافات عنه.",
+          "whyWrong": "The lecture explicitly states that profiling can be used to predict future behavior.",
+          "explain": "After discovering typical behavior and patterns in data, profiling is used to predict future behavior or detect deviations from it.",
+          "explainAr": "بعد اكتشاف السلوك المعتاد والأنماط في البيانات، يُستخدم التوصيف للتنبؤ بالسلوك المستقبلي أو كشف الانحرافات عنه.",
           "src": { "file": "datascience-f11", "page": "11-12" }
         },
         {
@@ -214,27 +280,36 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "يتنبأ التنبؤ بالروابط (Link Prediction) بخاصية (قيمة هدف) لعنصر بيانات واحد فقط.",
+          "q": "Link Prediction predicts a property (target value) of a single data item only.",
+          "qAr": "يتنبأ التنبؤ بالروابط (Link Prediction) بخاصية (قيمة هدف) لعنصر بيانات واحد فقط.",
           "answer": false,
-          "whyWrong": "التنبؤ بالروابط يتنبأ بالصلات/الروابط بين عناصر البيانات بدلًا من خاصية عنصر واحد.",
-          "explain": "التنبؤ بخاصية عنصر واحد هو وظيفة التصنيف أو الانحدار، بينما التنبؤ بالروابط يركز على الروابط بين العناصر وقوتها.",
+          "whyWrong": "Link Prediction predicts connections between data items rather than a property of a single item.",
+          "explain": "Predicting a property of a single item is the task of classification or regression, whereas Link Prediction focuses on connections between items and their strength.",
+          "explainAr": "التنبؤ بخاصية عنصر واحد هو وظيفة التصنيف أو الانحدار، بينما التنبؤ بالروابط يركز على الروابط بين العناصر وقوتها.",
           "src": { "file": "datascience-f11", "page": "15-16" }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "تقليل البيانات والمعلومات الكامنة وتوصية الأفلام",
+      "title": "Data Reduction, Latent Information, and Movie Recommendation",
+      "ar": "تقليل البيانات والمعلومات الكامنة وتوصية الأفلام",
       "blocks": [
         {
           "type": "def",
-          "term": "تقليل البيانات (Data Reduction)",
-          "text": "أخذ مجموعة كبيرة من البيانات واستبدالها بـ **مجموعة أصغر تحافظ على معظم المعلومات المهمة** الموجودة في المجموعة الأكبر.",
+          "term": "Data Reduction",
+          "text": "Taking a large dataset and replacing it with a **smaller dataset that retains most of the important information** from the larger set.",
+          "ar": "أخذ مجموعة كبيرة من البيانات واستبدالها بـ **مجموعة أصغر تحافظ على معظم المعلومات المهمة** الموجودة في المجموعة الأكبر.",
           "src": { "file": "datascience-f11", "page": "17-18" }
         },
         {
           "type": "list",
           "items": [
+            "**Ease of Handling and Processing:** The smaller dataset can be easier and more efficient to process.",
+            "**Revealing Latent Information:** The smaller dataset may more clearly reveal hidden information within it—such as reducing massive movie-viewing data to reveal viewers' latent tastes like **movie genre preferences**.",
+            "**Trade-off:** Data reduction typically requires **sacrificing some information**; the key is balancing the gained insight and manageability against the lost information."
+          ],
+          "itemsAr": [
             "**سهولة التعامل والمعالجة:** قد تكون مجموعة البيانات الأصغر أسهل وأكثر كفاءة في المعالجة.",
             "**كشف المعلومات الكامنة (Latent Information):** قد تكشف البيانات الأصغر بشكل أوضح عن المعلومات الخفية بداخلها؛ مثل تقليل بيانات ضخمة لمشاهدة الأفلام للكشف عن أذواق المشاهدين الكامنة كـ **تفضيل نوع الفيلم (Movie Genre)**.",
             "**الموازنة (Trade-off):** يتطلب تقليل البيانات عادةً **التضحية ببعض المعلومات**، والمهم هو الموازنة بين الفهم وسهولة الإدارة المكتسبة مقابل المعلومات المفقودة."
@@ -244,23 +319,28 @@
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "تقنيات أنظمة توصية الأفلام المعتمدة على تقليل البيانات والمعلومات الكامنة",
+          "title": "Movie Recommendation Techniques Based on Data Reduction and Latent Information",
+          "titleAr": "تقنيات أنظمة توصية الأفلام المعتمدة على تقليل البيانات والمعلومات الكامنة",
           "items": [
             {
-              "label": "تحليل المصفوفات (Matrix Factorization)",
-              "detail": "تقلل أبعاد البيانات (Dimensionality) لتحديد **الخصائص الكامنة (Latent Features)** التي تصف تفضيلات المستخدمين وخصائص الأفلام لتقديم توصيات مخصصة."
+              "label": "Matrix Factorization",
+              "detail": "Reduces data dimensionality to identify **latent features** that describe user preferences and movie attributes for personalized recommendations.",
+              "ar": "تحليل المصفوفات (Matrix Factorization): تقلل أبعاد البيانات (Dimensionality) لتحديد **الخصائص الكامنة (Latent Features)** التي تصف تفضيلات المستخدمين وخصائص الأفلام لتقديم توصيات مخصصة."
             },
             {
-              "label": "التصفية التعاونية (Collaborative Filtering)",
-              "detail": "تحلل أنماط **سلوك المستخدمين** (سجل المشاهدة، التقييمات، والبيانات الديموغرافية) لاقتراح أفلام تهم المستخدم، ويجعل تقليل البيانات هذه العملية أكثر كفاءة."
+              "label": "Collaborative Filtering",
+              "detail": "Analyzes **user behavior** patterns (viewing history, ratings, and demographics) to recommend relevant movies; data reduction makes this process more efficient.",
+              "ar": "التصفية التعاونية (Collaborative Filtering): تحلل أنماط **سلوك المستخدمين** (سجل المشاهدة، التقييمات، والبيانات الديموغرافية) لاقتراح أفلام تهم المستخدم، ويجعل تقليل البيانات هذه العملية أكثر كفاءة."
             },
             {
-              "label": "التصفية المعتمدة على المحتوى (Content-Based Filtering)",
-              "detail": "تركز على **خصائص العناصر نفسها** (مثل نوع الفيلم أو تفاصيله) لتقديم التوصيات."
+              "label": "Content-Based Filtering",
+              "detail": "Focuses on the **characteristics of the items themselves** (such as movie genre or details) to generate recommendations.",
+              "ar": "التصفية المعتمدة على المحتوى (Content-Based Filtering): تركز على **خصائص العناصر نفسها** (مثل نوع الفيلم أو تفاصيله) لتقديم التوصيات."
             },
             {
-              "label": "الأساليب الهجينة (Hybrid Approaches)",
-              "detail": "تجمع بين عدة طرق مختلفة (مثل التعاونية والمحتوى) لتحقيق **دقة أعلى (Improved Accuracy)**."
+              "label": "Hybrid Approaches",
+              "detail": "Combine multiple methods (such as collaborative and content-based) to achieve **improved accuracy**.",
+              "ar": "الأساليب الهجينة (Hybrid Approaches): تجمع بين عدة طرق مختلفة (مثل التعاونية والمحتوى) لتحقيق **دقة أعلى (Improved Accuracy)**."
             }
           ],
           "src": [
@@ -271,8 +351,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "لا تخلط بين نوعي التصفية",
-          "text": "• **Collaborative Filtering** (تعاونية) ← تعتمد على **سلوك المستخدمين** (سجل المشاهدة، التقييمات، الديموغرافيا).\n• **Content-Based Filtering** (مبنية على المحتوى) ← تركز على **خصائص العناصر نفسها**.",
+          "title": "Do Not Confuse the Two Filtering Types",
+          "text": "• **Collaborative Filtering** → relies on **user behavior** (viewing history, ratings, demographics).\n• **Content-Based Filtering** → focuses on the **characteristics of the items themselves**.",
+          "ar": "• **Collaborative Filtering** (تعاونية) ← تعتمد على **سلوك المستخدمين** (سجل المشاهدة، التقييمات، الديموغرافيا).\n• **Content-Based Filtering** (مبنية على المحتوى) ← تركز على **خصائص العناصر نفسها**.",
           "src": { "file": "datascience-f38", "page": 7 }
         }
       ],
@@ -282,8 +363,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "أي تقنية تُستخدم لاكتشاف الخصائص الكامنة (Latent Features) التي تصف تفضيلات المستخدمين وخصائص الأفلام؟",
+          "q": "Which technique is used to discover latent features that describe user preferences and movie characteristics?",
+          "qAr": "أي تقنية تُستخدم لاكتشاف الخصائص الكامنة (Latent Features) التي تصف تفضيلات المستخدمين وخصائص الأفلام؟",
           "options": [
+            "OLAP",
+            "Matrix Factorization",
+            "Encryption",
+            "Boosting"
+          ],
+          "optionsAr": [
             "OLAP",
             "تحليل المصفوفات (Matrix Factorization)",
             "التشفير (Encryption)",
@@ -291,11 +379,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "OLAP تقنية تحليل متعدد الأبعاد في مستودعات البيانات.",
-            "2": "التشفير يخص أمن البيانات وليس التوصية.",
-            "3": "Boosting طريقة تجميعية لتقليل الانحياز في نماذج التعلم الآلي."
+            "0": "OLAP is a multidimensional analysis technique in data warehousing.",
+            "2": "Encryption relates to data security, not recommendation.",
+            "3": "Boosting is an ensemble method for reducing bias in ML models."
           },
-          "explain": "تُستخدم تقنيات تحليل المصفوفات (Matrix Factorization) لتقليل الأبعاد وتحديد الميزات الكامنة لتفضيلات المستخدمين وخصائص الأفلام.",
+          "explain": "Matrix Factorization techniques reduce dimensionality and identify latent features for user preferences and movie attributes.",
+          "explainAr": "تُستخدم تقنيات تحليل المصفوفات (Matrix Factorization) لتقليل الأبعاد وتحديد الميزات الكامنة لتفضيلات المستخدمين وخصائص الأفلام.",
           "src": { "file": "datascience-f11", "page": "19-20" }
         },
         {
@@ -303,66 +392,77 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "لا يتضمن تقليل البيانات (Data Reduction) التضحية بأي معلومات أبدًا.",
+          "q": "Data Reduction never involves sacrificing any information.",
+          "qAr": "لا يتضمن تقليل البيانات (Data Reduction) التضحية بأي معلومات أبدًا.",
           "answer": false,
-          "whyWrong": "يتطلب تقليل البيانات عادةً التضحية ببعض المعلومات، والعبرة بالموازنة (Trade-off) بين المكسب والخسارة.",
-          "explain": "تنص المحاضرة على أن Data Reduction عادةً ما يضحّي ببعض المعلومات مقابل سهولة الإدارة والفهم المكتسب.",
+          "whyWrong": "Data Reduction typically requires sacrificing some information, with a trade-off between what is gained and what is lost.",
+          "explain": "The lecture states that Data Reduction usually sacrifices some information in exchange for improved manageability and insight.",
+          "explainAr": "تنص المحاضرة على أن Data Reduction عادةً ما يضحّي ببعض المعلومات مقابل سهولة الإدارة والفهم المكتسب.",
           "src": { "file": "datascience-f11", "page": "17-18" }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "الانحياز والتباين وطرق التجميع والتفسير السببي",
+      "title": "Bias, Variance, Ensemble Methods, and Causal Explanation",
+      "ar": "الانحياز والتباين وطرق التجميع والتفسير السببي",
       "blocks": [
         {
           "type": "h",
-          "text": "أولًا: الانحياز والتباين وطرق التجميع (Bias, Variance & Ensemble Methods)"
+          "text": "1. Bias, Variance, and Ensemble Methods",
+          "ar": "أولًا: الانحياز والتباين وطرق التجميع (Bias, Variance & Ensemble Methods)"
         },
         {
           "type": "p",
-          "text": "إذا لم يكن نموذج التعلم الآلي دقيقًا فقد يرتكب أخطاء في التنبؤ تُعرف عادةً بـ **الانحياز (Bias)** و**التباين (Variance)**؛ وتعمل **طرق التجميع (Ensemble Methods)** على ==تقليل كل من الانحياز والتباين معًا== عبر دمج نماذج متعددة للحصول على تنبؤات أكثر دقة.",
+          "text": "If a machine learning model is inaccurate, it may make prediction errors commonly known as **Bias** and **Variance**. **Ensemble Methods** work to ==reduce both bias and variance== by combining multiple models to produce more accurate predictions.",
+          "ar": "إذا لم يكن نموذج التعلم الآلي دقيقًا فقد يرتكب أخطاء في التنبؤ تُعرف عادةً بـ **الانحياز (Bias)** و**التباين (Variance)**؛ وتعمل **طرق التجميع (Ensemble Methods)** على ==تقليل كل من الانحياز والتباين معًا== عبر دمج نماذج متعددة للحصول على تنبؤات أكثر دقة.",
           "src": { "file": "datascience-f11", "page": "21-22" }
         },
         {
           "type": "def",
-          "term": "الانحياز (Bias) مقابل التباين (Variance)",
-          "text": "• **الانحياز (Bias):** يشير إلى **الفرق بين القيم المتوقعة والقيم الحقيقية** (Difference between predicted values and true values).\n• **التباين (Variance):** يشير إلى **مدى تذبذب/تغيّر القيم المتوقعة** (Variability of the predicted values).",
+          "term": "Bias vs. Variance",
+          "text": "• **Bias:** Refers to the **difference between predicted values and true values**.\n• **Variance:** Refers to the **variability of the predicted values**.",
+          "ar": "• **الانحياز (Bias):** يشير إلى **الفرق بين القيم المتوقعة والقيم الحقيقية** (Difference between predicted values and true values).\n• **التباين (Variance):** يشير إلى **مدى تذبذب/تغيّر القيم المتوقعة** (Variability of the predicted values).",
           "src": { "file": "datascience-f11", "page": "21-22" }
         },
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "المقارنة بين Bagging و Boosting في طرق التجميع (Ensemble Methods)",
-          "columns": ["التجميع بالقطع (Bagging)", "التعزيز (Boosting)"],
+          "title": "Comparison Between Bagging and Boosting in Ensemble Methods",
+          "titleAr": "المقارنة بين Bagging و Boosting في طرق التجميع (Ensemble Methods)",
+          "columns": ["Bagging", "Boosting"],
           "rows": [
             {
-              "label": "طريقة التدريب",
+              "label": "Training Method",
               "cells": [
-                "تدريب نماذج متعددة (بالتوازي) على مجموعات فرعية مختلفة من البيانات",
-                "تدريب النماذج **بشكل تسلسلي (Sequentially)** على مجموعات فرعية من البيانات"
-              ]
+                "Trains multiple models (in parallel) on different subsets of the data",
+                "Trains models **sequentially** on subsets of the data"
+              ],
+              "ar": "طريقة التدريب: تدريب نماذج متعددة بالتوازي على أجزاء مختلفة (Bagging) مقابل التدريب التسلسلي (Boosting)."
             },
             {
-              "label": "آلية الدمج",
+              "label": "Combination Mechanism",
               "cells": [
-                "حساب متوسط تنبؤات النماذج (Averaging Predictions)",
-                "يركز كل نموذج لاحق على **أخطاء النماذج السابقة**"
-              ]
+                "Averages the predictions of the models",
+                "Each subsequent model focuses on the **errors of previous models**"
+              ],
+              "ar": "آلية الدمج: حساب متوسط التنبؤات (Bagging) مقابل التركيز على أخطاء النماذج السابقة (Boosting)."
             },
             {
-              "label": "الأثر الأساسي",
+              "label": "Primary Effect",
               "cells": [
-                "**يقلل التباين (Reduces Variance)** عبر خفض تأثير القيم الشاذة والضوضاء",
-                "**يقلل الانحياز (Reduces Bias)** بجعل النموذج أكثر تعقيدًا وملاءمة للبيانات"
-              ]
+                "**Reduces Variance** by lowering the impact of outliers and noise",
+                "**Reduces Bias** by making the model more complex and better fitted to the data"
+              ],
+              "ar": "الأثر الأساسي: يقلل التباين (Bagging) مقابل يقلل الانحياز (Boosting)."
             },
             {
-              "label": "مثال مشهور",
+              "label": "Well-Known Example",
               "cells": [
-                "الغابة العشوائية (Random Forest) التي تستخدم عدة أشجار قرار",
-                "نماذج التعزيز المتسلسلة (مثل AdaBoost / XGBoost في الدليل)"
-              ]
+                "Random Forest, which uses multiple decision trees",
+                "Sequential boosting models (e.g., AdaBoost / XGBoost in the study guide)"
+              ],
+              "ar": "مثال مشهور: الغابة العشوائية (Random Forest) مقابل نماذج التعزيز المتسلسلة (AdaBoost / XGBoost)."
             }
           ],
           "src": [
@@ -372,31 +472,37 @@
         },
         {
           "type": "p",
-          "text": "تشمل الطرق الأخرى لتقليل الانحياز والتباين: **التنظيم (Regularization)**، و**التحقق المتقاطع (Cross-Validation)**، و**اختيار الميزات (Feature Selection)**.",
+          "text": "Other techniques for reducing bias and variance include **Regularization**, **Cross-Validation**, and **Feature Selection**.",
+          "ar": "تشمل الطرق الأخرى لتقليل الانحياز والتباين: **التنظيم (Regularization)**، و**التحقق المتقاطع (Cross-Validation)**، و**اختيار الميزات (Feature Selection)**.",
           "src": { "file": "datascience-f11", "page": "23-24" }
         },
         {
           "type": "h",
-          "text": "ثانيًا: التفسير السببي المعتمد على البيانات (Data-Driven Causal Explanation)"
+          "text": "2. Data-Driven Causal Explanation",
+          "ar": "ثانيًا: التفسير السببي المعتمد على البيانات (Data-Driven Causal Explanation)"
         },
         {
           "type": "def",
-          "term": "التفسير السببي المعتمد على البيانات (Data-Driven Causal Explanation)",
-          "text": "تقنية قوية لتحليل مجموعات البيانات الضخمة باستخدام خوارزميات متطورة ونماذج إحصائية لتحديد **العلاقات السببية (Causal Relationships)** والأنماط الخفية في الأنظمة المعقدة، مع التمييز الجوهري بين **الارتباط (Correlation)** و**السببية (Causation)**.",
+          "term": "Data-Driven Causal Explanation",
+          "text": "A powerful technique for analyzing massive datasets using advanced algorithms and statistical models to identify **causal relationships** and hidden patterns in complex systems, while maintaining the crucial distinction between **correlation** and **causation**.",
+          "ar": "تقنية قوية لتحليل مجموعات البيانات الضخمة باستخدام خوارزميات متطورة ونماذج إحصائية لتحديد **العلاقات السببية (Causal Relationships)** والأنماط الخفية في الأنظمة المعقدة، مع التمييز الجوهري بين **الارتباط (Correlation)** و**السببية (Causation)**.",
           "src": { "file": "datascience-f11", "page": "25-26" }
         },
         {
           "type": "example",
-          "title": "أمثلة وحالات استخدام التفسير السببي",
-          "text": "• **في الرعاية الصحية (Healthcare):** تحليل السجلات الطبية ونتائج المرضى لتحديد العوامل المسببة للأمراض؛ مثل إيجاد أن **التدخين عامل سببي لسرطان الرئة (Smoking → Lung Cancer)**، مما يوجّه حملات وسياسات الصحة العامة لتقليل التدخين.\n• **في الاقتصاد (Economics):** تحليل البيانات الاقتصادية لتحديد العلاقات السببية بين **أسعار الفائدة (Interest Rates)** و**التضخم (Inflation)**، مما يساعد صانعي السياسات في قرارات **السياسة النقدية (Monetary Policy)** و**التحفيز المالي (Fiscal Stimulus)**.",
-          "explain": "كما أوصت المحاضرة بمراجع إضافية للتعمق، من أبرزها كتاب **«Data Science from Scratch»** لـ Joel Grus، و«Python Machine Learning» لـ Sebastian Raschka، و«Mining of Massive Datasets»، ومكتبات مفتوحة المصدر مثل scikit-learn و TensorFlow و pandas.",
+          "title": "Examples and Use Cases of Causal Explanation",
+          "text": "• **In Healthcare:** Analyzing medical records and patient outcomes to identify causal factors of diseases—for instance, establishing that **smoking is a causal factor for lung cancer (Smoking → Lung Cancer)**, guiding public health campaigns and policies to reduce smoking.\n• **In Economics:** Analyzing economic data to identify causal relationships between **interest rates** and **inflation**, helping policymakers make informed decisions on **monetary policy** and **fiscal stimulus**.",
+          "ar": "• **في الرعاية الصحية (Healthcare):** تحليل السجلات الطبية ونتائج المرضى لتحديد العوامل المسببة للأمراض؛ مثل إيجاد أن **التدخين عامل سببي لسرطان الرئة (Smoking → Lung Cancer)**، مما يوجّه حملات وسياسات الصحة العامة لتقليل التدخين.\n• **في الاقتصاد (Economics):** تحليل البيانات الاقتصادية لتحديد العلاقات السببية بين **أسعار الفائدة (Interest Rates)** و**التضخم (Inflation)**، مما يساعد صانعي السياسات في قرارات **السياسة النقدية (Monetary Policy)** و**التحفيز المالي (Fiscal Stimulus)**.",
+          "explain": "The lecture also recommends further resources for deeper study, including **\"Data Science from Scratch\"** by Joel Grus, \"Python Machine Learning\" by Sebastian Raschka, \"Mining of Massive Datasets\", and open-source libraries such as scikit-learn, TensorFlow, and pandas.",
+          "explainAr": "كما أوصت المحاضرة بمراجع إضافية للتعمق، من أبرزها كتاب **«Data Science from Scratch»** لـ Joel Grus، و«Python Machine Learning» لـ Sebastian Raschka، و«Mining of Massive Datasets»، ومكتبات مفتوحة المصدر مثل scikit-learn و TensorFlow و pandas.",
           "src": { "file": "datascience-f11", "page": "27-30" }
         },
         {
           "type": "note",
           "variant": "exam",
-          "title": "فخ اختبار متكرر في النهائي والكويز",
-          "text": "• طرق التجميع (**Ensemble Methods**) ==تقلل (Reduce)== الانحياز والتباين ولا تزيدهما (وردت كعبارة خطأ في الاختبار النهائي).\n• احفظ الربط: **Bagging ← يقلل Variance**، و **Boosting ← يقلل Bias**، و **Random Forest** مثال على طرق التجميع بأشجار قرار متعددة.",
+          "title": "Recurring Exam Trap in Final and Quizzes",
+          "text": "• **Ensemble Methods** ==reduce== bias and variance—they do NOT increase them (appeared as a False statement on the final exam).\n• Memorize the pairing: **Bagging → reduces Variance**, **Boosting → reduces Bias**, and **Random Forest** is an example of an ensemble method using multiple decision trees.",
+          "ar": "• طرق التجميع (**Ensemble Methods**) ==تقلل (Reduce)== الانحياز والتباين ولا تزيدهما (وردت كعبارة خطأ في الاختبار النهائي).\n• احفظ الربط: **Bagging ← يقلل Variance**، و **Boosting ← يقلل Bias**، و **Random Forest** مثال على طرق التجميع بأشجار قرار متعددة.",
           "src": [
             { "file": "datascience-f15", "page": 1 },
             { "file": "datascience-f19", "page": "9-10" },
@@ -410,8 +516,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "أي طريقة تجميعية تدرّب النماذج بشكل تسلسلي بحيث يركز كل نموذج على أخطاء النماذج السابقة لتقليل الانحياز؟",
+          "q": "Which ensemble method trains models sequentially so that each model focuses on the errors of previous models to reduce bias?",
+          "qAr": "أي طريقة تجميعية تدرّب النماذج بشكل تسلسلي بحيث يركز كل نموذج على أخطاء النماذج السابقة لتقليل الانحياز؟",
           "options": [
+            "Bagging",
+            "Boosting",
+            "Clustering",
+            "Random Sampling"
+          ],
+          "optionsAr": [
             "Bagging",
             "Boosting",
             "التجميع (Clustering)",
@@ -419,11 +532,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "Bagging يدرب نماذج على أجزاء مختلفة ويأخذ متوسطها لتقليل التباين (Variance).",
-            "2": "التجميع تقنية تعلم غير موجّه لتقسيم البيانات المتشابهة.",
-            "3": "أخذ العينات العشوائي ليس طريقة تدريب تسلسلية تصحح الأخطاء."
+            "0": "Bagging trains models on different subsets and averages them to reduce variance.",
+            "2": "Clustering is an unsupervised learning technique for grouping similar data.",
+            "3": "Random sampling is not a sequential error-correcting training method."
           },
-          "explain": "التعزيز (Boosting) يدرب النماذج تسلسليًا مع التركيز على أخطاء النماذج السابقة لتقليل الانحياز (Bias).",
+          "explain": "Boosting trains models sequentially, focusing on the errors of previous models to reduce bias.",
+          "explainAr": "التعزيز (Boosting) يدرب النماذج تسلسليًا مع التركيز على أخطاء النماذج السابقة لتقليل الانحياز (Bias).",
           "src": { "file": "datascience-f11", "page": "23-24" }
         },
         {
@@ -431,10 +545,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "في مثال الاقتصاد، يساعد التحليل السببي على تحديد العلاقات بين أسعار الفائدة والتضخم لدعم السياسة النقدية والتحفيز المالي.",
+          "q": "In the Economics example, causal analysis helps identify relationships between interest rates and inflation to support monetary policy and fiscal stimulus.",
+          "qAr": "في مثال الاقتصاد، يساعد التحليل السببي على تحديد العلاقات بين أسعار الفائدة والتضخم لدعم السياسة النقدية والتحفيز المالي.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة وتطابق مثال الاقتصاد في التفسير السببي المعتمد على البيانات.",
-          "explain": "يحلل الاقتصاديون العلاقة السببية بين Interest Rates و Inflation لاتخاذ قرارات مستنيرة في Monetary Policy و Fiscal Stimulus.",
+          "whyWrong": "This statement is true and matches the Economics example of Data-Driven Causal Explanation.",
+          "explain": "Economists analyze the causal relationship between interest rates and inflation to make informed decisions on monetary policy and fiscal stimulus.",
+          "explainAr": "يحلل الاقتصاديون العلاقة السببية بين Interest Rates و Inflation لاتخاذ قرارات مستنيرة في Monetary Policy و Fiscal Stimulus.",
           "src": { "file": "datascience-f11", "page": "27-28" }
         }
       ]
@@ -443,7 +559,8 @@
   "summary": [
     {
       "type": "p",
-      "text": "تعرّفنا في هذه المحاضرة على ست مهام أساسية في علم البيانات: اكتشاف **التكرارات المشتركة والارتباطات** بمقياسي Support و Strength ($p(B|A)$) وخوارزميات Apriori و FP-Growth، و**التوصيف (Profiling)** لإيجاد السلوك المعتاد وكشف الاحتيال، و**التنبؤ بالروابط (Link Prediction)** في الشبكات الاجتماعية.",
+      "text": "In this lecture, we covered six fundamental Data Science tasks: discovering **Co-occurrences and Associations** using Support and Strength ($p(B|A)$) with Apriori and FP-Growth, **Profiling** to find typical behavior and detect fraud, and **Link Prediction** in social networks.",
+      "ar": "تعرّفنا في هذه المحاضرة على ست مهام أساسية في علم البيانات: اكتشاف **التكرارات المشتركة والارتباطات** بمقياسي Support و Strength ($p(B|A)$) وخوارزميات Apriori و FP-Growth، و**التوصيف (Profiling)** لإيجاد السلوك المعتاد وكشف الاحتيال، و**التنبؤ بالروابط (Link Prediction)** في الشبكات الاجتماعية.",
       "src": [
         { "file": "datascience-f11", "page": "5-16" },
         { "file": "datascience-f38", "page": 11 }
@@ -451,7 +568,8 @@
     },
     {
       "type": "p",
-      "text": "كما غطينا **تقليل البيانات والمعلومات الكامنة** وتطبيقاتها في توصية الأفلام (Matrix Factorization و Collaborative و Content-Based و Hybrid)، ومفاهيم **الانحياز والتباين** وكيف تقللهما **طرق التجميع (Bagging و Boosting و Random Forest)**، وأخيرًا **التفسير السببي المعتمد على البيانات** والتمييز بين الارتباط والسببية.",
+      "text": "We also covered **Data Reduction and Latent Information** and its applications in movie recommendation (Matrix Factorization, Collaborative, Content-Based, and Hybrid), **Bias and Variance** and how **Ensemble Methods** (Bagging, Boosting, Random Forest) reduce them, and finally **Data-Driven Causal Explanation** and the distinction between correlation and causation.",
+      "ar": "كما غطينا **تقليل البيانات والمعلومات الكامنة** وتطبيقاتها في توصية الأفلام (Matrix Factorization و Collaborative و Content-Based و Hybrid)، ومفاهيم **الانحياز والتباين** وكيف تقللهما **طرق التجميع (Bagging و Boosting و Random Forest)**، وأخيرًا **التفسير السببي المعتمد على البيانات** والتمييز بين الارتباط والسببية.",
       "src": [
         { "file": "datascience-f11", "page": "17-28" },
         { "file": "datascience-f38", "page": 11 }
@@ -460,78 +578,94 @@
   ],
   "glossary": [
     {
-      "term": "Support (الدعم)",
-      "def": "قيد يشترط انطباق قاعدة الارتباط على نسبة دنيا من البيانات للتحكم في التعقيد واستبعاد الصدفة.",
+      "term": "Support",
+      "def": "A constraint requiring an association rule to apply to a minimum percentage of the dataset to control complexity and filter out chance.",
+      "ar": "الدعم: قيد يشترط انطباق قاعدة الارتباط على نسبة دنيا من البيانات للتحكم في التعقيد واستبعاد الصدفة.",
       "src": { "file": "datascience-f11", "page": "5-6" }
     },
     {
-      "term": "Strength of the Rule (قوة القاعدة)",
-      "def": "احتمال وقوع B عند وقوع A، ويُرمز له بـ p(B|A).",
+      "term": "Strength of the Rule",
+      "def": "The probability that B occurs given that A occurs, denoted p(B|A).",
+      "ar": "قوة القاعدة: احتمال وقوع B عند وقوع A، ويُرمز له بـ p(B|A).",
       "src": { "file": "datascience-f11", "page": "5-6" }
     },
     {
-      "term": "Profiling (التوصيف)",
-      "def": "تقنية لتحليل البيانات تُستخدم لإيجاد السلوك المعتاد والأنماط والسمات المشتركة للأفراد أو المجموعات.",
+      "term": "Profiling",
+      "def": "A data analysis technique used to find typical behavior, patterns, and shared traits of individuals or groups.",
+      "ar": "التوصيف: تقنية لتحليل البيانات تُستخدم لإيجاد السلوك المعتاد والأنماط والسمات المشتركة للأفراد أو المجموعات.",
       "src": { "file": "datascience-f11", "page": "11-12" }
     },
     {
-      "term": "Link Prediction (التنبؤ بالروابط)",
-      "def": "التنبؤ بالصلات/الروابط بين عناصر البيانات وتقدير قوتها، بدلًا من التنبؤ بخاصية عنصر واحد.",
+      "term": "Link Prediction",
+      "def": "Predicting connections between data items and estimating their strength, rather than predicting a property of a single item.",
+      "ar": "التنبؤ بالروابط: التنبؤ بالصلات/الروابط بين عناصر البيانات وتقدير قوتها، بدلًا من التنبؤ بخاصية عنصر واحد.",
       "src": { "file": "datascience-f11", "page": "15-16" }
     },
     {
-      "term": "Data Reduction (تقليل البيانات)",
-      "def": "استبدال مجموعة بيانات كبيرة بمجموعة أصغر تحافظ على معظم المعلومات المهمة.",
+      "term": "Data Reduction",
+      "def": "Replacing a large dataset with a smaller one that preserves most of the important information.",
+      "ar": "تقليل البيانات: استبدال مجموعة بيانات كبيرة بمجموعة أصغر تحافظ على معظم المعلومات المهمة.",
       "src": { "file": "datascience-f11", "page": "17-18" }
     },
     {
-      "term": "Bias (الانحياز)",
-      "def": "الفرق بين القيم المتوقعة من النموذج والقيم الحقيقية.",
+      "term": "Bias",
+      "def": "The difference between a model's predicted values and the true values.",
+      "ar": "الانحياز: الفرق بين القيم المتوقعة من النموذج والقيم الحقيقية.",
       "src": { "file": "datascience-f11", "page": "21-22" }
     },
     {
-      "term": "Variance (التباين)",
-      "def": "مدى تذبذب أو تغيّر القيم المتوقعة من النموذج.",
+      "term": "Variance",
+      "def": "The variability or spread of a model's predicted values.",
+      "ar": "التباين: مدى تذبذب أو تغيّر القيم المتوقعة من النموذج.",
       "src": { "file": "datascience-f11", "page": "21-22" }
     },
     {
-      "term": "Ensemble Methods (طرق التجميع)",
-      "def": "طرق تدمج عدة نماذج معًا لتقليل كل من الانحياز والتباين وإجراء تنبؤات أكثر دقة، مثل Random Forest و Bagging و Boosting.",
+      "term": "Ensemble Methods",
+      "def": "Methods that combine multiple models to reduce both bias and variance and produce more accurate predictions, such as Random Forest, Bagging, and Boosting.",
+      "ar": "طرق التجميع: طرق تدمج عدة نماذج معًا لتقليل كل من الانحياز والتباين وإجراء تنبؤات أكثر دقة، مثل Random Forest و Bagging و Boosting.",
       "src": { "file": "datascience-f11", "page": "21-24" }
     },
     {
-      "term": "Data-Driven Causal Explanation (التفسير السببي)",
-      "def": "تحليل البيانات الضخمة بخوارزميات ونماذج إحصائية لاكتشاف العلاقات السببية الخفية في الأنظمة المعقدة.",
+      "term": "Data-Driven Causal Explanation",
+      "def": "Analyzing massive datasets with advanced algorithms and statistical models to uncover hidden causal relationships in complex systems.",
+      "ar": "التفسير السببي: تحليل البيانات الضخمة بخوارزميات ونماذج إحصائية لاكتشاف العلاقات السببية الخفية في الأنظمة المعقدة.",
       "src": { "file": "datascience-f11", "page": "25-26" }
     }
   ],
   "dontForget": [
     {
-      "text": "**Support** نسبة من كل البيانات للتحكم في التعقيد، بينما **Strength** = $p(B|A)$ احتمال B عند وقوع A، و $p(B|A) ≠ p(A|B)$.",
+      "text": "**Support** is a proportion of all data to control complexity, whereas **Strength** = $p(B|A)$ is the probability of B given A, and $p(B|A) ≠ p(A|B)$.",
+      "ar": "**Support** نسبة من كل البيانات للتحكم في التعقيد، بينما **Strength** = $p(B|A)$ احتمال B عند وقوع A، و $p(B|A) ≠ p(A|B)$.",
       "src": { "file": "datascience-f38", "page": 11 }
     },
     {
-      "text": "في كشف الاحتيال بـ **Profiling**: نحدد السلوك الطبيعي أولًا (من التكرار والمبالغ) ثم نبحث عن الحالات التي تنحرف عنه بشدة.",
+      "text": "In fraud detection using **Profiling**: first define normal behavior (from frequency and amounts), then look for cases that deviate substantially from it.",
+      "ar": "في كشف الاحتيال بـ **Profiling**: نحدد السلوك الطبيعي أولًا (من التكرار والمبالغ) ثم نبحث عن الحالات التي تنحرف عنه بشدة.",
       "src": { "file": "datascience-f11", "page": "13-14" }
     },
     {
-      "text": "**Link Prediction** يتنبأ بالروابط بين العناصر (مثل 10 أصدقاء مشتركين مع Karen) وليس بخاصية عنصر واحد.",
+      "text": "**Link Prediction** predicts connections between items (e.g., 10 shared friends with Karen), not a property of a single item.",
+      "ar": "**Link Prediction** يتنبأ بالروابط بين العناصر (مثل 10 أصدقاء مشتركين مع Karen) وليس بخاصية عنصر واحد.",
       "src": { "file": "datascience-f11", "page": "15-16" }
     },
     {
-      "text": "**Collaborative Filtering** تعتمد على سلوك المستخدمين، بينما **Content-Based Filtering** تركز على خصائص العناصر نفسها.",
+      "text": "**Collaborative Filtering** relies on user behavior, while **Content-Based Filtering** focuses on the characteristics of the items themselves.",
+      "ar": "**Collaborative Filtering** تعتمد على سلوك المستخدمين، بينما **Content-Based Filtering** تركز على خصائص العناصر نفسها.",
       "src": { "file": "datascience-f11", "page": "19-20" }
     },
     {
-      "text": "**Bias** هو الفرق عن الحقيقة، بينما **Variance** هو تذبذب القيم المتوقعة؛ وطرق التجميع (**Ensemble**) تقللهما معًا.",
+      "text": "**Bias** is the difference from true values, while **Variance** is the variability of predictions; **Ensemble Methods** reduce both.",
+      "ar": "**Bias** هو الفرق عن الحقيقة، بينما **Variance** هو تذبذب القيم المتوقعة؛ وطرق التجميع (**Ensemble**) تقللهما معًا.",
       "src": { "file": "datascience-f11", "page": "21-22" }
     },
     {
-      "text": "**Bagging** (تدريب على أجزاء + متوسط) يقلل **Variance**، بينما **Boosting** (تدريب تسلسلي يصحح الأخطاء) يقلل **Bias**.",
+      "text": "**Bagging** (training on subsets + averaging) reduces **Variance**, while **Boosting** (sequential training correcting errors) reduces **Bias**.",
+      "ar": "**Bagging** (تدريب على أجزاء + متوسط) يقلل **Variance**، بينما **Boosting** (تدريب تسلسلي يصحح الأخطاء) يقلل **Bias**.",
       "src": { "file": "datascience-f11", "page": "23-24" }
     },
     {
-      "text": "**الارتباط لا يعني السببية (Correlation vs. Causation)**؛ وأمثلة السببية: التدخين ← سرطان الرئة، وأسعار الفائدة ↔ التضخم.",
+      "text": "**Correlation does not imply causation**; causal examples: Smoking → Lung Cancer, and Interest Rates ↔ Inflation.",
+      "ar": "**الارتباط لا يعني السببية (Correlation vs. Causation)**؛ وأمثلة السببية: التدخين ← سرطان الرئة، وأسعار الفائدة ↔ التضخم.",
       "src": { "file": "datascience-f38", "page": "9-11" }
     }
   ],
@@ -542,10 +676,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "يساعد التفسير السببي المعتمد على البيانات (Data-Driven Causal Explanation) على كشف العلاقات الخفية في الأنظمة المعقدة.",
+      "q": "Data-Driven Causal Explanation helps uncover hidden relationships in complex systems.",
+      "qAr": "يساعد التفسير السببي المعتمد على البيانات (Data-Driven Causal Explanation) على كشف العلاقات الخفية في الأنظمة المعقدة.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة وتطابق تعريف التفسير السببي في المحاضرة والاختبار النهائي.",
-      "explain": "يستخدم التفسير السببي خوارزميات متطورة ونماذج إحصائية لكشف العلاقات السببية الخفية في الأنظمة المعقدة.",
+      "whyWrong": "This statement is true and matches the definition of causal explanation in both the lecture and the final exam.",
+      "explain": "Data-Driven Causal Explanation uses advanced algorithms and statistical models to uncover hidden causal relationships in complex systems.",
+      "explainAr": "يستخدم التفسير السببي خوارزميات متطورة ونماذج إحصائية لكشف العلاقات السببية الخفية في الأنظمة المعقدة.",
       "src": { "file": "datascience-f15", "page": 1 }
     },
     {
@@ -554,10 +690,12 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "exam",
-      "q": "تُستخدم طرق التجميع (Ensemble Methods) لزيادة كلٍّ من الانحياز والتباين في نماذج التعلم الآلي.",
+      "q": "Ensemble Methods are used to increase both bias and variance in machine learning models.",
+      "qAr": "تُستخدم طرق التجميع (Ensemble Methods) لزيادة كلٍّ من الانحياز والتباين في نماذج التعلم الآلي.",
       "answer": false,
-      "whyWrong": "طرق التجميع تُستخدم لتقليل (Reduce) كلٍّ من الانحياز والتباين وليس لزيادتهما.",
-      "explain": "تدمج طرق التجميع عدة نماذج لتقليل Bias و Variance وتحقيق تنبؤات أكثر دقة.",
+      "whyWrong": "Ensemble Methods are used to reduce both bias and variance, not increase them.",
+      "explain": "Ensemble methods combine multiple models to reduce bias and variance and achieve more accurate predictions.",
+      "explainAr": "تدمج طرق التجميع عدة نماذج لتقليل Bias و Variance وتحقيق تنبؤات أكثر دقة.",
       "src": { "file": "datascience-f15", "page": 1 }
     },
     {
@@ -566,8 +704,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "يُستخدم التوصيف (Profiling) في تحليل البيانات من أجل:",
+      "q": "Profiling in data analysis is used to:",
+      "qAr": "يُستخدم التوصيف (Profiling) في تحليل البيانات من أجل:",
       "options": [
+        "Find typical behavior",
+        "Generate random associations",
+        "Increase data complexity",
+        "Encrypt databases"
+      ],
+      "optionsAr": [
         "إيجاد السلوك المعتاد/النموذجي (Find Typical Behavior)",
         "توليد ارتباطات عشوائية",
         "زيادة تعقيد البيانات",
@@ -575,11 +720,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "التوصيف يبحث عن أنماط وسمات حقيقية وليست عشوائية.",
-        "2": "لا يهدف التوصيف إلى زيادة التعقيد.",
-        "3": "التشفير يخص أمن البيانات."
+        "1": "Profiling looks for real patterns and traits, not random ones.",
+        "2": "Profiling does not aim to increase complexity.",
+        "3": "Encryption belongs to data security."
       },
-      "explain": "التوصيف (Profiling) تقنية تُستخدم لاكتشاف السلوك المعتاد والأنماط والسمات المشتركة في البيانات.",
+      "explain": "Profiling is a technique used to discover typical behavior, patterns, and shared traits in data.",
+      "explainAr": "التوصيف (Profiling) تقنية تُستخدم لاكتشاف السلوك المعتاد والأنماط والسمات المشتركة في البيانات.",
       "src": { "file": "datascience-f15", "page": 3 }
     },
     {
@@ -588,8 +734,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "في أي مجال يُستخدم التنبؤ بالروابط (Link Prediction) بشكل أكثر شيوعًا؟",
+      "q": "In which domain is Link Prediction most commonly used?",
+      "qAr": "في أي مجال يُستخدم التنبؤ بالروابط (Link Prediction) بشكل أكثر شيوعًا؟",
       "options": [
+        "Social Networking",
+        "Network Encryption",
+        "Raw Data Storage",
+        "Setting Interest Rates"
+      ],
+      "optionsAr": [
         "الشبكات الاجتماعية (Social Networking)",
         "تشفير الشبكات",
         "تخزين البيانات الخام",
@@ -597,11 +750,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "التشفير ليس تطبيقًا للتنبؤ بالروابط.",
-        "2": "تخزين البيانات يخص مستودعات البيانات.",
-        "3": "أسعار الفائدة وردت في مثال التفسير السببي في الاقتصاد."
+        "1": "Encryption is not an application of link prediction.",
+        "2": "Data storage relates to data warehousing.",
+        "3": "Interest rates appeared in the Economics example of causal explanation."
       },
-      "explain": "أشهر تطبيق للتنبؤ بالروابط هو اقتراح الصداقات في الشبكات الاجتماعية (مثل مثال 10 أصدقاء مشتركين مع Karen).",
+      "explain": "The most common application of Link Prediction is recommending friendships in social networks (e.g., sharing 10 friends with Karen).",
+      "explainAr": "أشهر تطبيق للتنبؤ بالروابط هو اقتراح الصداقات في الشبكات الاجتماعية (مثل مثال 10 أصدقاء مشتركين مع Karen).",
       "src": { "file": "datascience-f15", "page": 3 }
     },
     {
@@ -610,8 +764,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "ما المقصود بتقليل البيانات (Data Reduction)؟",
+      "q": "What is meant by Data Reduction?",
+      "qAr": "ما المقصود بتقليل البيانات (Data Reduction)؟",
       "options": [
+        "Increasing data size by adding new features",
+        "Replacing a large dataset with a smaller one that retains the important information",
+        "Focusing only on graphical visualization",
+        "Deleting all data without exception"
+      ],
+      "optionsAr": [
         "زيادة حجم البيانات بإضافة خصائص جديدة",
         "استبدال مجموعة بيانات كبيرة بمجموعة أصغر تحافظ على المعلومات المهمة",
         "التركيز على التصوير البياني فقط",
@@ -619,11 +780,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "تقليل البيانات يصغّر حجم البيانات ولا يزيده.",
-        "2": "التصور البياني عملية منفصلة عن تقليل البيانات.",
-        "3": "الهدف الحفاظ على معظم المعلومات المهمة وليس حذف كل شيء."
+        "0": "Data reduction shrinks dataset size rather than increasing it.",
+        "2": "Visualization is separate from data reduction.",
+        "3": "The goal is preserving most important information, not deleting everything."
       },
-      "explain": "تقليل البيانات يعني استبدال مجموعة كبيرة بمجموعة أصغر تحفظ معظم المعلومات المهمة وتكشف المعلومات الكامنة.",
+      "explain": "Data Reduction means replacing a large dataset with a smaller one that preserves most important information and reveals latent information.",
+      "explainAr": "تقليل البيانات يعني استبدال مجموعة كبيرة بمجموعة أصغر تحفظ معظم المعلومات المهمة وتكشف المعلومات الكامنة.",
       "src": { "file": "datascience-f15", "page": 4 }
     },
     {
@@ -632,8 +794,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "يُعرف اشتراط انطباق قاعدة الارتباط على نسبة دنيا من البيانات بـ:",
+      "q": "Requiring an association rule to apply to a minimum percentage of the data is known as:",
+      "qAr": "يُعرف اشتراط انطباق قاعدة الارتباط على نسبة دنيا من البيانات بـ:",
       "options": [
+        "Strength",
+        "Support",
+        "Variance",
+        "Bias"
+      ],
+      "optionsAr": [
         "قوة القاعدة (Strength)",
         "الدعم (Support)",
         "التباين (Variance)",
@@ -641,11 +810,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "قوة القاعدة هي الاحتمال الشرطي p(B|A).",
-        "2": "التباين يقيس تذبذب القيم المتوقعة.",
-        "3": "الانحياز يقيس الفرق بين المتوقع والحقيقي."
+        "0": "Strength of the rule is the conditional probability p(B|A).",
+        "2": "Variance measures the variability of predicted values.",
+        "3": "Bias measures the difference between predicted and true values."
       },
-      "explain": "الدعم (Support) هو قيد النسبة الدنيا من البيانات للتحكم في التعقيد واستبعاد الصدفة.",
+      "explain": "Support is the minimum-percentage constraint used to control complexity and filter out chance.",
+      "explainAr": "الدعم (Support) هو قيد النسبة الدنيا من البيانات للتحكم في التعقيد واستبعاد الصدفة.",
       "src": { "file": "datascience-f19", "page": 8 }
     },
     {
@@ -654,8 +824,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تركز التصفية المعتمدة على المحتوى (Content-Based Filtering) على:",
+      "q": "Content-Based Filtering focuses on:",
+      "qAr": "تركز التصفية المعتمدة على المحتوى (Content-Based Filtering) على:",
       "options": [
+        "A user's friends on social networks",
+        "Random movie selection",
+        "Characteristics of the items themselves",
+        "Computer hardware speed"
+      ],
+      "optionsAr": [
         "أصدقاء المستخدم في الشبكات الاجتماعية",
         "الاختيار العشوائي للأفلام",
         "خصائص العناصر نفسها (Characteristics of the Items)",
@@ -663,11 +840,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "الروابط بين الأصدقاء تخص التنبؤ بالروابط.",
-        "1": "أنظمة التوصية لا تعتمد على الاختيار العشوائي.",
-        "3": "سرعة العتاد ليست معيار توصية."
+        "0": "Friend connections relate to Link Prediction.",
+        "1": "Recommendation systems do not rely on random selection.",
+        "3": "Hardware speed is not a recommendation criterion."
       },
-      "explain": "التصفية المعتمدة على المحتوى تركز على خصائص العناصر نفسها، بينما التعاونية تحلل سلوك المستخدمين.",
+      "explain": "Content-Based Filtering focuses on the characteristics of the items themselves, whereas Collaborative Filtering analyzes user behavior.",
+      "explainAr": "التصفية المعتمدة على المحتوى تركز على خصائص العناصر نفسها، بينما التعاونية تحلل سلوك المستخدمين.",
       "src": { "file": "datascience-f19", "page": "8-9" }
     },
     {
@@ -676,8 +854,15 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "ما الذي تقلله طريقة Bagging بشكل أساسي؟",
+      "q": "What does Bagging primarily reduce?",
+      "qAr": "ما الذي تقلله طريقة Bagging بشكل أساسي؟",
       "options": [
+        "Bias",
+        "Support",
+        "Data Size",
+        "Variance"
+      ],
+      "optionsAr": [
         "الانحياز (Bias)",
         "الدعم (Support)",
         "حجم البيانات",
@@ -685,11 +870,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "تقليل الانحياز هو الأثر الأساسي لطريقة Boosting.",
-        "1": "الدعم مقياس لقواعد الارتباط.",
-        "2": "Bagging لا يهدف لتقليل حجم البيانات بل لتقليل التباين."
+        "0": "Reducing bias is the primary effect of Boosting.",
+        "1": "Support is a metric for association rules.",
+        "2": "Bagging aims to reduce variance, not data size."
       },
-      "explain": "تدريب نماذج متعددة على أجزاء مختلفة وأخذ متوسطها في Bagging يقلل التباين (Variance) بخفض تأثير القيم الشاذة والضوضاء.",
+      "explain": "Training multiple models on different subsets and averaging them in Bagging reduces variance by lowering the impact of outliers and noise.",
+      "explainAr": "تدريب نماذج متعددة على أجزاء مختلفة وأخذ متوسطها في Bagging يقلل التباين (Variance) بخفض تأثير القيم الشاذة والضوضاء.",
       "src": { "file": "datascience-f19", "page": 9 }
     },
     {
@@ -698,10 +884,12 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "يقلل Boosting التباين (Variance) عبر أخذ متوسط تنبؤات نماذج مدرّبة على أجزاء مختلفة من البيانات.",
+      "q": "Boosting reduces Variance by averaging the predictions of models trained on different subsets of data.",
+      "qAr": "يقلل Boosting التباين (Variance) عبر أخذ متوسط تنبؤات نماذج مدرّبة على أجزاء مختلفة من البيانات.",
       "answer": false,
-      "whyWrong": "هذا تعريف Bagging؛ أما Boosting فيدرّب النماذج تسلسليًا ويركز على أخطاء النماذج السابقة لتقليل الانحياز (Bias).",
-      "explain": "Bagging يقلل التباين بأخذ المتوسط، بينما Boosting يقلل الانحياز بالتدريب التسلسلي.",
+      "whyWrong": "That is the definition of Bagging; Boosting trains models sequentially and focuses on previous models' errors to reduce Bias.",
+      "explain": "Bagging reduces variance by averaging, while Boosting reduces bias through sequential training.",
+      "explainAr": "Bagging يقلل التباين بأخذ المتوسط، بينما Boosting يقلل الانحياز بالتدريب التسلسلي.",
       "src": { "file": "datascience-f19", "page": 10 }
     },
     {
@@ -710,10 +898,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تساعد تقنيات التنظيم (Regularization) والتحقق المتقاطع (Cross-Validation) واختيار الخصائص (Feature Selection) في تقليل الانحياز والتباين.",
+      "q": "Regularization, Cross-Validation, and Feature Selection help reduce bias and variance.",
+      "qAr": "تساعد تقنيات التنظيم (Regularization) والتحقق المتقاطع (Cross-Validation) واختيار الخصائص (Feature Selection) في تقليل الانحياز والتباين.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة؛ فقد ذُكرت هذه التقنيات الثلاث كطرق إضافية لتقليل الانحياز والتباين.",
-      "explain": "إلى جانب طرق التجميع، تسهم Regularization و Cross-validation و Feature selection في تقليل Bias و Variance.",
+      "whyWrong": "This statement is true; these three techniques were listed as additional ways to reduce bias and variance.",
+      "explain": "Alongside ensemble methods, Regularization, Cross-Validation, and Feature Selection help reduce bias and variance.",
+      "explainAr": "إلى جانب طرق التجميع، تسهم Regularization و Cross-validation و Feature selection في تقليل Bias و Variance.",
       "src": { "file": "datascience-f19", "page": 10 }
     },
     {
@@ -722,9 +912,11 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "الغابة العشوائية (Random Forest) هي طريقة تجميعية تستخدم عدة ____ لإجراء التنبؤات.",
-      "answers": ["أشجار قرار", "أشجار القرار", "decision trees", "Decision Trees"],
-      "explain": "تعتمد Random Forest على دمج عدة أشجار قرار (Multiple Decision Trees) لإنتاج تنبؤات أدق.",
+      "q": "Random Forest is an ensemble method that uses multiple ____ to make predictions.",
+      "qAr": "الغابة العشوائية (Random Forest) هي طريقة تجميعية تستخدم عدة ____ لإجراء التنبؤات.",
+      "answers": ["decision trees", "Decision Trees", "Decision trees", "أشجار قرار", "أشجار القرار"],
+      "explain": "Random Forest combines multiple decision trees to produce more accurate predictions.",
+      "explainAr": "تعتمد Random Forest على دمج عدة أشجار قرار (Multiple Decision Trees) لإنتاج تنبؤات أدق.",
       "src": { "file": "datascience-f19", "page": 9 }
     },
     {
@@ -732,14 +924,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "طابق بين كل مهمة في علم البيانات والمثال المناسب لها من المحاضرة:",
+      "q": "Match each Data Science task to its corresponding example from the lecture:",
+      "qAr": "طابق بين كل مهمة في علم البيانات والمثال المناسب لها من المحاضرة:",
       "pairs": [
-        { "left": "Co-occurrence / Association", "right": "توصية مناديل الأطفال لمن يشتري الحفاضات" },
-        { "left": "Profiling (التوصيف)", "right": "كشف الاحتيال عبر رصد الانحراف عن السلوك المالي الطبيعي" },
-        { "left": "Link Prediction (التنبؤ بالروابط)", "right": "اقتراح صداقة كارين لوجود 10 أصدقاء مشتركين" },
-        { "left": "Causal Explanation (التفسير السببي)", "right": "إثبات أن التدخين عامل سببي لسرطان الرئة" }
+        { "left": "Co-occurrence / Association", "right": "Recommending baby wipes to buyers of diapers" },
+        { "left": "Profiling", "right": "Detecting fraud by spotting substantial deviations from normal financial behavior" },
+        { "left": "Link Prediction", "right": "Suggesting Karen as a friend because you share 10 friends" },
+        { "left": "Causal Explanation", "right": "Establishing that smoking is a causal factor for lung cancer" }
       ],
-      "explain": "كل مثال يوضح الغرض المميز لكل مهمة من مهام علم البيانات الست.",
+      "explain": "Each example illustrates the distinct purpose of one of the six Data Science tasks.",
+      "explainAr": "كل مثال يوضح الغرض المميز لكل مهمة من مهام علم البيانات الست.",
       "src": { "file": "datascience-f38", "page": 11 }
     },
     {
@@ -747,13 +941,15 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "رتّب خطوات كشف الاحتيال المالي باستخدام التوصيف (Profiling) كما وردت في المحاضرة:",
+      "q": "Arrange the steps of financial fraud detection using Profiling in the order presented in the lecture:",
+      "qAr": "رتّب خطوات كشف الاحتيال المالي باستخدام التوصيف (Profiling) كما وردت في المحاضرة:",
       "items": [
-        "تحليل أنماط المعاملات المالية مثل التكرار والمبالغ",
-        "توصيف السلوك الطبيعي (Normal Behavior) للمعاملات",
-        "البحث عن الحالات التي تنحرف بشكل كبير عن السلوك الطبيعي كمؤشر للاحتيال"
+        "Analyze financial transaction patterns such as frequency and amounts",
+        "Profile the normal behavior of transactions",
+        "Look for cases that deviate substantially from normal behavior as indicators of fraud"
       ],
-      "explain": "تبدأ خوارزميات التوصيف بتحليل أنماط المعاملات لتحديد السلوك الطبيعي، ثم تبحث عن الانحرافات الجوهرية عنه.",
+      "explain": "Profiling algorithms first analyze transaction patterns to establish normal behavior, then search for substantial deviations from it.",
+      "explainAr": "تبدأ خوارزميات التوصيف بتحليل أنماط المعاملات لتحديد السلوك الطبيعي، ثم تبحث عن الانحرافات الجوهرية عنه.",
       "src": [
         { "file": "datascience-f11", "page": "13-14" },
         { "file": "datascience-f38", "page": 5 }
@@ -764,10 +960,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "قارن بين الانحياز (Bias) والتباين (Variance)، وكيف تعالج كل من Bagging و Boosting هذه الأخطاء؟",
-      "answer": "الانحياز (Bias) هو الفرق بين القيم المتوقعة والقيم الحقيقية، بينما التباين (Variance) هو تذبذب القيم المتوقعة. تعالج طريقة Bagging التباين عبر تدريب عدة نماذج على مجموعات فرعية مختلفة وأخذ متوسط تنبؤاتها لتقليل أثر الضوضاء والقيم الشاذة، بينما تعالج طريقة Boosting الانحياز عبر تدريب النماذج تسلسليًا بحيث يركز كل نموذج على أخطاء النماذج السابقة.",
-      "keywords": ["الفرق بين المتوقع والحقيقي", "تذبذب", "Bagging", "التباين", "Boosting", "الانحياز"],
-      "explain": "فهم الفرق بين Bias و Variance وكيفية معالجة كل منهما عبر Ensemble Methods أساسي لتحسين دقة نماذج التعلم الآلي.",
+      "q": "Compare Bias and Variance, and explain how Bagging and Boosting address these errors.",
+      "qAr": "قارن بين الانحياز (Bias) والتباين (Variance)، وكيف تعالج كل من Bagging و Boosting هذه الأخطاء؟",
+      "answer": "Bias is the difference between predicted values and true values, whereas Variance is the variability of the predicted values. Bagging reduces Variance by training multiple models on different subsets of the data and averaging their predictions to reduce the impact of noise and outliers. Boosting reduces Bias by training models sequentially so that each model focuses on correcting the errors of previous models.",
+      "answerAr": "الانحياز (Bias) هو الفرق بين القيم المتوقعة والقيم الحقيقية، بينما التباين (Variance) هو تذبذب القيم المتوقعة. تعالج طريقة Bagging التباين عبر تدريب عدة نماذج على مجموعات فرعية مختلفة وأخذ متوسط تنبؤاتها لتقليل أثر الضوضاء والقيم الشاذة، بينما تعالج طريقة Boosting الانحياز عبر تدريب النماذج تسلسليًا بحيث يركز كل نموذج على أخطاء النماذج السابقة.",
+      "keywords": ["difference between predicted and true", "variability", "Bagging", "Variance", "Boosting", "Bias"],
+      "explain": "Understanding the distinction between Bias and Variance and how Ensemble Methods address each is essential for improving machine learning model accuracy.",
+      "explainAr": "فهم الفرق بين Bias و Variance وكيفية معالجة كل منهما عبر Ensemble Methods أساسي لتحسين دقة نماذج التعلم الآلي.",
       "src": { "file": "datascience-f11", "page": "21-24" }
     }
   ]

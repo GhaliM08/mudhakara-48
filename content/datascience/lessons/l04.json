@@ -1,11 +1,13 @@
 {
   "id": "l04",
   "subjectId": "datascience",
-  "title": "هندسة البيانات لعلم البيانات - المحاضرة 4",
+  "title": "Lecture 4: Data Engineering for Data Science",
+  "ar": "هندسة البيانات لعلم البيانات - المحاضرة 4",
   "intro": [
     {
       "type": "p",
-      "text": "تُعدّ **هندسة البيانات (Data Engineering)** مكوّناً حاسماً في علم البيانات الحديث؛ فهي توفّر البنية التحتية الأساسية اللازمة لجمع البيانات الضخمة وتخزينها ومعالجتها وتجهيزها للتحليل، وتمثّل **العمود الفقري (Backbone)** لأي مشروع ناجح في علم البيانات.",
+      "text": "**Data Engineering** is a critical component of modern data science; it provides the essential infrastructure needed to collect, store, process, and prepare large volumes of data for analysis, serving as the **backbone** of any successful data science project.",
+      "ar": "تُعدّ **هندسة البيانات (Data Engineering)** مكوّناً حاسماً في علم البيانات الحديث؛ فهي توفّر البنية التحتية الأساسية اللازمة لجمع البيانات الضخمة وتخزينها ومعالجتها وتجهيزها للتحليل، وتمثّل **العمود الفقري (Backbone)** لأي مشروع ناجح في علم البيانات.",
       "src": [
         { "file": "datascience-f33", "page": "1-2" },
         { "file": "datascience-f02", "page": "71-72" }
@@ -13,7 +15,8 @@
     },
     {
       "type": "p",
-      "text": "في هذه المحاضرة سنتعرّف على مفهوم هندسة البيانات وسير عملها وتطبيقاتها في القطاعات المختلفة، ومهارات مهندس البيانات وما لا يقوم به مباشرةً، ثم نستعرض المراحل الخمس لدورة حياة هندسة البيانات والفرق بينها وبين علم البيانات، وصولاً إلى **التيارات الخفية (Undercurrents)** وعلى رأسها جودة البيانات وأمانها وحوكمتها.",
+      "text": "In this lecture, we explore the concept of data engineering, its workflow, industry applications, the skills of a data engineer, and what a data engineer does not directly do. We then cover the five stages of the Data Engineering Life Cycle, the differences between data engineering and data science, and the **undercurrents**—focusing on data quality, data security, and data governance.",
+      "ar": "في هذه المحاضرة سنتعرّف على مفهوم هندسة البيانات وسير عملها وتطبيقاتها في القطاعات المختلفة، ومهارات مهندس البيانات وما لا يقوم به مباشرةً، ثم نستعرض المراحل الخمس لدورة حياة هندسة البيانات والفرق بينها وبين علم البيانات، وصولاً إلى **التيارات الخفية (Undercurrents)** وعلى رأسها جودة البيانات وأمانها وحوكمتها.",
       "src": [
         { "file": "datascience-f33", "page": "1-17" },
         { "file": "datascience-f02", "page": "66-87" }
@@ -23,12 +26,14 @@
   "sections": [
     {
       "id": "s1",
-      "title": "ماهية هندسة البيانات وسير عملها ومهارات مهندس البيانات",
+      "title": "What Is Data Engineering, Its Workflow, and Data Engineer Skills",
+      "ar": "ماهية هندسة البيانات وسير عملها ومهارات مهندس البيانات",
       "blocks": [
         {
           "type": "def",
-          "term": "هندسة البيانات (Data Engineering)",
-          "text": "هي عملية **تصميم (Designing)** و**بناء (Building)** و**صيانة (Maintaining)** البنية التحتية اللازمة لجمع البيانات وتخزينها ومعالجتها وتحليلها بكميات كبيرة. وتتضمّن مجموعة واسعة من المهارات والأنشطة مثل: **نمذجة البيانات (Data Modeling)**، و**دمج البيانات (Data Integration)**، و**مستودعات البيانات (Data Warehousing)**.",
+          "term": "Data Engineering",
+          "text": "The process of **designing**, **building**, and **maintaining** the infrastructure necessary to collect, store, process, and analyze data at scale. It encompasses a wide range of skills and activities such as **Data Modeling**, **Data Integration**, and **Data Warehousing**.",
+          "ar": "هي عملية **تصميم (Designing)** و**بناء (Building)** و**صيانة (Maintaining)** البنية التحتية اللازمة لجمع البيانات وتخزينها ومعالجتها وتحليلها بكميات كبيرة. وتتضمّن مجموعة واسعة من المهارات والأنشطة مثل: **نمذجة البيانات (Data Modeling)**، و**دمج البيانات (Data Integration)**، و**مستودعات البيانات (Data Warehousing)**.",
           "src": [
             { "file": "datascience-f33", "page": 2 },
             { "file": "datascience-f02", "page": 72 }
@@ -36,7 +41,8 @@
         },
         {
           "type": "p",
-          "text": "بدون هندسة البيانات، لن يتمكّن علماء البيانات من أداء عملهم بفعالية لأنهم سيفتقرون إلى الأدوات اللازمة لاستخراج الرؤى من البيانات الخام؛ ولذلك تشكّل هندسة البيانات العمود الفقري لأي مشروع ناجح في علم البيانات.",
+          "text": "Without data engineering, data scientists would not be able to do their jobs effectively because they would lack the tools needed to extract insights from raw data; therefore, data engineering forms the backbone of any successful data science project.",
+          "ar": "بدون هندسة البيانات، لن يتمكّن علماء البيانات من أداء عملهم بفعالية لأنهم سيفتقرون إلى الأدوات اللازمة لاستخراج الرؤى من البيانات الخام؛ ولذلك تشكّل هندسة البيانات العمود الفقري لأي مشروع ناجح في علم البيانات.",
           "src": [
             { "file": "datascience-f33", "page": 2 },
             { "file": "datascience-f02", "page": 72 }
@@ -45,27 +51,33 @@
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "سير عمل هندسة البيانات (The Data Engineering Workflow)",
+          "title": "The Data Engineering Workflow",
+          "titleAr": "سير عمل هندسة البيانات (The Data Engineering Workflow)",
           "steps": [
             {
-              "label": "1. الأنظمة المصدر (Source Systems)",
-              "detail": "الأنظمة والتطبيقات التي تولّد البيانات في الأصل."
+              "label": "1. Source Systems",
+              "detail": "The systems and applications that originally generate the data.",
+              "ar": "1. الأنظمة المصدر: الأنظمة والتطبيقات التي تولّد البيانات في الأصل."
             },
             {
-              "label": "2. البيانات الخام (Raw Data)",
-              "detail": "البيانات الأولية كما تخرج من الأنظمة المصدر قبل المعالجة."
+              "label": "2. Raw Data",
+              "detail": "Unprocessed initial data as it comes out of source systems.",
+              "ar": "2. البيانات الخام: البيانات الأولية كما تخرج من الأنظمة المصدر قبل المعالجة."
             },
             {
-              "label": "3. أنظمة وعمليات هندسة البيانات",
-              "detail": "أنظمة وعمليات هندسة البيانات (Data engineering systems & processes) المسؤولة عن نقل البيانات وتنظيفها ومعالجتها."
+              "label": "3. Data Engineering Systems & Processes",
+              "detail": "Data engineering systems and processes responsible for moving, cleaning, and processing data.",
+              "ar": "3. أنظمة وعمليات هندسة البيانات المسؤولة عن نقل البيانات وتنظيفها ومعالجتها."
             },
             {
-              "label": "4. نماذج البيانات (Data Models)",
-              "detail": "بيانات منظّمة ومهيكلة جاهزة للاستخدام التحليلي."
+              "label": "4. Data Models",
+              "detail": "Organized, structured data ready for analytical use.",
+              "ar": "4. نماذج البيانات: بيانات منظّمة ومهيكلة جاهزة للاستخدام التحليلي."
             },
             {
-              "label": "5. علم البيانات والتحليلات (Data Science & Analytics)",
-              "detail": "المرحلة النهائية حيث يستهلك علماء البيانات والمحللون البيانات لاستخراج الرؤى."
+              "label": "5. Data Science & Analytics",
+              "detail": "The final stage where data scientists and analysts consume data to extract insights.",
+              "ar": "5. علم البيانات والتحليلات: المرحلة النهائية حيث يستهلك علماء البيانات والمحللون البيانات لاستخراج الرؤى."
             }
           ],
           "src": [
@@ -75,17 +87,23 @@
         },
         {
           "type": "h",
-          "text": "أمثلة وتطبيقات هندسة البيانات في الصناعة"
+          "text": "Industry Examples and Applications of Data Engineering",
+          "ar": "أمثلة وتطبيقات هندسة البيانات في الصناعة"
         },
         {
           "type": "table",
-          "headers": ["القطاع", "كيف يستخدم هندسة البيانات؟"],
+          "headers": ["Industry", "How It Uses Data Engineering"],
           "rows": [
+            ["E-commerce", "Collecting and analyzing customer data to improve marketing strategies and optimize websites."],
+            ["Financial Institutions", "Managing risk and detecting fraud."],
+            ["Healthcare", "Analyzing patient data to improve patient outcomes."]
+          ],
+          "rowsAr": [
             ["التجارة الإلكترونية (E-commerce)", "جمع وتحليل بيانات العملاء لتحسين استراتيجيات التسويق وتحسين المواقع الإلكترونية."],
             ["المؤسسات المالية (Financial Institutions)", "إدارة المخاطر (Manage Risk) وكشف الاحتيال (Detect Fraud)."],
             ["الرعاية الصحية (Healthcare)", "تحليل بيانات المرضى لتحسين نتائج علاجهم (Improve Patient Outcomes)."]
           ],
-          "caption": "تطبيقات هندسة البيانات عبر القطاعات",
+          "caption": "Data Engineering Applications Across Industries",
           "src": [
             { "file": "datascience-f33", "page": "3-4" },
             { "file": "datascience-f02", "page": 74 }
@@ -93,11 +111,17 @@
         },
         {
           "type": "h",
-          "text": "مهارات مهندس البيانات وما لا يفعله مباشرةً"
+          "text": "Data Engineer Skills and What They Do Not Directly Do",
+          "ar": "مهارات مهندس البيانات وما لا يفعله مباشرةً"
         },
         {
           "type": "list",
           "items": [
+            "A data engineer's skill set encompasses the **undercurrents**: Data Management, Data Operations, Data Architecture, and Software Engineering.",
+            "Requires understanding how to **evaluate data tools** and how they fit together across the data engineering life cycle.",
+            "Requires knowing how data is generated in source systems, as well as how analysts and data scientists will consume it to create value after processing."
+          ],
+          "itemsAr": [
             "تشمل مجموعة مهارات مهندس البيانات ما يُسمّى بـ **التيارات الخفية (Undercurrents)**: إدارة البيانات (Data Management)، عمليات البيانات (Data Operations)، معمارية البيانات (Data Architecture)، وهندسة البرمجيات (Software Engineering).",
             "تتطلّب فهم كيفية **تقييم أدوات البيانات** وكيف تتكامل معاً عبر دورة حياة هندسة البيانات.",
             "تتطلّب معرفة كيف تُنتَج البيانات في الأنظمة المصدر، وكذلك كيف سيستهلكها المحلّلون وعلماء البيانات لصنع قيمة بعد معالجتها."
@@ -110,8 +134,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقطة اختبار مهمة: ما لا يفعله مهندس البيانات مباشرةً",
-          "text": "مهندس البيانات **لا يقوم مباشرةً** بـ: (1) بناء نماذج تعلّم الآلة (ML models)، (2) إنشاء التقارير أو لوحات المعلومات (Reports/Dashboards)، (3) إجراء تحليل البيانات، (4) بناء مؤشرات الأداء الرئيسية (KPIs — Key Performance Indicators)، (5) تطوير تطبيقات البرمجيات. ومع ذلك، **يجب أن يكون لديه فهم عملي جيد** لكل هذه المجالات ليخدم أصحاب المصلحة على أفضل وجه.",
+          "title": "Important Exam Point: What a Data Engineer Does Not Directly Do",
+          "text": "A data engineer **does not directly**: (1) build ML models, (2) create reports or dashboards, (3) perform data analysis, (4) build Key Performance Indicators (KPIs), or (5) develop software applications. However, they **must have a good working understanding** of all these areas to best serve stakeholders.",
+          "ar": "مهندس البيانات **لا يقوم مباشرةً** بـ: (1) بناء نماذج تعلّم الآلة (ML models)، (2) إنشاء التقارير أو لوحات المعلومات (Reports/Dashboards)، (3) إجراء تحليل البيانات، (4) بناء مؤشرات الأداء الرئيسية (KPIs — Key Performance Indicators)، (5) تطوير تطبيقات البرمجيات. ومع ذلك، **يجب أن يكون لديه فهم عملي جيد** لكل هذه المجالات ليخدم أصحاب المصلحة على أفضل وجه.",
           "src": [
             { "file": "datascience-f33", "page": "4-5" },
             { "file": "datascience-f02", "page": 75 },
@@ -125,8 +150,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "في سير عمل هندسة البيانات (Data Engineering Workflow)، ما المرحلة التي تأتي مباشرة بعد «البيانات الخام (Raw Data)»؟",
+          "q": "In the Data Engineering Workflow, which stage comes immediately after \"Raw Data\"?",
+          "qAr": "في سير عمل هندسة البيانات (Data Engineering Workflow)، ما المرحلة التي تأتي مباشرة بعد «البيانات الخام (Raw Data)»؟",
           "options": [
+            "Data Science & Analytics",
+            "Source Systems",
+            "Data Models",
+            "Data Engineering Systems & Processes"
+          ],
+          "optionsAr": [
             "علم البيانات والتحليلات",
             "أنظمة المصدر",
             "نماذج البيانات",
@@ -134,11 +166,12 @@
           ],
           "answer": 3,
           "whyWrong": {
-            "0": "علم البيانات والتحليلات هي المرحلة الأخيرة بعد نماذج البيانات.",
-            "1": "أنظمة المصدر تأتي قبل البيانات الخام وليس بعدها.",
-            "2": "نماذج البيانات تأتي بعد أنظمة وعمليات هندسة البيانات."
+            "0": "Data Science & Analytics is the final stage after Data Models.",
+            "1": "Source Systems come before Raw Data, not after it.",
+            "2": "Data Models come after Data Engineering Systems & Processes."
           },
-          "explain": "الترتيب في المخطط هو: أنظمة المصدر ← البيانات الخام ← أنظمة وعمليات هندسة البيانات ← نماذج البيانات ← علم البيانات والتحليلات.",
+          "explain": "The workflow order is: Source Systems → Raw Data → Data Engineering Systems & Processes → Data Models → Data Science & Analytics.",
+          "explainAr": "الترتيب في المخطط هو: أنظمة المصدر ← البيانات الخام ← أنظمة وعمليات هندسة البيانات ← نماذج البيانات ← علم البيانات والتحليلات.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 2 },
@@ -150,10 +183,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "لا يحتاج مهندس البيانات إلى أي فهم للتقارير أو نماذج تعلّم الآلة لأنه لا يبنيها بنفسه.",
+          "q": "A data engineer does not need any understanding of reports or machine learning models because they do not build them directly.",
+          "qAr": "لا يحتاج مهندس البيانات إلى أي فهم للتقارير أو نماذج تعلّم الآلة لأنه لا يبنيها بنفسه.",
           "answer": false,
-          "whyWrong": "رغم أن مهندس البيانات لا يبني نماذج تعلّم الآلة أو التقارير مباشرةً، فإنه يحتاج إلى فهم عملي جيد لها ليخدم أصحاب المصلحة بفعالية.",
-          "explain": "تؤكد المحاضرة أن مهندس البيانات يجب أن يمتلك فهماً عملياً جيداً لتعلّم الآلة والتقارير والتحليل ومؤشرات الأداء لخدمة أصحاب المصلحة.",
+          "whyWrong": "Even though a data engineer does not directly build ML models or reports, they need a good working understanding of them to serve stakeholders effectively.",
+          "explain": "The lecture emphasizes that a data engineer should have a good working understanding of ML, reports, analysis, and KPIs to serve stakeholders.",
+          "explainAr": "تؤكد المحاضرة أن مهندس البيانات يجب أن يمتلك فهماً عملياً جيداً لتعلّم الآلة والتقارير والتحليل ومؤشرات الأداء لخدمة أصحاب المصلحة.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 5 },
@@ -164,11 +199,13 @@
     },
     {
       "id": "s2",
-      "title": "دورة حياة هندسة البيانات ومقارنتها بعلم البيانات",
+      "title": "The Data Engineering Life Cycle vs. Data Science",
+      "ar": "دورة حياة هندسة البيانات ومقارنتها بعلم البيانات",
       "blocks": [
         {
           "type": "p",
-          "text": "تتكوّن **دورة حياة هندسة البيانات (Data Engineering Life Cycle)** من **خمس مراحل** مترابطة، وكل مرحلة منها حاسمة للنجاح الكلي لمشروع هندسة البيانات، وتُنتج في نهايتها بيانات جاهزة لتعلّم الآلة والتحليلات والتقارير.",
+          "text": "The **Data Engineering Life Cycle** consists of **five interconnected stages**, each critical to the overall success of a data engineering project, ultimately producing data ready for machine learning, analytics, and reporting.",
+          "ar": "تتكوّن **دورة حياة هندسة البيانات (Data Engineering Life Cycle)** من **خمس مراحل** مترابطة، وكل مرحلة منها حاسمة للنجاح الكلي لمشروع هندسة البيانات، وتُنتج في نهايتها بيانات جاهزة لتعلّم الآلة والتحليلات والتقارير.",
           "src": [
             { "file": "datascience-f33", "page": "5-6" },
             { "file": "datascience-f02", "page": "76-77" }
@@ -177,27 +214,33 @@
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "المراحل الخمس لدورة حياة هندسة البيانات",
+          "title": "The Five Stages of the Data Engineering Life Cycle",
+          "titleAr": "المراحل الخمس لدورة حياة هندسة البيانات",
           "steps": [
             {
-              "label": "1. التوليد (Generation: Source Systems)",
-              "detail": "فهم كيفية عمل الأنظمة المصدر، وكيفية توليدها للبيانات، وتكرارها (Frequency) وسرعتها (Velocity) وتنوّعها (Variety). من أمثلتها: قاعدة بيانات تطبيق، وسرب أجهزة إنترنت الأشياء (IoT swarm)."
+              "label": "1. Generation (Source Systems)",
+              "detail": "Understanding how source systems work and generate data, including frequency, velocity, and variety. Examples: an application database, an IoT swarm.",
+              "ar": "1. التوليد: فهم كيفية عمل الأنظمة المصدر وتوليدها للبيانات وتكرارها وسرعتها وتنوّعها (مثل قاعدة بيانات تطبيق وسرب أجهزة إنترنت الأشياء)."
             },
             {
-              "label": "2. الاستيعاب (Ingestion)",
-              "detail": "جمع البيانات الخام من مصادر متنوّعة وإحضارها إلى موقع مركزي لمعالجتها."
+              "label": "2. Ingestion",
+              "detail": "Gathering raw data from diverse sources and bringing it into a central location for processing.",
+              "ar": "2. الاستيعاب: جمع البيانات الخام من مصادر متنوّعة وإحضارها إلى موقع مركزي لمعالجتها."
             },
             {
-              "label": "3. التخزين (Storage)",
-              "detail": "اختيار حل التخزين المناسب (مثل مستودع البيانات Data Warehouse)؛ وهو مفتاح النجاح لبقية الدورة ومن أكثر مراحلها تعقيداً، ويجب أن يتحمّل حجم البيانات وتعقيدها."
+              "label": "3. Storage",
+              "detail": "Choosing the right storage solution (e.g., a Data Warehouse); key to the success of the rest of the life cycle and one of its most complex stages, capable of handling data volume and complexity.",
+              "ar": "3. التخزين: اختيار حل التخزين المناسب (مثل مستودع البيانات)؛ مفتاح النجاح لبقية الدورة ومن أكثر مراحلها تعقيداً."
             },
             {
-              "label": "4. التحويل (Transformation)",
-              "detail": "في معظم الحالات تحتاج البيانات لتغييرها من صورتها الأصلية إلى صيغة مفيدة للاستخدامات اللاحقة (التقارير، التحليل، تعلّم الآلة)، بينما في بعض الحالات يمكن استيعابها خام دون تحويل."
+              "label": "4. Transformation",
+              "detail": "In most cases, data must be changed from its original form into a useful format for downstream uses (reporting, analysis, ML), though in some cases raw data can be ingested without transformation.",
+              "ar": "4. التحويل: تغيير البيانات من صورتها الأصلية إلى صيغة مفيدة للتقارير والتحليل وتعلّم الآلة، بينما يمكن أحياناً استيعابها خام دون تحويل."
             },
             {
-              "label": "5. تقديم البيانات (Serving Data)",
-              "detail": "توفير البيانات الجاهزة للمحلّلين وعلماء البيانات ومهندسي تعلّم الآلة وغيرهم (لتشغيل تعلّم الآلة والتحليلات والتقارير)."
+              "label": "5. Serving Data",
+              "detail": "Providing prepared data to analysts, data scientists, ML engineers, and others (to power ML, analytics, and reporting).",
+              "ar": "5. تقديم البيانات: توفير البيانات الجاهزة للمحلّلين وعلماء البيانات ومهندسي تعلّم الآلة لتشغيل تعلّم الآلة والتحليلات والتقارير."
             }
           ],
           "src": [
@@ -208,8 +251,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "ملاحظة حول مرحلة التخزين والتحويل",
-          "text": "تقع مرحلة **التخزين (Storage)** في قلب الدورة لأن المراحل الأخرى تعتمد عليها، وتُوصف بأنها من **أعقد مراحل الدورة**. كما ورد في شريحة الخلاصة ذكر التحويل قبل التخزين نصياً، لكن الترتيب المعتمد في الشرائح والمخطط (الشرائح 12–15) هو: التوليد ← الاستيعاب ← التخزين ← التحويل ← التقديم.",
+          "title": "Note on the Storage and Transformation Stages",
+          "text": "**Storage** sits at the heart of the life cycle because other stages depend on it, and it is described as one of the **most complex stages**. While a summary slide lists transformation before storage in text, the canonical order across the lecture slides and diagram (slides 12–15) is: Generation → Ingestion → Storage → Transformation → Serving.",
+          "ar": "تقع مرحلة **التخزين (Storage)** في قلب الدورة لأن المراحل الأخرى تعتمد عليها، وتُوصف بأنها من **أعقد مراحل الدورة**. كما ورد في شريحة الخلاصة ذكر التحويل قبل التخزين نصياً، لكن الترتيب المعتمد في الشرائح والمخطط (الشرائح 12–15) هو: التوليد ← الاستيعاب ← التخزين ← التحويل ← التقديم.",
           "src": [
             { "file": "datascience-f33", "page": "5, 7, 18" },
             { "file": "datascience-f02", "page": "76, 78, 88" }
@@ -217,11 +261,13 @@
         },
         {
           "type": "h",
-          "text": "هندسة البيانات مقابل علم البيانات (Data Engineering vs. Data Science)"
+          "text": "Data Engineering vs. Data Science",
+          "ar": "هندسة البيانات مقابل علم البيانات (Data Engineering vs. Data Science)"
         },
         {
           "type": "p",
-          "text": "هندسة البيانات وعلم البيانات مجالان مختلفان يعملان معاً لفهم الكميات الكبيرة من البيانات، ولكل منهما تركيز ومهارات ومخرجات مميزة:",
+          "text": "Data engineering and data science are two distinct fields that work together to make sense of large volumes of data, each with its own primary focus, required skills, and deliverables:",
+          "ar": "هندسة البيانات وعلم البيانات مجالان مختلفان يعملان معاً لفهم الكميات الكبيرة من البيانات، ولكل منهما تركيز ومهارات ومخرجات مميزة:",
           "src": [
             { "file": "datascience-f33", "page": 9 },
             { "file": "datascience-f02", "page": 80 }
@@ -229,13 +275,18 @@
         },
         {
           "type": "table",
-          "headers": ["وجه المقارنة", "هندسة البيانات (Data Engineering)", "علم البيانات (Data Science)"],
+          "headers": ["Comparison Aspect", "Data Engineering", "Data Science"],
           "rows": [
+            ["Primary Focus", "Building and maintaining the infrastructure needed to store and process data.", "Analyzing data to extract insights."],
+            ["Required Skills", "Database management, Data Warehousing, and ETL (Extract, Transform, Load) processes.", "Statistics, Machine Learning, and programming languages such as Python or R."],
+            ["Outputs & Goal", "Designing and building systems that store and process data at scale.", "Analyzing data and developing models used to make predictions or inform business decisions."]
+          ],
+          "rowsAr": [
             ["التركيز الأساسي", "بناء وصيانة البنية التحتية اللازمة لتخزين البيانات ومعالجتها.", "تحليل البيانات لاستخراج الرؤى (Insights)."],
             ["المهارات المطلوبة", "إدارة قواعد البيانات، مستودعات البيانات (Data Warehousing)، وعمليات ETL (الاستخراج، التحويل، التحميل).", "الإحصاء، تعلّم الآلة (Machine Learning)، ولغات البرمجة مثل Python أو R."],
             ["المخرجات والهدف", "تصميم وبناء الأنظمة التي تخزّن البيانات وتعالجها على نطاق واسع (At Scale).", "تحليل البيانات وتطوير نماذج تُستخدم للتنبؤ أو لإرشاد قرارات العمل."]
           ],
-          "caption": "مقارنة بين هندسة البيانات وعلم البيانات",
+          "caption": "Comparison Between Data Engineering and Data Science",
           "src": [
             { "file": "datascience-f33", "page": "9-10" },
             { "file": "datascience-f02", "page": 80 }
@@ -248,8 +299,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "أي مرحلة من مراحل دورة حياة هندسة البيانات تُوصف بأنها «من أكثر المراحل تعقيداً» واختيار حلّها مفتاح النجاح لبقية الدورة؟",
+          "q": "Which stage of the Data Engineering Life Cycle is described as \"one of the most complex stages\" whose solution choice is key to the success of the rest of the cycle?",
+          "qAr": "أي مرحلة من مراحل دورة حياة هندسة البيانات تُوصف بأنها «من أكثر المراحل تعقيداً» واختيار حلّها مفتاح النجاح لبقية الدورة؟",
           "options": [
+            "Generation",
+            "Ingestion",
+            "Storage",
+            "Serving"
+          ],
+          "optionsAr": [
             "التوليد (Generation)",
             "الاستيعاب (Ingestion)",
             "التخزين (Storage)",
@@ -257,11 +315,12 @@
           ],
           "answer": 2,
           "whyWrong": {
-            "0": "التوليد يخص فهم الأنظمة المصدر وليس اختيار حل التخزين.",
-            "1": "الاستيعاب يجمع البيانات الخام إلى موقع مركزي.",
-            "3": "التقديم يوفّر البيانات الجاهزة للمستخدمين النهائيين."
+            "0": "Generation focuses on understanding source systems, not selecting a storage solution.",
+            "1": "Ingestion gathers raw data into a central location.",
+            "3": "Serving delivers prepared data to end users."
           },
-          "explain": "اختيار حل التخزين (Storage) هو مفتاح النجاح لبقية دورة حياة البيانات ويُعدّ من أكثر مراحلها تعقيداً، ويجب أن يستوعب حجم البيانات وتعقيدها.",
+          "explain": "Choosing the right Storage solution is key to the success of the rest of the data life cycle and is one of its most complex stages, needing to handle data volume and complexity.",
+          "explainAr": "اختيار حل التخزين (Storage) هو مفتاح النجاح لبقية دورة حياة البيانات ويُعدّ من أكثر مراحلها تعقيداً، ويجب أن يستوعب حجم البيانات وتعقيدها.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 3 },
@@ -273,10 +332,12 @@
           "type": "tf",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "يجب دائماً تحويل البيانات (Transformation) ولا يمكن أبداً استيعابها بصورتها الخام.",
+          "q": "Data must always undergo Transformation and can never be ingested in its raw form.",
+          "qAr": "يجب دائماً تحويل البيانات (Transformation) ولا يمكن أبداً استيعابها بصورتها الخام.",
           "answer": false,
-          "whyWrong": "ذكرت المحاضرة أنه في بعض الحالات يمكن استيعاب البيانات بصورتها الخام دون إجراء تحويلات، رغم أن التحويل مطلوب في معظم الحالات.",
-          "explain": "في بعض الحالات تُستوعب البيانات خام دون تحويل، بينما في معظم الحالات تحتاج إلى تحويل لتصبح ملائمة للتقارير والتحليل وتعلّم الآلة.",
+          "whyWrong": "The lecture notes that in some cases data can be ingested in its raw form without transformations, even though transformation is required in most cases.",
+          "explain": "In some cases data is ingested raw without transformation, whereas in most cases it requires transformation to be suitable for reporting, analysis, and ML.",
+          "explainAr": "في بعض الحالات تُستوعب البيانات خام دون تحويل، بينما في معظم الحالات تحتاج إلى تحويل لتصبح ملائمة للتقارير والتحليل وتعلّم الآلة.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 5 },
@@ -287,11 +348,13 @@
     },
     {
       "id": "s3",
-      "title": "التيارات الخفية (Undercurrents) وإدارة البيانات",
+      "title": "Undercurrents and Data Management",
+      "ar": "التيارات الخفية (Undercurrents) وإدارة البيانات",
       "blocks": [
         {
           "type": "p",
-          "text": "تعمل تحت جميع مراحل دورة حياة هندسة البيانات مجموعة من **التيارات الخفية (Undercurrents)**؛ وهي مجالات وممارسات أساسية تساند الدورة بالكامل ولا تقتصر على مرحلة واحدة.",
+          "text": "Supporting all stages of the Data Engineering Life Cycle is a set of **undercurrents**—foundational disciplines and practices that underpin the entire cycle rather than belonging to a single stage.",
+          "ar": "تعمل تحت جميع مراحل دورة حياة هندسة البيانات مجموعة من **التيارات الخفية (Undercurrents)**؛ وهي مجالات وممارسات أساسية تساند الدورة بالكامل ولا تقتصر على مرحلة واحدة.",
           "src": [
             { "file": "datascience-f33", "page": "10, 13" },
             { "file": "datascience-f02", "page": 81 }
@@ -300,31 +363,38 @@
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "التيارات الخفية الستة في مخطط دورة حياة هندسة البيانات",
+          "title": "The Six Undercurrents in the Data Engineering Life Cycle Diagram",
+          "titleAr": "التيارات الخفية الستة في مخطط دورة حياة هندسة البيانات",
           "items": [
             {
-              "label": "الأمان (Security)",
-              "detail": "التحكم في الوصول إلى البيانات والأنظمة."
+              "label": "Security",
+              "detail": "Controlling access to data and systems.",
+              "ar": "الأمان: التحكم في الوصول إلى البيانات والأنظمة."
             },
             {
-              "label": "إدارة البيانات (Data Management)",
-              "detail": "حوكمة البيانات (قابلية الاكتشاف، التعريفات، المساءلة)، نمذجة البيانات، وسلامة البيانات (Data Integrity)."
+              "label": "Data Management",
+              "detail": "Data governance (discoverability, definitions, accountability), data modeling, and data integrity.",
+              "ar": "إدارة البيانات: حوكمة البيانات (قابلية الاكتشاف، التعريفات، المساءلة)، نمذجة البيانات، وسلامة البيانات."
             },
             {
-              "label": "عمليات البيانات (DataOps)",
-              "detail": "الأتمتة (Automation)، الملاحظة والمراقبة (Observability & Monitoring)، والاستجابة للحوادث (Incident Response)."
+              "label": "DataOps",
+              "detail": "Automation, observability & monitoring, and incident response.",
+              "ar": "عمليات البيانات (DataOps): الأتمتة، الملاحظة والمراقبة، والاستجابة للحوادث."
             },
             {
-              "label": "معمارية البيانات (Data Architecture)",
-              "detail": "تحليل المفاضلات (Trade-off analysis)، التصميم للمرونة، وإضافة قيمة للعمل."
+              "label": "Data Architecture",
+              "detail": "Trade-off analysis, designing for agility, and adding business value.",
+              "ar": "معمارية البيانات: تحليل المفاضلات، التصميم للمرونة، وإضافة قيمة للعمل."
             },
             {
-              "label": "التنسيق (Orchestration)",
-              "detail": "تنسيق سير العمل (Coordinate workflows)، جدولة المهام (Schedule jobs)، وإدارة المهام."
+              "label": "Orchestration",
+              "detail": "Coordinating workflows, scheduling jobs, and managing tasks.",
+              "ar": "التنسيق: تنسيق سير العمل، جدولة المهام، وإدارة المهام."
             },
             {
-              "label": "هندسة البرمجيات (Software Engineering)",
-              "detail": "مهارات البرمجة، أنماط تصميم البرمجيات، والاختبار وتصحيح الأخطاء."
+              "label": "Software Engineering",
+              "detail": "Coding skills, software design patterns, and testing and debugging.",
+              "ar": "هندسة البرمجيات: مهارات البرمجة، أنماط تصميم البرمجيات، والاختبار وتصحيح الأخطاء."
             }
           ],
           "src": [
@@ -334,8 +404,9 @@
         },
         {
           "type": "def",
-          "term": "إدارة البيانات (Data Management) وفقاً لـ DAMA-DMBOK",
-          "text": "هي «تطوير وتنفيذ والإشراف على الخطط والسياسات والبرامج والممارسات التي تقدّم قيمة البيانات وأصول المعلومات، وتتحكم فيها، وتحميها، وتعزّزها طوال دورة حياتها». (DAMA-DMBOK = Data Management Body of Knowledge).",
+          "term": "Data Management (per DAMA-DMBOK)",
+          "text": "The \"development, execution, and supervision of plans, policies, programs, and practices that deliver, control, protect, and enhance the value of data and information assets throughout their lifecycles.\" (DAMA-DMBOK = Data Management Body of Knowledge).",
+          "ar": "هي «تطوير وتنفيذ والإشراف على الخطط والسياسات والبرامج والممارسات التي تقدّم قيمة البيانات وأصول المعلومات، وتتحكم فيها، وتحميها، وتعزّزها طوال دورة حياتها». (DAMA-DMBOK = Data Management Body of Knowledge).",
           "src": [
             { "file": "datascience-f33", "page": "11-12" },
             { "file": "datascience-f02", "page": 82 }
@@ -344,8 +415,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "لماذا يحتاج مهندس البيانات إلى إطار لإدارة البيانات؟",
-          "text": "بدون إطار لإدارة البيانات، يصبح مهندسو البيانات مجرد **فنيين يعملون في فراغ (Technicians operating in a vacuum)**. فممارسات إدارة البيانات وأُطرها تضمن أن المؤسسة تحصل على قيمة حقيقية من البيانات وتتعامل معها بالطريقة المناسبة.",
+          "title": "Why Does a Data Engineer Need a Data Management Framework?",
+          "text": "Without a data management framework, data engineers become merely **technicians operating in a vacuum**. Data management practices and frameworks ensure that the organization derives real value from data and handles it appropriately.",
+          "ar": "بدون إطار لإدارة البيانات، يصبح مهندسو البيانات مجرد **فنيين يعملون في فراغ (Technicians operating in a vacuum)**. فممارسات إدارة البيانات وأُطرها تضمن أن المؤسسة تحصل على قيمة حقيقية من البيانات وتتعامل معها بالطريقة المناسبة.",
           "src": [
             { "file": "datascience-f33", "page": "11-12" },
             { "file": "datascience-f02", "page": 82 },
@@ -354,7 +426,8 @@
         },
         {
           "type": "p",
-          "text": "تؤكّد المحاضرة أن هندسة البيانات عملية معقّدة ومتعددة الجوانب، وتُبرز **ثلاثة تيارات خفية رئيسية** تؤثّر على جميع مراحل دورة الحياة هي: **1) جودة البيانات (Data Quality)**، **2) أمان البيانات (Data Security)**، **3) حوكمة البيانات (Data Governance)**.",
+          "text": "The lecture emphasizes that data engineering is a complex, multifaceted process and highlights **three key undercurrents** affecting all stages of the life cycle: **1) Data Quality**, **2) Data Security**, and **3) Data Governance**.",
+          "ar": "تؤكّد المحاضرة أن هندسة البيانات عملية معقّدة ومتعددة الجوانب، وتُبرز **ثلاثة تيارات خفية رئيسية** تؤثّر على جميع مراحل دورة الحياة هي: **1) جودة البيانات (Data Quality)**، **2) أمان البيانات (Data Security)**، **3) حوكمة البيانات (Data Governance)**.",
           "src": [
             { "file": "datascience-f33", "page": "12-13" },
             { "file": "datascience-f02", "page": 83 }
@@ -367,8 +440,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "في مخطط التيارات الخفية (Undercurrents)، أي تيار يتضمّن «الأتمتة، الملاحظة والمراقبة، والاستجابة للحوادث»؟",
+          "q": "In the undercurrents diagram, which undercurrent includes \"Automation, Observability & Monitoring, and Incident Response\"?",
+          "qAr": "في مخطط التيارات الخفية (Undercurrents)، أي تيار يتضمّن «الأتمتة، الملاحظة والمراقبة، والاستجابة للحوادث»؟",
           "options": [
+            "Orchestration",
+            "DataOps",
+            "Security",
+            "Software Engineering"
+          ],
+          "optionsAr": [
             "التنسيق (Orchestration)",
             "عمليات البيانات (DataOps)",
             "الأمان (Security)",
@@ -376,11 +456,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "التنسيق يشمل تنسيق سير العمل وجدولة المهام وإدارتها.",
-            "2": "الأمان يركّز على التحكم في الوصول للبيانات والأنظمة.",
-            "3": "هندسة البرمجيات تشمل البرمجة وأنماط التصميم والاختبار."
+            "0": "Orchestration covers coordinating workflows, scheduling jobs, and managing tasks.",
+            "2": "Security focuses on controlling access to data and systems.",
+            "3": "Software Engineering covers coding, design patterns, and testing."
           },
-          "explain": "بحسب مخطط التيارات الخفية، تندرج الأتمتة والملاحظة والمراقبة والاستجابة للحوادث تحت DataOps.",
+          "explain": "According to the undercurrents diagram, Automation, Observability & Monitoring, and Incident Response fall under DataOps.",
+          "explainAr": "بحسب مخطط التيارات الخفية، تندرج الأتمتة والملاحظة والمراقبة والاستجابة للحوادث تحت DataOps.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 4 },
@@ -392,10 +473,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "تضمن ممارسات وأُطر إدارة البيانات أن المؤسسة تحصل على قيمة من البيانات وتتعامل معها بالطريقة المناسبة.",
+          "q": "Data management practices and frameworks ensure that an organization gets value from its data and handles it appropriately.",
+          "qAr": "تضمن ممارسات وأُطر إدارة البيانات أن المؤسسة تحصل على قيمة من البيانات وتتعامل معها بالطريقة المناسبة.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة؛ فبدون إطار إدارة البيانات يعمل مهندس البيانات كفني في فراغ دون رؤية لقيمة البيانات في المؤسسة.",
-          "explain": "هذا نص مباشر من شريحة إدارة البيانات وورد في اختبار منتصف الفصل (Midterm).",
+          "whyWrong": "This statement is true; without a data management framework, data engineers operate as technicians in a vacuum without visibility into organizational data value.",
+          "explain": "This is taken directly from the Data Management slide and appeared on the Midterm exam.",
+          "explainAr": "هذا نص مباشر من شريحة إدارة البيانات وورد في اختبار منتصف الفصل (Midterm).",
           "origin": "exam",
           "src": [
             { "file": "datascience-f39", "page": 3 },
@@ -406,16 +489,19 @@
     },
     {
       "id": "s4",
-      "title": "جودة البيانات، أمان البيانات، وحوكمة البيانات",
+      "title": "Data Quality, Data Security, and Data Governance",
+      "ar": "جودة البيانات، أمان البيانات، وحوكمة البيانات",
       "blocks": [
         {
           "type": "h",
-          "text": "1- جودة البيانات (Data Quality)"
+          "text": "1. Data Quality",
+          "ar": "1- جودة البيانات (Data Quality)"
         },
         {
           "type": "def",
-          "term": "جودة البيانات (Data Quality)",
-          "text": "تشير إلى **دقة (Accuracy)** البيانات و**اكتمالها (Completeness)** و**اتساقها (Consistency)**. ويؤدي ضعف جودة البيانات إلى تحليلات غير دقيقة وقرارات عمل خاطئة.",
+          "term": "Data Quality",
+          "text": "Refers to the **accuracy**, **completeness**, and **consistency** of data. Poor data quality leads to inaccurate analyses and faulty business decisions.",
+          "ar": "تشير إلى **دقة (Accuracy)** البيانات و**اكتمالها (Completeness)** و**اتساقها (Consistency)**. ويؤدي ضعف جودة البيانات إلى تحليلات غير دقيقة وقرارات عمل خاطئة.",
           "src": [
             { "file": "datascience-f33", "page": "13-14" },
             { "file": "datascience-f02", "page": 84 }
@@ -424,6 +510,11 @@
         {
           "type": "list",
           "items": [
+            "**Methods to ensure data quality:** (1) **Data Profiling**: analyzing data to detect anomalies or inconsistencies; (2) **Data Cleansing**: correcting or removing errors; (3) **Data Validation**: checking data accuracy and completeness against predefined rules or standards.",
+            "**Challenge:** Data may come from multiple systems and require complex transformations.",
+            "**Best Practices:** Establish clear data governance policies and procedures, implement automated data quality checks, and involve stakeholders in the data quality process."
+          ],
+          "itemsAr": [
             "**طرق ضمان جودة البيانات:** (1) **تشخيص البيانات (Data Profiling)**: تحليل البيانات لاكتشاف الشواذ أو عدم الاتساق؛ (2) **تنقية البيانات (Data Cleansing)**: تصحيح الأخطاء أو حذفها؛ (3) **التحقق من البيانات (Data Validation)**: فحص دقة البيانات واكتمالها مقابل قواعد أو معايير محددة مسبقاً.",
             "**التحدي:** قد تأتي البيانات من أنظمة متعددة وتتطلّب عمليات تحويل معقّدة.",
             "**أفضل الممارسات:** وضع سياسات وإجراءات واضحة لحوكمة البيانات، تطبيق فحوصات آلية لجودة البيانات، وإشراك أصحاب المصلحة في عملية جودة البيانات."
@@ -435,12 +526,14 @@
         },
         {
           "type": "h",
-          "text": "2- أمان البيانات (Data Security)"
+          "text": "2. Data Security",
+          "ar": "2- أمان البيانات (Data Security)"
         },
         {
           "type": "def",
-          "term": "أمان البيانات (Data Security)",
-          "text": "يتضمّن حماية البيانات من **الوصول غير المصرّح به (Unauthorized Access)**، و**السرقة (Theft)**، و**النشاط الخبيث (Malicious Activity)**. وقد تؤدي اختراقات البيانات إلى خسائر مالية كبيرة، وإضرار بالسمعة، ومسؤولية قانونية.",
+          "term": "Data Security",
+          "text": "Involves protecting data from **unauthorized access**, **theft**, and **malicious activity**. Data breaches can result in significant financial losses, reputational damage, and legal liability.",
+          "ar": "يتضمّن حماية البيانات من **الوصول غير المصرّح به (Unauthorized Access)**، و**السرقة (Theft)**، و**النشاط الخبيث (Malicious Activity)**. وقد تؤدي اختراقات البيانات إلى خسائر مالية كبيرة، وإضرار بالسمعة، ومسؤولية قانونية.",
           "src": [
             { "file": "datascience-f33", "page": "14-15" },
             { "file": "datascience-f02", "page": 85 }
@@ -449,6 +542,11 @@
         {
           "type": "list",
           "items": [
+            "**Methods to ensure data security:** (1) **Encryption**: converting data into code readable only by authorized parties; (2) **Access Controls**: restricting access based on user roles and permissions; (3) **Firewalls**: software that prevents unauthorized access to a network or system.",
+            "**Challenge:** The threat landscape is constantly evolving as attackers invent new techniques, requiring teams to stay up to date with the latest practices.",
+            "**Best Practices:** (1) Regular data backups to ensure recovery after a breach, (2) Implementing Multi-Factor Authentication (MFA), (3) Conducting regular security audits to identify vulnerabilities before they are exploited."
+          ],
+          "itemsAr": [
             "**طرق ضمان أمان البيانات:** (1) **التشفير (Encryption)**: تحويل البيانات إلى شفرة لا يقرؤها إلا المصرّح لهم؛ (2) **التحكم في الوصول (Access Controls)**: تقييد الوصول بناءً على أدوار المستخدمين وصلاحياتهم؛ (3) **الجدران النارية (Firewalls)**: برامج تمنع الوصول غير المصرّح به إلى شبكة أو نظام.",
             "**التحدي:** مشهد التهديدات يتطوّر باستمرار مع ابتكار المخترقين أساليب جديدة، لذا تجب مواكبة أحدث الممارسات.",
             "**أفضل الممارسات:** (1) النسخ الاحتياطي المنتظم للبيانات لضمان استعادتها عند الاختراق، (2) تطبيق المصادقة متعددة العوامل (Multi-Factor Authentication — MFA)، (3) إجراء تدقيقات أمنية منتظمة (Regular Security Audits) لاكتشاف الثغرات قبل استغلالها."
@@ -460,12 +558,14 @@
         },
         {
           "type": "h",
-          "text": "3- حوكمة البيانات (Data Governance)"
+          "text": "3. Data Governance",
+          "ar": "3- حوكمة البيانات (Data Governance)"
         },
         {
           "type": "def",
-          "term": "حوكمة البيانات (Data Governance)",
-          "text": "تشير إلى إدارة **توافر (Availability)** البيانات و**قابليتها للاستخدام (Usability)** و**سلامتها (Integrity)** و**أمانها (Security)** داخل المؤسسة، مما يضمن بيانات دقيقة ومتسقة وجديرة بالثقة لاتخاذ قرارات عمل مستنيرة.",
+          "term": "Data Governance",
+          "text": "Refers to managing the **availability**, **usability**, **integrity**, and **security** of data within an organization, ensuring accurate, consistent, and trustworthy data for informed business decisions.",
+          "ar": "تشير إلى إدارة **توافر (Availability)** البيانات و**قابليتها للاستخدام (Usability)** و**سلامتها (Integrity)** و**أمانها (Security)** داخل المؤسسة، مما يضمن بيانات دقيقة ومتسقة وجديرة بالثقة لاتخاذ قرارات عمل مستنيرة.",
           "src": [
             { "file": "datascience-f33", "page": "16-17" },
             { "file": "datascience-f02", "page": 87 }
@@ -474,6 +574,11 @@
         {
           "type": "list",
           "items": [
+            "**Methods to ensure governance:** Defining data ownership, creating data policies and standards, applying data quality controls, and conducting regular audits.",
+            "**Challenges:** Navigating complex regulatory (legal) requirements and balancing the needs of different stakeholders.",
+            "**Best Practices:** Establishing a clear data governance framework and involving stakeholders in decision-making."
+          ],
+          "itemsAr": [
             "**طرق ضمان الحوكمة:** تحديد ملكية البيانات (Data Ownership)، إنشاء سياسات البيانات ومعاييرها، تطبيق ضوابط جودة البيانات، وإجراء تدقيقات منتظمة.",
             "**التحديات:** التعامل مع المتطلبات التنظيمية (القانونية) المعقّدة، والموازنة بين احتياجات أصحاب المصلحة المختلفين.",
             "**أفضل الممارسات:** وضع إطار واضح لحوكمة البيانات، وإشراك أصحاب المصلحة في عملية اتخاذ القرار."
@@ -485,13 +590,18 @@
         },
         {
           "type": "table",
-          "headers": ["التيار الرئيسي", "التركيز / التعريف", "الطرق", "أفضل الممارسات"],
+          "headers": ["Key Undercurrent", "Focus / Definition", "Methods", "Best Practices"],
           "rows": [
+            ["Data Quality", "Accuracy, completeness, consistency", "Data Profiling, Data Cleansing, Data Validation", "Clear governance policies, automated checks, stakeholder involvement"],
+            ["Data Security", "Protection from unauthorized access, theft, and malicious activity", "Encryption, Access Controls, Firewalls", "Regular backups, MFA, regular security audits"],
+            ["Data Governance", "Managing availability, usability, integrity, and security", "Data ownership, policies, standards, quality controls, audits", "Clear governance framework, involving stakeholders in decisions"]
+          ],
+          "rowsAr": [
             ["جودة البيانات", "الدقة، الاكتمال، الاتساق", "التشخيص (Profiling)، التنقية (Cleansing)، التحقق (Validation)", "سياسات حوكمة واضحة، فحوصات آلية، إشراك أصحاب المصلحة"],
             ["أمان البيانات", "الحماية من الوصول غير المصرّح والسرقة والنشاط الخبيث", "التشفير، التحكم بالوصول، الجدران النارية", "النسخ الاحتياطي المنتظم، MFA، التدقيق الأمني المنتظم"],
             ["حوكمة البيانات", "إدارة التوافر، قابلية الاستخدام، السلامة، الأمان", "تحديد الملكية، السياسات، المعايير، ضوابط الجودة، التدقيق", "إطار حوكمة واضح، إشراك أصحاب المصلحة في القرار"]
           ],
-          "caption": "ملخص مقارن للتيارات الخفية الثلاثة الرئيسية",
+          "caption": "Comparative Summary of the Three Key Undercurrents",
           "src": [
             { "file": "datascience-f33", "page": 21 },
             { "file": "datascience-f02", "page": "84-87" }
@@ -504,8 +614,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "ما الطريقة التي تفحص دقة البيانات واكتمالها مقابل قواعد أو معايير محددة مسبقاً؟",
+          "q": "Which method checks data accuracy and completeness against predefined rules or standards?",
+          "qAr": "ما الطريقة التي تفحص دقة البيانات واكتمالها مقابل قواعد أو معايير محددة مسبقاً؟",
           "options": [
+            "Data Profiling",
+            "Data Cleansing",
+            "Data Validation",
+            "Data Ingestion"
+          ],
+          "optionsAr": [
             "تشخيص البيانات (Data Profiling)",
             "تنقية البيانات (Data Cleansing)",
             "التحقق من البيانات (Data Validation)",
@@ -513,11 +630,12 @@
           ],
           "answer": 2,
           "whyWrong": {
-            "0": "التشخيص (Profiling) يحلّل البيانات لاكتشاف الشواذ وعدم الاتساق.",
-            "1": "التنقية (Cleansing) تصحّح الأخطاء أو تحذفها.",
-            "3": "الاستيعاب هو جمع البيانات الخام من مصادرها."
+            "0": "Data Profiling analyzes data to detect anomalies and inconsistencies.",
+            "1": "Data Cleansing corrects or removes errors.",
+            "3": "Data Ingestion collects raw data from source systems."
           },
-          "explain": "التحقق من البيانات (Data Validation) هو فحص البيانات مقابل قواعد أو معايير محددة مسبقاً.",
+          "explain": "Data Validation checks data against predefined rules or standards.",
+          "explainAr": "التحقق من البيانات (Data Validation) هو فحص البيانات مقابل قواعد أو معايير محددة مسبقاً.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 4 },
@@ -529,10 +647,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "يمكن أن يؤدي ضعف جودة البيانات إلى تحليلات دقيقة وقرارات عمل صحيحة.",
+          "q": "Poor data quality can lead to accurate analyses and sound business decisions.",
+          "qAr": "يمكن أن يؤدي ضعف جودة البيانات إلى تحليلات دقيقة وقرارات عمل صحيحة.",
           "answer": false,
-          "whyWrong": "العكس تماماً؛ ضعف جودة البيانات يؤدي إلى تحليلات غير دقيقة وقرارات عمل خاطئة.",
-          "explain": "ورد هذا السؤال في اختبار منتصف الفصل (Midterm): ضعف جودة البيانات يؤدي إلى تحليلات غير دقيقة وقرارات خاطئة.",
+          "whyWrong": "The exact opposite is true; poor data quality leads to inaccurate analyses and faulty business decisions.",
+          "explain": "This question appeared on the Midterm exam: poor data quality leads to inaccurate analyses and flawed decisions.",
+          "explainAr": "ورد هذا السؤال في اختبار منتصف الفصل (Midterm): ضعف جودة البيانات يؤدي إلى تحليلات غير دقيقة وقرارات خاطئة.",
           "origin": "exam",
           "src": [
             { "file": "datascience-f39", "page": 2 },
@@ -545,7 +665,8 @@
   "summary": [
     {
       "type": "p",
-      "text": "هندسة البيانات هي تصميم وبناء وصيانة البنية التحتية لجمع البيانات الضخمة وتخزينها ومعالجتها وتحليلها، وتمثّل العمود الفقري لمشاريع علم البيانات. تمرّ دورة حياتها بخمس مراحل أساسية: **التوليد ← الاستيعاب ← التخزين ← التحويل ← التقديم**، وتعمل جنباً إلى جنب مع علم البيانات حيث يبني مهندس البيانات البنية التحتية ويحلّل عالم البيانات البيانات لاستخراج الرؤى.",
+      "text": "Data engineering is the design, construction, and maintenance of infrastructure for collecting, storing, processing, and analyzing large volumes of data, forming the backbone of data science projects. Its life cycle consists of five core stages: **Generation → Ingestion → Storage → Transformation → Serving**, working alongside data science where data engineers build the infrastructure and data scientists analyze data to extract insights.",
+      "ar": "هندسة البيانات هي تصميم وبناء وصيانة البنية التحتية لجمع البيانات الضخمة وتخزينها ومعالجتها وتحليلها، وتمثّل العمود الفقري لمشاريع علم البيانات. تمرّ دورة حياتها بخمس مراحل أساسية: **التوليد ← الاستيعاب ← التخزين ← التحويل ← التقديم**، وتعمل جنباً إلى جنب مع علم البيانات حيث يبني مهندس البيانات البنية التحتية ويحلّل عالم البيانات البيانات لاستخراج الرؤى.",
       "src": [
         { "file": "datascience-f33", "page": "17-18, 20" },
         { "file": "datascience-f02", "page": 88 }
@@ -553,7 +674,8 @@
     },
     {
       "type": "p",
-      "text": "تعمل تحت جميع مراحل الدورة تيارات خفية أساسية أبرزها: **جودة البيانات** (الدقة والاكتمال والاتساق عبر التشخيص والتنقية والتحقق)، و**أمان البيانات** (التشفير والتحكم بالوصول والجدران النارية مع النسخ الاحتياطي وMFA والتدقيق)، و**حوكمة البيانات** (إدارة التوافر وقابلية الاستخدام والسلامة والأمان).",
+      "text": "Essential undercurrents operate across all stages of the cycle, most notably: **Data Quality** (accuracy, completeness, and consistency via profiling, cleansing, and validation), **Data Security** (encryption, access controls, and firewalls with backups, MFA, and audits), and **Data Governance** (managing availability, usability, integrity, and security).",
+      "ar": "تعمل تحت جميع مراحل الدورة تيارات خفية أساسية أبرزها: **جودة البيانات** (الدقة والاكتمال والاتساق عبر التشخيص والتنقية والتحقق)، و**أمان البيانات** (التشفير والتحكم بالوصول والجدران النارية مع النسخ الاحتياطي وMFA والتدقيق)، و**حوكمة البيانات** (إدارة التوافر وقابلية الاستخدام والسلامة والأمان).",
       "src": [
         { "file": "datascience-f33", "page": "18, 21" },
         { "file": "datascience-f02", "page": "84-88" }
@@ -562,64 +684,72 @@
   ],
   "glossary": [
     {
-      "term": "استيعاب البيانات (Data Ingestion)",
-      "def": "جمع البيانات الخام من أنظمة مصدر متعددة وإحضارها إلى موقع مركزي لمعالجتها.",
+      "term": "Data Ingestion",
+      "def": "Gathering raw data from multiple source systems and bringing it to a central location for processing.",
+      "ar": "استيعاب البيانات: جمع البيانات الخام من أنظمة مصدر متعددة وإحضارها إلى موقع مركزي لمعالجتها.",
       "src": [
         { "file": "datascience-f33", "page": "7, 18" },
         { "file": "datascience-f02", "page": 89 }
       ]
     },
     {
-      "term": "تحويل البيانات (Data Transformation)",
-      "def": "تحويل البيانات الخام من صورتها الأصلية إلى صيغة منظّمة وقابلة للاستخدام في التقارير والتحليل وتعلّم الآلة.",
+      "term": "Data Transformation",
+      "def": "Converting raw data from its original form into a structured, usable format for reporting, analysis, and machine learning.",
+      "ar": "تحويل البيانات: تحويل البيانات الخام من صورتها الأصلية إلى صيغة منظّمة وقابلة للاستخدام في التقارير والتحليل وتعلّم الآلة.",
       "src": [
         { "file": "datascience-f33", "page": "8, 18" },
         { "file": "datascience-f02", "page": 89 }
       ]
     },
     {
-      "term": "مستودعات البيانات (Data Warehousing)",
-      "def": "تخزين مجموعات بيانات كبيرة في مستودع مركزي منظّم لأغراض التحليل.",
+      "term": "Data Warehousing",
+      "def": "Storing large datasets in an organized central repository for analytical purposes.",
+      "ar": "مستودعات البيانات: تخزين مجموعات بيانات كبيرة في مستودع مركزي منظّم لأغراض التحليل.",
       "src": [
         { "file": "datascience-f33", "page": "2, 18" },
         { "file": "datascience-f02", "page": 89 }
       ]
     },
     {
-      "term": "عمليات ETL (Extract, Transform, Load)",
-      "def": "عملية الاستخراج والتحويل والتحميل لنقل البيانات وتجهيزها للتحليل.",
+      "term": "ETL (Extract, Transform, Load)",
+      "def": "The process of extracting, transforming, and loading data to move and prepare it for analysis.",
+      "ar": "عمليات ETL: عملية الاستخراج والتحويل والتحميل لنقل البيانات وتجهيزها للتحليل.",
       "src": [
         { "file": "datascience-f33", "page": "9, 18" },
         { "file": "datascience-f02", "page": 89 }
       ]
     },
     {
-      "term": "جودة البيانات (Data Quality)",
-      "def": "دقة البيانات واكتمالها واتساقها؛ وتُضمن عبر التشخيص والتنقية والتحقق.",
+      "term": "Data Quality",
+      "def": "The accuracy, completeness, and consistency of data; ensured through profiling, cleansing, and validation.",
+      "ar": "جودة البيانات: دقة البيانات واكتمالها واتساقها؛ وتُضمن عبر التشخيص والتنقية والتحقق.",
       "src": [
         { "file": "datascience-f33", "page": "13, 18" },
         { "file": "datascience-f02", "page": 89 }
       ]
     },
     {
-      "term": "أمان البيانات (Data Security)",
-      "def": "حماية البيانات من الوصول غير المصرّح به والسرقة والنشاط الخبيث باستخدام التشفير وضوابط الوصول والجدران النارية.",
+      "term": "Data Security",
+      "def": "Protecting data from unauthorized access, theft, and malicious activity using encryption, access controls, and firewalls.",
+      "ar": "أمان البيانات: حماية البيانات من الوصول غير المصرّح به والسرقة والنشاط الخبيث باستخدام التشفير وضوابط الوصول والجدران النارية.",
       "src": [
         { "file": "datascience-f33", "page": "14-15" },
         { "file": "datascience-f02", "page": 85 }
       ]
     },
     {
-      "term": "حوكمة البيانات (Data Governance)",
-      "def": "سياسات وإجراءات لإدارة توافر البيانات وقابليتها للاستخدام وسلامتها وأمانها وضمان استخدامها الصحيح.",
+      "term": "Data Governance",
+      "def": "Policies and procedures for managing data availability, usability, integrity, and security to ensure proper use.",
+      "ar": "حوكمة البيانات: سياسات وإجراءات لإدارة توافر البيانات وقابليتها للاستخدام وسلامتها وأمانها وضمان استخدامها الصحيح.",
       "src": [
         { "file": "datascience-f33", "page": "16, 18" },
         { "file": "datascience-f02", "page": "87, 89" }
       ]
     },
     {
-      "term": "التنسيق (Orchestration)",
-      "def": "تنسيق سير عمل البيانات وجدولة المهام وإدارتها وأتمتتها عبر الدورة.",
+      "term": "Orchestration",
+      "def": "Coordinating data workflows, scheduling jobs, and managing and automating tasks across the life cycle.",
+      "ar": "التنسيق: تنسيق سير عمل البيانات وجدولة المهام وإدارتها وأتمتتها عبر الدورة.",
       "src": [
         { "file": "datascience-f33", "page": "10, 18" },
         { "file": "datascience-f02", "page": "81, 89" }
@@ -628,42 +758,48 @@
   ],
   "dontForget": [
     {
-      "text": "الترتيب الصحيح لدورة حياة هندسة البيانات (5 مراحل): التوليد ← الاستيعاب ← التخزين ← التحويل ← التقديم (التخزين قبل التحويل).",
+      "text": "The correct order of the 5-stage Data Engineering Life Cycle: Generation → Ingestion → Storage → Transformation → Serving (Storage comes before Transformation).",
+      "ar": "الترتيب الصحيح لدورة حياة هندسة البيانات (5 مراحل): التوليد ← الاستيعاب ← التخزين ← التحويل ← التقديم (التخزين قبل التحويل).",
       "src": [
         { "file": "datascience-f33", "page": "5, 18, 21" },
         { "file": "datascience-f02", "page": "76-79" }
       ]
     },
     {
-      "text": "مهندس البيانات لا يبني مباشرةً نماذج تعلّم الآلة ولا لوحات المعلومات ولا مؤشرات الأداء (KPIs)، لكنه يحتاج إلى فهمها ليخدم أصحاب المصلحة.",
+      "text": "Data engineers do not directly build ML models, dashboards, or KPIs, but they need a good working understanding of them to serve stakeholders.",
+      "ar": "مهندس البيانات لا يبني مباشرةً نماذج تعلّم الآلة ولا لوحات المعلومات ولا مؤشرات الأداء (KPIs)، لكنه يحتاج إلى فهمها ليخدم أصحاب المصلحة.",
       "src": [
         { "file": "datascience-f33", "page": "4-5, 21" },
         { "file": "datascience-f02", "page": 75 }
       ]
     },
     {
-      "text": "مرحلة التخزين (Storage) تُوصف بأنها من أعقد المراحل واختيار حلّها مفتاح النجاح لبقية الدورة.",
+      "text": "Storage is described as one of the most complex stages, and selecting the right storage solution is key to the success of the rest of the cycle.",
+      "ar": "مرحلة التخزين (Storage) تُوصف بأنها من أعقد المراحل واختيار حلّها مفتاح النجاح لبقية الدورة.",
       "src": [
         { "file": "datascience-f33", "page": "7, 21" },
         { "file": "datascience-f02", "page": 78 }
       ]
     },
     {
-      "text": "فرّق بين طرق الجودة الثلاث: Profiling (اكتشاف الشواذ)، Cleansing (تصحيح/حذف الأخطاء)، Validation (الفحص مقابل قواعد محددة مسبقاً).",
+      "text": "Distinguish the three data quality methods: Profiling (detecting anomalies), Cleansing (correcting/removing errors), and Validation (checking against predefined rules).",
+      "ar": "فرّق بين طرق الجودة الثلاث: Profiling (اكتشاف الشواذ)، Cleansing (تصحيح/حذف الأخطاء)، Validation (الفحص مقابل قواعد محددة مسبقاً).",
       "src": [
         { "file": "datascience-f33", "page": "13-14, 21" },
         { "file": "datascience-f02", "page": 84 }
       ]
     },
     {
-      "text": "فرّق بين طرق الأمان (التشفير، التحكم بالوصول، الجدران النارية) وأفضل ممارسات الأمان (النسخ الاحتياطي المنتظم، المصادقة متعددة العوامل MFA، التدقيق الأمني المنتظم).",
+      "text": "Distinguish security methods (Encryption, Access Controls, Firewalls) from security best practices (Regular Backups, Multi-Factor Authentication MFA, Regular Security Audits).",
+      "ar": "فرّق بين طرق الأمان (التشفير، التحكم بالوصول، الجدران النارية) وأفضل ممارسات الأمان (النسخ الاحتياطي المنتظم، المصادقة متعددة العوامل MFA، التدقيق الأمني المنتظم).",
       "src": [
         { "file": "datascience-f33", "page": "16, 21" },
         { "file": "datascience-f02", "page": "85-86" }
       ]
     },
     {
-      "text": "بدون إطار لإدارة البيانات يصبح مهندسو البيانات مجرد «فنيين يعملون في فراغ».",
+      "text": "Without a data management framework, data engineers become merely \"technicians operating in a vacuum.\"",
+      "ar": "بدون إطار لإدارة البيانات يصبح مهندسو البيانات مجرد «فنيين يعملون في فراغ».",
       "src": [
         { "file": "datascience-f33", "page": "11-12" },
         { "file": "datascience-f02", "page": 82 }
@@ -676,15 +812,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "تتكوّن دورة حياة هندسة البيانات من ______ مراحل.",
+      "q": "The Data Engineering Life Cycle consists of ______ stages.",
+      "qAr": "تتكوّن دورة حياة هندسة البيانات من ______ مراحل.",
       "options": ["3", "4", "5", "7"],
+      "optionsAr": ["3", "4", "5", "7"],
       "answer": 2,
       "whyWrong": {
-        "0": "3 هي عدد التيارات الرئيسية المشروحة، لا مراحل الدورة.",
-        "1": "4 غير صحيح؛ مراحل الدورة خمس مراحل.",
-        "3": "7 هي مراحل دورة حياة علم البيانات (المحاضرة 3) وليس هندسة البيانات."
+        "0": "3 is the number of highlighted key undercurrents, not life cycle stages.",
+        "1": "4 is incorrect; the life cycle has five stages.",
+        "3": "7 is the number of stages in the Data Science Life Cycle (Lecture 3), not Data Engineering."
       },
-      "explain": "تتكوّن دورة حياة هندسة البيانات من 5 مراحل: التوليد، الاستيعاب، التخزين، التحويل، والتقديم.",
+      "explain": "The Data Engineering Life Cycle consists of 5 stages: Generation, Ingestion, Storage, Transformation, and Serving.",
+      "explainAr": "تتكوّن دورة حياة هندسة البيانات من 5 مراحل: التوليد، الاستيعاب، التخزين، التحويل، والتقديم.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f39", "page": 6 },
@@ -696,8 +835,15 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ماذا تشمل عملية استيعاب البيانات (Data Ingestion)؟",
+      "q": "What does Data Ingestion involve?",
+      "qAr": "ماذا تشمل عملية استيعاب البيانات (Data Ingestion)؟",
       "options": [
+        "Analyzing data to extract insights",
+        "Collecting raw data from diverse sources and bringing it to a central location",
+        "Storing data in a warehouse only",
+        "Serving data to analysts"
+      ],
+      "optionsAr": [
         "تحليل البيانات لاستخراج الرؤى",
         "جمع البيانات الخام من مصادر متنوّعة وإحضارها لموقع مركزي",
         "تخزين البيانات في مستودع فقط",
@@ -705,11 +851,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "التحليل هو دور عالم البيانات وليس الاستيعاب.",
-        "2": "التخزين هو المرحلة الثالثة (Storage).",
-        "3": "التقديم هو المرحلة الخامسة (Serving)."
+        "0": "Analysis is the role of data science, not ingestion.",
+        "2": "Storage is the third stage.",
+        "3": "Serving is the fifth stage."
       },
-      "explain": "مرحلة الاستيعاب (Ingestion) تعني جمع البيانات الخام من أنظمة مصدر متعددة وإحضارها إلى موقع مركزي لمعالجتها.",
+      "explain": "Ingestion means gathering raw data from multiple source systems and bringing it to a central location for processing.",
+      "explainAr": "مرحلة الاستيعاب (Ingestion) تعني جمع البيانات الخام من أنظمة مصدر متعددة وإحضارها إلى موقع مركزي لمعالجتها.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 2 },
@@ -721,8 +868,15 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "من أفضل ممارسات أمان البيانات (Best practices for data security):",
+      "q": "Which of the following are best practices for data security?",
+      "qAr": "من أفضل ممارسات أمان البيانات (Best practices for data security):",
       "options": [
+        "Regular data backups",
+        "Implementing Multi-Factor Authentication (MFA)",
+        "Conducting regular security audits",
+        "All of the above"
+      ],
+      "optionsAr": [
         "النسخ الاحتياطي المنتظم للبيانات",
         "تطبيق المصادقة متعددة العوامل (MFA)",
         "إجراء تدقيقات أمنية منتظمة",
@@ -730,11 +884,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "صحيح، لكن الخيارين الآخرين أيضاً من أفضل الممارسات المذكورة.",
-        "1": "صحيح، لكن الخيارين الآخرين أيضاً من أفضل الممارسات المذكورة.",
-        "2": "صحيح، لكن الخيارين الآخرين أيضاً من أفضل الممارسات المذكورة."
+        "0": "Correct, but the other two options are also listed best practices.",
+        "1": "Correct, but the other two options are also listed best practices.",
+        "2": "Correct, but the other two options are also listed best practices."
       },
-      "explain": "جميع الخيارات الثلاثة (النسخ الاحتياطي المنتظم، المصادقة متعددة العوامل، والتدقيق الأمني المنتظم) من أفضل ممارسات أمان البيانات.",
+      "explain": "All three options (regular backups, multi-factor authentication, and regular security audits) are data security best practices.",
+      "explainAr": "جميع الخيارات الثلاثة (النسخ الاحتياطي المنتظم، المصادقة متعددة العوامل، والتدقيق الأمني المنتظم) من أفضل ممارسات أمان البيانات.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f39", "page": "4-5" },
@@ -746,8 +901,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "أيٌّ مما يلي لا يقوم به مهندس البيانات بشكل مباشر؟",
+      "q": "Which of the following does a data engineer NOT directly perform?",
+      "qAr": "أيٌّ مما يلي لا يقوم به مهندس البيانات بشكل مباشر؟",
       "options": [
+        "Building machine learning (ML) models",
+        "Evaluating data tools",
+        "Understanding how data is generated in source systems",
+        "Knowing how data scientists consume data"
+      ],
+      "optionsAr": [
         "بناء نماذج تعلّم الآلة (ML models)",
         "تقييم أدوات البيانات",
         "فهم كيفية إنتاج البيانات في أنظمة المصدر",
@@ -755,11 +917,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "تقييم أدوات البيانات من مهارات مهندس البيانات الأساسية.",
-        "2": "فهم أنظمة المصدر ضروري في مرحلة التوليد.",
-        "3": "معرفة كيفية استهلاك المحللين وعلماء البيانات للبيانات من متطلبات الدور."
+        "1": "Evaluating data tools is a core skill of a data engineer.",
+        "2": "Understanding source systems is essential in the Generation stage.",
+        "3": "Knowing how analysts and data scientists consume data is part of the role."
       },
-      "explain": "مهندس البيانات لا يبني نماذج تعلّم الآلة أو التقارير أو مؤشرات الأداء مباشرةً، بل يبني البنية التحتية الداعمة لها.",
+      "explain": "Data engineers do not directly build ML models, reports, or KPIs; instead, they build the supporting infrastructure.",
+      "explainAr": "مهندس البيانات لا يبني نماذج تعلّم الآلة أو التقارير أو مؤشرات الأداء مباشرةً، بل يبني البنية التحتية الداعمة لها.",
       "origin": "quiz",
       "src": [
         { "file": "datascience-f18", "page": 2 },
@@ -771,8 +934,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "كيف تستخدم المؤسسات المالية هندسة البيانات؟",
+      "q": "How do financial institutions use data engineering?",
+      "qAr": "كيف تستخدم المؤسسات المالية هندسة البيانات؟",
       "options": [
+        "To optimize websites",
+        "To manage risk and detect fraud",
+        "To improve patient outcomes",
+        "To track players"
+      ],
+      "optionsAr": [
         "لتحسين المواقع الإلكترونية",
         "لإدارة المخاطر وكشف الاحتيال",
         "لتحسين نتائج المرضى",
@@ -780,11 +950,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "تحسين المواقع والتسويق مثال لشركات التجارة الإلكترونية.",
-        "2": "تحسين نتائج المرضى مثال لمؤسسات الرعاية الصحية.",
-        "3": "لم يُذكر هذا في المحاضرة."
+        "0": "Website optimization and marketing are examples for e-commerce.",
+        "2": "Improving patient outcomes is an example for healthcare.",
+        "3": "This was not mentioned in the lecture."
       },
-      "explain": "تستخدم المؤسسات المالية هندسة البيانات لإدارة المخاطر وكشف الاحتيال.",
+      "explain": "Financial institutions use data engineering to manage risk and detect fraud.",
+      "explainAr": "تستخدم المؤسسات المالية هندسة البيانات لإدارة المخاطر وكشف الاحتيال.",
       "origin": "quiz",
       "src": [
         { "file": "datascience-f18", "page": 2 },
@@ -796,8 +967,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "أيٌّ مما يلي يُعدّ من تحديات حوكمة البيانات (Data Governance)؟",
+      "q": "Which of the following is a challenge of Data Governance?",
+      "qAr": "أيٌّ مما يلي يُعدّ من تحديات حوكمة البيانات (Data Governance)؟",
       "options": [
+        "Too few stakeholders",
+        "Navigating complex regulatory requirements",
+        "Lack of data",
+        "Slow internet speed"
+      ],
+      "optionsAr": [
         "قلة أصحاب المصلحة",
         "التعامل مع المتطلبات التنظيمية المعقّدة",
         "نقص البيانات",
@@ -805,11 +983,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "التحدي هو الموازنة بين احتياجات أصحاب المصلحة المختلفين وليس قلتهم.",
-        "2": "نقص البيانات لم يُذكر كتحدٍّ للحوكمة.",
-        "3": "بطء الإنترنت ليس من تحديات الحوكمة المذكورة."
+        "0": "The challenge is balancing the needs of different stakeholders, not having too few.",
+        "2": "Lack of data is not listed as a governance challenge.",
+        "3": "Slow internet is not among the governance challenges mentioned."
       },
-      "explain": "من أبرز تحديات حوكمة البيانات التعامل مع المتطلبات التنظيمية (القانونية) المعقّدة والموازنة بين احتياجات أصحاب المصلحة المختلفين.",
+      "explain": "Key challenges of data governance include navigating complex regulatory requirements and balancing the needs of different stakeholders.",
+      "explainAr": "من أبرز تحديات حوكمة البيانات التعامل مع المتطلبات التنظيمية (القانونية) المعقّدة والموازنة بين احتياجات أصحاب المصلحة المختلفين.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 3 },
@@ -821,10 +1000,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "توجد عدة طرق لضمان أمان البيانات، منها التشفير وضوابط الوصول والجدران النارية.",
+      "q": "There are several methods to ensure data security, including encryption, access controls, and firewalls.",
+      "qAr": "توجد عدة طرق لضمان أمان البيانات، منها التشفير وضوابط الوصول والجدران النارية.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة تماماً؛ هذه هي الطرق الثلاث الرئيسية لضمان أمان البيانات المذكورة في المحاضرة.",
-      "explain": "تذكر المحاضرة ثلاث طرق رئيسية لضمان أمان البيانات: التشفير (Encryption)، التحكم بالوصول (Access Controls)، والجدران النارية (Firewalls).",
+      "whyWrong": "This statement is completely true; these are the three primary methods for ensuring data security mentioned in the lecture.",
+      "explain": "The lecture lists three main methods to ensure data security: Encryption, Access Controls, and Firewalls.",
+      "explainAr": "تذكر المحاضرة ثلاث طرق رئيسية لضمان أمان البيانات: التشفير (Encryption)، التحكم بالوصول (Access Controls)، والجدران النارية (Firewalls).",
       "origin": "exam",
       "src": [
         { "file": "datascience-f39", "page": 2 },
@@ -836,10 +1017,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "يحتاج مهندسو البيانات إلى فهم كيفية توليد أنظمة المصدر للبيانات.",
+      "q": "Data engineers need to understand how source systems generate data.",
+      "qAr": "يحتاج مهندسو البيانات إلى فهم كيفية توليد أنظمة المصدر للبيانات.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة؛ ففي مرحلة التوليد (Generation) يجب أن يفهم المهندس كيفية عمل الأنظمة المصدر وتوليدها للبيانات وتكرارها وسرعتها وتنوّعها.",
-      "explain": "فهم أنظمة المصدر هو جوهر المرحلة الأولى (التوليد) من دورة حياة هندسة البيانات.",
+      "whyWrong": "This statement is true; in the Generation stage, engineers must understand how source systems work and generate data, including frequency, velocity, and variety.",
+      "explain": "Understanding source systems is the core of the first stage (Generation) of the Data Engineering Life Cycle.",
+      "explainAr": "فهم أنظمة المصدر هو جوهر المرحلة الأولى (التوليد) من دورة حياة هندسة البيانات.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 1 },
@@ -851,10 +1034,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "تنقية البيانات (Data Cleansing) تعني فحص البيانات مقابل قواعد ومعايير محددة مسبقاً.",
+      "q": "Data Cleansing means checking data against predefined rules and standards.",
+      "qAr": "تنقية البيانات (Data Cleansing) تعني فحص البيانات مقابل قواعد ومعايير محددة مسبقاً.",
       "answer": false,
-      "whyWrong": "الفحص مقابل قواعد محددة مسبقاً هو تعريف التحقق من البيانات (Data Validation)، أما التنقية (Cleansing) فتعني تصحيح الأخطاء أو حذفها.",
-      "explain": "يجب التمييز بين Data Validation (الفحص مقابل قواعد محددة) وData Cleansing (تصحيح الأخطاء أو حذفها).",
+      "whyWrong": "Checking against predefined rules is the definition of Data Validation, whereas Data Cleansing means correcting or removing errors.",
+      "explain": "Distinguish between Data Validation (checking against predefined rules) and Data Cleansing (correcting or removing errors).",
+      "explainAr": "يجب التمييز بين Data Validation (الفحص مقابل قواعد محددة) وData Cleansing (تصحيح الأخطاء أو حذفها).",
       "origin": "quiz",
       "src": [
         { "file": "datascience-f18", "page": 5 },
@@ -866,10 +1051,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "علم البيانات وهندسة البيانات مجالان منفصلان تماماً ولا علاقة بينهما.",
+      "q": "Data science and data engineering are completely separate fields with no relationship to each other.",
+      "qAr": "علم البيانات وهندسة البيانات مجالان منفصلان تماماً ولا علاقة بينهما.",
       "answer": false,
-      "whyWrong": "رغم أنهما مجالان مختلفان في المهام، فإنهما يعملان معاً؛ إذ تشكّل هندسة البيانات العمود الفقري لمشاريع علم البيانات.",
-      "explain": "هندسة البيانات وعلم البيانات مجالان مختلفان لكنهما متكاملان ويعملان معاً لفهم البيانات الضخمة.",
+      "whyWrong": "Although they are distinct fields with different tasks, they work closely together; data engineering is the backbone of data science projects.",
+      "explain": "Data engineering and data science are different but complementary fields that work together to make sense of large volumes of data.",
+      "explainAr": "هندسة البيانات وعلم البيانات مجالان مختلفان لكنهما متكاملان ويعملان معاً لفهم البيانات الضخمة.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 8 },
@@ -881,9 +1068,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "recall",
-      "q": "تشير جودة البيانات (Data Quality) إلى دقة البيانات واكتمالها و ____.",
-      "answers": ["اتساقها", "الاتساق", "consistency", "تناسقها"],
-      "explain": "الأبعاد الثلاثة لجودة البيانات هي: الدقة (Accuracy)، الاكتمال (Completeness)، والاتساق (Consistency).",
+      "q": "Data Quality refers to the accuracy, completeness, and ____ of data.",
+      "qAr": "تشير جودة البيانات (Data Quality) إلى دقة البيانات واكتمالها و ____.",
+      "answers": ["consistency", "Consistency"],
+      "explain": "The three dimensions of data quality are Accuracy, Completeness, and Consistency.",
+      "explainAr": "الأبعاد الثلاثة لجودة البيانات هي: الدقة (Accuracy)، الاكتمال (Completeness)، والاتساق (Consistency).",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 4 },
@@ -895,14 +1084,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "صل بين كل مفهوم أمني أو جودة وبين تعريفه الصحيح:",
+      "q": "Match each security or quality concept with its correct definition:",
+      "qAr": "صل بين كل مفهوم أمني أو جودة وبين تعريفه الصحيح:",
       "pairs": [
-        { "left": "تشخيص البيانات (Data Profiling)", "right": "تحليل البيانات لاكتشاف الحالات الشاذة أو عدم الاتساق" },
-        { "left": "التشفير (Encryption)", "right": "تحويل البيانات إلى شفرة لا يقرؤها إلا المصرّح لهم" },
-        { "left": "التحكم في الوصول (Access Controls)", "right": "تقييد الوصول إلى البيانات بناءً على أدوار المستخدمين وصلاحياتهم" },
-        { "left": "الجدران النارية (Firewalls)", "right": "برامج تمنع الوصول غير المصرّح به إلى شبكة أو نظام" }
+        { "left": "Data Profiling", "right": "Analyzing data to detect anomalies or inconsistencies" },
+        { "left": "Encryption", "right": "Converting data into code readable only by authorized parties" },
+        { "left": "Access Controls", "right": "Restricting access to data based on user roles and permissions" },
+        { "left": "Firewalls", "right": "Software that prevents unauthorized access to a network or system" }
       ],
-      "explain": "لكل آلية دور محدد: التشخيص يكشف الشواذ، التشفير يحمي المحتوى، ضوابط الوصول تحدد الصلاحيات، والجدار الناري يمنع الدخول غير المصرّح للشبكة.",
+      "explain": "Each mechanism has a specific role: profiling detects anomalies, encryption protects content, access controls enforce permissions, and firewalls block unauthorized network entry.",
+      "explainAr": "لكل آلية دور محدد: التشخيص يكشف الشواذ، التشفير يحمي المحتوى، ضوابط الوصول تحدد الصلاحيات، والجدار الناري يمنع الدخول غير المصرّح للشبكة.",
       "src": [
         { "file": "datascience-f33", "page": "13-15" },
         { "file": "datascience-f02", "page": "84-85" }
@@ -913,15 +1104,17 @@
       "type": "order",
       "difficulty": 2,
       "skill": "recall",
-      "q": "رتّب مراحل دورة حياة هندسة البيانات الخمس بالترتيب الصحيح من البداية إلى النهاية:",
+      "q": "Order the five stages of the Data Engineering Life Cycle from start to finish:",
+      "qAr": "رتّب مراحل دورة حياة هندسة البيانات الخمس بالترتيب الصحيح من البداية إلى النهاية:",
       "items": [
-        "التوليد (Generation: Source Systems)",
-        "الاستيعاب (Ingestion)",
-        "التخزين (Storage)",
-        "التحويل (Transformation)",
-        "تقديم البيانات (Serving Data)"
+        "Generation (Source Systems)",
+        "Ingestion",
+        "Storage",
+        "Transformation",
+        "Serving Data"
       ],
-      "explain": "الترتيب الصحيح المعتمد في الشرائح (12–15) هو: التوليد ← الاستيعاب ← التخزين ← التحويل ← التقديم.",
+      "explain": "The canonical order across slides 12–15 is: Generation → Ingestion → Storage → Transformation → Serving.",
+      "explainAr": "الترتيب الصحيح المعتمد في الشرائح (12–15) هو: التوليد ← الاستيعاب ← التخزين ← التحويل ← التقديم.",
       "src": [
         { "file": "datascience-f33", "page": "5-9, 24" },
         { "file": "datascience-f02", "page": "76-79" }
@@ -932,10 +1125,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "applied",
-      "q": "قارن بإيجاز بين دور مهندس البيانات ودور عالم البيانات من حيث التركيز الأساسي والمهارات المطلوبة.",
-      "answer": "يركّز مهندس البيانات على تصميم وبناء وصيانة البنية التحتية لتخزين البيانات ومعالجتها على نطاق واسع، ويحتاج مهارات في إدارة قواعد البيانات ومستودعات البيانات وعمليات ETL. بينما يركّز عالم البيانات على تحليل البيانات لاستخراج الرؤى وبناء نماذج للتنبؤ وإرشاد القرارات، ويحتاج مهارات في الإحصاء وتعلّم الآلة ولغات مثل Python أو R.",
-      "keywords": ["البنية التحتية", "قواعد البيانات", "ETL", "تحليل البيانات", "الإحصاء", "تعلّم الآلة", "Python"],
-      "explain": "هندسة البيانات تبني البنية والأنظمة (ETL ومستودعات البيانات)، بينما علم البيانات يحلّل البيانات ويطوّر النماذج التنبؤية (الإحصاء وتعلّم الآلة وPython/R).",
+      "q": "Briefly compare the roles of a Data Engineer and a Data Scientist in terms of primary focus and required skills.",
+      "qAr": "قارن بإيجاز بين دور مهندس البيانات ودور عالم البيانات من حيث التركيز الأساسي والمهارات المطلوبة.",
+      "answer": "A data engineer focuses on designing, building, and maintaining the infrastructure to store and process data at scale, requiring skills in database management, data warehousing, and ETL processes. A data scientist focuses on analyzing data to extract insights and build predictive models to inform business decisions, requiring skills in statistics, machine learning, and languages such as Python or R.",
+      "answerAr": "يركّز مهندس البيانات على تصميم وبناء وصيانة البنية التحتية لتخزين البيانات ومعالجتها على نطاق واسع، ويحتاج مهارات في إدارة قواعد البيانات ومستودعات البيانات وعمليات ETL. بينما يركّز عالم البيانات على تحليل البيانات لاستخراج الرؤى وبناء نماذج للتنبؤ وإرشاد القرارات، ويحتاج مهارات في الإحصاء وتعلّم الآلة ولغات مثل Python أو R.",
+      "keywords": ["infrastructure", "database", "ETL", "data analysis", "statistics", "machine learning", "Python"],
+      "explain": "Data engineering builds the systems and infrastructure (ETL, data warehousing), while data science analyzes data and develops predictive models (statistics, ML, Python/R).",
+      "explainAr": "هندسة البيانات تبني البنية والأنظمة (ETL ومستودعات البيانات)، بينما علم البيانات يحلّل البيانات ويطوّر النماذج التنبؤية (الإحصاء وتعلّم الآلة وPython/R).",
       "src": [
         { "file": "datascience-f33", "page": "9-10" },
         { "file": "datascience-f02", "page": 80 }

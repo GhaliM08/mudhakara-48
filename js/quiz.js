@@ -104,7 +104,7 @@ export function mountQuiz(container, {
     }, 1000);
   }
 
-  const isEn = document.documentElement.lang === 'en';
+  const isEn = document.documentElement.lang === 'en' || !!subject?.bilingual;
   const letters = isEn ? LETTERS_EN : LETTERS;
 
   function grade(i) {
@@ -237,9 +237,11 @@ export function mountQuiz(container, {
             if (oi === q.answer) cls += ' correct';
             else if (ans === oi) cls += ' wrong';
           } else if (ans === oi) cls += ' sel';
+          const origIdx = q._map ? q._map[oi] : oi;
+          const optAr = showAr && q.optionsAr?.[origIdx] ? `<span class="opt-ar">${fmt(q.optionsAr[origIdx])}</span>` : '';
           return `<button type="button" class="${cls}" ${locked ? 'disabled' : ''} data-mcq="${i}:${oi}">
             <span class="key">${letters[oi] || oi + 1}</span>
-            <span style="flex:1">${fmt(opt)}</span>
+            <span style="flex:1">${fmt(opt)}${optAr}</span>
           </button>`;
         })
         .join('')}</div>`;
@@ -306,10 +308,11 @@ export function mountQuiz(container, {
       const sa = ans || { text: '', revealed: false, self: null };
       inputHtml = `<div class="stack">
         <textarea class="textarea" style="min-height:90px" placeholder="${esc(t('shortPlaceholder'))}" ${locked ? 'disabled' : ''} data-short="${i}">${esc(sa.text || '')}</textarea>
-        ${!sa.revealed && !locked ? `<div><button type="button" class="btn btn-soft" data-reveal="${i}">${icon('eye')} ${t('showModelAnswer')}</button></div>` : ''}
+        ${!sa.revealed && !locked ? `<div class="row"><button type="button" class="btn btn-soft" data-reveal="${i}">${icon('eye')} ${t('showModelAnswer')}</button><span class="small muted">Enter لإظهار الإجابة · Shift+Enter لسطر جديد</span></div>` : ''}
         ${sa.revealed || locked ? `<div class="note info">${icon('lightbulb')}<div>
           <span class="note-title">${t('modelAnswer')}</span>
           <div>${fmt(q.answer)}</div>
+          ${showAr && q.answerAr ? `<span class="tr">${fmt(q.answerAr)}</span>` : ''}
           ${q.keywords?.length ? `<div class="small muted" style="margin-top:6px">${t('keywords')} ${q.keywords.map((k) => `<span class="badge">${esc(k)}</span>`).join(' ')}</div>` : ''}
           ${!locked ? `<div class="row" style="margin-top:10px">
             <button type="button" class="btn btn-success btn-sm" data-self="${i}:1">${t('selfCorrect')}</button>
@@ -336,7 +339,7 @@ export function mountQuiz(container, {
 
     const canCheck = !locked && mode !== 'exam' && q.type !== 'short' && ans !== undefined && ans !== '';
 
-    return `<div class="card q-card" data-qcard="${i}">
+    return `<div class="card q-card ${isEn ? 'en-content' : ''}" data-qcard="${i}">
       <div class="q-meta">
         <span class="badge primary">${i + 1} / ${prepared.length}</span>
         <span class="badge">${typeLabel}</span>
@@ -575,6 +578,28 @@ export function mountQuiz(container, {
       const i = Number(sh.dataset.short);
       const cur = state.answers.get(i) || {};
       state.answers.set(i, { ...cur, text: sh.value });
+    }
+  });
+
+  // Press Enter to submit fill-in-the-blank or reveal short-answer model answer
+  container.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter') return;
+    const fill = e.target.closest('[data-fill]');
+    if (fill) {
+      e.preventDefault();
+      const i = Number(fill.dataset.fill);
+      state.answers.set(i, fill.value);
+      if (mode !== 'exam') checkOne(i);
+      else if (state.idx < prepared.length - 1) { state.idx++; render(); }
+      return;
+    }
+    const sh = e.target.closest('[data-short]');
+    if (sh && !e.shiftKey) {
+      e.preventDefault();
+      const i = Number(sh.dataset.short);
+      const cur = state.answers.get(i) || { text: sh.value };
+      state.answers.set(i, { ...cur, text: sh.value, revealed: true });
+      render();
     }
   });
 

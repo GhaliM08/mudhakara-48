@@ -185,7 +185,7 @@ export async function renderExams(container, query = {}) {
         mode: 'exam',
         title: examTitle,
         subject: s,
-        showAr: s.lang === 'en' && !!store.data.settings?.enTranslate,
+        showAr: (s.lang === 'en' || !!s.bilingual) && !!store.data.settings?.enTranslate,
         shuffleQuestions: cfg.shuffle,
         shuffleOptions: cfg.shuffle,
         timeLimitMin: cfg.minutes,

@@ -1,11 +1,13 @@
 {
   "id": "l13",
   "subjectId": "datascience",
-  "title": "أمن البيانات - المحاضرة 13",
+  "title": "Lecture 13: Data Security",
+  "ar": "أمن البيانات - المحاضرة 13",
   "intro": [
     {
       "type": "p",
-      "text": "تتناول هذه المحاضرة **أساسيات أمن البيانات (Foundations of Data Security)** ودوره الجوهري في **علم البيانات (Data Science)**، بدءاً من تعريف أمن البيانات ومبادئ **مثلث CIA** و**خصوصية البيانات (Data Privacy)**، وصولاً إلى التمييز بين أمن المعلومات وأمن البيانات، وحالات البيانات الثلاث، والتهديدات الشائعة، وكيفية تكامل الأمن مع علم البيانات للحفاظ على القيمة.",
+      "text": "This lecture covers the **Foundations of Data Security** and its essential role in **Data Science**, starting from defining data security, the **CIA Triad**, and **Data Privacy**, and progressing to the distinction between Information Security and Data Security, the three data states, common threats, and how security integrates with data science to preserve value.",
+      "ar": "تتناول هذه المحاضرة **أساسيات أمن البيانات (Foundations of Data Security)** ودوره الجوهري في **علم البيانات (Data Science)**، بدءاً من تعريف أمن البيانات ومبادئ **مثلث CIA** و**خصوصية البيانات (Data Privacy)**، وصولاً إلى التمييز بين أمن المعلومات وأمن البيانات، وحالات البيانات الثلاث، والتهديدات الشائعة، وكيفية تكامل الأمن مع علم البيانات للحفاظ على القيمة.",
       "src": [
         { "file": "datascience-f08", "page": "1-4" },
         { "file": "datascience-f29", "page": 1 }
@@ -14,6 +16,12 @@
     {
       "type": "list",
       "items": [
+        "Definition of Data Security, the CIA Triad (Confidentiality, Integrity, Availability), and Data Privacy.",
+        "Difference between Information Security (InfoSec) and Data Security (DataSec).",
+        "Data sources, the three data states (At Rest, In Transit, In Use), and common threats.",
+        "Integrating Data Security into Data Science: how Data Science creates value and Data Security preserves value."
+      ],
+      "itemsAr": [
         "تعريف أمن البيانات ومثلث CIA (السرية، النزاهة، التوافر) وخصوصية البيانات.",
         "الفرق بين أمن المعلومات (InfoSec) وأمن البيانات (DataSec).",
         "مصادر البيانات وحالاتها الثلاث (في حالة السكون، أثناء النقل، قيد الاستخدام) والتهديدات الشائعة.",
@@ -25,12 +33,14 @@
   "sections": [
     {
       "id": "s1",
-      "title": "مفهوم أمن البيانات ومثلث CIA وخصوصية البيانات",
+      "title": "Data Security, the CIA Triad & Data Privacy",
+      "ar": "مفهوم أمن البيانات ومثلث CIA وخصوصية البيانات",
       "blocks": [
         {
           "type": "def",
-          "term": "أمن البيانات (Data Security)",
-          "text": "حماية البيانات من **الوصول غير المصرّح به (Unauthorized Access)**، و**التلف أو التعديل (Corruption)**، و**السرقة (Theft)**.",
+          "term": "Data Security",
+          "text": "Protecting data from **Unauthorized Access**, **Corruption**, and **Theft**.",
+          "ar": "**أمن البيانات:** حماية البيانات من **الوصول غير المصرّح به (Unauthorized Access)**، و**التلف أو التعديل (Corruption)**، و**السرقة (Theft)**.",
           "src": [
             { "file": "datascience-f08", "page": "5-6" },
             { "file": "datascience-f29", "page": 1 }
@@ -39,19 +49,23 @@
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "مثلث CIA — المبادئ الأساسية لأمن البيانات (اضغط على كل مبدأ للتفاصيل)",
+          "title": "The CIA Triad — Core Principles of Data Security (Click each principle for details)",
+          "titleAr": "مثلث CIA — المبادئ الأساسية لأمن البيانات (اضغط على كل مبدأ للتفاصيل)",
           "items": [
             {
-              "label": "السرية (Confidentiality)",
-              "detail": "تضمن أن تكون المعلومات متاحة للمستخدمين المصرّح لهم فقط، وتحمي البيانات من الوصول غير المصرّح به والتسريبات (Leaks) والتجسس (Spying). مثال: تشفير السجلات الطبية بحيث لا يستطيع قراءتها إلا الأطباء."
+              "label": "Confidentiality",
+              "detail": "Ensures information is accessible only to authorized users, protecting data from unauthorized access, leaks, and spying. Example: encrypting medical records so only doctors can read them.",
+              "ar": "السرية (Confidentiality): تضمن أن تكون المعلومات متاحة للمستخدمين المصرّح لهم فقط، وتحمي البيانات من الوصول غير المصرّح به والتسريبات والتجسس. مثال: تشفير السجلات الطبية بحيث لا يستطيع قراءتها إلا الأطباء."
             },
             {
-              "label": "النزاهة / السلامة (Integrity)",
-              "detail": "تضمن أن تكون المعلومات دقيقة (Accurate) ومتسقة (Consistent) وموثوقة (Trustworthy)، وتمنع التغييرات غير المصرّح بها أو التلاعب (Tampering) أو التلف. مثال: استخدام التجزئة (Hashing) أو مجاميع التحقق (Checksums) لاكتشاف تعديل المعاملات المالية."
+              "label": "Integrity",
+              "detail": "Ensures information is accurate, consistent, and trustworthy, preventing unauthorized changes, tampering, or corruption. Example: using hashing or checksums to detect alterations in financial transactions.",
+              "ar": "النزاهة / السلامة (Integrity): تضمن أن تكون المعلومات دقيقة ومتسقة وموثوقة، وتمنع التغييرات غير المصرّح بها أو التلاعب أو التلف. مثال: استخدام التجزئة (Hashing) أو مجاميع التحقق (Checksums) لاكتشاف تعديل المعاملات المالية."
             },
             {
-              "label": "التوافر (Availability)",
-              "detail": "يضمن تمكّن المستخدمين المصرّح لهم من الوصول إلى المعلومات عند الحاجة، ويحمي من فترات التوقف (Downtime) والأعطال (Crashes) وهجمات حجب الخدمة (DoS/DDoS). مثال: أنظمة النسخ الاحتياطي السحابي (Cloud Backup) التي تُبقي بيانات الجامعة متاحة على مدار الساعة 24/7."
+              "label": "Availability",
+              "detail": "Ensures authorized users can access information whenever needed, protecting against downtime, crashes, and DoS/DDoS attacks. Example: cloud backup systems that keep university data available 24/7.",
+              "ar": "التوافر (Availability): يضمن تمكّن المستخدمين المصرّح لهم من الوصول إلى المعلومات عند الحاجة، ويحمي من فترات التوقف والأعطال وهجمات حجب الخدمة (DoS/DDoS). مثال: أنظمة النسخ الاحتياطي السحابي التي تُبقي بيانات الجامعة متاحة على مدار الساعة 24/7."
             }
           ],
           "src": [
@@ -61,9 +75,14 @@
         },
         {
           "type": "table",
-          "caption": "مقارنة مبادئ مثلث CIA وأدواتها وأمثلتها",
-          "headers": ["المبدأ", "ما يضمنه", "ما يحمي منه", "مثال من المحاضرة"],
+          "caption": "Comparison of CIA Triad Principles, Safeguards & Examples",
+          "headers": ["Principle", "What It Ensures", "What It Protects Against", "Lecture Example"],
           "rows": [
+            ["Confidentiality", "Access for authorized users only", "Unauthorized access, leaks, spying", "Encrypting medical records so only doctors can read them"],
+            ["Integrity", "Accuracy, consistency, and trustworthiness of information", "Unauthorized changes, tampering, corruption", "Hashing or Checksums to detect alteration of financial transactions"],
+            ["Availability", "Access to information when needed", "Downtime, crashes, DoS/DDoS attacks", "Cloud backup systems keeping university data available 24/7"]
+          ],
+          "rowsAr": [
             ["السرية (Confidentiality)", "الوصول للمستخدمين المصرّح لهم فقط", "الوصول غير المصرّح به، التسريبات، التجسس", "تشفير السجلات الطبية ليقرأها الأطباء فقط"],
             ["النزاهة (Integrity)", "دقة واتساق وموثوقية المعلومات", "التغييرات غير المصرّح بها، التلاعب، التلف", "التجزئة (Hashing) أو Checksums لكشف تعديل المعاملات المالية"],
             ["التوافر (Availability)", "الوصول للمعلومات عند الحاجة", "التوقف (Downtime)، الأعطال، هجمات DoS/DDoS", "أنظمة النسخ الاحتياطي السحابي لإتاحة بيانات الجامعة 24/7"]
@@ -75,8 +94,9 @@
         },
         {
           "type": "def",
-          "term": "خصوصية البيانات (Data Privacy)",
-          "text": "القدرة على تحديد **متى (When)** و**كيف (How)** و**بأي مدى (To what extent)** يتم نقل المعلومات عنا للآخرين (تعريف **ويستين Westin, 1967**). وتحمي المعلومات الشخصية والحساسة مثل الصحة والمال والهوية.",
+          "term": "Data Privacy",
+          "text": "The ability to determine **when**, **how**, and **to what extent** information about us is communicated to others (**Westin, 1967**). It protects personal and sensitive information such as health, finances, and identity.",
+          "ar": "**خصوصية البيانات:** القدرة على تحديد **متى (When)** و**كيف (How)** و**بأي مدى (To what extent)** يتم نقل المعلومات عنا للآخرين (تعريف **ويستين Westin, 1967**). وتحمي المعلومات الشخصية والحساسة مثل الصحة والمال والهوية.",
           "src": [
             { "file": "datascience-f08", "page": "9-10" },
             { "file": "datascience-f29", "page": 3 }
@@ -85,8 +105,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقطة اختبار مهمة: مثلث CIA والفرق بين الخصوصية والأمن",
-          "text": "تكرر في الاختبار النهائي التمييز بين **الخصوصية = الحقوق (Privacy = rights)** و**الأمن = أدوات الحماية (Security = protection tools)**، وكذلك ربط كل مبدأ في مثلث CIA بأداته: التشفير للسرية (C)، التجزئة ومجاميع التحقق للنزاهة (I)، والنسخ الاحتياطي ومقاومة DoS/DDoS للتوافر (A).",
+          "title": "Important Exam Point: CIA Triad & Privacy vs. Security",
+          "text": "Final exams frequently test the distinction between **Privacy = rights** and **Security = protection tools**, as well as matching each CIA principle to its tool: Encryption for Confidentiality (C), Hashing/Checksums for Integrity (I), and Backups & DoS/DDoS resilience for Availability (A).",
+          "ar": "تكرر في الاختبار النهائي التمييز بين **الخصوصية = الحقوق (Privacy = rights)** و**الأمن = أدوات الحماية (Security = protection tools)**، وكذلك ربط كل مبدأ في مثلث CIA بأداته: التشفير للسرية (C)، التجزئة ومجاميع التحقق للنزاهة (I)، والنسخ الاحتياطي ومقاومة DoS/DDoS للتوافر (A).",
           "src": [
             { "file": "datascience-f15", "page": "1-5" },
             { "file": "datascience-f29", "page": "2-3" }
@@ -99,8 +120,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي مبدأ من مبادئ مثلث CIA يُمثّله استخدام التجزئة (Hashing) أو مجاميع التحقق (Checksums) لاكتشاف تعديل المعاملات المالية؟",
+          "q": "Which CIA Triad principle is represented by using Hashing or Checksums to detect unauthorized alterations in financial transactions?",
+          "qAr": "أي مبدأ من مبادئ مثلث CIA يُمثّله استخدام التجزئة (Hashing) أو مجاميع التحقق (Checksums) لاكتشاف تعديل المعاملات المالية؟",
           "options": [
+            "Confidentiality",
+            "Integrity",
+            "Availability",
+            "Privacy"
+          ],
+          "optionsAr": [
             "السرية (Confidentiality)",
             "النزاهة (Integrity)",
             "التوافر (Availability)",
@@ -108,11 +136,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "السرية تختص بمنع الاطلاع غير المصرّح به مثل التشفير، وليس كشف التعديل.",
-            "2": "التوافر يضمن الوصول للبيانات عند الحاجة مثل النسخ الاحتياطي السحابي.",
-            "3": "الخصوصية ليست أحد أضلاع مثلث CIA."
+            "0": "Confidentiality prevents unauthorized viewing (e.g., via encryption), not detecting tampering.",
+            "2": "Availability ensures access to data when needed, such as cloud backups.",
+            "3": "Privacy is not one of the three pillars of the CIA Triad."
           },
-          "explain": "النزاهة (Integrity) تضمن دقة واتساق البيانات وتمنع التلاعب بها، ومثالها في المحاضرة استخدام التجزئة (Hashing) أو مجاميع التحقق (Checksums).",
+          "explain": "Integrity ensures data accuracy and consistency and prevents tampering; the lecture's example is using Hashing or Checksums.",
+          "explainAr": "النزاهة (Integrity) تضمن دقة واتساق البيانات وتمنع التلاعب بها، ومثالها في المحاضرة استخدام التجزئة (Hashing) أو مجاميع التحقق (Checksums).",
           "src": { "file": "datascience-f08", "page": "7-8" }
         },
         {
@@ -120,22 +149,26 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "وفقاً للمحاضرة، تمثل الخصوصية (Privacy) أدوات الحماية، بينما يمثل الأمن (Security) حقوق المستخدم.",
+          "q": "According to the lecture, Privacy represents protection tools, while Security represents user rights.",
+          "qAr": "وفقاً للمحاضرة، تمثل الخصوصية (Privacy) أدوات الحماية، بينما يمثل الأمن (Security) حقوق المستخدم.",
           "answer": false,
-          "whyWrong": "العكس هو الصحيح: الخصوصية = الحقوق (rights)، بينما الأمن = أدوات الحماية (protection tools).",
-          "explain": "تحدد المحاضرة بوضوح أن الخصوصية تعني حقوق المستخدم في التحكم ببياناته، بينما الأمن هو أدوات ووسائل الحماية.",
+          "whyWrong": "The reverse is true: Privacy = rights, whereas Security = protection tools.",
+          "explain": "The lecture clearly states that Privacy refers to user rights over their data, while Security refers to the protection tools and mechanisms.",
+          "explainAr": "تحدد المحاضرة بوضوح أن الخصوصية تعني حقوق المستخدم في التحكم ببياناته، بينما الأمن هو أدوات ووسائل الحماية.",
           "src": { "file": "datascience-f08", "page": "9-10" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "أمن المعلومات (InfoSec) مقابل أمن البيانات (DataSec)",
+      "title": "Information Security (InfoSec) vs. Data Security (DataSec)",
+      "ar": "أمن المعلومات (InfoSec) مقابل أمن البيانات (DataSec)",
       "blocks": [
         {
           "type": "def",
-          "term": "أمن المعلومات (Information Security - InfoSec)",
-          "text": "مجال واسع (Broad discipline) يغطي جميع جوانب حماية المعلومات سواء كانت رقمية أو مادية (Physical)، ويركز على حماية **الأنظمة والشبكات والأشخاص والعمليات التنظيمية** التي تتعامل مع المعلومات.",
+          "term": "Information Security (InfoSec)",
+          "text": "A **broad discipline** covering all aspects of protecting information whether digital or physical, focusing on securing **systems, networks, people, and organizational processes** that handle information.",
+          "ar": "**أمن المعلومات (InfoSec):** مجال واسع (Broad discipline) يغطي جميع جوانب حماية المعلومات سواء كانت رقمية أو مادية (Physical)، ويركز على حماية **الأنظمة والشبكات والأشخاص والعمليات التنظيمية** التي تتعامل مع المعلومات.",
           "src": [
             { "file": "datascience-f08", "page": "11-12" },
             { "file": "datascience-f29", "page": 3 }
@@ -144,6 +177,12 @@
         {
           "type": "list",
           "items": [
+            "**Cybersecurity:** Defending networks against attacks such as DDoS, Malware, and Phishing.",
+            "**Physical Security:** Securing servers, offices, and devices against unauthorized physical access.",
+            "**Policies & Governance:** Establishing security policies and training employees.",
+            "**Business Continuity & Disaster Recovery:** Ensuring operations continue during disasters."
+          ],
+          "itemsAr": [
             "**الأمن السيبراني (Cybersecurity):** الدفاع عن الشبكات ضد الهجمات مثل حجب الخدمة الموزعة (DDoS) والبرمجيات الخبيثة (Malware) والتصيد الاحتيالي (Phishing).",
             "**الأمن المادي (Physical Security):** تأمين الخوادم والمكاتب والأجهزة ضد الوصول غير المصرّح به.",
             "**السياسات والحوكمة (Policies & Governance):** وضع السياسات الأمنية وتدريب الموظفين.",
@@ -153,15 +192,18 @@
         },
         {
           "type": "example",
-          "title": "مثال على أمن المعلومات (InfoSec)",
-          "text": "تقوم شركة تأمين بتركيب جدران الحماية (Firewalls)، وكاميرات المراقبة، وتدريب الموظفين لمنع هجمات التصيد الاحتيالي وحماية سجلات العملاء.",
-          "explain": "يشمل هذا المثال البيئة الكاملة من شبكات وأمن مادي وتدريب بشري، ولذلك يندرج ضمن أمن المعلومات (InfoSec).",
+          "title": "Example of Information Security (InfoSec)",
+          "text": "An insurance company installs firewalls, surveillance cameras, and trains employees to prevent phishing attacks and protect customer records.",
+          "ar": "تقوم شركة تأمين بتركيب جدران الحماية (Firewalls)، وكاميرات المراقبة، وتدريب الموظفين لمنع هجمات التصيد الاحتيالي وحماية سجلات العملاء.",
+          "explain": "This example covers the entire ecosystem—networks, physical security, and human training—so it falls under Information Security (InfoSec).",
+          "explainAr": "يشمل هذا المثال البيئة الكاملة من شبكات وأمن مادي وتدريب بشري، ولذلك يندرج ضمن أمن المعلومات (InfoSec).",
           "src": { "file": "datascience-f08", "page": "11-12" }
         },
         {
           "type": "def",
-          "term": "أمن البيانات (Data Security - DataSec)",
-          "text": "فرع أو مجموعة فرعية من أمن المعلومات (**Subset of InfoSec**) يركز حصرياً على حماية **البيانات نفسها** في حالاتها الثلاث (في السكون، أثناء النقل، قيد الاستخدام)، ويضمن بقاءها سرية ودقيقة ومتاحة (مثلث CIA).",
+          "term": "Data Security (DataSec)",
+          "text": "A **subset of InfoSec** that focuses exclusively on protecting the **data itself** across its three states (At Rest, In Transit, In Use), ensuring it remains confidential, accurate, and available (the CIA Triad).",
+          "ar": "**أمن البيانات (DataSec):** فرع أو مجموعة فرعية من أمن المعلومات (**Subset of InfoSec**) يركز حصرياً على حماية **البيانات نفسها** في حالاتها الثلاث (في السكون، أثناء النقل، قيد الاستخدام)، ويضمن بقاءها سرية ودقيقة ومتاحة (مثلث CIA).",
           "src": [
             { "file": "datascience-f08", "page": "13-14" },
             { "file": "datascience-f29", "page": 4 }
@@ -170,6 +212,12 @@
         {
           "type": "list",
           "items": [
+            "**Encryption:** Making data unreadable without the proper keys.",
+            "**Access Control:** Restricting who can access or modify data, such as Role-Based Access Control (RBAC).",
+            "**Data Masking & Anonymization:** Hiding or modifying sensitive data for research or testing purposes.",
+            "**Backup & Recovery:** Maintaining regular copies to prevent permanent data loss."
+          ],
+          "itemsAr": [
             "**التشفير (Encryption):** جعل البيانات غير قابلة للقراءة دون المفاتيح المناسبة.",
             "**التحكم في الوصول (Access Control):** تقييد من يمكنه الوصول إلى البيانات أو تعديلها، مثل التحكم في الوصول القائم على الدور (Role-Based Access Control - RBAC).",
             "**إخفاء البيانات وإزالة الهوية (Data Masking & Anonymization):** إخفاء أو تعديل البيانات الحساسة لأغراض البحث أو الاختبار.",
@@ -179,36 +227,44 @@
         },
         {
           "type": "example",
-          "title": "مثال على أمن البيانات (DataSec)",
-          "text": "تقوم جامعة بتشفير قاعدة بيانات طلابها؛ بحيث حتى لو تم اختراق الخوادم لا يمكن قراءة السجلات دون مفاتيح التشفير.",
-          "explain": "هنا التركيز منصبّ على الأصل الأساسي وهو البيانات نفسها عبر التشفير، مما يمثل أمن البيانات (DataSec).",
+          "title": "Example of Data Security (DataSec)",
+          "text": "A university encrypts its student database so that even if the servers are breached, the records cannot be read without the encryption keys.",
+          "ar": "تقوم جامعة بتشفير قاعدة بيانات طلابها؛ بحيث حتى لو تم اختراق الخوادم لا يمكن قراءة السجلات دون مفاتيح التشفير.",
+          "explain": "Here, the focus is directly on the core asset—the data itself—via encryption, which represents Data Security (DataSec).",
+          "explainAr": "هنا التركيز منصبّ على الأصل الأساسي وهو البيانات نفسها عبر التشفير، مما يمثل أمن البيانات (DataSec).",
           "src": { "file": "datascience-f08", "page": "13-14" }
         },
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة شاملة: أمن المعلومات (InfoSec) مقابل أمن البيانات (DataSec)",
-          "columns": ["أمن المعلومات (InfoSec)", "أمن البيانات (DataSec)"],
+          "title": "Comprehensive Comparison: Information Security (InfoSec) vs. Data Security (DataSec)",
+          "titleAr": "مقارنة شاملة: أمن المعلومات (InfoSec) مقابل أمن البيانات (DataSec)",
+          "columns": ["Information Security (InfoSec)", "Data Security (DataSec)"],
           "rows": [
             {
-              "label": "التعريف",
-              "cells": ["مجال واسع يشمل الأنظمة والشبكات والأفراد والسياسات", "جزء من أمن المعلومات يركز حصرياً على البيانات نفسها"]
+              "label": "Definition",
+              "cells": ["Broad discipline covering systems, networks, people, and policies", "Subset of InfoSec focusing exclusively on the data itself"],
+              "ar": "التعريف: مجال واسع يشمل الأنظمة والشبكات والأفراد والسياسات مقابل جزء من أمن المعلومات يركز حصرياً على البيانات نفسها."
             },
             {
-              "label": "التركيز",
-              "cells": ["حماية النظام البيئي للمعلومات بأكمله", "حماية البيانات في حالة السكون وأثناء النقل وقيد الاستخدام"]
+              "label": "Focus",
+              "cells": ["Protecting the entire information ecosystem", "Protecting data At Rest, In Transit, and In Use"],
+              "ar": "التركيز: حماية النظام البيئي للمعلومات بأكمله مقابل حماية البيانات في حالة السكون وأثناء النقل وقيد الاستخدام."
             },
             {
-              "label": "النطاق",
-              "cells": ["يشمل الأمن السيبراني، الأمن المادي، الحوكمة، استعادة الكوارث", "يضمن السرية والنزاهة والتوافر (مثلث CIA)"]
+              "label": "Scope",
+              "cells": ["Includes cybersecurity, physical security, governance, disaster recovery", "Ensures Confidentiality, Integrity, and Availability (CIA Triad)"],
+              "ar": "النطاق: يشمل الأمن السيبراني والمادي والحوكمة واستعادة الكوارث مقابل ضمان مثلث CIA."
             },
             {
-              "label": "التقنيات",
-              "cells": ["جدران الحماية، سياسات الأمن، تدريب الموظفين، التحكم في الوصول المادي", "التشفير، التحكم في الوصول، إخفاء الهوية، النسخ الاحتياطي والاستعادة"]
+              "label": "Techniques",
+              "cells": ["Firewalls, security policies, employee training, physical access control", "Encryption, access control, anonymization, backup & recovery"],
+              "ar": "التقنيات: جدران الحماية والسياسات والتدريب والتحكم المادي مقابل التشفير والتحكم في الوصول وإخفاء الهوية والنسخ الاحتياطي."
             },
             {
-              "label": "مثال المستشفى",
-              "cells": ["تأمين مستشفى بجدران الحماية والكاميرات وتدريب الموظفين", "تشفير سجلات المرضى ليقرأها الأطباء المخوّلون فقط"]
+              "label": "Hospital Example",
+              "cells": ["Securing a hospital with firewalls, cameras, and staff training", "Encrypting patient records so only authorized doctors can read them"],
+              "ar": "مثال المستشفى: تأمين مستشفى بجدران الحماية والكاميرات وتدريب الموظفين مقابل تشفير سجلات المرضى للأطباء المخوّلين فقط."
             }
           ],
           "src": [
@@ -219,8 +275,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "فخ اختباري شائع",
-          "text": "أمن البيانات (DataSec) هو **جزء من** أمن المعلومات (InfoSec) وليس العكس! وقد ورد في الاختبار النهائي سؤال صح/خطأ حول ما إذا كان أمن المعلومات يركز حصرياً على حماية البيانات نفسها — والإجابة **خطأ** لأن ذلك تعريف أمن البيانات (DataSec).",
+          "title": "Common Exam Trap",
+          "text": "Data Security (DataSec) is a **subset of** Information Security (InfoSec)—not the reverse! A final exam True/False question asked whether InfoSec focuses exclusively on protecting the data itself—the answer is **False**, because that defines Data Security (DataSec).",
+          "ar": "أمن البيانات (DataSec) هو **جزء من** أمن المعلومات (InfoSec) وليس العكس! وقد ورد في الاختبار النهائي سؤال صح/خطأ حول ما إذا كان أمن المعلومات يركز حصرياً على حماية البيانات نفسها — والإجابة **خطأ** لأن ذلك تعريف أمن البيانات (DataSec).",
           "src": [
             { "file": "datascience-f15", "page": 1 },
             { "file": "datascience-f29", "page": "5-6" }
@@ -233,8 +290,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "أي مما يلي يُعد مثالاً على أمن البيانات (DataSec) وليس أمن المعلومات (InfoSec)؟",
+          "q": "Which of the following is an example of Data Security (DataSec) rather than Information Security (InfoSec)?",
+          "qAr": "أي مما يلي يُعد مثالاً على أمن البيانات (DataSec) وليس أمن المعلومات (InfoSec)؟",
           "options": [
+            "Installing surveillance cameras in a hospital",
+            "Training employees on phishing awareness",
+            "Encrypting patient records so only authorized doctors can read them",
+            "Installing firewalls for the hospital network"
+          ],
+          "optionsAr": [
             "تركيب كاميرات مراقبة في المستشفى",
             "تدريب الموظفين على الوعي الأمني ضد التصيد",
             "تشفير سجلات المرضى بحيث لا يقرأها إلا الأطباء المخوّلون",
@@ -242,11 +306,12 @@
           ],
           "answer": 2,
           "whyWrong": {
-            "0": "كاميرات المراقبة جزء من الأمن المادي ضمن InfoSec.",
-            "1": "تدريب الموظفين جزء من السياسات والحوكمة ضمن InfoSec.",
-            "3": "جدران الحماية جزء من الأمن السيبراني للشبكة ضمن InfoSec."
+            "0": "Surveillance cameras are part of physical security under InfoSec.",
+            "1": "Employee training is part of policies and governance under InfoSec.",
+            "3": "Firewalls are part of network cybersecurity under InfoSec."
           },
-          "explain": "تشفير سجلات المرضى يحمي البيانات نفسها مباشرة، وهو المثال المعتمد لأمن البيانات (DataSec) في جدول المقارنة.",
+          "explain": "Encrypting patient records directly protects the data itself and is the comparison table's example of Data Security (DataSec).",
+          "explainAr": "تشفير سجلات المرضى يحمي البيانات نفسها مباشرة، وهو المثال المعتمد لأمن البيانات (DataSec) في جدول المقارنة.",
           "src": { "file": "datascience-f08", "page": "15-18" }
         },
         {
@@ -254,21 +319,25 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "يُعد أمن البيانات (DataSec) أوسع نطاقاً من أمن المعلومات (InfoSec).",
+          "q": "Data Security (DataSec) has a broader scope than Information Security (InfoSec).",
+          "qAr": "يُعد أمن البيانات (DataSec) أوسع نطاقاً من أمن المعلومات (InfoSec).",
           "answer": false,
-          "whyWrong": "أمن البيانات (DataSec) هو مجموعة فرعية (Subset) من أمن المعلومات (InfoSec)، وليس أوسع منه.",
-          "explain": "أمن المعلومات مجال واسع يحمي البيئة بأكملها، بينما أمن البيانات جزء منه يركز حصرياً على البيانات نفسها.",
+          "whyWrong": "Data Security (DataSec) is a subset of Information Security (InfoSec), not broader than it.",
+          "explain": "InfoSec is a broad discipline protecting the entire environment, while DataSec is a subset focusing exclusively on the data itself.",
+          "explainAr": "أمن المعلومات مجال واسع يحمي البيئة بأكملها، بينما أمن البيانات جزء منه يركز حصرياً على البيانات نفسها.",
           "src": { "file": "datascience-f08", "page": "13-14" }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "مصادر البيانات وحالاتها الثلاث والتهديدات الشائعة",
+      "title": "Data Sources, the Three Data States & Common Threats",
+      "ar": "مصادر البيانات وحالاتها الثلاث والتهديدات الشائعة",
       "blocks": [
         {
           "type": "p",
-          "text": "تُظهر شريحة «بياناتك للبيع (Your Data for Sale)» أن كل تفاصيل حياتنا تقريباً — من الدخل والعمر والاهتمامات والمشتريات والموقع — يتم تتبعها وجمعها من مصادر متعددة. ويكمن **الخطر الأساسي** في أن **المستخدمين لا يسيطرون على كيفية جمع بياناتهم واستخدامها**.",
+          "text": "The slide 'Your Data for Sale' illustrates that nearly every detail of our lives—income, age, interests, purchases, and location—is tracked and collected from multiple sources. The **key risk** is that **users have no control over how their data is collected and used**.",
+          "ar": "تُظهر شريحة «بياناتك للبيع (Your Data for Sale)» أن كل تفاصيل حياتنا تقريباً — من الدخل والعمر والاهتمامات والمشتريات والموقع — يتم تتبعها وجمعها من مصادر متعددة. ويكمن **الخطر الأساسي** في أن **المستخدمين لا يسيطرون على كيفية جمع بياناتهم واستخدامها**.",
           "src": [
             { "file": "datascience-f08", "page": "19-22" },
             { "file": "datascience-f29", "page": "7-8" }
@@ -277,6 +346,11 @@
         {
           "type": "list",
           "items": [
+            "**Official, Government & Medical Sources:** Census surveys, IRS records, and medical records.",
+            "**Online Activity Logs:** Search & browsing logs, and shopping histories.",
+            "**Personal Content:** Photos, videos, and emails."
+          ],
+          "itemsAr": [
             "**مصادر رسمية وحكومية وطبية:** مسوح التعداد السكاني (Census surveys)، مصلحة الضرائب الأمريكية (IRS)، السجلات الطبية (Medical records).",
             "**سجلات النشاط الإلكتروني:** سجلات البحث والتصفح (Search & browsing logs)، وسجلات التسوق (Shopping histories).",
             "**المحتوى الشخصي:** الصور (Photos)، مقاطع الفيديو (Videos)، ورسائل البريد الإلكتروني (Emails)."
@@ -285,9 +359,32 @@
         },
         {
           "type": "table",
-          "caption": "حالات البيانات الثلاث (Data States) ومخاطرها ووسائل حمايتها",
-          "headers": ["الحالة", "المعنى", "المخاطر", "الحماية", "المثال"],
+          "caption": "The Three Data States, Their Risks & Protection Measures",
+          "headers": ["State", "Meaning", "Risks", "Protection", "Example"],
           "rows": [
+            [
+              "Data at Rest",
+              "Data stored in databases, hard drives, devices, or cloud storage",
+              "If servers or devices are breached, attackers can steal stored files",
+              "Encryption so stolen files cannot be read without the key",
+              "A university student database stored on its local server"
+            ],
+            [
+              "Data in Transit",
+              "Data moving across networks from one device to another or from a server to a user",
+              "Eavesdropping or Man-in-the-Middle (MITM) attacks",
+              "Secure communication protocols such as TLS (HTTPS) or VPNs",
+              "Sending student grades via email or logging into a university portal"
+            ],
+            [
+              "Data in Use",
+              "Data currently being processed in memory (RAM) or by an active application",
+              "Exploiting running applications to steal or alter active data",
+              "Access control, process monitoring, sandboxing, and secure environments",
+              "A healthcare analytics system processing patient data in real time"
+            ]
+          ],
+          "rowsAr": [
             [
               "البيانات في حالة السكون (Data at Rest)",
               "البيانات المخزنة في قواعد البيانات أو الأقراص الصلبة أو الأجهزة أو التخزين السحابي",
@@ -317,11 +414,17 @@
         },
         {
           "type": "h",
-          "text": "التهديدات الشائعة المرتبطة بحالات البيانات"
+          "text": "Common Threats Linked to Data States",
+          "ar": "التهديدات الشائعة المرتبطة بحالات البيانات"
         },
         {
           "type": "list",
           "items": [
+            "**Cookies:** Can be exploited to track users or hijack sessions — linked to **In Transit / In Use**.",
+            "**Server Logs:** May contain sensitive information such as IP addresses and login history — linked to **At Rest**.",
+            "**Fingerprinting:** Identifying users based on unique browser or device characteristics (**even without cookies**) — linked to **In Use**."
+          ],
+          "itemsAr": [
             "**ملفات تعريف الارتباط (Cookies):** يمكن استغلالها لتتبع المستخدمين أو سرقة الجلسات (Sessions) — ترتبط بحالة **أثناء النقل / قيد الاستخدام (In Transit / In Use)**.",
             "**سجلات الخادم (Server Logs):** قد تحتوي على معلومات حساسة مثل عناوين IP وسجل تسجيل الدخول — ترتبط بحالة **في حالة السكون (At Rest)**.",
             "**البصمة الرقمية / التبصيم (Fingerprinting):** التعرّف على المستخدمين بناءً على خصائص فريدة للمتصفح أو الجهاز (**حتى بدون الكوكيز**) — ترتبط بحالة **قيد الاستخدام (In Use)**."
@@ -334,8 +437,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "الأمن متعدد الطبقات (Multi-layered Security)",
-          "text": "تواجه كل حالة من حالات البيانات (السكون – النقل – الاستخدام) مخاطر مختلفة؛ لذلك فإن وجود **أمن متعدد الطبقات (Multi-layered Security)** أمر ضروري لحماية البيانات عبر دورة حياتها كاملة، ولا يكفي إجراء أمني واحد لحماية جميع الحالات.",
+          "title": "Multi-layered Security",
+          "text": "Each data state (At Rest, In Transit, In Use) faces different risks; therefore, **Multi-layered Security** is essential to protect data across its entire lifecycle, as no single security measure suffices for all states.",
+          "ar": "تواجه كل حالة من حالات البيانات (السكون – النقل – الاستخدام) مخاطر مختلفة؛ لذلك فإن وجود **أمن متعدد الطبقات (Multi-layered Security)** أمر ضروري لحماية البيانات عبر دورة حياتها كاملة، ولا يكفي إجراء أمني واحد لحماية جميع الحالات.",
           "src": [
             { "file": "datascience-f08", "page": "25-26" },
             { "file": "datascience-f29", "page": 9 }
@@ -348,8 +452,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "بأي حالة من حالات البيانات ترتبط سجلات الخادم (Server Logs) التي تحتوي على عناوين IP وتاريخ تسجيل الدخول؟",
+          "q": "Which data state is associated with Server Logs containing IP addresses and login histories?",
+          "qAr": "بأي حالة من حالات البيانات ترتبط سجلات الخادم (Server Logs) التي تحتوي على عناوين IP وتاريخ تسجيل الدخول؟",
           "options": [
+            "At Rest",
+            "In Transit",
+            "In Use",
+            "Not associated with any state"
+          ],
+          "optionsAr": [
             "في حالة السكون (At Rest)",
             "أثناء النقل (In Transit)",
             "قيد الاستخدام (In Use)",
@@ -357,11 +468,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "البيانات أثناء النقل يرتبط بها تهديد الكوكيز (مع In Use) والتنصّت.",
-            "2": "قيد الاستخدام يرتبط بها البصمة الرقمية (Fingerprinting) والكوكيز.",
-            "3": "تربط المحاضرة سجلات الخادم صراحةً بحالة السكون (At Rest)."
+            "1": "In Transit is associated with cookies (alongside In Use) and eavesdropping.",
+            "2": "In Use is associated with fingerprinting and cookies.",
+            "3": "The lecture explicitly links server logs to Data at Rest."
           },
-          "explain": "تُخزَّن سجلات الخادم (Server Logs) على الخادم، ولذلك تربطها المحاضرة بحالة البيانات في حالة السكون (At Rest).",
+          "explain": "Server logs are stored on the server, so the lecture associates them with Data at Rest.",
+          "explainAr": "تُخزَّن سجلات الخادم (Server Logs) على الخادم، ولذلك تربطها المحاضرة بحالة البيانات في حالة السكون (At Rest).",
           "src": { "file": "datascience-f08", "page": "25-26" }
         },
         {
@@ -369,21 +481,25 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "يُحمى نقل البيانات عبر الشبكات (Data in Transit) باستخدام بروتوكولات اتصال آمنة مثل TLS (HTTPS) أو الشبكات الافتراضية الخاصة (VPNs).",
+          "q": "Data in Transit across networks is protected using secure communication protocols such as TLS (HTTPS) or VPNs.",
+          "qAr": "يُحمى نقل البيانات عبر الشبكات (Data in Transit) باستخدام بروتوكولات اتصال آمنة مثل TLS (HTTPS) أو الشبكات الافتراضية الخاصة (VPNs).",
           "answer": true,
-          "whyWrong": "بروتوكولات TLS/HTTPS وVPNs هي الحماية الأساسية المحددة في المحاضرة للبيانات أثناء النقل ضد التنصّت وهجمات الرجل في الوسط.",
-          "explain": "صحيح، فالبيانات أثناء النقل معرّضة للتنصّت وMITM وتُحمى عبر TLS (HTTPS) أو VPNs.",
+          "whyWrong": "TLS/HTTPS and VPNs are the primary protections specified in the lecture for Data in Transit against eavesdropping and MITM attacks.",
+          "explain": "True; Data in Transit is vulnerable to eavesdropping and MITM attacks and is protected via TLS (HTTPS) or VPNs.",
+          "explainAr": "صحيح، فالبيانات أثناء النقل معرّضة للتنصّت وMITM وتُحمى عبر TLS (HTTPS) أو VPNs.",
           "src": { "file": "datascience-f08", "page": "23-24" }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "تكامل أمن البيانات في علم البيانات",
+      "title": "Integrating Data Security into Data Science",
+      "ar": "تكامل أمن البيانات في علم البيانات",
       "blocks": [
         {
           "type": "p",
-          "text": "يعتمد علم البيانات والذكاء الاصطناعي على مجموعات بيانات ضخمة وموثوقة لتدريب النماذج وتوليد الرؤى (Insights). إذا كانت هذه البيانات غير مكتملة أو تالفة أو متحيزة، فستكون التحليلات والتنبؤات غير موثوقة. وتلخص المحاضرة العلاقة بين المجالين في قاعدة ذهبية: **==علم البيانات يخلق القيمة (Creates Value)، وأمن البيانات يحافظ على القيمة (Preserves Value)==**.",
+          "text": "Data science and AI rely on massive, trustworthy datasets to train models and generate insights. If that data is incomplete, corrupted, or biased, analytics and predictions become unreliable. The lecture summarizes the relationship in a golden rule: **==Data Science Creates Value, and Data Security Preserves Value==**.",
+          "ar": "يعتمد علم البيانات والذكاء الاصطناعي على مجموعات بيانات ضخمة وموثوقة لتدريب النماذج وتوليد الرؤى (Insights). إذا كانت هذه البيانات غير مكتملة أو تالفة أو متحيزة، فستكون التحليلات والتنبؤات غير موثوقة. وتلخص المحاضرة العلاقة بين المجالين في قاعدة ذهبية: **==علم البيانات يخلق القيمة (Creates Value)، وأمن البيانات يحافظ على القيمة (Preserves Value)==**.",
           "src": [
             { "file": "datascience-f08", "page": "27-30" },
             { "file": "datascience-f29", "page": "10-11" }
@@ -392,6 +508,11 @@
         {
           "type": "list",
           "items": [
+            "**Integrity:** Security mechanisms (such as Hashes and Checksums) ensure data has not been tampered with.",
+            "**Privacy:** Security controls (such as Encryption and Anonymization) protect sensitive data from exposure.",
+            "**Trust:** When users know their data is safe, they are more willing to share it, enabling better data science."
+          ],
+          "itemsAr": [
             "**النزاهة (Integrity):** تضمن آليات الأمن (مثل القيم التجزيئية Hashes ورموز التحقق Checksums) عدم التلاعب بالبيانات.",
             "**الخصوصية (Privacy):** تحمي ضوابط الأمن (مثل التشفير Encryption وإخفاء الهوية Anonymization) البيانات الحساسة من الانكشاف.",
             "**الثقة (Trust):** عندما يعلم المستخدمون أن بياناتهم آمنة يصبحون أكثر استعداداً لمشاركتها، مما يتيح بناء علم بيانات أفضل."
@@ -400,16 +521,22 @@
         },
         {
           "type": "example",
-          "title": "أثر الأمن والثقة في التطبيقات الطبية لعلم البيانات",
-          "text": "قد يعطي نظام ذكاء اصطناعي طبي مُدرَّب على بيانات مرضى مُعدَّلة (متلاعب بها) تشخيصات خاطئة؛ وفي المقابل، يكون المرضى أكثر استعداداً للسماح باستخدام سجلاتهم الطبية في الأبحاث إذا وثقوا بأن النظام يحافظ على خصوصية بياناتهم.",
-          "explain": "يوضح المثالان كيف أن النزاهة تمنع التشخيص الخاطئ، والخصوصية تبني الثقة اللازمة لتوافر بيانات بحثية موثوقة.",
+          "title": "Impact of Security & Trust in Medical Data Science Applications",
+          "text": "A medical AI system trained on tampered patient data may produce wrong diagnoses; conversely, patients are more willing to allow their medical records to be used in research if they trust that the system safeguards their privacy.",
+          "ar": "قد يعطي نظام ذكاء اصطناعي طبي مُدرَّب على بيانات مرضى مُعدَّلة (متلاعب بها) تشخيصات خاطئة؛ وفي المقابل، يكون المرضى أكثر استعداداً للسماح باستخدام سجلاتهم الطبية في الأبحاث إذا وثقوا بأن النظام يحافظ على خصوصية بياناتهم.",
+          "explain": "Both examples show how integrity prevents misdiagnosis and privacy builds the trust needed for reliable research data.",
+          "explainAr": "يوضح المثالان كيف أن النزاهة تمنع التشخيص الخاطئ، والخصوصية تبني الثقة اللازمة لتوافر بيانات بحثية موثوقة.",
           "src": { "file": "datascience-f08", "page": "29-30" }
         },
         {
           "type": "table",
-          "caption": "أثر وجود أو غياب أمن البيانات على القيمة في علم البيانات",
-          "headers": ["الوضع", "مصير القيمة", "النتائج المذكورة في المحاضرة"],
+          "caption": "Impact of Data Security (With vs. Without) on Value in Data Science",
+          "headers": ["Scenario", "Outcome for Value", "Consequences Mentioned in the Lecture"],
           "rows": [
+            ["Without Data Security", "Value is destroyed", "Loss of trust, financial damage, biased AI"],
+            ["With Data Security", "Value is sustainable", "Innovation + Compliance + Trust"]
+          ],
+          "rowsAr": [
             ["بدون أمن البيانات (Without Security)", "تُدمَّر القيمة (Value is destroyed)", "فقدان الثقة (Loss of trust)، خسائر مالية (Financial damage)، ذكاء اصطناعي متحيز (Biased AI)"],
             ["مع أمن البيانات (With Security)", "قيمة مستدامة (Value is sustainable)", "الابتكار (Innovation) + الامتثال (Compliance) + الثقة (Trust)"]
           ],
@@ -421,8 +548,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "تنبّه للتمييز في الاختبار",
-          "text": "احفظ الاتجاه بدقة دون عكسه: **علم البيانات ← يخلق القيمة (Creates)**، **أمن البيانات ← يحافظ على القيمة (Preserves)**. وعناصر القيمة المستدامة مع الأمن ثلاثة: **الابتكار + الامتثال + الثقة**.",
+          "title": "Exam Distinction to Remember",
+          "text": "Memorize the direction accurately without reversing it: **Data Science → Creates Value**, **Data Security → Preserves Value**. The three pillars of sustainable value with security are: **Innovation + Compliance + Trust**.",
+          "ar": "احفظ الاتجاه بدقة دون عكسه: **علم البيانات ← يخلق القيمة (Creates)**، **أمن البيانات ← يحافظ على القيمة (Preserves)**. وعناصر القيمة المستدامة مع الأمن ثلاثة: **الابتكار + الامتثال + الثقة**.",
           "src": { "file": "datascience-f29", "page": "10-11" }
         }
       ],
@@ -432,8 +560,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "مع وجود أمن البيانات، تصبح القيمة في علم البيانات مستدامة من خلال:",
+          "q": "With data security in place, value in data science becomes sustainable through:",
+          "qAr": "مع وجود أمن البيانات، تصبح القيمة في علم البيانات مستدامة من خلال:",
           "options": [
+            "Loss of trust and financial damage",
+            "Innovation, Compliance, and Trust",
+            "Reducing data sharing only",
+            "Biased AI"
+          ],
+          "optionsAr": [
             "فقدان الثقة والخسائر المالية",
             "الابتكار والامتثال والثقة (Innovation, Compliance, Trust)",
             "تقليل مشاركة البيانات فقط",
@@ -441,11 +576,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "فقدان الثقة والخسائر المالية من نتائج غياب الأمن.",
-            "2": "وجود الأمن يزيد الثقة ويشجع على مشاركة البيانات، لا يقللها.",
-            "3": "الذكاء الاصطناعي المتحيز من نتائج غياب الأمن."
+            "0": "Loss of trust and financial damage are outcomes of lacking security.",
+            "2": "Security increases trust and encourages data sharing rather than reducing it.",
+            "3": "Biased AI is a consequence of lacking security."
           },
-          "explain": "تنص المحاضرة على أن القيمة تصبح مستدامة مع الأمن عبر ثلاثة عناصر: الابتكار (Innovation) والامتثال (Compliance) والثقة (Trust).",
+          "explain": "The lecture states that with security, value becomes sustainable through three elements: Innovation, Compliance, and Trust.",
+          "explainAr": "تنص المحاضرة على أن القيمة تصبح مستدامة مع الأمن عبر ثلاثة عناصر: الابتكار (Innovation) والامتثال (Compliance) والثقة (Trust).",
           "src": { "file": "datascience-f08", "page": "29-30" }
         },
         {
@@ -453,10 +589,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "قد يؤدي تدريب ذكاء اصطناعي طبي على بيانات مرضى تم التلاعب بها إلى تقديم تشخيصات خاطئة.",
+          "q": "Training a medical AI system on tampered patient data can lead to incorrect diagnoses.",
+          "qAr": "قد يؤدي تدريب ذكاء اصطناعي طبي على بيانات مرضى تم التلاعب بها إلى تقديم تشخيصات خاطئة.",
           "answer": true,
-          "whyWrong": "البيانات التالفة أو المتلاعب بها تؤدي مباشرة إلى نماذج وتنبؤات غير موثوقة وتشخيصات خاطئة.",
-          "explain": "صحيح، وهذا هو المثال الصريح في المحاضرة على أهمية نزاهة البيانات في علم البيانات.",
+          "whyWrong": "Corrupted or tampered data directly results in unreliable models, predictions, and wrong diagnoses.",
+          "explain": "True; this is the explicit lecture example illustrating the importance of data integrity in data science.",
+          "explainAr": "صحيح، وهذا هو المثال الصريح في المحاضرة على أهمية نزاهة البيانات في علم البيانات.",
           "src": { "file": "datascience-f08", "page": "29-30" }
         }
       ]
@@ -465,7 +603,8 @@
   "summary": [
     {
       "type": "p",
-      "text": "تُعد حماية البيانات ركيزة أساسية لنجاح علم البيانات؛ فهي تحفظ سرية البيانات ونزاهتها وتوافرها عبر جميع حالاتها (في السكون وأثناء النقل وقيد الاستخدام) باستخدام أمن متعدد الطبقات.",
+      "text": "Data protection is a cornerstone of successful data science; it safeguards the confidentiality, integrity, and availability of data across all three states (At Rest, In Transit, In Use) through multi-layered security.",
+      "ar": "تُعد حماية البيانات ركيزة أساسية لنجاح علم البيانات؛ فهي تحفظ سرية البيانات ونزاهتها وتوافرها عبر جميع حالاتها (في السكون وأثناء النقل وقيد الاستخدام) باستخدام أمن متعدد الطبقات.",
       "src": [
         { "file": "datascience-f08", "page": "25-32" },
         { "file": "datascience-f29", "page": 12 }
@@ -474,6 +613,11 @@
     {
       "type": "list",
       "items": [
+        "**Data Security (DataSec):** Protects Confidentiality, Integrity, and Availability (CIA Triad); it is a subset of InfoSec focusing on the data itself.",
+        "**Data Privacy:** User rights to control how their personal information is shared (Westin, 1967).",
+        "**Integration:** Data Science creates value, and Data Security preserves it so it remains sustainable (Innovation + Compliance + Trust)."
+      ],
+      "itemsAr": [
         "**أمن البيانات (Data Security):** حماية السرية والنزاهة والتوافر (مثلث CIA)، وهو فرع من أمن المعلومات يركز على البيانات نفسها.",
         "**خصوصية البيانات (Data Privacy):** حقوق المستخدم في التحكم بكيفية مشاركة بياناته الشخصية (Westin, 1967).",
         "**التكامل:** علم البيانات يخلق القيمة، وأمن البيانات يحافظ عليها لتصبح مستدامة (ابتكار + امتثال + ثقة)."
@@ -483,69 +627,83 @@
   ],
   "glossary": [
     {
-      "term": "Data Security (أمن البيانات - DataSec)",
-      "def": "فرع من أمن المعلومات يركز حصرياً على حماية البيانات نفسها من الوصول غير المصرّح به والتلف والسرقة في حالاتها الثلاث (السكون، النقل، الاستخدام).",
+      "term": "Data Security (DataSec)",
+      "def": "A subset of Information Security focused exclusively on protecting the data itself from unauthorized access, corruption, and theft across its three states (At Rest, In Transit, In Use).",
+      "ar": "أمن البيانات (DataSec): فرع من أمن المعلومات يركز حصرياً على حماية البيانات نفسها من الوصول غير المصرّح به والتلف والسرقة في حالاتها الثلاث (السكون، النقل، الاستخدام).",
       "src": { "file": "datascience-f08", "page": "5-14" }
     },
     {
-      "term": "CIA Triad (مثلث CIA)",
-      "def": "المبادئ الأساسية الثلاثة لأمن البيانات: السرية (Confidentiality)، والنزاهة (Integrity)، والتوافر (Availability).",
+      "term": "CIA Triad",
+      "def": "The three core principles of data security: Confidentiality, Integrity, and Availability.",
+      "ar": "مثلث CIA: المبادئ الأساسية الثلاثة لأمن البيانات: السرية (Confidentiality)، والنزاهة (Integrity)، والتوافر (Availability).",
       "src": { "file": "datascience-f08", "page": "5-8" }
     },
     {
-      "term": "Confidentiality (السرية)",
-      "def": "مبدأ يضمن إتاحة المعلومات للمستخدمين المصرّح لهم فقط وحمايتها من التسريبات والتجسس (مثل التشفير).",
+      "term": "Confidentiality",
+      "def": "A principle ensuring information is accessible only to authorized users and protected from leaks and spying (e.g., via encryption).",
+      "ar": "السرية: مبدأ يضمن إتاحة المعلومات للمستخدمين المصرّح لهم فقط وحمايتها من التسريبات والتجسس (مثل التشفير).",
       "src": { "file": "datascience-f08", "page": "7-8" }
     },
     {
-      "term": "Integrity (النزاهة / السلامة)",
-      "def": "مبدأ يضمن دقة المعلومات واتساقها وموثوقيتها ومنع التلاعب بها (مثل التجزئة Hashing ومجاميع التحقق Checksums).",
+      "term": "Integrity",
+      "def": "A principle ensuring information is accurate, consistent, and trustworthy, and preventing tampering (e.g., via hashing and checksums).",
+      "ar": "النزاهة / السلامة: مبدأ يضمن دقة المعلومات واتساقها وموثوقيتها ومنع التلاعب بها (مثل التجزئة Hashing ومجاميع التحقق Checksums).",
       "src": { "file": "datascience-f08", "page": "7-8" }
     },
     {
-      "term": "Availability (التوافر)",
-      "def": "مبدأ يضمن وصول المستخدمين المصرّح لهم إلى المعلومات عند الحاجة وحمايتها من التوقف والأعطال وهجمات DoS/DDoS.",
+      "term": "Availability",
+      "def": "A principle ensuring authorized users can access information when needed, protecting against downtime, crashes, and DoS/DDoS attacks.",
+      "ar": "التوافر: مبدأ يضمن وصول المستخدمين المصرّح لهم إلى المعلومات عند الحاجة وحمايتها من التوقف والأعطال وهجمات DoS/DDoS.",
       "src": { "file": "datascience-f08", "page": "7-8" }
     },
     {
-      "term": "Data Privacy (خصوصية البيانات)",
-      "def": "قدرة الفرد على تحديد متى وكيف وبأي مدى تُنقل المعلومات عنه (Westin, 1967)؛ وتمثل الحقوق مقارنةً بالأمن الذي يمثل أدوات الحماية.",
+      "term": "Data Privacy",
+      "def": "An individual's ability to determine when, how, and to what extent information about them is shared (Westin, 1967); represents rights, whereas security represents protection tools.",
+      "ar": "خصوصية البيانات: قدرة الفرد على تحديد متى وكيف وبأي مدى تُنقل المعلومات عنه (Westin, 1967)؛ وتمثل الحقوق مقارنةً بالأمن الذي يمثل أدوات الحماية.",
       "src": { "file": "datascience-f08", "page": "9-10" }
     },
     {
-      "term": "Information Security (أمن المعلومات - InfoSec)",
-      "def": "مجال واسع يغطي حماية المعلومات رقمياً ومادياً، بما يشمل الأنظمة والشبكات والأشخاص والعمليات التنظيمية.",
+      "term": "Information Security (InfoSec)",
+      "def": "A broad discipline covering the protection of digital and physical information, including systems, networks, people, and organizational processes.",
+      "ar": "أمن المعلومات (InfoSec): مجال واسع يغطي حماية المعلومات رقمياً ومادياً، بما يشمل الأنظمة والشبكات والأشخاص والعمليات التنظيمية.",
       "src": { "file": "datascience-f08", "page": "11-12" }
     },
     {
-      "term": "Fingerprinting (البصمة الرقمية / التبصيم)",
-      "def": "تهديد في حالة البيانات قيد الاستخدام يحدد هوية المستخدمين بناءً على خصائص فريدة للمتصفح أو الجهاز حتى دون استخدام ملفات الكوكيز.",
+      "term": "Fingerprinting",
+      "def": "A Data in Use threat that identifies users based on unique browser or device characteristics even without cookies.",
+      "ar": "البصمة الرقمية / التبصيم: تهديد في حالة البيانات قيد الاستخدام يحدد هوية المستخدمين بناءً على خصائص فريدة للمتصفح أو الجهاز حتى دون استخدام ملفات الكوكيز.",
       "src": { "file": "datascience-f08", "page": "25-26" }
     }
   ],
   "dontForget": [
     {
-      "text": "مثلث CIA يعني: السرية (Confidentiality) والنزاهة (Integrity) والتوافر (Availability) — اربط التشفير بالسرية، والـ Hashing/Checksums بالنزاهة، والنسخ الاحتياطي ومقاومة DDoS بالتوافر.",
+      "text": "The CIA Triad stands for Confidentiality, Integrity, and Availability — link Encryption to Confidentiality, Hashing/Checksums to Integrity, and Backups & DDoS resilience to Availability.",
+      "ar": "مثلث CIA يعني: السرية (Confidentiality) والنزاهة (Integrity) والتوافر (Availability) — اربط التشفير بالسرية، والـ Hashing/Checksums بالنزاهة، والنسخ الاحتياطي ومقاومة DDoS بالتوافر.",
       "src": { "file": "datascience-f29", "page": "1-2" }
     },
     {
-      "text": "الخصوصية (Privacy) = الحقوق (تعريف Westin عام 1967)، بينما الأمن (Security) = أدوات الحماية.",
+      "text": "Privacy = rights (Westin, 1967), whereas Security = protection tools.",
+      "ar": "الخصوصية (Privacy) = الحقوق (تعريف Westin عام 1967)، بينما الأمن (Security) = أدوات الحماية.",
       "src": { "file": "datascience-f29", "page": 3 }
     },
     {
-      "text": "أمن البيانات (DataSec) جزء (Subset) من أمن المعلومات (InfoSec) وليس العكس؛ InfoSec يحمي البيئة الكاملة (أنظمة، شبكات، كاميرات، تدريب) وDataSec يحمي البيانات نفسها.",
+      "text": "Data Security (DataSec) is a subset of Information Security (InfoSec), not the reverse; InfoSec protects the whole ecosystem (systems, networks, cameras, training) while DataSec protects the data itself.",
+      "ar": "أمن البيانات (DataSec) جزء (Subset) من أمن المعلومات (InfoSec) وليس العكس؛ InfoSec يحمي البيئة الكاملة (أنظمة، شبكات، كاميرات، تدريب) وDataSec يحمي البيانات نفسها.",
       "src": { "file": "datascience-f29", "page": "5-6" }
     },
     {
-      "text": "البيانات في حالة السكون تُحمى بالتشفير، وأثناء النقل بـ TLS (HTTPS) أو VPN، وقيد الاستخدام بالتحكم في الوصول والمراقبة والعزل (Sandboxing).",
+      "text": "Data at Rest is protected by Encryption, Data in Transit by TLS (HTTPS) or VPN, and Data in Use by access control, process monitoring, and sandboxing.",
+      "ar": "البيانات في حالة السكون تُحمى بالتشفير، وأثناء النقل بـ TLS (HTTPS) أو VPN، وقيد الاستخدام بالتحكم في الوصول والمراقبة والعزل (Sandboxing).",
       "src": { "file": "datascience-f29", "page": "8-9" }
     },
     {
-      "text": "سجلات الخادم (Server Logs) ترتبط بحالة السكون (At Rest)، والكوكيز بحالتي النقل والاستخدام، والبصمة الرقمية (Fingerprinting) بحالة الاستخدام وتعمل حتى بدون كوكيز.",
+      "text": "Server Logs are linked to At Rest, Cookies to In Transit / In Use, and Fingerprinting to In Use (working even without cookies).",
+      "ar": "سجلات الخادم (Server Logs) ترتبط بحالة السكون (At Rest)، والكوكيز بحالتي النقل والاستخدام، والبصمة الرقمية (Fingerprinting) بحالة الاستخدام وتعمل حتى بدون كوكيز.",
       "src": { "file": "datascience-f29", "page": 9 }
     },
     {
-      "text": "علم البيانات يخلق القيمة (Creates Value)، وأمن البيانات يحافظ عليها (Preserves Value) لتحقيق الاستدامة (الابتكار + الامتثال + الثقة).",
+      "text": "Data Science creates value, and Data Security preserves value to make it sustainable (Innovation + Compliance + Trust).",
+      "ar": "علم البيانات يخلق القيمة (Creates Value)، وأمن البيانات يحافظ عليها (Preserves Value) لتحقيق الاستدامة (الابتكار + الامتثال + الثقة).",
       "src": { "file": "datascience-f29", "page": "10-11" }
     }
   ],
@@ -556,8 +714,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "إلى ماذا يرمز مثلث CIA (CIA Triad)؟",
+      "q": "What does the CIA Triad stand for?",
+      "qAr": "إلى ماذا يرمز مثلث CIA (CIA Triad)؟",
       "options": [
+        "Confidentiality, Integrity, Availability",
+        "Control, Inspection, Authorization",
+        "Confidentiality, Identification, Access",
+        "Integrity, Authorization, Analysis"
+      ],
+      "optionsAr": [
         "السرية، النزاهة، التوافر (Confidentiality, Integrity, Availability)",
         "التحكم، التفتيش، التفويض (Control, Inspection, Authorization)",
         "السرية، التعريف، الوصول (Confidentiality, Identification, Access)",
@@ -565,11 +730,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "ليست هذه المبادئ الثلاثة لمثلث أمن البيانات.",
-        "2": "حرف I يرمز للنزاهة (Integrity) وA للتوافر (Availability).",
-        "3": "حرف C يرمز للسرية (Confidentiality) وليس التحليل."
+        "1": "These are not the three principles of the data security triad.",
+        "2": "I stands for Integrity and A stands for Availability.",
+        "3": "C stands for Confidentiality, not Analysis."
       },
-      "explain": "يرمز مثلث CIA إلى المبادئ الأساسية الثلاثة لأمن البيانات: Confidentiality (السرية)، Integrity (النزاهة)، Availability (التوافر).",
+      "explain": "The CIA Triad stands for the three core principles of data security: Confidentiality, Integrity, and Availability.",
+      "explainAr": "يرمز مثلث CIA إلى المبادئ الأساسية الثلاثة لأمن البيانات: Confidentiality (السرية)، Integrity (النزاهة)، Availability (التوافر).",
       "src": [
         { "file": "datascience-f15", "page": "4-5" },
         { "file": "datascience-f08", "page": "5-8" }
@@ -581,8 +747,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "تُسمى البيانات التي يتم نقلها عبر الشبكات من جهاز إلى آخر أو من خادم إلى مستخدم:",
+      "q": "Data being transferred across networks from one device to another or from a server to a user is called:",
+      "qAr": "تُسمى البيانات التي يتم نقلها عبر الشبكات من جهاز إلى آخر أو من خادم إلى مستخدم:",
       "options": [
+        "Data at Rest",
+        "Data in Transit",
+        "Data in Use",
+        "All of the above"
+      ],
+      "optionsAr": [
         "البيانات في حالة السكون (Data at Rest)",
         "البيانات أثناء النقل (Data in Transit)",
         "البيانات قيد الاستخدام (Data in Use)",
@@ -590,11 +763,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "البيانات في حالة السكون هي البيانات المخزنة في قواعد البيانات أو الأقراص أو السحابة.",
-        "2": "البيانات قيد الاستخدام هي البيانات التي تُعالَج حالياً في الذاكرة RAM أو تطبيق.",
-        "3": "كل حالة تصف وضعاً مختلفاً للبيانات."
+        "0": "Data at Rest is stored in databases, disks, or the cloud.",
+        "2": "Data in Use is actively being processed in RAM or an application.",
+        "3": "Each state describes a distinct condition of data."
       },
-      "explain": "البيانات أثناء النقل (Data in Transit) هي البيانات المنتقلة عبر الشبكات، وتُحمى ببروتوكولات مثل TLS (HTTPS) أو VPN.",
+      "explain": "Data in Transit refers to data moving across networks and is protected by protocols such as TLS (HTTPS) or VPN.",
+      "explainAr": "البيانات أثناء النقل (Data in Transit) هي البيانات المنتقلة عبر الشبكات، وتُحمى ببروتوكولات مثل TLS (HTTPS) أو VPN.",
       "src": [
         { "file": "datascience-f15", "page": 5 },
         { "file": "datascience-f08", "page": "23-24" }
@@ -606,8 +780,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "أي مبدأ من مبادئ مثلث CIA يضمن تمكّن المستخدمين المصرّح لهم من الوصول إلى المعلومات عند الحاجة؟",
+      "q": "Which CIA Triad principle ensures that authorized users can access information whenever needed?",
+      "qAr": "أي مبدأ من مبادئ مثلث CIA يضمن تمكّن المستخدمين المصرّح لهم من الوصول إلى المعلومات عند الحاجة؟",
       "options": [
+        "Confidentiality",
+        "Integrity",
+        "Availability",
+        "All of the above"
+      ],
+      "optionsAr": [
         "السرية (Confidentiality)",
         "النزاهة (Integrity)",
         "التوافر (Availability)",
@@ -615,11 +796,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "السرية تمنع الوصول غير المصرّح به والتجسس.",
-        "1": "النزاهة تضمن دقة البيانات وعدم التلاعب بها.",
-        "3": "المبدأ المختص بالوصول وقت الحاجة هو التوافر فقط."
+        "0": "Confidentiality prevents unauthorized access and spying.",
+        "1": "Integrity ensures data accuracy and prevents tampering.",
+        "3": "Only Availability specifically ensures access when needed."
       },
-      "explain": "التوافر (Availability) يضمن إتاحة المعلومات للمستخدمين المخوّلين وقت الحاجة ويحمي من الأعطال وهجمات DoS/DDoS.",
+      "explain": "Availability ensures authorized users have access to information when needed and protects against crashes and DoS/DDoS attacks.",
+      "explainAr": "التوافر (Availability) يضمن إتاحة المعلومات للمستخدمين المخوّلين وقت الحاجة ويحمي من الأعطال وهجمات DoS/DDoS.",
       "src": [
         { "file": "datascience-f15", "page": 5 },
         { "file": "datascience-f08", "page": "7-8" }
@@ -631,10 +813,12 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "exam",
-      "q": "يركز أمن المعلومات (Information Security) حصرياً على حماية البيانات نفسها فقط.",
+      "q": "Information Security focuses exclusively on protecting the data itself.",
+      "qAr": "يركز أمن المعلومات (Information Security) حصرياً على حماية البيانات نفسها فقط.",
       "answer": false,
-      "whyWrong": "هذا تعريف أمن البيانات (Data Security)، أما أمن المعلومات (InfoSec) فهو مجال واسع يشمل الأنظمة والشبكات والأفراد والسياسات والأمن المادي.",
-      "explain": "العبارة خاطئة؛ أمن البيانات (DataSec) هو الذي يركز حصرياً على البيانات نفسها، بينما أمن المعلومات (InfoSec) يحمي بيئة المعلومات بأكملها.",
+      "whyWrong": "That is the definition of Data Security; Information Security (InfoSec) is a broad discipline covering systems, networks, people, policies, and physical security.",
+      "explain": "False; Data Security (DataSec) focuses exclusively on the data itself, while Information Security (InfoSec) protects the entire information ecosystem.",
+      "explainAr": "العبارة خاطئة؛ أمن البيانات (DataSec) هو الذي يركز حصرياً على البيانات نفسها، بينما أمن المعلومات (InfoSec) يحمي بيئة المعلومات بأكملها.",
       "src": [
         { "file": "datascience-f15", "page": 1 },
         { "file": "datascience-f08", "page": "11-16" }
@@ -646,10 +830,12 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "exam",
-      "q": "تُعرَّف خصوصية البيانات (Data Privacy) بأنها حماية البيانات من الوصول غير المصرّح به والتلف والسرقة.",
+      "q": "Data Privacy is defined as protecting data from unauthorized access, corruption, and theft.",
+      "qAr": "تُعرَّف خصوصية البيانات (Data Privacy) بأنها حماية البيانات من الوصول غير المصرّح به والتلف والسرقة.",
       "answer": false,
-      "whyWrong": "حماية البيانات من الوصول غير المصرّح به والتلف والسرقة هو تعريف أمن البيانات (Data Security)، وليس خصوصية البيانات.",
-      "explain": "العبارة خاطئة؛ خصوصية البيانات هي حق الفرد في تحديد متى وكيف وبأي مدى تُشارك معلوماته (Westin, 1967)، أما التعريف المذكور فهو لأمن البيانات.",
+      "whyWrong": "Protecting data from unauthorized access, corruption, and theft is the definition of Data Security, not Data Privacy.",
+      "explain": "False; Data Privacy is an individual's right to determine when, how, and to what extent their information is shared (Westin, 1967), whereas the stated definition belongs to Data Security.",
+      "explainAr": "العبارة خاطئة؛ خصوصية البيانات هي حق الفرد في تحديد متى وكيف وبأي مدى تُشارك معلوماته (Westin, 1967)، أما التعريف المذكور فهو لأمن البيانات.",
       "src": [
         { "file": "datascience-f15", "page": 1 },
         { "file": "datascience-f08", "page": "5-10" }
@@ -660,8 +846,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "ما الخطر الأساسي المذكور في المحاضرة بشأن مصادر البيانات (مثل سجلات البحث والتصفح والتسوق والسجلات الطبية)؟",
+      "q": "What is the key risk mentioned in the lecture regarding data sources (such as search logs, browsing histories, shopping histories, and medical records)?",
+      "qAr": "ما الخطر الأساسي المذكور في المحاضرة بشأن مصادر البيانات (مثل سجلات البحث والتصفح والتسوق والسجلات الطبية)؟",
       "options": [
+        "The volume of data is very small",
+        "The data is always incorrect",
+        "Users have no control over how their data is collected and used",
+        "Only governments collect data"
+      ],
+      "optionsAr": [
         "حجم البيانات صغير جداً",
         "البيانات دائماً غير صحيحة",
         "المستخدمون لا يسيطرون على كيفية جمع بياناتهم واستخدامها",
@@ -669,11 +862,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "البيانات ضخمة ومتنوعة وليست صغيرة.",
-        "1": "لم تذكر المحاضرة أن البيانات دائماً غير صحيحة.",
-        "3": "تُجمع البيانات أيضاً من التسوق والبحث والتصفح والشركات الخاصة."
+        "0": "The data is massive and diverse, not small.",
+        "1": "The lecture does not state that the data is always incorrect.",
+        "3": "Data is also collected from shopping, search, browsing, and private companies."
       },
-      "explain": "تحدد شريحة مصادر البيانات أن الخطر الرئيسي هو أن المستخدمين لا يتحكمون في طريقة جمع بياناتهم واستخدامها.",
+      "explain": "The data sources slide identifies the main risk as users having no control over how their data is collected and used.",
+      "explainAr": "تحدد شريحة مصادر البيانات أن الخطر الرئيسي هو أن المستخدمين لا يتحكمون في طريقة جمع بياناتهم واستخدامها.",
       "src": [
         { "file": "datascience-f08", "page": "21-22" },
         { "file": "datascience-f29", "page": 15 }
@@ -684,8 +878,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "تقوم شركة تأمين بتركيب جدران حماية وكاميرات مراقبة وتدريب موظفيها ضد هجمات التصيد؛ يُعد هذا مثالاً على:",
+      "q": "An insurance company installs firewalls, surveillance cameras, and trains its employees against phishing attacks. This is an example of:",
+      "qAr": "تقوم شركة تأمين بتركيب جدران حماية وكاميرات مراقبة وتدريب موظفيها ضد هجمات التصيد؛ يُعد هذا مثالاً على:",
       "options": [
+        "Data Security",
+        "Information Security",
+        "Data in Use",
+        "Fingerprinting"
+      ],
+      "optionsAr": [
         "أمن البيانات (Data Security)",
         "أمن المعلومات (Information Security)",
         "البيانات قيد الاستخدام (Data in Use)",
@@ -693,11 +894,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "أمن البيانات يركز على البيانات نفسها مثل التشفير وإخفاء الهوية.",
-        "2": "البيانات قيد الاستخدام حالة للبيانات في الذاكرة وليست منظومة حماية مادية وبشرية.",
-        "3": "البصمة الرقمية تهديد لتتبع المستخدمين وليست وسيلة حماية."
+        "0": "Data Security focuses on the data itself, such as encryption and anonymization.",
+        "2": "Data in Use is a data state in memory, not a physical and human protection framework.",
+        "3": "Fingerprinting is a user-tracking threat, not a protection measure."
       },
-      "explain": "تركيب جدران الحماية والكاميرات وتدريب الموظفين يحمي البيئة الكاملة، وهو المثال المباشر لأمن المعلومات (InfoSec) في المحاضرة.",
+      "explain": "Installing firewalls, cameras, and training staff protects the entire ecosystem, which is the lecture's direct example of Information Security (InfoSec).",
+      "explainAr": "تركيب جدران الحماية والكاميرات وتدريب الموظفين يحمي البيئة الكاملة، وهو المثال المباشر لأمن المعلومات (InfoSec) في المحاضرة.",
       "src": [
         { "file": "datascience-f08", "page": "11-12" },
         { "file": "datascience-f29", "page": 14 }
@@ -708,10 +910,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "recall",
-      "q": "تحتاج تقنية البصمة الرقمية (Fingerprinting) إلى وجود ملفات تعريف الارتباط (Cookies) للتعرف على المستخدمين.",
+      "q": "Fingerprinting requires cookies to be present in order to identify users.",
+      "qAr": "تحتاج تقنية البصمة الرقمية (Fingerprinting) إلى وجود ملفات تعريف الارتباط (Cookies) للتعرف على المستخدمين.",
       "answer": false,
-      "whyWrong": "البصمة الرقمية تتعرف على المستخدم من الخصائص الفريدة للمتصفح أو الجهاز حتى بدون وجود ملفات الكوكيز.",
-      "explain": "العبارة خاطئة؛ تذكر المحاضرة صراحةً أن التبصيم يحدد هوية المستخدمين بناءً على خصائص المتصفح أو الجهاز حتى بدون الكوكيز.",
+      "whyWrong": "Fingerprinting identifies users from unique browser or device characteristics even without cookies.",
+      "explain": "False; the lecture explicitly states that fingerprinting identifies users based on browser or device traits even without cookies.",
+      "explainAr": "العبارة خاطئة؛ تذكر المحاضرة صراحةً أن التبصيم يحدد هوية المستخدمين بناءً على خصائص المتصفح أو الجهاز حتى بدون الكوكيز.",
       "src": [
         { "file": "datascience-f08", "page": "25-26" },
         { "file": "datascience-f29", "page": 16 }
@@ -722,9 +926,11 @@
       "type": "fill",
       "difficulty": 1,
       "skill": "recall",
-      "q": "وفقاً لمثلث CIA، يُسمى المبدأ الذي يضمن دقة المعلومات واتساقها وموثوقيتها ومنع التلاعب بها بمبدأ ____.",
-      "answers": ["النزاهة", "السلامة", "Integrity", "النزاهة (Integrity)", "السلامة (Integrity)"],
-      "explain": "النزاهة أو السلامة (Integrity) هي الضلع الثاني في مثلث CIA وتمنع التغييرات غير المصرّح بها أو التلف.",
+      "q": "In the CIA Triad, the principle that ensures information is accurate, consistent, trustworthy, and protected from tampering is called ____.",
+      "qAr": "وفقاً لمثلث CIA، يُسمى المبدأ الذي يضمن دقة المعلومات واتساقها وموثوقيتها ومنع التلاعب بها بمبدأ ____.",
+      "answers": ["Integrity", "data integrity"],
+      "explain": "Integrity is the second pillar of the CIA Triad and prevents unauthorized changes or corruption.",
+      "explainAr": "النزاهة أو السلامة (Integrity) هي الضلع الثاني في مثلث CIA وتمنع التغييرات غير المصرّح بها أو التلف.",
       "src": { "file": "datascience-f08", "page": "7-8" }
     },
     {
@@ -732,9 +938,11 @@
       "type": "fill",
       "difficulty": 1,
       "skill": "recall",
-      "q": "في تكامل أمن البيانات مع علم البيانات: علم البيانات يخلق القيمة، بينما أمن البيانات ____ القيمة.",
-      "answers": ["يحافظ على", "يحفظ", "preserves", "يحمي"],
-      "explain": "القاعدة الأساسية في المحاضرة هي: Data Science creates value and Data Security preserves value.",
+      "q": "In integrating data security with data science: Data Science creates value, while Data Security ____ value.",
+      "qAr": "في تكامل أمن البيانات مع علم البيانات: علم البيانات يخلق القيمة، بينما أمن البيانات ____ القيمة.",
+      "answers": ["preserves", "preserve", "protects"],
+      "explain": "The golden rule in the lecture is: Data Science creates value and Data Security preserves value.",
+      "explainAr": "القاعدة الأساسية في المحاضرة هي: Data Science creates value and Data Security preserves value.",
       "src": { "file": "datascience-f08", "page": "27-28" }
     },
     {
@@ -742,14 +950,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "طابق كل حالة بيانات أو تهديد بما يناسبه من حماية أو حالة:",
+      "q": "Match each data state or threat with its corresponding protection or description:",
+      "qAr": "طابق كل حالة بيانات أو تهديد بما يناسبه من حماية أو حالة:",
       "pairs": [
-        { "left": "البيانات في حالة السكون (At Rest)", "right": "تُحمى بالتشفير، ومن تهديداتها سجلات الخادم (Server Logs)" },
-        { "left": "البيانات أثناء النقل (In Transit)", "right": "تُحمى بـ TLS (HTTPS) أو VPN ضد التنصّت وMITM" },
-        { "left": "البيانات قيد الاستخدام (In Use)", "right": "تُحمى بالتحكم في الوصول ومراقبة العمليات والعزل (Sandboxing)" },
-        { "left": "البصمة الرقمية (Fingerprinting)", "right": "تتعرف على المستخدم من خصائص المتصفح والجهاز دون كوكيز" }
+        { "left": "Data at Rest", "right": "Protected by encryption; associated threat includes Server Logs" },
+        { "left": "Data in Transit", "right": "Protected by TLS (HTTPS) or VPN against eavesdropping and MITM" },
+        { "left": "Data in Use", "right": "Protected by access control, process monitoring, and sandboxing" },
+        { "left": "Fingerprinting", "right": "Identifies users via unique browser/device traits even without cookies" }
       ],
-      "explain": "لكل حالة من حالات البيانات مخاطرها وتدابير حمايتها والتهديدات المرتبطة بها، مما يستدعي أمناً متعدد الطبقات.",
+      "explain": "Each data state has distinct risks, protections, and associated threats, requiring multi-layered security.",
+      "explainAr": "لكل حالة من حالات البيانات مخاطرها وتدابير حمايتها والتهديدات المرتبطة بها، مما يستدعي أمناً متعدد الطبقات.",
       "src": { "file": "datascience-f08", "page": "23-26" }
     },
     {
@@ -757,14 +967,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "طابق كل تقنية من تقنيات أمن البيانات (DataSec) بوظيفتها:",
+      "q": "Match each Data Security (DataSec) technique with its function:",
+      "qAr": "طابق كل تقنية من تقنيات أمن البيانات (DataSec) بوظيفتها:",
       "pairs": [
-        { "left": "التشفير (Encryption)", "right": "جعل البيانات غير مقروءة دون المفاتيح المناسبة" },
-        { "left": "التحكم في الوصول (Access Control)", "right": "تقييد من يصل للبيانات أو يعدّلها مثل RBAC" },
-        { "left": "إخفاء البيانات وإزالة الهوية (Masking & Anonymization)", "right": "إخفاء أو تعديل البيانات الحساسة لأغراض البحث أو الاختبار" },
-        { "left": "النسخ الاحتياطي والاستعادة (Backup & Recovery)", "right": "الاحتفاظ بنسخ دورية لمنع الفقدان الدائم للبيانات" }
+        { "left": "Encryption", "right": "Makes data unreadable without the appropriate keys" },
+        { "left": "Access Control", "right": "Restricts who can access or modify data (e.g., RBAC)" },
+        { "left": "Data Masking & Anonymization", "right": "Hides or alters sensitive data for research or testing" },
+        { "left": "Backup & Recovery", "right": "Maintains periodic copies to prevent permanent data loss" }
       ],
-      "explain": "هذه التقنيات الأربع هي تقنيات أمن البيانات (DataSec) المحددة في المحاضرة لضمان مثلث CIA.",
+      "explain": "These four techniques are the Data Security (DataSec) controls specified in the lecture to uphold the CIA Triad.",
+      "explainAr": "هذه التقنيات الأربع هي تقنيات أمن البيانات (DataSec) المحددة في المحاضرة لضمان مثلث CIA.",
       "src": { "file": "datascience-f08", "page": "13-14" }
     },
     {
@@ -772,13 +984,15 @@
       "type": "order",
       "difficulty": 2,
       "skill": "recall",
-      "q": "رتّب حالات البيانات الثلاث بالتسلسل الذي عُرضت به في المحاضرة (من التخزين إلى النقل ثم المعالجة):",
+      "q": "Order the three data states in the sequence presented in the lecture (from storage to transfer to processing):",
+      "qAr": "رتّب حالات البيانات الثلاث بالتسلسل الذي عُرضت به في المحاضرة (من التخزين إلى النقل ثم المعالجة):",
       "items": [
-        "البيانات في حالة السكون (Data at Rest) — مخزنة في قواعد البيانات أو السحابة",
-        "البيانات أثناء النقل (Data in Transit) — تنتقل عبر الشبكات",
-        "البيانات قيد الاستخدام (Data in Use) — تُعالَج في الذاكرة RAM أو التطبيق"
+        "Data at Rest — stored in databases or cloud storage",
+        "Data in Transit — moving across networks",
+        "Data in Use — actively processed in RAM or an application"
       ],
-      "explain": "تبدأ حالات البيانات الثلاث بالتخزين (At Rest)، ثم الانتقال عبر الشبكات (In Transit)، ثم المعالجة النشطة (In Use).",
+      "explain": "The three data states progress from storage (At Rest), to transfer over networks (In Transit), to active processing (In Use).",
+      "explainAr": "تبدأ حالات البيانات الثلاث بالتخزين (At Rest)، ثم الانتقال عبر الشبكات (In Transit)، ثم المعالجة النشطة (In Use).",
       "src": { "file": "datascience-f08", "page": "23-26" }
     },
     {
@@ -786,10 +1000,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "اشرح كيف يحافظ أمن البيانات على القيمة التي يخلقها علم البيانات، وقارن بين مصير القيمة مع الأمن وبدونه.",
-      "answer": "يخلق علم البيانات القيمة بتوليد الرؤى وبناء النماذج التنبؤية ودفع الابتكار، بينما يحافظ أمن البيانات على هذه القيمة عبر ضمان النزاهة (Hashes وChecksums)، والخصوصية (التشفير وإخفاء الهوية)، والثقة التي تشجع المستخدمين على مشاركة بياناتهم. بدون الأمن تُدمَّر القيمة (فقدان الثقة، خسائر مالية، ذكاء اصطناعي متحيز)، ومع الأمن تصبح القيمة مستدامة (الابتكار + الامتثال + الثقة).",
-      "keywords": ["النزاهة", "الخصوصية", "الثقة", "تُدمَّر", "مستدامة", "الابتكار", "الامتثال"],
-      "explain": "يجمع هذا السؤال بين ركائز أمن البيانات لعلم البيانات الثلاث (Integrity, Privacy, Trust) وبين المقارنة الختامية في شريحة التكامل.",
+      "q": "Explain how Data Security preserves the value created by Data Science, and compare the outcome for value with and without security.",
+      "qAr": "اشرح كيف يحافظ أمن البيانات على القيمة التي يخلقها علم البيانات، وقارن بين مصير القيمة مع الأمن وبدونه.",
+      "answer": "Data Science creates value by generating insights, building predictive models, and driving innovation, while Data Security preserves this value by ensuring integrity (hashes and checksums), privacy (encryption and anonymization), and trust that encourages users to share their data. Without security, value is destroyed (loss of trust, financial damage, biased AI); with security, value becomes sustainable (Innovation + Compliance + Trust).",
+      "answerAr": "يخلق علم البيانات القيمة بتوليد الرؤى وبناء النماذج التنبؤية ودفع الابتكار، بينما يحافظ أمن البيانات على هذه القيمة عبر ضمان النزاهة (Hashes وChecksums)، والخصوصية (التشفير وإخفاء الهوية)، والثقة التي تشجع المستخدمين على مشاركة بياناتهم. بدون الأمن تُدمَّر القيمة (فقدان الثقة، خسائر مالية، ذكاء اصطناعي متحيز)، ومع الأمن تصبح القيمة مستدامة (الابتكار + الامتثال + الثقة).",
+      "keywords": ["integrity", "privacy", "trust", "destroyed", "sustainable", "innovation", "compliance"],
+      "explain": "This question combines the three pillars of Data Security for Data Science (Integrity, Privacy, Trust) with the final comparison on the integration slide.",
+      "explainAr": "يجمع هذا السؤال بين ركائز أمن البيانات لعلم البيانات الثلاث (Integrity, Privacy, Trust) وبين المقارنة الختامية في شريحة التكامل.",
       "src": [
         { "file": "datascience-f08", "page": "27-30" },
         { "file": "datascience-f29", "page": "10-11" }

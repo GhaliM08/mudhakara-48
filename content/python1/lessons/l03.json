@@ -1,11 +1,13 @@
 {
   "id": "l03",
   "subjectId": "python1",
-  "title": "الحلقات التكرارية",
+  "title": "Loops",
+  "ar": "الحلقات التكرارية",
   "intro": [
     {
       "type": "p",
-      "text": "تُعد **الحلقات التكرارية (`Loops`)** الأداة الثالثة للتحكم في سير البرنامج بعد التنفيذ التسلسلي والقرارات (`if`). تتيح الحلقة تشغيل نفس الجزء من الكود مرارًا وتكرارًا حتى يتحقق شرط معين (`until a specific condition is met`).",
+      "text": "**Loops** are the third fundamental control-flow tool in programming after sequential execution and decisions (`if`). A loop allows running the same block of code repeatedly until a specific condition is met.",
+      "ar": "تُعد **الحلقات التكرارية (`Loops`)** الأداة الثالثة للتحكم في سير البرنامج بعد التنفيذ التسلسلي والقرارات (`if`). تتيح الحلقة تشغيل نفس الجزء من الكود مرارًا وتكرارًا حتى يتحقق شرط معين (`until a specific condition is met`).",
       "src": [
         { "file": "python1-f11", "page": "1-2" },
         { "file": "python1-f05", "page": 1 }
@@ -13,7 +15,8 @@
     },
     {
       "type": "p",
-      "text": "تغطي المحاضرة الثالثة ثلاثة محاور رئيسية: **حلقات `while` وحلقات `for`**، استخدام الدالة **`range()`** مع حلقات `for`، و**الحلقات اللانهائية والتحكم في الحلقات** باستخدام `break` و`continue` وجملة `else` مع الحلقات.",
+      "text": "Lecture 3 covers three main topics: **`while` loops and `for` loops**, using the **`range()`** function with `for` loops, and **infinite loops and loop control** using `break`, `continue`, and the `else` clause with loops.",
+      "ar": "تغطي المحاضرة الثالثة ثلاثة محاور رئيسية: **حلقات `while` وحلقات `for`**، استخدام الدالة **`range()`** مع حلقات `for`، و**الحلقات اللانهائية والتحكم في الحلقات** باستخدام `break` و`continue` وجملة `else` مع الحلقات.",
       "src": [
         { "file": "python1-f11", "page": 1 },
         { "file": "python1-f05", "page": 1 }
@@ -23,12 +26,14 @@
   "sections": [
     {
       "id": "s1",
-      "title": "حلقة while والحلقات اللانهائية (Infinite Loops)",
+      "title": "The while Loop and Infinite Loops",
+      "ar": "حلقة while والحلقات اللانهائية (Infinite Loops)",
       "blocks": [
         {
           "type": "def",
-          "term": "حلقة while (Indefinite / Conditional Loop)",
-          "text": "حلقة غير محددة أو مشروطة تكرّر تنفيذ جسم الحلقة (`body`) طالما أن الشرط المنطقي (`condition`) صحيح (`True`)، وتتوقف فور أن يصبح الشرط `False`. وتُعرف بأنها **حلقة اختبار مسبق (`Pre-test Loop`)** لأنها تفحص الشرط في بداية كل دورة قبل التنفيذ؛ فإذا كان الشرط `False` من البداية فلن يُنفّذ جسم الحلقة إطلاقًا.",
+          "term": "while Loop (Indefinite / Conditional Loop)",
+          "text": "An indefinite or conditional loop that repeatedly executes its `body` as long as a boolean `condition` evaluates to `True`, and stops as soon as the condition becomes `False`. It is known as a **Pre-test Loop** because it evaluates the condition at the start of each iteration before executing; if the condition is initially `False`, the loop body never executes.",
+          "ar": "حلقة غير محددة أو مشروطة تكرّر تنفيذ جسم الحلقة (`body`) طالما أن الشرط المنطقي (`condition`) صحيح (`True`)، وتتوقف فور أن يصبح الشرط `False`. وتُعرف بأنها **حلقة اختبار مسبق (`Pre-test Loop`)** لأنها تفحص الشرط في بداية كل دورة قبل التنفيذ؛ فإذا كان الشرط `False` من البداية فلن يُنفّذ جسم الحلقة إطلاقًا.",
           "src": [
             { "file": "python1-f11", "page": "3-5" },
             { "file": "python1-f05", "page": 1 }
@@ -37,6 +42,11 @@
         {
           "type": "list",
           "items": [
+            "**Three parts of a valid `while` loop**: 1) **Initialization** before the loop, such as `num = 1`, 2) **Condition**, such as `while num <= 5:`, and 3) **Update** inside the loop, such as `num += 1`, so that the condition eventually becomes `False`.",
+            "**Iteration Variable**: The variable whose value changes on each `Iteration` and controls when the loop terminates. After the loop finishes, it retains its final value (the value that caused the condition to become `False`).",
+            "**Infinite Loop**: Occurs when the loop condition remains `True` forever and never becomes `False` (for example, forgetting to update the counter or writing `count = count * 1` when `count = 0`)."
+          ],
+          "itemsAr": [
             "**الأجزاء الثلاثة لأي حلقة `while` صحيحة**: 1) **التهيئة (`Initialization`)** قبل الحلقة مثل `num = 1`، 2) **الشرط (`Condition`)** مثل `while num <= 5:`، 3) **التحديث (`Update`)** داخل الحلقة مثل `num += 1` لكي يصبح الشرط `False` في النهاية.",
             "**متغير التكرار (`Iteration Variable`)**: هو المتغير الذي تتغير قيمته في كل دورة (`Iteration`) ويتحكم في توقف الحلقة، وبعد انتهاء الحلقة يحتفظ بآخر قيمة وصل إليها (القيمة التي جعلت الشرط `False`).",
             "**الحلقة اللانهائية (`Infinite Loop`)**: تحدث عندما يبقى شرط الحلقة `True` دائمًا ولا يتحول أبدًا إلى `False` (مثل نسيان تحديث العداد أو كتابة `count = count * 1` حين `count = 0`)."
@@ -48,11 +58,12 @@
         },
         {
           "type": "example",
-          "title": "طباعة الأرقام من 1 إلى 5 باستخدام while",
+          "title": "Printing Numbers from 1 to 5 Using while",
           "code": "num = 1\nwhile num <= 5:\n    print(\"the number is:\", num)\n    num += 1",
           "lang": "python",
           "output": "the number is: 1\nthe number is: 2\nthe number is: 3\nthe number is: 4\nthe number is: 5",
-          "explain": "تبدأ الحلقة بـ `num = 1`، وتطبع القيمة ثم تزيدها بـ `1` باستخدام `num += 1` (وهي اختصار لـ `num = num + 1`). عند وصول `num` إلى `6` يصبح الشرط `6 <= 5` قيمته `False` فتتوقف الحلقة.",
+          "explain": "The loop starts with `num = 1`, prints the value, and increments it by `1` using `num += 1` (shorthand for `num = num + 1`). When `num` reaches `6`, the condition `6 <= 5` evaluates to `False`, so the loop terminates.",
+          "explainAr": "تبدأ الحلقة بـ `num = 1`، وتطبع القيمة ثم تزيدها بـ `1` باستخدام `num += 1` (وهي اختصار لـ `num = num + 1`). عند وصول `num` إلى `6` يصبح الشرط `6 <= 5` قيمته `False` فتتوقف الحلقة.",
           "src": [
             { "file": "python1-f11", "page": "5-6" },
             { "file": "python1-f05", "page": 1 }
@@ -60,18 +71,20 @@
         },
         {
           "type": "example",
-          "title": "العدّ التنازلي (Blastoff) وقيمة المتغير بعد الحلقة",
+          "title": "Countdown (Blastoff) and the Variable's Value After the Loop",
           "code": "n = 5\nwhile n > 0:\n    print(n)\n    n = n - 1\nprint('Blastoff!')\nprint(n)",
           "lang": "python",
           "output": "5\n4\n3\n2\n1\nBlastoff!\n0",
-          "explain": "تتكرر الحلقة لقيم `n` من `5` حتى `1`. وعندما تصبح `n = 0` يفشل الشرط `0 > 0` وتخرج الحلقة لتنفذ السطرين غير المزاحين: تطبع `Blastoff!` ثم تطبع آخر قيمة لـ `n` وهي `0`.",
+          "explain": "The loop iterates for values of `n` from `5` down to `1`. When `n` becomes `0`, the condition `0 > 0` fails and the loop exits to run the two unindented lines: it prints `Blastoff!` and then prints the final value of `n`, which is `0`.",
+          "explainAr": "تتكرر الحلقة لقيم `n` من `5` حتى `1`. وعندما تصبح `n = 0` يفشل الشرط `0 > 0` وتخرج الحلقة لتنفذ السطرين غير المزاحين: تطبع `Blastoff!` ثم تطبع آخر قيمة لـ `n` وهي `0`.",
           "src": { "file": "python1-f11", "page": "7-8" }
         },
         {
           "type": "note",
           "variant": "warning",
-          "title": "مثال على حلقة لا نهائية (Infinite Loop)",
-          "text": "في الكود:\n```python\ncount = 0\nwhile count < 100:\n    print('Count:', count)\n    count = count * 1\n```\nالقيمة `count` تبدأ بـ `0`، و`0 * 1` تساوي `0` دائمًا، فلا يتغير العداد أبدًا ويبقى الشرط `0 < 100` صحيحًا إلى ما لا نهاية!",
+          "title": "Example of an Infinite Loop",
+          "text": "In the code:\n```python\ncount = 0\nwhile count < 100:\n    print('Count:', count)\n    count = count * 1\n```\nThe value `count` starts at `0`, and `0 * 1` is always `0`, so the counter never changes and the condition `0 < 100` stays `True` forever!",
+          "ar": "في الكود:\n```python\ncount = 0\nwhile count < 100:\n    print('Count:', count)\n    count = count * 1\n```\nالقيمة `count` تبدأ بـ `0`، و`0 * 1` تساوي `0` دائمًا، فلا يتغير العداد أبدًا ويبقى الشرط `0 < 100` صحيحًا إلى ما لا نهاية!",
           "src": [
             { "file": "python1-f05", "page": 2 },
             { "file": "python1-f11", "page": 35 }
@@ -84,15 +97,28 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "لماذا تُسمى حلقة `while` حلقة اختبار مسبق (`Pre-test Loop`)؟",
-          "options": ["لأنها تفحص الشرط بعد تنفيذ الجسم", "لأنها تفحص الشرط قبل تنفيذ جسم الحلقة في كل دورة", "لأنها لا تحتاج شرطًا", "لأنها تنفّذ مرة واحدة على الأقل دائمًا"],
+          "q": "Why is the `while` loop called a `Pre-test Loop`?",
+          "qAr": "لماذا تُسمى حلقة `while` حلقة اختبار مسبق (`Pre-test Loop`)؟",
+          "options": [
+            "Because it checks the condition after executing the loop body",
+            "Because it checks the condition before executing the loop body in each iteration",
+            "Because it does not require a condition",
+            "Because it always executes at least once"
+          ],
+          "optionsAr": [
+            "لأنها تفحص الشرط بعد تنفيذ الجسم",
+            "لأنها تفحص الشرط قبل تنفيذ جسم الحلقة في كل دورة",
+            "لأنها لا تحتاج شرطًا",
+            "لأنها تنفّذ مرة واحدة على الأقل دائمًا"
+          ],
           "answer": 1,
           "whyWrong": {
-            "0": "الفحص بعد التنفيذ يسمى `Post-test` وليس `Pre-test`.",
-            "2": "`while` تعتمد أساسًا على شرط منطقي.",
-            "3": "إذا كان الشرط `False` من البداية فإنها تنفذ `0` مرة."
+            "0": "Checking after execution is called `Post-test`, not `Pre-test`.",
+            "2": "`while` fundamentally depends on a boolean condition.",
+            "3": "If the condition is `False` from the start, it executes `0` times."
           },
-          "explain": "تفحص `while` الشرط في أعلى الحلقة قبل تنفيذ الجسم، فإذا كان الشرط `False` من البداية لن يُنفّذ جسم الحلقة أبدًا.",
+          "explain": "`while` evaluates the condition at the top of the loop before running the body, so if the condition is initially `False`, the body never executes.",
+          "explainAr": "تفحص `while` الشرط في أعلى الحلقة قبل تنفيذ الجسم، فإذا كان الشرط `False` من البداية لن يُنفّذ جسم الحلقة أبدًا.",
           "src": { "file": "python1-f11", "page": "4, 35" }
         },
         {
@@ -100,21 +126,25 @@
           "type": "fill",
           "difficulty": 1,
           "skill": "applied",
-          "q": "إذا كانت `x = 10` قبل الحلقة `while x < 0:` فإن عدد مرات تنفيذ جسم الحلقة هو ____.",
-          "answers": ["0", "صفر"],
-          "explain": "الشرط `10 < 0` قيمته `False` من البداية، وبما أن `while` حلقة اختبار مسبق (`Pre-test`) فلن يُنفّذ جسمها أي مرة (`0`).",
+          "q": "If `x = 10` before the loop `while x < 0:`, the number of times the loop body executes is ____.",
+          "qAr": "إذا كانت `x = 10` قبل الحلقة `while x < 0:` فإن عدد مرات تنفيذ جسم الحلقة هو ____.",
+          "answers": ["0", "zero"],
+          "explain": "The condition `10 < 0` is `False` from the start, and because `while` is a `Pre-test` loop, its body executes `0` times.",
+          "explainAr": "الشرط `10 < 0` قيمته `False` من البداية، وبما أن `while` حلقة اختبار مسبق (`Pre-test`) فلن يُنفّذ جسمها أي مرة (`0`).",
           "src": { "file": "python1-f11", "page": 35 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "حلقة for والدالة range()",
+      "title": "The for Loop and the range() Function",
+      "ar": "حلقة for والدالة range()",
       "blocks": [
         {
           "type": "def",
-          "term": "حلقة for (Definite Loop)",
-          "text": "حلقة محددة يكون فيها عدد التكرارات معروفًا مسبقًا عند بدء الحلقة. تسمح بالمرور عبر سلسلة من القيم (`Sequence`) بحيث يأخذ متغير التكرار الصريح (`Explicit Iteration Variable`) كل قيمة بالتتابع ويُنفَّذ جسم الحلقة مرة واحدة لكل قيمة.",
+          "term": "for Loop (Definite Loop)",
+          "text": "A definite loop in which the number of iterations is known in advance when the loop begins. It iterates over a `Sequence` of values so that an **Explicit Iteration Variable** takes each value in turn and the loop body executes once per value.",
+          "ar": "حلقة محددة يكون فيها عدد التكرارات معروفًا مسبقًا عند بدء الحلقة. تسمح بالمرور عبر سلسلة من القيم (`Sequence`) بحيث يأخذ متغير التكرار الصريح (`Explicit Iteration Variable`) كل قيمة بالتتابع ويُنفَّذ جسم الحلقة مرة واحدة لكل قيمة.",
           "src": [
             { "file": "python1-f11", "page": "9, 12-13" },
             { "file": "python1-f05", "page": 2 }
@@ -123,23 +153,26 @@
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة شاملة بين while و for",
-          "columns": ["حلقة while", "حلقة for"],
+          "title": "Comprehensive Comparison Between while and for",
+          "titleAr": "مقارنة شاملة بين while و for",
+          "columns": ["while Loop", "for Loop"],
           "rows": [
-            { "label": "النوع", "cells": ["غير محددة / مشروطة (Indefinite)", "محددة (Definite)"] },
-            { "label": "معرفة عدد الدورات مسبقًا", "cells": ["غير معروف مسبقًا؛ يعتمد على تحقق شرط", "معروف ومحدد عند بداية الحلقة"] },
-            { "label": "التهيئة والتحديث", "cells": ["يكتبهما المبرمج يدويًا (مثل num = 1 و num += 1)", "تتم تلقائيًا عبر السلسلة أو range()"] },
-            { "label": "خطر الحلقة اللانهائية", "cells": ["أعلى (عند نسيان التحديث أو خطئه)", "أقل بكثير لأن الانتقال تلقائي"] }
+            { "label": "Type", "cells": ["Indefinite / Conditional", "Definite"] },
+            { "label": "Iterations Known in Advance", "cells": ["Unknown beforehand; depends on a condition", "Known and fixed when the loop starts"] },
+            { "label": "Initialization & Update", "cells": ["Written manually by the programmer (e.g., num = 1 and num += 1)", "Handled automatically via the sequence or range()"] },
+            { "label": "Infinite Loop Risk", "cells": ["Higher (if the update is forgotten or incorrect)", "Much lower because progression is automatic"] }
           ],
           "src": { "file": "python1-f11", "page": "9-10, 33" }
         },
         {
           "type": "h",
-          "text": "الدالة range() وأشكالها الثلاثة"
+          "text": "The range() Function and Its Three Forms",
+          "ar": "الدالة range() وأشكالها الثلاثة"
         },
         {
           "type": "p",
-          "text": "تُولِّد الدالة **`range()`** متتالية من الأعداد الصحيحة لتسهيل استخدام حلقة `for`. القاعدة الذهبية: **قيمة التوقف (`stop`) غير مشمولة أبدًا (`stop value is not included`)**.",
+          "text": "The **`range()`** function generates a sequence of integers to make `for` loops easy to use. The golden rule: **the `stop` value is never included**.",
+          "ar": "تُولِّد الدالة **`range()`** متتالية من الأعداد الصحيحة لتسهيل استخدام حلقة `for`. القاعدة الذهبية: **قيمة التوقف (`stop`) غير مشمولة أبدًا (`stop value is not included`)**.",
           "src": [
             { "file": "python1-f11", "page": "10, 34" },
             { "file": "python1-f05", "page": 2 }
@@ -147,9 +180,14 @@
         },
         {
           "type": "table",
-          "caption": "أشكال استدعاء range() وأمثلة عليها",
-          "headers": ["الصيغة", "الوصف", "مثال", "الأعداد الناتجة"],
+          "caption": "Forms of calling range() and examples",
+          "headers": ["Syntax", "Description", "Example", "Generated Numbers"],
           "rows": [
+            ["`range(stop)`", "Starts at `0` by default with a step of `1` and stops before `stop` (produces `n` numbers).", "`range(5)`", "`0, 1, 2, 3, 4`"],
+            ["`range(start, stop)`", "Starts at `start` and stops before `stop` (produces `stop - start` numbers).", "`range(2, 6)`", "`2, 3, 4, 5`"],
+            ["`range(start, stop, step)`", "Specifies start, stop, and `step` size; `step` can be negative for counting down.", "`range(2, 10, 2)`", "`2, 4, 6, 8`"]
+          ],
+          "rowsAr": [
             ["`range(stop)`", "تبدأ افتراضيًا من `0` بخطوة `1` وتتوقف قبل `stop` (تعطي `n` رقمًا).", "`range(5)`", "`0, 1, 2, 3, 4`"],
             ["`range(start, stop)`", "تبدأ من `start` وتتوقف قبل `stop` (تعطي `stop - start` رقمًا).", "`range(2, 6)`", "`2, 3, 4, 5`"],
             ["`range(start, stop, step)`", "تحدد البداية والنهاية ومقدار الخطوة (`step`)؛ ويمكن أن تكون سالبة للعد التنازلي.", "`range(2, 10, 2)`", "`2, 4, 6, 8`"]
@@ -161,11 +199,12 @@
         },
         {
           "type": "example",
-          "title": "استخدام for مع قائمة ومع range()",
+          "title": "Using for with a List and with range()",
           "code": "# المرور على قائمة\nfor i in [5, 4, 3, 2, 1]:\n    print(i)\nprint('Blastoff!')\n\n# استخدام range(6)\nfor num in range(6):\n    print(\"the number is:\", num)",
           "lang": "python",
           "output": "5\n4\n3\n2\n1\nBlastoff!\nthe number is: 0\nthe number is: 1\nthe number is: 2\nthe number is: 3\nthe number is: 4\nthe number is: 5",
-          "explain": "في الحلقة الأولى يمر `i` على عناصر القائمة `[5, 4, 3, 2, 1]` تلقائيًا دون الحاجة لكتابة `i -= 1`. وفي الثانية تولّد `range(6)` الأعداد من `0` إلى `5` (العدد `6` غير مشمول).",
+          "explain": "In the first loop, `i` iterates over the elements of `[5, 4, 3, 2, 1]` automatically without needing `i -= 1`. In the second loop, `range(6)` generates the integers from `0` to `5` (`6` is not included).",
+          "explainAr": "في الحلقة الأولى يمر `i` على عناصر القائمة `[5, 4, 3, 2, 1]` تلقائيًا دون الحاجة لكتابة `i -= 1`. وفي الثانية تولّد `range(6)` الأعداد من `0` إلى `5` (العدد `6` غير مشمول).",
           "src": [
             { "file": "python1-f11", "page": "12-13" },
             { "file": "python1-f05", "page": 2 }
@@ -178,15 +217,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "applied",
-          "q": "لطباعة الأعداد من `1` إلى `10` (شاملًا `10`) بحلقة `for` نكتب:",
+          "q": "To print the numbers from `1` to `10` (inclusive of `10`) using a `for` loop, we write:",
+          "qAr": "لطباعة الأعداد من `1` إلى `10` (شاملًا `10`) بحلقة `for` نكتب:",
           "options": ["range(10)", "range(1, 10)", "range(1, 11)", "range(0, 10)"],
+          "optionsAr": ["range(10)", "range(1, 10)", "range(1, 11)", "range(0, 10)"],
           "answer": 2,
           "whyWrong": {
-            "0": "تنتج `0` إلى `9`.",
-            "1": "تنتج `1` إلى `9` لأن `10` غير مشمولة.",
-            "3": "تنتج `0` إلى `9`."
+            "0": "Produces `0` through `9`.",
+            "1": "Produces `1` through `9` because `10` is excluded.",
+            "3": "Produces `0` through `9`."
           },
-          "explain": "لأن قيمة التوقف غير مشمولة، نكتب `range(1, 11)` للحصول على الأعداد من `1` حتى `10`.",
+          "explain": "Because the stop value is excluded, we write `range(1, 11)` to obtain the integers from `1` through `10`.",
+          "explainAr": "لأن قيمة التوقف غير مشمولة، نكتب `range(1, 11)` للحصول على الأعداد من `1` حتى `10`.",
           "src": { "file": "python1-f11", "page": 36 }
         },
         {
@@ -194,20 +236,28 @@
           "type": "fill",
           "difficulty": 1,
           "skill": "applied",
-          "q": "السلسلة التي تنتجها `range(2, 6)` هي `2, 3, 4,` ثم ____.",
+          "q": "The sequence produced by `range(2, 6)` is `2, 3, 4,` and then ____.",
+          "qAr": "السلسلة التي تنتجها `range(2, 6)` هي `2, 3, 4,` ثم ____.",
           "answers": ["5"],
-          "explain": "تبدأ من `2` وتتوقف قبل `6`، أي تنتهي عند `5`.",
+          "explain": "It starts at `2` and stops before `6`, ending at `5`.",
+          "explainAr": "تبدأ من `2` وتتوقف قبل `6`، أي تنتهي عند `5`.",
           "src": { "file": "python1-f11", "page": 35 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "التحكم في الحلقات: break و continue و else مع الحلقات",
+      "title": "Loop Control: break, continue, and else with Loops",
+      "ar": "التحكم في الحلقات: break و continue و else مع الحلقات",
       "blocks": [
         {
           "type": "list",
           "items": [
+            "**`break` statement**: Immediately terminates the current loop **completely** and jumps to the first statement after the loop (even if the loop condition is still `True`).",
+            "**`continue` statement**: Ends the **current iteration only**, skips the remaining lines in the loop body, and jumps back to the top of the loop to start the next iteration.",
+            "**`else` clause with loops (`for` or `while`)**: Executes **only** if the loop finishes `Normally` **without encountering a `break`** (i.e., after all `for` iterations complete or after a `while` condition becomes `False`). If `break` terminates the loop, `else` never executes."
+          ],
+          "itemsAr": [
             "**جملة `break`**: تُنهي الحلقة الحالية **بالكامل فورًا** وتقفز إلى أول سطر يلي الحلقة (حتى لو كان شرط الحلقة ما زال `True`).",
             "**جملة `continue`**: تُنهي **الدورة الحالية فقط** وتتخطى بقية الأسطر في جسم الحلقة، ثم تقفز إلى أعلى الحلقة لبدء الدورة التالية.",
             "**جملة `else` مع الحلقات (`for` أو `while`)**: تُنفّذ **فقط** إذا انتهت الحلقة بشكل طبيعي (`Normally`) **دون حدوث `break`** (أي بعد انتهاء جميع دورات `for` أو بعد أن يصبح شرط `while` يساوي `False`). أما إذا أوقفتها `break` فلا تُنفَّذ `else` أبدًا."
@@ -220,22 +270,24 @@
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة سلوك break و continue و else مع الحلقات",
-          "columns": ["break", "continue", "else بعد الحلقة"],
+          "title": "Comparing the Behavior of break, continue, and else with Loops",
+          "titleAr": "مقارنة سلوك break و continue و else مع الحلقات",
+          "columns": ["break", "continue", "else after loop"],
           "rows": [
-            { "label": "ماذا تفعل؟", "cells": ["توقف الحلقة كلها فورًا وتخرج منها", "تتخطى بقية الدورة الحالية فقط", "تُنفَّذ عند الانتهاء الطبيعي للحلقة"] },
-            { "label": "أين يذهب التنفيذ؟", "cells": ["أول سطر بعد الحلقة", "أعلى الحلقة لبداية الدورة التالية", "بعد انتهاء الدورات دون break"] },
-            { "label": "مثال المحاضرة (عند 3)", "cells": ["يطبع: 1, 2, 3 ثم يتوقف", "يطبع: 1, 2, 4, 5 (يتخطى 3)", "لا تُنفَّذ إذا حدث break"] }
+            { "label": "What does it do?", "cells": ["Immediately stops and exits the entire loop", "Skips the rest of the current iteration only", "Runs upon normal loop completion"] },
+            { "label": "Where does execution go?", "cells": ["First statement after the loop", "Top of the loop for the next iteration", "After all iterations finish without break"] },
+            { "label": "Lecture example (at 3)", "cells": ["Prints: 1, 2, 3 then stops", "Prints: 1, 2, 4, 5 (skips 3)", "Does not run if break occurred"] }
           ],
           "src": { "file": "python1-f11", "page": "27, 34" }
         },
         {
           "type": "example",
-          "title": "تطبيق break: جمع الأعداد من 1 إلى 20 حتى يصل المجموع إلى 100 أو أكثر",
+          "title": "Applying break: Summing 1 to 20 Until the Sum Reaches 100 or More",
           "code": "sum = 0\nnumber = 0\nwhile number < 20:\n    number += 1\n    sum += number\n    if sum >= 100:\n        break\nprint(\"The number is\", number)\nprint(\"The sum is\", sum)",
           "lang": "python",
           "output": "The number is 14\nThe sum is 105",
-          "explain": "يجمع البرنامج `1 + 2 + ...` باستخدام التراكم (`sum += number`). عند `number = 13` يكون `sum = 91`، وعند `number = 14` يصبح `sum = 105` فيتحقق `sum >= 100` وتوقف `break` الحلقة فورًا. بدون `break` لكانت النتيجة `number = 20` و`sum = 210`.",
+          "explain": "The program accumulates `1 + 2 + ...` via `sum += number`. At `number = 13`, `sum` is `91`, and at `number = 14`, `sum` becomes `105`, satisfying `sum >= 100`, so `break` exits the loop immediately. Without `break`, the result would be `number = 20` and `sum = 210`.",
+          "explainAr": "يجمع البرنامج `1 + 2 + ...` باستخدام التراكم (`sum += number`). عند `number = 13` يكون `sum = 91`، وعند `number = 14` يصبح `sum = 105` فيتحقق `sum >= 100` وتوقف `break` الحلقة فورًا. بدون `break` لكانت النتيجة `number = 20` و`sum = 210`.",
           "src": [
             { "file": "python1-f11", "page": "21-22" },
             { "file": "python1-f05", "page": "2-3" }
@@ -243,11 +295,12 @@
         },
         {
           "type": "example",
-          "title": "تطبيق continue: جمع الأعداد من 1 إلى 20 ما عدا 10 و 11",
+          "title": "Applying continue: Summing 1 to 20 Except 10 and 11",
           "code": "sum = 0\nnumber = 0\nwhile number < 20:\n    number += 1\n    if number == 10 or number == 11:\n        continue\n    sum += number\nprint(\"The sum is\", sum)",
           "lang": "python",
           "output": "The sum is 189",
-          "explain": "عندما يصبح `number` يساوي `10` أو `11` تتخطى `continue` سطر `sum += number` وتنتقل للدورة التالية. المجموع الكلي من 1 إلى 20 هو `210`، وبطرح `10` و`11` يكون الناتج `189`.",
+          "explain": "When `number` equals `10` or `11`, `continue` skips `sum += number` and moves to the next iteration. The total sum from 1 to 20 is `210`; subtracting `10` and `11` yields `189`.",
+          "explainAr": "عندما يصبح `number` يساوي `10` أو `11` تتخطى `continue` سطر `sum += number` وتنتقل للدورة التالية. المجموع الكلي من 1 إلى 20 هو `210`، وبطرح `10` و`11` يكون الناتج `189`.",
           "src": [
             { "file": "python1-f11", "page": "24-25" },
             { "file": "python1-f05", "page": 3 }
@@ -256,17 +309,19 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "فخ خطير عند استخدام continue داخل while!",
-          "text": "يجب وضع سطر تحديث العداد (`number += 1`) **قبل** جملة `continue` داخل حلقة `while`! لو وضعت التحديث بعد `continue` فسيقفز البرنامج فوقه ويبقى العداد ثابتًا عند نفس الرقم وتتحول الحلقة إلى **حلقة لا نهائية**.",
+          "title": "Dangerous Trap When Using continue Inside while!",
+          "text": "You must place the counter update (`number += 1`) **before** the `continue` statement inside a `while` loop! If you place the update after `continue`, the program will jump over it, leaving the counter stuck at the same value and turning the loop into an **Infinite Loop**.",
+          "ar": "يجب وضع سطر تحديث العداد (`number += 1`) **قبل** جملة `continue` داخل حلقة `while`! لو وضعت التحديث بعد `continue` فسيقفز البرنامج فوقه ويبقى العداد ثابتًا عند نفس الرقم وتتحول الحلقة إلى **حلقة لا نهائية**.",
           "src": { "file": "python1-f11", "page": "26-27, 34" }
         },
         {
           "type": "example",
-          "title": "جملة else مع الحلقة (بدون break مقابل مع break)",
+          "title": "The else Clause with a Loop (Without break vs. With break)",
           "code": "# بدون break — تُنفَّذ else\nfor i in range(3):\n    print(i)\nelse:\n    print(\"Loop completed normally.\")\n\n# مع break عند i == 1 — لا تُنفَّذ else\nfor i in range(3):\n    if i == 1:\n        break\n    print(i)\nelse:\n    print(\"Loop completed normally.\")",
           "lang": "python",
           "output": "0\n1\n2\nLoop completed normally.\n0",
-          "explain": "في المثال الأول انتهت `for` بشكل طبيعي فطُبعت رسالة `else`. وفي المثال الثاني أوقفت `break` الحلقة عند `i == 1` قبل طباعة `1` ولم تُنفَّذ `else`. وينطبق السلوك نفسه تمامًا على `while ... else`.",
+          "explain": "In the first example, the `for` loop finished normally, so the `else` message was printed. In the second example, `break` stopped the loop at `i == 1` before printing `1`, and `else` did not execute. The exact same behavior applies to `while ... else`.",
+          "explainAr": "في المثال الأول انتهت `for` بشكل طبيعي فطُبعت رسالة `else`. وفي المثال الثاني أوقفت `break` الحلقة عند `i == 1` قبل طباعة `1` ولم تُنفَّذ `else`. وينطبق السلوك نفسه تمامًا على `while ... else`.",
           "src": { "file": "python1-f11", "page": "30-32" }
         }
       ],
@@ -276,15 +331,28 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "متى تُنفَّذ جملة `else` المرتبطة بحلقة `for` أو `while`؟",
-          "options": ["دائمًا بعد انتهاء الحلقة", "فقط إذا انتهت الحلقة بواسطة break", "فقط إذا انتهت الحلقة بشكل طبيعي دون break", "فقط إذا كان شرط الحلقة True"],
+          "q": "When does the `else` clause attached to a `for` or `while` loop execute?",
+          "qAr": "متى تُنفَّذ جملة `else` المرتبطة بحلقة `for` أو `while`؟",
+          "options": [
+            "Always after the loop finishes",
+            "Only if the loop terminates via break",
+            "Only if the loop finishes normally without break",
+            "Only while the loop condition is True"
+          ],
+          "optionsAr": [
+            "دائمًا بعد انتهاء الحلقة",
+            "فقط إذا انتهت الحلقة بواسطة break",
+            "فقط إذا انتهت الحلقة بشكل طبيعي دون break",
+            "فقط إذا كان شرط الحلقة True"
+          ],
           "answer": 2,
           "whyWrong": {
-            "0": "لا تُنفَّذ إذا حدث `break`.",
-            "1": "العكس هو الصحيح: `break` تمنع تنفيذ `else`.",
-            "3": "تُنفّذ بعد انتهاء الحلقة لا أثناء بقاء الشرط صحيحًا."
+            "0": "It does not execute if `break` occurs.",
+            "1": "The opposite is true: `break` prevents `else` from executing.",
+            "3": "It runs after the loop finishes, not while the condition remains true."
           },
-          "explain": "تُنفَّذ `else` فقط عندما تنتهي الحلقة طبيعيًا دون أن تُقطع بـ `break`.",
+          "explain": "`else` executes only when the loop terminates normally without being interrupted by `break`.",
+          "explainAr": "تُنفَّذ `else` فقط عندما تنتهي الحلقة طبيعيًا دون أن تُقطع بـ `break`.",
           "src": { "file": "python1-f11", "page": 35 }
         },
         {
@@ -292,15 +360,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "ما مخرج الكود التالي؟\n```python\nnum = 0\nwhile num < 5:\n    num += 1\n    if num == 3:\n        continue\n    print(num)\n```",
-          "options": ["1 2 3", "1 2 4 5", "0 1 2 4", "حلقة لا نهائية"],
+          "q": "What is the output of the following code?\n```python\nnum = 0\nwhile num < 5:\n    num += 1\n    if num == 3:\n        continue\n    print(num)\n```",
+          "qAr": "ما مخرج الكود التالي؟\n```python\nnum = 0\nwhile num < 5:\n    num += 1\n    if num == 3:\n        continue\n    print(num)\n```",
+          "options": ["1 2 3", "1 2 4 5", "0 1 2 4", "Infinite loop"],
+          "optionsAr": ["1 2 3", "1 2 4 5", "0 1 2 4", "حلقة لا نهائية"],
           "answer": 1,
           "whyWrong": {
-            "0": "هذا سلوك `break` بعد الطباعة وليس `continue`.",
-            "2": "يُزاد `num` قبل الطباعة فيبدأ الطباعة من `1` حتى `5`.",
-            "3": "`num += 1` موضوع قبل `continue` فلا تحدث حلقة لا نهائية."
+            "0": "That would be the behavior of `break` after printing, not `continue`.",
+            "2": "`num` is incremented before printing, so printing starts at `1` and goes up to `5`.",
+            "3": "`num += 1` is placed before `continue`, so no infinite loop occurs."
           },
-          "explain": "تُطبع القيم `1` و`2`، ثم عند `3` تتخطى `continue` الطباعة، وتكمل الحلقة بطباعة `4` و`5`.",
+          "explain": "It prints `1` and `2`, then at `3` `continue` skips printing, and the loop resumes to print `4` and `5`.",
+          "explainAr": "تُطبع القيم `1` و`2`، ثم عند `3` تتخطى `continue` الطباعة، وتكمل الحلقة بطباعة `4` و`5`.",
           "src": { "file": "python1-f11", "page": "26-27" }
         }
       ]
@@ -309,12 +380,18 @@
   "summary": [
     {
       "type": "p",
-      "text": "توفر بايثون نوعين من الحلقات التكرارية: **`while`** (غير محددة، اختبار مسبق، تتطلب تهيئة وشرطًا وتحديثًا يدويًا)، و**`for`** (محددة، تمر تلقائيًا على سلسلة قيم أو على `range()`).",
+      "text": "Python provides two types of loops: **`while`** (indefinite, pre-test, requiring manual initialization, condition, and update) and **`for`** (definite, iterating automatically over a sequence of values or `range()`).",
+      "ar": "توفر بايثون نوعين من الحلقات التكرارية: **`while`** (غير محددة، اختبار مسبق، تتطلب تهيئة وشرطًا وتحديثًا يدويًا)، و**`for`** (محددة، تمر تلقائيًا على سلسلة قيم أو على `range()`).",
       "src": { "file": "python1-f11", "page": 33 }
     },
     {
       "type": "list",
       "items": [
+        "**`range(start, stop, step)`**: The default start value is `0`, and the `stop` value is **never included**.",
+        "**`break`** exits the entire loop immediately, while **`continue`** skips only the remainder of the current iteration.",
+        "**`else` with loops**: Works with both `for` and `while`, and executes only when the loop completes normally without `break`."
+      ],
+      "itemsAr": [
         "**`range(start, stop, step)`**: قيمة البداية الافتراضية `0` وقيمة التوقف `stop` **غير مشمولة أبدًا**.",
         "**`break`** تخرج من الحلقة كلها فورًا، و**`continue`** تتخطى بقية الدورة الحالية فقط.",
         "**`else` مع الحلقات**: تعمل مع كل من `for` و`while` وتُنفَّذ فقط عند انتهاء الحلقة طبيعيًا دون `break`."
@@ -323,23 +400,92 @@
     }
   ],
   "glossary": [
-    { "term": "Loop", "def": "حلقة تكرارية: تنفيذ نفس الجزء من الكود مرارًا حتى يتحقق شرط معين.", "src": { "file": "python1-f11", "page": 33 } },
-    { "term": "Iteration", "def": "دورة/تكرار: تنفيذ واحد لجسم الحلقة.", "src": { "file": "python1-f11", "page": 33 } },
-    { "term": "Iteration Variable", "def": "متغير التكرار: المتغير الذي تتغير قيمته في كل دورة ويتحكم في تقدم الحلقة وتوقفها.", "src": { "file": "python1-f11", "page": 33 } },
-    { "term": "Indefinite Loop (while)", "def": "حلقة غير محددة/مشروطة لا يُعرف عدد دوراتها مسبقًا وتستمر طالما الشرط `True`.", "src": { "file": "python1-f11", "page": 33 } },
-    { "term": "Definite Loop (for)", "def": "حلقة محددة يُعرف عدد دوراتها عند بدء الحلقة وتمر على سلسلة قيم.", "src": { "file": "python1-f11", "page": 33 } },
-    { "term": "Pre-test Loop", "def": "حلقة اختبار مسبق تفحص الشرط قبل تنفيذ جسم الحلقة في كل دورة (مثل `while`).", "src": { "file": "python1-f11", "page": 33 } },
-    { "term": "Infinite Loop", "def": "حلقة لا نهائية لا يتوقف تنفيذها أبدًا لأن شرطها لا يصبح `False`.", "src": { "file": "python1-f11", "page": 33 } },
-    { "term": "break", "def": "أمر يُنهي الحلقة الحالية بالكامل فورًا ويقفز إلى ما بعدها.", "src": { "file": "python1-f05", "page": 4 } },
-    { "term": "continue", "def": "أمر يُنهي الدورة الحالية فقط ويقفز لبداية الدورة التالية.", "src": { "file": "python1-f05", "page": 4 } }
+    {
+      "term": "Loop",
+      "def": "A control structure that executes the same block of code repeatedly until a specific condition is met.",
+      "ar": "حلقة تكرارية: تنفيذ نفس الجزء من الكود مرارًا حتى يتحقق شرط معين.",
+      "src": { "file": "python1-f11", "page": 33 }
+    },
+    {
+      "term": "Iteration",
+      "def": "A single execution of a loop's body.",
+      "ar": "دورة/تكرار: تنفيذ واحد لجسم الحلقة.",
+      "src": { "file": "python1-f11", "page": 33 }
+    },
+    {
+      "term": "Iteration Variable",
+      "def": "A variable whose value changes on each iteration and controls the loop's progression and termination.",
+      "ar": "متغير التكرار: المتغير الذي تتغير قيمته في كل دورة ويتحكم في تقدم الحلقة وتوقفها.",
+      "src": { "file": "python1-f11", "page": 33 }
+    },
+    {
+      "term": "Indefinite Loop (while)",
+      "def": "A conditional loop whose number of iterations is not known beforehand and that continues while its condition is `True`.",
+      "ar": "حلقة غير محددة/مشروطة لا يُعرف عدد دوراتها مسبقًا وتستمر طالما الشرط `True`.",
+      "src": { "file": "python1-f11", "page": 33 }
+    },
+    {
+      "term": "Definite Loop (for)",
+      "def": "A loop whose number of iterations is known when the loop starts and that iterates over a sequence of values.",
+      "ar": "حلقة محددة يُعرف عدد دوراتها عند بدء الحلقة وتمر على سلسلة قيم.",
+      "src": { "file": "python1-f11", "page": 33 }
+    },
+    {
+      "term": "Pre-test Loop",
+      "def": "A loop that checks its condition before executing the loop body in each iteration (such as `while`).",
+      "ar": "حلقة اختبار مسبق تفحص الشرط قبل تنفيذ جسم الحلقة في كل دورة (مثل `while`).",
+      "src": { "file": "python1-f11", "page": 33 }
+    },
+    {
+      "term": "Infinite Loop",
+      "def": "A loop that never terminates because its condition never becomes `False`.",
+      "ar": "حلقة لا نهائية لا يتوقف تنفيذها أبدًا لأن شرطها لا يصبح `False`.",
+      "src": { "file": "python1-f11", "page": 33 }
+    },
+    {
+      "term": "break",
+      "def": "A statement that immediately terminates the current loop completely and jumps to the code following it.",
+      "ar": "أمر يُنهي الحلقة الحالية بالكامل فورًا ويقفز إلى ما بعدها.",
+      "src": { "file": "python1-f05", "page": 4 }
+    },
+    {
+      "term": "continue",
+      "def": "A statement that ends only the current iteration and jumps to the start of the next iteration.",
+      "ar": "أمر يُنهي الدورة الحالية فقط ويقفز لبداية الدورة التالية.",
+      "src": { "file": "python1-f05", "page": 4 }
+    }
   ],
   "dontForget": [
-    { "text": "في `range()`، قيمة النهاية (`stop`) **غير مشمولة أبدًا**؛ فـ `range(5)` تعطي `0, 1, 2, 3, 4`.", "src": { "file": "python1-f11", "page": 34 } },
-    { "text": "نسيان تحديث العداد داخل `while` (أو وضعه بعد `continue`) يسبب **حلقة لا نهائية (`Infinite Loop`)**.", "src": { "file": "python1-f11", "page": 34 } },
-    { "text": "جملة `break` توقف الحلقة كلها حتى لو كان شرطها ما زال `True`، أما `continue` فتتخطى الدورة الحالية فقط.", "src": { "file": "python1-f11", "page": 34 } },
-    { "text": "جملة `else` بعد `for` أو `while` تُنفَّذ **فقط** إذا انتهت الحلقة طبيعيًا دون `break`.", "src": { "file": "python1-f11", "page": 34 } },
-    { "text": "ترتيب `print()` قبل `if ... break` أو بعده يغيّر المخرج (هل يُطبع الرقم الذي حدث عنده `break` أم لا).", "src": { "file": "python1-f11", "page": "24, 31" } },
-    { "text": "بعد انتهاء حلقة `while`، يحتفظ متغير التكرار بآخر قيمة وصل إليها (مثل `n = 0` في مثال `Blastoff`).", "src": { "file": "python1-f11", "page": "8, 34" } }
+    {
+      "text": "In `range()`, the `stop` value is **never included**; `range(5)` produces `0, 1, 2, 3, 4`.",
+      "ar": "في `range()`، قيمة النهاية (`stop`) **غير مشمولة أبدًا**؛ فـ `range(5)` تعطي `0, 1, 2, 3, 4`.",
+      "src": { "file": "python1-f11", "page": 34 }
+    },
+    {
+      "text": "Forgetting to update the counter inside `while` (or placing the update after `continue`) causes an **Infinite Loop**.",
+      "ar": "نسيان تحديث العداد داخل `while` (أو وضعه بعد `continue`) يسبب **حلقة لا نهائية (`Infinite Loop`)**.",
+      "src": { "file": "python1-f11", "page": 34 }
+    },
+    {
+      "text": "`break` stops the entire loop even if its condition is still `True`, whereas `continue` skips only the current iteration.",
+      "ar": "جملة `break` توقف الحلقة كلها حتى لو كان شرطها ما زال `True`، أما `continue` فتتخطى الدورة الحالية فقط.",
+      "src": { "file": "python1-f11", "page": 34 }
+    },
+    {
+      "text": "The `else` clause after `for` or `while` executes **only** if the loop completes normally without `break`.",
+      "ar": "جملة `else` بعد `for` أو `while` تُنفَّذ **فقط** إذا انتهت الحلقة طبيعيًا دون `break`.",
+      "src": { "file": "python1-f11", "page": 34 }
+    },
+    {
+      "text": "Placing `print()` before vs. after `if ... break` changes the output (whether the value that triggered `break` is printed or not).",
+      "ar": "ترتيب `print()` قبل `if ... break` أو بعده يغيّر المخرج (هل يُطبع الرقم الذي حدث عنده `break` أم لا).",
+      "src": { "file": "python1-f11", "page": "24, 31" }
+    },
+    {
+      "text": "After a `while` loop ends, the iteration variable retains its last value (such as `n = 0` in the `Blastoff` example).",
+      "ar": "بعد انتهاء حلقة `while`، يحتفظ متغير التكرار بآخر قيمة وصل إليها (مثل `n = 0` في مثال `Blastoff`).",
+      "src": { "file": "python1-f11", "page": "8, 34" }
+    }
   ],
   "questions": [
     {
@@ -347,15 +493,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "أي حلقة تُعد حلقة محددة (`Definite Loop`) في بايثون؟",
-      "options": ["while", "for", "كلاهما", "لا شيء مما سبق"],
+      "q": "Which loop is considered a `Definite Loop` in Python?",
+      "qAr": "أي حلقة تُعد حلقة محددة (`Definite Loop`) في بايثون؟",
+      "options": ["while", "for", "Both", "None of the above"],
+      "optionsAr": ["while", "for", "كلاهما", "لا شيء مما سبق"],
       "answer": 1,
       "whyWrong": {
-        "0": "`while` حلقة غير محددة (`Indefinite Loop`).",
-        "2": "فقط `for` تُعد محددة.",
-        "3": "`for` هي الحلقة المحددة."
+        "0": "`while` is an `Indefinite Loop`.",
+        "2": "Only `for` is considered definite.",
+        "3": "`for` is the definite loop."
       },
-      "explain": "حلقة `for` محددة (`Definite`) لأن عدد دوراتها معروف عند بدايتها.",
+      "explain": "The `for` loop is `Definite` because its number of iterations is known when it begins.",
+      "explainAr": "حلقة `for` محددة (`Definite`) لأن عدد دوراتها معروف عند بدايتها.",
       "src": { "file": "python1-f11", "page": 35 }
     },
     {
@@ -363,15 +512,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "applied",
-      "q": "ما السلسلة التي تنتجها الدالة `range(4)`؟",
+      "q": "What sequence is generated by the function `range(4)`?",
+      "qAr": "ما السلسلة التي تنتجها الدالة `range(4)`؟",
       "options": ["1 2 3 4", "0 1 2 3 4", "0 1 2 3", "1 2 3"],
+      "optionsAr": ["1 2 3 4", "0 1 2 3 4", "0 1 2 3", "1 2 3"],
       "answer": 2,
       "whyWrong": {
-        "0": "`range(4)` تبدأ من `0` ولا تشمل `4`.",
-        "1": "`4` غير مشمولة في النطاق.",
-        "3": "تبدأ افتراضيًا من `0` وليس `1`."
+        "0": "`range(4)` starts at `0` and excludes `4`.",
+        "1": "`4` is not included in the range.",
+        "3": "It starts at `0` by default, not `1`."
       },
-      "explain": "`range(4)` تبدأ من `0` وتنتهي قبل `4`، فتنتج `0, 1, 2, 3`.",
+      "explain": "`range(4)` starts at `0` and stops before `4`, producing `0, 1, 2, 3`.",
+      "explainAr": "`range(4)` تبدأ من `0` وتنتهي قبل `4`، فتنتج `0, 1, 2, 3`.",
       "src": { "file": "python1-f11", "page": 35 }
     },
     {
@@ -379,15 +531,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ماذا تعادل العبارة `num += 1`؟",
+      "q": "What is the statement `num += 1` equivalent to?",
+      "qAr": "ماذا تعادل العبارة `num += 1`؟",
       "options": ["num = 1", "num == num + 1", "num = num + 1", "num + 1 = num"],
+      "optionsAr": ["num = 1", "num == num + 1", "num = num + 1", "num + 1 = num"],
       "answer": 2,
       "whyWrong": {
-        "0": "هذه تعيد تعيين `num` إلى `1` بدل زيادتها.",
-        "1": "`==` للمقارنة وليست للإسناد.",
-        "3": "لا يجوز وضع تعبير حسابي على يسار `=`."
+        "0": "This resets `num` to `1` instead of incrementing it.",
+        "1": "`==` is for comparison, not assignment.",
+        "3": "An arithmetic expression cannot appear on the left side of `=`."
       },
-      "explain": "العامل `+=` يضيف القيمة اليمنى إلى المتغير ويسند الناتج له: `num = num + 1`.",
+      "explain": "The `+=` operator adds the right-hand value to the variable and assigns the result back to it: `num = num + 1`.",
+      "explainAr": "العامل `+=` يضيف القيمة اليمنى إلى المتغير ويسند الناتج له: `num = num + 1`.",
       "src": { "file": "python1-f11", "page": 35 }
     },
     {
@@ -395,15 +550,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما مخرج الكود التالي؟\n```python\ntotal = 0\nfor i in range(5):\n    total += i\nprint(total)\n```",
+      "q": "What is the output of the following code?\n```python\ntotal = 0\nfor i in range(5):\n    total += i\nprint(total)\n```",
+      "qAr": "ما مخرج الكود التالي؟\n```python\ntotal = 0\nfor i in range(5):\n    total += i\nprint(total)\n```",
       "options": ["15", "10", "5", "4"],
+      "optionsAr": ["15", "10", "5", "4"],
       "answer": 1,
       "whyWrong": {
-        "0": "`15` لو كانت `5` مشمولة، لكن `range(5)` تنتهي عند `4`.",
-        "2": "`total` يجمع القيم لا يعدها.",
-        "3": "`4` هي آخر قيمة لـ `i` وليس المجموع."
+        "0": "It would be `15` if `5` were included, but `range(5)` stops at `4`.",
+        "2": "`total` sums the values rather than counting them.",
+        "3": "`4` is the final value of `i`, not the sum."
       },
-      "explain": "`range(5)` تنتج `0, 1, 2, 3, 4` ومجموعها `0 + 1 + 2 + 3 + 4 = 10`.",
+      "explain": "`range(5)` produces `0, 1, 2, 3, 4`, whose sum is `0 + 1 + 2 + 3 + 4 = 10`.",
+      "explainAr": "`range(5)` تنتج `0, 1, 2, 3, 4` ومجموعها `0 + 1 + 2 + 3 + 4 = 10`.",
       "src": { "file": "python1-f11", "page": 37 }
     },
     {
@@ -411,15 +569,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما مخرج الكود التالي؟\n```python\nnum = 1\nwhile num <= 5:\n    if num == 4:\n        break\n    print(num)\n    num += 1\n```",
+      "q": "What is the output of the following code?\n```python\nnum = 1\nwhile num <= 5:\n    if num == 4:\n        break\n    print(num)\n    num += 1\n```",
+      "qAr": "ما مخرج الكود التالي؟\n```python\nnum = 1\nwhile num <= 5:\n    if num == 4:\n        break\n    print(num)\n    num += 1\n```",
       "options": ["1 2 3 4", "1 2 3", "1 2 3 5", "1 2 3 4 5"],
+      "optionsAr": ["1 2 3 4", "1 2 3", "1 2 3 5", "1 2 3 4 5"],
       "answer": 1,
       "whyWrong": {
-        "0": "تقع `if num == 4: break` **قبل** `print(num)` لذا لا يُطبع `4`.",
-        "2": "`break` توقف الحلقة تمامًا ولا تكمل إلى `5`.",
-        "3": "تتوقف الحلقة عند `4`."
+        "0": "`if num == 4: break` comes **before** `print(num)`, so `4` is not printed.",
+        "2": "`break` stops the loop completely and does not continue to `5`.",
+        "3": "The loop stops at `4`."
       },
-      "explain": "تُطبع `1` و`2` و`3`، وعند `num == 4` تنفّذ `break` قبل سطر `print()` فتخرج الحلقة فورًا.",
+      "explain": "It prints `1`, `2`, and `3`; at `num == 4`, `break` runs before `print()`, exiting the loop immediately.",
+      "explainAr": "تُطبع `1` و`2` و`3`، وعند `num == 4` تنفّذ `break` قبل سطر `print()` فتخرج الحلقة فورًا.",
       "src": { "file": "python1-f11", "page": 37 }
     },
     {
@@ -427,15 +588,28 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "ما سبب حدوث الحلقة اللانهائية في الكود `count = 0; while count < 100: count = count * 1`؟",
-      "options": ["الشرط خاطئ صياغيًا", "قيمة `count` لا تتغير أبدًا وتبقى `0`", "نقص النقطتين `:`", "عدم وجود جملة `print`"],
+      "q": "What causes an infinite loop in the code `count = 0; while count < 100: count = count * 1`?",
+      "qAr": "ما سبب حدوث الحلقة اللانهائية في الكود `count = 0; while count < 100: count = count * 1`؟",
+      "options": [
+        "The condition has a syntax error",
+        "The value of `count` never changes and stays `0`",
+        "A missing colon `:`",
+        "The absence of a `print` statement"
+      ],
+      "optionsAr": [
+        "الشرط خاطئ صياغيًا",
+        "قيمة `count` لا تتغير أبدًا وتبقى `0`",
+        "نقص النقطتين `:`",
+        "عدم وجود جملة `print`"
+      ],
       "answer": 1,
       "whyWrong": {
-        "0": "الشرط `count < 100` صحيح صياغيًا.",
-        "2": "النقطتان موجودتان.",
-        "3": "وجود `print` لا يوقف الحلقة."
+        "0": "The condition `count < 100` is syntactically valid.",
+        "2": "The colon is present.",
+        "3": "Having a `print` statement does not stop a loop."
       },
-      "explain": "بما أن `0 * 1 = 0` فإن `count` لا تزيد أبدًا ويبقى الشرط `0 < 100` صحيحًا دائمًا.",
+      "explain": "Since `0 * 1 = 0`, `count` never increases and the condition `0 < 100` remains `True` forever.",
+      "explainAr": "بما أن `0 * 1 = 0` فإن `count` لا تزيد أبدًا ويبقى الشرط `0 < 100` صحيحًا دائمًا.",
       "src": { "file": "python1-f11", "page": 35 }
     },
     {
@@ -443,10 +617,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "في حلقة `for` يجب على المبرمج زيادة متغير التكرار يدويًا داخل جسم الحلقة.",
+      "q": "In a `for` loop, the programmer must manually increment the iteration variable inside the loop body.",
+      "qAr": "في حلقة `for` يجب على المبرمج زيادة متغير التكرار يدويًا داخل جسم الحلقة.",
       "answer": false,
-      "whyWrong": "حلقة `for` تنتقل تلقائيًا إلى القيمة التالية في السلسلة دون الحاجة لتحديث يدوي.",
-      "explain": "التحديث اليدوي مطلوب في `while`، أما `for` فتدير الانتقال تلقائيًا.",
+      "whyWrong": "A `for` loop automatically advances to the next value in the sequence without needing a manual update.",
+      "explain": "Manual updating is required in `while` loops, whereas `for` loops manage progression automatically.",
+      "explainAr": "التحديث اليدوي مطلوب في `while`، أما `for` فتدير الانتقال تلقائيًا.",
       "src": { "file": "python1-f11", "page": 36 }
     },
     {
@@ -454,10 +630,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "يمكن استخدام جملة `else` مع حلقة `for` فقط، ولا تعمل مع حلقة `while`.",
+      "q": "The `else` clause can only be used with a `for` loop and does not work with a `while` loop.",
+      "qAr": "يمكن استخدام جملة `else` مع حلقة `for` فقط، ولا تعمل مع حلقة `while`.",
       "answer": false,
-      "whyWrong": "تعمل جملة `else` مع كل من `for` و`while` وتُنفّذ عند الانتهاء الطبيعي للحلقة دون `break`.",
-      "explain": "في بايثون، يدعم كلا النوعين `for` و`while` وجود فرع `else`.",
+      "whyWrong": "The `else` clause works with both `for` and `while` loops and executes upon normal loop completion without `break`.",
+      "explain": "In Python, both `for` and `while` loops support an `else` clause.",
+      "explainAr": "في بايثون، يدعم كلا النوعين `for` و`while` وجود فرع `else`.",
       "src": { "file": "python1-f11", "page": "28, 36" }
     },
     {
@@ -465,10 +643,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "تُنهي جملة `continue` الحلقة التكرارية بالكامل وتخرج منها.",
+      "q": "The `continue` statement terminates the entire loop and exits it.",
+      "qAr": "تُنهي جملة `continue` الحلقة التكرارية بالكامل وتخرج منها.",
       "answer": false,
-      "whyWrong": "`continue` تنهي **الدورة الحالية فقط** وتكمل الحلقة، أما التي تنهي الحلقة بالكامل فهي `break`.",
-      "explain": "`continue` تتخطى بقية الدورة الحالية وتنتقل للدورة التالية.",
+      "whyWrong": "`continue` ends **only the current iteration** and continues the loop; `break` is the statement that terminates the entire loop.",
+      "explain": "`continue` skips the rest of the current iteration and moves to the next iteration.",
+      "explainAr": "`continue` تتخطى بقية الدورة الحالية وتنتقل للدورة التالية.",
       "src": { "file": "python1-f11", "page": 36 }
     },
     {
@@ -476,9 +656,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "في مثال جمع الأعداد من 1 إلى 20 مع تخطي `10` و`11` باستخدام `continue`، يكون المجموع النهائي ____.",
+      "q": "In the example of summing numbers from 1 to 20 while skipping `10` and `11` using `continue`, the final sum is ____.",
+      "qAr": "في مثال جمع الأعداد من 1 إلى 20 مع تخطي `10` و`11` باستخدام `continue`، يكون المجموع النهائي ____.",
       "answers": ["189"],
-      "explain": "مجموع الأعداد من 1 إلى 20 يساوي `210`، وعند تخطي `10` و`11` يصبح `210 - 10 - 11 = 189`.",
+      "explain": "The sum of numbers from 1 to 20 is `210`; skipping `10` and `11` gives `210 - 10 - 11 = 189`.",
+      "explainAr": "مجموع الأعداد من 1 إلى 20 يساوي `210`، وعند تخطي `10` و`11` يصبح `210 - 10 - 11 = 189`.",
       "src": { "file": "python1-f11", "page": 25 }
     },
     {
@@ -486,9 +668,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ناتج تنفيذ `for i in range(1, 4): print(i * 2)` يطبع الأرقام `2` ثم `4` ثم ____.",
+      "q": "Executing `for i in range(1, 4): print(i * 2)` prints `2`, then `4`, and then ____.",
+      "qAr": "ناتج تنفيذ `for i in range(1, 4): print(i * 2)` يطبع الأرقام `2` ثم `4` ثم ____.",
       "answers": ["6"],
-      "explain": "`range(1, 4)` تعطي `1, 2, 3`، وبضرب كل منها في `2` نحصل على `2, 4, 6`.",
+      "explain": "`range(1, 4)` generates `1, 2, 3`, and multiplying each by `2` gives `2, 4, 6`.",
+      "explainAr": "`range(1, 4)` تعطي `1, 2, 3`، وبضرب كل منها في `2` نحصل على `2, 4, 6`.",
       "src": { "file": "python1-f11", "page": 37 }
     },
     {
@@ -496,14 +680,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق كل مفهوم أو أداة في الحلقات بوصفه الصحيح:",
+      "q": "Match each loop concept or control statement with its correct description:",
+      "qAr": "طابق كل مفهوم أو أداة في الحلقات بوصفه الصحيح:",
       "pairs": [
-        { "left": "while", "right": "حلقة غير محددة ذات اختبار مسبق (Pre-test)" },
-        { "left": "for", "right": "حلقة محددة تمر تلقائيًا على سلسلة قيم" },
-        { "left": "break", "right": "توقف الحلقة كلها فورًا وتمنع تنفيذ else" },
-        { "left": "continue", "right": "تتخطى بقية الدورة الحالية وتبدأ الدورة التالية" }
+        { "left": "while", "right": "Indefinite pre-test loop controlled by a condition" },
+        { "left": "for", "right": "Definite loop that iterates automatically over a sequence" },
+        { "left": "break", "right": "Immediately stops the entire loop and prevents else from running" },
+        { "left": "continue", "right": "Skips the rest of the current iteration and starts the next one" }
       ],
-      "explain": "هذه هي الفروق الجوهرية بين أدوات التكرار والتحكم فيها في المحاضرة الثالثة.",
+      "explain": "These are the core differences between the looping constructs and control statements in Lecture 3.",
+      "explainAr": "هذه هي الفروق الجوهرية بين أدوات التكرار والتحكم فيها في المحاضرة الثالثة.",
       "src": { "file": "python1-f11", "page": "33-34" }
     },
     {
@@ -511,14 +697,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "رتّب خطوات تنفيذ حلقة `for` الداخلية كما في المخطط الانسيابي للمحاضرة:",
+      "q": "Order the internal execution steps of a `for` loop as shown in the lecture flowchart:",
+      "qAr": "رتّب خطوات تنفيذ حلقة `for` الداخلية كما في المخطط الانسيابي للمحاضرة:",
       "items": [
-        "التهيئة (Init): أخذ أول قيمة من السلسلة",
-        "فحص الشرط (Condition): هل ما زال هناك قيم في السلسلة؟",
-        "تنفيذ جسم الحلقة (Conditional code)",
-        "الزيادة/الانتقال (Increment): الانتقال للقيمة التالية والعودة للفحص"
+        "Initialization (Init): take the first value from the sequence",
+        "Condition check: are there still values left in the sequence?",
+        "Execute the loop body (Conditional code)",
+        "Increment: move to the next value and return to the condition check"
       ],
-      "explain": "تبدأ حلقة `for` بالتهيئة ثم فحص وجود قيم ثم تنفيذ الجسم ثم الانتقال للقيمة التالية والعودة للفحص.",
+      "explain": "A `for` loop begins with initialization, checks whether values remain, executes the body, then advances to the next value and repeats the check.",
+      "explainAr": "تبدأ حلقة `for` بالتهيئة ثم فحص وجود قيم ثم تنفيذ الجسم ثم الانتقال للقيمة التالية والعودة للفحص.",
       "src": { "file": "python1-f11", "page": "11-12" }
     },
     {
@@ -526,10 +714,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "قارن بين `break` و`continue`، واذكر لماذا يجب وضع تحديث العداد قبل `continue` داخل حلقة `while`؟",
-      "answer": "تُنهي `break` الحلقة الحالية بالكامل فورًا وتنتقل لأول سطر بعد الحلقة (وتمنع تنفيذ `else`)، بينما تُنهي `continue` الدورة الحالية فقط وتقفز لأعلى الحلقة لبدء الدورة التالية. وفي حلقة `while` يجب وضع تحديث العداد (مثل `num += 1`) قبل `continue`؛ لأنه لو وُضع بعدها فستقفز `continue` فوق التحديث فيبقى العداد ثابتًا وتتحول الحلقة إلى حلقة لا نهائية (`Infinite Loop`).",
-      "keywords": ["تنهي الحلقة", "الدورة الحالية", "تحديث العداد", "حلقة لا نهائية"],
-      "explain": "فهم موضع التحديث مع `continue` في `while` يمنع أحد أشهر أخطاء الحلقات اللانهائية.",
+      "q": "Compare `break` and `continue`, and explain why the counter update must be placed before `continue` inside a `while` loop.",
+      "qAr": "قارن بين `break` و`continue`، واذكر لماذا يجب وضع تحديث العداد قبل `continue` داخل حلقة `while`؟",
+      "answer": "`break` immediately terminates the entire current loop and transfers execution to the first statement after the loop (preventing `else` from running), whereas `continue` ends only the current iteration and jumps to the top of the loop to begin the next iteration. In a `while` loop, the counter update (e.g., `num += 1`) must be placed before `continue`; otherwise, `continue` skips over the update, leaving the counter unchanged and causing an `Infinite Loop`.",
+      "answerAr": "تُنهي `break` الحلقة الحالية بالكامل فورًا وتنتقل لأول سطر بعد الحلقة (وتمنع تنفيذ `else`)، بينما تُنهي `continue` الدورة الحالية فقط وتقفز لأعلى الحلقة لبدء الدورة التالية. وفي حلقة `while` يجب وضع تحديث العداد (مثل `num += 1`) قبل `continue`؛ لأنه لو وُضع بعدها فستقفز `continue` فوق التحديث فيبقى العداد ثابتًا وتتحول الحلقة إلى حلقة لا نهائية (`Infinite Loop`).",
+      "keywords": ["terminates", "current iteration", "update", "infinite loop"],
+      "explain": "Understanding where to place the counter update with `continue` in `while` prevents one of the most common infinite-loop bugs.",
+      "explainAr": "فهم موضع التحديث مع `continue` في `while` يمنع أحد أشهر أخطاء الحلقات اللانهائية.",
       "src": { "file": "python1-f11", "page": "26-27, 34" }
     }
   ]

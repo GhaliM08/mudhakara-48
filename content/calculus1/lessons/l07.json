@@ -1,11 +1,13 @@
 {
   "id": "l07",
   "unitId": "u3",
-  "title": "الدوال الأصلية والتكامل غير المحدود والمحدود والتعويض",
+  "title": "Antiderivatives, Indefinite & Definite Integrals & u-Substitution",
+  "ar": "الدوال الأصلية والتكامل غير المحدود والمحدود والتعويض",
   "intro": [
     {
       "type": "p",
-      "text": "يختتم هذا الدرس مقرر تفاضل وتكامل 1 بالانتقال من الاشتقاق إلى العملية العكسية له وهي التكامل: الدوال الأصلية (Antiderivatives) والتكامل غير المحدود (Indefinite Integral) وقواعده الأساسية، والتكامل بالتعويض (Substitution)، ومجموع ريمان والتكامل المحدود (Definite Integral) والنظرية الأساسية للتفاضل والتكامل.",
+      "text": "This final lesson of Calculus 1 moves from differentiation to its inverse process, integration: antiderivatives and indefinite integrals with their basic rules, integration by u-substitution, Riemann sums and definite integrals, and the Fundamental Theorem of Calculus.",
+      "ar": "يختتم هذا الدرس مقرر تفاضل وتكامل 1 بالانتقال من الاشتقاق إلى العملية العكسية له وهي التكامل: الدوال الأصلية (Antiderivatives) والتكامل غير المحدود (Indefinite Integral) وقواعده الأساسية، والتكامل بالتعويض (Substitution)، ومجموع ريمان والتكامل المحدود (Definite Integral) والنظرية الأساسية للتفاضل والتكامل.",
       "src": [
         { "file": "calculus1-f01", "page": 1 },
         { "file": "calculus1-f05", "page": 1 },
@@ -16,19 +18,29 @@
   "sections": [
     {
       "id": "s1",
-      "title": "الدوال الأصلية والتكامل غير المحدود (Antiderivatives & Indefinite Integral)",
+      "title": "Antiderivatives & the Indefinite Integral",
+      "ar": "الدوال الأصلية والتكامل غير المحدود",
       "blocks": [
         {
           "type": "def",
-          "term": "الدالة الأصلية والتكامل غير المحدود وثابت التكامل",
-          "text": "الدالة الأصلية (Antiderivative) F(x) للدالة f(x) هي الدالة التي تحقق F'(x) = f(x). ويُكتب التكامل غير المحدود (Indefinite Integral) بالصورة ∫ f(x) dx = F(x) + C، حيث يُسمى C ثابت التكامل (Constant of Integration).",
+          "term": "Antiderivative, Indefinite Integral & Constant of Integration",
+          "text": "An antiderivative F(x) of f(x) is a function satisfying F'(x) = f(x). The indefinite integral is written ∫ f(x) dx = F(x) + C, where C is called the Constant of Integration.",
+          "ar": "الدالة الأصلية (Antiderivative) F(x) للدالة f(x) هي الدالة التي تحقق F'(x) = f(x). ويُكتب التكامل غير المحدود (Indefinite Integral) بالصورة ∫ f(x) dx = F(x) + C، حيث يُسمى C ثابت التكامل (Constant of Integration).",
           "src": { "file": "calculus1-f01", "page": 1 }
         },
         {
           "type": "table",
-          "caption": "قواعد التكامل غير المحدود الأساسية",
-          "headers": ["القاعدة", "الصيغة الرياضية", "شرط / ملاحظة"],
+          "caption": "Basic Indefinite Integration Rules",
+          "headers": ["Rule", "Formula", "Condition / Note"],
           "rows": [
+            ["Constant Rule", "∫ k dx = kx + C", "k is a constant"],
+            ["Power Rule for Integration", "∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C", "Provided n ≠ -1"],
+            ["Generalized Power Rule", "∫ uⁿ · u' dx = uⁿ⁺¹ / (n + 1) + C", "Provided n ≠ -1"],
+            ["Integral of sin", "∫ sin(u) · u' dx = -cos(u) + C", "Negative sign since D_x[cos] is negative"],
+            ["Integral of cos", "∫ cos(u) · u' dx = +sin(u) + C", "Positive sign since D_x[sin] is positive"],
+            ["Linearity (Sum & Constant Multiple)", "∫ [a·f(x) ± b·g(x)] dx = a∫f(x)dx ± b∫g(x)dx", "Integrals distribute over sums and differences"]
+          ],
+          "rowsAr": [
             ["تكامل الثابت", "∫ k dx = kx + C", "k عدد ثابت"],
             ["قاعدة القوة في التكامل", "∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C", "بشرط n ≠ -1"],
             ["قاعدة القوة المعممة (بالتعويض)", "∫ uⁿ · u' dx = uⁿ⁺¹ / (n + 1) + C", "بشرط n ≠ -1"],
@@ -44,8 +56,9 @@
         {
           "type": "note",
           "variant": "conflict",
-          "title": "تعارض مهم في إشارة ∫ cos(u)·u' dx بين الملخص وحل المذكرة",
-          "text": "ورد في ملخص لبعض القوانين (ص1) أن ∫ cos(u)·u' dx = -sin(u) + C بإشارة سالبة، وهو خطأ مطبعي/كتابي؛ فالصحيح المثبت في حل مذكرة التفاضل والتكامل (ص227 مسألة 26، وص271 مسألة 17 و 20) هو ∫ cos(u)·u' dx = +sin(u) + C لأن مشتقة sin(u) هي +cos(u)·u'.",
+          "title": "Important Source Conflict on the Sign of ∫ cos(u)·u' dx",
+          "text": "The Formula Summary (p. 1) states ∫ cos(u)·u' dx = -sin(u) + C with a minus sign, which is a typo. The correct formula verified in the Notebook Solutions (p. 227 Problem 26, and p. 271 Problems 17 & 20) is ∫ cos(u)·u' dx = +sin(u) + C because D_x[sin(u)] = +cos(u)·u'.",
+          "ar": "ورد في ملخص لبعض القوانين (ص1) أن ∫ cos(u)·u' dx = -sin(u) + C بإشارة سالبة، وهو خطأ مطبعي/كتابي؛ فالصحيح المثبت في حل مذكرة التفاضل والتكامل (ص227 مسألة 26، وص271 مسألة 17 و 20) هو ∫ cos(u)·u' dx = +sin(u) + C لأن مشتقة sin(u) هي +cos(u)·u'.",
           "src": [
             { "file": "calculus1-f05", "page": 1 },
             { "file": "calculus1-f03", "page": 227 },
@@ -54,8 +67,9 @@
         },
         {
           "type": "example",
-          "title": "أمثلة محلولة على التكامل غير المحدود (من حل المذكرة ص226–227)",
-          "text": "1) احسب: ∫ (4x⁵ - x³) dx\nالحل: 4 · (x⁶/6) - (x⁴/4) + C = (2/3)x⁶ - (1/4)x⁴ + C.\n\n2) احسب: ∫ (3/x² - 2/x³) dx\nالحل: نعيد كتابتها بأسس سالبة: ∫ (3x⁻² - 2x⁻³) dx = 3(x⁻¹ / -1) - 2(x⁻² / -2) + C = -3/x + 1/x² + C.\n\n3) احسب: ∫ (t² - 2 cos(t)) dt\nالحل: t³/3 - 2 sin(t) + C.",
+          "title": "Worked Examples on Indefinite Integrals (Notebook Solutions pp. 226–227)",
+          "text": "1) Evaluate: ∫ (4x⁵ - x³) dx\nSolution: 4 · (x⁶/6) - (x⁴/4) + C = (2/3)x⁶ - (1/4)x⁴ + C.\n\n2) Evaluate: ∫ (3/x² - 2/x³) dx\nSolution: Rewrite with negative exponents: ∫ (3x⁻² - 2x⁻³) dx = 3(x⁻¹ / -1) - 2(x⁻² / -2) + C = -3/x + 1/x² + C.\n\n3) Evaluate: ∫ (t² - 2 cos(t)) dt\nSolution: t³/3 - 2 sin(t) + C.",
+          "ar": "1) ∫ (4x⁵ - x³) dx = (2/3)x⁶ - (1/4)x⁴ + C.\n2) ∫ (3/x² - 2/x³) dx = -3/x + 1/x² + C.\n3) ∫ (t² - 2 cos(t)) dt = t³/3 - 2 sin(t) + C.",
           "src": { "file": "calculus1-f03", "page": "226-227" }
         }
       ],
@@ -63,52 +77,65 @@
         {
           "id": "l07-s1-c1",
           "type": "mcq",
-          "q": "ما ناتج التكامل ∫ (t² - 2 cos(t)) dt (من حل المذكرة ص227)؟",
+          "q": "Evaluate ∫ (t² - 2 cos(t)) dt (Notebook Solutions p. 227):",
+          "qAr": "ما ناتج التكامل ∫ (t² - 2 cos(t)) dt (من حل المذكرة ص227)؟",
           "options": [
             "t³/3 - 2 sin(t) + C",
             "t³/3 + 2 sin(t) + C",
             "2t + 2 sin(t) + C",
             "t³/3 - 2 cos(t) + C"
           ],
+          "optionsAr": [
+            "t³/3 - 2 sin(t) + C",
+            "t³/3 + 2 sin(t) + C",
+            "2t + 2 sin(t) + C",
+            "t³/3 - 2 cos(t) + C"
+          ],
           "answer": 0,
-          "explain": "تكامل t² هو t³/3، وتكامل cos(t) هو +sin(t)، فتبقى الإشارة السالبة أمام 2 كما هي: t³/3 - 2 sin(t) + C.",
+          "explain": "∫ t² dt = t³/3 and ∫ cos(t) dt = +sin(t), so the minus sign before 2 stays unchanged: t³/3 - 2 sin(t) + C.",
+          "explainAr": "تكامل t² هو t³/3، وتكامل cos(t) هو +sin(t)، فتبقى الإشارة السالبة أمام 2 كما هي: t³/3 - 2 sin(t) + C.",
           "whyWrong": {
-            "1": "تكامل cos(t) هو +sin(t) وليس -sin(t) (انتبه للخطأ في ملخص القوانين ص1).",
-            "2": "2t هي مشتقة t² وليست تكاملها.",
-            "3": "تكامل cos(t) هو sin(t) وليس cos(t)."
+            "1": "∫ cos(t) dt = +sin(t), not -sin(t) (watch out for the typo in Formula Summary p. 1).",
+            "2": "2t is the derivative of t², not its integral.",
+            "3": "The integral of cos(t) is sin(t), not cos(t)."
           },
           "src": { "file": "calculus1-f03", "page": 227 }
         },
         {
           "id": "l07-s1-c2",
           "type": "fill",
-          "q": "في التكامل غير المحدود ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C، يُشترط أن يكون n ≠ ____.",
+          "q": "In the power rule ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C, we require n ≠ ____.",
+          "qAr": "في التكامل غير المحدود ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C، يُشترط أن يكون n ≠ ____.",
           "answers": ["-1"],
-          "explain": "إذا كان n = -1 يصبح المقام (n + 1) = 0 وهو غير معرّف.",
+          "explain": "If n = -1, the denominator (n + 1) becomes 0, which is undefined.",
+          "explainAr": "إذا كان n = -1 يصبح المقام (n + 1) = 0 وهو غير معرّف.",
           "src": { "file": "calculus1-f05", "page": 1 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "التكامل بالتعويض (Integration by Substitution)",
+      "title": "Integration by Substitution (u-Substitution)",
+      "ar": "التكامل بالتعويض",
       "blocks": [
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "خطوات التكامل بالتعويض (u-Substitution)",
+          "title": "Steps for Integration by u-Substitution",
+          "titleAr": "خطوات التكامل بالتعويض (u-Substitution)",
           "steps": [
-            { "label": "1. اختيار u", "detail": "اختر الدالة الداخلية u = g(x) (ما داخل القوس أو الجذر أو الزاوية)." },
-            { "label": "2. حساب du", "detail": "اشتق u لإيجاد du = g'(x) dx واضبط أي معامل عددي ناقص بالضرب والقسمة عليه." },
-            { "label": "3. التكامل بالنسبة إلى u", "detail": "حوّل التكامل بالكامل بدلالة u و du ثم كامل بالقواعد الأساسية." },
-            { "label": "4. الرجوع إلى x (أو تبديل الحدود)", "detail": "في غير المحدود أعد التعويض بـ x ولا تنسَ + C؛ وفي المحدود بدّل حدود التكامل إلى قيم u." }
+            { "label": "1. Choose u", "detail": "Let u = g(x) be the inner expression (inside parentheses, a radical, or an angle).", "ar": "اختر الدالة الداخلية u = g(x) (ما داخل القوس أو الجذر أو الزاوية)." },
+            { "label": "2. Compute du", "detail": "Differentiate u to get du = g'(x) dx and adjust any missing constant factor.", "ar": "اشتق u لإيجاد du = g'(x) dx واضبط أي معامل عددي ناقص بالضرب والقسمة عليه." },
+            { "label": "3. Integrate w.r.t. u", "detail": "Rewrite the entire integral in terms of u and du, then integrate using basic rules.", "ar": "حوّل التكامل بالكامل بدلالة u و du ثم كامل بالقواعد الأساسية." },
+            { "label": "4. Substitute Back (or Change Limits)", "detail": "For indefinite integrals, substitute x back and add + C; for definite integrals, change the limits to u-values.", "ar": "في غير المحدود أعد التعويض بـ x ولا تنسَ + C؛ وفي المحدود بدّل حدود التكامل إلى قيم u." }
           ],
           "src": { "file": "calculus1-f03", "page": "271-272" }
         },
         {
           "type": "example",
-          "title": "أمثلة محلولة على التكامل بالتعويض (من حل المذكرة ص227 وص271)",
-          "text": "1) احسب: ∫ (5x² + 1)(5x³ + 3x - 8)⁶ dx\nالحل:\nنفرض u = 5x³ + 3x - 8  ⇒  du = (15x² + 3) dx = 3(5x² + 1) dx  ⇒  (5x² + 1) dx = (1/3) du.\nالتكامل = (1/3) ∫ u⁶ du = (1/3) · (u⁷ / 7) + C = (5x³ + 3x - 8)⁷ / 21 + C.\n\n2) احسب: ∫ cos(3x + 2) dx\nالحل:\nنفرض u = 3x + 2  ⇒  du = 3 dx  ⇒  dx = (1/3) du.\nالتكامل = (1/3) ∫ cos(u) du = (1/3) sin(u) + C = (1/3) sin(3x + 2) + C.\n\n3) احسب: ∫ sin(2x - 4) dx\nالحل:\nنفرض u = 2x - 4  ⇒  du = 2 dx.\nالتكامل = (1/2) ∫ sin(u) du = -(1/2) cos(2x - 4) + C.",
+          "title": "Worked Examples on u-Substitution (Notebook Solutions pp. 227 & 271)",
+          "text": "1) Evaluate: ∫ (5x² + 1)(5x³ + 3x - 8)⁶ dx\nSolution:\nLet u = 5x³ + 3x - 8  ⇒  du = (15x² + 3) dx = 3(5x² + 1) dx  ⇒  (5x² + 1) dx = (1/3) du.\nIntegral = (1/3) ∫ u⁶ du = (1/3) · (u⁷ / 7) + C = (5x³ + 3x - 8)⁷ / 21 + C.\n\n2) Evaluate: ∫ cos(3x + 2) dx\nSolution:\nLet u = 3x + 2  ⇒  du = 3 dx  ⇒  dx = (1/3) du.\nIntegral = (1/3) ∫ cos(u) du = (1/3) sin(u) + C = (1/3) sin(3x + 2) + C.\n\n3) Evaluate: ∫ sin(2x - 4) dx\nSolution:\nLet u = 2x - 4  ⇒  du = 2 dx.\nIntegral = (1/2) ∫ sin(u) du = -(1/2) cos(2x - 4) + C.",
+          "ar": "1) بفرض u = 5x³ + 3x - 8 نحصل على (5x³ + 3x - 8)⁷ / 21 + C.\n2) ∫ cos(3x + 2) dx = (1/3) sin(3x + 2) + C.\n3) ∫ sin(2x - 4) dx = -(1/2) cos(2x - 4) + C.",
           "src": [
             { "file": "calculus1-f03", "page": 227 },
             { "file": "calculus1-f03", "page": 271 }
@@ -119,38 +146,54 @@
         {
           "id": "l07-s2-c1",
           "type": "mcq",
-          "q": "ما ناتج التكامل ∫ cos(3x + 2) dx (من حل المذكرة ص271)؟",
+          "q": "Evaluate ∫ cos(3x + 2) dx (Notebook Solutions p. 271):",
+          "qAr": "ما ناتج التكامل ∫ cos(3x + 2) dx (من حل المذكرة ص271)؟",
           "options": [
             "sin(3x + 2) + C",
             "(1/3) sin(3x + 2) + C",
             "-(1/3) sin(3x + 2) + C",
             "3 sin(3x + 2) + C"
           ],
+          "optionsAr": [
+            "sin(3x + 2) + C",
+            "(1/3) sin(3x + 2) + C",
+            "-(1/3) sin(3x + 2) + C",
+            "3 sin(3x + 2) + C"
+          ],
           "answer": 1,
-          "explain": "بفرض u = 3x + 2 يكون dx = (1/3)du، ومن ثم (1/3) ∫ cos(u) du = (1/3) sin(3x + 2) + C.",
+          "explain": "With u = 3x + 2, dx = (1/3)du, so (1/3) ∫ cos(u) du = (1/3) sin(3x + 2) + C.",
+          "explainAr": "بفرض u = 3x + 2 يكون dx = (1/3)du، ومن ثم (1/3) ∫ cos(u) du = (1/3) sin(3x + 2) + C.",
           "whyWrong": {
-            "0": "نسيان القسمة على مشتقة الزاوية 3.",
-            "2": "تكامل cos هو +sin بإشارة موجبة.",
-            "3": "نضرب في 3 عند الاشتقاق، أما في التكامل فنقسم على 3."
+            "0": "Forgot to divide by the derivative of the angle (3).",
+            "2": "The integral of cos is +sin, with a positive sign.",
+            "3": "We multiply by 3 when differentiating, but divide by 3 when integrating."
           },
           "src": { "file": "calculus1-f03", "page": 271 }
         },
         {
           "id": "l07-s2-c2",
           "type": "mcq",
-          "q": "ما ناتج التكامل ∫ sin(2x - 4) dx (من حل المذكرة ص271)؟",
+          "q": "Evaluate ∫ sin(2x - 4) dx (Notebook Solutions p. 271):",
+          "qAr": "ما ناتج التكامل ∫ sin(2x - 4) dx (من حل المذكرة ص271)؟",
           "options": [
             "(1/2) cos(2x - 4) + C",
             "-(1/2) cos(2x - 4) + C",
             "-2 cos(2x - 4) + C",
             "-cos(2x - 4) + C"
           ],
+          "optionsAr": [
+            "(1/2) cos(2x - 4) + C",
+            "-(1/2) cos(2x - 4) + C",
+            "-2 cos(2x - 4) + C",
+            "-cos(2x - 4) + C"
+          ],
           "answer": 1,
-          "explain": "بفرض u = 2x - 4 يكون dx = (1/2)du وتكامل sin(u) هو -cos(u)، فالناتج -(1/2) cos(2x - 4) + C.",
+          "explain": "With u = 2x - 4, dx = (1/2)du and ∫ sin(u) du = -cos(u), giving -(1/2) cos(2x - 4) + C.",
+          "explainAr": "بفرض u = 2x - 4 يكون dx = (1/2)du وتكامل sin(u) هو -cos(u)، فالناتج -(1/2) cos(2x - 4) + C.",
           "whyWrong": {
-            "0": "نسيان الإشارة السالبة في تكامل sin(u).",
-            "2": "نقسم على 2 في التكامل ولا نضرب فيها.",
-            "3": "نسيان معامل التعويض 1/2."
+            "0": "Forgot the minus sign in ∫ sin(u) du = -cos(u).",
+            "2": "Divide by 2 when integrating, do not multiply by 2.",
+            "3": "Forgot the substitution factor 1/2."
           },
           "src": { "file": "calculus1-f03", "page": 271 }
         }
@@ -158,12 +201,14 @@
     },
     {
       "id": "s3",
-      "title": "التكامل المحدود والتعويض في الحدود (Definite Integral)",
+      "title": "The Definite Integral & Changing Limits in Substitution",
+      "ar": "التكامل المحدود والتعويض في الحدود",
       "blocks": [
         {
           "type": "def",
-          "term": "التكامل المحدود (Definite Integral) والنظرية الأساسية",
-          "text": "يُعرّف التكامل المحدود للدالة f على [a, b] كنهاية مجموع ريمان ∫ₐᵇ f(x) dx = A_up - A_down (صافي المساحة)، ويُحسب عملياً عبر النظرية الأساسية للتفاضل والتكامل بإيجاد دالة أصلية F(x) والتعويض بالحد العلوي مطروحاً منه السفلي: ∫ₐᵇ f(x) dx = F(b) - F(a).",
+          "term": "Definite Integral & Fundamental Theorem of Calculus",
+          "text": "The definite integral of f on [a, b] is defined as the limit of a Riemann sum ∫ₐᵇ f(x) dx = A_up - A_down (net signed area), and is evaluated via the Fundamental Theorem of Calculus using an antiderivative F(x): ∫ₐᵇ f(x) dx = F(b) - F(a).",
+          "ar": "يُعرّف التكامل المحدود للدالة f على [a, b] كنهاية مجموع ريمان ∫ₐᵇ f(x) dx = A_up - A_down (صافي المساحة)، ويُحسب عملياً عبر النظرية الأساسية للتفاضل والتكامل بإيجاد دالة أصلية F(x) والتعويض: ∫ₐᵇ f(x) dx = F(b) - F(a).",
           "src": [
             { "file": "calculus1-f03", "page": 259 },
             { "file": "calculus1-f03", "page": 272 }
@@ -171,7 +216,7 @@
         },
         {
           "type": "math",
-          "text": "∫ₐᵇ f(x) dx = [ F(x) ]ₐᵇ = F(b) - F(a)   ،   والقيمة المتوسطة:  f_avg = [1 / (b - a)] · ∫ₐᵇ f(x) dx",
+          "text": "∫ₐᵇ f(x) dx = [ F(x) ]ₐᵇ = F(b) - F(a)   ,   Average Value:  f_avg = [1 / (b - a)] · ∫ₐᵇ f(x) dx",
           "src": [
             { "file": "calculus1-f03", "page": 272 },
             { "file": "calculus1-f03", "page": 276 }
@@ -179,15 +224,17 @@
         },
         {
           "type": "example",
-          "title": "حساب تكاملات محدودة بالتعويض وتبديل الحدود (من حل المذكرة ص272)",
-          "text": "1) احسب: ∫₀¹ (x² + 1)¹⁰ · (2x) dx\nالحل:\nنفرض u = x² + 1  ⇒  du = 2x dx.\nنبدّل حدود التكامل:\n• عندما x = 0 ⇒ u = 0² + 1 = 1.\n• عندما x = 1 ⇒ u = 1² + 1 = 2.\nالتكامل = ∫₁² u¹⁰ du = [u¹¹ / 11]₁² = (2¹¹ - 1¹¹) / 11 = (2048 - 1) / 11 = 2047 / 11.\n\n2) احسب: ∫₂¹⁰ √(y - 1) dy\nالحل:\nنفرض u = y - 1 ⇒ du = dy.\nالحدود الجديدة: عند y = 2 ⇒ u = 1، وعند y = 10 ⇒ u = 9.\nالتكامل = ∫₁⁹ u^(1/2) du = [(2/3) u^(3/2)]₁⁹ = (2/3)(27) - (2/3)(1) = 52 / 3.",
+          "title": "Definite Integrals with u-Substitution & Changed Limits (Notebook Solutions p. 272)",
+          "text": "1) Evaluate: ∫₀¹ (x² + 1)¹⁰ · (2x) dx\nSolution:\nLet u = x² + 1  ⇒  du = 2x dx.\nChange the limits:\n• When x = 0 ⇒ u = 0² + 1 = 1.\n• When x = 1 ⇒ u = 1² + 1 = 2.\nIntegral = ∫₁² u¹⁰ du = [u¹¹ / 11]₁² = (2¹¹ - 1¹¹) / 11 = (2048 - 1) / 11 = 2047 / 11.\n\n2) Evaluate: ∫₂¹⁰ √(y - 1) dy\nSolution:\nLet u = y - 1 ⇒ du = dy.\nNew limits: y = 2 ⇒ u = 1; y = 10 ⇒ u = 9.\nIntegral = ∫₁⁹ u^(1/2) du = [(2/3) u^(3/2)]₁⁹ = (2/3)(27) - (2/3)(1) = 52 / 3.",
+          "ar": "1) بفرض u = x² + 1 تصبح الحدود من 1 إلى 2، والناتج (2¹¹ - 1¹¹)/11 = 2047/11.\n2) بفرض u = y - 1 تصبح الحدود من 1 إلى 9، والناتج (2/3)(27 - 1) = 52/3.",
           "src": { "file": "calculus1-f03", "page": 272 }
         },
         {
           "type": "note",
           "variant": "tip",
-          "title": "ملاحظة التماثل في التكامل المحدود على [-a, a]",
-          "text": "عند التكامل على فترة متماثلة [-a, a]: إذا كانت الدالة فردية (Odd) فإن ∫₋ₐᵃ f(x) dx = 0، وإذا كانت زوجية (Even) فإن ∫₋ₐᵃ f(x) dx = 2 ∫₀ᵃ f(x) dx.",
+          "title": "Symmetry Property on [-a, a]",
+          "text": "When integrating over a symmetric interval [-a, a]: if f is odd, ∫₋ₐᵃ f(x) dx = 0; if f is even, ∫₋ₐᵃ f(x) dx = 2 ∫₀ᵃ f(x) dx.",
+          "ar": "عند التكامل على فترة متماثلة [-a, a]: إذا كانت الدالة فردية (Odd) فإن ∫₋ₐᵃ f(x) dx = 0، وإذا كانت زوجية (Even) فإن ∫₋ₐᵃ f(x) dx = 2 ∫₀ᵃ f(x) dx.",
           "src": { "file": "calculus1-f03", "page": 276 }
         }
       ],
@@ -195,26 +242,29 @@
         {
           "id": "l07-s3-c1",
           "type": "mcq",
-          "q": "ما قيمة التكامل المحدود ∫₂¹⁰ √(y - 1) dy (من حل المذكرة ص272)؟",
+          "q": "What is the value of the definite integral ∫₂¹⁰ √(y - 1) dy (Notebook Solutions p. 272)?",
+          "qAr": "ما قيمة التكامل المحدود ∫₂¹⁰ √(y - 1) dy (من حل المذكرة ص272)؟",
           "options": ["26/3", "52/3", "54/3", "18"],
+          "optionsAr": ["26/3", "52/3", "54/3", "18"],
           "answer": 1,
-          "explain": "بتعويض u = y - 1 تصبح الحدود من 1 إلى 9، والناتج (2/3)(9^(3/2) - 1^(3/2)) = (2/3)(27 - 1) = 52/3.",
+          "explain": "With u = y - 1, limits become 1 to 9, giving (2/3)(9^(3/2) - 1^(3/2)) = (2/3)(27 - 1) = 52/3.",
+          "explainAr": "بتعويض u = y - 1 تصبح الحدود من 1 إلى 9، والناتج (2/3)(9^(3/2) - 1^(3/2)) = (2/3)(27 - 1) = 52/3.",
           "whyWrong": {
-            "0": "نسيان ضرب (27 - 1) في 2.",
-            "2": "نسيان طرح الحد السفلي 1^(3/2) = 1.",
-            "3": "18 = 54/3 بعد إهمال الحد السفلي."
+            "0": "Forgot to multiply (27 - 1) by 2.",
+            "2": "Forgot to subtract the lower limit 1^(3/2) = 1.",
+            "3": "18 = 54/3 comes from ignoring the lower limit."
           },
           "src": { "file": "calculus1-f03", "page": 272 }
         },
         {
           "id": "l07-s3-c2",
           "type": "tf",
-          "q": "في التكامل المحدود على فترة متماثلة [-a, a]، إذا كانت الدالة f فردية فإن ∫₋ₐᵃ f(x) dx = 0.",
+          "q": "On a symmetric interval [-a, a], if f is an odd function, then ∫₋ₐᵃ f(x) dx = 0.",
+          "qAr": "في التكامل المحدود على فترة متماثلة [-a, a]، إذا كانت الدالة f فردية فإن ∫₋ₐᵃ f(x) dx = 0.",
           "answer": true,
-          "explain": "صحيح؛ المساحة فوق المحور تلغي المساحة المساوية لها تحت المحور في الدوال الفردية.",
-          "whyWrong": {
-            "false": "من خصائص التماثل في Section 4.5 (ص276): تكامل الدالة الفردية على [-a, a] يساوي صفراً."
-          },
+          "explain": "True; the area above the x-axis cancels the equal area below the x-axis for odd functions.",
+          "explainAr": "صحيح؛ المساحة فوق المحور تلغي المساحة المساوية لها تحت المحور في الدوال الفردية.",
+          "whyWrong": "By the symmetry property in Section 4.5 (p. 276), the integral of an odd function over [-a, a] is 0.",
           "src": { "file": "calculus1-f03", "page": 276 }
         }
       ]
@@ -224,6 +274,12 @@
     {
       "type": "list",
       "items": [
+        "Indefinite integration is the inverse of differentiation and always includes the constant of integration + C.",
+        "Power rule: ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C for n ≠ -1.",
+        "∫ sin(u)·u' dx = -cos(u) + C, and ∫ cos(u)·u' dx = +sin(u) + C.",
+        "In u-substitution, choose u and compute du; for definite integrals, change the limits of integration to u-values."
+      ],
+      "itemsAr": [
         "التكامل غير المحدود هو العملية العكسية للاشتقاق ويضاف إليه دائماً ثابت التكامل + C.",
         "قاعدة القوة: ∫ xⁿ dx = xⁿ⁺¹ / (n + 1) + C بشرط n ≠ -1.",
         "تكامل sin(u)·u' هو -cos(u) + C، وتكامل cos(u)·u' هو +sin(u) + C.",
@@ -236,171 +292,215 @@
     }
   ],
   "glossary": [
-    { "term": "Antiderivative (الدالة الأصلية)", "def": "دالة F(x) مشتقتها تساوي الدالة المعطاة f(x).", "src": { "file": "calculus1-f01", "page": 1 } },
-    { "term": "Indefinite Integral (التكامل غير المحدود)", "def": "عائلة جميع الدوال الأصلية للدالة f(x) وتُكتب ∫ f(x) dx = F(x) + C.", "src": { "file": "calculus1-f01", "page": 1 } },
-    { "term": "Constant of Integration (ثابت التكامل)", "def": "الثابت الاختياري C المضاف في نهاية كل تكامل غير محدود.", "src": { "file": "calculus1-f01", "page": 1 } },
-    { "term": "Riemann Sum (مجموع ريمان)", "def": "مجموع مساحات مستطيلات تقريبية تحت المنحنى يؤول إلى التكامل المحدود.", "src": { "file": "calculus1-f03", "page": 259 } },
-    { "term": "Definite Integral (التكامل المحدود)", "def": "قيمة عددية ∫ₐᵇ f(x) dx تمثل صافي المساحة بين المنحنى ومحور x على [a, b].", "src": { "file": "calculus1-f03", "page": 259 } }
+    { "term": "Antiderivative", "def": "A function F(x) whose derivative equals the given function f(x).", "ar": "الدالة الأصلية: دالة F(x) مشتقتها تساوي الدالة المعطاة f(x).", "src": { "file": "calculus1-f01", "page": 1 } },
+    { "term": "Indefinite Integral", "def": "The family of all antiderivatives of f(x), written ∫ f(x) dx = F(x) + C.", "ar": "التكامل غير المحدود: عائلة جميع الدوال الأصلية للدالة f(x) وتُكتب ∫ f(x) dx = F(x) + C.", "src": { "file": "calculus1-f01", "page": 1 } },
+    { "term": "Constant of Integration", "def": "The arbitrary constant C added at the end of every indefinite integral.", "ar": "ثابت التكامل: الثابت الاختياري C المضاف في نهاية كل تكامل غير محدود.", "src": { "file": "calculus1-f01", "page": 1 } },
+    { "term": "Riemann Sum", "def": "A sum of approximating rectangle areas under a curve whose limit defines the definite integral.", "ar": "مجموع ريمان: مجموع مساحات مستطيلات تقريبية تحت المنحنى يؤول إلى التكامل المحدود.", "src": { "file": "calculus1-f03", "page": 259 } },
+    { "term": "Definite Integral", "def": "A number ∫ₐᵇ f(x) dx representing the net signed area between the curve and the x-axis on [a, b].", "ar": "التكامل المحدود: قيمة عددية ∫ₐᵇ f(x) dx تمثل صافي المساحة بين المنحنى ومحور x على [a, b].", "src": { "file": "calculus1-f03", "page": 259 } }
   ],
   "dontForget": [
-    { "text": "لا تنسَ كتابة ثابت التكامل (+ C) في نهاية كل تكامل غير محدود.", "src": { "file": "calculus1-f01", "page": 1 } },
-    { "text": "تذكر التصحيح: ∫ cos(u)·u' dx = +sin(u) + C (موجبة وليست سالبة كما ورد سهواً في ملخص القوانين ص1).", "src": { "file": "calculus1-f03", "page": 227 } },
-    { "text": "عند التعويض في التكامل المحدود، إما أن تبدّل حدود التكامل إلى قيم u أو تعيد u إلى x قبل التعويض بالحدود الأصلية.", "src": { "file": "calculus1-f03", "page": 272 } }
+    { "text": "Never forget to write the constant of integration (+ C) at the end of every indefinite integral.", "ar": "لا تنسَ كتابة ثابت التكامل (+ C) في نهاية كل تكامل غير محدود.", "src": { "file": "calculus1-f01", "page": 1 } },
+    { "text": "Remember the correction: ∫ cos(u)·u' dx = +sin(u) + C (positive, NOT negative as mistakenly printed in Formula Summary p. 1).", "ar": "تذكر التصحيح: ∫ cos(u)·u' dx = +sin(u) + C (موجبة وليست سالبة كما ورد سهواً في ملخص القوانين ص1).", "src": { "file": "calculus1-f03", "page": 227 } },
+    { "text": "When using substitution in a definite integral, either change the limits to u-values or substitute x back before evaluating.", "ar": "عند التعويض في التكامل المحدود، إما أن تبدّل حدود التكامل إلى قيم u أو تعيد u إلى x قبل التعويض بالحدود الأصلية.", "src": { "file": "calculus1-f03", "page": 272 } }
   ],
   "questions": [
     {
       "id": "l07-q01",
       "type": "mcq",
-      "q": "ما ناتج التكامل ∫ (x¹⁰⁰ + x⁹⁹) dx (من حل المذكرة ص226)؟",
+      "q": "Evaluate ∫ (x¹⁰⁰ + x⁹⁹) dx (Notebook Solutions p. 226):",
+      "qAr": "ما ناتج التكامل ∫ (x¹⁰⁰ + x⁹⁹) dx (من حل المذكرة ص226)؟",
       "options": [
         "100x⁹⁹ + 99x⁹⁸ + C",
         "x¹⁰¹/101 + x¹⁰⁰/100 + C",
         "x¹⁰¹ + x¹⁰⁰ + C",
         "x⁹⁹/99 + x⁹⁸/98 + C"
       ],
+      "optionsAr": [
+        "100x⁹⁹ + 99x⁹⁸ + C",
+        "x¹⁰¹/101 + x¹⁰⁰/100 + C",
+        "x¹⁰¹ + x¹⁰⁰ + C",
+        "x⁹⁹/99 + x⁹⁸/98 + C"
+      ],
       "answer": 1,
-      "explain": "بتطبيق قاعدة القوة ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C على كل حد نحصل على x¹⁰¹/101 + x¹⁰⁰/100 + C.",
+      "explain": "Applying the power rule ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C to each term gives x¹⁰¹/101 + x¹⁰⁰/100 + C.",
+      "explainAr": "بتطبيق قاعدة القوة ∫ xⁿ dx = xⁿ⁺¹/(n + 1) + C على كل حد نحصل على x¹⁰¹/101 + x¹⁰⁰/100 + C.",
       "whyWrong": {
-        "0": "هذه هي المشتقة وليست التكامل.",
-        "2": "نسيان القسمة على الأس الجديد (101 و 100).",
-        "3": "تم طرح 1 من الأس بدلاً من إضافة 1."
+        "0": "This is the derivative, not the integral.",
+        "2": "Forgot to divide by the new exponents (101 and 100).",
+        "3": "Subtracted 1 from the exponent instead of adding 1."
       },
       "src": { "file": "calculus1-f03", "page": 226 }
     },
     {
       "id": "l07-q02",
       "type": "mcq",
-      "q": "ما ناتج التكامل ∫ (3/x² - 2/x³) dx (من حل المذكرة ص226)؟",
+      "q": "Evaluate ∫ (3/x² - 2/x³) dx (Notebook Solutions p. 226):",
+      "qAr": "ما ناتج التكامل ∫ (3/x² - 2/x³) dx (من حل المذكرة ص226)؟",
       "options": [
         "-3/x + 1/x² + C",
         "3/x - 1/x² + C",
         "-3/x - 1/x² + C",
         "-6/x³ + 6/x⁴ + C"
       ],
+      "optionsAr": [
+        "-3/x + 1/x² + C",
+        "3/x - 1/x² + C",
+        "-3/x - 1/x² + C",
+        "-6/x³ + 6/x⁴ + C"
+      ],
       "answer": 0,
-      "explain": "نكتبها ∫ (3x⁻² - 2x⁻³) dx = 3(x⁻¹ / -1) - 2(x⁻² / -2) + C = -3/x + 1/x² + C.",
+      "explain": "Rewrite as ∫ (3x⁻² - 2x⁻³) dx = 3(x⁻¹ / -1) - 2(x⁻² / -2) + C = -3/x + 1/x² + C.",
+      "explainAr": "نكتبها ∫ (3x⁻² - 2x⁻³) dx = 3(x⁻¹ / -1) - 2(x⁻² / -2) + C = -3/x + 1/x² + C.",
       "whyWrong": {
-        "1": "خطأ في إشارتي القسمة على -1 و -2.",
-        "2": "-2 / -2 = +1 وليس -1.",
-        "3": "هذه هي المشتقة وليست التكامل."
+        "1": "Sign errors when dividing by -1 and -2.",
+        "2": "-2 / -2 = +1, not -1.",
+        "3": "This is the derivative, not the integral."
       },
       "src": { "file": "calculus1-f03", "page": 226 }
     },
     {
       "id": "l07-q03",
       "type": "mcq",
-      "q": "ما ناتج التكامل ∫ (2x + 1)³ · 2 dx (من حل المذكرة ص227)؟",
+      "q": "Evaluate ∫ (2x + 1)³ · 2 dx (Notebook Solutions p. 227):",
+      "qAr": "ما ناتج التكامل ∫ (2x + 1)³ · 2 dx (من حل المذكرة ص227)؟",
       "options": [
         "(2x + 1)⁴ / 4 + C",
         "(2x + 1)⁴ / 8 + C",
         "(2x + 1)⁴ + C",
         "6(2x + 1)² + C"
       ],
+      "optionsAr": [
+        "(2x + 1)⁴ / 4 + C",
+        "(2x + 1)⁴ / 8 + C",
+        "(2x + 1)⁴ + C",
+        "6(2x + 1)² + C"
+      ],
       "answer": 0,
-      "explain": "بفرض u = 2x + 1 فإن du = 2 dx متوفرة بالكامل، إذن ∫ u³ du = u⁴/4 + C = (2x + 1)⁴ / 4 + C.",
+      "explain": "With u = 2x + 1, du = 2 dx is already present, so ∫ u³ du = u⁴/4 + C = (2x + 1)⁴ / 4 + C.",
+      "explainAr": "بفرض u = 2x + 1 فإن du = 2 dx متوفرة بالكامل، إذن ∫ u³ du = u⁴/4 + C = (2x + 1)⁴ / 4 + C.",
       "whyWrong": {
-        "1": "العامل 2 موجود أصلاً داخل التكامل كـ du فلا نقسم عليه مرة ثانية.",
-        "2": "نسيان القسمة على الأس الجديد 4.",
-        "3": "تم اشتقاق المقدار بدلاً من تكامله."
+        "1": "The factor 2 is already inside the integral as du; do not divide by 2 again.",
+        "2": "Forgot to divide by the new exponent 4.",
+        "3": "Differentiated instead of integrating."
       },
       "src": { "file": "calculus1-f03", "page": 227 }
     },
     {
       "id": "l07-q04",
       "type": "mcq",
-      "q": "ما قيمة التكامل المحدود ∫₀¹ (x² + 1)¹⁰ · (2x) dx (من حل المذكرة ص272)؟",
+      "q": "Evaluate the definite integral ∫₀¹ (x² + 1)¹⁰ · (2x) dx (Notebook Solutions p. 272):",
+      "qAr": "ما قيمة التكامل المحدود ∫₀¹ (x² + 1)¹⁰ · (2x) dx (من حل المذكرة ص272)؟",
       "options": ["2048 / 11", "2047 / 11", "1023 / 11", "1 / 11"],
+      "optionsAr": ["2048 / 11", "2047 / 11", "1023 / 11", "1 / 11"],
       "answer": 1,
-      "explain": "بفرض u = x² + 1 تصبح الحدود من 1 إلى 2، فيكون الناتج (2¹¹ - 1¹¹)/11 = (2048 - 1)/11 = 2047/11.",
+      "explain": "With u = x² + 1, the limits become 1 to 2, giving (2¹¹ - 1¹¹)/11 = (2048 - 1)/11 = 2047/11.",
+      "explainAr": "بفرض u = x² + 1 تصبح الحدود من 1 إلى 2، فيكون الناتج (2¹¹ - 1¹¹)/11 = (2048 - 1)/11 = 2047/11.",
       "whyWrong": {
-        "0": "نسيان طرح الحد السفلي 1¹¹/11 = 1/11.",
-        "2": "2¹¹ = 2048 وليست 1024.",
-        "3": "لم يُعوّض بالحد العلوي u = 2."
+        "0": "Forgot to subtract the lower limit 1¹¹/11 = 1/11.",
+        "2": "2¹¹ = 2048, not 1024.",
+        "3": "Did not evaluate at the upper limit u = 2."
       },
       "src": { "file": "calculus1-f03", "page": 272 }
     },
     {
       "id": "l07-q05",
       "type": "mcq",
-      "q": "ما ناتج التكامل ∫ (5x² + 1)(5x³ + 3x - 8)⁶ dx (من حل المذكرة ص227)؟",
+      "q": "Evaluate ∫ (5x² + 1)(5x³ + 3x - 8)⁶ dx (Notebook Solutions p. 227):",
+      "qAr": "ما ناتج التكامل ∫ (5x² + 1)(5x³ + 3x - 8)⁶ dx (من حل المذكرة ص227)؟",
       "options": [
         "(5x³ + 3x - 8)⁷ / 7 + C",
         "(5x³ + 3x - 8)⁷ / 21 + C",
         "3(5x³ + 3x - 8)⁷ / 7 + C",
         "(5x³ + 3x - 8)⁷ / 3 + C"
       ],
+      "optionsAr": [
+        "(5x³ + 3x - 8)⁷ / 7 + C",
+        "(5x³ + 3x - 8)⁷ / 21 + C",
+        "3(5x³ + 3x - 8)⁷ / 7 + C",
+        "(5x³ + 3x - 8)⁷ / 3 + C"
+      ],
       "answer": 1,
-      "explain": "u = 5x³ + 3x - 8 ⇒ du = 3(5x² + 1) dx، لذا نضرب في 1/3 ثم نقسم على 7: (1/3)(u⁷/7) = u⁷/21 + C.",
+      "explain": "u = 5x³ + 3x - 8 ⇒ du = 3(5x² + 1) dx, so multiply by 1/3 and divide by 7: (1/3)(u⁷/7) = u⁷/21 + C.",
+      "explainAr": "u = 5x³ + 3x - 8 ⇒ du = 3(5x² + 1) dx، لذا نضرب في 1/3 ثم نقسم على 7: (1/3)(u⁷/7) = u⁷/21 + C.",
       "whyWrong": {
-        "0": "نسيان عامل التعويض 1/3.",
-        "2": "يجب الضرب في 1/3 وليس في 3.",
-        "3": "نسيان القسمة على الأس الجديد 7."
+        "0": "Forgot the substitution factor 1/3.",
+        "2": "Multiply by 1/3, not by 3.",
+        "3": "Forgot to divide by the new exponent 7."
       },
       "src": { "file": "calculus1-f03", "page": 227 }
     },
     {
       "id": "l07-q06",
       "type": "mcq",
-      "q": "ما قيمة التكامل المحدود ∫₋₁⁰ √(x³ + 1) · (3x²) dx (من حل المذكرة ص272)؟",
+      "q": "Evaluate the definite integral ∫₋₁⁰ √(x³ + 1) · (3x²) dx (Notebook Solutions p. 272):",
+      "qAr": "ما قيمة التكامل المحدود ∫₋₁⁰ √(x³ + 1) · (3x²) dx (من حل المذكرة ص272)؟",
       "options": ["2/3", "3/2", "1/3", "0"],
+      "optionsAr": ["2/3", "3/2", "1/3", "0"],
       "answer": 0,
-      "explain": "بفرض u = x³ + 1 ⇒ du = 3x² dx، وعند x = -1 تكون u = 0، وعند x = 0 تكون u = 1، فالتكامل ∫₀¹ u^(1/2) du = [(2/3)u^(3/2)]₀¹ = 2/3.",
+      "explain": "With u = x³ + 1 ⇒ du = 3x² dx; x = -1 gives u = 0 and x = 0 gives u = 1, so ∫₀¹ u^(1/2) du = [(2/3)u^(3/2)]₀¹ = 2/3.",
+      "explainAr": "بفرض u = x³ + 1 ⇒ du = 3x² dx، وعند x = -1 تكون u = 0، وعند x = 0 تكون u = 1، فالتكامل ∫₀¹ u^(1/2) du = [(2/3)u^(3/2)]₀¹ = 2/3.",
       "whyWrong": {
-        "1": "مقلوب 3/2 هو 2/3 وليس 3/2.",
-        "2": "تكامل u^(1/2) يعطي معاملاً 2/3 وليس 1/3.",
-        "3": "الحد العلوي يعطي 2/3 وليس صفراً."
+        "1": "The reciprocal of 3/2 is 2/3, not 3/2.",
+        "2": "Integrating u^(1/2) gives a factor of 2/3, not 1/3.",
+        "3": "The upper limit yields 2/3, not 0."
       },
       "src": { "file": "calculus1-f03", "page": 272 }
     },
     {
       "id": "l07-q07",
       "type": "tf",
-      "q": "القاعدة الصحيحة لتكامل جيب التمام هي ∫ cos(u) · u' dx = sin(u) + C.",
+      "q": "The correct rule for integrating cosine is ∫ cos(u) · u' dx = sin(u) + C.",
+      "qAr": "القاعدة الصحيحة لتكامل جيب التمام هي ∫ cos(u) · u' dx = sin(u) + C.",
       "answer": true,
-      "explain": "صحيح؛ لأن مشتقة sin(u) + C هي cos(u) · u'.",
-      "whyWrong": {
-        "false": "الإشارة السالبة الواردة في ملخص القوانين ص1 هي خطأ كتابي، والصحيح هو +sin(u) + C كما في حل المذكرة."
-      },
+      "explain": "True; because the derivative of sin(u) + C is +cos(u) · u'.",
+      "explainAr": "صحيح؛ لأن مشتقة sin(u) + C هي cos(u) · u'.",
+      "whyWrong": "The minus sign in Formula Summary p. 1 is a typo; the correct result is +sin(u) + C as proven in Notebook Solutions.",
       "src": { "file": "calculus1-f03", "page": 271 }
     },
     {
       "id": "l07-q08",
       "type": "tf",
-      "q": "قيمة التكامل المحدود ∫ₐᵇ f(x) dx تحتوي على ثابت التكامل الاختياري + C.",
+      "q": "The value of a definite integral ∫ₐᵇ f(x) dx includes the arbitrary constant of integration + C.",
+      "qAr": "قيمة التكامل المحدود ∫ₐᵇ f(x) dx تحتوي على ثابت التكامل الاختياري + C.",
       "answer": false,
-      "explain": "خطأ؛ التكامل المحدود يعطي عدداً حقيقياً محدداً F(b) - F(a) حيث يُلغى الثابت C بالطرح.",
-      "whyWrong": {
-        "true": "ثابت التكامل + C يظهر في التكامل غير المحدود فقط."
-      },
+      "explain": "False; a definite integral evaluates to a specific real number F(b) - F(a), where C cancels out.",
+      "explainAr": "خطأ؛ التكامل المحدود يعطي عدداً حقيقياً محدداً F(b) - F(a) حيث يُلغى الثابت C بالطرح.",
+      "whyWrong": "The constant + C appears only in indefinite integrals.",
       "src": { "file": "calculus1-f03", "page": 272 }
     },
     {
       "id": "l07-q09",
       "type": "fill",
-      "q": "تكامل الدالة الثابتة ∫ k dx يساوي ____.",
+      "q": "The indefinite integral of a constant ∫ k dx equals ____.",
+      "qAr": "تكامل الدالة الثابتة ∫ k dx يساوي ____.",
       "answers": ["kx + C", "k·x + C", "kx+C"],
-      "explain": "مشتقة kx + C بالنسبة إلى x هي k.",
+      "explain": "The derivative of kx + C with respect to x is k.",
+      "explainAr": "مشتقة kx + C بالنسبة إلى x هي k.",
       "src": { "file": "calculus1-f05", "page": 1 }
     },
     {
       "id": "l07-q10",
       "type": "fill",
-      "q": "القيمة المتوسطة للدالة f على الفترة [a, b] تُحسب بالصيغة [1 / (____)] · ∫ₐᵇ f(x) dx.",
+      "q": "The average value of f on [a, b] is given by [1 / (____)] · ∫ₐᵇ f(x) dx.",
+      "qAr": "القيمة المتوسطة للدالة f على الفترة [a, b] تُحسب بالصيغة [1 / (____)] · ∫ₐᵇ f(x) dx.",
       "answers": ["b - a"],
-      "explain": "وفق Section 4.5 (ص276)، القيمة المتوسطة تساوي التكامل المحدود مقسوماً على طول الفترة (b - a).",
+      "explain": "By Section 4.5 (p. 276), the average value is the definite integral divided by the interval length (b - a).",
+      "explainAr": "وفق Section 4.5 (ص276)، القيمة المتوسطة تساوي التكامل المحدود مقسوماً على طول الفترة (b - a).",
       "src": { "file": "calculus1-f03", "page": 276 }
     },
     {
       "id": "l07-q11",
       "type": "match",
-      "q": "طابق كل مصطلح إنجليزي من ملف أهم كلمات التفاضل وحل المذكرة بمعناه العربي:",
+      "q": "Match each English Calculus term with its definition:",
+      "qAr": "طابق كل مصطلح إنجليزي من ملف أهم كلمات التفاضل وحل المذكرة بمعناه العربي:",
       "pairs": [
-        { "left": "Antiderivative", "right": "الدالة الأصلية" },
-        { "left": "Indefinite integral", "right": "التكامل غير المحدود" },
-        { "left": "Constant of integration", "right": "ثابت التكامل (C)" },
-        { "left": "Definite integral", "right": "التكامل المحدود" }
+        { "left": "Antiderivative", "right": "A function F(x) with F'(x) = f(x)" },
+        { "left": "Indefinite integral", "right": "Family of all antiderivatives F(x) + C" },
+        { "left": "Constant of integration", "right": "The arbitrary constant C" },
+        { "left": "Definite integral", "right": "Net signed area ∫ₐᵇ f(x) dx = F(b) - F(a)" }
       ],
-      "explain": "هذه المصطلحات الأربعة هي مفاتيح قراءة مسائل التكامل في المنهج.",
+      "explain": "These four terms are the key vocabulary for reading integration problems.",
+      "explainAr": "هذه المصطلحات الأربعة هي مفاتيح قراءة مسائل التكامل في المنهج.",
       "src": [
         { "file": "calculus1-f01", "page": 1 },
         { "file": "calculus1-f03", "page": 259 }
@@ -409,30 +509,42 @@
     {
       "id": "l07-q12",
       "type": "order",
-      "q": "رتّب خطوات حساب التكامل المحدود بالتعويض ∫₂¹⁰ √(y - 1) dy:",
+      "q": "Arrange the steps to evaluate the definite integral ∫₂¹⁰ √(y - 1) dy by substitution:",
+      "qAr": "رتّب خطوات حساب التكامل المحدود بالتعويض ∫₂¹⁰ √(y - 1) dy:",
       "items": [
-        "فرض u = y - 1 وحساب التفاضلي du = dy",
-        "تبديل حدود التكامل: عند y = 2 ⇒ u = 1، وعند y = 10 ⇒ u = 9",
-        "إيجاد التكامل بدلالة u: ∫₁⁹ u^(1/2) du = [(2/3) u^(3/2)]₁⁹",
-        "التعويض بالحدين العلوي والسفلي: (2/3)(27) - (2/3)(1) = 52/3"
+        "Set u = y - 1 and compute du = dy",
+        "Change the limits: y = 2 ⇒ u = 1, and y = 10 ⇒ u = 9",
+        "Integrate with respect to u: ∫₁⁹ u^(1/2) du = [(2/3) u^(3/2)]₁⁹",
+        "Evaluate at upper and lower limits: (2/3)(27) - (2/3)(1) = 52/3"
       ],
-      "explain": "تبديل الحدود مع التعويض يغني عن الرجوع إلى المتغير الأصلي y.",
+      "explain": "Changing the limits with substitution avoids needing to convert back to y.",
+      "explainAr": "تبديل الحدود مع التعويض يغني عن الرجوع إلى المتغير الأصلي y.",
       "src": { "file": "calculus1-f03", "page": 272 }
     },
     {
       "id": "l07-q13",
       "type": "short",
-      "q": "ما العلاقة بين الدالة الأصلية F(x) والتكامل غير المحدود ∫ f(x) dx، ولماذا نضيف ثابت التكامل C؟",
-      "answer": "الدالة الأصلية F(x) تحقق F'(x) = f(x)، والتكامل غير المحدود يمثل جميع الدوال الأصلية بصورة F(x) + C؛ ونضيف C لأن مشتقة أي عدد ثابت تساوي صفراً.",
-      "keywords": ["F'(x) = f(x)", "ثابت", "مشتقة", "صفر", "C"],
-      "explain": "التكامل غير المحدود يعبر عن عائلة كاملة من الدوال تختلف عن بعضها بثابت فقط.",
+      "q": "What is the relationship between an antiderivative F(x) and the indefinite integral ∫ f(x) dx, and why do we add + C?",
+      "qAr": "ما العلاقة بين الدالة الأصلية F(x) والتكامل غير المحدود ∫ f(x) dx، ولماذا نضيف ثابت التكامل C؟",
+      "answer": "An antiderivative F(x) satisfies F'(x) = f(x), and the indefinite integral represents all antiderivatives as F(x) + C; we add C because the derivative of any constant is 0.",
+      "answerAr": "الدالة الأصلية F(x) تحقق F'(x) = f(x)، والتكامل غير المحدود يمثل جميع الدوال الأصلية بصورة F(x) + C؛ ونضيف C لأن مشتقة أي عدد ثابت تساوي صفراً.",
+      "keywords": ["F'(x) = f(x)", "constant", "derivative", "zero", "C"],
+      "explain": "The indefinite integral represents an entire family of functions differing only by a constant.",
+      "explainAr": "التكامل غير المحدود يعبر عن عائلة كاملة من الدوال تختلف عن بعضها بثابت فقط.",
       "src": { "file": "calculus1-f01", "page": 1 }
     },
     {
       "id": "l07-q14",
       "type": "mcq",
-      "q": "ما ناتج التكامل ∫ (4x⁵ - x³) dx (من حل المذكرة ص226)؟",
+      "q": "Evaluate ∫ (4x⁵ - x³) dx (Notebook Solutions p. 226):",
+      "qAr": "ما ناتج التكامل ∫ (4x⁵ - x³) dx (من حل المذكرة ص226)؟",
       "options": [
+        "(2/3)x⁶ - (1/4)x⁴ + C",
+        "20x⁴ - 3x² + C",
+        "4x⁶ - x⁴ + C",
+        "(4/5)x⁶ - (1/3)x⁴ + C"
+      ],
+      "optionsAr": [
         "(2/3)x⁶ - (1/4)x⁴ + C",
         "20x⁴ - 3x² + C",
         "4x⁶ - x⁴ + C",
@@ -440,10 +552,11 @@
       ],
       "answer": 0,
       "explain": "4(x⁶/6) - x⁴/4 + C = (2/3)x⁶ - (1/4)x⁴ + C.",
+      "explainAr": "4(x⁶/6) - x⁴/4 + C = (2/3)x⁶ - (1/4)x⁴ + C.",
       "whyWrong": {
-        "1": "هذه هي المشتقة وليست التكامل.",
-        "2": "نسيان القسمة على الأسس الجديدة 6 و 4.",
-        "3": "القسمة تكون على الأس الجديد (n + 1) وليس القديم n."
+        "1": "This is the derivative, not the integral.",
+        "2": "Forgot to divide by the new exponents 6 and 4.",
+        "3": "Divide by the new exponent (n + 1), not the old exponent n."
       },
       "src": { "file": "calculus1-f03", "page": 226 }
     }

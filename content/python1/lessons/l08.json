@@ -1,46 +1,69 @@
 {
   "id": "l08",
   "subjectId": "python1",
-  "title": "التعامل مع الملفات Working with Files",
+  "title": "Working with Files",
+  "ar": "التعامل مع الملفات Working with Files",
   "intro": [
     {
       "type": "p",
-      "text": "عند تشغيل أي برنامج، تُخزَّن المتغيرات والقوائم في ذاكرة الوصول العشوائي (`RAM`) وهي سريعة لكنها **مؤقتة** وتُمحى فور انتهاء البرنامج. لذلك نحتاج إلى **ملفات البيانات (`Data Files`)** المخزّنة على القرص (`Hard Disk / SSD`) لخمسة أسباب رئيسية: **تخزين البيانات بطريقة منظمة**، **تخزينها بشكل دائم (`permanently`)**، **الوصول إليها أسرع**، **البحث فيها أسرع**، و**تعديلها بسهولة لاحقًا**.",
+      "text": "When any program runs, variables and lists are stored in `RAM`, which is fast but **temporary** and erased as soon as the program ends. Therefore, we need **Data Files** stored on disk (`Hard Disk / SSD`) for five main reasons: **storing data in an organized manner**, **storing it permanently**, **faster access**, **faster searching**, and **easily modifying it later**.",
+      "ar": "عند تشغيل أي برنامج، تُخزَّن المتغيرات والقوائم في ذاكرة الوصول العشوائي (`RAM`) وهي سريعة لكنها **مؤقتة** وتُمحى فور انتهاء البرنامج. لذلك نحتاج إلى **ملفات البيانات (`Data Files`)** المخزّنة على القرص (`Hard Disk / SSD`) لخمسة أسباب رئيسية: **تخزين البيانات بطريقة منظمة**، **تخزينها بشكل دائم (`permanently`)**، **الوصول إليها أسرع**، **البحث فيها أسرع**، و**تعديلها بسهولة لاحقًا**.",
       "src": { "file": "python1-f17", "page": 1 }
     },
     {
       "type": "p",
-      "text": "يمكّننا **التعامل مع الملفات (`File Handling`)** في بايثون من إنشاء (`Create`) وتحديث (`Update`) وقراءة (`Read`) وحذف (`Delete`) الملفات عبر ثلاث خطوات ثابتة: **فتح الملف (`Open`)** ← **معالجته (`Process: Read/Write`)** ← **إغلاقه (`Close`)**.",
+      "text": "**File Handling** in Python enables us to **Create**, **Update**, **Read**, and **Delete** files through three fixed steps: **Open** → **Process (`Read/Write`)** → **Close**.",
+      "ar": "يمكّننا **التعامل مع الملفات (`File Handling`)** في بايثون من إنشاء (`Create`) وتحديث (`Update`) وقراءة (`Read`) وحذف (`Delete`) الملفات عبر ثلاث خطوات ثابتة: **فتح الملف (`Open`)** ← **معالجته (`Process: Read/Write`)** ← **إغلاقه (`Close`)**.",
       "src": { "file": "python1-f17", "page": 2 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "فتح الملفات open() وأوضاع الوصول (Access Modes)",
+      "title": "Opening Files with open() and Access Modes",
+      "ar": "فتح الملفات open() وأوضاع الوصول (Access Modes)",
       "blocks": [
         {
           "type": "def",
-          "term": "الدالة open() وكائن الملف (File Object)",
-          "text": "قبل أي عملية قراءة أو كتابة يجب فتح الملف باستخدام الدالة المدمجة **`open(file_name, access_mode)`** التي تأخذ اسم الملف ومساره (بين علامتي تنصيص، وبامتداد `.txt` للملفات النصية) ووضع الوصول (`access_mode`)، وتُرجع **كائن ملف (`File Object`)** نستخدمه في كل عمليات القراءة والكتابة لاحقًا. والوضع الافتراضي عند حذف `access_mode` هو `'r'`.",
+          "term": "The `open()` Function and File Object",
+          "text": "Before any read or write operation, a file must be opened using the built-in function **`open(file_name, access_mode)`**, which takes the file name and path (in quotation marks, with a `.txt` extension for text files) and the `access_mode`, and returns a **File Object** used for all subsequent read and write operations. The default mode when `access_mode` is omitted is `'r'`.",
+          "ar": "قبل أي عملية قراءة أو كتابة يجب فتح الملف باستخدام الدالة المدمجة **`open(file_name, access_mode)`** التي تأخذ اسم الملف ومساره (بين علامتي تنصيص، وبامتداد `.txt` للملفات النصية) ووضع الوصول (`access_mode`)، وتُرجع **كائن ملف (`File Object`)** نستخدمه في كل عمليات القراءة والكتابة لاحقًا. والوضع الافتراضي عند حذف `access_mode` هو `'r'`.",
           "src": { "file": "python1-f17", "page": "3-5" }
         },
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "دورة حياة التعامل مع الملفات في بايثون",
+          "title": "File Handling Lifecycle in Python",
+          "titleAr": "دورة حياة التعامل مع الملفات في بايثون",
           "steps": [
-            { "label": "1. Open (فتح الملف)", "detail": "f = open(\"notes.txt\", \"r\") — يعيد كائن ملف (File Object) كوسيط للتعامل مع الملف." },
-            { "label": "2. Process (المعالجة)", "detail": "تنفيذ عمليات القراءة (read / readline / readlines) أو الكتابة (write)." },
-            { "label": "3. Close (الإغلاق)", "detail": "f.close() — يفرّغ الـ buffer للقرص ويحرر موارد النظام؛ بعدها لا يمكن القراءة أو الكتابة." }
+            {
+              "label": "1. Open",
+              "detail": "f = open(\"notes.txt\", \"r\") — returns a File Object as a handle to interact with the file.",
+              "ar": "1. Open (فتح الملف): f = open(\"notes.txt\", \"r\") — يعيد كائن ملف (File Object) كوسيط للتعامل مع الملف."
+            },
+            {
+              "label": "2. Process",
+              "detail": "Perform reading operations (read / readline / readlines) or writing operations (write).",
+              "ar": "2. Process (المعالجة): تنفيذ عمليات القراءة (read / readline / readlines) أو الكتابة (write)."
+            },
+            {
+              "label": "3. Close",
+              "detail": "f.close() — flushes the buffer to disk and releases system resources; no reading or writing is allowed afterwards.",
+              "ar": "3. Close (الإغلاق): f.close() — يفرّغ الـ buffer للقرص ويحرر موارد النظام؛ بعدها لا يمكن القراءة أو الكتابة."
+            }
           ],
           "src": { "file": "python1-f17", "page": "2, 15" }
         },
         {
           "type": "table",
-          "caption": "جدول أوضاع الوصول للملفات (File Access Modes)",
-          "headers": ["الوضع (Mode)", "الوصف", "يسمح بالقراءة؟", "يسمح بالكتابة؟", "ينشئ الملف إن لم يوجد؟", "يمسح المحتوى القديم؟"],
+          "caption": "File Access Modes Table",
+          "headers": ["Mode", "Description", "Allows Reading?", "Allows Writing?", "Creates File if Missing?", "Erases Old Content?"],
           "rows": [
+            ["`'r'`", "Opens the file for reading only (`Read`)", "Yes ✓", "No ✗", "No ✗ (`FileNotFoundError`)", "No ✗"],
+            ["`'w'`", "Opens for writing (`Write`), immediately erasing existing content", "No ✗", "Yes ✓", "Yes ✓", "Yes ✓ (`Overwritten`)"],
+            ["`'a'`", "Opens for appending (`Append`), adding to the end of existing content", "No ✗", "Yes ✓", "Yes ✓", "No ✗"]
+          ],
+          "rowsAr": [
             ["`'r'`", "فتح الملف للقراءة فقط (`Read`)", "نعم ✓", "لا ✗", "لا ✗ (`FileNotFoundError`)", "لا ✗"],
             ["`'w'`", "فتح للكتابة (`Write`) مع مسح المحتوى القديم فورًا", "لا ✗", "نعم ✓", "نعم ✓", "نعم ✓ (`Overwritten`)"],
             ["`'a'`", "فتح للإلحاق (`Append`) والإضافة بنهاية المحتوى", "لا ✗", "نعم ✓", "نعم ✓", "لا ✗"]
@@ -50,8 +73,9 @@
         {
           "type": "note",
           "variant": "warning",
-          "title": "أخطاء شائعة في أوضاع الوصول",
-          "text": "1) الوضعان `'w'` و`'a'` **لا يسمحان بالقراءة** (لذلك كود الشريحة 7 الذي يفتح بـ `'a'` ثم يستدعي `f.read()` يسبب `io.UnsupportedOperation: not readable`، والصحيح `'r'`).\n2) الوضع `'w'` **يمسح محتوى الملف القديم فور فتحه** حتى لو لم تكتب شيئًا بعدها.",
+          "title": "Common Mistakes with Access Modes",
+          "text": "1) Modes `'w'` and `'a'` **do not allow reading** (therefore, the code on Slide 7 that opens with `'a'` and then calls `f.read()` raises `io.UnsupportedOperation: not readable`; the correct mode is `'r'`).\n2) Mode `'w'` **erases the file's old content as soon as it is opened**, even if you do not write anything afterwards.",
+          "ar": "1) الوضعان `'w'` و`'a'` **لا يسمحان بالقراءة** (لذلك كود الشريحة 7 الذي يفتح بـ `'a'` ثم يستدعي `f.read()` يسبب `io.UnsupportedOperation: not readable`، والصحيح `'r'`).\n2) الوضع `'w'` **يمسح محتوى الملف القديم فور فتحه** حتى لو لم تكتب شيئًا بعدها.",
           "src": { "file": "python1-f17", "page": "5, 7, 26" }
         }
       ],
@@ -61,15 +85,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي وضع وصول (`access_mode`) يضيف الكتابة إلى نهاية المحتوى الموجود دون مسح القديم، وينشئ الملف إن لم يوجد؟",
+          "q": "Which `access_mode` appends new text to the end of existing content without erasing it, and creates the file if it does not exist?",
+          "qAr": "أي وضع وصول (`access_mode`) يضيف الكتابة إلى نهاية المحتوى الموجود دون مسح القديم، وينشئ الملف إن لم يوجد؟",
           "options": ["'r'", "'w'", "'a'", "'x'"],
+          "optionsAr": ["'r'", "'w'", "'a'", "'x'"],
           "answer": 2,
           "whyWrong": {
-            "0": "`'r'` للقراءة فقط ولا ينشئ الملف.",
-            "1": "`'w'` يمسح المحتوى الموجود (`overwritten`).",
-            "3": "لم يُذكر في جدول الأوضاع الثلاثة بالمحاضرة."
+            "0": "`'r'` is for reading only and does not create the file.",
+            "1": "`'w'` erases existing content (`overwritten`).",
+            "3": "Not listed in the three-mode table covered in the lecture."
           },
-          "explain": "الوضع `'a'` (`append`) يضيف الكتابة إلى نهاية الملف وينشئه إن لم يوجد دون مسح القديم.",
+          "explain": "Mode `'a'` (`append`) adds written content to the end of the file and creates it if missing without erasing old data.",
+          "explainAr": "الوضع `'a'` (`append`) يضيف الكتابة إلى نهاية الملف وينشئه إن لم يوجد دون مسح القديم.",
           "src": { "file": "python1-f17", "page": "4-5, 28" }
         },
         {
@@ -77,23 +104,31 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "تُرجع الدالة `open()` سلسلة نصية (`string`) تحتوي على محتوى الملف مباشرة.",
+          "q": "The `open()` function directly returns a `string` containing the file's content.",
+          "qAr": "تُرجع الدالة `open()` سلسلة نصية (`string`) تحتوي على محتوى الملف مباشرة.",
           "answer": false,
-          "whyWrong": "`open()` تُرجع كائن ملف (`file object`)، ولقراءة المحتوى كنص نستخدم `f.read()`.",
-          "explain": "`open()` تعيد `file object` وليس محتوى الملف.",
+          "whyWrong": "`open()` returns a `file object`; to read the content as a string, use `f.read()`.",
+          "explain": "`open()` returns a `file object`, not the file's content.",
+          "explainAr": "`open()` تعيد `file object` وليس محتوى الملف.",
           "src": { "file": "python1-f17", "page": "3-4, 30-31" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "دوال القراءة والكتابة و %%writefile والإغلاق",
+      "title": "Reading & Writing Methods, %%writefile, and Closing Files",
+      "ar": "دوال القراءة والكتابة و %%writefile والإغلاق",
       "blocks": [
         {
           "type": "table",
-          "caption": "مقارنة دوال القراءة الثلاث: read() و readline() و readlines()",
-          "headers": ["الدالة", "نوع القيمة المُرجعة", "آلية العمل"],
+          "caption": "Comparison of the three reading methods: read(), readline(), and readlines()",
+          "headers": ["Method", "Return Type", "How It Works"],
           "rows": [
+            ["`read([size])`", "`string`", "Reads the entire file up to `EOF` if `size` is omitted or negative, or reads at most `size` bytes."],
+            ["`readline(size)`", "`string`", "Reads a single line up to `\\n` or `EOF`. Returns `''` (empty string) **only** when `EOF` is reached immediately (a blank line inside the file returns `'\\n'`)."],
+            ["`readlines()`", "`list`", "Reads all lines and returns them as a `list` where each element is a line, making it easy to loop with `for` or count with `len()`."]
+          ],
+          "rowsAr": [
             ["`read([size])`", "`string`", "تقرأ الملف كاملًا حتى نهاية الملف (`EOF`) إذا كان `size` محذوفًا أو سالبًا، أو تقرأ بحد أقصى `size` بايت."],
             ["`readline(size)`", "`string`", "تقرأ سطرًا واحدًا حتى `\\n` أو `EOF`. تُرجع `''` (نص فارغ) **فقط** عند الوصول الفوري لـ `EOF` (أما السطر الفارغ داخل الملف فيرجع `'\\n'`)."],
             ["`readlines()`", "`list`", "تقرأ جميع الأسطر وتُرجعها في قائمة (`list`) كل عنصر فيها سطر، مما يسهل المرور عليها بـ `for` أو عدّها بـ `len()`."]
@@ -103,6 +138,13 @@
         {
           "type": "list",
           "items": [
+            "**`write(\"string\")` method**: Writes only a string to the file, has no return value (per the lecture: `no return value`), and does not automatically append a newline `\\n` (unlike `print`).",
+            "**Writing numeric values**: Numbers must be converted to strings with **`str()`** before calling `write()`; otherwise Python raises **`TypeError: write() argument must be str, not int`**.",
+            "**`Buffering` and `flush()`**: Written text may not appear in the file immediately due to the `buffer` until `flush()` (flushes the `buffer` while keeping the file open) or `close()` is called. `os.fsync(f.fileno())` can also be used to force the OS to write to disk, where `fileno()` returns the `file descriptor` number.",
+            "**Magic command `%%writefile filename.txt`**: Specific to **Jupyter Notebook and IPython only** for writing a cell's contents directly to a file; it does not work in a regular Python script.",
+            "**Closing a file (`close()`) and file attributes**: After `f.close()`, the **`f.closed`** attribute becomes `True` and further reading or writing raises `ValueError`; the **`f.name`** attribute returns the file name."
+          ],
+          "itemsAr": [
             "**دالة `write(\"string\")`**: تكتب نصًا فقط في الملف، ولا تُرجع قيمة (حسب المحاضرة: `no return value`)، ولا تضيف سطرًا جديدًا `\\n` تلقائيًا (عكس `print`).",
             "**كتابة الأرقام (`Numeric Values`)**: يجب تحويل الأرقام إلى نصوص بـ **`str()`** قبل كتابتها بـ `write()` وإلا يظهر **`TypeError: write() argument must be str, not int`**.",
             "**التخزين المؤقت (`Buffering`) ودالة `flush()`**: قد لا يظهر النص المكتوب في الملف فورًا بسبب الـ `buffer` حتى نستدعي `flush()` (تفرّغ الـ `buffer` ويبقى الملف مفتوحًا) أو `close()`. ويمكن استخدام `os.fsync(f.fileno())` لإجبار نظام التشغيل على الكتابة للقرص حيث تُرجع `fileno()` رقم واصف الملف (`file descriptor`).",
@@ -113,11 +155,12 @@
         },
         {
           "type": "example",
-          "title": "مثال قراءة ملف أرقام بـ readlines() وحساب المتوسط",
+          "title": "Reading a File of Numbers with readlines() and Computing the Average",
           "code": "# بافتراض وجود ملف mydata.txt يحتوي: 5, 100, 30, 20 (كل رقم بسطر)\nf = open('mydata.txt')\nlines = f.readlines()\nf.close()\n\ntotal = 0\nfor ln in lines:\n    total += int(ln)\navg = total / len(lines)\nprint(f'Average value: {avg}')",
           "lang": "python",
           "output": "Average value: 38.75",
-          "explain": "تقرأ `readlines()` الأسطر كقائمة نصوص `['5\\n', '100\\n', '30\\n', '20']`، ونحوّل كل سطر بـ `int(ln)` لأن القراءة تعيد نصوصًا دائمًا (وبدون `int()` يحدث `TypeError`). المجموع `155` مقسومًا على `4` يعطي `38.75`.",
+          "explain": "`readlines()` reads the lines as a list of strings `['5\\n', '100\\n', '30\\n', '20']`. Each line is converted with `int(ln)` because file reading always returns strings (omitting `int()` causes a `TypeError`). The sum `155` divided by `4` equals `38.75`.",
+          "explainAr": "تقرأ `readlines()` الأسطر كقائمة نصوص `['5\\n', '100\\n', '30\\n', '20']`، ونحوّل كل سطر بـ `int(ln)` لأن القراءة تعيد نصوصًا دائمًا (وبدون `int()` يحدث `TypeError`). المجموع `155` مقسومًا على `4` يعطي `38.75`.",
           "src": { "file": "python1-f17", "page": "18-19" }
         }
       ],
@@ -127,15 +170,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "ما نتيجة تنفيذ `f.write(5)` على ملف مفتوح بوضع `'w'`؟",
-          "options": ["يكتب الرقم 5 في الملف", "TypeError", "ValueError", "FileNotFoundError"],
+          "q": "What is the result of executing `f.write(5)` on a file opened in `'w'` mode?",
+          "qAr": "ما نتيجة تنفيذ `f.write(5)` على ملف مفتوح بوضع `'w'`؟",
+          "options": ["Writes the number 5 to the file", "TypeError", "ValueError", "FileNotFoundError"],
+          "optionsAr": ["يكتب الرقم 5 في الملف", "TypeError", "ValueError", "FileNotFoundError"],
           "answer": 1,
           "whyWrong": {
-            "0": "`write()` لا تقبل أرقامًا مباشرة.",
-            "2": "الخطأ بسبب النوع (`int` بدل `str`) فهو `TypeError`.",
-            "3": "الوضع `'w'` ينشئ الملف إن لم يوجد."
+            "0": "`write()` does not accept numbers directly.",
+            "2": "The error is due to the wrong type (`int` instead of `str`), so it is a `TypeError`.",
+            "3": "Mode `'w'` creates the file if it does not exist."
           },
-          "explain": "تقبل `write()` نصوصًا (`str`) فقط، وتمرير `int` يسبب `TypeError`، والحل هو `f.write(str(5))`.",
+          "explain": "`write()` accepts only strings (`str`); passing an `int` raises `TypeError`. The fix is `f.write(str(5))`.",
+          "explainAr": "تقبل `write()` نصوصًا (`str`) فقط، وتمرير `int` يسبب `TypeError`، والحل هو `f.write(str(5))`.",
           "src": { "file": "python1-f17", "page": "12-13, 29" }
         },
         {
@@ -143,59 +189,67 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ما الفرق بين `flush()` و`close()`؟",
-          "options": ["كلاهما يغلق الملف", "`flush()` تفرّغ الـ buffer وتُبقي الملف مفتوحًا، أما `close()` فتفرّغ وتغلق الملف", "`flush()` تقرأ الملف و`close()` تكتبه", "لا يوجد فرق"],
+          "q": "What is the difference between `flush()` and `close()`?",
+          "qAr": "ما الفرق بين `flush()` و`close()`؟",
+          "options": ["Both close the file", "`flush()` flushes the buffer and keeps the file open, while `close()` flushes and closes the file", "`flush()` reads the file and `close()` writes it", "There is no difference"],
+          "optionsAr": ["كلاهما يغلق الملف", "`flush()` تفرّغ الـ buffer وتُبقي الملف مفتوحًا، أما `close()` فتفرّغ وتغلق الملف", "`flush()` تقرأ الملف و`close()` تكتبه", "لا يوجد فرق"],
           "answer": 1,
           "whyWrong": {
-            "0": "`flush()` لا تغلق الملف.",
-            "2": "كلتاهما مرتبطتان بتفريغ الـ buffer والكتابة.",
-            "3": "الفرق الجوهري هو بقاء الملف مفتوحًا مع `flush()`."
+            "0": "`flush()` does not close the file.",
+            "2": "Both relate to flushing the buffer and writing.",
+            "3": "The key difference is that the file stays open with `flush()`."
           },
-          "explain": "تُجبر `flush()` المفسّر على كتابة الـ `buffer` للقرص مع بقاء الملف مفتوحًا للكتابة، بينما `close()` تغلق الملف نهائيًا.",
+          "explain": "`flush()` forces the interpreter to write the `buffer` to disk while keeping the file open for writing, whereas `close()` closes the file permanently.",
+          "explainAr": "تُجبر `flush()` المفسّر على كتابة الـ `buffer` للقرص مع بقاء الملف مفتوحًا للكتابة، بينما `close()` تغلق الملف نهائيًا.",
           "src": { "file": "python1-f17", "page": "20-21" }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "جملة with ومعالجة أخطاء الملفات (try-except)",
+      "title": "The with Statement and File Exception Handling (try-except)",
+      "ar": "جملة with ومعالجة أخطاء الملفات (try-except)",
       "blocks": [
         {
           "type": "def",
-          "term": "جملة with ومدير السياق (Context Manager)",
-          "text": "تُستخدم جملة **`with`** لفتح ملف وتنفيذ كتلة من الأوامر ثم **إغلاق الملف تلقائيًا** فور انتهاء الكتلة (حتى لو حدث خطأ أثناء التنفيذ)، فلا حاجة لاستدعاء `close()` يدويًا. وتنشئ `with` ما يُسمى **مدير السياق (`Context Manager`)** الذي يدير المورد عبر عمليتي **التجهيز (`Set-up`: فتح الملف)** و**الإنهاء (`Teardown`: إغلاق الملف)**.",
+          "term": "The `with` Statement and Context Manager",
+          "text": "The **`with`** statement is used to open a file, execute a block of code, and then **automatically close the file** as soon as the block finishes (even if an error occurs during execution), eliminating the need to call `close()` manually. `with` creates a **Context Manager** that manages the resource through two operations: **Set-up** (opening the file) and **Teardown** (closing the file).",
+          "ar": "تُستخدم جملة **`with`** لفتح ملف وتنفيذ كتلة من الأوامر ثم **إغلاق الملف تلقائيًا** فور انتهاء الكتلة (حتى لو حدث خطأ أثناء التنفيذ)، فلا حاجة لاستدعاء `close()` يدويًا. وتنشئ `with` ما يُسمى **مدير السياق (`Context Manager`)** الذي يدير المورد عبر عمليتي **التجهيز (`Set-up`: فتح الملف)** و**الإنهاء (`Teardown`: إغلاق الملف)**.",
           "src": { "file": "python1-f17", "page": "21-22" }
         },
         {
           "type": "code",
           "code": "with open('myfile.txt', 'r') as myfile:\n    # أوامر تُنفّذ والملف مفتوح\n    content = myfile.read()\n# هنا يُغلق الملف تلقائيًا (myfile.closed == True)",
           "lang": "python",
-          "caption": "صيغة جملة with للإغلاق التلقائي للملفات",
+          "caption": "Syntax of the with statement for automatic file closing",
           "src": { "file": "python1-f17", "page": "21-22" }
         },
         {
           "type": "h",
-          "text": "معالجة أخطاء الملفات باستخدام try-except"
+          "text": "Handling File Errors with try-except",
+          "ar": "معالجة أخطاء الملفات باستخدام try-except"
         },
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة بين FileNotFoundError و PermissionError",
+          "title": "Comparison between FileNotFoundError and PermissionError",
+          "titleAr": "مقارنة بين FileNotFoundError و PermissionError",
           "columns": ["FileNotFoundError", "PermissionError"],
           "rows": [
-            { "label": "هل الملف موجود؟", "cells": ["لا ✗ (غير موجود)", "نعم ✓ (موجود لكنه محمي)"] },
-            { "label": "سبب الخطأ", "cells": ["فتح ملف غير موجود بوضع القراءة 'r'", "محاولة فتح ملف دون الصلاحيات اللازمة (مثل صلاحيات المدير)"] },
-            { "label": "مثال المحاضرة", "cells": ["non_existent_file.txt", "/root/protected_file.txt"] }
+            { "label": "Does the file exist?", "cells": ["No ✗ (does not exist)", "Yes ✓ (exists, but is protected)"] },
+            { "label": "Cause of Error", "cells": ["Opening a non-existent file in read mode 'r'", "Attempting to open a file without required permissions (e.g., administrator privileges)"] },
+            { "label": "Lecture Example", "cells": ["non_existent_file.txt", "/root/protected_file.txt"] }
           ],
           "src": { "file": "python1-f17", "page": "23-25" }
         },
         {
           "type": "example",
-          "title": "التعامل مع FileNotFoundError و PermissionError باستخدام try-except",
+          "title": "Handling FileNotFoundError and PermissionError with try-except",
           "code": "try:\n    file = open(\"non_existent_file.txt\", \"r\")\n    content = file.read()\n    file.close()\nexcept FileNotFoundError:\n    print(\"Error: The file does not exist.\")\nexcept PermissionError:\n    print(\"Error: You do not have permission to access this file.\")",
           "lang": "python",
           "output": "Error: The file does not exist.",
-          "explain": "عند فشل `open()` داخل كتلة `try` بسبب عدم وجود الملف، يرمي بايثون `FileNotFoundError` ويتخطى بقية `try` وينتقل لكتلة `except` المطابقة ليطبع رسالة واضحة دون تعطل البرنامج.",
+          "explain": "When `open()` fails inside the `try` block because the file does not exist, Python raises `FileNotFoundError`, skips the rest of `try`, and jumps to the matching `except` block to print a clear message without crashing the program.",
+          "explainAr": "عند فشل `open()` داخل كتلة `try` بسبب عدم وجود الملف، يرمي بايثون `FileNotFoundError` ويتخطى بقية `try` وينتقل لكتلة `except` المطابقة ليطبع رسالة واضحة دون تعطل البرنامج.",
           "src": { "file": "python1-f17", "page": "23-25" }
         }
       ],
@@ -205,15 +259,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ما العمليتان اللتان ينفّذهما مدير السياق (`Context Manager`) الذي تنشئه جملة `with`؟",
-          "options": ["read و write", "try و except", "set-up و teardown", "flush و fsync"],
+          "q": "Which two operations are performed by the `Context Manager` created by the `with` statement?",
+          "qAr": "ما العمليتان اللتان ينفّذهما مدير السياق (`Context Manager`) الذي تنشئه جملة `with`؟",
+          "options": ["read and write", "try and except", "set-up and teardown", "flush and fsync"],
+          "optionsAr": ["read و write", "try و except", "set-up و teardown", "flush و fsync"],
           "answer": 2,
           "whyWrong": {
-            "0": "هذه عمليات معالجة داخل الكتلة.",
-            "1": "هذه لمعالجة الاستثناءات.",
-            "3": "هذه لتفريغ الـ buffer للقرص."
+            "0": "These are processing operations inside the block.",
+            "1": "These are for exception handling.",
+            "3": "These are for flushing the buffer to disk."
           },
-          "explain": "يدير مدير السياق المورد عبر التجهيز (`set-up`: فتح الملف) والإنهاء (`teardown`: إغلاقه تلقائيًا).",
+          "explain": "A Context Manager handles a resource via `set-up` (opening the file) and `teardown` (closing it automatically).",
+          "explainAr": "يدير مدير السياق المورد عبر التجهيز (`set-up`: فتح الملف) والإنهاء (`teardown`: إغلاقه تلقائيًا).",
           "src": { "file": "python1-f17", "page": "21-22, 29" }
         },
         {
@@ -221,15 +278,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "ما الخطأ الذي يظهر عند محاولة فتح `/root/protected_file.txt` دون صلاحيات المدير؟",
+          "q": "What error occurs when attempting to open `/root/protected_file.txt` without administrator privileges?",
+          "qAr": "ما الخطأ الذي يظهر عند محاولة فتح `/root/protected_file.txt` دون صلاحيات المدير؟",
           "options": ["FileNotFoundError", "PermissionError", "TypeError", "IndexError"],
+          "optionsAr": ["FileNotFoundError", "PermissionError", "TypeError", "IndexError"],
           "answer": 1,
           "whyWrong": {
-            "0": "`FileNotFoundError` عند عدم وجود الملف أصلًا.",
-            "2": "`TypeError` عند تمرير نوع خاطئ.",
-            "3": "`IndexError` للفهارس."
+            "0": "`FileNotFoundError` occurs when the file does not exist at all.",
+            "2": "`TypeError` occurs when passing an invalid type.",
+            "3": "`IndexError` is for sequence indices."
           },
-          "explain": "فتح ملف محمي بدون الصلاحيات اللازمة يطلق `PermissionError`.",
+          "explain": "Opening a protected file without the required permissions raises `PermissionError`.",
+          "explainAr": "فتح ملف محمي بدون الصلاحيات اللازمة يطلق `PermissionError`.",
           "src": { "file": "python1-f17", "page": "24-25, 29" }
         }
       ]
@@ -238,27 +298,28 @@
   "summary": [
     {
       "type": "p",
-      "text": "تُستخدم الملفات للتخزين الدائم والمنظم للبيانات، وتمر بثلاث خطوات: `Open` ← `Process` ← `Close`. تفتح `open()` الملف بأحد الأوضاع `'r'` أو `'w'` أو `'a'`، وتقرأ دوال `read()` و`readline()` و`readlines()` المحتوى كـ `string` أو `list`، وتكتب `write()` نصوصًا فقط، وتوفر `with` إغلاقًا تلقائيًا عبر مدير السياق، بينما تعالج `try-except` أخطاء `FileNotFoundError` و`PermissionError`.",
+      "text": "Files are used for permanent, organized data storage and follow three steps: `Open` → `Process` → `Close`. `open()` opens a file in mode `'r'`, `'w'`, or `'a'`; `read()`, `readline()`, and `readlines()` read content as a `string` or `list`; `write()` writes strings only; `with` provides automatic closing via a Context Manager; and `try-except` handles `FileNotFoundError` and `PermissionError`.",
+      "ar": "تُستخدم الملفات للتخزين الدائم والمنظم للبيانات، وتمر بثلاث خطوات: `Open` ← `Process` ← `Close`. تفتح `open()` الملف بأحد الأوضاع `'r'` أو `'w'` أو `'a'`، وتقرأ دوال `read()` و`readline()` و`readlines()` المحتوى كـ `string` أو `list`، وتكتب `write()` نصوصًا فقط، وتوفر `with` إغلاقًا تلقائيًا عبر مدير السياق، بينما تعالج `try-except` أخطاء `FileNotFoundError` و`PermissionError`.",
       "src": { "file": "python1-f17", "page": "26-27" }
     }
   ],
   "glossary": [
-    { "term": "File Object", "def": "كائن الملف الذي تُرجعه `open()` ويُستخدم لإجراء عمليات القراءة والكتابة والإغلاق.", "src": { "file": "python1-f17", "page": 3 } },
-    { "term": "Access Mode", "def": "وضع الوصول (`'r'`, `'w'`, `'a'`) الذي يحدد العمليات المسموحة على الملف.", "src": { "file": "python1-f17", "page": 4 } },
-    { "term": "EOF (End Of File)", "def": "نهاية الملف؛ عند الوصول إليها ترجع `readline()` سلسلة نصية فارغة `''`.", "src": { "file": "python1-f17", "page": "7-8" } },
-    { "term": "Buffering", "def": "التخزين المؤقت للنصوص المكتوبة في الذاكرة قبل نقلها للقرص عبر `flush()` أو `close()`.", "src": { "file": "python1-f17", "page": "5-6" } },
-    { "term": "%%writefile", "def": "أمر سحري خاص بـ Jupyter/IPython لكتابة محتوى الخلية مباشرة في ملف.", "src": { "file": "python1-f17", "page": 14 } },
-    { "term": "Context Manager (with)", "def": "مدير سياق ينشئه `with` لتنفيذ التجهيز (`set-up`) والإغلاق التلقائي (`teardown`).", "src": { "file": "python1-f17", "page": 21 } },
-    { "term": "FileNotFoundError", "def": "خطأ يُطلق عند محاولة فتح ملف غير موجود بوضع القراءة `'r'`.", "src": { "file": "python1-f17", "page": 23 } },
-    { "term": "PermissionError", "def": "خطأ يُطلق عند محاولة فتح ملف دون الصلاحيات اللازمة.", "src": { "file": "python1-f17", "page": 24 } }
+    { "term": "File Object", "def": "The object returned by `open()` and used to perform read, write, and close operations.", "ar": "كائن الملف الذي تُرجعه `open()` ويُستخدم لإجراء عمليات القراءة والكتابة والإغلاق.", "src": { "file": "python1-f17", "page": 3 } },
+    { "term": "Access Mode", "def": "The mode (`'r'`, `'w'`, `'a'`) that specifies the allowed operations on a file.", "ar": "وضع الوصول (`'r'`, `'w'`, `'a'`) الذي يحدد العمليات المسموحة على الملف.", "src": { "file": "python1-f17", "page": 4 } },
+    { "term": "EOF (End Of File)", "def": "The end of a file; upon reaching it, `readline()` returns an empty string `''`.", "ar": "نهاية الملف؛ عند الوصول إليها ترجع `readline()` سلسلة نصية فارغة `''`.", "src": { "file": "python1-f17", "page": "7-8" } },
+    { "term": "Buffering", "def": "Temporary storage of written text in memory before transferring it to disk via `flush()` or `close()`.", "ar": "التخزين المؤقت للنصوص المكتوبة في الذاكرة قبل نقلها للقرص عبر `flush()` أو `close()`.", "src": { "file": "python1-f17", "page": "5-6" } },
+    { "term": "%%writefile", "def": "A magic command specific to Jupyter/IPython that writes a cell's contents directly to a file.", "ar": "أمر سحري خاص بـ Jupyter/IPython لكتابة محتوى الخلية مباشرة في ملف.", "src": { "file": "python1-f17", "page": 14 } },
+    { "term": "Context Manager (with)", "def": "A manager created by `with` to perform resource `set-up` and automatic `teardown` (closing).", "ar": "مدير سياق ينشئه `with` لتنفيذ التجهيز (`set-up`) والإغلاق التلقائي (`teardown`).", "src": { "file": "python1-f17", "page": 21 } },
+    { "term": "FileNotFoundError", "def": "An error raised when trying to open a non-existent file in read mode `'r'`.", "ar": "خطأ يُطلق عند محاولة فتح ملف غير موجود بوضع القراءة `'r'`.", "src": { "file": "python1-f17", "page": 23 } },
+    { "term": "PermissionError", "def": "An error raised when trying to open a file without the required permissions.", "ar": "خطأ يُطلق عند محاولة فتح ملف دون الصلاحيات اللازمة.", "src": { "file": "python1-f17", "page": 24 } }
   ],
   "dontForget": [
-    { "text": "خطوات التعامل مع الملفات بالترتيب: **Open ← Process (Read/Write) ← Close**.", "src": { "file": "python1-f17", "page": 2 } },
-    { "text": "الوضع `'w'` يمسح المحتوى القديم، و`'a'` يضيف للنهاية، وكلاهما **لا يسمحان بالقراءة**، أما `'r'` فافتراضي ولا ينشئ ملفًا مفقودًا.", "src": { "file": "python1-f17", "page": "5, 26" } },
-    { "text": "`read()` و`readline()` ترجعان `string`، بينما `readlines()` (بـ `s`) ترجع `list` من الأسطر.", "src": { "file": "python1-f17", "page": 17 } },
-    { "text": "`write()` تقبل `str` فقط (تمرير رقم يسبب `TypeError` والحل `str()`) ولا تضيف `\\n` تلقائيًا.", "src": { "file": "python1-f17", "page": "11-13, 27" } },
-    { "text": "`flush()` تفرّغ الـ `buffer` وتبقي الملف مفتوحًا، أما `with` فتغلق الملف تلقائيًا دون الحاجة لـ `close()`.", "src": { "file": "python1-f17", "page": "21-22, 26" } },
-    { "text": "`FileNotFoundError` تعني الملف غير موجود، بينما `PermissionError` تعني الملف موجود لكن دون صلاحية وصول.", "src": { "file": "python1-f17", "page": 25 } }
+    { "text": "File handling steps in order: **Open → Process (Read/Write) → Close**.", "ar": "خطوات التعامل مع الملفات بالترتيب: **Open ← Process (Read/Write) ← Close**.", "src": { "file": "python1-f17", "page": 2 } },
+    { "text": "Mode `'w'` erases old content and `'a'` appends to the end—both **disallow reading**—while `'r'` is the default and does not create a missing file.", "ar": "الوضع `'w'` يمسح المحتوى القديم، و`'a'` يضيف للنهاية، وكلاهما **لا يسمحان بالقراءة**، أما `'r'` فافتراضي ولا ينشئ ملفًا مفقودًا.", "src": { "file": "python1-f17", "page": "5, 26" } },
+    { "text": "`read()` and `readline()` return a `string`, while `readlines()` (with an `s`) returns a `list` of lines.", "ar": "`read()` و`readline()` ترجعان `string`، بينما `readlines()` (بـ `s`) ترجع `list` من الأسطر.", "src": { "file": "python1-f17", "page": 17 } },
+    { "text": "`write()` accepts only `str` (passing a number raises `TypeError`; fix with `str()`) and does not add `\\n` automatically.", "ar": "`write()` تقبل `str` فقط (تمرير رقم يسبب `TypeError` والحل `str()`) ولا تضيف `\\n` تلقائيًا.", "src": { "file": "python1-f17", "page": "11-13, 27" } },
+    { "text": "`flush()` empties the `buffer` while keeping the file open, whereas `with` closes the file automatically without needing `close()`.", "ar": "`flush()` تفرّغ الـ `buffer` وتبقي الملف مفتوحًا، أما `with` فتغلق الملف تلقائيًا دون الحاجة لـ `close()`.", "src": { "file": "python1-f17", "page": "21-22, 26" } },
+    { "text": "`FileNotFoundError` means the file does not exist, whereas `PermissionError` means the file exists but access is denied.", "ar": "`FileNotFoundError` تعني الملف غير موجود، بينما `PermissionError` تعني الملف موجود لكن دون صلاحية وصول.", "src": { "file": "python1-f17", "page": 25 } }
   ],
   "questions": [
     {
@@ -266,15 +327,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "أي مما يلي **ليس** من أسباب الحاجة لملفات البيانات المذكورة في المحاضرة؟",
-      "options": ["تخزين البيانات بشكل دائم", "البحث في البيانات أسرع", "تعديل البيانات بسهولة لاحقًا", "زيادة سرعة المعالج (CPU)"],
+      "q": "Which of the following is **not** one of the reasons for needing data files mentioned in the lecture?",
+      "qAr": "أي مما يلي **ليس** من أسباب الحاجة لملفات البيانات المذكورة في المحاضرة؟",
+      "options": ["Storing data permanently", "Searching data faster", "Modifying data easily later", "Increasing CPU speed"],
+      "optionsAr": ["تخزين البيانات بشكل دائم", "البحث في البيانات أسرع", "تعديل البيانات بسهولة لاحقًا", "زيادة سرعة المعالج (CPU)"],
       "answer": 3,
       "whyWrong": {
-        "0": "التخزين الدائم من الأسباب الخمسة.",
-        "1": "البحث الأسرع من الأسباب الخمسة.",
-        "2": "سهولة التعديل من الأسباب الخمسة."
+        "0": "Permanent storage is one of the five reasons.",
+        "1": "Faster searching is one of the five reasons.",
+        "2": "Ease of modification is one of the five reasons."
       },
-      "explain": "الأسباب الخمسة هي: التنظيم، الديمومة، الوصول الأسرع، البحث الأسرع، وسهولة التعديل.",
+      "explain": "The five reasons are: organization, permanence, faster access, faster searching, and ease of modification.",
+      "explainAr": "الأسباب الخمسة هي: التنظيم، الديمومة، الوصول الأسرع، البحث الأسرع، وسهولة التعديل.",
       "src": { "file": "python1-f17", "page": "1, 28" }
     },
     {
@@ -282,15 +346,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "أي دالة ترجع قائمة (`list`) بجميع أسطر الملف؟",
+      "q": "Which method returns a `list` of all lines in a file?",
+      "qAr": "أي دالة ترجع قائمة (`list`) بجميع أسطر الملف؟",
       "options": ["read()", "readline()", "readlines()", "write()"],
+      "optionsAr": ["read()", "readline()", "readlines()", "write()"],
       "answer": 2,
       "whyWrong": {
-        "0": "`read()` ترجع نصًا واحدًا (`string`).",
-        "1": "`readline()` ترجع سطرًا واحدًا كنص.",
-        "3": "`write()` للكتابة."
+        "0": "`read()` returns a single `string`.",
+        "1": "`readline()` returns a single line as a string.",
+        "3": "`write()` is for writing."
       },
-      "explain": "الدالة `readlines()` تعيد قائمة بجميع أسطر الملف.",
+      "explain": "The `readlines()` method returns a list containing all lines of the file.",
+      "explainAr": "الدالة `readlines()` تعيد قائمة بجميع أسطر الملف.",
       "src": { "file": "python1-f17", "page": 28 }
     },
     {
@@ -298,15 +365,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "إذا كان الوسيط `size` في الدالة `read([size])` سالبًا أو محذوفًا، فماذا يحدث؟",
-      "options": ["لا يُقرأ شيء", "يُقرأ سطر واحد فقط", "تُقرأ جميع البيانات حتى EOF", "يحدث خطأ ValueError"],
+      "q": "If the `size` argument in `read([size])` is negative or omitted, what happens?",
+      "qAr": "إذا كان الوسيط `size` في الدالة `read([size])` سالبًا أو محذوفًا، فماذا يحدث؟",
+      "options": ["Nothing is read", "Only one line is read", "All data up to EOF is read", "A ValueError is raised"],
+      "optionsAr": ["لا يُقرأ شيء", "يُقرأ سطر واحد فقط", "تُقرأ جميع البيانات حتى EOF", "يحدث خطأ ValueError"],
       "answer": 2,
       "whyWrong": {
-        "0": "تقرأ كل البيانات لا صفرًا.",
-        "1": "قراءة سطر واحد وظيفة `readline()`.",
-        "3": "القيمة السالبة مسموحة وتعني قراءة الملف كاملًا."
+        "0": "It reads all data, not zero.",
+        "1": "Reading one line is the job of `readline()`.",
+        "3": "A negative value is allowed and means reading the entire file."
       },
-      "explain": "إذا حُذف `size` أو كان سالبًا، تقرأ `read()` كامل الملف حتى نهاية الملف (`EOF`).",
+      "explain": "If `size` is omitted or negative, `read()` reads the entire file until `EOF`.",
+      "explainAr": "إذا حُذف `size` أو كان سالبًا، تقرأ `read()` كامل الملف حتى نهاية الملف (`EOF`).",
       "src": { "file": "python1-f17", "page": "6-7, 28" }
     },
     {
@@ -314,15 +384,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "في أي بيئة يعمل الأمر السحري `%%writefile`؟",
-      "options": ["أي سكربت بايثون (.py)", "موجه أوامر ويندوز", "الصدفة التفاعلية العادية لبايثون", "Jupyter Notebook و IPython"],
+      "q": "In which environment does the magic command `%%writefile` work?",
+      "qAr": "في أي بيئة يعمل الأمر السحري `%%writefile`؟",
+      "options": ["Any Python script (.py)", "Windows Command Prompt", "Standard Python interactive shell", "Jupyter Notebook and IPython"],
+      "optionsAr": ["أي سكربت بايثون (.py)", "موجه أوامر ويندوز", "الصدفة التفاعلية العادية لبايثون", "Jupyter Notebook و IPython"],
       "answer": 3,
       "whyWrong": {
-        "0": "لا يعمل في سكربت بايثون عادي.",
-        "1": "خاص بـ Jupyter/IPython وليس بويندوز.",
-        "2": "لا يعمل في الـ Python shell العادي."
+        "0": "It does not work in a regular Python script.",
+        "1": "It is specific to Jupyter/IPython, not Windows.",
+        "2": "It does not work in the standard Python shell."
       },
-      "explain": "`%%writefile` أمر سحري خاص ببيئتي Jupyter Notebook وIPython فقط.",
+      "explain": "`%%writefile` is a magic command specific to Jupyter Notebook and IPython environments only.",
+      "explainAr": "`%%writefile` أمر سحري خاص ببيئتي Jupyter Notebook وIPython فقط.",
       "src": { "file": "python1-f17", "page": "14, 29" }
     },
     {
@@ -330,15 +403,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "بعد استدعاء `f.close()`، ماذا تطبع `print(f.closed)` وأي خاصية تعطي اسم الملف؟",
-      "options": ["False و f.title", "True و f.name", "None و f.file", "True و f.path()"],
+      "q": "After calling `f.close()`, what does `print(f.closed)` output, and which attribute returns the file name?",
+      "qAr": "بعد استدعاء `f.close()`، ماذا تطبع `print(f.closed)` وأي خاصية تعطي اسم الملف؟",
+      "options": ["False and f.title", "True and f.name", "None and f.file", "True and f.path()"],
+      "optionsAr": ["False و f.title", "True و f.name", "None و f.file", "True و f.path()"],
       "answer": 1,
       "whyWrong": {
-        "0": "تكون `f.closed` تساوي `False` قبل الإغلاق و`True` بعده.",
-        "2": "الخاصية هي `f.name`.",
-        "3": "`f.name` خاصية بدون أقواس."
+        "0": "`f.closed` is `False` before closing and `True` afterwards.",
+        "2": "The attribute is `f.name`.",
+        "3": "`f.name` is an attribute without parentheses."
       },
-      "explain": "بعد `f.close()` تصبح `f.closed` تساوي `True`، والخاصية `f.name` ترجع اسم الملف.",
+      "explain": "After `f.close()`, `f.closed` becomes `True`, and the `f.name` attribute returns the file name.",
+      "explainAr": "بعد `f.close()` تصبح `f.closed` تساوي `True`، والخاصية `f.name` ترجع اسم الملف.",
       "src": { "file": "python1-f17", "page": "15, 29" }
     },
     {
@@ -346,15 +422,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "في مثال حساب المتوسط من ملف (`5, 100, 30, 20`)، لماذا استخدمنا `int(ln)` داخل حلقة `for`؟",
-      "options": ["لقراءة الملف", "لأن الأسطر المقروءة من الملف هي نصوص (strings)", "لإغلاق الملف", "لحساب عدد الأسطر"],
+      "q": "In the example computing the average from a file (`5, 100, 30, 20`), why did we use `int(ln)` inside the `for` loop?",
+      "qAr": "في مثال حساب المتوسط من ملف (`5, 100, 30, 20`)، لماذا استخدمنا `int(ln)` داخل حلقة `for`؟",
+      "options": ["To read the file", "Because lines read from a file are strings", "To close the file", "To count the number of lines"],
+      "optionsAr": ["لقراءة الملف", "لأن الأسطر المقروءة من الملف هي نصوص (strings)", "لإغلاق الملف", "لحساب عدد الأسطر"],
       "answer": 1,
       "whyWrong": {
-        "0": "القراءة تمت بـ `readlines()`.",
-        "2": "الإغلاق بـ `close()`.",
-        "3": "عد الأسطر بـ `len(lines)`."
+        "0": "Reading was done by `readlines()`.",
+        "2": "Closing is done by `close()`.",
+        "3": "Counting lines is done by `len(lines)`."
       },
-      "explain": "تعيد دوال قراءة الملفات البيانات كنصوص دائمًا، فيجب تحويلها بـ `int()` أو `float()` قبل الجمع.",
+      "explain": "File reading methods always return data as strings, so they must be converted with `int()` or `float()` before summing.",
+      "explainAr": "تعيد دوال قراءة الملفات البيانات كنصوص دائمًا، فيجب تحويلها بـ `int()` أو `float()` قبل الجمع.",
       "src": { "file": "python1-f17", "page": "19, 29" }
     },
     {
@@ -362,10 +441,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "الوضع `'r'` ينشئ الملف تلقائيًا إذا لم يكن موجودًا.",
+      "q": "Mode `'r'` automatically creates the file if it does not exist.",
+      "qAr": "الوضع `'r'` ينشئ الملف تلقائيًا إذا لم يكن موجودًا.",
       "answer": false,
-      "whyWrong": "الوضع `'r'` لا ينشئ ملفًا مفقودًا بل يطلق `FileNotFoundError`؛ الذي ينشئ الملف هما `'w'` و`'a'`.",
-      "explain": "وفق جدول الأوضاع، `'r'` لا ينشئ الملف المفقود.",
+      "whyWrong": "Mode `'r'` does not create a missing file—it raises `FileNotFoundError`; modes `'w'` and `'a'` create the file.",
+      "explain": "According to the access modes table, `'r'` does not create a missing file.",
+      "explainAr": "وفق جدول الأوضاع، `'r'` لا ينشئ الملف المفقود.",
       "src": { "file": "python1-f17", "page": "4, 30-31" }
     },
     {
@@ -373,10 +454,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "تضيف الدالة `write()` حرف سطر جديد `\\n` تلقائيًا في نهاية كل نص تكتبه.",
+      "q": "The `write()` method automatically adds a newline character `\\n` at the end of every string it writes.",
+      "qAr": "تضيف الدالة `write()` حرف سطر جديد `\\n` تلقائيًا في نهاية كل نص تكتبه.",
       "answer": false,
-      "whyWrong": "عكس `print()`، لا تضيف `write()` سطرًا جديدًا تلقائيًا؛ يجب كتابة `\\n` يدويًا.",
-      "explain": "`write()` لا تضيف `\\n` تلقائيًا.",
+      "whyWrong": "Unlike `print()`, `write()` does not add a newline automatically; `\\n` must be written manually.",
+      "explain": "`write()` does not automatically append `\\n`.",
+      "explainAr": "`write()` لا تضيف `\\n` تلقائيًا.",
       "src": { "file": "python1-f17", "page": "10-11, 30-31" }
     },
     {
@@ -384,10 +467,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "عند استخدام جملة `with` لفتح ملف، يظل من الضروري استدعاء `f.close()` يدويًا في النهاية.",
+      "q": "When using the `with` statement to open a file, it is still necessary to call `f.close()` manually at the end.",
+      "qAr": "عند استخدام جملة `with` لفتح ملف، يظل من الضروري استدعاء `f.close()` يدويًا في النهاية.",
       "answer": false,
-      "whyWrong": "جملة `with` تغلق الملف تلقائيًا فور الخروج من كتلتها البرمجية.",
-      "explain": "الميزة الرئيسية لـ `with` هي الإغلاق التلقائي عبر `Context Manager`.",
+      "whyWrong": "The `with` statement automatically closes the file as soon as execution exits its block.",
+      "explain": "The main advantage of `with` is automatic closing via a `Context Manager`.",
+      "explainAr": "الميزة الرئيسية لـ `with` هي الإغلاق التلقائي عبر `Context Manager`.",
       "src": { "file": "python1-f17", "page": "21-22, 30" }
     },
     {
@@ -395,9 +480,11 @@
       "type": "fill",
       "difficulty": 1,
       "skill": "recall",
-      "q": "الاختصار `EOF` في التعامل مع الملفات يعني ____ (`End Of File`).",
-      "answers": ["End Of File", "نهاية الملف"],
-      "explain": "`EOF` اختصار لـ `End Of File` أي نهاية الملف.",
+      "q": "In file handling, the abbreviation `EOF` stands for ____.",
+      "qAr": "الاختصار `EOF` في التعامل مع الملفات يعني ____ (`End Of File`).",
+      "answers": ["End Of File", "End of File", "end of file"],
+      "explain": "`EOF` stands for `End Of File`.",
+      "explainAr": "`EOF` اختصار لـ `End Of File` أي نهاية الملف.",
       "src": { "file": "python1-f17", "page": "7, 28" }
     },
     {
@@ -405,9 +492,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "لكتابة متغير رقمي `num1` إلى ملف `f` دون حدوث `TypeError` نكتب `f.write(____)`.",
+      "q": "To write a numeric variable `num1` to a file `f` without raising `TypeError`, we write `f.write(____)`.",
+      "qAr": "لكتابة متغير رقمي `num1` إلى ملف `f` دون حدوث `TypeError` نكتب `f.write(____)`.",
       "answers": ["str(num1)"],
-      "explain": "تقبل `write()` نصوصًا فقط، لذلك نحوّل `num1` باستخدام `str(num1)`.",
+      "explain": "`write()` accepts only strings, so we convert `num1` using `str(num1)`.",
+      "explainAr": "تقبل `write()` نصوصًا فقط، لذلك نحوّل `num1` باستخدام `str(num1)`.",
       "src": { "file": "python1-f17", "page": "12-13, 29" }
     },
     {
@@ -415,14 +504,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق كل دالة أو مفهوم في الملفات بوظيفته الصحيحة:",
+      "q": "Match each file method or concept with its correct function:",
+      "qAr": "طابق كل دالة أو مفهوم في الملفات بوظيفته الصحيحة:",
       "pairs": [
-        { "left": "read()", "right": "تقرأ الملف كاملًا وترجعه كـ string" },
-        { "left": "readlines()", "right": "ترجع قائمة (list) بجميع أسطر الملف" },
-        { "left": "flush()", "right": "تفرّغ الـ buffer للقرص مع إبقاء الملف مفتوحًا" },
-        { "left": "fileno()", "right": "ترجع رقم واصف الملف (file descriptor)" }
+        { "left": "read()", "right": "Reads the entire file and returns it as a string" },
+        { "left": "readlines()", "right": "Returns a list of all lines in the file" },
+        { "left": "flush()", "right": "Flushes the buffer to disk while keeping the file open" },
+        { "left": "fileno()", "right": "Returns the file descriptor number" }
       ],
-      "explain": "كل دالة تؤدي وظيفة محددة ضمن دورة التعامل مع الملفات.",
+      "explain": "Each method performs a specific role within the file handling lifecycle.",
+      "explainAr": "كل دالة تؤدي وظيفة محددة ضمن دورة التعامل مع الملفات.",
       "src": { "file": "python1-f17", "page": "20, 26" }
     },
     {
@@ -430,13 +521,15 @@
       "type": "order",
       "difficulty": 1,
       "skill": "recall",
-      "q": "رتّب الخطوات الثلاث الأساسية للتعامل مع الملفات (`File Handling`) في بايثون:",
+      "q": "Order the three basic steps of `File Handling` in Python:",
+      "qAr": "رتّب الخطوات الثلاث الأساسية للتعامل مع الملفات (`File Handling`) في بايثون:",
       "items": [
-        "فتح الملف باستخدام open(file_name, access_mode)",
-        "معالجة الملف بإجراء عمليات القراءة أو الكتابة",
-        "إغلاق الملف باستخدام close() لحفظ البيانات وتحرير الموارد"
+        "Open the file using open(file_name, access_mode)",
+        "Process the file by performing read or write operations",
+        "Close the file using close() to save data and release resources"
       ],
-      "explain": "الترتيب الثابت للتعامل مع الملفات هو: Open ← Process ← Close.",
+      "explain": "The fixed order for file handling is: Open → Process → Close.",
+      "explainAr": "الترتيب الثابت للتعامل مع الملفات هو: Open ← Process ← Close.",
       "src": { "file": "python1-f17", "page": "2, 28" }
     },
     {
@@ -444,10 +537,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "لماذا قد لا يظهر النص المكتوب بـ `write()` فورًا داخل الملف على القرص؟ وكيف نضمن ظهوره مع إبقاء الملف مفتوحًا مقابل إغلاقه تلقائيًا؟",
-      "answer": "بسبب التخزين المؤقت (`Buffering`)؛ حيث تخزّن `write()` النص أولًا في منطقة مؤقتة بالذاكرة (`buffer`) ولا تكتبه للقرص فورًا. ولضمان كتابته مع إبقاء الملف مفتوحًا نستخدم `f.flush()` (ومعها `os.fsync(f.fileno())` لتفريغ buffer نظام التشغيل)، أما لضمان حفظه وإغلاق الملف تلقائيًا (حتى عند حدوث خطأ) فنستخدم جملة `with open(...) as f:`.",
-      "keywords": ["Buffering", "buffer", "flush()", "with", "تلقائيًا"],
-      "explain": "يوضح هذا السؤال العلاقة بين `Buffering` و`flush()` و`close()` و`with`.",
+      "q": "Why might text written with `write()` not appear immediately in the file on disk? How can we ensure it is written while keeping the file open versus closing it automatically?",
+      "qAr": "لماذا قد لا يظهر النص المكتوب بـ `write()` فورًا داخل الملف على القرص؟ وكيف نضمن ظهوره مع إبقاء الملف مفتوحًا مقابل إغلاقه تلقائيًا؟",
+      "answer": "Because of `Buffering`: `write()` first stores text in a temporary memory area (`buffer`) rather than writing immediately to disk. To ensure it is written while keeping the file open, use `f.flush()` (along with `os.fsync(f.fileno())` to flush the OS buffer). To ensure it is saved and the file is closed automatically (even if an error occurs), use the `with open(...) as f:` statement.",
+      "answerAr": "بسبب التخزين المؤقت (`Buffering`)؛ حيث تخزّن `write()` النص أولًا في منطقة مؤقتة بالذاكرة (`buffer`) ولا تكتبه للقرص فورًا. ولضمان كتابته مع إبقاء الملف مفتوحًا نستخدم `f.flush()` (ومعها `os.fsync(f.fileno())` لتفريغ buffer نظام التشغيل)، أما لضمان حفظه وإغلاق الملف تلقائيًا (حتى عند حدوث خطأ) فنستخدم جملة `with open(...) as f:`.",
+      "keywords": ["Buffering", "buffer", "flush()", "with", "automatically"],
+      "explain": "This question illustrates the relationship between `Buffering`, `flush()`, `close()`, and `with`.",
+      "explainAr": "يوضح هذا السؤال العلاقة بين `Buffering` و`flush()` و`close()` و`with`.",
       "src": { "file": "python1-f17", "page": "6, 20-22" }
     }
   ]

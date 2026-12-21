@@ -1,52 +1,63 @@
 {
   "id": "l07",
   "subjectId": "python1",
-  "title": "القواميس Dictionaries",
+  "title": "Dictionaries",
+  "ar": "القواميس Dictionaries",
   "intro": [
     {
       "type": "p",
-      "text": "**القاموس (`Dictionary` / `dict`)** هو بنية بيانات تجميعية مختلطة وغير مرتبة تخزّن عناصرها على شكل **أزواج مفتاح وقيمة (`key: value pairs`)** داخل أقواس معقوفة **`{ }`**، وتُحسَّن لاسترجاع القيم بسرعة عند معرفة المفتاح.",
+      "text": "A **Dictionary (`dict`)** is a mixed, unordered collection data structure that stores its elements as **`key: value` pairs** inside curly braces **`{ }`**, optimized for fast value retrieval when the key is known.",
+      "ar": "**القاموس (`Dictionary` / `dict`)** هو بنية بيانات تجميعية مختلطة وغير مرتبة تخزّن عناصرها على شكل **أزواج مفتاح وقيمة (`key: value pairs`)** داخل أقواس معقوفة **`{ }`**، وتُحسَّن لاسترجاع القيم بسرعة عند معرفة المفتاح.",
       "src": { "file": "python1-f16", "page": "1-3" }
     },
     {
       "type": "image",
       "file": "lecture7-dictionaries.png",
-      "alt": "خريطة مفاهيم Dictionaries",
-      "caption": "خريطة مفاهيم شاملة لمحاضرة القواميس (Dictionaries)",
+      "alt": "Dictionaries concept map",
+      "caption": "Comprehensive concept map for the Dictionaries lecture",
       "src": { "file": "python1-f02", "page": 1 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "بنية القاموس والفرق بينه وبين القائمة والإنشاء المختصر",
+      "title": "Dictionary Structure, List vs. Dictionary, and Comprehension",
+      "ar": "بنية القاموس والفرق بينه وبين القائمة والإنشاء المختصر",
       "blocks": [
         {
           "type": "def",
-          "term": "القاموس (Dictionary / dict)",
-          "text": "مجموعة مختلطة من العناصر، كل عنصر فيها زوج **`key: value`** تفصل بين المفتاح وقيمته نقطتان رأسيتان `:` وتفصل بين الأزواج فاصلة `,`، وتُحاط كلها بـ `{ }`. القاموس **قابل للتعديل (`Mutable`)**، بينما **المفاتيح (`Keys`)** يجب أن تكون **فريدة (`Unique`)**، **حساسة لحالة الأحرف (`Case Sensitive`)**، ومن نوع **غير قابل للتغيير (`Immutable`)** مثل `int` أو `str` أو `tuple` (فلا يجوز استخدام `list` كمفتاح لأنها تعطي `TypeError`). أما **القيم (`Values`)** فيمكن أن تكون من أي نوع ويمكن أن تتكرر.",
+          "term": "Dictionary (`dict`)",
+          "text": "A mixed collection of elements where each item is a **`key: value`** pair separated by a colon `:` and pairs are separated by a comma `,`, all enclosed in `{ }`. A dictionary is **mutable**, while its **keys** must be **unique**, **case-sensitive**, and of an **immutable** type such as `int`, `str`, or `tuple` (a `list` cannot be used as a key because it raises `TypeError`). **Values**, on the other hand, can be of any type and may be duplicated.",
+          "ar": "مجموعة مختلطة من العناصر، كل عنصر فيها زوج **`key: value`** تفصل بين المفتاح وقيمته نقطتان رأسيتان `:` وتفصل بين الأزواج فاصلة `,`، وتُحاط كلها بـ `{ }`. القاموس **قابل للتعديل (`Mutable`)**، بينما **المفاتيح (`Keys`)** يجب أن تكون **فريدة (`Unique`)**، **حساسة لحالة الأحرف (`Case Sensitive`)**، ومن نوع **غير قابل للتغيير (`Immutable`)** مثل `int` أو `str` أو `tuple` (فلا يجوز استخدام `list` كمفتاح لأنها تعطي `TypeError`). أما **القيم (`Values`)** فيمكن أن تكون من أي نوع ويمكن أن تتكرر.",
           "src": { "file": "python1-f16", "page": "2-3, 5-6" }
         },
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة بين القائمة (List) والقاموس (Dictionary)",
-          "columns": ["القائمة (List)", "القاموس (Dictionary)"],
+          "title": "Comparison between List and Dictionary",
+          "titleAr": "مقارنة بين القائمة (List) والقاموس (Dictionary)",
+          "columns": ["List", "Dictionary"],
           "rows": [
-            { "label": "الأقواس", "cells": ["مربعة [ ]", "معقوفة { } (و{} تنشئ قاموسًا فارغًا لا مجموعة)"] },
-            { "label": "الوصول والتحديث والحذف", "cells": ["باستخدام [ ] مع الفهرس الرقمي (0, 1, 2...)", "باستخدام [ ] مع المفتاح الفريد (Key يمثل الفهرس)"] },
-            { "label": "طبيعة البنية", "cells": ["مجموعة قيم، الترتيب مهم، تدعم التقطيع Slicing", "جدول بحث (Lookup Table) بمفاتيح فريدة، لا يدعم التقطيع"] },
-            { "label": "محتوى العنصر", "cells": ["قيمة واحدة", "زوج مفتاح: قيمة (Item = key: value)"] }
+            { "label": "Brackets", "cells": ["Square brackets [ ]", "Curly braces { } (note: {} creates an empty dictionary, not a set)"] },
+            { "label": "Access, Update, and Delete", "cells": ["Using [ ] with a numeric index (0, 1, 2...)", "Using [ ] with a unique key (the key acts as the index)"] },
+            { "label": "Nature of Structure", "cells": ["Collection of values; order matters; supports slicing", "Lookup table with unique keys; does not support slicing"] },
+            { "label": "Element Content", "cells": ["A single value", "A key: value pair (Item = key: value)"] }
           ],
           "src": { "file": "python1-f16", "page": "4-5, 28" }
         },
         {
           "type": "h",
-          "text": "إنشاء القواميس والإنشاء المختصر (Dictionary Comprehension)"
+          "text": "Creating Dictionaries and Dictionary Comprehension",
+          "ar": "إنشاء القواميس والإنشاء المختصر (Dictionary Comprehension)"
         },
         {
           "type": "list",
           "items": [
+            "**Empty dictionary**: `emp_dict = {}` (Note: `{}` is an empty dictionary, not a set!).",
+            "**Dictionary with pairs**: `dictionary = {\"k1\": \"apple\", \"k2\": \"banana\"}` or with numeric keys `{1: \"apple\", 2: \"banana\"}`.",
+            "**Dictionary Comprehension**: Constructing a dictionary in a single line using the syntax `Dict = {expression for variable in sequence [if condition]}`, where the `if` condition is **optional**."
+          ],
+          "itemsAr": [
             "**قاموس فارغ**: `emp_dict = {}` (انتبه: `{}` قاموس فارغ وليست مجموعة!).",
             "**قاموس بأزواج**: `dictionary = {\"k1\": \"apple\", \"k2\": \"banana\"}` أو بمفاتيح رقمية `{1: \"apple\", 2: \"banana\"}`.",
             "**الإنشاء المختصر (`Dictionary Comprehension`)**: بناء قاموس بسطر واحد بالصيغة: `Dict = {expression for variable in sequence [if condition]}` حيث شرط `if` **اختياري**."
@@ -55,11 +66,12 @@
         },
         {
           "type": "example",
-          "title": "إنشاء قاموس بـ Dictionary Comprehension مع وبدون شرط if",
+          "title": "Creating a Dictionary with Dictionary Comprehension (With and Without if)",
           "code": "Dict = {x: 2 * x for x in range(1, 10)}\nprint(Dict)\n\nev = {x: x * x for x in range(1, 7) if x % 2 == 0}\nprint(ev)",
           "lang": "python",
           "output": "{1: 2, 2: 4, 3: 6, 4: 8, 5: 10, 6: 12, 7: 14, 8: 16, 9: 18}\n{2: 4, 4: 16, 6: 36}",
-          "explain": "في الأول تنتج `range(1, 10)` الأعداد من `1` إلى `9` فقط (`10` غير مشمولة) فتنتج 9 أزواج، كل قيمة ضعف مفتاحها. وفي الثاني يرشّح شرط `if x % 2 == 0` الأعداد الزوجية فقط (`2, 4, 6`).",
+          "explain": "In the first example, `range(1, 10)` generates numbers from `1` to `9` only (`10` is excluded), producing 9 pairs where each value is double its key. In the second example, the condition `if x % 2 == 0` filters only even numbers (`2, 4, 6`).",
+          "explainAr": "في الأول تنتج `range(1, 10)` الأعداد من `1` إلى `9` فقط (`10` غير مشمولة) فتنتج 9 أزواج، كل قيمة ضعف مفتاحها. وفي الثاني يرشّح شرط `if x % 2 == 0` الأعداد الزوجية فقط (`2, 4, 6`).",
           "src": { "file": "python1-f16", "page": "9-10, 36" }
         }
       ],
@@ -69,15 +81,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "أي مما يلي **لا يمكن** استخدامه كمفتاح (`Key`) في قاموس بايثون؟",
+          "q": "Which of the following **cannot** be used as a `Key` in a Python dictionary?",
+          "qAr": "أي مما يلي **لا يمكن** استخدامه كمفتاح (`Key`) في قاموس بايثون؟",
           "options": ["'Math'", "10", "(1, 2)", "[1, 2]"],
+          "optionsAr": ["'Math'", "10", "(1, 2)", "[1, 2]"],
           "answer": 3,
           "whyWrong": {
-            "0": "النص `str` غير قابل للتغيير فيصلح مفتاحًا.",
-            "1": "العدد `int` غير قابل للتغيير فيصلح مفتاحًا.",
-            "2": "الصف `tuple` غير قابل للتغيير فيصلح مفتاحًا."
+            "0": "A string (`str`) is immutable, so it can be used as a key.",
+            "1": "An integer (`int`) is immutable, so it can be used as a key.",
+            "2": "A tuple (`tuple`) is immutable, so it can be used as a key."
           },
-          "explain": "يجب أن تكون مفاتيح القاموس من نوع غير قابل للتغيير (`Immutable`)، أما القائمة `[1, 2]` فقابلة للتغيير وتسبب `TypeError`.",
+          "explain": "Dictionary keys must be of an immutable type, whereas the list `[1, 2]` is mutable and raises a `TypeError`.",
+          "explainAr": "يجب أن تكون مفاتيح القاموس من نوع غير قابل للتغيير (`Immutable`)، أما القائمة `[1, 2]` فقابلة للتغيير وتسبب `TypeError`.",
           "src": { "file": "python1-f16", "page": "6, 32" }
         },
         {
@@ -85,23 +100,31 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "في القواميس، يمكن أن تتكرر القيم (`Values`) بينما يجب أن تكون المفاتيح (`Keys`) فريدة وحساسة لحالة الأحرف.",
+          "q": "In dictionaries, `Values` can be duplicated, whereas `Keys` must be unique and case-sensitive.",
+          "qAr": "في القواميس، يمكن أن تتكرر القيم (`Values`) بينما يجب أن تكون المفاتيح (`Keys`) فريدة وحساسة لحالة الأحرف.",
           "answer": true,
-          "whyWrong": "القيم حرة ويمكن تكرارها مثل `{'Reem': 90, 'Sara': 90}`، أما المفاتيح ففريدة وحساسة للأحرف (`'Math' != 'math'`).",
-          "explain": "المفتاح فريد وثابت وحساس للأحرف، بينما القيمة يمكن أن تكون أي نوع وتقبل التكرار.",
+          "whyWrong": "Values are unrestricted and can be repeated, such as `{'Reem': 90, 'Sara': 90}`, while keys are unique and case-sensitive (`'Math' != 'math'`).",
+          "explain": "Keys must be unique, immutable, and case-sensitive, while values can be of any type and allow duplicates.",
+          "explainAr": "المفتاح فريد وثابت وحساس للأحرف، بينما القيمة يمكن أن تكون أي نوع وتقبل التكرار.",
           "src": { "file": "python1-f16", "page": "3, 6, 35" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "دوال القاموس والوصول والتعديل والحذف",
+      "title": "Dictionary Methods, Accessing, Updating, and Deleting",
+      "ar": "دوال القاموس والوصول والتعديل والحذف",
       "blocks": [
         {
           "type": "table",
-          "caption": "الدوال الثلاث الأساسية لاستخراج محتوى القاموس على `Marks = {'scince': 98, 'Math': 87, 'Arabic': 100}`",
-          "headers": ["الدالة (Method)", "ماذا تُرجع؟", "مثال المخرج"],
+          "caption": "The three core methods for extracting dictionary contents on `Marks = {'scince': 98, 'Math': 87, 'Arabic': 100}`",
+          "headers": ["Method", "What does it return?", "Example Output"],
           "rows": [
+            ["`Marks.keys()`", "All keys in the dictionary", "`dict_keys(['scince', 'Math', 'Arabic'])`"],
+            ["`Marks.values()`", "All values in the dictionary", "`dict_values([98, 87, 100])`"],
+            ["`Marks.items()`", "All `(key, value)` pairs as `Tuples`", "`dict_items([('scince', 98), ('Math', 87), ('Arabic', 100)])`"]
+          ],
+          "rowsAr": [
             ["`Marks.keys()`", "جميع المفاتيح في القاموس", "`dict_keys(['scince', 'Math', 'Arabic'])`"],
             ["`Marks.values()`", "جميع القيم في القاموس", "`dict_values([98, 87, 100])`"],
             ["`Marks.items()`", "جميع أزواج `(key, value)` على شكل `Tuples`", "`dict_items([('scince', 98), ('Math', 87), ('Arabic', 100)])`"]
@@ -111,6 +134,10 @@
         {
           "type": "list",
           "items": [
+            "**Accessing with `[key]` vs. `get(key)`**: When the key exists, both return its value (`98`). However, when the key **does not exist** (e.g., `'physics'`), `Marks['physics']` raises a **`KeyError`**, whereas `Marks.get('physics')` safely returns **`None`** without an error!",
+            "**Updating and adding with the same syntax `D[key] = value`**: If the key already exists, its **value is updated**; if it does not exist, it is added as a new pair at the end of the dictionary."
+          ],
+          "itemsAr": [
             "**الوصول باستخدام `[key]` مقابل `get(key)`**: عند وجود المفتاح كلاهما يُرجع قيمته (`98`). أما عند **عدم وجود المفتاح** مثل `'physics'`، فإن `Marks['physics']` يُطلق خطأ **`KeyError`**، بينما `Marks.get('physics')` يُرجع **`None`** بأمان دون خطأ!",
             "**التحديث والإضافة بنفس الصيغة `D[key] = value`**: إذا كان المفتاح موجودًا مسبقًا يتم **تحديث قيمته**، وإذا لم يكن موجودًا يُضاف كزوج جديد في نهاية القاموس."
           ],
@@ -118,13 +145,21 @@
         },
         {
           "type": "h",
-          "text": "طرق الحذف الخمس في القواميس"
+          "text": "The Five Deletion Methods in Dictionaries",
+          "ar": "طرق الحذف الخمس في القواميس"
         },
         {
           "type": "table",
-          "caption": "مقارنة أدوات حذف العناصر والقاموس بالكامل",
-          "headers": ["الأداة / الصيغة", "ماذا تحذف؟", "ماذا تُرجع؟", "حالة الخطأ"],
+          "caption": "Comparison of tools for deleting items and entire dictionaries",
+          "headers": ["Tool / Syntax", "What does it delete?", "What does it return?", "Error Behavior"],
           "rows": [
+            ["`D.pop(key)`", "The item with the specified key", "Only the value of the removed key", "`KeyError` if the key does not exist"],
+            ["`D.popitem()`", "The last item added to the dictionary", "The removed pair as a `Tuple (key, value)`", "`KeyError` if the dictionary is empty"],
+            ["`del D[key]`", "The item with the specified key", "Returns nothing", "`KeyError` if the key does not exist"],
+            ["`D.clear()`", "All items (the dictionary remains empty `{}`)", "Returns nothing", "No error; `print(D)` outputs `{}`"],
+            ["`del D`", "The entire dictionary from memory", "Returns nothing", "`NameError` if printed afterwards"]
+          ],
+          "rowsAr": [
             ["`D.pop(key)`", "العنصر صاحب المفتاح المحدد", "قيمة المفتاح المحذوف فقط", "`KeyError` إذا المفتاح غير موجود"],
             ["`D.popitem()`", "آخر عنصر أُضيف للقاموس", "الزوج المحذوف كـ `Tuple (key, value)`", "`KeyError` إذا كان القاموس فارغًا"],
             ["`del D[key]`", "العنصر صاحب المفتاح المحدد", "لا تُرجع شيئًا", "`KeyError` إذا المفتاح غير موجود"],
@@ -135,11 +170,12 @@
         },
         {
           "type": "example",
-          "title": "الوصول والتعديل والحذف باستخدام get و pop و popitem و clear و del",
+          "title": "Accessing, Updating, and Deleting with get, pop, popitem, clear, and del",
           "code": "Marks = {'scince': 98, 'Math': 87, 'Arabic': 100}\nprint(Marks.get('scince'))\nprint(Marks.get('physics'))\n\nsquares = {1: 1, 2: 4, 3: 9, 4: 16, 5: 25}\nprint(squares.pop(2))\nprint(squares.popitem())\nsquares.clear()\nprint(squares)",
           "lang": "python",
           "output": "98\nNone\n4\n(5, 25)\n{}",
-          "explain": "أرجعت `get('physics')` القيمة `None` دون خطأ، وحذفت `pop(2)` المفتاح `2` وأرجعت قيمته `4`، وحذفت `popitem()` آخر عنصر وأرجعته كـ `tuple` هو `(5, 25)`، وأفرغت `clear()` القاموس ليصبح `{}`.",
+          "explain": "`get('physics')` returned `None` without error; `pop(2)` removed key `2` and returned its value `4`; `popitem()` removed the last item and returned it as the `tuple` `(5, 25)`; and `clear()` emptied the dictionary so it became `{}`.",
+          "explainAr": "أرجعت `get('physics')` القيمة `None` دون خطأ، وحذفت `pop(2)` المفتاح `2` وأرجعت قيمته `4`، وحذفت `popitem()` آخر عنصر وأرجعته كـ `tuple` هو `(5, 25)`، وأفرغت `clear()` القاموس ليصبح `{}`.",
           "src": { "file": "python1-f16", "page": "12-13, 20-23, 37" }
         }
       ],
@@ -149,15 +185,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "ماذا يحدث عند تنفيذ `Marks.get('physics')` إذا لم يكن `'physics'` مفتاحًا في القاموس؟",
-          "options": ["يظهر خطأ KeyError", "يرجع 0", "يرجع None", "يضيف المفتاح للقاموس"],
+          "q": "What happens when executing `Marks.get('physics')` if `'physics'` is not a key in the dictionary?",
+          "qAr": "ماذا يحدث عند تنفيذ `Marks.get('physics')` إذا لم يكن `'physics'` مفتاحًا في القاموس؟",
+          "options": ["Raises a KeyError", "Returns 0", "Returns None", "Adds the key to the dictionary"],
+          "optionsAr": ["يظهر خطأ KeyError", "يرجع 0", "يرجع None", "يضيف المفتاح للقاموس"],
           "answer": 2,
           "whyWrong": {
-            "0": "`KeyError` يظهر مع `Marks['physics']` وليس مع `get()`.",
-            "1": "لا يرجع `0` افتراضيًا بل `None`.",
-            "3": "`get()` للقراءة فقط ولا تعدّل القاموس."
+            "0": "`KeyError` is raised by `Marks['physics']`, not by `get()`.",
+            "1": "It does not return `0` by default; it returns `None`.",
+            "3": "`get()` is read-only and does not modify the dictionary."
           },
-          "explain": "ميزة `get()` أنها تُرجع `None` بدلًا من `KeyError` عندما لا يوجد المفتاح.",
+          "explain": "The advantage of `get()` is that it returns `None` instead of raising `KeyError` when the key is not found.",
+          "explainAr": "ميزة `get()` أنها تُرجع `None` بدلًا من `KeyError` عندما لا يوجد المفتاح.",
           "src": { "file": "python1-f16", "page": "12, 33" }
         },
         {
@@ -165,26 +204,35 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "بعد تنفيذ `D.clear()` ماذا يطبع `print(D)`؟",
+          "q": "After executing `D.clear()`, what does `print(D)` output?",
+          "qAr": "بعد تنفيذ `D.clear()` ماذا يطبع `print(D)`؟",
           "options": ["None", "{}", "NameError", "[]"],
+          "optionsAr": ["None", "{}", "NameError", "[]"],
           "answer": 1,
           "whyWrong": {
-            "0": "`D` ما زال قاموسًا موجودًا لكنه فارغ.",
-            "2": "`NameError` يحدث بعد `del D` وليس `D.clear()`.",
-            "3": "`[]` قائمة وليست قاموسًا."
+            "0": "`D` is still an existing dictionary, just empty.",
+            "2": "`NameError` occurs after `del D`, not `D.clear()`.",
+            "3": "`[]` is a list, not a dictionary."
           },
-          "explain": "تفرّغ `clear()` محتوى القاموس وتبقيه موجودًا كقاموس فارغ `{}`.",
+          "explain": "`clear()` empties the dictionary's contents while keeping it as an empty dictionary `{}`.",
+          "explainAr": "تفرّغ `clear()` محتوى القاموس وتبقيه موجودًا كقاموس فارغ `{}`.",
           "src": { "file": "python1-f16", "page": "21, 34" }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "المرور التكراري (Iterating) واختبار العضوية (Membership Test)",
+      "title": "Iterating Through Dictionaries and Membership Test",
+      "ar": "المرور التكراري (Iterating) واختبار العضوية (Membership Test)",
       "blocks": [
         {
           "type": "list",
           "items": [
+            "**Iterating over keys `for subject in Marks:`**: The golden rule is that a `for` loop over a dictionary iterates by default over **keys only** (not values); to access the value, use `Marks[subject]`.",
+            "**Iterating over pairs `for subject, score in Marks.items():`**: The best way to print both key and value together, since `items()` returns `(key, value)` pairs that are unpacked directly (`Tuple unpacking`) into two variables.",
+            "**Membership test `in` (`Dictionary Membership Test`)**: Checks for the presence of a **key only (`keys only, not values`)** and returns `True` or `False`. To search among values, you must use `value in D.values()`."
+          ],
+          "itemsAr": [
             "**المرور على المفاتيح `for subject in Marks:`**: القاعدة الذهبية أن حلقة `for` على القاموس تمر افتراضيًا على **المفاتيح فقط** (وليس القيم)، وللوصول للقيمة نكتب `Marks[subject]`.",
             "**المرور على الأزواج `for subject, score in Marks.items():`**: أفضل طريقة لطباعة المفتاح والقيمة معًا، حيث تُرجع `items()` أزواج `(key, value)` ويتم فكّها (`Tuple unpacking`) إلى متغيرين مباشرة.",
             "**اختبار العضوية `in` (`Dictionary Membership Test`)**: يفحص وجود **مفتاح فقط (`keys only, not values`)** ويُرجع `True` أو `False`. للبحث في القيم يجب استخدام `value in D.values()`."
@@ -193,18 +241,20 @@
         },
         {
           "type": "example",
-          "title": "المرور بـ items() واختبار العضوية in على المفاتيح مقابل القيم",
+          "title": "Iterating with items() and Membership Testing with in on Keys vs. Values",
           "code": "Marks = {'scince': 98, 'Math': 87, 'Arabic': 100}\nfor subject, score in Marks.items():\n    print(subject, \":\", score)\n\nsquares = {1: 1, 2: 4, 3: 9, 4: 16, 5: 25, 6: 36, 7: 49}\nprint(6 in squares)\nprint(16 in squares)\nprint(16 in squares.values())",
           "lang": "python",
           "output": "scince : 98\nMath : 87\nArabic : 100\nTrue\nFalse\nTrue",
-          "explain": "رغم أن `16` موجودة كقيمة للمفتاح `4`، فإن `16 in squares` أعطت `False` لأن `in` تبحث في المفاتيح فقط؛ وعند البحث في القيم نستخدم `16 in squares.values()` فتعطي `True`.",
+          "explain": "Even though `16` exists as the value for key `4`, `16 in squares` returned `False` because `in` searches keys only; to search values, we use `16 in squares.values()`, which returns `True`.",
+          "explainAr": "رغم أن `16` موجودة كقيمة للمفتاح `4`، فإن `16 in squares` أعطت `False` لأن `in` تبحث في المفاتيح فقط؛ وعند البحث في القيم نستخدم `16 in squares.values()` فتعطي `True`.",
           "src": { "file": "python1-f16", "page": "25-26, 38" }
         },
         {
           "type": "note",
           "variant": "exam",
-          "title": "انتبه عند حذف مفتاح رقمي يُدخله المستخدم عبر input()",
-          "text": "عند حذف مفتاح رقمي من قاموس مثل `squares = {1: 1, 2: 4, ...}` عبر مدخل من المستخدم، يجب تحويل المدخل بـ `int(input(...))`؛ لأن `input()` ترجع نصًا `'2'` وليس العدد `2`، واستخدام `'2'` سيسبب **`KeyError`**!",
+          "title": "Watch out when deleting a numeric key entered via input()",
+          "text": "When deleting a numeric key from a dictionary such as `squares = {1: 1, 2: 4, ...}` using user input, you must convert the input with `int(input(...))` because `input()` returns a string `'2'` rather than the integer `2`, and using `'2'` will cause a **`KeyError`**!",
+          "ar": "عند حذف مفتاح رقمي من قاموس مثل `squares = {1: 1, 2: 4, ...}` عبر مدخل من المستخدم، يجب تحويل المدخل بـ `int(input(...))`؛ لأن `input()` ترجع نصًا `'2'` وليس العدد `2`، واستخدام `'2'` سيسبب **`KeyError`**!",
           "src": { "file": "python1-f16", "page": "19-20, 29" }
         }
       ],
@@ -214,15 +264,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "للقاموس `sq = {1: 1, 2: 4, 3: 9, 4: 16}`، ما ناتج `9 in sq`؟",
+          "q": "Given the dictionary `sq = {1: 1, 2: 4, 3: 9, 4: 16}`, what is the result of `9 in sq`?",
+          "qAr": "للقاموس `sq = {1: 1, 2: 4, 3: 9, 4: 16}`، ما ناتج `9 in sq`؟",
           "options": ["True", "False", "KeyError", "3"],
+          "optionsAr": ["True", "False", "KeyError", "3"],
           "answer": 1,
           "whyWrong": {
-            "0": "`9` قيمة وليست مفتاحًا، و`in` تفحص المفاتيح فقط.",
-            "2": "`in` لا تُطلق خطأ بل تُرجع `True` أو `False`.",
-            "3": "`in` ترجع قيمة منطقية."
+            "0": "`9` is a value, not a key, and `in` checks keys only.",
+            "2": "`in` does not raise an error; it returns `True` or `False`.",
+            "3": "`in` returns a boolean value."
           },
-          "explain": "اختبار العضوية `in` على القاموس يفحص **المفاتيح فقط**، والمفاتيح هي `1, 2, 3, 4`، لذا `9 in sq` هي `False`.",
+          "explain": "The membership test `in` on a dictionary checks **keys only**; the keys are `1, 2, 3, 4`, so `9 in sq` is `False`.",
+          "explainAr": "اختبار العضوية `in` على القاموس يفحص **المفاتيح فقط**، والمفاتيح هي `1, 2, 3, 4`، لذا `9 in sq` هي `False`.",
           "src": { "file": "python1-f16", "page": "26, 38" }
         },
         {
@@ -230,15 +283,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "عند كتابة الحلقة `for x in D:` على قاموس `D`، ماذا يأخذ المتغير `x` في كل دورة؟",
-          "options": ["القيم (Values)", "المفاتيح (Keys)", "الأزواج (Pairs)", "الفهارس الرقمية"],
+          "q": "When writing the loop `for x in D:` on a dictionary `D`, what does the variable `x` receive in each iteration?",
+          "qAr": "عند كتابة الحلقة `for x in D:` على قاموس `D`، ماذا يأخذ المتغير `x` في كل دورة؟",
+          "options": ["Values", "Keys", "Pairs", "Numeric indices"],
+          "optionsAr": ["القيم (Values)", "المفاتيح (Keys)", "الأزواج (Pairs)", "الفهارس الرقمية"],
           "answer": 1,
           "whyWrong": {
-            "0": "للمرور على القيم نستخدم `D.values()`.",
-            "2": "للمرور على الأزواج نستخدم `D.items()`.",
-            "3": "القاموس لا يملك فهارس رقمية تلقائية."
+            "0": "To iterate over values, use `D.values()`.",
+            "2": "To iterate over pairs, use `D.items()`.",
+            "3": "A dictionary does not have automatic numeric indices."
           },
-          "explain": "تمر حلقة `for x in D:` افتراضيًا على مفاتيح القاموس فقط.",
+          "explain": "The loop `for x in D:` iterates over the dictionary's keys only by default.",
+          "explainAr": "تمر حلقة `for x in D:` افتراضيًا على مفاتيح القاموس فقط.",
           "src": { "file": "python1-f16", "page": "24, 34" }
         }
       ]
@@ -247,27 +303,28 @@
   "summary": [
     {
       "type": "p",
-      "text": "القاموس (`dict`) بنية بيانات قابلة للتعديل تخزّن أزواج `key: value` داخل `{ }`، حيث المفاتيح فريدة وثابتة (`Immutable`) وحساسة للأحرف، بينما القيم حرة وتقبل التكرار. نستخرج أجزاءه عبر `keys()` و`values()` و`items()`، ونصل لقيمه بـ `[key]` (أو `get(key)` بأمان)، ونحذف بـ `pop()` و`popitem()` و`clear()` و`del`.",
+      "text": "A dictionary (`dict`) is a mutable data structure storing `key: value` pairs inside `{ }`, where keys are unique, immutable, and case-sensitive, while values can be any type and may repeat. We extract its parts using `keys()`, `values()`, and `items()`, access values via `[key]` (or safely via `get(key)`), and delete using `pop()`, `popitem()`, `clear()`, and `del`.",
+      "ar": "القاموس (`dict`) بنية بيانات قابلة للتعديل تخزّن أزواج `key: value` داخل `{ }`، حيث المفاتيح فريدة وثابتة (`Immutable`) وحساسة للأحرف، بينما القيم حرة وتقبل التكرار. نستخرج أجزاءه عبر `keys()` و`values()` و`items()`، ونصل لقيمه بـ `[key]` (أو `get(key)` بأمان)، ونحذف بـ `pop()` و`popitem()` و`clear()` و`del`.",
       "src": { "file": "python1-f16", "page": "28-29" }
     }
   ],
   "glossary": [
-    { "term": "Dictionary (dict)", "def": "القاموس: بنية بيانات قابلة للتعديل تخزّن أزواج مفتاح وقيمة (`key: value`) داخل `{ }`.", "src": { "file": "python1-f16", "page": 30 } },
-    { "term": "Key", "def": "المفتاح: المعرّف الفريد وغير القابل للتغيير والحساس للأحرف الذي يُستخدم للوصول للقيمة.", "src": { "file": "python1-f16", "page": 30 } },
-    { "term": "Value", "def": "القيمة: البيانات المرتبطة بمفتاح معين (يمكن أن تكون أي نوع وتقبل التكرار).", "src": { "file": "python1-f16", "page": 30 } },
-    { "term": "Lookup Table", "def": "جدول بحث: وصف القاموس لسرعة استرجاع القيم عبر المفاتيح الفريدة.", "src": { "file": "python1-f16", "page": 30 } },
-    { "term": "Dictionary Comprehension", "def": "إنشاء قاموس بسطر واحد بالصيغة `{k: v for var in seq if cond}`.", "src": { "file": "python1-f16", "page": 30 } },
-    { "term": "get()", "def": "دالة وصول آمن تُرجع القيمة إن وُجد المفتاح، أو `None` بدل `KeyError` إن لم يوجد.", "src": { "file": "python1-f16", "page": 30 } },
-    { "term": "KeyError", "def": "خطأ يظهر عند محاولة الوصول أو الحذف لمفتاح غير موجود في القاموس (أو `popitem()` على قاموس فارغ).", "src": { "file": "python1-f16", "page": 30 } },
-    { "term": "pop() / popitem()", "def": "`pop(key)` تحذف بالمفتاح وترجع القيمة؛ `popitem()` تحذف آخر عنصر وترجع الزوج `(key, value)`.", "src": { "file": "python1-f16", "page": 30 } }
+    { "term": "Dictionary (dict)", "def": "A mutable data structure that stores `key: value` pairs inside `{ }`.", "ar": "القاموس: بنية بيانات قابلة للتعديل تخزّن أزواج مفتاح وقيمة (`key: value`) داخل `{ }`.", "src": { "file": "python1-f16", "page": 30 } },
+    { "term": "Key", "def": "A unique, immutable, case-sensitive identifier used to access a value.", "ar": "المفتاح: المعرّف الفريد وغير القابل للتغيير والحساس للأحرف الذي يُستخدم للوصول للقيمة.", "src": { "file": "python1-f16", "page": 30 } },
+    { "term": "Value", "def": "The data associated with a specific key (can be of any type and may be duplicated).", "ar": "القيمة: البيانات المرتبطة بمفتاح معين (يمكن أن تكون أي نوع وتقبل التكرار).", "src": { "file": "python1-f16", "page": 30 } },
+    { "term": "Lookup Table", "def": "A description of a dictionary reflecting its fast value retrieval via unique keys.", "ar": "جدول بحث: وصف القاموس لسرعة استرجاع القيم عبر المفاتيح الفريدة.", "src": { "file": "python1-f16", "page": 30 } },
+    { "term": "Dictionary Comprehension", "def": "Constructing a dictionary in one line using the syntax `{k: v for var in seq if cond}`.", "ar": "إنشاء قاموس بسطر واحد بالصيغة `{k: v for var in seq if cond}`.", "src": { "file": "python1-f16", "page": 30 } },
+    { "term": "get()", "def": "A safe lookup method that returns the value if the key exists, or `None` instead of `KeyError` if it does not.", "ar": "دالة وصول آمن تُرجع القيمة إن وُجد المفتاح، أو `None` بدل `KeyError` إن لم يوجد.", "src": { "file": "python1-f16", "page": 30 } },
+    { "term": "KeyError", "def": "An error raised when trying to access or delete a key that does not exist in the dictionary (or calling `popitem()` on an empty dictionary).", "ar": "خطأ يظهر عند محاولة الوصول أو الحذف لمفتاح غير موجود في القاموس (أو `popitem()` على قاموس فارغ).", "src": { "file": "python1-f16", "page": 30 } },
+    { "term": "pop() / popitem()", "def": "`pop(key)` removes by key and returns the value; `popitem()` removes the last item and returns the `(key, value)` pair.", "ar": "`pop(key)` تحذف بالمفتاح وترجع القيمة؛ `popitem()` تحذف آخر عنصر وترجع الزوج `(key, value)`.", "src": { "file": "python1-f16", "page": 30 } }
   ],
   "dontForget": [
-    { "text": "المفاتيح يجب أن تكون فريدة وثابتة (`Immutable`) وحساسة للأحرف؛ القوائم `[ ]` لا تصلح كمفاتيح.", "src": { "file": "python1-f16", "page": 29 } },
-    { "text": "الوصول لمفتاح غير موجود بـ `D[key]` يعطي `KeyError`، بينما `D.get(key)` يعطي `None`.", "src": { "file": "python1-f16", "page": 29 } },
-    { "text": "`pop(key)` ترجع القيمة فقط، أما `popitem()` فتحذف آخر عنصر وترجع `(key, value)` كـ `tuple`.", "src": { "file": "python1-f16", "page": 29 } },
-    { "text": "`clear()` تفرّغ القاموس وتبقيه `{}`، أما `del D` فتحذف المتغير كله وطباعته بعدها تعطي `NameError`.", "src": { "file": "python1-f16", "page": 29 } },
-    { "text": "اختبار العضوية `in` والمرور بـ `for x in D:` يعملان على **المفاتيح فقط**؛ للبحث في القيم نستخدم `D.values()`.", "src": { "file": "python1-f16", "page": 29 } },
-    { "text": "القاموس لا يدعم التقطيع (`Slicing` مثل `D[0:2]`) لأنه مفهرس بمفاتيح فريدة لا بأرقام متتالية.", "src": { "file": "python1-f16", "page": "5, 29" } }
+    { "text": "Keys must be unique, immutable, and case-sensitive; lists `[ ]` cannot be used as keys.", "ar": "المفاتيح يجب أن تكون فريدة وثابتة (`Immutable`) وحساسة للأحرف؛ القوائم `[ ]` لا تصلح كمفاتيح.", "src": { "file": "python1-f16", "page": 29 } },
+    { "text": "Accessing a missing key with `D[key]` raises `KeyError`, whereas `D.get(key)` returns `None`.", "ar": "الوصول لمفتاح غير موجود بـ `D[key]` يعطي `KeyError`، بينما `D.get(key)` يعطي `None`.", "src": { "file": "python1-f16", "page": 29 } },
+    { "text": "`pop(key)` returns only the value, while `popitem()` removes the last item and returns `(key, value)` as a `tuple`.", "ar": "`pop(key)` ترجع القيمة فقط، أما `popitem()` فتحذف آخر عنصر وترجع `(key, value)` كـ `tuple`.", "src": { "file": "python1-f16", "page": 29 } },
+    { "text": "`clear()` empties the dictionary leaving `{}`, whereas `del D` deletes the entire variable and printing it afterwards raises `NameError`.", "ar": "`clear()` تفرّغ القاموس وتبقيه `{}`، أما `del D` فتحذف المتغير كله وطباعته بعدها تعطي `NameError`.", "src": { "file": "python1-f16", "page": 29 } },
+    { "text": "The membership test `in` and the loop `for x in D:` operate on **keys only**; to search values, use `D.values()`.", "ar": "اختبار العضوية `in` والمرور بـ `for x in D:` يعملان على **المفاتيح فقط**؛ للبحث في القيم نستخدم `D.values()`.", "src": { "file": "python1-f16", "page": 29 } },
+    { "text": "Dictionaries do not support slicing (such as `D[0:2]`) because they are indexed by unique keys rather than sequential numbers.", "ar": "القاموس لا يدعم التقطيع (`Slicing` مثل `D[0:2]`) لأنه مفهرس بمفاتيح فريدة لا بأرقام متتالية.", "src": { "file": "python1-f16", "page": "5, 29" } }
   ],
   "questions": [
     {
@@ -275,15 +332,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ما الرمز الذي يفصل بين المفتاح (`Key`) وقيمته (`Value`) داخل القاموس؟",
+      "q": "Which symbol separates a `Key` from its `Value` inside a dictionary?",
+      "qAr": "ما الرمز الذي يفصل بين المفتاح (`Key`) وقيمته (`Value`) داخل القاموس؟",
       "options": [",", ";", ":", "="],
+      "optionsAr": [",", ";", ":", "="],
       "answer": 2,
       "whyWrong": {
-        "0": "الفاصلة `,` تفصل بين الأزواج (العناصر).",
-        "1": "الفاصلة المنقوطة لا تُستخدم للفصل في القواميس.",
-        "3": "`=` للإسناد خارج القاموس."
+        "0": "The comma `,` separates pairs (items).",
+        "1": "A semicolon is not used as a separator in dictionaries.",
+        "3": "`=` is used for assignment outside a dictionary."
       },
-      "explain": "النقطتان الرأسيتان `:` تفصلان المفتاح عن قيمته، والفاصلة `,` تفصل بين العناصر.",
+      "explain": "The colon `:` separates a key from its value, while the comma `,` separates items.",
+      "explainAr": "النقطتان الرأسيتان `:` تفصلان المفتاح عن قيمته، والفاصلة `,` تفصل بين العناصر.",
       "src": { "file": "python1-f16", "page": 32 }
     },
     {
@@ -291,15 +351,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "أي دالة تُرجع جميع أزواج `(key, value)` في القاموس على شكل `Tuples`؟",
+      "q": "Which method returns all `(key, value)` pairs in a dictionary as `Tuples`?",
+      "qAr": "أي دالة تُرجع جميع أزواج `(key, value)` في القاموس على شكل `Tuples`؟",
       "options": ["keys()", "values()", "items()", "get()"],
+      "optionsAr": ["keys()", "values()", "items()", "get()"],
       "answer": 2,
       "whyWrong": {
-        "0": "`keys()` ترجع المفاتيح فقط.",
-        "1": "`values()` ترجع القيم فقط.",
-        "3": "`get()` ترجع قيمة مفتاح واحد."
+        "0": "`keys()` returns only the keys.",
+        "1": "`values()` returns only the values.",
+        "3": "`get()` returns the value of a single key."
       },
-      "explain": "الدالة `items()` ترجع `dict_items` يحتوي أزواج `(key, value)` كصفوف (`Tuples`).",
+      "explain": "The `items()` method returns a `dict_items` view containing `(key, value)` pairs as `Tuples`.",
+      "explainAr": "الدالة `items()` ترجع `dict_items` يحتوي أزواج `(key, value)` كصفوف (`Tuples`).",
       "src": { "file": "python1-f16", "page": 33 }
     },
     {
@@ -307,15 +370,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "ما الخطأ الذي تُطلقه الدالة `popitem()` عند استدعائها على قاموس فارغ `{}`؟",
+      "q": "What error does `popitem()` raise when called on an empty dictionary `{}`?",
+      "qAr": "ما الخطأ الذي تُطلقه الدالة `popitem()` عند استدعائها على قاموس فارغ `{}`؟",
       "options": ["IndexError", "NameError", "KeyError", "TypeError"],
+      "optionsAr": ["IndexError", "NameError", "KeyError", "TypeError"],
       "answer": 2,
       "whyWrong": {
-        "0": "`IndexError` للقوائم والصفوف.",
-        "1": "`NameError` عند استخدام متغير غير معرّف.",
-        "3": "النوع صحيح لكن القاموس فارغ."
+        "0": "`IndexError` is for lists and tuples.",
+        "1": "`NameError` occurs when using an undefined variable.",
+        "3": "The type is valid, but the dictionary is empty."
       },
-      "explain": "تُطلق `popitem()` خطأ `KeyError` إذا كان القاموس فارغًا.",
+      "explain": "`popitem()` raises a `KeyError` if the dictionary is empty.",
+      "explainAr": "تُطلق `popitem()` خطأ `KeyError` إذا كان القاموس فارغًا.",
       "src": { "file": "python1-f16", "page": "20, 34" }
     },
     {
@@ -323,15 +389,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما مخرج الكود `D = {'a': 1, 'b': 2}; D['a'] = 10; D['c'] = 3; print(D)`؟",
+      "q": "What is the output of `D = {'a': 1, 'b': 2}; D['a'] = 10; D['c'] = 3; print(D)`?",
+      "qAr": "ما مخرج الكود `D = {'a': 1, 'b': 2}; D['a'] = 10; D['c'] = 3; print(D)`؟",
       "options": ["{'a': 1, 'b': 2, 'c': 3}", "{'a': 10, 'b': 2, 'c': 3}", "KeyError", "{'a': 1, 'a': 10, 'b': 2, 'c': 3}"],
+      "optionsAr": ["{'a': 1, 'b': 2, 'c': 3}", "{'a': 10, 'b': 2, 'c': 3}", "KeyError", "{'a': 1, 'a': 10, 'b': 2, 'c': 3}"],
       "answer": 1,
       "whyWrong": {
-        "0": "المفتاح `'a'` موجود مسبقًا فتُحدّث قيمته إلى `10`.",
-        "2": "إسناد مفتاح جديد `'c'` لا يسبب خطأ بل يضيفه.",
-        "3": "المفاتيح في القاموس لا تتكرر."
+        "0": "Key `'a'` already exists, so its value is updated to `10`.",
+        "2": "Assigning to a new key `'c'` does not raise an error; it adds the key.",
+        "3": "Keys in a dictionary cannot be duplicated."
       },
-      "explain": "يُحدّث `D['a'] = 10` قيمة المفتاح الموجود، ويضيف `D['c'] = 3` زوجًا جديدًا في النهاية.",
+      "explain": "`D['a'] = 10` updates the existing key's value, and `D['c'] = 3` adds a new pair at the end.",
+      "explainAr": "يُحدّث `D['a'] = 10` قيمة المفتاح الموجود، ويضيف `D['c'] = 3` زوجًا جديدًا في النهاية.",
       "src": { "file": "python1-f16", "page": 37 }
     },
     {
@@ -339,15 +408,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما مخرج الكود `D = {1: 1, 2: 4, 3: 9}; print(D.popitem())`؟",
+      "q": "What is the output of `D = {1: 1, 2: 4, 3: 9}; print(D.popitem())`?",
+      "qAr": "ما مخرج الكود `D = {1: 1, 2: 4, 3: 9}; print(D.popitem())`؟",
       "options": ["9", "(3, 9)", "(1, 1)", "{1: 1, 2: 4}"],
+      "optionsAr": ["9", "(3, 9)", "(1, 1)", "{1: 1, 2: 4}"],
       "answer": 1,
       "whyWrong": {
-        "0": "القيمة فقط تُرجعها `pop(3)` وليس `popitem()`.",
-        "2": "`popitem()` تحذف آخر عنصر لا الأول.",
-        "3": "هذا ما تبقى في `D`، أما المطبوع فهو القيمة المُرجعة من `popitem()`."
+        "0": "Only the value is returned by `pop(3)`, not `popitem()`.",
+        "2": "`popitem()` removes the last item, not the first.",
+        "3": "That is what remains in `D`, whereas what gets printed is the value returned by `popitem()`."
       },
-      "explain": "تحذف `popitem()` آخر عنصر في القاموس وتُرجعه كـ `tuple` هو `(3, 9)`.",
+      "explain": "`popitem()` removes the last item in the dictionary and returns it as the `tuple` `(3, 9)`.",
+      "explainAr": "تحذف `popitem()` آخر عنصر في القاموس وتُرجعه كـ `tuple` هو `(3, 9)`.",
       "src": { "file": "python1-f16", "page": 37 }
     },
     {
@@ -355,15 +427,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما مخرج `D = {x: 2*x for x in range(1, 5)}; print(D)`؟",
+      "q": "What is the output of `D = {x: 2*x for x in range(1, 5)}; print(D)`?",
+      "qAr": "ما مخرج `D = {x: 2*x for x in range(1, 5)}; print(D)`؟",
       "options": ["{1: 2, 2: 4, 3: 6, 4: 8}", "{1: 2, 2: 4, 3: 6, 4: 8, 5: 10}", "{0: 0, 1: 2, 2: 4, 3: 6, 4: 8}", "[2, 4, 6, 8]"],
+      "optionsAr": ["{1: 2, 2: 4, 3: 6, 4: 8}", "{1: 2, 2: 4, 3: 6, 4: 8, 5: 10}", "{0: 0, 1: 2, 2: 4, 3: 6, 4: 8}", "[2, 4, 6, 8]"],
       "answer": 0,
       "whyWrong": {
-        "1": "`range(1, 5)` لا تشمل `5`.",
-        "2": "تبدأ من `1` وليس `0`.",
-        "3": "الأقواس `{ }` مع `:` تنتج قاموسًا لا قائمة."
+        "1": "`range(1, 5)` does not include `5`.",
+        "2": "It starts at `1`, not `0`.",
+        "3": "Curly braces `{ }` with `:` produce a dictionary, not a list."
       },
-      "explain": "`range(1, 5)` تعطي `1, 2, 3, 4`، وبضرب كل منها في 2 نحصل على `{1: 2, 2: 4, 3: 6, 4: 8}`.",
+      "explain": "`range(1, 5)` yields `1, 2, 3, 4`, and multiplying each by 2 gives `{1: 2, 2: 4, 3: 6, 4: 8}`.",
+      "explainAr": "`range(1, 5)` تعطي `1, 2, 3, 4`، وبضرب كل منها في 2 نحصل على `{1: 2, 2: 4, 3: 6, 4: 8}`.",
       "src": { "file": "python1-f16", "page": 36 }
     },
     {
@@ -371,10 +446,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "القاموس (`Dictionary`) في بايثون غير قابل للتعديل (`Immutable`).",
+      "q": "A Python `Dictionary` is `Immutable`.",
+      "qAr": "القاموس (`Dictionary`) في بايثون غير قابل للتعديل (`Immutable`).",
       "answer": false,
-      "whyWrong": "القاموس نفسه قابل للتعديل (`Mutable`)؛ يمكن إضافة وتحديث وحذف عناصره، أما **مفاتيحه** فهي التي يجب أن تكون `Immutable`.",
-      "explain": "القاموس `Mutable`، لكن مفاتيحه يجب أن تكون `Immutable`.",
+      "whyWrong": "A dictionary itself is `Mutable`—items can be added, updated, and deleted—whereas its **keys** are what must be `Immutable`.",
+      "explain": "A dictionary is `Mutable`, but its keys must be `Immutable`.",
+      "explainAr": "القاموس `Mutable`، لكن مفاتيحه يجب أن تكون `Immutable`.",
       "src": { "file": "python1-f16", "page": 35 }
     },
     {
@@ -382,10 +459,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "في `Dictionary Comprehension`، يكون وجود شرط `if` إجباريًا دائمًا.",
+      "q": "In `Dictionary Comprehension`, the `if` condition is always mandatory.",
+      "qAr": "في `Dictionary Comprehension`، يكون وجود شرط `if` إجباريًا دائمًا.",
       "answer": false,
-      "whyWrong": "شرط `if` اختياري (`Optional`)؛ يُضاف فقط عند الحاجة لتصفية القيم.",
-      "explain": "الشرط `if` اختياري في `Dictionary Comprehension`.",
+      "whyWrong": "The `if` condition is optional; it is added only when filtering values is needed.",
+      "explain": "The `if` condition is optional in `Dictionary Comprehension`.",
+      "explainAr": "الشرط `if` اختياري في `Dictionary Comprehension`.",
       "src": { "file": "python1-f16", "page": "9, 35" }
     },
     {
@@ -393,10 +472,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "تستخدم كل من القوائم والقواميس الأقواس المربعة `[ ]` للاختيار والتحديث والحذف.",
+      "q": "Both lists and dictionaries use square brackets `[ ]` for selecting, updating, and deleting elements.",
+      "qAr": "تستخدم كل من القوائم والقواميس الأقواس المربعة `[ ]` للاختيار والتحديث والحذف.",
       "answer": true,
-      "whyWrong": "تستخدم القوائم `[index]` وتستخدم القواميس `[key]` للاختيار والتحديث والحذف (`del`).",
-      "explain": "تشترك القوائم والقواميس في استخدام `[ ]` للاختيار والتحديث والحذف.",
+      "whyWrong": "Lists use `[index]` and dictionaries use `[key]` for selecting, updating, and deleting (`del`).",
+      "explain": "Lists and dictionaries both use `[ ]` for selecting, updating, and deleting.",
+      "explainAr": "تشترك القوائم والقواميس في استخدام `[ ]` للاختيار والتحديث والحذف.",
       "src": { "file": "python1-f16", "page": "5, 35" }
     },
     {
@@ -404,9 +485,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "في القاموس `D = {'a': 1, 'b': 2, 'c': 3}`، عند تنفيذ `x = D.pop('b')` فإن قيمة `x` تكون ____.",
+      "q": "Given `D = {'a': 1, 'b': 2, 'c': 3}`, after executing `x = D.pop('b')`, the value of `x` is ____.",
+      "qAr": "في القاموس `D = {'a': 1, 'b': 2, 'c': 3}`، عند تنفيذ `x = D.pop('b')` فإن قيمة `x` تكون ____.",
       "answers": ["2"],
-      "explain": "تحذف `pop('b')` الزوج `'b': 2` وتُرجع قيمته `2` فقط.",
+      "explain": "`pop('b')` removes the pair `'b': 2` and returns only its value `2`.",
+      "explainAr": "تحذف `pop('b')` الزوج `'b': 2` وتُرجع قيمته `2` فقط.",
       "src": { "file": "python1-f16", "page": 37 }
     },
     {
@@ -414,9 +497,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "عند طباعة `D = {1: 'a', 1: 'b'}` يحتفظ بايثون بآخر قيمة للمفتاح المكرر فيطبع ____.",
+      "q": "When printing `D = {1: 'a', 1: 'b'}`, Python keeps the last value for the duplicate key and prints ____.",
+      "qAr": "عند طباعة `D = {1: 'a', 1: 'b'}` يحتفظ بايثون بآخر قيمة للمفتاح المكرر فيطبع ____.",
       "answers": ["{1: 'b'}", "{1:'b'}"],
-      "explain": "لأن المفاتيح فريدة، عند تكرار المفتاح `1` تستبدل القيمة الأخيرة `'b'` القيمة السابقة `'a'`.",
+      "explain": "Because keys are unique, when key `1` is repeated, the last value `'b'` replaces the earlier value `'a'`.",
+      "explainAr": "لأن المفاتيح فريدة، عند تكرار المفتاح `1` تستبدل القيمة الأخيرة `'b'` القيمة السابقة `'a'`.",
       "src": { "file": "python1-f16", "page": 3 }
     },
     {
@@ -424,14 +509,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق كل دالة أو أمر قاموس بوظيفته الصحيحة:",
+      "q": "Match each dictionary method or statement with its correct function:",
+      "qAr": "طابق كل دالة أو أمر قاموس بوظيفته الصحيحة:",
       "pairs": [
-        { "left": "D.get(key)", "right": "إرجاع القيمة أو None إذا لم يوجد المفتاح" },
-        { "left": "D.pop(key)", "right": "حذف عنصر بالمفتاح وإرجاع قيمته" },
-        { "left": "D.clear()", "right": "حذف كل العناصر وإبقاء القاموس {}" },
-        { "left": "del D", "right": "حذف القاموس بالكامل من الذاكرة" }
+        { "left": "D.get(key)", "right": "Returns the value or None if the key does not exist" },
+        { "left": "D.pop(key)", "right": "Deletes an item by key and returns its value" },
+        { "left": "D.clear()", "right": "Removes all items and leaves the dictionary as {}" },
+        { "left": "del D", "right": "Deletes the entire dictionary from memory" }
       ],
-      "explain": "هذه الفروقات هي الأكثر ورودًا في أسئلة القواميس.",
+      "explain": "These distinctions are among the most frequently tested topics in dictionary questions.",
+      "explainAr": "هذه الفروقات هي الأكثر ورودًا في أسئلة القواميس.",
       "src": { "file": "python1-f16", "page": 28 }
     },
     {
@@ -439,14 +526,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "رتّب نتائج طباعة القاموس `Dict` أثناء تنفيذ الخطوات التالية بالتسلسل كما في الشريحة 22:",
+      "q": "Order the results of printing `Dict` as the following steps execute sequentially (as in Slide 22):",
+      "qAr": "رتّب نتائج طباعة القاموس `Dict` أثناء تنفيذ الخطوات التالية بالتسلسل كما في الشريحة 22:",
       "items": [
-        "قبل الحذف: {'Roll No': 12001, 'SName': 'Meena', 'Mark1': 98, 'Marl2': 86}",
-        "بعد del Dict['Mark1']: حذف المفتاح 'Mark1' فقط",
-        "بعد Dict.clear(): طباعة القاموس الفارغ {}",
-        "بعد del Dict ثم print(Dict): ظهور NameError"
+        "Before deletion: {'Roll No': 12001, 'SName': 'Meena', 'Mark1': 98, 'Marl2': 86}",
+        "After del Dict['Mark1']: removes only the key 'Mark1'",
+        "After Dict.clear(): prints the empty dictionary {}",
+        "After del Dict then print(Dict): raises NameError"
       ],
-      "explain": "يوضح التسلسل الفرق التدريجي بين حذف عنصر، إفراغ القاموس، وحذف القاموس بالكامل.",
+      "explain": "This sequence illustrates the progression from deleting a single item, to emptying the dictionary, to deleting the entire dictionary.",
+      "explainAr": "يوضح التسلسل الفرق التدريجي بين حذف عنصر، إفراغ القاموس، وحذف القاموس بالكامل.",
       "src": { "file": "python1-f16", "page": "22-23" }
     },
     {
@@ -454,10 +543,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "قارن بين `D[key]` و`D.get(key)` عند البحث عن مفتاح غير موجود، وبين `D.pop(key)` و`D.popitem()`، وكيف نتحقق من وجود قيمة (وليس مفتاح) داخل قاموس؟",
-      "answer": "عند عدم وجود المفتاح، تُطلق `D[key]` خطأ `KeyError` وتوقف البرنامج، بينما تُرجع `D.get(key)` القيمة `None` بأمان. وتأخذ `D.pop(key)` مفتاحًا محددًا فتحذفه وتُرجع قيمته فقط، بينما لا تأخذ `D.popitem()` وسيطًا وتحذف آخر عنصر وتُرجعه كـ `Tuple (key, value)`. وللتحقق من وجود قيمة داخل القاموس نستخدم `val in D.values()` لأن `in` وحدها تفحص المفاتيح فقط.",
+      "q": "Compare `D[key]` and `D.get(key)` when looking up a missing key, compare `D.pop(key)` and `D.popitem()`, and explain how to check if a value (not a key) exists in a dictionary.",
+      "qAr": "قارن بين `D[key]` و`D.get(key)` عند البحث عن مفتاح غير موجود، وبين `D.pop(key)` و`D.popitem()`، وكيف نتحقق من وجود قيمة (وليس مفتاح) داخل قاموس؟",
+      "answer": "When a key does not exist, `D[key]` raises a `KeyError` and stops the program, whereas `D.get(key)` safely returns `None`. `D.pop(key)` takes a specific key, deletes it, and returns only its value, whereas `D.popitem()` takes no argument, removes the last item, and returns it as a `Tuple (key, value)`. To check if a value exists in a dictionary, use `val in D.values()`, because `in` alone checks keys only.",
+      "answerAr": "عند عدم وجود المفتاح، تُطلق `D[key]` خطأ `KeyError` وتوقف البرنامج، بينما تُرجع `D.get(key)` القيمة `None` بأمان. وتأخذ `D.pop(key)` مفتاحًا محددًا فتحذفه وتُرجع قيمته فقط، بينما لا تأخذ `D.popitem()` وسيطًا وتحذف آخر عنصر وتُرجعه كـ `Tuple (key, value)`. وللتحقق من وجود قيمة داخل القاموس نستخدم `val in D.values()` لأن `in` وحدها تفحص المفاتيح فقط.",
       "keywords": ["KeyError", "None", "pop", "popitem", "Tuple", "values()"],
-      "explain": "يلخص السؤال أهم الفروق العملية والأخطاء الشائعة في المحاضرة السابعة.",
+      "explain": "This question summarizes the key practical differences and common pitfalls from Lecture 7.",
+      "explainAr": "يلخص السؤال أهم الفروق العملية والأخطاء الشائعة في المحاضرة السابعة.",
       "src": { "file": "python1-f16", "page": "28-29" }
     }
   ]

@@ -361,6 +361,12 @@ html[lang="en"] .src-tag { font-family: var(--font-en); }
 .src-tag:hover { color: var(--primary); border-color: var(--primary); text-decoration: none; }
 .src-tag svg { width: 12px; height: 12px; }
 .tr { display: block; margin-top: 6px; padding: 8px 12px; border-inline-start: 3px solid var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); border-radius: 8px; font-family: var(--font-ar); direction: rtl; text-align: right; color: var(--text-2); font-size: .95em; line-height: 1.8; }
+.en-content { direction: ltr; text-align: left; font-family: var(--font-en); }
+.en-content .tr { direction: rtl; text-align: right; font-family: var(--font-ar); }
+.en-content .tbl th, .en-content .tbl td { text-align: left; }
+.en-content .opt, .en-content .match-item, .en-content .order-item { direction: ltr; text-align: left; }
+.en-content .feedback { direction: ltr; text-align: left; }
+.opt-ar { display: block; font-size: .88em; color: var(--muted); font-family: var(--font-ar); direction: rtl; text-align: right; margin-top: 3px; font-weight: 400; }
 .def-box { display: flex; gap: 14px; padding: 16px 18px; border-radius: 14px; background: var(--primary-soft); border: 1px solid color-mix(in srgb, var(--primary) 20%, transparent); }
 .def-box .term { font-weight: 700; color: var(--primary); }
 .def-box > svg { width: 22px; height: 22px; color: var(--primary); flex: none; margin-top: 4px; }

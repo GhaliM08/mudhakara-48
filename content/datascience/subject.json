@@ -1,10 +1,12 @@
 {
   "id": "datascience",
-  "title": "مقدمة في علم البيانات",
+  "title": "مقدمة في علم البيانات — Data Science",
   "lang": "ar",
+  "bilingual": true,
   "icon": "database",
   "color": "#06b6d4",
-  "description": "مقرر شامل في أساسيات علم البيانات يغطي التفكير التحليلي ودورة حياة علم البيانات، وهندسة وبنية البيانات، وتقنيات التحليل والتعلم الآلي ومهام علم البيانات، وصولاً إلى منصات علم البيانات والاستراتيجية وأمن البيانات.",
+  "description": "A comprehensive introduction to Data Science covering data-analytic thinking and the data science life cycle, data engineering and architecture, analytics techniques, machine learning, and data science tasks, through platforms, strategy, human factors, and data security.",
+  "descriptionAr": "مقرر شامل في أساسيات علم البيانات يغطي التفكير التحليلي ودورة حياة علم البيانات، وهندسة وبنية البيانات، وتقنيات التحليل والتعلم الآلي ومهام علم البيانات، وصولاً إلى منصات علم البيانات والاستراتيجية وأمن البيانات.",
   "driveFolder": "مقدمة في علم البيانات",
   "sources": [
     {
@@ -284,22 +286,26 @@
   "units": [
     {
       "id": "u1",
-      "title": "الوحدة 1: التفكير التحليلي ودورة حياة علم البيانات",
+      "title": "Unit 1: Data-Analytic Thinking & Data Science Life Cycle",
+      "ar": "الوحدة 1: التفكير التحليلي ودورة حياة علم البيانات",
       "lessons": ["l01", "l02", "l03"]
     },
     {
       "id": "u2",
-      "title": "الوحدة 2: هندسة وبنية البيانات",
+      "title": "Unit 2: Data Engineering & Data Architecture",
+      "ar": "الوحدة 2: هندسة وبنية البيانات",
       "lessons": ["l04", "l05", "l06"]
     },
     {
       "id": "u3",
-      "title": "الوحدة 3: تقنيات التعلم الآلي ومهام علم البيانات",
+      "title": "Unit 3: Analytics Techniques, Machine Learning & Data Science Tasks",
+      "ar": "الوحدة 3: تقنيات التعلم الآلي ومهام علم البيانات",
       "lessons": ["l07", "l08", "l09"]
     },
     {
       "id": "u4",
-      "title": "الوحدة 4: المنصات والاستراتيجية وأمن البيانات",
+      "title": "Unit 4: Platforms, Strategy & Data Security",
+      "ar": "الوحدة 4: المنصات والاستراتيجية وأمن البيانات",
       "lessons": ["l10", "l11", "l12", "l13", "l14"]
     }
   ],
@@ -307,113 +313,127 @@
     {
       "id": "l01",
       "unitId": "u1",
-      "title": "التفكير التحليلي للبيانات - المحاضرة 1",
+      "title": "Lecture 1: Data-Analytic Thinking",
+      "ar": "التفكير التحليلي للبيانات - المحاضرة 1",
       "minutes": 25,
-      "summary": "انتشار فرص البيانات، اتخاذ القرار المبني على البيانات، البيانات الضخمة، والبيانات كأصل استراتيجي.",
+      "summary": "Ubiquity of data opportunities, data-driven decision-making (DDD), big data, and data as a strategic asset.",
       "status": "ready"
     },
     {
       "id": "l02",
       "unitId": "u1",
-      "title": "مقدمة في علم البيانات - المحاضرة 2",
+      "title": "Lecture 2: Introduction to Data Science",
+      "ar": "مقدمة في علم البيانات - المحاضرة 2",
       "minutes": 25,
-      "summary": "تعريف علم البيانات ومكوناته الثلاثة، أهميته وتطبيقاته، وتكامل الأدوار والمهارات في علم البيانات.",
+      "summary": "Definition and three core pillars of data science, its importance and applications, and interdisciplinary roles and skills.",
       "status": "ready"
     },
     {
       "id": "l03",
       "unitId": "u1",
-      "title": "دورة حياة علم البيانات - المحاضرة 3",
+      "title": "Lecture 3: Data Science Life Cycle",
+      "ar": "دورة حياة علم البيانات - المحاضرة 3",
       "minutes": 30,
-      "summary": "المراحل السبع لدورة حياة علم البيانات من تحديد المشكلة وجمع البيانات حتى النشر والمراقبة.",
+      "summary": "The seven stages of the data science life cycle from problem definition and data collection through deployment and monitoring.",
       "status": "ready"
     },
     {
       "id": "l04",
       "unitId": "u2",
-      "title": "هندسة البيانات لعلم البيانات - المحاضرة 4",
+      "title": "Lecture 4: Data Engineering for Data Science",
+      "ar": "هندسة البيانات لعلم البيانات - المحاضرة 4",
       "minutes": 30,
-      "summary": "دور هندسة البيانات ودورة حياتها، مصادر البيانات واستيعابها وتحويلها وتقديمها لفرق علم البيانات.",
+      "summary": "Role and life cycle of data engineering: data sources, ingestion, transformation, and serving data to data science teams.",
       "status": "ready"
     },
     {
       "id": "l05",
       "unitId": "u2",
-      "title": "المفاهيم والمكونات الرئيسية لبنية البيانات - المحاضرة 5",
+      "title": "Lecture 5: Major Architecture Concepts and Components",
+      "ar": "المفاهيم والمكونات الرئيسية لبنية البيانات - المحاضرة 5",
       "minutes": 30,
-      "summary": "مفهوم بنية البيانات ومكوناتها: نمذجة البيانات، التكامل، التخزين، الحوكمة، الجودة، والأمن.",
+      "summary": "Data architecture concepts and key components: data modeling, integration, storage, governance, quality, and security.",
       "status": "ready"
     },
     {
       "id": "l06",
       "unitId": "u2",
-      "title": "تصميم بنية بيانات جيدة - المحاضرة 6",
+      "title": "Lecture 6: Designing Good Data Architecture",
+      "ar": "تصميم بنية بيانات جيدة - المحاضرة 6",
       "minutes": 30,
-      "summary": "فوائد البنية الجيدة، مناهج بنية البيانات، مبادئ التصميم الجيد، والتقنيات الناشئة في البنية.",
+      "summary": "Benefits of good data architecture, architectural approaches, design principles, and emerging data architecture technologies.",
       "status": "ready"
     },
     {
       "id": "l07",
       "unitId": "u3",
-      "title": "تقنيات تحليل البيانات - المحاضرة 7",
+      "title": "Lecture 7: Data Analytics Techniques",
+      "ar": "تقنيات تحليل البيانات - المحاضرة 7",
       "minutes": 30,
-      "summary": "الإحصاء الوصفي والاستدلالي، اختبار الفرضيات، الانحدار، تحليل السلاسل الزمنية، والنمذجة التنبؤية.",
+      "summary": "Descriptive and inferential statistics, hypothesis testing, regression, time-series analysis, and predictive modeling.",
       "status": "ready"
     },
     {
       "id": "l08",
       "unitId": "u3",
-      "title": "تقنيات علم البيانات والتعلم الآلي والتنقيب - المحاضرة 8",
+      "title": "Lecture 8: Data Science Technologies, Machine Learning & Data Mining",
+      "ar": "تقنيات علم البيانات والتعلم الآلي والتنقيب - المحاضرة 8",
       "minutes": 30,
-      "summary": "التعلم الخاضع وغير الخاضع للإشراف، التعلم المعزز، التنقيب في البيانات، ومعالجة اللغات الطبيعية.",
+      "summary": "Supervised, unsupervised, and reinforcement learning, data mining techniques, and natural language processing.",
       "status": "ready"
     },
     {
       "id": "l09",
       "unitId": "u3",
-      "title": "مهام علم البيانات - المحاضرة 9",
+      "title": "Lecture 9: Data Science Tasks",
+      "ar": "مهام علم البيانات - المحاضرة 9",
       "minutes": 30,
-      "summary": "التصنيف، التنبؤ، العنقَدة، كشف الشذوذ، التوصية، تقليل الأبعاد، والتفسير السببي المبني على البيانات.",
+      "summary": "Classification, prediction, clustering, anomaly detection, recommendation, dimensionality reduction, and data-driven causal inference.",
       "status": "ready"
     },
     {
       "id": "l10",
       "unitId": "u4",
-      "title": "منصات علم البيانات - الجزء 1 - المحاضرة 10",
+      "title": "Lecture 10: Platforms for Data Science — Part 1",
+      "ar": "منصات علم البيانات - الجزء 1 - المحاضرة 10",
       "minutes": 25,
-      "summary": "لغات البرمجة (Python و R و SQL)، المكتبات الأساسية، وأدوات المعالجة والتصور البياني.",
+      "summary": "Programming languages (Python, R, SQL), core libraries, and tools for data processing and visualization.",
       "status": "ready"
     },
     {
       "id": "l11",
       "unitId": "u4",
-      "title": "منصات علم البيانات - الجزء 2 - المحاضرة 11",
+      "title": "Lecture 11: Platforms for Data Science — Part 2",
+      "ar": "منصات علم البيانات - الجزء 2 - المحاضرة 11",
       "minutes": 25,
-      "summary": "البيئات السحابية، أطر البيانات الضخمة (Hadoop و Spark)، ومنصات التعلم الآلي والـ MLOps.",
+      "summary": "Cloud environments, big data frameworks (Hadoop, Spark), machine learning platforms, and MLOps.",
       "status": "ready"
     },
     {
       "id": "l12",
       "unitId": "u4",
-      "title": "استراتيجية علم البيانات والعوامل البشرية - المحاضرة 12",
+      "title": "Lecture 12: Data Science Strategy & Human Factors",
+      "ar": "استراتيجية علم البيانات والعوامل البشرية - المحاضرة 12",
       "minutes": 25,
-      "summary": "مواءمة علم البيانات مع استراتيجية الأعمال، بناء الفرق والثقافة التحليلية، والتحديات البشرية والتنظيمية.",
+      "summary": "Aligning data science with business strategy, building teams and an analytical culture, and human and organizational challenges.",
       "status": "ready"
     },
     {
       "id": "l13",
       "unitId": "u4",
-      "title": "أمن البيانات - المحاضرة 13",
+      "title": "Lecture 13: Data Security",
+      "ar": "أمن البيانات - المحاضرة 13",
       "minutes": 25,
-      "summary": "أساسيات أمن البيانات، ثالوث CIA، التشفير وضوابط الوصول، وأمن البيانات في دورة حياة علم البيانات.",
+      "summary": "Data security fundamentals, the CIA triad, encryption and access controls, and data security across the data science life cycle.",
       "status": "ready"
     },
     {
       "id": "l14",
       "unitId": "u4",
-      "title": "تأمين علم البيانات - المحاضرة 14",
+      "title": "Lecture 14: Securing Data Science",
+      "ar": "تأمين علم البيانات - المحاضرة 14",
       "minutes": 30,
-      "summary": "مخاطر وتهديدات نماذج علم البيانات، خصوصية البيانات والحوكمة، المسؤوليات، والتحديات المستقبلية.",
+      "summary": "Risks and threats to data science models, data privacy and governance, responsibilities, and future challenges.",
       "status": "ready"
     }
   ],

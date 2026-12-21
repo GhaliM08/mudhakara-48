@@ -1,11 +1,13 @@
 {
   "id": "l05",
   "subjectId": "datascience",
-  "title": "المفاهيم والمكونات الرئيسية لبنية البيانات - المحاضرة 5",
+  "title": "Lecture 5: Major Architecture Concepts and Components",
+  "ar": "المفاهيم والمكونات الرئيسية لبنية البيانات - المحاضرة 5",
   "intro": [
     {
       "type": "p",
-      "text": "يُعدّ فهم **بنية البيانات (Data Architecture)** أساسياً لإدارة أصول البيانات وتنظيمها بفاعلية داخل المؤسسة؛ إذ تشكّل هذه المفاهيم العمود الفقري لاستراتيجيات إدارة البيانات الحديثة وتدعم اتخاذ قرارات موثوقة مبنية على البيانات.",
+      "text": "Understanding **Data Architecture** is essential for effectively managing and organizing data assets within an organization; these concepts form the backbone of modern data management strategies and support reliable, data-driven decision-making.",
+      "ar": "يُعدّ فهم **بنية البيانات (Data Architecture)** أساسياً لإدارة أصول البيانات وتنظيمها بفاعلية داخل المؤسسة؛ إذ تشكّل هذه المفاهيم العمود الفقري لاستراتيجيات إدارة البيانات الحديثة وتدعم اتخاذ قرارات موثوقة مبنية على البيانات.",
       "src": [
         { "file": "datascience-f02", "page": 95 },
         { "file": "datascience-f34", "page": "1-2" }
@@ -13,7 +15,8 @@
     },
     {
       "type": "p",
-      "text": "تتناول هذه المحاضرة تعريف بنية البيانات ودورها، ثم تفصّل **المفاهيم والمكونات الثلاثة الرئيسية** لها: **نمذجة البيانات (Data Modeling)** بأنواعها ومراحلها ومثال نظام المكتبة، و**تكامل البيانات (Data Integration)** بأنواعه ومثال مبيعات التجزئة وعمليات ETL، و**حوكمة البيانات (Data Governance)** ومثال مؤسسة الرعاية الصحية.",
+      "text": "This lecture covers the definition and role of data architecture, then details its **three major concepts and components**: **Data Modeling** (types, phases, and the Library Management System example), **Data Integration** (types, the retail sales example, and ETL processes), and **Data Governance** (including a healthcare organization example).",
+      "ar": "تتناول هذه المحاضرة تعريف بنية البيانات ودورها، ثم تفصّل **المفاهيم والمكونات الثلاثة الرئيسية** لها: **نمذجة البيانات (Data Modeling)** بأنواعها ومراحلها ومثال نظام المكتبة، و**تكامل البيانات (Data Integration)** بأنواعه ومثال مبيعات التجزئة وعمليات ETL، و**حوكمة البيانات (Data Governance)** ومثال مؤسسة الرعاية الصحية.",
       "src": [
         { "file": "datascience-f34", "page": "1-12" },
         { "file": "datascience-f02", "page": "94, 99-110" }
@@ -23,12 +26,14 @@
   "sections": [
     {
       "id": "s1",
-      "title": "ماهية بنية البيانات ومكوناتها الرئيسية",
+      "title": "What Is Data Architecture and Its Core Components",
+      "ar": "ماهية بنية البيانات ومكوناتها الرئيسية",
       "blocks": [
         {
           "type": "def",
-          "term": "بنية البيانات (Data Architecture)",
-          "text": "تشير إلى **التصميم العام وتنظيم أصول البيانات (Data Assets)** في المؤسسة، وتشمل أربعة عناصر رئيسية: **العمليات (Processes)**، و**السياسات (Policies)**، و**المعايير (Standards)**، و**التقنيات (Technologies)** المستخدمة لإدارة البيانات وتخزينها.",
+          "term": "Data Architecture",
+          "text": "Refers to the **overall design and organization of data assets** within an organization, encompassing four core elements: the **processes**, **policies**, **standards**, and **technologies** used to manage and store data.",
+          "ar": "تشير إلى **التصميم العام وتنظيم أصول البيانات (Data Assets)** في المؤسسة، وتشمل أربعة عناصر رئيسية: **العمليات (Processes)**، و**السياسات (Policies)**، و**المعايير (Standards)**، و**التقنيات (Technologies)** المستخدمة لإدارة البيانات وتخزينها.",
           "src": [
             { "file": "datascience-f34", "page": 1 },
             { "file": "datascience-f02", "page": 99 }
@@ -36,7 +41,8 @@
         },
         {
           "type": "p",
-          "text": "يتمثّل **دور بنية البيانات** في ضمان أن تكون البيانات **دقيقة (Accurate)** و**متسقة (Consistent)** و**سهلة الوصول (Easily Accessible)**، وهي تساعد المؤسسات على الاستفادة بشكل أفضل من بياناتها عبر توفير إطار عمل لتنظيمها وإدارتها بفاعلية.",
+          "text": "The **role of data architecture** is to ensure that data is **accurate**, **consistent**, and **easily accessible**. It helps organizations make better use of their data by providing a framework for organizing and managing it effectively.",
+          "ar": "يتمثّل **دور بنية البيانات** في ضمان أن تكون البيانات **دقيقة (Accurate)** و**متسقة (Consistent)** و**سهلة الوصول (Easily Accessible)**، وهي تساعد المؤسسات على الاستفادة بشكل أفضل من بياناتها عبر توفير إطار عمل لتنظيمها وإدارتها بفاعلية.",
           "src": [
             { "file": "datascience-f34", "page": 1 },
             { "file": "datascience-f02", "page": 99 }
@@ -44,7 +50,8 @@
         },
         {
           "type": "p",
-          "text": "تُعدّ بنية البيانات مكوّناً حيوياً في استراتيجية إدارة البيانات لأي مؤسسة، وتتضمّن تصميم وتنفيذ الهياكل والسياسات والإجراءات التي تتيح استخداماً كفؤاً وفعّالاً للبيانات.",
+          "text": "Data architecture is a vital component of any organization's data management strategy, involving the design and implementation of structures, policies, and procedures that enable efficient and effective use of data.",
+          "ar": "تُعدّ بنية البيانات مكوّناً حيوياً في استراتيجية إدارة البيانات لأي مؤسسة، وتتضمّن تصميم وتنفيذ الهياكل والسياسات والإجراءات التي تتيح استخداماً كفؤاً وفعّالاً للبيانات.",
           "src": [
             { "file": "datascience-f34", "page": 2 },
             { "file": "datascience-f02", "page": 100 }
@@ -53,32 +60,36 @@
         {
           "type": "diagram",
           "kind": "mindmap",
-          "title": "المفاهيم والمكونات الرئيسية الثلاثة لبنية البيانات",
-          "center": "بنية البيانات (Data Architecture)",
+          "title": "The Three Major Concepts and Components of Data Architecture",
+          "titleAr": "المفاهيم والمكونات الرئيسية الثلاثة لبنية البيانات",
+          "center": "Data Architecture",
           "branches": [
             {
-              "label": "1. نمذجة البيانات (Data Modeling)",
-              "detail": "إنشاء تمثيل مرئي لهياكل البيانات والعلاقات بينها.",
+              "label": "1. Data Modeling",
+              "detail": "Creating a visual representation of data structures and their relationships.",
+              "ar": "1. نمذجة البيانات: إنشاء تمثيل مرئي لهياكل البيانات والعلاقات بينها.",
               "children": [
-                { "label": "مفاهيمي (Conceptual)", "detail": "نظرة عالية المستوى للبيانات وعلاقاتها." },
-                { "label": "منطقي (Logical)", "detail": "تحديد الكيانات والسمات بتفصيل أكبر." },
-                { "label": "مادي (Physical)", "detail": "تصميم مخطط قاعدة البيانات الفعلي وهياكل الجداول وأنواع البيانات." }
+                { "label": "Conceptual", "detail": "High-level view of data and its relationships.", "ar": "مفاهيمي: نظرة عالية المستوى للبيانات وعلاقاتها." },
+                { "label": "Logical", "detail": "Defines entities and attributes in greater detail.", "ar": "منطقي: تحديد الكيانات والسمات بتفصيل أكبر." },
+                { "label": "Physical", "detail": "Designs the actual database schema, table structures, and data types.", "ar": "مادي: تصميم مخطط قاعدة البيانات الفعلي وهياكل الجداول وأنواع البيانات." }
               ]
             },
             {
-              "label": "2. تكامل البيانات (Data Integration)",
-              "detail": "دمج البيانات من مصادر مختلفة في عرض موحّد (Unified View).",
+              "label": "2. Data Integration",
+              "detail": "Combining data from different sources into a unified view.",
+              "ar": "2. تكامل البيانات: دمج البيانات من مصادر مختلفة في عرض موحّد.",
               "children": [
-                { "label": "تكامل التطبيقات", "detail": "ربط تطبيقات مختلفة لمشاركة البيانات." },
-                { "label": "تجميع البيانات (Consolidation)", "detail": "دمج البيانات في مستودع واحد." },
-                { "label": "افتراضية البيانات (Virtualization)", "detail": "الوصول للبيانات من مصادر متعددة دون تجميع مادي." }
+                { "label": "Application Integration", "detail": "Connecting different applications to share data.", "ar": "تكامل التطبيقات: ربط تطبيقات مختلفة لمشاركة البيانات." },
+                { "label": "Data Consolidation", "detail": "Combining data into a single repository.", "ar": "تجميع البيانات: دمج البيانات في مستودع واحد." },
+                { "label": "Data Virtualization", "detail": "Accessing data from multiple sources without physical consolidation.", "ar": "افتراضية البيانات: الوصول للبيانات من مصادر متعددة دون تجميع مادي." }
               ]
             },
             {
-              "label": "3. حوكمة البيانات (Data Governance)",
-              "detail": "السياسات والإجراءات والمعايير التي تضمن دقة البيانات واتساقها وأمنها وامتثالها للوائح.",
+              "label": "3. Data Governance",
+              "detail": "Policies, procedures, and standards ensuring data accuracy, consistency, security, and regulatory compliance.",
+              "ar": "3. حوكمة البيانات: السياسات والإجراءات والمعايير التي تضمن دقة البيانات واتساقها وأمنها وامتثالها للوائح.",
               "children": [
-                { "label": "الإدارة والإشراف والضبط", "detail": "تحديد الأدوار ومقاييس الجودة وضوابط الوصول ومراقبة الامتثال." }
+                { "label": "Management, Oversight & Control", "detail": "Defining roles, quality metrics, access controls, and compliance monitoring.", "ar": "الإدارة والإشراف والضبط: تحديد الأدوار ومقاييس الجودة وضوابط الوصول ومراقبة الامتثال." }
               ]
             }
           ],
@@ -94,8 +105,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ما دور بنية البيانات (Data Architecture) في المؤسسة؟",
+          "q": "What is the role of Data Architecture in an organization?",
+          "qAr": "ما دور بنية البيانات (Data Architecture) في المؤسسة؟",
           "options": [
+            "To hide data from all employees",
+            "To duplicate data across separate systems",
+            "To ensure data is accurate, consistent, and easily accessible",
+            "To delete data regularly"
+          ],
+          "optionsAr": [
             "إخفاء البيانات عن جميع الموظفين",
             "تكرار البيانات في أنظمة متفرقة",
             "ضمان أن تكون البيانات دقيقة ومتسقة وسهلة الوصول",
@@ -103,11 +121,12 @@
           ],
           "answer": 2,
           "whyWrong": {
-            "0": "بنية البيانات تهدف لتسهيل الوصول المصرّح به وليس إخفاءها.",
-            "1": "البنية الجيدة تقلّل التكرار غير المرغوب وتنظّم الأصول.",
-            "3": "الحذف ليس هو دور بنية البيانات."
+            "0": "Data architecture aims to facilitate authorized access, not hide data.",
+            "1": "Good architecture reduces unwanted duplication and organizes assets.",
+            "3": "Deleting data is not the role of data architecture."
           },
-          "explain": "دور بنية البيانات هو ضمان أن تكون البيانات دقيقة ومتسقة وسهلة الوصول، وتوفير إطار لتنظيمها وإدارتها بفاعلية.",
+          "explain": "The role of data architecture is to ensure data is accurate, consistent, and easily accessible, providing a framework to organize and manage it effectively.",
+          "explainAr": "دور بنية البيانات هو ضمان أن تكون البيانات دقيقة ومتسقة وسهلة الوصول، وتوفير إطار لتنظيمها وإدارتها بفاعلية.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 6 },
@@ -119,10 +138,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "تشير بنية البيانات إلى التصميم العام وتنظيم أصول البيانات في المؤسسة.",
+          "q": "Data architecture refers to the overall design and organization of data assets in an organization.",
+          "qAr": "تشير بنية البيانات إلى التصميم العام وتنظيم أصول البيانات في المؤسسة.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة؛ فهذا هو التعريف المباشر لبنية البيانات كما ورد في المحاضرة واختبار منتصف الفصل.",
-          "explain": "بنية البيانات هي التصميم العام وتنظيم أصول البيانات في المؤسسة بما يشمل العمليات والسياسات والمعايير والتقنيات.",
+          "whyWrong": "This statement is true; it is the direct definition of data architecture from the lecture and the Midterm exam.",
+          "explain": "Data architecture is the overall design and organization of data assets in an organization, including processes, policies, standards, and technologies.",
+          "explainAr": "بنية البيانات هي التصميم العام وتنظيم أصول البيانات في المؤسسة بما يشمل العمليات والسياسات والمعايير والتقنيات.",
           "origin": "exam",
           "src": [
             { "file": "datascience-f01", "page": 1 },
@@ -133,12 +154,14 @@
     },
     {
       "id": "s2",
-      "title": "نمذجة البيانات (Data Modeling): الأنواع والمراحل ومخطط ERD",
+      "title": "Data Modeling: Types, Phases, and ERD",
+      "ar": "نمذجة البيانات (Data Modeling): الأنواع والمراحل ومخطط ERD",
       "blocks": [
         {
           "type": "def",
-          "term": "نمذجة البيانات (Data Modeling)",
-          "text": "هي عملية إنشاء **تمثيل مرئي (Visual Representation)** لهياكل البيانات والعلاقات بينها، أو إنشاء **مخطط تفصيلي (Blueprint)** لكيفية تخزين البيانات وتنظيمها والوصول إليها؛ مما يساعد المؤسسات على فهم بياناتها واتخاذ قرارات مستنيرة لإدارتها.",
+          "term": "Data Modeling",
+          "text": "The process of creating a **visual representation** of data structures and the relationships between them—or a **blueprint** of how data is stored, organized, and accessed—helping organizations understand their data and make informed decisions for managing it.",
+          "ar": "هي عملية إنشاء **تمثيل مرئي (Visual Representation)** لهياكل البيانات والعلاقات بينها، أو إنشاء **مخطط تفصيلي (Blueprint)** لكيفية تخزين البيانات وتنظيمها والوصول إليها؛ مما يساعد المؤسسات على فهم بياناتها واتخاذ قرارات مستنيرة لإدارتها.",
           "src": [
             { "file": "datascience-f34", "page": "3-4" },
             { "file": "datascience-f02", "page": "101-102" }
@@ -146,13 +169,18 @@
         },
         {
           "type": "table",
-          "headers": ["نوع النموذج", "الغرض ومستوى التفصيل", "ما يوضّحه في مراحل النمذجة"],
+          "headers": ["Model Type", "Purpose & Level of Detail", "What It Defines in the Modeling Phases"],
           "rows": [
+            ["Conceptual Model", "Provides a high-level view of data and its relationships without technical details.", "Phase 1: Defines the characteristics of each component and business data relationships; it is important to collaborate with business-side groups."],
+            ["Logical Model", "Defines attributes and entities in greater detail, independent of physical storage.", "Phase 2: Establishes unique identifiers, explicitly identifies data sources, and provides the data architecture framework guiding the physical model."],
+            ["Physical Model", "Used to design the actual database schema, including table structures and data types.", "Phase 3: Defines the actual database implementation structure and allows DBAs to plan; existing database tools are often preferred to avoid new vendor costs."]
+          ],
+          "rowsAr": [
             ["النموذج المفاهيمي (Conceptual Model)", "نظرة عامة عالية المستوى (High-level view) للبيانات وعلاقاتها دون تفاصيل تقنية.", "المرحلة 1: يحدّد خصائص كل مكوّن وعلاقات بيانات الأعمال، ومن المهم العمل مع مجموعات جانب الأعمال (Business-side groups)."],
             ["النموذج المنطقي (Logical Model)", "يحدّد السمات (Attributes) والكيانات (Entities) بتفصيل أكبر بمعزل عن التخزين المادي.", "المرحلة 2: ينشئ معرّفات بيانات فريدة (Unique identifiers)، يحدّد مصادر البيانات بشكل صريح، ويوفّر إطار بنية البيانات الذي يوجّه النموذج المادي."],
             ["النموذج المادي (Physical Model)", "يُستخدم لتصميم مخطط قاعدة البيانات الفعلي (Actual database schema) ويشمل هياكل الجداول وأنواع البيانات.", "المرحلة 3: يحدّد بنية تنفيذ قاعدة البيانات الفعلية ويتيح لمديري قواعد البيانات (DBAs) التخطيط؛ وغالباً يُفضّل العمل بأدوات قواعد البيانات المتوفرة أصلاً لتجنّب تكلفة مورّدين جدد."]
           ],
-          "caption": "أنواع ومراحل نمذجة البيانات الثلاثة",
+          "caption": "The Three Types and Phases of Data Modeling",
           "src": [
             { "file": "datascience-f34", "page": "4-5, 14" },
             { "file": "datascience-f02", "page": "102-103, 112" }
@@ -161,19 +189,23 @@
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "مراحل نمذجة البيانات (Phases of Data Modeling)",
+          "title": "Phases of Data Modeling",
+          "titleAr": "مراحل نمذجة البيانات (Phases of Data Modeling)",
           "steps": [
             {
-              "label": "المرحلة 1: النموذج المفاهيمي (Conceptual)",
-              "detail": "تحديد خصائص المكونات وعلاقات بيانات الأعمال بالتعاون مع فرق الأعمال."
+              "label": "Phase 1: Conceptual Model",
+              "detail": "Defines component characteristics and business data relationships in collaboration with business-side teams.",
+              "ar": "المرحلة 1: النموذج المفاهيمي — تحديد خصائص المكونات وعلاقات بيانات الأعمال بالتعاون مع فرق الأعمال."
             },
             {
-              "label": "المرحلة 2: النموذج المنطقي (Logical)",
-              "detail": "إنشاء معرّفات فريدة، وتحديد مصادر البيانات صراحةً، وتوفير الإطار الموجّه للنموذج المادي."
+              "label": "Phase 2: Logical Model",
+              "detail": "Establishes unique identifiers, explicitly specifies data sources, and provides the framework guiding the physical model.",
+              "ar": "المرحلة 2: النموذج المنطقي — إنشاء معرّفات فريدة، وتحديد مصادر البيانات صراحةً، وتوفير الإطار الموجّه للنموذج المادي."
             },
             {
-              "label": "المرحلة 3: النموذج المادي (Physical)",
-              "detail": "تحديد بنية تنفيذ قاعدة البيانات الفعلية (الجداول وأنواع البيانات) لتمكين مديري قواعد البيانات من التخطيط."
+              "label": "Phase 3: Physical Model",
+              "detail": "Defines the actual database implementation structure (tables and data types) so DBAs can plan deployment.",
+              "ar": "المرحلة 3: النموذج المادي — تحديد بنية تنفيذ قاعدة البيانات الفعلية (الجداول وأنواع البيانات) لتمكين مديري قواعد البيانات من التخطيط."
             }
           ],
           "src": [
@@ -183,9 +215,11 @@
         },
         {
           "type": "example",
-          "title": "مثال عملي: نظام إدارة المكتبة (Library Management System)",
-          "text": "الكيانات والسمات:\n1. **الكتاب (Book):** `BookID` (مفتاح أساسي Primary Key)، `Title`، `Author`، `ISBN`، `PublishedYear`.\n2. **العضو (Member):** `MemberID` (مفتاح أساسي)، `FirstName`، `LastName`، `Email`، `Phone`.\n3. **الإعارة (Loan):** `LoanID` (مفتاح أساسي)، `BookID` (مفتاح أجنبي Foreign Key)، `MemberID` (مفتاح أجنبي)، `LoanDate`، `ReturnDate`.\n\nالعلاقات:\n- يمكن للعضو استعارة عدة كتب: علاقة **واحد إلى متعدد (One-to-Many)** بين `Member` و`Loan`.\n- يمكن أن يُستعار الكتاب من عدة أعضاء عبر الزمن: علاقة **واحد إلى متعدد (One-to-Many)** بين `Book` و`Loan`.",
-          "explain": "يُتصوّر هذا النموذج عبر **مخطط الكيان والعلاقات (ERD — Entity-Relationship Diagram)** حيث تمثّل **المستطيلات (Rectangles)** الكيانات، و**الأشكال البيضاوية (Ovals)** السمات، و**المعيّنات (Diamonds)** العلاقات.",
+          "title": "Practical Example: Library Management System",
+          "text": "Entities and Attributes:\n1. **Book:** `BookID` (Primary Key), `Title`, `Author`, `ISBN`, `PublishedYear`.\n2. **Member:** `MemberID` (Primary Key), `FirstName`, `LastName`, `Email`, `Phone`.\n3. **Loan:** `LoanID` (Primary Key), `BookID` (Foreign Key), `MemberID` (Foreign Key), `LoanDate`, `ReturnDate`.\n\nRelationships:\n- A member can borrow multiple books: a **One-to-Many** relationship between `Member` and `Loan`.\n- A book can be borrowed by multiple members over time: a **One-to-Many** relationship between `Book` and `Loan`.",
+          "ar": "الكيانات والسمات:\n1. **الكتاب (Book):** `BookID` (مفتاح أساسي Primary Key)، `Title`، `Author`، `ISBN`، `PublishedYear`.\n2. **العضو (Member):** `MemberID` (مفتاح أساسي)، `FirstName`، `LastName`، `Email`، `Phone`.\n3. **الإعارة (Loan):** `LoanID` (مفتاح أساسي)، `BookID` (مفتاح أجنبي Foreign Key)، `MemberID` (مفتاح أجنبي)، `LoanDate`، `ReturnDate`.\n\nالعلاقات:\n- يمكن للعضو استعارة عدة كتب: علاقة **واحد إلى متعدد (One-to-Many)** بين `Member` و`Loan`.\n- يمكن أن يُستعار الكتاب من عدة أعضاء عبر الزمن: علاقة **واحد إلى متعدد (One-to-Many)** بين `Book` و`Loan`.",
+          "explain": "This model is visualized using an **Entity-Relationship Diagram (ERD)**, where **rectangles** represent entities, **ovals** represent attributes, and **diamonds** represent relationships.",
+          "explainAr": "يُتصوّر هذا النموذج عبر **مخطط الكيان والعلاقات (ERD — Entity-Relationship Diagram)** حيث تمثّل **المستطيلات (Rectangles)** الكيانات، و**الأشكال البيضاوية (Ovals)** السمات، و**المعيّنات (Diamonds)** العلاقات.",
           "src": [
             { "file": "datascience-f34", "page": 6 },
             { "file": "datascience-f02", "page": 104 }
@@ -198,15 +232,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "في مخطط الكيان والعلاقات (ERD)، ماذا تمثّل الأشكال البيضاوية (Ovals)؟",
-          "options": ["الكيانات (Entities)", "العلاقات (Relationships)", "الجداول (Tables)", "السمات (Attributes)"],
+          "q": "In an Entity-Relationship Diagram (ERD), what do ovals represent?",
+          "qAr": "في مخطط الكيان والعلاقات (ERD)، ماذا تمثّل الأشكال البيضاوية (Ovals)؟",
+          "options": ["Entities", "Relationships", "Tables", "Attributes"],
+          "optionsAr": ["الكيانات (Entities)", "العلاقات (Relationships)", "الجداول (Tables)", "السمات (Attributes)"],
           "answer": 3,
           "whyWrong": {
-            "0": "الكيانات تُمثّل بالمستطيلات (Rectangles).",
-            "1": "العلاقات تُمثّل بالمعيّنات (Diamonds).",
-            "2": "الجداول تظهر في النموذج المادي، وليست رمز الشكل البيضاوي في ERD."
+            "0": "Entities are represented by rectangles.",
+            "1": "Relationships are represented by diamonds.",
+            "2": "Tables appear in the physical model, not as the oval symbol in an ERD."
           },
-          "explain": "في مخطط ERD: المستطيلات = الكيانات، الأشكال البيضاوية = السمات، والمعيّنات = العلاقات.",
+          "explain": "In an ERD: rectangles = entities, ovals = attributes, and diamonds = relationships.",
+          "explainAr": "في مخطط ERD: المستطيلات = الكيانات، الأشكال البيضاوية = السمات، والمعيّنات = العلاقات.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 7 },
@@ -218,10 +255,12 @@
           "type": "tf",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "تُستخدم النماذج المفاهيمية (Conceptual Data Models) لتصميم مخطط قاعدة البيانات الفعلي وهياكل الجداول.",
+          "q": "Conceptual Data Models are used to design the actual database schema and table structures.",
+          "qAr": "تُستخدم النماذج المفاهيمية (Conceptual Data Models) لتصميم مخطط قاعدة البيانات الفعلي وهياكل الجداول.",
           "answer": false,
-          "whyWrong": "تصميم مخطط قاعدة البيانات الفعلي وهياكل الجداول وأنواع البيانات هو دور النموذج المادي (Physical Model) وليس المفاهيمي.",
-          "explain": "النموذج المفاهيمي يعطي نظرة عامة عالية المستوى فقط، أما النموذج المادي فيصمّم مخطط قاعدة البيانات الفعلي.",
+          "whyWrong": "Designing the actual database schema, table structures, and data types is the role of the Physical Model, not the Conceptual Model.",
+          "explain": "A Conceptual Model only provides a high-level overview, whereas a Physical Model designs the actual database schema.",
+          "explainAr": "النموذج المفاهيمي يعطي نظرة عامة عالية المستوى فقط، أما النموذج المادي فيصمّم مخطط قاعدة البيانات الفعلي.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 8 },
@@ -232,12 +271,14 @@
     },
     {
       "id": "s3",
-      "title": "تكامل البيانات (Data Integration): الأنواع ومثال التجزئة وETL",
+      "title": "Data Integration: Types, Retail Sales Example, and ETL",
+      "ar": "تكامل البيانات (Data Integration): الأنواع ومثال التجزئة وETL",
       "blocks": [
         {
           "type": "def",
-          "term": "تكامل البيانات (Data Integration)",
-          "text": "هو عملية **دمج البيانات من مصادر وأنظمة مختلفة في عرض موحّد (Unified View)**؛ مما يمكّن المؤسسات من الوصول إلى البيانات وتحليلها بكفاءة أكبر.",
+          "term": "Data Integration",
+          "text": "The process of **combining data from different sources and systems into a unified view**, enabling organizations to access and analyze data more efficiently.",
+          "ar": "هو عملية **دمج البيانات من مصادر وأنظمة مختلفة في عرض موحّد (Unified View)**؛ مما يمكّن المؤسسات من الوصول إلى البيانات وتحليلها بكفاءة أكبر.",
           "src": [
             { "file": "datascience-f34", "page": "7-8" },
             { "file": "datascience-f02", "page": "105-106" }
@@ -246,20 +287,24 @@
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة بين أنواع تكامل البيانات الثلاثة",
-          "columns": ["آلية العمل", "هل يتطلّب نقلاً مادياً للبيانات؟"],
+          "title": "Comparison of the Three Types of Data Integration",
+          "titleAr": "مقارنة بين أنواع تكامل البيانات الثلاثة",
+          "columns": ["How It Works", "Requires Physical Data Movement?"],
           "rows": [
             {
-              "label": "تكامل التطبيقات (Application Integration)",
-              "cells": ["ربط تطبيقات مختلفة معاً لمشاركة البيانات بينها.", "يتبادل البيانات بين التطبيقات المرتبطة."]
+              "label": "Application Integration",
+              "cells": ["Connects different applications together to share data.", "Exchanges data between linked applications."],
+              "ar": "تكامل التطبيقات: ربط تطبيقات مختلفة لمشاركة البيانات فيما بينها."
             },
             {
-              "label": "تجميع البيانات (Data Consolidation)",
-              "cells": ["دمج البيانات من مصادر متعددة في مستودع واحد (Single Repository).", "نعم — يتم الدمج فعلياً في مستودع مركزي."]
+              "label": "Data Consolidation",
+              "cells": ["Combines data from multiple sources into a single repository.", "Yes — data is physically merged into a central repository."],
+              "ar": "تجميع البيانات: دمج البيانات من مصادر متعددة مادياً في مستودع مركزي واحد."
             },
             {
-              "label": "افتراضية البيانات (Data Virtualization)",
-              "cells": ["إتاحة الوصول للمستخدمين إلى بيانات من مصادر متعددة في الوقت الفعلي.", "لا — دون الحاجة للتجميع المادي (No physical consolidation)."]
+              "label": "Data Virtualization",
+              "cells": ["Allows users to access data from multiple sources in real time.", "No — without requiring physical consolidation."],
+              "ar": "افتراضية البيانات: إتاحة الوصول للبيانات من مصادر متعددة في الوقت الفعلي دون تجميع مادي."
             }
           ],
           "src": [
@@ -269,9 +314,11 @@
         },
         {
           "type": "example",
-          "title": "مثال عملي: تكامل بيانات مبيعات التجزئة (Retail Sales Data Integration)",
-          "text": "**المصادر الثلاثة:**\n1. نظام نقاط البيع (**POS**): `TransactionID`, `ProductID`, `QuantitySold`, `SaleDate`.\n2. نظام إدارة المخزون (**Inventory Management**): `ProductID`, `ProductName`, `StockLevel`, `SupplierID`.\n3. نظام إدارة علاقات العملاء (**CRM**): `CustomerID`, `CustomerName`, `Email`, `Phone`.\n\n**الهدف:** دمج المصادر الثلاثة لتحليل أداء المبيعات، ومستويات المخزون، وفهم أنماط شراء العملاء.\n\n**خطوات ETL:**\n1. **الاستخراج (Extract):** سحب البيانات من كل نظام.\n2. **التحويل (Transform):** تنظيف البيانات وتنسيقها لضمان الاتساق.\n3. **التحميل (Load):** تحميل البيانات المدمجة في مستودع بيانات أو قاعدة بيانات مركزية وإنشاء جداول تجمع المعلومات.",
-          "explain": "تذكر المحاضرة أمثلة على **أدوات ETL** مثل: `Apache NiFi` و`Talend` و`Informatica`، وأمثلة على **حلول مستودعات البيانات** مثل: `Amazon Redshift` و`Google BigQuery`.",
+          "title": "Practical Example: Retail Sales Data Integration",
+          "text": "**Three Data Sources:**\n1. Point of Sale (**POS**) system: `TransactionID`, `ProductID`, `QuantitySold`, `SaleDate`.\n2. **Inventory Management** system: `ProductID`, `ProductName`, `StockLevel`, `SupplierID`.\n3. Customer Relationship Management (**CRM**) system: `CustomerID`, `CustomerName`, `Email`, `Phone`.\n\n**Goal:** Integrate the three sources to analyze sales performance, monitor stock levels, and understand customer buying patterns.\n\n**ETL Steps:**\n1. **Extract:** Pull data from each source system.\n2. **Transform:** Clean and format the data to ensure consistency.\n3. **Load:** Load the integrated data into a central data warehouse or database and create unified tables.",
+          "ar": "**المصادر الثلاثة:**\n1. نظام نقاط البيع (**POS**): `TransactionID`, `ProductID`, `QuantitySold`, `SaleDate`.\n2. نظام إدارة المخزون (**Inventory Management**): `ProductID`, `ProductName`, `StockLevel`, `SupplierID`.\n3. نظام إدارة علاقات العملاء (**CRM**): `CustomerID`, `CustomerName`, `Email`, `Phone`.\n\n**الهدف:** دمج المصادر الثلاثة لتحليل أداء المبيعات، ومستويات المخزون، وفهم أنماط شراء العملاء.\n\n**خطوات ETL:**\n1. **الاستخراج (Extract):** سحب البيانات من كل نظام.\n2. **التحويل (Transform):** تنظيف البيانات وتنسيقها لضمان الاتساق.\n3. **التحميل (Load):** تحميل البيانات المدمجة في مستودع بيانات أو قاعدة بيانات مركزية وإنشاء جداول تجمع المعلومات.",
+          "explain": "The lecture lists examples of **ETL tools** such as `Apache NiFi`, `Talend`, and `Informatica`, and examples of **data warehousing solutions** such as `Amazon Redshift` and `Google BigQuery`.",
+          "explainAr": "تذكر المحاضرة أمثلة على **أدوات ETL** مثل: `Apache NiFi` و`Talend` و`Informatica`، وأمثلة على **حلول مستودعات البيانات** مثل: `Amazon Redshift` و`Google BigQuery`.",
           "src": [
             { "file": "datascience-f34", "page": 9 },
             { "file": "datascience-f02", "page": 107 }
@@ -284,8 +331,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "أي نوع من أنواع تكامل البيانات يتيح للمستخدمين الوصول إلى البيانات من مصادر متعددة دون الحاجة لتجميعها مادياً؟",
+          "q": "Which type of data integration allows users to access data from multiple sources without physically consolidating it?",
+          "qAr": "أي نوع من أنواع تكامل البيانات يتيح للمستخدمين الوصول إلى البيانات من مصادر متعددة دون الحاجة لتجميعها مادياً؟",
           "options": [
+            "Application Integration",
+            "Data Consolidation",
+            "Data Virtualization",
+            "Data Warehousing"
+          ],
+          "optionsAr": [
             "تكامل التطبيقات (Application Integration)",
             "تجميع البيانات (Data Consolidation)",
             "افتراضية البيانات (Data Virtualization)",
@@ -293,11 +347,12 @@
           ],
           "answer": 2,
           "whyWrong": {
-            "0": "تكامل التطبيقات يربط تطبيقات مختلفة لمشاركة البيانات.",
-            "1": "تجميع البيانات يدمج البيانات مادياً في مستودع واحد.",
-            "3": "مستودعات البيانات هي حلول تخزين مركزية للبيانات المجمّعة."
+            "0": "Application integration connects different applications to share data.",
+            "1": "Data consolidation physically combines data into a single repository.",
+            "3": "Data warehouses are central storage solutions for consolidated data."
           },
-          "explain": "افتراضية البيانات (Data Virtualization) توفّر وصولاً للبيانات من أنظمة متعددة دون نقلها أو تجميعها مادياً.",
+          "explain": "Data Virtualization provides access to data from multiple systems without moving or physically consolidating it.",
+          "explainAr": "افتراضية البيانات (Data Virtualization) توفّر وصولاً للبيانات من أنظمة متعددة دون نقلها أو تجميعها مادياً.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 7 },
@@ -309,10 +364,12 @@
           "type": "tf",
           "difficulty": 2,
           "skill": "recall",
-          "q": "في مثال التجزئة، يُصنّف Amazon Redshift كأداة ETL وليس كحل مستودع بيانات.",
+          "q": "In the retail sales example, Amazon Redshift is classified as an ETL tool rather than a data warehousing solution.",
+          "qAr": "في مثال التجزئة، يُصنّف Amazon Redshift كأداة ETL وليس كحل مستودع بيانات.",
           "answer": false,
-          "whyWrong": "Amazon Redshift وGoogle BigQuery مذكوران كحلول لمستودعات البيانات (Data Warehousing Solutions)، بينما Apache NiFi وTalend وInformatica هي أدوات ETL.",
-          "explain": "فرّق في الاختبار بين أدوات ETL (Apache NiFi, Talend, Informatica) وحلول مستودعات البيانات (Amazon Redshift, Google BigQuery).",
+          "whyWrong": "Amazon Redshift and Google BigQuery are listed as Data Warehousing Solutions, whereas Apache NiFi, Talend, and Informatica are ETL tools.",
+          "explain": "For exams, distinguish between ETL tools (Apache NiFi, Talend, Informatica) and data warehousing solutions (Amazon Redshift, Google BigQuery).",
+          "explainAr": "فرّق في الاختبار بين أدوات ETL (Apache NiFi, Talend, Informatica) وحلول مستودعات البيانات (Amazon Redshift, Google BigQuery).",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 8 },
@@ -323,12 +380,14 @@
     },
     {
       "id": "s4",
-      "title": "حوكمة البيانات (Data Governance) ومثال الرعاية الصحية",
+      "title": "Data Governance and the Healthcare Organization Example",
+      "ar": "حوكمة البيانات (Data Governance) ومثال الرعاية الصحية",
       "blocks": [
         {
           "type": "def",
-          "term": "حوكمة البيانات (Data Governance)",
-          "text": "تشير إلى **السياسات والإجراءات والمعايير** التي تضمن أن تكون البيانات **دقيقة ومتسقة وآمنة** (وكاملة ومحمية الخصوصية)، وتتضمّن **إدارة أصول البيانات والإشراف عليها (Oversight) والتحكم فيها** داخل المؤسسة؛ مما يساعد على إدارة المخاطر والامتثال للوائح.",
+          "term": "Data Governance",
+          "text": "Refers to the **policies, procedures, and standards** that ensure data is **accurate, consistent, and secure** (as well as complete and privacy-protected), involving the **management, oversight, and control** of data assets within an organization to manage risk and comply with regulations.",
+          "ar": "تشير إلى **السياسات والإجراءات والمعايير** التي تضمن أن تكون البيانات **دقيقة ومتسقة وآمنة** (وكاملة ومحمية الخصوصية)، وتتضمّن **إدارة أصول البيانات والإشراف عليها (Oversight) والتحكم فيها** داخل المؤسسة؛ مما يساعد على إدارة المخاطر والامتثال للوائح.",
           "src": [
             { "file": "datascience-f34", "page": "10-11" },
             { "file": "datascience-f02", "page": "108-109" }
@@ -337,6 +396,10 @@
         {
           "type": "list",
           "items": [
+            "**Holistic Approach:** Effective governance requires collaboration among diverse stakeholders: Business Leaders, Data Architects, Data Scientists, and IT Professionals.",
+            "**Four Core Governance Tasks:** (1) Defining roles and responsibilities, (2) Establishing Data Quality Metrics, (3) Implementing Data Access Controls, and (4) Monitoring compliance with regulatory requirements."
+          ],
+          "itemsAr": [
             "**النهج الشامل (Holistic Approach):** تتطلّب الحوكمة الفعّالة تعاوناً بين أصحاب المصلحة المتنوّعين: قادة الأعمال (Business Leaders)، معماريي البيانات (Data Architects)، علماء البيانات (Data Scientists)، ومتخصصي تقنية المعلومات (IT Professionals).",
             "**المهام العملية الأربع للحوكمة:** (1) تحديد الأدوار والمسؤوليات، (2) وضع مقاييس جودة البيانات (Data Quality Metrics)، (3) تطبيق ضوابط الوصول إلى البيانات (Data Access Controls)، (4) مراقبة الامتثال للمتطلبات التنظيمية."
           ],
@@ -347,9 +410,11 @@
         },
         {
           "type": "example",
-          "title": "مثال عملي: حوكمة البيانات في مؤسسة رعاية صحية (Healthcare Organization)",
-          "text": "**الأهداف:** ضمان جودة البيانات ودقتها، الحفاظ على خصوصية المرضى والامتثال للوائح (مثل **HIPAA**)، وتسهيل وصول الموظفين المصرّح لهم.\n\n**سياسة الوصول إلى البيانات (Data Access Policy):**\n- **الغرض:** ضمان وصول الموظفين المصرّح لهم فقط إلى بيانات المرضى الحساسة.\n- **النطاق:** جميع الموظفين الذين يتعاملون مع بيانات المرضى.\n- **بنود السياسة:** يُمنح الوصول بناءً على الدور والضرورة، ويجب توثيق طلبات الوصول واعتمادها من **مشرف البيانات (Data Steward)**، وتُجرى مراجعات دورية لأذونات الوصول **كل ستة أشهر (Every six months)**.",
-          "explain": "يوضّح هذا المثال كيف تُترجم الحوكمة إلى سياسات عملية تحمي خصوصية المرضى وتضمن الامتثال التنظيمي.",
+          "title": "Practical Example: Data Governance in a Healthcare Organization",
+          "text": "**Goals:** Ensure data quality and accuracy, protect patient privacy and comply with regulations (such as **HIPAA**), and facilitate access for authorized personnel.\n\n**Data Access Policy:**\n- **Purpose:** Ensure only authorized personnel can access sensitive patient data.\n- **Scope:** All employees who handle patient data.\n- **Policy Provisions:** Access is granted based on role and necessity; access requests must be documented and approved by a **Data Steward**; and periodic reviews of access permissions are conducted **every six months**.",
+          "ar": "**الأهداف:** ضمان جودة البيانات ودقتها، الحفاظ على خصوصية المرضى والامتثال للوائح (مثل **HIPAA**)، وتسهيل وصول الموظفين المصرّح لهم.\n\n**سياسة الوصول إلى البيانات (Data Access Policy):**\n- **الغرض:** ضمان وصول الموظفين المصرّح لهم فقط إلى بيانات المرضى الحساسة.\n- **النطاق:** جميع الموظفين الذين يتعاملون مع بيانات المرضى.\n- **بنود السياسة:** يُمنح الوصول بناءً على الدور والضرورة، ويجب توثيق طلبات الوصول واعتمادها من **مشرف البيانات (Data Steward)**، وتُجرى مراجعات دورية لأذونات الوصول **كل ستة أشهر (Every six months)**.",
+          "explain": "This example illustrates how governance translates into practical policies that protect patient privacy and ensure regulatory compliance.",
+          "explainAr": "يوضّح هذا المثال كيف تُترجم الحوكمة إلى سياسات عملية تحمي خصوصية المرضى وتضمن الامتثال التنظيمي.",
           "src": [
             { "file": "datascience-f34", "page": 12 },
             { "file": "datascience-f02", "page": 110 }
@@ -358,8 +423,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "تنبيه مهم للاختبار حول مثال الحوكمة الصحية",
-          "text": "تتكرر أسئلة الكويز حول نقطتين في هذا المثال: الجهة التي تعتمد طلبات الوصول هي **مشرف البيانات (Data Steward)**، وتُراجع أذونات الوصول دورياً **كل ستة أشهر**.",
+          "title": "Important Exam Tip on the Healthcare Governance Example",
+          "text": "Quiz questions frequently test two details from this example: access requests are approved by a **Data Steward**, and access permissions are reviewed periodically **every six months**.",
+          "ar": "تتكرر أسئلة الكويز حول نقطتين في هذا المثال: الجهة التي تعتمد طلبات الوصول هي **مشرف البيانات (Data Steward)**، وتُراجع أذونات الوصول دورياً **كل ستة أشهر**.",
           "src": [
             { "file": "datascience-f18", "page": "8, 13" },
             { "file": "datascience-f34", "page": 12 }
@@ -372,8 +438,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "في مثال حوكمة البيانات في الرعاية الصحية، من يجب أن يعتمد طلبات الوصول إلى سجلات المرضى؟",
+          "q": "In the healthcare data governance example, who must approve requests to access patient records?",
+          "qAr": "في مثال حوكمة البيانات في الرعاية الصحية، من يجب أن يعتمد طلبات الوصول إلى سجلات المرضى؟",
           "options": [
+            "The patient themselves",
+            "Any doctor in the hospital",
+            "Data Steward",
+            "An IT intern"
+          ],
+          "optionsAr": [
             "المريض نفسه",
             "أي طبيب في المستشفى",
             "مشرف البيانات (Data Steward)",
@@ -381,11 +454,12 @@
           ],
           "answer": 2,
           "whyWrong": {
-            "0": "المريض ليس هو الجهة الإدارية المعتمدة لطلبات وصول الموظفين.",
-            "1": "لا يملك أي طبيب صلاحية اعتماد طلبات الوصول للنظام.",
-            "3": "المتدرب لا يملك صلاحية الحوكمة والاعتماد."
+            "0": "The patient is not the administrative authority approving employee access requests.",
+            "1": "Individual doctors do not have the governance authority to approve system access.",
+            "3": "An intern does not hold governance approval authority."
           },
-          "explain": "بحسب سياسة الوصول في مثال الرعاية الصحية، يجب توثيق طلبات الوصول واعتمادها من قِبل Data Steward.",
+          "explain": "According to the access policy in the healthcare example, access requests must be documented and approved by a Data Steward.",
+          "explainAr": "بحسب سياسة الوصول في مثال الرعاية الصحية، يجب توثيق طلبات الوصول واعتمادها من قِبل Data Steward.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 8 },
@@ -397,10 +471,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "من أهداف حوكمة البيانات في مثال الرعاية الصحية الامتثال للوائح التنظيمية مثل HIPAA.",
+          "q": "One goal of data governance in the healthcare example is compliance with regulations such as HIPAA.",
+          "qAr": "من أهداف حوكمة البيانات في مثال الرعاية الصحية الامتثال للوائح التنظيمية مثل HIPAA.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة؛ الحفاظ على خصوصية المرضى والامتثال للوائح مثل HIPAA هدف أساسي في المثال.",
-          "explain": "تهدف سياسة الحوكمة الصحية إلى ضمان جودة البيانات وحماية خصوصية المرضى والامتثال للوائح مثل HIPAA.",
+          "whyWrong": "This statement is true; protecting patient privacy and complying with regulations such as HIPAA is a core goal of the example.",
+          "explain": "The healthcare governance policy aims to ensure data quality, protect patient privacy, and comply with regulations like HIPAA.",
+          "explainAr": "تهدف سياسة الحوكمة الصحية إلى ضمان جودة البيانات وحماية خصوصية المرضى والامتثال للوائح مثل HIPAA.",
           "origin": "quiz",
           "src": [
             { "file": "datascience-f18", "page": 8 },
@@ -413,7 +489,8 @@
   "summary": [
     {
       "type": "p",
-      "text": "تشير **بنية البيانات (Data Architecture)** إلى التصميم العام وتنظيم أصول البيانات في المؤسسة، وتشمل العمليات والسياسات والمعايير والتقنيات اللازمة لإدارة البيانات وتخزينها وضمان دقتها واتساقها وسهولة الوصول إليها.",
+      "text": "**Data Architecture** refers to the overall design and organization of an organization's data assets, encompassing the processes, policies, standards, and technologies needed to manage and store data while ensuring it is accurate, consistent, and easily accessible.",
+      "ar": "تشير **بنية البيانات (Data Architecture)** إلى التصميم العام وتنظيم أصول البيانات في المؤسسة، وتشمل العمليات والسياسات والمعايير والتقنيات اللازمة لإدارة البيانات وتخزينها وضمان دقتها واتساقها وسهولة الوصول إليها.",
       "src": [
         { "file": "datascience-f34", "page": 13 },
         { "file": "datascience-f02", "page": 111 }
@@ -421,7 +498,8 @@
     },
     {
       "type": "p",
-      "text": "تقوم بنية البيانات على ثلاثة مكونات رئيسية: **نمذجة البيانات** (المفاهيمي والمنطقي والمادي، ومخطط ERD)، و**تكامل البيانات** (تكامل التطبيقات والتجميع والافتراضية عبر خطوات ETL)، و**حوكمة البيانات** (السياسات والإشراف وضوابط الوصول والامتثال)، كما تمهّد للأساليب المعمارية: المركزية واللامركزية والهجينة.",
+      "text": "Data architecture rests on three core components: **Data Modeling** (Conceptual, Logical, and Physical models, plus ERDs), **Data Integration** (Application Integration, Consolidation, and Virtualization via ETL steps), and **Data Governance** (policies, oversight, access controls, and compliance), paving the way for centralized, decentralized, and hybrid architectural approaches.",
+      "ar": "تقوم بنية البيانات على ثلاثة مكونات رئيسية: **نمذجة البيانات** (المفاهيمي والمنطقي والمادي، ومخطط ERD)، و**تكامل البيانات** (تكامل التطبيقات والتجميع والافتراضية عبر خطوات ETL)، و**حوكمة البيانات** (السياسات والإشراف وضوابط الوصول والامتثال)، كما تمهّد للأساليب المعمارية: المركزية واللامركزية والهجينة.",
       "src": [
         { "file": "datascience-f34", "page": 13 },
         { "file": "datascience-f02", "page": 111 }
@@ -430,64 +508,72 @@
   ],
   "glossary": [
     {
-      "term": "بنية البيانات (Data Architecture)",
-      "def": "التصميم العام والهيكل المستخدم لتنظيم أصول بيانات المؤسسة وتخزينها وإدارتها.",
+      "term": "Data Architecture",
+      "def": "The overall design and structure used to organize, store, and manage an organization's data assets.",
+      "ar": "بنية البيانات: التصميم العام والهيكل المستخدم لتنظيم أصول بيانات المؤسسة وتخزينها وإدارتها.",
       "src": [
         { "file": "datascience-f34", "page": 14 },
         { "file": "datascience-f02", "page": 112 }
       ]
     },
     {
-      "term": "النموذج المفاهيمي (Conceptual Data Model)",
-      "def": "تمثيل عالي المستوى لكيانات البيانات وعلاقاتها دون تفاصيل تقنية.",
+      "term": "Conceptual Data Model",
+      "def": "A high-level representation of data entities and their relationships without technical details.",
+      "ar": "النموذج المفاهيمي: تمثيل عالي المستوى لكيانات البيانات وعلاقاتها دون تفاصيل تقنية.",
       "src": [
         { "file": "datascience-f34", "page": 14 },
         { "file": "datascience-f02", "page": 112 }
       ]
     },
     {
-      "term": "النموذج المنطقي (Logical Data Model)",
-      "def": "نموذج تفصيلي يحدّد الكيانات والسمات والعلاقات والمعرّفات الفريدة بمعزل عن التخزين المادي.",
+      "term": "Logical Data Model",
+      "def": "A detailed model defining entities, attributes, relationships, and unique identifiers independent of physical storage.",
+      "ar": "النموذج المنطقي: نموذج تفصيلي يحدّد الكيانات والسمات والعلاقات والمعرّفات الفريدة بمعزل عن التخزين المادي.",
       "src": [
         { "file": "datascience-f34", "page": "5, 14" },
         { "file": "datascience-f02", "page": "103, 112" }
       ]
     },
     {
-      "term": "النموذج المادي (Physical Data Model)",
-      "def": "مخطط تقني يوضّح كيفية تخزين البيانات في جداول وهياكل قاعدة البيانات الفعلية وأنواع البيانات.",
+      "term": "Physical Data Model",
+      "def": "A technical blueprint specifying how data is stored in actual database tables, structures, and data types.",
+      "ar": "النموذج المادي: مخطط تقني يوضّح كيفية تخزين البيانات في جداول وهياكل قاعدة البيانات الفعلية وأنواع البيانات.",
       "src": [
         { "file": "datascience-f34", "page": "4, 14" },
         { "file": "datascience-f02", "page": "102, 112" }
       ]
     },
     {
-      "term": "مخطط الكيان والعلاقات (ERD)",
-      "def": "تمثيل مرئي للبيانات حيث تمثّل المستطيلات الكيانات، والأشكال البيضاوية السمات، والمعيّنات العلاقات.",
+      "term": "Entity-Relationship Diagram (ERD)",
+      "def": "A visual representation of data where rectangles represent entities, ovals represent attributes, and diamonds represent relationships.",
+      "ar": "مخطط الكيان والعلاقات (ERD): تمثيل مرئي للبيانات حيث تمثّل المستطيلات الكيانات، والأشكال البيضاوية السمات، والمعيّنات العلاقات.",
       "src": [
         { "file": "datascience-f34", "page": 6 },
         { "file": "datascience-f02", "page": 104 }
       ]
     },
     {
-      "term": "تكامل البيانات (Data Integration)",
-      "def": "عملية دمج البيانات من مصادر متعددة في عرض موحّد ومتسق.",
+      "term": "Data Integration",
+      "def": "The process of combining data from multiple sources into a unified, consistent view.",
+      "ar": "تكامل البيانات: عملية دمج البيانات من مصادر متعددة في عرض موحّد ومتسق.",
       "src": [
         { "file": "datascience-f34", "page": 14 },
         { "file": "datascience-f02", "page": 112 }
       ]
     },
     {
-      "term": "افتراضية البيانات (Data Virtualization)",
-      "def": "الوصول إلى البيانات من أنظمة مختلفة في الوقت الفعلي دون نقلها أو تجميعها مادياً.",
+      "term": "Data Virtualization",
+      "def": "Accessing data from different systems in real time without moving or physically consolidating it.",
+      "ar": "افتراضية البيانات: الوصول إلى البيانات من أنظمة مختلفة في الوقت الفعلي دون نقلها أو تجميعها مادياً.",
       "src": [
         { "file": "datascience-f34", "page": 14 },
         { "file": "datascience-f02", "page": 112 }
       ]
     },
     {
-      "term": "حوكمة البيانات (Data Governance)",
-      "def": "السياسات والإجراءات التي تضمن دقة البيانات واتساقها وأمنها وامتثالها للوائح.",
+      "term": "Data Governance",
+      "def": "Policies and procedures that ensure data accuracy, consistency, security, and regulatory compliance.",
+      "ar": "حوكمة البيانات: السياسات والإجراءات التي تضمن دقة البيانات واتساقها وأمنها وامتثالها للوائح.",
       "src": [
         { "file": "datascience-f34", "page": 14 },
         { "file": "datascience-f02", "page": 112 }
@@ -496,42 +582,48 @@
   ],
   "dontForget": [
     {
-      "text": "المكوّنات الثلاثة الرئيسية لبنية البيانات هي: نمذجة البيانات، تكامل البيانات، وحوكمة البيانات.",
+      "text": "The three major components of Data Architecture are: Data Modeling, Data Integration, and Data Governance.",
+      "ar": "المكوّنات الثلاثة الرئيسية لبنية البيانات هي: نمذجة البيانات، تكامل البيانات، وحوكمة البيانات.",
       "src": [
         { "file": "datascience-f34", "page": 2 },
         { "file": "datascience-f02", "page": 100 }
       ]
     },
     {
-      "text": "ترتيب مراحل النمذجة: المفاهيمي (عالي المستوى + فرق الأعمال) ← المنطقي (معرّفات فريدة ومصادر البيانات) ← المادي (الجداول وأنواع البيانات الفعلية).",
+      "text": "Order of Data Modeling phases: Conceptual (high-level + business teams) → Logical (unique identifiers & data sources) → Physical (actual tables & data types).",
+      "ar": "ترتيب مراحل النمذجة: المفاهيمي (عالي المستوى + فرق الأعمال) ← المنطقي (معرّفات فريدة ومصادر البيانات) ← المادي (الجداول وأنواع البيانات الفعلية).",
       "src": [
         { "file": "datascience-f34", "page": "4-5" },
         { "file": "datascience-f02", "page": "102-103" }
       ]
     },
     {
-      "text": "رموز ERD لا تخلط بينها: المستطيل = كيان (Entity)، البيضاوي = سمة (Attribute)، المعيّن = علاقة (Relationship).",
+      "text": "Do not confuse ERD symbols: Rectangle = Entity, Oval = Attribute, Diamond = Relationship.",
+      "ar": "رموز ERD لا تخلط بينها: المستطيل = كيان (Entity)، البيضاوي = سمة (Attribute)، المعيّن = علاقة (Relationship).",
       "src": [
         { "file": "datascience-f34", "page": 6 },
         { "file": "datascience-f02", "page": 104 }
       ]
     },
     {
-      "text": "تكامل البيانات لا يتطلّب دائماً التجميع المادي؛ فافتراضية البيانات (Virtualization) تتيح الوصول للمصادر دون نقلها مادياً.",
+      "text": "Data integration does not always require physical consolidation; Data Virtualization allows access across sources without physically moving data.",
+      "ar": "تكامل البيانات لا يتطلّب دائماً التجميع المادي؛ فافتراضية البيانات (Virtualization) تتيح الوصول للمصادر دون نقلها مادياً.",
       "src": [
         { "file": "datascience-f34", "page": "8, 15" },
         { "file": "datascience-f02", "page": "106, 113" }
       ]
     },
     {
-      "text": "أدوات ETL في مثال التجزئة: Apache NiFi وTalend وInformatica، أما حلول مستودعات البيانات فهي: Amazon Redshift وGoogle BigQuery.",
+      "text": "ETL tools in the retail example: Apache NiFi, Talend, and Informatica; Data Warehousing solutions: Amazon Redshift and Google BigQuery.",
+      "ar": "أدوات ETL في مثال التجزئة: Apache NiFi وTalend وInformatica، أما حلول مستودعات البيانات فهي: Amazon Redshift وGoogle BigQuery.",
       "src": [
         { "file": "datascience-f34", "page": 9 },
         { "file": "datascience-f02", "page": 107 }
       ]
     },
     {
-      "text": "الحوكمة الفعّالة تتطلّب تعاوناً شاملاً (قادة الأعمال، معماريو البيانات، علماء البيانات، متخصصو التقنية) وليس فريق تقنية المعلومات فقط.",
+      "text": "Effective governance requires holistic collaboration (business leaders, data architects, data scientists, IT professionals)—not just the IT team.",
+      "ar": "الحوكمة الفعّالة تتطلّب تعاوناً شاملاً (قادة الأعمال، معماريو البيانات، علماء البيانات، متخصصو التقنية) وليس فريق تقنية المعلومات فقط.",
       "src": [
         { "file": "datascience-f34", "page": 11 },
         { "file": "datascience-f02", "page": 109 }
@@ -544,8 +636,15 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "يُسمّى دمج البيانات من مصادر مختلفة في عرض موحّد بـ:",
+      "q": "Combining data from different sources into a unified view is called:",
+      "qAr": "يُسمّى دمج البيانات من مصادر مختلفة في عرض موحّد بـ:",
       "options": [
+        "Data Manipulation",
+        "Data Scrubbing",
+        "Data Integration",
+        "Data Modeling"
+      ],
+      "optionsAr": [
         "معالجة البيانات (Data Manipulation)",
         "تنظيف البيانات (Data Scrubbing)",
         "تكامل البيانات (Data Integration)",
@@ -553,11 +652,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "معالجة البيانات لا تعني تحديداً دمج المصادر في عرض موحّد.",
-        "1": "تنظيف البيانات يركّز على تصحيح الأخطاء وليس دمج المصادر.",
-        "3": "نمذجة البيانات تنشئ تمثيلاً مرئياً للهياكل والعلاقات."
+        "0": "Data manipulation does not specifically mean combining sources into a unified view.",
+        "1": "Data scrubbing focuses on correcting errors rather than merging sources.",
+        "3": "Data modeling creates a visual representation of structures and relationships."
       },
-      "explain": "تكامل البيانات (Data Integration) هو عملية دمج البيانات من مصادر مختلفة في عرض موحّد.",
+      "explain": "Data Integration is the process of combining data from different sources into a unified view.",
+      "explainAr": "تكامل البيانات (Data Integration) هو عملية دمج البيانات من مصادر مختلفة في عرض موحّد.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f39", "page": 5 },
@@ -569,8 +669,15 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ما المقصود بحوكمة البيانات (Data Governance)؟",
+      "q": "What is meant by Data Governance?",
+      "qAr": "ما المقصود بحوكمة البيانات (Data Governance)؟",
       "options": [
+        "Storing customer data only",
+        "A method for collecting customer emails",
+        "Policies and procedures that ensure data is accurate, consistent, and secure",
+        "Designing the actual database tables"
+      ],
+      "optionsAr": [
         "تخزين بيانات العملاء فقط",
         "طريقة لجمع رسائل البريد الإلكتروني للعملاء",
         "السياسات والإجراءات التي تضمن أن تكون البيانات دقيقة ومتسقة وآمنة",
@@ -578,11 +685,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "التخزين وحده لا يمثّل الحوكمة.",
-        "1": "جمع البريد الإلكتروني ليس حوكمة بيانات.",
-        "3": "تصميم الجداول الفعلية هو النموذج المادي ضمن نمذجة البيانات."
+        "0": "Storage alone does not constitute governance.",
+        "1": "Collecting emails is not data governance.",
+        "3": "Designing actual tables is the Physical Model within data modeling."
       },
-      "explain": "حوكمة البيانات هي السياسات والإجراءات التي تضمن دقة البيانات واتساقها وأمنها وتساعد في إدارة المخاطر والامتثال.",
+      "explain": "Data Governance consists of the policies and procedures that ensure data accuracy, consistency, and security, helping manage risk and compliance.",
+      "explainAr": "حوكمة البيانات هي السياسات والإجراءات التي تضمن دقة البيانات واتساقها وأمنها وتساعد في إدارة المخاطر والامتثال.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f39", "page": 5 },
@@ -594,8 +702,15 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "أي نوع من نماذج البيانات يوفّر نظرة عامة عالية المستوى (High-level view) للبيانات وعلاقاتها؟",
+      "q": "Which type of data model provides a high-level view of data and its relationships?",
+      "qAr": "أي نوع من نماذج البيانات يوفّر نظرة عامة عالية المستوى (High-level view) للبيانات وعلاقاتها؟",
       "options": [
+        "Physical",
+        "Logical",
+        "Conceptual",
+        "Statistical"
+      ],
+      "optionsAr": [
         "النموذج المادي (Physical)",
         "النموذج المنطقي (Logical)",
         "النموذج المفاهيمي (Conceptual)",
@@ -603,11 +718,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "النموذج المادي هو الأكثر تفصيلاً وتقنية (مخطط قاعدة البيانات الفعلي).",
-        "1": "النموذج المنطقي يفصّل الكيانات والسمات والمعرّفات الفريدة.",
-        "3": "النموذج الإحصائي ليس من أنواع نماذج البيانات الثلاثة هنا."
+        "0": "The Physical model is the most detailed and technical (actual database schema).",
+        "1": "The Logical model details entities, attributes, and unique identifiers.",
+        "3": "Statistical is not one of the three data model types covered here."
       },
-      "explain": "النموذج المفاهيمي (Conceptual Data Model) يعطي نظرة عامة عالية المستوى للبيانات وعلاقاتها دون تفاصيل تقنية.",
+      "explain": "A Conceptual Data Model provides a high-level view of data and its relationships without technical details.",
+      "explainAr": "النموذج المفاهيمي (Conceptual Data Model) يعطي نظرة عامة عالية المستوى للبيانات وعلاقاتها دون تفاصيل تقنية.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 3 },
@@ -619,8 +735,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "حسب مخطط «مراحل نمذجة البيانات»، أي مرحلة تنشئ معرّفات بيانات فريدة وتحدّد مصادر البيانات صراحةً؟",
+      "q": "According to the \"Phases of Data Modeling\" diagram, which phase establishes unique data identifiers and explicitly identifies data sources?",
+      "qAr": "حسب مخطط «مراحل نمذجة البيانات»، أي مرحلة تنشئ معرّفات بيانات فريدة وتحدّد مصادر البيانات صراحةً؟",
       "options": [
+        "Conceptual Model",
+        "Logical Model",
+        "Physical Model",
+        "Integration Model"
+      ],
+      "optionsAr": [
         "النموذج المفاهيمي",
         "النموذج المنطقي",
         "النموذج المادي",
@@ -628,11 +751,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "المفاهيمي يحدّد خصائص المكونات وعلاقات الأعمال بالتعاون مع فرق الأعمال.",
-        "2": "المادي يحدّد بنية تنفيذ قاعدة البيانات الفعلية.",
-        "3": "لا توجد مرحلة باسم نموذج التكامل في المخطط."
+        "0": "The Conceptual model defines component characteristics and business relationships with business teams.",
+        "2": "The Physical model defines the actual database implementation structure.",
+        "3": "There is no \"Integration Model\" phase in the diagram."
       },
-      "explain": "المرحلة الثانية (النموذج المنطقي — Logical Model) تنشئ معرّفات فريدة وتحدّد مصادر البيانات وتوفّر الإطار الموجّه للنموذج المادي.",
+      "explain": "Phase 2 (the Logical Model) establishes unique identifiers, explicitly identifies data sources, and provides the framework guiding the physical model.",
+      "explainAr": "المرحلة الثانية (النموذج المنطقي — Logical Model) تنشئ معرّفات فريدة وتحدّد مصادر البيانات وتوفّر الإطار الموجّه للنموذج المادي.",
       "origin": "quiz",
       "src": [
         { "file": "datascience-f18", "page": 6 },
@@ -644,8 +768,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "في مثال نظام المكتبة، ما نوع العلاقة بين العضو (Member) والإعارة (Loan)؟",
+      "q": "In the Library Management System example, what type of relationship exists between Member and Loan?",
+      "qAr": "في مثال نظام المكتبة، ما نوع العلاقة بين العضو (Member) والإعارة (Loan)؟",
       "options": [
+        "One-to-Many",
+        "One-to-One",
+        "Many-to-None",
+        "No relationship exists"
+      ],
+      "optionsAr": [
         "واحد إلى متعدد (One-to-Many)",
         "واحد إلى واحد (One-to-One)",
         "متعدد إلى لا شيء",
@@ -653,11 +784,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "العضو يمكنه استعارة أكثر من كتاب، لذا ليست واحد لواحد.",
-        "2": "لا يوجد نوع علاقة بهذا الاسم.",
-        "3": "ترتبط الإعارة بالعضو عبر المفتاح الأجنبي MemberID."
+        "1": "A member can borrow more than one book, so it is not one-to-one.",
+        "2": "No relationship type by this name exists.",
+        "3": "Loan links to Member via the MemberID foreign key."
       },
-      "explain": "يمكن للعضو الواحد استعارة عدة كتب، فتكون العلاقة بين Member وLoan علاقة واحد إلى متعدد (One-to-Many).",
+      "explain": "A single member can borrow multiple books, making the relationship between Member and Loan One-to-Many.",
+      "explainAr": "يمكن للعضو الواحد استعارة عدة كتب، فتكون العلاقة بين Member وLoan علاقة واحد إلى متعدد (One-to-Many).",
       "origin": "quiz",
       "src": [
         { "file": "datascience-f18", "page": 7 },
@@ -669,15 +801,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "أيٌّ مما يلي مذكور كأداة ETL في مثال تكامل بيانات مبيعات التجزئة؟",
+      "q": "Which of the following is mentioned as an ETL tool in the retail sales data integration example?",
+      "qAr": "أيٌّ مما يلي مذكور كأداة ETL في مثال تكامل بيانات مبيعات التجزئة؟",
       "options": ["Google BigQuery", "Amazon Redshift", "Talend", "Tableau"],
+      "optionsAr": ["Google BigQuery", "Amazon Redshift", "Talend", "Tableau"],
       "answer": 2,
       "whyWrong": {
-        "0": "Google BigQuery مذكور كحل لمستودع البيانات وليس أداة ETL.",
-        "1": "Amazon Redshift مذكور كحل لمستودع البيانات وليس أداة ETL.",
-        "3": "Tableau لم يُذكر كأداة ETL في المثال."
+        "0": "Google BigQuery is listed as a data warehousing solution, not an ETL tool.",
+        "1": "Amazon Redshift is listed as a data warehousing solution, not an ETL tool.",
+        "3": "Tableau is not listed as an ETL tool in the example."
       },
-      "explain": "أدوات ETL المذكورة في المثال هي Apache NiFi وTalend وInformatica.",
+      "explain": "The ETL tools mentioned in the example are Apache NiFi, Talend, and Informatica.",
+      "explainAr": "أدوات ETL المذكورة في المثال هي Apache NiFi وTalend وInformatica.",
       "origin": "quiz",
       "src": [
         { "file": "datascience-f18", "page": 7 },
@@ -689,15 +824,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "كل كم تُراجع أذونات الوصول في مثال حوكمة البيانات في مؤسسة الرعاية الصحية؟",
-      "options": ["كل أسبوع", "كل سنة", "أبداً", "كل ستة أشهر"],
+      "q": "How often are access permissions reviewed in the healthcare organization data governance example?",
+      "qAr": "كل كم تُراجع أذونات الوصول في مثال حوكمة البيانات في مؤسسة الرعاية الصحية؟",
+      "options": ["Every week", "Every year", "Never", "Every six months"],
+      "optionsAr": ["كل أسبوع", "كل سنة", "أبداً", "كل ستة أشهر"],
       "answer": 3,
       "whyWrong": {
-        "0": "لم تذكر السياسة مراجعة أسبوعية.",
-        "1": "المراجعة ليست سنوية بل نصف سنوية.",
-        "2": "المراجعة الدورية بند إلزامي في السياسة."
+        "0": "The policy does not specify weekly reviews.",
+        "1": "Reviews are semi-annual, not annual.",
+        "2": "Periodic review is a mandatory provision of the policy."
       },
-      "explain": "تنص سياسة الوصول في مثال الرعاية الصحية على إجراء مراجعات دورية لأذونات الوصول كل ستة أشهر (Every six months).",
+      "explain": "The access policy in the healthcare example requires periodic reviews of access permissions every six months.",
+      "explainAr": "تنص سياسة الوصول في مثال الرعاية الصحية على إجراء مراجعات دورية لأذونات الوصول كل ستة أشهر (Every six months).",
       "origin": "quiz",
       "src": [
         { "file": "datascience-f18", "page": 8 },
@@ -709,10 +847,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "تساعد نمذجة البيانات (Data Modeling) المؤسسات على فهم هياكل بياناتها بشكل أفضل.",
+      "q": "Data Modeling helps organizations better understand their data structures.",
+      "qAr": "تساعد نمذجة البيانات (Data Modeling) المؤسسات على فهم هياكل بياناتها بشكل أفضل.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة؛ إذ تنشئ نمذجة البيانات تمثيلاً مرئياً لهياكل البيانات وعلاقاتها مما يتيح فهماً أفضل وقرارات مستنيرة.",
-      "explain": "ورد هذا السؤال في اختبار منتصف الفصل (Midterm): نمذجة البيانات تساعد المؤسسات على فهم هياكل بياناتها وإدارتها.",
+      "whyWrong": "This statement is true; data modeling creates a visual representation of data structures and relationships for better understanding and informed decisions.",
+      "explain": "This question appeared on the Midterm exam: data modeling helps organizations understand and manage their data structures.",
+      "explainAr": "ورد هذا السؤال في اختبار منتصف الفصل (Midterm): نمذجة البيانات تساعد المؤسسات على فهم هياكل بياناتها وإدارتها.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 1 },
@@ -724,10 +864,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "تضمن حوكمة البيانات أن تكون البيانات غير دقيقة وغير متسقة.",
+      "q": "Data governance ensures that data is inaccurate and inconsistent.",
+      "qAr": "تضمن حوكمة البيانات أن تكون البيانات غير دقيقة وغير متسقة.",
       "answer": false,
-      "whyWrong": "العكس تماماً؛ حوكمة البيانات تضمن أن تكون البيانات دقيقة ومتسقة وآمنة وموثوقة.",
-      "explain": "تهدف حوكمة البيانات إلى ضمان الدقة والاتساق والأمان والامتثال للوائح.",
+      "whyWrong": "The exact opposite is true; data governance ensures data is accurate, consistent, secure, and trustworthy.",
+      "explain": "Data governance aims to guarantee accuracy, consistency, security, and regulatory compliance.",
+      "explainAr": "تهدف حوكمة البيانات إلى ضمان الدقة والاتساق والأمان والامتثال للوائح.",
       "origin": "exam",
       "src": [
         { "file": "datascience-f01", "page": 1 },
@@ -739,10 +881,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "يتطلّب تكامل البيانات دائماً دمج جميع مصادر البيانات مادياً في مستودع واحد.",
+      "q": "Data integration always requires physically consolidating all data sources into a single repository.",
+      "qAr": "يتطلّب تكامل البيانات دائماً دمج جميع مصادر البيانات مادياً في مستودع واحد.",
       "answer": false,
-      "whyWrong": "كلمة «دائماً» خاطئة؛ لأن افتراضية البيانات (Data Virtualization) تتيح الوصول للبيانات من مصادر متعددة دون تجميع مادي.",
-      "explain": "من أسئلة الفصل: التجميع المادي (Consolidation) هو أحد أنواع التكامل فقط، بينما تتيح الافتراضية الوصول دون دمج مادي.",
+      "whyWrong": "The word \"always\" makes this false, because Data Virtualization enables access to data from multiple sources without physical consolidation.",
+      "explain": "Physical consolidation is only one type of integration; Data Virtualization allows real-time access without physical merging.",
+      "explainAr": "من أسئلة الفصل: التجميع المادي (Consolidation) هو أحد أنواع التكامل فقط، بينما تتيح الافتراضية الوصول دون دمج مادي.",
       "src": [
         { "file": "datascience-f34", "page": 15 },
         { "file": "datascience-f02", "page": 113 }
@@ -753,9 +897,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "recall",
-      "q": "في مثال نظام المكتبة، يحتوي كيان الإعارة (Loan) على `BookID` و`MemberID` بوصفهما ____ للربط مع كياني الكتاب والعضو.",
-      "answers": ["مفاتيح أجنبية", "مفتاح أجنبي", "Foreign Key", "Foreign Keys"],
-      "explain": "المفتاح الأجنبي (Foreign Key) في كيان Loan يربط سجل الإعارة بالمفتاح الأساسي في جدولي Book وMember.",
+      "q": "In the Library Management System example, the `Loan` entity contains `BookID` and `MemberID` as ____ to link to the `Book` and `Member` entities.",
+      "qAr": "في مثال نظام المكتبة، يحتوي كيان الإعارة (Loan) على `BookID` و`MemberID` بوصفهما ____ للربط مع كياني الكتاب والعضو.",
+      "answers": ["Foreign Keys", "foreign keys", "Foreign Key", "foreign key", "FK", "FKs"],
+      "explain": "A Foreign Key in the Loan entity links a loan record to the Primary Key in the Book and Member tables.",
+      "explainAr": "المفتاح الأجنبي (Foreign Key) في كيان Loan يربط سجل الإعارة بالمفتاح الأساسي في جدولي Book وMember.",
       "src": [
         { "file": "datascience-f34", "page": 6 },
         { "file": "datascience-f02", "page": 104 }
@@ -766,14 +912,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "صل بين كل شكل في مخطط ERD أو نوع تكامل وما يمثّله:",
+      "q": "Match each ERD shape or integration type with what it represents:",
+      "qAr": "صل بين كل شكل في مخطط ERD أو نوع تكامل وما يمثّله:",
       "pairs": [
-        { "left": "المستطيلات (Rectangles) في ERD", "right": "تمثّل الكيانات (Entities)" },
-        { "left": "المعيّنات (Diamonds) في ERD", "right": "تمثّل العلاقات (Relationships)" },
-        { "left": "تكامل التطبيقات (Application Integration)", "right": "ربط تطبيقات مختلفة لمشاركة البيانات" },
-        { "left": "تجميع البيانات (Data Consolidation)", "right": "دمج البيانات من مصادر متعددة في مستودع واحد" }
+        { "left": "Rectangles in an ERD", "right": "Represent Entities" },
+        { "left": "Diamonds in an ERD", "right": "Represent Relationships" },
+        { "left": "Application Integration", "right": "Connecting different applications to share data" },
+        { "left": "Data Consolidation", "right": "Combining data from multiple sources into a single repository" }
       ],
-      "explain": "في ERD المستطيل للكيان والمعيّن للعلاقة؛ وفي التكامل ربط التطبيقات هو Application Integration والدمج في مستودع واحد هو Consolidation.",
+      "explain": "In an ERD, rectangles represent entities and diamonds represent relationships; in integration, linking apps is Application Integration and merging into one repository is Data Consolidation.",
+      "explainAr": "في ERD المستطيل للكيان والمعيّن للعلاقة؛ وفي التكامل ربط التطبيقات هو Application Integration والدمج في مستودع واحد هو Consolidation.",
       "src": [
         { "file": "datascience-f34", "page": "6, 8" },
         { "file": "datascience-f02", "page": "104, 106" }
@@ -784,13 +932,15 @@
       "type": "order",
       "difficulty": 1,
       "skill": "recall",
-      "q": "رتّب خطوات تكامل البيانات بطريقة ETL بالترتيب الصحيح:",
+      "q": "Order the steps of ETL data integration in the correct sequence:",
+      "qAr": "رتّب خطوات تكامل البيانات بطريقة ETL بالترتيب الصحيح:",
       "items": [
-        "الاستخراج (Extract): سحب البيانات من كل نظام مصدر",
-        "التحويل (Transform): تنظيف البيانات وتنسيقها لضمان الاتساق",
-        "التحميل (Load): تحميل البيانات المدمجة في مستودع بيانات أو قاعدة بيانات مركزية"
+        "Extract: Pull data from each source system",
+        "Transform: Clean and format data to ensure consistency",
+        "Load: Load integrated data into a central data warehouse or database"
       ],
-      "explain": "ترتيب ETL هو: Extract (استخراج) ← Transform (تحويل وتنظيف) ← Load (تحميل).",
+      "explain": "The ETL sequence is: Extract → Transform → Load.",
+      "explainAr": "ترتيب ETL هو: Extract (استخراج) ← Transform (تحويل وتنظيف) ← Load (تحميل).",
       "src": [
         { "file": "datascience-f34", "page": 9 },
         { "file": "datascience-f02", "page": 107 }
@@ -801,10 +951,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "applied",
-      "q": "اذكر المصادر الثلاثة التي تم دمجها في مثال تكامل بيانات مبيعات التجزئة، وما الأهداف الثلاثة من دمجها؟",
-      "answer": "المصادر الثلاثة هي: (1) نظام نقاط البيع (POS)، (2) نظام إدارة المخزون (Inventory Management)، (3) نظام إدارة علاقات العملاء (CRM). والأهداف الثلاثة هي: تحليل أداء المبيعات، متابعة مستويات المخزون، وفهم أنماط شراء العملاء.",
-      "keywords": ["POS", "نقاط البيع", "المخزون", "CRM", "أداء المبيعات", "أنماط شراء العملاء"],
-      "explain": "دمج بيانات POS والمخزون وCRM يمنح متجر التجزئة عرضاً موحّداً لتحليل المبيعات والمخزون وسلوك العملاء.",
+      "q": "List the three data sources integrated in the retail sales example and the three goals of integrating them.",
+      "qAr": "اذكر المصادر الثلاثة التي تم دمجها في مثال تكامل بيانات مبيعات التجزئة، وما الأهداف الثلاثة من دمجها؟",
+      "answer": "The three sources are: (1) Point of Sale (POS) system, (2) Inventory Management system, and (3) Customer Relationship Management (CRM) system. The three goals are: analyzing sales performance, monitoring stock levels, and understanding customer buying patterns.",
+      "answerAr": "المصادر الثلاثة هي: (1) نظام نقاط البيع (POS)، (2) نظام إدارة المخزون (Inventory Management)، (3) نظام إدارة علاقات العملاء (CRM). والأهداف الثلاثة هي: تحليل أداء المبيعات، متابعة مستويات المخزون، وفهم أنماط شراء العملاء.",
+      "keywords": ["POS", "Inventory", "CRM", "sales performance", "stock levels", "buying patterns"],
+      "explain": "Integrating POS, Inventory, and CRM data gives a retailer a unified view to analyze sales, inventory, and customer behavior.",
+      "explainAr": "دمج بيانات POS والمخزون وCRM يمنح متجر التجزئة عرضاً موحّداً لتحليل المبيعات والمخزون وسلوك العملاء.",
       "src": [
         { "file": "datascience-f34", "page": 9 },
         { "file": "datascience-f02", "page": 107 }

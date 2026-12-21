@@ -1,18 +1,21 @@
 {
   "id": "l02",
   "subjectId": "datascience",
-  "title": "مقدمة في علم البيانات - المحاضرة 2",
+  "title": "Lecture 2: Introduction to Data Science",
+  "ar": "مقدمة في علم البيانات - المحاضرة 2",
   "intro": [
     {
       "type": "p",
-      "text": "تقدّم هذه المحاضرة مدخلاً شاملاً إلى **علم البيانات (Data Science)**: تعريفه وعناصره الثلاثة، وأهميته في قطاع الأعمال، والفرق الجوهري بينه وبين **ذكاء الأعمال (Business Intelligence - BI)**، بالإضافة إلى المهارات التقنية والناعمة المطلوبة لعالِم البيانات، ومكونات علم البيانات، وأبرز أدواته ولغاته.",
+      "text": "This lecture provides a comprehensive introduction to **Data Science**: its definition and three core pillars, its importance in business, the key differences between Data Science and **Business Intelligence (BI)**, the technical and soft skills required of a data scientist, the main components of data science, and its primary tools and programming languages.",
+      "ar": "تقدّم هذه المحاضرة مدخلاً شاملاً إلى **علم البيانات (Data Science)**: تعريفه وعناصره الثلاثة، وأهميته في قطاع الأعمال، والفرق الجوهري بينه وبين **ذكاء الأعمال (Business Intelligence - BI)**، بالإضافة إلى المهارات التقنية والناعمة المطلوبة لعالِم البيانات، ومكونات علم البيانات، وأبرز أدواته ولغاته.",
       "src": { "file": "datascience-f14", "page": 4 }
     },
     {
       "type": "note",
       "variant": "exam",
-      "title": "نقاط عالية التكرار في الاختبارات",
-      "text": "وردت في اختبارات الميد والكويزات أسئلة مباشرة حول: العناصر الثلاثة لعلم البيانات (التحليل الإحصائي، البرمجة، خبرة المجال)، والفرق بين **BI** (بيانات تاريخية) و**علم البيانات** (التنبؤ بالمستقبل)، ولغة **Python** كأكثر اللغات شيوعاً، والفرق بين **SAS** (مملوكة) و**Python/R** (مفتوحة المصدر)، واختصار **ETL**.",
+      "title": "High-Frequency Exam Topics",
+      "text": "Midterms and quizzes directly test: the three pillars of data science (statistical analysis, programming, domain expertise), the difference between **BI** (historical data) and **Data Science** (predicting the future), **Python** as a widely used language, the distinction between **SAS** (proprietary) and **Python/R** (open source), and the **ETL** acronym.",
+      "ar": "وردت في اختبارات الميد والكويزات أسئلة مباشرة حول: العناصر الثلاثة لعلم البيانات (التحليل الإحصائي، البرمجة، خبرة المجال)، والفرق بين **BI** (بيانات تاريخية) و**علم البيانات** (التنبؤ بالمستقبل)، ولغة **Python** كأكثر اللغات شيوعاً، والفرق بين **SAS** (مملوكة) و**Python/R** (مفتوحة المصدر)، واختصار **ETL**.",
       "src": [
         { "file": "datascience-f39", "page": 1 },
         { "file": "datascience-f39", "page": 4 },
@@ -23,19 +26,23 @@
   "sections": [
     {
       "id": "s1",
-      "title": "ما هو علم البيانات؟ وأهميته في الأعمال",
+      "title": "What Is Data Science? and Its Importance in Business",
+      "ar": "ما هو علم البيانات؟ وأهميته في الأعمال",
       "blocks": [
         {
           "type": "def",
-          "term": "علم البيانات (Data Science)",
-          "text": "مجال دراسي يجمع بين **التحليل الإحصائي (Statistical Analysis)**، و**البرمجة (Programming)**، و**الخبرة في المجال (Domain Expertise)** لاستخلاص الرؤى (Extract Insights) من البيانات.",
+          "term": "Data Science",
+          "text": "A field of study that combines **statistical analysis**, **programming**, and **domain expertise** to **extract insights** from data.",
+          "ar": "مجال دراسي يجمع بين **التحليل الإحصائي (Statistical Analysis)**، و**البرمجة (Programming)**، و**الخبرة في المجال (Domain Expertise)** لاستخلاص الرؤى (Extract Insights) من البيانات.",
           "src": { "file": "datascience-f14", "page": 6 }
         },
         {
           "type": "example",
-          "title": "تشبيه علم البيانات بقصة المحقق (Detective Story)",
-          "text": "بعبارات أبسط، يشبه علم البيانات قصة محقق نستخدم فيها البيانات كأدلّة (Clues).",
-          "explain": "كما يربط المحقق الأدلّة لكشف الحقيقة، يستخدم عالِم البيانات البيانات كأدلّة لاكتشاف الأنماط (Patterns) والاتجاهات (Trends) والعلاقات (Relationships) التي تساعدنا على اتخاذ قرارات أفضل.",
+          "title": "The Detective Story Analogy",
+          "text": "In simpler terms, data science is like a detective story where we use data as **clues**.",
+          "ar": "بعبارات أبسط، يشبه علم البيانات قصة محقق نستخدم فيها البيانات كأدلّة (Clues).",
+          "explain": "Just as a detective connects clues to uncover the truth, a data scientist uses data as clues to uncover **patterns**, **trends**, and **relationships** that help us make better decisions.",
+          "explainAr": "كما يربط المحقق الأدلّة لكشف الحقيقة، يستخدم عالِم البيانات البيانات كأدلّة لاكتشاف الأنماط (Patterns) والاتجاهات (Trends) والعلاقات (Relationships) التي تساعدنا على اتخاذ قرارات أفضل.",
           "src": [
             { "file": "datascience-f14", "page": 6 },
             { "file": "datascience-f31", "page": 1 }
@@ -44,6 +51,11 @@
         {
           "type": "list",
           "items": [
+            "**Make better decisions.**",
+            "**Improve operations.**",
+            "**Ultimately increase their bottom line.**"
+          ],
+          "itemsAr": [
             "**اتخاذ قرارات أفضل (Make Better Decisions).**",
             "**تحسين العمليات (Improve Operations).**",
             "**زيادة صافي الأرباح في النهاية (Ultimately Increase Their Bottom Line).**"
@@ -52,9 +64,13 @@
         },
         {
           "type": "table",
-          "caption": "أمثلة تطبيق علم البيانات في قطاع البيع بالتجزئة (Retail Industry)",
-          "headers": ["الشركة", "التقنية المستخدمة", "هدف التطبيق"],
+          "caption": "Examples of Data Science in the Retail Industry",
+          "headers": ["Company", "Technology Used", "Application Goal"],
           "rows": [
+            ["**Amazon**", "Machine learning algorithms", "Recommending products to customers based on their browsing and purchase history."],
+            ["**Walmart**", "Predictive analytics", "Forecasting demand and optimizing inventory levels."]
+          ],
+          "rowsAr": [
             ["**أمازون (Amazon)**", "خوارزميات التعلم الآلي (Machine Learning Algorithms)", "اقتراح وتوصية المنتجات للعملاء بناءً على سجل التصفح والشراء (Browsing & Purchase History)."],
             ["**وولمارت (Walmart)**", "التحليلات التنبؤية (Predictive Analytics)", "التنبؤ بالطلب (Forecast Demand) وتحسين مستويات المخزون (Optimize Inventory Levels)."]
           ],
@@ -63,8 +79,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "تأكيد من اختبارات الميد",
-          "text": "جاء في ميد الطلاب (س1) وميد الطالبات (س1) سؤال صح/خطأ مباشر حول تعريف علم البيانات بأنه يجمع بين التحليل الإحصائي والبرمجة وخبرة المجال، كما جاء في ميد الطالبات (س11) أن تركيز علم البيانات هو **استخلاص الرؤى (Extracting Insights)**.",
+          "title": "Confirmed on Midterm Exams",
+          "text": "Both the male midterm (Q1) and female midterm (Q1) included a direct True/False question defining data science as combining statistical analysis, programming, and domain expertise; the female midterm (Q11) also tested that data science focuses on **extracting insights**.",
+          "ar": "جاء في ميد الطلاب (س1) وميد الطالبات (س1) سؤال صح/خطأ مباشر حول تعريف علم البيانات بأنه يجمع بين التحليل الإحصائي والبرمجة وخبرة المجال، كما جاء في ميد الطالبات (س11) أن تركيز علم البيانات هو **استخلاص الرؤى (Extracting Insights)**.",
           "src": [
             { "file": "datascience-f39", "page": 1 },
             { "file": "datascience-f01", "page": 1 },
@@ -78,10 +95,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "يجمع علم البيانات بين التحليل الإحصائي والبرمجة والخبرة في المجال لاستخلاص الرؤى من البيانات.",
+          "q": "Data science combines statistical analysis, programming, and domain expertise to extract insights from data.",
+          "qAr": "يجمع علم البيانات بين التحليل الإحصائي والبرمجة والخبرة في المجال لاستخلاص الرؤى من البيانات.",
           "answer": true,
-          "whyWrong": "هذا هو التعريف الأساسي لعلم البيانات في المحاضرة الثانية.",
-          "explain": "العبارة صحيحة؛ فالعناصر الثلاثة الأساسية لعلم البيانات هي التحليل الإحصائي والبرمجة والخبرة في المجال.",
+          "whyWrong": "This is the core definition of data science in Lecture 2.",
+          "explain": "True. The three core pillars of data science are statistical analysis, programming, and domain expertise.",
+          "explainAr": "العبارة صحيحة؛ فالعناصر الثلاثة الأساسية لعلم البيانات هي التحليل الإحصائي والبرمجة والخبرة في المجال.",
           "src": { "file": "datascience-f14", "page": 6 }
         },
         {
@@ -89,8 +108,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "كيف تستخدم شركة وولمارت (Walmart) التحليلات التنبؤية حسب المحاضرة؟",
+          "q": "According to the lecture, how does Walmart use predictive analytics?",
+          "qAr": "كيف تستخدم شركة وولمارت (Walmart) التحليلات التنبؤية حسب المحاضرة؟",
           "options": [
+            "To forecast demand and optimize inventory levels",
+            "To recommend movies to viewers",
+            "To track basketball players' movements",
+            "To develop operating systems"
+          ],
+          "optionsAr": [
             "للتنبؤ بالطلب وتحسين مستويات المخزون",
             "لاقتراح الأفلام للمشاهدين",
             "لتتبع تحركات اللاعبين",
@@ -98,45 +124,53 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "اقتراح الأفلام ليس مثال وولمارت.",
-            "2": "تتبع اللاعبين مثال على الرياضة من المحاضرة الأولى.",
-            "3": "وولمارت شركة بيع بالتجزئة وتستخدمها للمخزون والطلب."
+            "1": "Movie recommendations are not the Walmart example.",
+            "2": "Tracking players is the sports example from Lecture 1.",
+            "3": "Walmart is a retail company using analytics for demand and inventory."
           },
-          "explain": "تستخدم وولمارت التحليلات التنبؤية لتوقع الطلب وتحسين مستويات المخزون، بينما تستخدم أمازون التعلم الآلي لتوصية المنتجات.",
+          "explain": "Walmart uses predictive analytics to forecast demand and optimize inventory levels, while Amazon uses machine learning for product recommendations.",
+          "explainAr": "تستخدم وولمارت التحليلات التنبؤية لتوقع الطلب وتحسين مستويات المخزون، بينما تستخدم أمازون التعلم الآلي لتوصية المنتجات.",
           "src": { "file": "datascience-f14", "page": 8 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "ذكاء الأعمال (BI) مقابل علم البيانات",
+      "title": "Business Intelligence (BI) vs. Data Science",
+      "ar": "ذكاء الأعمال (BI) مقابل علم البيانات",
       "blocks": [
         {
           "type": "p",
-          "text": "ذكاء الأعمال (**Business Intelligence - BI**) وعلم البيانات مجالان **مرتبطان ولكنهما مختلفان (Related but Distinct)**. فمع أن كليهما يتعامل مع البيانات لاستخلاص الرؤى، إلا أنهما يختلفان في **التركيز (Focus)** و**الأساليب (Methods)**.",
+          "text": "**Business Intelligence (BI)** and Data Science are **related but distinct** fields. While both work with data to extract insights, they differ in their **focus** and **methods**.",
+          "ar": "ذكاء الأعمال (**Business Intelligence - BI**) وعلم البيانات مجالان **مرتبطان ولكنهما مختلفان (Related but Distinct)**. فمع أن كليهما يتعامل مع البيانات لاستخلاص الرؤى، إلا أنهما يختلفان في **التركيز (Focus)** و**الأساليب (Methods)**.",
           "src": { "file": "datascience-f14", "page": 10 }
         },
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "المقارنة بين ذكاء الأعمال (BI) وعلم البيانات (Data Science)",
-          "columns": ["ذكاء الأعمال (BI)", "علم البيانات (Data Science)"],
+          "title": "Comparison Between Business Intelligence (BI) and Data Science",
+          "titleAr": "المقارنة بين ذكاء الأعمال (BI) وعلم البيانات (Data Science)",
+          "columns": ["Business Intelligence (BI)", "Data Science"],
           "rows": [
             {
-              "label": "التركيز الزمني",
-              "cells": ["تحليل البيانات السابقة/التاريخية (Past Data)", "دمج البيانات التاريخية مع معلومات أخرى والتنبؤ بالمستقبل"]
+              "label": "Time Focus",
+              "cells": ["Analyzing past/historical data", "Combining historical data with other information to predict the future"],
+              "ar": "التركيز الزمني: تحليل البيانات السابقة/التاريخية مقابل دمج البيانات التاريخية مع معلومات أخرى والتنبؤ بالمستقبل"
             },
             {
-              "label": "الأساليب",
-              "cells": ["اكتشاف الاتجاهات والأنماط السابقة لدعم القرارات", "تقنيات إحصائية متقدمة وخوارزميات التعلم الآلي لبناء نماذج تنبؤية"]
+              "label": "Methods",
+              "cells": ["Identifying past trends and patterns to inform decisions", "Advanced statistical techniques and machine learning algorithms to build predictive models"],
+              "ar": "الأساليب: اكتشاف الاتجاهات والأنماط السابقة لدعم القرارات مقابل تقنيات إحصائية متقدمة وخوارزميات التعلم الآلي لبناء نماذج تنبؤية"
             },
             {
-              "label": "الأدوات واللغات",
-              "cells": ["لوحات المعلومات (Dashboards) والتقارير (Reports) لإيصال الرؤى لأصحاب المصلحة", "لغات البرمجة مثل Python و R للتحليل وبناء النماذج"]
+              "label": "Tools & Languages",
+              "cells": ["Dashboards and reports to communicate insights to stakeholders", "Programming languages such as Python and R for analysis and modeling"],
+              "ar": "الأدوات واللغات: لوحات المعلومات والتقارير لإيصال الرؤى لأصحاب المصلحة مقابل لغات البرمجة مثل Python و R للتحليل وبناء النماذج"
             },
             {
-              "label": "طبيعة البيانات",
-              "cells": ["بيانات تاريخية غالباً منظمة", "مجموعات بيانات كبيرة ومعقدة (Large, Complex Datasets)"]
+              "label": "Data Nature",
+              "cells": ["Historical, mostly structured data", "Large, complex datasets"],
+              "ar": "طبيعة البيانات: بيانات تاريخية غالباً منظمة مقابل مجموعات بيانات كبيرة ومعقدة"
             }
           ],
           "src": [
@@ -146,9 +180,16 @@
         },
         {
           "type": "table",
-          "caption": "تفصيل مخطط فِن (Venn Diagram) بين ذكاء الأعمال وعلم البيانات",
-          "headers": ["خاص بذكاء الأعمال (BI) فقط", "مشترك بينهما", "خاص بعلم البيانات (DS) فقط"],
+          "caption": "Venn Diagram Breakdown: Business Intelligence vs. Data Science",
+          "headers": ["BI Only", "Shared Between Both", "Data Science Only"],
           "rows": [
+            [
+              "Knowledge management, canned reporting, dashboards, self-service, reporting packages.",
+              "Data analysis, data visualization, data integration, data transformation, data quality.",
+              "Prediction, forecasting, simulation, optimization, statistics, algorithms, big data."
+            ]
+          ],
+          "rowsAr": [
             [
               "إدارة المعرفة، التقارير الجاهزة (Canned Reporting)، لوحات المعلومات (Dashboards)، الخدمة الذاتية (Self-service)، حزم التقارير.",
               "تحليل البيانات، تصوير البيانات، دمج البيانات، تحويل البيانات، جودة البيانات.",
@@ -160,8 +201,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "سؤال مكرر في الميد وأسئلة الفصل",
-          "text": "سُئل في اختبار ميد الطلاب (س12): «ما الفرق الرئيسي بين ذكاء الأعمال وعلم البيانات؟» والإجابة الصحيحة: **يركّز ذكاء الأعمال (BI) على البيانات التاريخية، بينما يركّز علم البيانات على التنبؤ بالنتائج المستقبلية**.",
+          "title": "Recurring Midterm & Chapter Question",
+          "text": "Male Midterm (Q12) asked: \"What is the main difference between Business Intelligence and Data Science?\" Correct answer: **BI focuses on historical data, while Data Science focuses on predicting future outcomes**.",
+          "ar": "سُئل في اختبار ميد الطلاب (س12): «ما الفرق الرئيسي بين ذكاء الأعمال وعلم البيانات؟» والإجابة الصحيحة: **يركّز ذكاء الأعمال (BI) على البيانات التاريخية، بينما يركّز علم البيانات على التنبؤ بالنتائج المستقبلية**.",
           "src": { "file": "datascience-f39", "page": 4 }
         }
       ],
@@ -171,15 +213,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "أي الأدوات تُستخدم عادةً في ذكاء الأعمال (BI) لتصوير البيانات وإيصال الرؤى لأصحاب المصلحة؟",
-          "options": ["لوحات المعلومات والتقارير (Dashboards and Reports)", "المترجمات ومصححات الأخطاء", "الموجهات والمحولات", "بناء النماذج التنبؤية فقط"],
+          "q": "Which tools are typically used in Business Intelligence (BI) to visualize data and communicate insights to stakeholders?",
+          "qAr": "أي الأدوات تُستخدم عادةً في ذكاء الأعمال (BI) لتصوير البيانات وإيصال الرؤى لأصحاب المصلحة؟",
+          "options": ["Dashboards and Reports", "Compilers and debuggers", "Routers and switches", "Building predictive models only"],
+          "optionsAr": ["لوحات المعلومات والتقارير (Dashboards and Reports)", "المترجمات ومصححات الأخطاء", "الموجهات والمحولات", "بناء النماذج التنبؤية فقط"],
           "answer": 0,
           "whyWrong": {
-            "1": "المترجمات أدوات برمجة عامة وليست أدوات BI.",
-            "2": "الموجهات معدات شبكات.",
-            "3": "النماذج التنبؤية من اختصاص علم البيانات لا BI."
+            "1": "Compilers are general software development tools, not BI tools.",
+            "2": "Routers and switches are networking hardware.",
+            "3": "Predictive models are the domain of Data Science, not BI."
           },
-          "explain": "يعتمد ذكاء الأعمال غالباً على لوحات المعلومات (Dashboards) والتقارير (Reports) لعرض البيانات وإيصال الرؤى لأصحاب المصلحة.",
+          "explain": "Business Intelligence relies primarily on dashboards and reports to visualize data and communicate insights to stakeholders.",
+          "explainAr": "يعتمد ذكاء الأعمال غالباً على لوحات المعلومات (Dashboards) والتقارير (Reports) لعرض البيانات وإيصال الرؤى لأصحاب المصلحة.",
           "src": { "file": "datascience-f14", "page": 10 }
         },
         {
@@ -187,27 +232,36 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "يركّز ذكاء الأعمال (BI) بشكل أساسي على بناء النماذج التنبؤية باستخدام التعلم الآلي.",
+          "q": "Business Intelligence (BI) focuses primarily on building predictive models using machine learning.",
+          "qAr": "يركّز ذكاء الأعمال (BI) بشكل أساسي على بناء النماذج التنبؤية باستخدام التعلم الآلي.",
           "answer": false,
-          "whyWrong": "بناء النماذج التنبؤية بتعلم الآلة هو تركيز علم البيانات، بينما يركز BI على تحليل البيانات التاريخية.",
-          "explain": "العبارة خاطئة؛ إذ يهتم ذكاء الأعمال بتحليل البيانات السابقة لاكتشاف الأنماط والاتجاهات، أما النماذج التنبؤية فهي محور علم البيانات.",
+          "whyWrong": "Building predictive models with machine learning is the focus of Data Science, whereas BI focuses on analyzing historical data.",
+          "explain": "False. BI focuses on analyzing past data to identify trends and patterns, while predictive modeling is central to Data Science.",
+          "explainAr": "العبارة خاطئة؛ إذ يهتم ذكاء الأعمال بتحليل البيانات السابقة لاكتشاف الأنماط والاتجاهات، أما النماذج التنبؤية فهي محور علم البيانات.",
           "src": { "file": "datascience-f14", "page": 10 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "متطلبات عالم البيانات ومكونات علم البيانات",
+      "title": "Data Scientist Prerequisites and Data Science Components",
+      "ar": "متطلبات عالم البيانات ومكونات علم البيانات",
       "blocks": [
         {
           "type": "h",
-          "text": "المتطلبات الأساسية لعالم البيانات (Prerequisites)"
+          "text": "Core Prerequisites for a Data Scientist",
+          "ar": "المتطلبات الأساسية لعالم البيانات (Prerequisites)"
         },
         {
           "type": "table",
-          "caption": "المهارات التقنية (Technical Skills) مقابل المهارات الناعمة (Soft Skills)",
-          "headers": ["المهارات التقنية (Technical Skills)", "المهارات الناعمة / الشخصية (Soft Skills)"],
+          "caption": "Technical Skills vs. Soft Skills",
+          "headers": ["Technical Skills", "Soft Skills"],
           "rows": [
+            ["Strong foundation in **mathematics and statistics** (first and foremost, considered the backbone of data science).", "**Strong communication skills** (verbal and written) and the ability to work collaboratively in a team."],
+            ["Good understanding of programming languages such as **Python** and **R** (commonly used in data analysis and machine learning).", "**Curiosity and creativity**, a passion for solving complex problems, and a willingness to learn new things."],
+            ["Solid understanding of **data structures and algorithms** and experience with **database management systems (DBMS)**.", "**Deep understanding of the business domain** to ask the right questions and make informed decisions based on analysis."]
+          ],
+          "rowsAr": [
             ["أساس قوي في **الرياضيات والإحصاء** (تُعد أولاً وقبل كل شيء العمود الفقري لعلم البيانات).", "**مهارات تواصل قوية** (شفهياً وكتابياً) والقدرة على العمل التعاوني ضمن فريق."],
             ["فهم جيد للغات البرمجة مثل **Python** و**R** (الشائعة في تحليل البيانات وتعلم الآلة).", "**الفضول والإبداع (Curiosity & Creativity)** والشغف بحل المشكلات المعقدة والرغبة في تعلم الجديد."],
             ["إلمام متين بـ **هياكل البيانات والخوارزميات (Data Structures & Algorithms)** وخبرة في **أنظمة إدارة قواعد البيانات (DBMS)**.", "**فهم عميق لمجال العمل (Business Domain)** لطرح الأسئلة الصحيحة واتخاذ قرارات مستنيرة بناءً على التحليل."]
@@ -219,24 +273,29 @@
         },
         {
           "type": "h",
-          "text": "المكونات الثلاثة الرئيسية لعلم البيانات (Components)"
+          "text": "The Three Main Components of Data Science",
+          "ar": "المكونات الثلاثة الرئيسية لعلم البيانات (Components)"
         },
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "المكونات الرئيسية لعلم البيانات",
+          "title": "Main Components of Data Science",
+          "titleAr": "المكونات الرئيسية لعلم البيانات",
           "items": [
             {
-              "label": "1. التعلم الآلي (Machine Learning)",
-              "detail": "يُعد العمود الفقري لعلم البيانات؛ ويتطلب تعلّم أساسيات الإحصاء لتصميم خوارزميات التعلم."
+              "label": "1. Machine Learning",
+              "detail": "Considered the backbone of data science; requires learning the fundamentals of statistics to design learning algorithms.",
+              "ar": "1. التعلم الآلي (Machine Learning): يُعد العمود الفقري لعلم البيانات؛ ويتطلب تعلّم أساسيات الإحصاء لتصميم خوارزميات التعلم."
             },
             {
-              "label": "2. النمذجة (Modeling)",
-              "detail": "تُعد جزءاً من التعلم الآلي إلى حد ما، وتتطلب القدرة على تحديد الخوارزميات الأنسب لحل المشكلة، واختيار النموذج المناسب، ومعرفة كيفية تدريبه."
+              "label": "2. Modeling",
+              "detail": "Part of machine learning to some extent; requires identifying which algorithms are best suited to solve a problem, selecting the right model, and knowing how to train it.",
+              "ar": "2. النمذجة (Modeling): تُعد جزءاً من التعلم الآلي إلى حد ما، وتتطلب القدرة على تحديد الخوارزميات الأنسب لحل المشكلة، واختيار النموذج المناسب، ومعرفة كيفية تدريبه."
             },
             {
-              "label": "3. الإحصاء والاحتمالات (Statistics & Probabilities)",
-              "detail": "يشكّلان الأساس الجوهري (Core Foundation) لعلم البيانات؛ ويجب أن يكون عالِم البيانات متمكناً منهما لصياغة المشكلات ومعالجتها لاستخلاص النتائج المطلوبة."
+              "label": "3. Statistics & Probabilities",
+              "detail": "Form the core foundation of data science; a data scientist must be proficient in them to formulate and process problems to extract desired results.",
+              "ar": "3. الإحصاء والاحتمالات (Statistics & Probabilities): يشكّلان الأساس الجوهري (Core Foundation) لعلم البيانات؛ ويجب أن يكون عالِم البيانات متمكناً منهما لصياغة المشكلات ومعالجتها لاستخلاص النتائج المطلوبة."
             }
           ],
           "src": { "file": "datascience-f14", "page": 16 }
@@ -244,8 +303,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "انتبهي لاستخدام مصطلح «العمود الفقري (Backbone)»",
-          "text": "ورد وصف **«العمود الفقري لعلم البيانات»** مرتين في المحاضرة: في شريحة **المهارات التقنية** وُصفت **الرياضيات والإحصاء** بأنها العمود الفقري، وفي شريحة **المكونات** وُصف **التعلم الآلي (Machine Learning)** بأنه العمود الفقري، بينما وُصفت **الإحصاء والاحتمالات** في شريحة المكونات بأنها **الأساس الجوهري (Core Foundation)**.",
+          "title": "Watch the Term \"Backbone\"",
+          "text": "The phrase **\"backbone of data science\"** appears twice in the lecture: on the **Technical Skills** slide, **mathematics and statistics** are described as the backbone; on the **Components** slide, **Machine Learning** is described as the backbone, while **Statistics & Probabilities** are described as the **Core Foundation**.",
+          "ar": "ورد وصف **«العمود الفقري لعلم البيانات»** مرتين في المحاضرة: في شريحة **المهارات التقنية** وُصفت **الرياضيات والإحصاء** بأنها العمود الفقري، وفي شريحة **المكونات** وُصف **التعلم الآلي (Machine Learning)** بأنه العمود الفقري، بينما وُصفت **الإحصاء والاحتمالات** في شريحة المكونات بأنها **الأساس الجوهري (Core Foundation)**.",
           "src": [
             { "file": "datascience-f31", "page": 7 },
             { "file": "datascience-f31", "page": 8 }
@@ -258,15 +318,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي مما يلي يُعد مهارة ناعمة (Soft Skill) مهمة لعالم البيانات؟",
-          "options": ["مهارات التواصل القوية", "لغات البرمجة Python و R", "إدارة قواعد البيانات", "هياكل البيانات والخوارزميات"],
+          "q": "Which of the following is an important soft skill for a data scientist?",
+          "qAr": "أي مما يلي يُعد مهارة ناعمة (Soft Skill) مهمة لعالم البيانات؟",
+          "options": ["Strong communication skills", "Python and R programming", "Database management", "Data structures and algorithms"],
+          "optionsAr": ["مهارات التواصل القوية", "لغات البرمجة Python و R", "إدارة قواعد البيانات", "هياكل البيانات والخوارزميات"],
           "answer": 0,
           "whyWrong": {
-            "1": "لغات البرمجة مهارة تقنية.",
-            "2": "إدارة قواعد البيانات مهارة تقنية.",
-            "3": "هياكل البيانات والخوارزميات مهارة تقنية."
+            "1": "Programming languages are technical skills.",
+            "2": "Database management is a technical skill.",
+            "3": "Data structures and algorithms are technical skills."
           },
-          "explain": "مهارات التواصل القوية (شفهياً وكتابياً) والعمل الجماعي والفضول وفهم مجال العمل هي مهارات ناعمة، بينما البقية مهارات تقنية.",
+          "explain": "Strong communication skills (verbal and written), teamwork, curiosity, and business domain understanding are soft skills, while the others are technical skills.",
+          "explainAr": "مهارات التواصل القوية (شفهياً وكتابياً) والعمل الجماعي والفضول وفهم مجال العمل هي مهارات ناعمة، بينما البقية مهارات تقنية.",
           "src": { "file": "datascience-f14", "page": 14 }
         },
         {
@@ -274,34 +337,49 @@
           "type": "tf",
           "difficulty": 2,
           "skill": "recall",
-          "q": "تشمل النمذجة (Modeling) تحديد الخوارزميات الأنسب لحل المشكلة واختيار النموذج وكيفية تدريبه.",
+          "q": "Modeling involves identifying the most suitable algorithms to solve a problem, selecting the right model, and knowing how to train it.",
+          "qAr": "تشمل النمذجة (Modeling) تحديد الخوارزميات الأنسب لحل المشكلة واختيار النموذج وكيفية تدريبه.",
           "answer": true,
-          "whyWrong": "هذا هو دور مكوّن النمذجة بالضبط في شريحة مكونات علم البيانات.",
-          "explain": "العبارة صحيحة؛ فالنمذجة تمثل جزءاً من التعلم الآلي وتعنى باختيار الخوارزمية والنموذج الأنسب وتدريبه.",
+          "whyWrong": "This is the exact role of the Modeling component in the Data Science Components slide.",
+          "explain": "True. Modeling is part of machine learning and deals with selecting the most suitable algorithm and model and training it.",
+          "explainAr": "العبارة صحيحة؛ فالنمذجة تمثل جزءاً من التعلم الآلي وتعنى باختيار الخوارزمية والنموذج الأنسب وتدريبه.",
           "src": { "file": "datascience-f14", "page": 16 }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "أدوات ومهارات علم البيانات",
+      "title": "Data Science Tools and Skills",
+      "ar": "أدوات ومهارات علم البيانات",
       "blocks": [
         {
           "type": "p",
-          "text": "تُعد **Python** و**R** من أبرز لغات البرمجة المطلوبة لتنفيذ خوارزميات علم البيانات، وهما **مفتوحتا المصدر في الغالب (Open Source)**. في المقابل، ظل **نظام التحليل الإحصائي (SAS)** من أشهر الأدوات لفترة طويلة لكنه **حزمة برمجية مملوكة/تجارية (Proprietary Software Package)**. أما **Jupyter Notebook** فهو بيئة تطوير تفاعلية (Interactive Development Environment)، ويوفر الإصدار الجديد من **RStudio** واجهة مستخدم تفاعلية شائعة لـ R.",
+          "text": "**Python** and **R** are the leading programming languages for implementing data science algorithms and are **largely open source**. By contrast, **SAS (Statistical Analysis System)** has long been one of the most popular tools but is a **proprietary software package**. **Jupyter Notebook** is an interactive development environment, and the newer **RStudio** provides a popular interactive UI for R.",
+          "ar": "تُعد **Python** و**R** من أبرز لغات البرمجة المطلوبة لتنفيذ خوارزميات علم البيانات، وهما **مفتوحتا المصدر في الغالب (Open Source)**. في المقابل، ظل **نظام التحليل الإحصائي (SAS)** من أشهر الأدوات لفترة طويلة لكنه **حزمة برمجية مملوكة/تجارية (Proprietary Software Package)**. أما **Jupyter Notebook** فهو بيئة تطوير تفاعلية (Interactive Development Environment)، ويوفر الإصدار الجديد من **RStudio** واجهة مستخدم تفاعلية شائعة لـ R.",
           "src": { "file": "datascience-f14", "page": 18 }
         },
         {
           "type": "def",
-          "term": "مهارات ETL (Extract, Transform, and Load)",
-          "text": "اختصار لـ **الاستخراج والتحويل والتحميل**؛ نحتاجها عند التعامل مع كميات كبيرة من البيانات أو **البيانات غير المنظمة (Unstructured Data)**. وتُعد تركيبة **Hadoop و Spark** مزيجاً قوياً لهذه المهام.",
+          "term": "ETL Skills (Extract, Transform, and Load)",
+          "text": "Stands for **Extract, Transform, and Load**; required when working with large volumes of data or **unstructured data**. **Hadoop and Spark** form a powerful combination for these tasks.",
+          "ar": "اختصار لـ **الاستخراج والتحويل والتحميل**؛ نحتاجها عند التعامل مع كميات كبيرة من البيانات أو **البيانات غير المنظمة (Unstructured Data)**. وتُعد تركيبة **Hadoop و Spark** مزيجاً قوياً لهذه المهام.",
           "src": { "file": "datascience-f14", "page": 20 }
         },
         {
           "type": "table",
-          "caption": "تصنيف أدوات وتقنيات علم البيانات في المحاضرة",
-          "headers": ["الفئة / الاستخدام", "الأمثلة المذكورة في المحاضرة"],
+          "caption": "Classification of Data Science Tools and Technologies in the Lecture",
+          "headers": ["Category / Use", "Examples Mentioned in the Lecture"],
           "rows": [
+            ["**Programming Languages**", "Python, R, Java, Scala (Python and R are open source)."],
+            ["**Proprietary Statistical Software**", "SAS (Statistical Analysis System)."],
+            ["**Interactive Development & General Tools**", "Jupyter Notebook, RStudio, MATLAB, MS Excel, Tableau, Qlik."],
+            ["**Big Data & ETL Platforms**", "Hadoop and Spark (a powerful combination for large and unstructured data)."],
+            ["**Frameworks**", "Spark MLlib, scikit-learn, TensorFlow."],
+            ["**Format**", "Parquet, pandas."],
+            ["**Data Visualization**", "COGNOS Analytics (an IBM product), R, Tableau, and certain Python libraries."],
+            ["**Software as a Service (SaaS)**", "Google ML, Amazon ML, Azure ML Studio."]
+          ],
+          "rowsAr": [
             ["**لغات البرمجة (Languages)**", "Python، R، Java، Scala (وPython وR مفتوحة المصدر)."],
             ["**برامج إحصائية مملوكة (Proprietary)**", "SAS (Statistical Analysis System)."],
             ["**أدوات التطوير التفاعلية والأدوات العامة**", "Jupyter Notebook، RStudio، MATLAB، MS Excel، Tableau، Qlik."],
@@ -320,8 +398,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقاط اختبارية حول الأدوات",
-          "text": "انتبهي في الاختبارات: **Python** لغة شائعة في علم البيانات (ميد الطلاب س19)، و**SAS** أداة مملوكة بينما **Python وR** مفتوحة المصدر، و**COGNOS Analytics** منتج شركة **IBM**، وفي خريطة الأدوات يندرج **TensorFlow** تحت **Frameworks** و**Spark/Hadoop** تحت **Platform** و**pandas** تحت **Format**.",
+          "title": "Exam Notes on Tools",
+          "text": "Key exam details: **Python** is a widely used data science language (Male Midterm Q19), **SAS** is proprietary whereas **Python and R** are open source, **COGNOS Analytics** is an **IBM** product, and on the tools map **TensorFlow** falls under **Frameworks**, **Spark/Hadoop** under **Platform**, and **pandas** under **Format**.",
+          "ar": "انتبهي في الاختبارات: **Python** لغة شائعة في علم البيانات (ميد الطلاب س19)، و**SAS** أداة مملوكة بينما **Python وR** مفتوحة المصدر، و**COGNOS Analytics** منتج شركة **IBM**، وفي خريطة الأدوات يندرج **TensorFlow** تحت **Frameworks** و**Spark/Hadoop** تحت **Platform** و**pandas** تحت **Format**.",
           "src": [
             { "file": "datascience-f39", "page": 6 },
             { "file": "datascience-f17", "page": 6 }
@@ -334,15 +413,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي أداة وُصفت بأنها حزمة برمجية مملوكة (Proprietary) على عكس Python و R؟",
+          "q": "Which tool is described as a proprietary software package, unlike Python and R?",
+          "qAr": "أي أداة وُصفت بأنها حزمة برمجية مملوكة (Proprietary) على عكس Python و R؟",
           "options": ["SAS", "Jupyter", "RStudio", "Hadoop"],
+          "optionsAr": ["SAS", "Jupyter", "RStudio", "Hadoop"],
           "answer": 0,
           "whyWrong": {
-            "1": "Jupyter بيئة تطوير تفاعلية مفتوحة المصدر.",
-            "2": "RStudio أداة تطوير لـ R وليست المقصودة كبديل مملوك لـ Python و R.",
-            "3": "Hadoop منصة للبيانات الضخمة."
+            "1": "Jupyter is an open-source interactive development environment.",
+            "2": "RStudio is an IDE for R, not the proprietary package contrasted with Python and R.",
+            "3": "Hadoop is a Big Data platform."
           },
-          "explain": "توضح المحاضرة أن نظام التحليل الإحصائي SAS حزمة برمجية مملوكة (تجارية)، بينما Python و R مفتوحتا المصدر في الغالب.",
+          "explain": "The lecture notes that SAS (Statistical Analysis System) is a proprietary software package, whereas Python and R are largely open source.",
+          "explainAr": "توضح المحاضرة أن نظام التحليل الإحصائي SAS حزمة برمجية مملوكة (تجارية)، بينما Python و R مفتوحتا المصدر في الغالب.",
           "src": { "file": "datascience-f14", "page": 18 }
         },
         {
@@ -350,10 +432,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "يُعد اختصار ETL رمزاً لـ Extract, Transform, and Load، ويُستخدم عند التعامل مع البيانات الكبيرة أو غير المنظمة.",
+          "q": "ETL stands for Extract, Transform, and Load, and is needed when dealing with large volumes of data or unstructured data.",
+          "qAr": "يُعد اختصار ETL رمزاً لـ Extract, Transform, and Load، ويُستخدم عند التعامل مع البيانات الكبيرة أو غير المنظمة.",
           "answer": true,
-          "whyWrong": "ETL تعني بالفعل الاستخراج والتحويل والتحميل، وتُستخدم للبيانات الضخمة أو غير المنظمة.",
-          "explain": "العبارة صحيحة؛ فعند التعامل مع بيانات كبيرة أو غير منظمة نحتاج مهارات ETL، ويُعد Hadoop و Spark مزيجاً قوياً لها.",
+          "whyWrong": "ETL indeed stands for Extract, Transform, and Load and is used for large or unstructured datasets.",
+          "explain": "True. Working with large or unstructured data requires ETL skills, for which Hadoop and Spark are a powerful combination.",
+          "explainAr": "العبارة صحيحة؛ فعند التعامل مع بيانات كبيرة أو غير منظمة نحتاج مهارات ETL، ويُعد Hadoop و Spark مزيجاً قوياً لها.",
           "src": { "file": "datascience-f14", "page": 20 }
         }
       ]
@@ -363,6 +447,14 @@
     {
       "type": "list",
       "items": [
+        "**Data Science** combines statistical analysis, programming, and domain expertise to extract insights from data, and is likened to a detective story.",
+        "Data science helps businesses make better decisions, improve operations, and increase their bottom line (e.g., Amazon and Walmart in retail).",
+        "**Business Intelligence (BI)** focuses on historical data using dashboards and reports, whereas **Data Science** builds predictive models for the future using Python and R.",
+        "A data scientist needs **technical skills** (math & statistics, Python & R, data structures & algorithms, databases), **soft skills** (communication & teamwork, curiosity & creativity, business domain understanding), and **personal traits**.",
+        "The three main components of data science are **Machine Learning**, **Modeling**, and **Statistics & Probabilities**.",
+        "Data science tools include open-source languages (Python, R), proprietary packages (SAS), interactive environments (Jupyter, RStudio), Big Data/ETL platforms (Hadoop, Spark), and visualization tools (Tableau, IBM's COGNOS Analytics)."
+      ],
+      "itemsAr": [
         "**علم البيانات** يجمع بين التحليل الإحصائي والبرمجة وخبرة المجال لاستخلاص الرؤى من البيانات، ويُشبّه بقصة محقق.",
         "يساعد علم البيانات الشركات على اتخاذ قرارات أفضل وتحسين العمليات وزيادة صافي الأرباح (مثل أمازون ووولمارت في التجزئة).",
         "**ذكاء الأعمال (BI)** يركز على البيانات التاريخية باستخدام لوحات المعلومات والتقارير، بينما **علم البيانات** يبني نماذج تنبؤية للمستقبل باستخدام Python و R.",
@@ -375,56 +467,65 @@
     {
       "type": "note",
       "variant": "tip",
-      "title": "مقارنات سريعة قبل الاختبار",
-      "text": "تذكّري دائماً: **Amazon** = تعلم آلة لتوصية المنتجات، **Walmart** = تحليلات تنبؤية للطلب والمخزون؛ **BI** = الماضي، **DS** = المستقبل؛ **SAS** = مملوكة، **Python/R** = مفتوحة المصدر.",
+      "title": "Quick Exam Comparisons",
+      "text": "Always remember: **Amazon** = machine learning for product recommendations, **Walmart** = predictive analytics for demand & inventory; **BI** = past, **DS** = future; **SAS** = proprietary, **Python/R** = open source.",
+      "ar": "تذكّري دائماً: **Amazon** = تعلم آلة لتوصية المنتجات، **Walmart** = تحليلات تنبؤية للطلب والمخزون؛ **BI** = الماضي، **DS** = المستقبل؛ **SAS** = مملوكة، **Python/R** = مفتوحة المصدر.",
       "src": { "file": "datascience-f31", "page": 15 }
     }
   ],
   "glossary": [
     {
-      "term": "علم البيانات (Data Science)",
-      "def": "مجال دراسي يجمع بين التحليل الإحصائي والبرمجة وخبرة المجال لاستخلاص الرؤى من البيانات.",
+      "term": "Data Science",
+      "def": "A field of study combining statistical analysis, programming, and domain expertise to extract insights from data.",
+      "ar": "علم البيانات (Data Science): مجال دراسي يجمع بين التحليل الإحصائي والبرمجة وخبرة المجال لاستخلاص الرؤى من البيانات.",
       "src": { "file": "datascience-f14", "page": 6 }
     },
     {
-      "term": "ذكاء الأعمال (Business Intelligence - BI)",
-      "def": "مجال يركز على تحليل البيانات التاريخية لاكتشاف الاتجاهات والأنماط باستخدام لوحات المعلومات والتقارير.",
+      "term": "Business Intelligence (BI)",
+      "def": "A field focused on analyzing historical data to uncover trends and patterns using dashboards and reports.",
+      "ar": "ذكاء الأعمال (Business Intelligence - BI): مجال يركز على تحليل البيانات التاريخية لاكتشاف الاتجاهات والأنماط باستخدام لوحات المعلومات والتقارير.",
       "src": { "file": "datascience-f14", "page": 10 }
     },
     {
-      "term": "التعلم الآلي (Machine Learning)",
-      "def": "العمود الفقري لعلم البيانات (كمكوّن)، ويقوم على تعليم الحواسيب اكتشاف الأنماط وإجراء التنبؤات.",
+      "term": "Machine Learning",
+      "def": "The backbone of data science (as a component), focused on teaching computers to detect patterns and make predictions.",
+      "ar": "التعلم الآلي (Machine Learning): العمود الفقري لعلم البيانات (كمكوّن)، ويقوم على تعليم الحواسيب اكتشاف الأنماط وإجراء التنبؤات.",
       "src": [
         { "file": "datascience-f14", "page": 16 },
         { "file": "datascience-f31", "page": 12 }
       ]
     },
     {
-      "term": "النمذجة (Modeling)",
-      "def": "تحديد الخوارزميات الأنسب لحل المشكلة، واختيار النموذج المناسب، ومعرفة كيفية تدريبه.",
+      "term": "Modeling",
+      "def": "Identifying the best algorithms to solve a problem, choosing the right model, and knowing how to train it.",
+      "ar": "النمذجة (Modeling): تحديد الخوارزميات الأنسب لحل المشكلة، واختيار النموذج المناسب، ومعرفة كيفية تدريبه.",
       "src": { "file": "datascience-f14", "page": 16 }
     },
     {
-      "term": "الإحصاء والاحتمالات (Statistics & Probabilities)",
-      "def": "الأساس الجوهري لعلم البيانات الذي يمكّن عالِم البيانات من صياغة المشكلات ومعالجتها لاستخلاص النتائج.",
+      "term": "Statistics & Probabilities",
+      "def": "The core foundation of data science that enables data scientists to formulate and process problems to extract results.",
+      "ar": "الإحصاء والاحتمالات (Statistics & Probabilities): الأساس الجوهري لعلم البيانات الذي يمكّن عالِم البيانات من صياغة المشكلات ومعالجتها لاستخلاص النتائج.",
       "src": { "file": "datascience-f14", "page": 16 }
     },
     {
       "term": "ETL (Extract, Transform, Load)",
-      "def": "عملية استخراج البيانات وتحويلها وتحميلها للتحليل، وتُعد أساسية عند التعامل مع البيانات الكبيرة أو غير المنظمة.",
+      "def": "The process of extracting, transforming, and loading data for analysis—essential when working with large or unstructured data.",
+      "ar": "ETL (Extract, Transform, Load): عملية استخراج البيانات وتحويلها وتحميلها للتحليل، وتُعد أساسية عند التعامل مع البيانات الكبيرة أو غير المنظمة.",
       "src": { "file": "datascience-f14", "page": 20 }
     },
     {
-      "term": "الخبرة في المجال (Domain Expertise)",
-      "def": "معرفة عميقة بمجال العمل الذي تُستخدم فيه البيانات لطرح الأسئلة الصحيحة واتخاذ قرارات مستنيرة.",
+      "term": "Domain Expertise",
+      "def": "Deep knowledge of the business domain where data is applied, enabling one to ask the right questions and make informed decisions.",
+      "ar": "الخبرة في المجال (Domain Expertise): معرفة عميقة بمجال العمل الذي تُستخدم فيه البيانات لطرح الأسئلة الصحيحة واتخاذ قرارات مستنيرة.",
       "src": [
         { "file": "datascience-f14", "page": 14 },
         { "file": "datascience-f31", "page": 12 }
       ]
     },
     {
-      "term": "تصوير البيانات (Data Visualization)",
-      "def": "عرض البيانات في مخططات ورسوم بيانية لفهمها بسهولة باستخدام أدوات مثل Tableau و R و COGNOS و مكتبات Python.",
+      "term": "Data Visualization",
+      "def": "Presenting data in charts and graphs for easy understanding using tools like Tableau, R, COGNOS, and Python libraries.",
+      "ar": "تصوير البيانات (Data Visualization): عرض البيانات في مخططات ورسوم بيانية لفهمها بسهولة باستخدام أدوات مثل Tableau و R و COGNOS و مكتبات Python.",
       "src": [
         { "file": "datascience-f14", "page": 20 },
         { "file": "datascience-f31", "page": 12 }
@@ -433,27 +534,33 @@
   ],
   "dontForget": [
     {
-      "text": "علم البيانات يجمع بين 3 عناصر: **التحليل الإحصائي**، **البرمجة**، و**الخبرة في المجال**.",
+      "text": "Data science combines 3 pillars: **Statistical Analysis**, **Programming**, and **Domain Expertise**.",
+      "ar": "علم البيانات يجمع بين 3 عناصر: **التحليل الإحصائي**، **البرمجة**، و**الخبرة في المجال**.",
       "src": { "file": "datascience-f14", "page": 6 }
     },
     {
-      "text": "**أمازون** تستخدم التعلم الآلي لتوصية المنتجات، بينما **وولمارت** تستخدم التحليلات التنبؤية لتوقع الطلب وتحسين المخزون.",
+      "text": "**Amazon** uses machine learning for product recommendations, while **Walmart** uses predictive analytics to forecast demand and optimize inventory.",
+      "ar": "**أمازون** تستخدم التعلم الآلي لتوصية المنتجات، بينما **وولمارت** تستخدم التحليلات التنبؤية لتوقع الطلب وتحسين المخزون.",
       "src": { "file": "datascience-f14", "page": 8 }
     },
     {
-      "text": "**BI** يركز على البيانات التاريخية بلوحات المعلومات والتقارير، أما **علم البيانات** فيركز على النماذج التنبؤية المستقبلية بلغات مثل Python و R.",
+      "text": "**BI** focuses on historical data with dashboards and reports, whereas **Data Science** focuses on future predictive models using languages like Python and R.",
+      "ar": "**BI** يركز على البيانات التاريخية بلوحات المعلومات والتقارير، أما **علم البيانات** فيركز على النماذج التنبؤية المستقبلية بلغات مثل Python و R.",
       "src": { "file": "datascience-f14", "page": 10 }
     },
     {
-      "text": "ميّز بين المهارات **التقنية** (الرياضيات والإحصاء، Python و R، هياكل البيانات، قواعد البيانات) و**الناعمة** (التواصل، العمل الجماعي، الفضول والإبداع، فهم المجال).",
+      "text": "Distinguish **technical skills** (math & statistics, Python & R, data structures, databases) from **soft skills** (communication, teamwork, curiosity & creativity, domain understanding).",
+      "ar": "ميّز بين المهارات **التقنية** (الرياضيات والإحصاء، Python و R، هياكل البيانات، قواعد البيانات) و**الناعمة** (التواصل، العمل الجماعي، الفضول والإبداع، فهم المجال).",
       "src": { "file": "datascience-f14", "page": 12 }
     },
     {
-      "text": "**SAS** حزمة برمجية مملوكة (Proprietary)، بينما **Python** و**R** مفتوحتا المصدر في الغالب.",
+      "text": "**SAS** is a proprietary software package, whereas **Python** and **R** are largely open source.",
+      "ar": "**SAS** حزمة برمجية مملوكة (Proprietary)، بينما **Python** و**R** مفتوحتا المصدر في الغالب.",
       "src": { "file": "datascience-f14", "page": 18 }
     },
     {
-      "text": "**COGNOS Analytics** منتج من شركة **IBM**، و**Hadoop و Spark** مزيج قوي لمهام **ETL** والبيانات الضخمة أو غير المنظمة.",
+      "text": "**COGNOS Analytics** is an **IBM** product, and **Hadoop & Spark** are a powerful combination for **ETL** and large or unstructured data.",
+      "ar": "**COGNOS Analytics** منتج من شركة **IBM**، و**Hadoop و Spark** مزيج قوي لمهام **ETL** والبيانات الضخمة أو غير المنظمة.",
       "src": { "file": "datascience-f14", "page": 20 }
     }
   ],
@@ -464,8 +571,15 @@
       "difficulty": 1,
       "skill": "understanding",
       "origin": "exam",
-      "q": "ما هو الفرق الرئيسي بين ذكاء الأعمال (BI) وعلم البيانات (Data Science)؟",
+      "q": "What is the main difference between Business Intelligence (BI) and Data Science?",
+      "qAr": "ما هو الفرق الرئيسي بين ذكاء الأعمال (BI) وعلم البيانات (Data Science)؟",
       "options": [
+        "BI and Data Science are completely identical",
+        "BI works with financial data only",
+        "BI focuses on historical data, whereas Data Science focuses on predicting future outcomes",
+        "All of the above"
+      ],
+      "optionsAr": [
         "BI وعلم البيانات متطابقان تماماً",
         "BI يعمل مع البيانات المالية فقط",
         "يركّز BI على البيانات التاريخية، بينما يركّز علم البيانات على التنبؤ بالنتائج المستقبلية",
@@ -473,11 +587,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "المجالان مرتبطان لكنهما مختلفان في التركيز والأساليب.",
-        "1": "BI لا يقتصر على البيانات المالية فقط.",
-        "3": "الخياران الأول والثاني غير صحيحين."
+        "0": "The two fields are related but distinct in focus and methods.",
+        "1": "BI is not limited to financial data.",
+        "3": "The first two options are incorrect."
       },
-      "explain": "ذكاء الأعمال يركز على تحليل البيانات السابقة لاكتشاف الاتجاهات، بينما يستخدم علم البيانات الإحصاء المتقدم وتعلم الآلة للتنبؤ بالنتائج المستقبلية.",
+      "explain": "Business Intelligence focuses on analyzing past data to identify trends, whereas Data Science uses advanced statistics and machine learning to predict future outcomes.",
+      "explainAr": "ذكاء الأعمال يركز على تحليل البيانات السابقة لاكتشاف الاتجاهات، بينما يستخدم علم البيانات الإحصاء المتقدم وتعلم الآلة للتنبؤ بالنتائج المستقبلية.",
       "src": { "file": "datascience-f39", "page": 4 }
     },
     {
@@ -486,15 +601,18 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "أي مما يلي يُعد لغة برمجة شائعة الاستخدام في علم البيانات؟",
+      "q": "Which of the following is a programming language commonly used in data science?",
+      "qAr": "أي مما يلي يُعد لغة برمجة شائعة الاستخدام في علم البيانات؟",
       "options": ["JavaScript", "HTML", "Python", "CSS"],
+      "optionsAr": ["JavaScript", "HTML", "Python", "CSS"],
       "answer": 2,
       "whyWrong": {
-        "0": "JavaScript ليست اللغة الشائعة المذكورة في المحاضرة لتحليل البيانات.",
-        "1": "HTML لغة ترميز لصفحات الويب وليست لغة برمجة لعلم البيانات.",
-        "3": "CSS لغة تنسيق لصفحات الويب."
+        "0": "JavaScript is not the common data analysis language highlighted in the lecture.",
+        "1": "HTML is a web markup language, not a data science programming language.",
+        "3": "CSS is a stylesheet language for web pages."
       },
-      "explain": "تُعد Python (إلى جانب R) من أكثر لغات البرمجة شيوعاً في تحليل البيانات وتعلم الآلة.",
+      "explain": "Python (alongside R) is one of the most widely used programming languages for data analysis and machine learning.",
+      "explainAr": "تُعد Python (إلى جانب R) من أكثر لغات البرمجة شيوعاً في تحليل البيانات وتعلم الآلة.",
       "src": { "file": "datascience-f39", "page": 6 }
     },
     {
@@ -503,15 +621,18 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "للتعامل مع البيانات الكبيرة أو غير المنظمة، أي تركيبة وُصفت في المحاضرة بأنها قوية لمهام ETL؟",
-      "options": ["Excel و Word", "Tableau و COGNOS", "Jupyter و RStudio", "Hadoop و SPARK"],
+      "q": "When dealing with large or unstructured data, which combination is described in the lecture as powerful for ETL tasks?",
+      "qAr": "للتعامل مع البيانات الكبيرة أو غير المنظمة، أي تركيبة وُصفت في المحاضرة بأنها قوية لمهام ETL؟",
+      "options": ["Excel and Word", "Tableau and COGNOS", "Jupyter and RStudio", "Hadoop and SPARK"],
+      "optionsAr": ["Excel و Word", "Tableau و COGNOS", "Jupyter و RStudio", "Hadoop و SPARK"],
       "answer": 3,
       "whyWrong": {
-        "0": "Excel و Word ليست للبيانات الضخمة وغير المنظمة.",
-        "1": "Tableau و COGNOS أدوات لتصوير البيانات.",
-        "2": "Jupyter و RStudio أدوات تطوير تفاعلية."
+        "0": "Excel and Word are not designed for big or unstructured data.",
+        "1": "Tableau and COGNOS are data visualization tools.",
+        "2": "Jupyter and RStudio are interactive development tools."
       },
-      "explain": "عند التعامل مع كميات كبيرة من البيانات أو بيانات غير منظمة نحتاج مهارات ETL، ويُعد Hadoop و SPARK مزيجاً قوياً لذلك.",
+      "explain": "Handling large or unstructured data requires ETL skills, and Hadoop with SPARK is a powerful combination for these tasks.",
+      "explainAr": "عند التعامل مع كميات كبيرة من البيانات أو بيانات غير منظمة نحتاج مهارات ETL، ويُعد Hadoop و SPARK مزيجاً قوياً لذلك.",
       "src": { "file": "datascience-f17", "page": 6 }
     },
     {
@@ -520,15 +641,18 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "في خريطة أدوات علم البيانات، أي عنصر يندرج تحت تصنيف أُطر العمل (Frameworks)؟",
+      "q": "On the data science tools map, which item falls under the Frameworks category?",
+      "qAr": "في خريطة أدوات علم البيانات، أي عنصر يندرج تحت تصنيف أُطر العمل (Frameworks)؟",
       "options": ["Tableau", "TensorFlow", "Parquet", "Scala"],
+      "optionsAr": ["Tableau", "TensorFlow", "Parquet", "Scala"],
       "answer": 1,
       "whyWrong": {
-        "0": "Tableau يندرج تحت Tools.",
-        "2": "Parquet يندرج تحت Format.",
-        "3": "Scala يندرج تحت Languages."
+        "0": "Tableau falls under Tools.",
+        "2": "Parquet falls under Format.",
+        "3": "Scala falls under Languages."
       },
-      "explain": "تضم فئة Frameworks في خريطة الأدوات كلاً من Spark MLlib و scikit-learn و TensorFlow.",
+      "explain": "The Frameworks category on the tools map includes Spark MLlib, scikit-learn, and TensorFlow.",
+      "explainAr": "تضم فئة Frameworks في خريطة الأدوات كلاً من Spark MLlib و scikit-learn و TensorFlow.",
       "src": { "file": "datascience-f17", "page": 6 }
     },
     {
@@ -537,10 +661,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "علم البيانات هو مجال يجمع بين التحليل الإحصائي والبرمجة والخبرة في المجال لاستخلاص الرؤى من البيانات.",
+      "q": "Data science is a field that combines statistical analysis, programming, and domain expertise to extract insights from data.",
+      "qAr": "علم البيانات هو مجال يجمع بين التحليل الإحصائي والبرمجة والخبرة في المجال لاستخلاص الرؤى من البيانات.",
       "answer": true,
-      "whyWrong": "هذا هو التعريف الرسمي المعتمد في المحاضرة الثانية.",
-      "explain": "العبارة صحيحة وقد وردت بنصها في المحاضرة واختبار الميد.",
+      "whyWrong": "This is the official definition presented in Lecture 2.",
+      "explain": "True; this exact statement appears in both the lecture and the midterm exam.",
+      "explainAr": "العبارة صحيحة وقد وردت بنصها في المحاضرة واختبار الميد.",
       "src": { "file": "datascience-f39", "page": 1 }
     },
     {
@@ -549,10 +675,12 @@
       "difficulty": 1,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "تُعد الفضول والإبداع من المهارات التقنية (Technical Skills) لعالم البيانات.",
+      "q": "Curiosity and creativity are classified as technical skills for a data scientist.",
+      "qAr": "تُعد الفضول والإبداع من المهارات التقنية (Technical Skills) لعالم البيانات.",
       "answer": false,
-      "whyWrong": "الفضول والإبداع من المهارات الناعمة (Soft Skills) وليس من المهارات التقنية.",
-      "explain": "العبارة خاطئة؛ المهارات التقنية تشمل الرياضيات والإحصاء والبرمجة وهياكل البيانات وقواعد البيانات، أما الفضول والإبداع والتواصل فمهارات ناعمة.",
+      "whyWrong": "Curiosity and creativity are soft skills, not technical skills.",
+      "explain": "False. Technical skills include math & statistics, programming, data structures, and databases, whereas curiosity, creativity, and communication are soft skills.",
+      "explainAr": "العبارة خاطئة؛ المهارات التقنية تشمل الرياضيات والإحصاء والبرمجة وهياكل البيانات وقواعد البيانات، أما الفضول والإبداع والتواصل فمهارات ناعمة.",
       "src": { "file": "datascience-f17", "page": 6 }
     },
     {
@@ -561,10 +689,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تُعد Python و R حزماً برمجية مملوكة (Proprietary Software Packages).",
+      "q": "Python and R are proprietary software packages.",
+      "qAr": "تُعد Python و R حزماً برمجية مملوكة (Proprietary Software Packages).",
       "answer": false,
-      "whyWrong": "SAS هي الحزمة المملوكة، أما Python و R فمفتوحتا المصدر في الغالب.",
-      "explain": "العبارة خاطئة؛ إذ تشير المحاضرة إلى أن SAS حزمة مملوكة بينما Python و R مفتوحتا المصدر في الغالب.",
+      "whyWrong": "SAS is the proprietary package, whereas Python and R are largely open source.",
+      "explain": "False. The lecture states that SAS is a proprietary software package while Python and R are largely open source.",
+      "explainAr": "العبارة خاطئة؛ إذ تشير المحاضرة إلى أن SAS حزمة مملوكة بينما Python و R مفتوحتا المصدر في الغالب.",
       "src": { "file": "datascience-f17", "page": 6 }
     },
     {
@@ -573,9 +703,11 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "يشير الاختصار ETL إلى ____، والتحويل (Transform)، والتحميل (Load).",
-      "answers": ["Extract", "الاستخراج", "استخراج"],
-      "explain": "ETL اختصار لـ Extract, Transform, and Load أي الاستخراج والتحويل والتحميل.",
+      "q": "The acronym ETL stands for ____, Transform, and Load.",
+      "qAr": "يشير الاختصار ETL إلى ____، والتحويل (Transform)، والتحميل (Load).",
+      "answers": ["Extract", "Extraction"],
+      "explain": "ETL stands for Extract, Transform, and Load.",
+      "explainAr": "ETL اختصار لـ Extract, Transform, and Load أي الاستخراج والتحويل والتحميل.",
       "src": { "file": "datascience-f17", "page": 6 }
     },
     {
@@ -584,9 +716,11 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تُعد أداة COGNOS Analytics منتجاً من شركة ____.",
-      "answers": ["IBM", "آي بي إم"],
-      "explain": "ذكرت المحاضرة أن COGNOS Analytics منتج من IBM يوفر قدرات قوية لتصوير البيانات.",
+      "q": "COGNOS Analytics is a data visualization product from ____.",
+      "qAr": "تُعد أداة COGNOS Analytics منتجاً من شركة ____.",
+      "answers": ["IBM"],
+      "explain": "The lecture mentions that COGNOS Analytics is an IBM product offering powerful data visualization capabilities.",
+      "explainAr": "ذكرت المحاضرة أن COGNOS Analytics منتج من IBM يوفر قدرات قوية لتصوير البيانات.",
       "src": { "file": "datascience-f17", "page": 6 }
     },
     {
@@ -595,14 +729,16 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "طابق بين الأداة وتصنيفها أو دورها حسب المحاضرة:",
+      "q": "Match each tool with its classification or role according to the lecture:",
+      "qAr": "طابق بين الأداة وتصنيفها أو دورها حسب المحاضرة:",
       "pairs": [
-        { "left": "Jupyter Notebook", "right": "بيئة تطوير تفاعلية (Interactive Development Environment)" },
-        { "left": "SAS", "right": "نظام تحليل إحصائي مملوك (Proprietary)" },
-        { "left": "Tableau", "right": "أداة لتصوير البيانات (Data Visualization)" },
-        { "left": "Hadoop و Spark", "right": "منصات قوية لمهام ETL والبيانات الضخمة" }
+        { "left": "Jupyter Notebook", "right": "Interactive Development Environment" },
+        { "left": "SAS", "right": "Proprietary statistical analysis system" },
+        { "left": "Tableau", "right": "Data visualization tool" },
+        { "left": "Hadoop & Spark", "right": "Powerful platforms for ETL and Big Data" }
       ],
-      "explain": "توضح هذه المطابقة الأدوار الأساسية لأبرز أدوات علم البيانات المذكورة في المحاضرة الثانية.",
+      "explain": "This matching outlines the core roles of the major data science tools introduced in Lecture 2.",
+      "explainAr": "توضح هذه المطابقة الأدوار الأساسية لأبرز أدوات علم البيانات المذكورة في المحاضرة الثانية.",
       "src": [
         { "file": "datascience-f14", "page": 18 },
         { "file": "datascience-f14", "page": 20 }
@@ -613,13 +749,15 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "طابق بين مكوّن علم البيانات ووصفه في المحاضرة:",
+      "q": "Match each data science component with its description from the lecture:",
+      "qAr": "طابق بين مكوّن علم البيانات ووصفه في المحاضرة:",
       "pairs": [
-        { "left": "التعلم الآلي (Machine Learning)", "right": "العمود الفقري لعلم البيانات ويتطلب أساسيات الإحصاء لتصميم خوارزميات التعلم" },
-        { "left": "النمذجة (Modeling)", "right": "تحديد الخوارزميات الأنسب والنموذج المناسب وكيفية تدريبه" },
-        { "left": "الإحصاء والاحتمالات", "right": "الأساس الجوهري لعلم البيانات لصياغة المشكلات ومعالجتها" }
+        { "left": "Machine Learning", "right": "The backbone of data science; requires statistics fundamentals to design learning algorithms" },
+        { "left": "Modeling", "right": "Identifying the best algorithms, choosing the right model, and knowing how to train it" },
+        { "left": "Statistics & Probabilities", "right": "The core foundation of data science for formulating and processing problems" }
       ],
-      "explain": "تشكّل هذه المكونات الثلاثة البنية العلمية لعلم البيانات كما ورد في المحاضرة.",
+      "explain": "These three components form the scientific structure of data science as presented in the lecture.",
+      "explainAr": "تشكّل هذه المكونات الثلاثة البنية العلمية لعلم البيانات كما ورد في المحاضرة.",
       "src": { "file": "datascience-f14", "page": 16 }
     },
     {
@@ -627,13 +765,15 @@
       "type": "order",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "رتّب مراحل عملية ETL بالترتيب الصحيح:",
+      "q": "Arrange the stages of the ETL process in the correct order:",
+      "qAr": "رتّب مراحل عملية ETL بالترتيب الصحيح:",
       "items": [
-        "الاستخراج (Extract): سحب البيانات من مصادرها",
-        "التحويل (Transform): تنظيف البيانات وتعديلها لصيغة مناسبة",
-        "التحميل (Load): نقل البيانات إلى مكان التحليل والتخزين"
+        "Extract: pulling data from its sources",
+        "Transform: cleaning and converting data into a suitable format",
+        "Load: transferring data into the storage/analysis destination"
       ],
-      "explain": "تتم عملية ETL بالتسلسل: استخراج البيانات أولاً، ثم تحويلها وتنظيفها، ثم تحميلها للاستخدام.",
+      "explain": "ETL proceeds in sequence: first extract the data, then transform and clean it, and finally load it for use.",
+      "explainAr": "تتم عملية ETL بالتسلسل: استخراج البيانات أولاً، ثم تحويلها وتنظيفها، ثم تحميلها للاستخدام.",
       "src": { "file": "datascience-f31", "page": 10 }
     },
     {
@@ -642,10 +782,13 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "لماذا يُعد الفهم العميق لمجال العمل (Business Domain) ضرورياً لعالِم البيانات؟",
-      "answer": "لأنه يتيح لعالِم البيانات طرح الأسئلة الصحيحة (Ask the Right Questions) واتخاذ قرارات مستنيرة (Make Informed Decisions) بناءً على تحليله.",
-      "keywords": ["الأسئلة الصحيحة", "قرارات مستنيرة", "تحليل", "right questions", "informed decisions"],
-      "explain": "بدون فهم مجال العمل لا يستطيع عالِم البيانات طرح الأسئلة المناسبة أو تفسير النتائج بشكل صحيح لاتخاذ قرارات مدروسة.",
+      "q": "Why is a deep understanding of the business domain essential for a data scientist?",
+      "qAr": "لماذا يُعد الفهم العميق لمجال العمل (Business Domain) ضرورياً لعالِم البيانات؟",
+      "answer": "Because it enables the data scientist to ask the right questions and make informed decisions based on their analysis.",
+      "answerAr": "لأنه يتيح لعالِم البيانات طرح الأسئلة الصحيحة (Ask the Right Questions) واتخاذ قرارات مستنيرة (Make Informed Decisions) بناءً على تحليله.",
+      "keywords": ["right questions", "informed decisions", "analysis"],
+      "explain": "Without understanding the business domain, a data scientist cannot ask the right questions or properly interpret results to guide sound decisions.",
+      "explainAr": "بدون فهم مجال العمل لا يستطيع عالِم البيانات طرح الأسئلة المناسبة أو تفسير النتائج بشكل صحيح لاتخاذ قرارات مدروسة.",
       "src": { "file": "datascience-f14", "page": 14 }
     },
     {
@@ -653,10 +796,13 @@
       "type": "short",
       "difficulty": 2,
       "skill": "applied",
-      "q": "قارن بإيجاز بين كيفية استخدام كل من أمازون (Amazon) ووولمارت (Walmart) لعلم البيانات في قطاع التجزئة.",
-      "answer": "تستخدم أمازون خوارزميات التعلم الآلي لاقتراح المنتجات للعملاء بناءً على سجل تصفحهم ومشترياتهم، بينما تستخدم وولمارت التحليلات التنبؤية للتنبؤ بالطلب وتحسين مستويات المخزون.",
-      "keywords": ["أمازون", "التعلم الآلي", "توصية", "وولمارت", "التحليلات التنبؤية", "المخزون", "الطلب"],
-      "explain": "كلا المثالين يوضحان كيف تستفيد شركات التجزئة من علم البيانات لتحسين سلسلة الإمداد وتجربة العملاء وزيادة المبيعات.",
+      "q": "Briefly compare how Amazon and Walmart use data science in the retail industry.",
+      "qAr": "قارن بإيجاز بين كيفية استخدام كل من أمازون (Amazon) ووولمارت (Walmart) لعلم البيانات في قطاع التجزئة.",
+      "answer": "Amazon uses machine learning algorithms to recommend products to customers based on their browsing and purchase history, whereas Walmart uses predictive analytics to forecast demand and optimize inventory levels.",
+      "answerAr": "تستخدم أمازون خوارزميات التعلم الآلي لاقتراح المنتجات للعملاء بناءً على سجل تصفحهم ومشترياتهم، بينما تستخدم وولمارت التحليلات التنبؤية للتنبؤ بالطلب وتحسين مستويات المخزون.",
+      "keywords": ["Amazon", "machine learning", "recommend", "Walmart", "predictive analytics", "inventory", "demand"],
+      "explain": "Both examples illustrate how retail companies leverage data science to optimize supply chains, improve customer experience, and boost sales.",
+      "explainAr": "كلا المثالين يوضحان كيف تستفيد شركات التجزئة من علم البيانات لتحسين سلسلة الإمداد وتجربة العملاء وزيادة المبيعات.",
       "src": { "file": "datascience-f14", "page": 8 }
     }
   ]

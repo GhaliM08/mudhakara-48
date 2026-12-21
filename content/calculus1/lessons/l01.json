@@ -1,37 +1,51 @@
 {
   "id": "l01",
   "unitId": "u1",
-  "title": "الأسس والجذور والمعادلات والمتباينات والهندسة التحليلية",
+  "title": "Exponents, Radicals, Equations, Inequalities & Analytic Geometry",
+  "ar": "الأسس والجذور والمعادلات والمتباينات والهندسة التحليلية",
   "intro": [
     {
       "type": "p",
-      "text": "تُعد التمهيدات الجبرية والهندسة التحليلية الأساس الذي يُبنى عليه منهج تفاضل وتكامل 1؛ فهي تضم قوانين الأسس والجذور، وحل المعادلات الخطية والتربيعية، والمتباينات والقيمة المطلقة، ومعادلات الدائرة والمستقيم في المستوى الإحداثي.",
+      "text": "Algebraic preliminaries and analytic geometry form the foundation of Calculus 1. They cover the laws of exponents and radicals, solving linear and quadratic equations, inequalities and absolute values, and equations of circles and lines in the coordinate plane.",
+      "ar": "تُعد التمهيدات الجبرية والهندسة التحليلية الأساس الذي يُبنى عليه منهج تفاضل وتكامل 1؛ فهي تضم قوانين الأسس والجذور، وحل المعادلات الخطية والتربيعية، والمتباينات والقيمة المطلقة، ومعادلات الدائرة والمستقيم في المستوى الإحداثي.",
       "src": { "file": "calculus1-f02", "page": "1-11" }
     },
     {
       "type": "note",
       "variant": "exam",
-      "title": "أهمية هذا الدرس في الاختبارات",
-      "text": "تُشكّل موضوعات هذا الدرس أول 71 سؤالاً في تجميعات تفاضل وتكامل 1، ويكثر فيها التركيز على إشارات الأسس السالبة، الجذور الزوجية والفردية، المميز، متباينات القيمة المطلقة، ومعادلة المستقيم والدائرة.",
+      "title": "Exam Importance of This Lesson",
+      "text": "These topics make up the first 71 questions in the Calculus 1 past-exam compilation, with heavy focus on negative exponent signs, even vs. odd roots, the discriminant, absolute value inequalities, and equations of lines and circles.",
+      "ar": "تُشكّل موضوعات هذا الدرس أول 71 سؤالاً في تجميعات تفاضل وتكامل 1، ويكثر فيها التركيز على إشارات الأسس السالبة، الجذور الزوجية والفردية، المميز، متباينات القيمة المطلقة، ومعادلة المستقيم والدائرة.",
       "src": { "file": "calculus1-f02", "page": "1-11" }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "الأسس والجذور والأسس الكسرية (Exponents & Radicals)",
+      "title": "Exponents, Radicals & Rational Exponents",
+      "ar": "الأسس والجذور والأسس الكسرية",
       "blocks": [
         {
           "type": "def",
-          "term": "الجذر النوني (nth Root)",
-          "text": "يُعرّف الجذر النوني للعدد a بأنه العدد b الذي يحقق bⁿ = a، أي ⁿ√a = b ⇔ bⁿ = a، مع مراعاة إشارة العدد تحت الجذر عندما يكون الدليل n زوجياً.",
+          "term": "nth Root",
+          "text": "The nth root of a number a is the number b satisfying bⁿ = a, written ⁿ√a = b ⇔ bⁿ = a, taking care with the sign of the radicand when the index n is even.",
+          "ar": "يُعرّف الجذر النوني للعدد a بأنه العدد b الذي يحقق bⁿ = a، أي ⁿ√a = b ⇔ bⁿ = a، مع مراعاة إشارة العدد تحت الجذر عندما يكون الدليل n زوجياً.",
           "src": { "file": "calculus1-f02", "page": 3 }
         },
         {
           "type": "table",
-          "caption": "أهم قوانين الأسس والجذور الواردة في التجميعات",
-          "headers": ["القاعدة", "الصيغة الرياضية", "مثال من التجميعات"],
+          "caption": "Key Laws of Exponents and Radicals from Past Exams",
+          "headers": ["Rule", "Formula", "Exam Example"],
           "rows": [
+            ["Zero Exponent", "a⁰ = 1  (for a ≠ 0)", "(2/3)⁰ = 1"],
+            ["Negative Exponent", "a⁻ⁿ = 1 / aⁿ", "4⁻³ = 1/64"],
+            ["Product of Powers", "xᵐ · xⁿ = xᵐ⁺ⁿ", "x⁷ · x³ = x¹⁰"],
+            ["Power of a Power", "(xᵐ)ⁿ = xᵐ·ⁿ", "(x⁵)³ = x¹⁵"],
+            ["Rational Exponent", "x^(m/n) = ⁿ√(xᵐ) = (ⁿ√x)ᵐ", "8^(5/3) = (³√8)⁵ = 2⁵ = 32"],
+            ["Even Root of an Even Power", "²ᵏ√(x²ᵏ) = |x|", "⁴√(16t⁴) = 2|t|  and  ¹⁶√((-81)¹⁶) = 81"],
+            ["Odd Root of an Odd Power", "²ᵏ⁺¹√(x²ᵏ⁺¹) = x", "¹¹√((-81)¹¹) = -81"]
+          ],
+          "rowsAr": [
             ["الأس الصفري", "a⁰ = 1  (حيث a ≠ 0)", "(2/3)⁰ = 1"],
             ["الأس السالب", "a⁻ⁿ = 1 / aⁿ", "4⁻³ = 1/64"],
             ["ضرب القوى لنفس الأساس", "xᵐ · xⁿ = xᵐ⁺ⁿ", "x⁷ · x³ = x¹⁰"],
@@ -45,14 +59,16 @@
         {
           "type": "note",
           "variant": "warning",
-          "title": "انتبه للأقواس مع الإشارة السالبة",
-          "text": "هناك فرق جوهري بين -2⁴ و (-2)⁴: في -2⁴ الأس 4 يقع على العدد 2 فقط فيكون الناتج -16، أما في (-2)⁴ فالأس يقع على الإشارة والعدد معاً فيكون الناتج +16.",
+          "title": "Watch Out for Parentheses with Negative Signs",
+          "text": "There is a crucial difference between -2⁴ and (-2)⁴: in -2⁴, the exponent 4 applies only to 2, giving -16; in (-2)⁴, the exponent applies to both the minus sign and 2, giving +16.",
+          "ar": "هناك فرق جوهري بين -2⁴ و (-2)⁴: في -2⁴ الأس 4 يقع على العدد 2 فقط فيكون الناتج -16، أما في (-2)⁴ فالأس يقع على الإشارة والعدد معاً فيكون الناتج +16.",
           "src": { "file": "calculus1-f02", "page": 1 }
         },
         {
           "type": "example",
-          "title": "تبسيط تعابير الأسس والجذور (من التجميعات)",
-          "text": "1) بسّط: (a³ · b⁻²) / (a⁻⁴ · b³)\nالحل: نطرح أسس الأساسات المتشابهة: a³⁻⁽⁻⁴⁾ · b⁻²⁻³ = a⁷ · b⁻⁵ = a⁷ / b⁵.\n\n2) احسب قيمة: 36^(-1/2)\nالحل: 36^(-1/2) = 1 / √36 = 1/6.\n\n3) بسّط: (2a / b²)⁻⁴\nالحل: نقلب الكسر لتحويل الأس لموجب: (b² / 2a)⁴ = b⁸ / (16a⁴).",
+          "title": "Simplifying Exponent and Radical Expressions (Past Exams)",
+          "text": "1) Simplify: (a³ · b⁻²) / (a⁻⁴ · b³)\nSolution: Subtract exponents of like bases: a³⁻⁽⁻⁴⁾ · b⁻²⁻³ = a⁷ · b⁻⁵ = a⁷ / b⁵.\n\n2) Evaluate: 36^(-1/2)\nSolution: 36^(-1/2) = 1 / √36 = 1/6.\n\n3) Simplify: (2a / b²)⁻⁴\nSolution: Take the reciprocal to make the exponent positive: (b² / 2a)⁴ = b⁸ / (16a⁴).",
+          "ar": "1) بسّط: (a³ · b⁻²) / (a⁻⁴ · b³) — الحل: نطرح أسس الأساسات المتشابهة فنحصل على a⁷ / b⁵.\n2) احسب قيمة: 36^(-1/2) — الحل: 1 / √36 = 1/6.\n3) بسّط: (2a / b²)⁻⁴ — الحل: نقلب الكسر لتحويل الأس لموجب فنحصل على b⁸ / (16a⁴).",
           "src": { "file": "calculus1-f02", "page": "2-5" }
         }
       ],
@@ -60,38 +76,43 @@
         {
           "id": "l01-s1-c1",
           "type": "mcq",
-          "q": "ما قيمة المقدار ¹⁶√((-81)¹⁶)؟",
+          "q": "What is the value of ¹⁶√((-81)¹⁶)?",
+          "qAr": "ما قيمة المقدار ¹⁶√((-81)¹⁶)؟",
           "options": ["-81", "81", "9", "-9"],
+          "optionsAr": ["-81", "81", "9", "-9"],
           "answer": 1,
-          "explain": "لأن دليل الجذر 16 عدد زوجي، فإن ²ᵏ√(a²ᵏ) = |a|، وبالتالي |-81| = 81.",
+          "explain": "Because the index 16 is even, ²ᵏ√(a²ᵏ) = |a|, so |-81| = 81.",
+          "explainAr": "لأن دليل الجذر 16 عدد زوجي، فإن ²ᵏ√(a²ᵏ) = |a|، وبالتالي |-81| = 81.",
           "whyWrong": {
-            "0": "الجذر ذو الدليل الزوجي يعطي القيمة المطلقة الموجبة دائماً، بخلاف الجذر الفردي.",
-            "2": "دليل الجذر 16 يختصر مع الأس 16 مباشرة ولا نأخذ جذراً تربيعياً إضافياً.",
-            "3": "الناتج يجب أن يكون موجباً ومساوياً لـ |-81|."
+            "0": "An even-indexed root always yields the non-negative absolute value, unlike an odd root.",
+            "2": "The 16th root cancels the 16th power directly; do not take an extra square root.",
+            "3": "The result must be positive and equal to |-81|."
           },
           "src": { "file": "calculus1-f02", "page": 4 }
         },
         {
           "id": "l01-s1-c2",
           "type": "tf",
-          "q": "قيمة المقدار -2⁴ تساوي 16.",
+          "q": "The value of -2⁴ equals 16.",
+          "qAr": "قيمة المقدار -2⁴ تساوي 16.",
           "answer": false,
-          "explain": "خطأ؛ بدون أقواس يُطبق الأس على العدد 2 فقط ثم تسبق الناتج الإشارة السالبة، فيكون -2⁴ = -16.",
-          "whyWrong": {
-            "true": "القيمة 16 هي ناتج (-2)⁴ بالأقواس، وليس -2⁴."
-          },
+          "explain": "False; without parentheses, the exponent applies only to 2 and the negative sign is applied afterward, so -2⁴ = -16.",
+          "explainAr": "خطأ؛ بدون أقواس يُطبق الأس على العدد 2 فقط ثم تسبق الناتج الإشارة السالبة، فيكون -2⁴ = -16.",
+          "whyWrong": "16 is the value of (-2)⁴ with parentheses, not -2⁴.",
           "src": { "file": "calculus1-f02", "page": 1 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "المعادلات الخطية والتربيعية والمميز (Linear & Quadratic Equations)",
+      "title": "Linear & Quadratic Equations and the Discriminant",
+      "ar": "المعادلات الخطية والتربيعية والمميز",
       "blocks": [
         {
           "type": "def",
-          "term": "المعادلة التربيعية والقانون العام (Quadratic Formula)",
-          "text": "المعادلة التربيعية على الصورة ax² + bx + c = 0 (حيث a ≠ 0) تُحل بالتحليل أو بإكمال المربع (بإضافة (b/2)² عندما a = 1) أو باستخدام القانون العام.",
+          "term": "Quadratic Equation & Quadratic Formula",
+          "text": "A quadratic equation in the form ax² + bx + c = 0 (where a ≠ 0) can be solved by factoring, completing the square (adding (b/2)² when a = 1), or using the quadratic formula.",
+          "ar": "المعادلة التربيعية على الصورة ax² + bx + c = 0 (حيث a ≠ 0) تُحل بالتحليل أو بإكمال المربع (بإضافة (b/2)² عندما a = 1) أو باستخدام القانون العام.",
           "src": [
             { "file": "calculus1-f01", "page": 2 },
             { "file": "calculus1-f06", "page": 2 }
@@ -99,24 +120,26 @@
         },
         {
           "type": "math",
-          "text": "x = (-b ± √(b² - 4ac)) / (2a)   ،   المميز (Discriminant): Δ = b² - 4ac",
+          "text": "x = (-b ± √(b² - 4ac)) / (2a)   ,   Discriminant: Δ = b² - 4ac",
           "src": { "file": "calculus1-f06", "page": 2 }
         },
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "تحديد عدد الحلول الحقيقية باستخدام المميز Δ = b² - 4ac",
-          "columns": ["Δ > 0 (موجب)", "Δ = 0 (صفر)", "Δ < 0 (سالب)"],
+          "title": "Determining the Number of Real Solutions Using the Discriminant Δ = b² - 4ac",
+          "titleAr": "تحديد عدد الحلول الحقيقية باستخدام المميز Δ = b² - 4ac",
+          "columns": ["Δ > 0 (Positive)", "Δ = 0 (Zero)", "Δ < 0 (Negative)"],
           "rows": [
-            { "label": "عدد الحلول الحقيقية", "values": ["حلان حقيقيان مختلفان", "حل حقيقي واحد مكرر", "لا توجد حلول حقيقية"] },
-            { "label": "صيغة الحل", "values": ["(-b ± √Δ) / (2a)", "x = -b / (2a)", "الجذر التربيعي لعدد سالب غير معرف في ℝ"] }
+            { "label": "Number of Real Solutions", "cells": ["Two distinct real solutions", "One repeated real solution", "No real solutions"] },
+            { "label": "Solution Form", "cells": ["(-b ± √Δ) / (2a)", "x = -b / (2a)", "Square root of a negative number is undefined in ℝ"] }
           ],
           "src": { "file": "calculus1-f02", "page": "7-8" }
         },
         {
           "type": "example",
-          "title": "إيجاد عدد الحلول وحل معادلة تربيعية (من التجميعات)",
-          "text": "أوجد عدد الحلول الحقيقية للمعادلة: 2x² - 4x + 2 = 0\nالحل:\nنحدد المعاملات: a = 2، b = -4، c = 2.\nنحسب المميز: Δ = b² - 4ac = (-4)² - 4(2)(2) = 16 - 16 = 0.\nإذن للمعادلة حل حقيقي واحد فقط، وهو x = -(-4) / (2·2) = 1.",
+          "title": "Finding the Number of Solutions and Solving a Quadratic Equation (Past Exams)",
+          "text": "Find the number of real solutions of: 2x² - 4x + 2 = 0\nSolution:\nIdentify the coefficients: a = 2, b = -4, c = 2.\nCompute the discriminant: Δ = b² - 4ac = (-4)² - 4(2)(2) = 16 - 16 = 0.\nTherefore, the equation has exactly one real solution: x = -(-4) / (2·2) = 1.",
+          "ar": "أوجد عدد الحلول الحقيقية للمعادلة: 2x² - 4x + 2 = 0 — الحل: نحدد المعاملات a = 2, b = -4, c = 2 ثم نحسب المميز Δ = 16 - 16 = 0، إذن للمعادلة حل حقيقي واحد فقط هو x = 1.",
           "src": { "file": "calculus1-f02", "page": 8 }
         }
       ],
@@ -124,22 +147,27 @@
         {
           "id": "l01-s2-c1",
           "type": "fill",
-          "q": "يُحسب المميز (Discriminant) للمعادلة ax² + bx + c = 0 بالصيغة ____.",
+          "q": "The discriminant of the quadratic equation ax² + bx + c = 0 is given by ____.",
+          "qAr": "يُحسب المميز (Discriminant) للمعادلة ax² + bx + c = 0 بالصيغة ____.",
           "answers": ["b² - 4ac", "b^2 - 4ac", "b2 - 4ac"],
-          "explain": "المميز هو المقدار الموجود تحت الجذر في القانون العام ويساوي b² - 4ac.",
+          "explain": "The discriminant is the expression under the square root in the quadratic formula, equal to b² - 4ac.",
+          "explainAr": "المميز هو المقدار الموجود تحت الجذر في القانون العام ويساوي b² - 4ac.",
           "src": { "file": "calculus1-f01", "page": 2 }
         },
         {
           "id": "l01-s2-c2",
           "type": "mcq",
-          "q": "إذا كان المميز b² - 4ac سالباً، فإن عدد الحلول الحقيقية للمعادلة التربيعية هو:",
-          "options": ["حلان حقيقيان", "حل حقيقي واحد", "صفر (لا توجد حلول حقيقية)", "عدد لا نهائي من الحلول"],
+          "q": "If the discriminant b² - 4ac is negative, how many real solutions does the quadratic equation have?",
+          "qAr": "إذا كان المميز b² - 4ac سالباً، فإن عدد الحلول الحقيقية للمعادلة التربيعية هو:",
+          "options": ["Two real solutions", "One real solution", "Zero (no real solutions)", "Infinitely many solutions"],
+          "optionsAr": ["حلان حقيقيان", "حل حقيقي واحد", "صفر (لا توجد حلول حقيقية)", "عدد لا نهائي من الحلول"],
           "answer": 2,
-          "explain": "عندما يكون b² - 4ac < 0 لا يوجد جذر تربيعي حقيقي للعدد السالب، فلا توجد حلول حقيقية.",
+          "explain": "When b² - 4ac < 0, there is no real square root of a negative number, so there are no real solutions.",
+          "explainAr": "عندما يكون b² - 4ac < 0 لا يوجد جذر تربيعي حقيقي للعدد السالب، فلا توجد حلول حقيقية.",
           "whyWrong": {
-            "0": "يوجد حلان حقيقيان فقط عندما يكون المميز موجباً.",
-            "1": "يوجد حل حقيقي واحد فقط عندما يكون المميز صفراً.",
-            "3": "المعادلة التربيعية غير الصفرية لها على الأكثر حلان حقيقيان."
+            "0": "Two real solutions occur only when the discriminant is positive.",
+            "1": "One real solution occurs only when the discriminant is zero.",
+            "3": "A non-zero quadratic equation has at most two real solutions."
           },
           "src": { "file": "calculus1-f02", "page": 8 }
         }
@@ -147,18 +175,26 @@
     },
     {
       "id": "s3",
-      "title": "المتباينات والقيمة المطلقة (Inequalities & Absolute Values)",
+      "title": "Inequalities & Absolute Values",
+      "ar": "المتباينات والقيمة المطلقة",
       "blocks": [
         {
           "type": "p",
-          "text": "عند حل المتباينات الخطية يجب الانتباه إلى أن الضرب في عدد سالب أو القسمة عليه يعكس اتجاه إشارة المتباينة. أما متباينات القيمة المطلقة فتُحول إلى متباينات مركبة وفق نوع الإشارة.",
+          "text": "When solving linear inequalities, remember that multiplying or dividing both sides by a negative number reverses the direction of the inequality sign. Absolute value inequalities are rewritten as compound inequalities according to the inequality symbol.",
+          "ar": "عند حل المتباينات الخطية يجب الانتباه إلى أن الضرب في عدد سالب أو القسمة عليه يعكس اتجاه إشارة المتباينة. أما متباينات القيمة المطلقة فتُحول إلى متباينات مركبة وفق نوع الإشارة.",
           "src": { "file": "calculus1-f06", "page": 2 }
         },
         {
           "type": "table",
-          "caption": "قواعد فك متباينات القيمة المطلقة (حيث a > 0)",
-          "headers": ["المتباينة", "الصورة المكافئة", "صورة الفترة"],
+          "caption": "Rules for Solving Absolute Value Inequalities (for a > 0)",
+          "headers": ["Inequality", "Equivalent Form", "Interval Notation"],
           "rows": [
+            ["|x| < a", "-a < x < a", "(-a, a)"],
+            ["|x| ≤ a", "-a ≤ x ≤ a", "[-a, a]"],
+            ["|x| > a", "x > a  or  x < -a", "(-∞, -a) ∪ (a, ∞)"],
+            ["|x| ≥ a", "x ≥ a  or  x ≤ -a", "(-∞, -a] ∪ [a, ∞)"]
+          ],
+          "rowsAr": [
             ["|x| < a", "-a < x < a", "(-a, a)"],
             ["|x| ≤ a", "-a ≤ x ≤ a", "[-a, a]"],
             ["|x| > a", "x > a  أو  x < -a", "(-∞, -a) ∪ (a, ∞)"],
@@ -168,8 +204,9 @@
         },
         {
           "type": "example",
-          "title": "حل متباينات القيمة المطلقة (من التجميعات)",
-          "text": "1) حل المتباينة: |3x - 4| ≤ 2\nالحل:\n-2 ≤ 3x - 4 ≤ 2\nنضيف 4 لجميع الأطراف: 2 ≤ 3x ≤ 6\nنقسم على 3: 2/3 ≤ x ≤ 2  ← الفترة [2/3, 2].\n\n2) حل المتباينة: |3x - 4| > 2\nالحل:\nإما 3x - 4 > 2  ⇒  3x > 6  ⇒  x > 2\nأو 3x - 4 < -2  ⇒  3x < 2  ⇒  x < 2/3\nإذن مجموعة الحل: (-∞, 2/3) ∪ (2, ∞).",
+          "title": "Solving Absolute Value Inequalities (Past Exams)",
+          "text": "1) Solve: |3x - 4| ≤ 2\nSolution:\n-2 ≤ 3x - 4 ≤ 2\nAdd 4 to all parts: 2 ≤ 3x ≤ 6\nDivide by 3: 2/3 ≤ x ≤ 2  →  Interval [2/3, 2].\n\n2) Solve: |3x - 4| > 2\nSolution:\nEither 3x - 4 > 2  ⇒  3x > 6  ⇒  x > 2\nOr 3x - 4 < -2  ⇒  3x < 2  ⇒  x < 2/3\nSolution set: (-∞, 2/3) ∪ (2, ∞).",
+          "ar": "1) حل المتباينة |3x - 4| ≤ 2: نفكها إلى -2 ≤ 3x - 4 ≤ 2، ثم نضيف 4 ونقسم على 3 فنحصل على [2/3, 2].\n2) حل المتباينة |3x - 4| > 2: إما x > 2 أو x < 2/3، فتكون مجموعة الحل (-∞, 2/3) ∪ (2, ∞).",
           "src": { "file": "calculus1-f02", "page": 10 }
         }
       ],
@@ -177,45 +214,57 @@
         {
           "id": "l01-s3-c1",
           "type": "mcq",
-          "q": "ما مجموعة حل المتباينة |3x - 4| ≤ 2؟",
+          "q": "What is the solution set of the inequality |3x - 4| ≤ 2?",
+          "qAr": "ما مجموعة حل المتباينة |3x - 4| ≤ 2؟",
           "options": ["[2/3, 2]", "(-∞, 2/3] ∪ [2, ∞)", "(2/3, 2)", "[-2, 2]"],
+          "optionsAr": ["[2/3, 2]", "(-∞, 2/3] ∪ [2, ∞)", "(2/3, 2)", "[-2, 2]"],
           "answer": 0,
-          "explain": "نفك المتباينة إلى -2 ≤ 3x - 4 ≤ 2، ثم نضيف 4 فنحصل على 2 ≤ 3x ≤ 6، وبالقسمة على 3 نجد [2/3, 2].",
+          "explain": "Rewrite as -2 ≤ 3x - 4 ≤ 2, add 4 to get 2 ≤ 3x ≤ 6, and divide by 3 to get [2/3, 2].",
+          "explainAr": "نفك المتباينة إلى -2 ≤ 3x - 4 ≤ 2، ثم نضيف 4 فنحصل على 2 ≤ 3x ≤ 6، وبالقسمة على 3 نجد [2/3, 2].",
           "whyWrong": {
-            "1": "هذه مجموعة حل المتباينة |3x - 4| ≥ 2 وليس ≤ 2.",
-            "2": "وجود إشارة المساواة ≤ يجعل الفترة مغلقة وليست مفتوحة.",
-            "3": "لم يتم حل المتباينة لإيجاد x بعد إضافة 4 والقسمة على 3."
+            "1": "This is the solution set of |3x - 4| ≥ 2, not ≤ 2.",
+            "2": "The ≤ sign includes the endpoints, making the interval closed rather than open.",
+            "3": "The inequality was not solved for x by adding 4 and dividing by 3."
           },
           "src": { "file": "calculus1-f02", "page": 10 }
         },
         {
           "id": "l01-s3-c2",
           "type": "tf",
-          "q": "المتباينة |x| > a (حيث a > 0) تكافئ -a < x < a.",
+          "q": "The inequality |x| > a (where a > 0) is equivalent to -a < x < a.",
+          "qAr": "المتباينة |x| > a (حيث a > 0) تكافئ -a < x < a.",
           "answer": false,
-          "explain": "خطأ؛ المتباينة |x| > a تكافئ x > a أو x < -a، بينما -a < x < a تكافئ |x| < a.",
-          "whyWrong": {
-            "true": "إشارة أكبر من (>) تعطي اتحاد فترتين خارج [-a, a] وليس فترة محصورة."
-          },
+          "explain": "False; |x| > a is equivalent to x > a or x < -a, whereas -a < x < a is equivalent to |x| < a.",
+          "explainAr": "خطأ؛ المتباينة |x| > a تكافئ x > a أو x < -a، بينما -a < x < a تكافئ |x| < a.",
+          "whyWrong": "The greater-than sign (>) produces a union of two intervals outside [-a, a], not a bounded interval.",
           "src": { "file": "calculus1-f06", "page": 2 }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "الهندسة التحليلية: المسافة والدائرة والمستقيم",
+      "title": "Analytic Geometry: Distance, Circles & Lines",
+      "ar": "الهندسة التحليلية: المسافة والدائرة والمستقيم",
       "blocks": [
         {
           "type": "table",
-          "caption": "قوانين الهندسة التحليلية الأساسية",
-          "headers": ["المفهوم", "القانون الرياضي", "ملاحظة"],
+          "caption": "Fundamental Analytic Geometry Formulas",
+          "headers": ["Concept", "Formula", "Note"],
           "rows": [
-            ["المسافة بين نقطتين (Distance)", "d = √((x₂ - x₁)² + (y₂ - y₁)²)", "مشتق من نظرية فيثاغورس"],
-            ["معادلة الدائرة (Circle)", "(x - h)² + (y - k)² = r²", "المركز (h, k) ونصف القطر r"],
-            ["الميل (Slope)", "m = (y₂ - y₁) / (x₂ - x₁)", "حيث x₂ ≠ x₁"],
+            ["Distance Between Two Points", "d = √((x₂ - x₁)² + (y₂ - y₁)²)", "Derived from the Pythagorean theorem"],
+            ["Equation of a Circle", "(x - h)² + (y - k)² = r²", "Center (h, k) and radius r"],
+            ["Slope", "m = (y₂ - y₁) / (x₂ - x₁)", "Where x₂ ≠ x₁"],
+            ["Point-Slope Form of a Line", "y - y₁ = m(x - x₁)", "Or slope-intercept form y = mx + b"],
+            ["Parallel Lines", "m₁ = m₂", "Parallel lines have equal slopes"],
+            ["Perpendicular Lines", "m₁ · m₂ = -1  (i.e. m₂ = -1/m₁)", "Perpendicular slope is the negative reciprocal"]
+          ],
+          "rowsAr": [
+            ["المسافة بين نقطتين", "d = √((x₂ - x₁)² + (y₂ - y₁)²)", "مشتق من نظرية فيثاغورس"],
+            ["معادلة الدائرة", "(x - h)² + (y - k)² = r²", "المركز (h, k) ونصف القطر r"],
+            ["الميل", "m = (y₂ - y₁) / (x₂ - x₁)", "حيث x₂ ≠ x₁"],
             ["معادلة المستقيم بمعلومية نقطة وميل", "y - y₁ = m(x - x₁)", "أو بصيغة الميل والمقطع y = mx + b"],
-            ["التوازي (Parallel)", "m₁ = m₂", "المستقيمان المتوازيان لهما نفس الميل"],
-            ["التعامد (Perpendicular)", "m₁ · m₂ = -1  (أي m₂ = -1/m₁)", "ميل العمودي هو المعكوس السالب للميل"]
+            ["التوازي", "m₁ = m₂", "المستقيمان المتوازيان لهما نفس الميل"],
+            ["التعامد", "m₁ · m₂ = -1  (أي m₂ = -1/m₁)", "ميل العمودي هو المعكوس السالب للميل"]
           ],
           "src": [
             { "file": "calculus1-f02", "page": "10-11" },
@@ -224,15 +273,17 @@
         },
         {
           "type": "example",
-          "title": "إيجاد مركز ونصف قطر دائرة ومعادلة مستقيم عمودي",
-          "text": "1) أوجد مركز ونصف قطر الدائرة: (x - 3)² + (y + 2)² = 16\nالحل: بالمقارنة مع (x - h)² + (y - k)² = r² نجد المركز (h, k) = (3, -2) ونصف القطر r = √16 = 4.\n\n2) أوجد ميل المستقيم العمودي على المستقيم y = 2x + 5:\nالحل: ميل المستقيم المعطى m₁ = 2، إذن ميل العمودي m₂ = -1/m₁ = -1/2.",
+          "title": "Finding a Circle's Center & Radius and a Perpendicular Line's Slope",
+          "text": "1) Find the center and radius of the circle: (x - 3)² + (y + 2)² = 16\nSolution: Comparing with (x - h)² + (y - k)² = r², the center is (h, k) = (3, -2) and the radius is r = √16 = 4.\n\n2) Find the slope of a line perpendicular to y = 2x + 5:\nSolution: The given line has slope m₁ = 2, so the perpendicular slope is m₂ = -1/m₁ = -1/2.",
+          "ar": "1) أوجد مركز ونصف قطر الدائرة (x - 3)² + (y + 2)² = 16: المركز (3, -2) ونصف القطر r = √16 = 4.\n2) ميل المستقيم العمودي على y = 2x + 5 هو m₂ = -1/2.",
           "src": { "file": "calculus1-f02", "page": "10-11" }
         },
         {
           "type": "note",
           "variant": "tip",
-          "title": "إكمال المربع لمعادلة الدائرة",
-          "text": "عندما تُعطى معادلة الدائرة بصورة مفكوكة مثل x² + y² + Dx + Ey + F = 0، نجمع حدود x وحدود y ونكمل المربع لكل منهما بإضافة (معامل x / 2)² و (معامل y / 2)² للطرفين للوصول إلى الصورة القياسية.",
+          "title": "Completing the Square for a Circle Equation",
+          "text": "When a circle equation is given in expanded form x² + y² + Dx + Ey + F = 0, group the x-terms and y-terms and complete the square for each by adding (D/2)² and (E/2)² to both sides to reach standard form.",
+          "ar": "عندما تُعطى معادلة الدائرة بصورة مفكوكة مثل x² + y² + Dx + Ey + F = 0، نجمع حدود x وحدود y ونكمل المربع لكل منهما بإضافة (معامل x / 2)² و (معامل y / 2)² للطرفين للوصول إلى الصورة القياسية.",
           "src": { "file": "calculus1-f02", "page": 11 }
         }
       ],
@@ -240,23 +291,28 @@
         {
           "id": "l01-s4-c1",
           "type": "mcq",
-          "q": "إذا كان ميل مستقيم يساوي 3، فإن ميل المستقيم العمودي عليه يساوي:",
+          "q": "If a line has slope 3, what is the slope of a line perpendicular to it?",
+          "qAr": "إذا كان ميل مستقيم يساوي 3، فإن ميل المستقيم العمودي عليه يساوي:",
           "options": ["3", "-3", "1/3", "-1/3"],
+          "optionsAr": ["3", "-3", "1/3", "-1/3"],
           "answer": 3,
-          "explain": "شرط التعامد هو m₁ · m₂ = -1، وبالتعويض m₁ = 3 نجد m₂ = -1/3.",
+          "explain": "The perpendicularity condition is m₁ · m₂ = -1. Substituting m₁ = 3 gives m₂ = -1/3.",
+          "explainAr": "شرط التعامد هو m₁ · m₂ = -1، وبالتعويض m₁ = 3 نجد m₂ = -1/3.",
           "whyWrong": {
-            "0": "هذا ميل المستقيم الموازي وليس العمودي.",
-            "1": "تم عكس الإشارة فقط دون قلب العدد.",
-            "2": "تم قلب العدد فقط دون عكس الإشارة."
+            "0": "This is the slope of a parallel line, not a perpendicular one.",
+            "1": "Only the sign was flipped without taking the reciprocal.",
+            "2": "Only the reciprocal was taken without flipping the sign."
           },
           "src": { "file": "calculus1-f06", "page": 2 }
         },
         {
           "id": "l01-s4-c2",
           "type": "fill",
-          "q": "المعادلة القياسية للدائرة التي مركزها (h, k) ونصف قطرها r هي (x - h)² + (y - k)² = ____.",
+          "q": "The standard equation of a circle with center (h, k) and radius r is (x - h)² + (y - k)² = ____.",
+          "qAr": "المعادلة القياسية للدائرة التي مركزها (h, k) ونصف قطرها r هي (x - h)² + (y - k)² = ____.",
           "answers": ["r²", "r^2", "r2"],
-          "explain": "الطرف الأيمن في معادلة الدائرة القياسية هو مربع نصف القطر r².",
+          "explain": "The right-hand side of the standard circle equation is the square of the radius, r².",
+          "explainAr": "الطرف الأيمن في معادلة الدائرة القياسية هو مربع نصف القطر r².",
           "src": { "file": "calculus1-f02", "page": 10 }
         }
       ]
@@ -266,6 +322,13 @@
     {
       "type": "list",
       "items": [
+        "Exponent laws: add exponents when multiplying, subtract when dividing, negative exponents invert the base, and any non-zero number to the 0 power is 1.",
+        "An even root of an even power gives the absolute value |x|, whereas an odd root preserves the sign.",
+        "The discriminant Δ = b² - 4ac determines the number of real solutions of a quadratic equation (positive: 2, zero: 1, negative: 0).",
+        "The absolute value inequality |x| < a gives the bounded interval (-a, a), while |x| > a gives a union of two outer intervals.",
+        "Parallel lines have equal slopes (m₁ = m₂), and perpendicular lines satisfy m₁ · m₂ = -1."
+      ],
+      "itemsAr": [
         "قوانين الأسس: عند الضرب نجمع الأسس، وعند القسمة نطرحها، والأس السالب يقلب الأساس، والأس الصفري لعدد غير صفري يساوي 1.",
         "الجذر الزوجي لأس زوجي يعطي القيمة المطلقة |x|، أما الجذر الفردي فيحافظ على الإشارة.",
         "المميز Δ = b² - 4ac يحدد عدد الحلول الحقيقية للمعادلة التربيعية (موجب: حلان، صفر: حل واحد، سالب: لا حلول حقيقية).",
@@ -279,33 +342,36 @@
     }
   ],
   "glossary": [
-    { "term": "Exponents (الأسس)", "def": "القوى المرفوع لها الأساس وتخضع لقوانين الجمع والطرح والضرب عند التبسيط.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Radical / Root (جذر)", "def": "العملية العكسية للأس، مثل الجذر التربيعي والتكعيبي والنوني.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Discriminant (المميز)", "def": "المقدار b² - 4ac الذي يحدد عدد الحلول الحقيقية للمعادلة التربيعية.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Completing the square (إكمال المربع)", "def": "طريقة جبرية بإضافة (b/2)² لتحويل ثلاثي الحدود إلى مربع كامل.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Inequalities (المتباينات)", "def": "علاقات رياضية تستخدم رموز المقارنة (<، >، ≤، ≥) وتُكتب حلولها على شكل فترات.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Absolute Values (القيمة المطلقة)", "def": "المسافة بين العدد والصفر على خط الأعداد وهي دائماً غير سالبة.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Parallel & Perpendicular (التوازي والتعامد)", "def": "التوازي يعني تساوي الميلين m₁ = m₂، والتعامد يعني m₁ · m₂ = -1.", "src": { "file": "calculus1-f01", "page": 2 } }
+    { "term": "Exponents", "def": "Powers to which a base is raised, governed by product, quotient, and power rules during simplification.", "ar": "الأسس: القوى المرفوع لها الأساس وتخضع لقوانين الجمع والطرح والضرب عند التبسيط.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Radical / Root", "def": "The inverse operation of exponentiation, such as square, cube, and nth roots.", "ar": "الجذر: العملية العكسية للأس، مثل الجذر التربيعي والتكعيبي والنوني.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Discriminant", "def": "The expression b² - 4ac that determines the number of real solutions of a quadratic equation.", "ar": "المميز: المقدار b² - 4ac الذي يحدد عدد الحلول الحقيقية للمعادلة التربيعية.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Completing the Square", "def": "An algebraic method of adding (b/2)² to turn a quadratic trinomial into a perfect square.", "ar": "إكمال المربع: طريقة جبرية بإضافة (b/2)² لتحويل ثلاثي الحدود إلى مربع كامل.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Inequalities", "def": "Mathematical relations using comparison symbols (<, >, ≤, ≥) whose solutions are written as intervals.", "ar": "المتباينات: علاقات رياضية تستخدم رموز المقارنة (<، >، ≤، ≥) وتُكتب حلولها على شكل فترات.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Absolute Value", "def": "The distance between a number and zero on the number line, always non-negative.", "ar": "القيمة المطلقة: المسافة بين العدد والصفر على خط الأعداد وهي دائماً غير سالبة.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Parallel & Perpendicular", "def": "Parallel lines satisfy m₁ = m₂; perpendicular lines satisfy m₁ · m₂ = -1.", "ar": "التوازي والتعامد: التوازي يعني تساوي الميلين m₁ = m₂، والتعامد يعني m₁ · m₂ = -1.", "src": { "file": "calculus1-f01", "page": 2 } }
   ],
   "dontForget": [
-    { "text": "فرّق دائماً بين -2⁴ = -16 و (-2)⁴ = 16؛ وجود الأقواس يغير الإشارة.", "src": { "file": "calculus1-f02", "page": 1 } },
-    { "text": "تذكر أن ⁴√(16t⁴) = 2|t| وليس 2t لأن الدليل زوجي.", "src": { "file": "calculus1-f02", "page": 4 } },
-    { "text": "عند ضرب أو قسمة طرفي متباينة على عدد سالب، يجب عكس إشارة المتباينة فوراً.", "src": { "file": "calculus1-f06", "page": 2 } },
-    { "text": "في معادلة الدائرة (x - h)² + (y - k)² = r² لا تنسَ أخذ الجذر التربيعي للطرف الأيمن لإيجاد نصف القطر r.", "src": { "file": "calculus1-f02", "page": 10 } }
+    { "text": "Always distinguish between -2⁴ = -16 and (-2)⁴ = 16; parentheses change the sign.", "ar": "فرّق دائماً بين -2⁴ = -16 و (-2)⁴ = 16؛ وجود الأقواس يغير الإشارة.", "src": { "file": "calculus1-f02", "page": 1 } },
+    { "text": "Remember that ⁴√(16t⁴) = 2|t| (not 2t) because the root index is even.", "ar": "تذكر أن ⁴√(16t⁴) = 2|t| وليس 2t لأن الدليل زوجي.", "src": { "file": "calculus1-f02", "page": 4 } },
+    { "text": "When multiplying or dividing both sides of an inequality by a negative number, immediately reverse the inequality sign.", "ar": "عند ضرب أو قسمة طرفي متباينة على عدد سالب، يجب عكس إشارة المتباينة فوراً.", "src": { "file": "calculus1-f06", "page": 2 } },
+    { "text": "In the circle equation (x - h)² + (y - k)² = r², don't forget to take the square root of the right-hand side to find the radius r.", "ar": "في معادلة الدائرة (x - h)² + (y - k)² = r² لا تنسَ أخذ الجذر التربيعي للطرف الأيمن لإيجاد نصف القطر r.", "src": { "file": "calculus1-f02", "page": 10 } }
   ],
   "questions": [
     {
       "id": "l01-q01",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما قيمة المقدار 8^(5/3)؟",
+      "q": "What is the value of 8^(5/3)?",
+      "qAr": "ما قيمة المقدار 8^(5/3)؟",
       "options": ["16", "32", "64", "40/3"],
+      "optionsAr": ["16", "32", "64", "40/3"],
       "answer": 1,
       "explain": "8^(5/3) = (³√8)⁵ = 2⁵ = 32.",
+      "explainAr": "8^(5/3) = (³√8)⁵ = 2⁵ = 32.",
       "whyWrong": {
-        "0": "2⁴ = 16 وليس 2⁵.",
-        "2": "2⁶ = 64 وليس 2⁵.",
-        "3": "الأس الكسري يعني جذراً وقوة وليس ضرباً للأساس في الأس."
+        "0": "2⁴ = 16, not 2⁵.",
+        "2": "2⁶ = 64, not 2⁵.",
+        "3": "A rational exponent means a root and a power, not multiplying the base by the exponent."
       },
       "src": { "file": "calculus1-f02", "page": 5 }
     },
@@ -313,14 +379,17 @@
       "id": "l01-q02",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما قيمة المقدار ¹¹√((-81)¹¹)؟",
+      "q": "What is the value of ¹¹√((-81)¹¹)?",
+      "qAr": "ما قيمة المقدار ¹¹√((-81)¹¹)؟",
       "options": ["81", "-81", "9", "-9"],
+      "optionsAr": ["81", "-81", "9", "-9"],
       "answer": 1,
-      "explain": "لأن دليل الجذر 11 عدد فردي، فإن الجذر الفردي يحافظ على إشارة ما تحته فيكون الناتج -81.",
+      "explain": "Because the index 11 is odd, the odd root preserves the sign of the radicand, giving -81.",
+      "explainAr": "لأن دليل الجذر 11 عدد فردي، فإن الجذر الفردي يحافظ على إشارة ما تحته فيكون الناتج -81.",
       "whyWrong": {
-        "0": "القيمة الموجبة 81 تكون عندما يكون دليل الجذر زوجياً مثل 16.",
-        "2": "الجذر من الدرجة 11 يلغي الأس 11 مباشرة.",
-        "3": "لا نأخذ جذراً تربيعياً إضافياً للعدد 81."
+        "0": "A positive value of 81 occurs only when the root index is even, such as 16.",
+        "2": "The 11th root cancels the 11th power directly.",
+        "3": "Do not take an extra square root of 81."
       },
       "src": { "file": "calculus1-f02", "page": 4 }
     },
@@ -328,14 +397,17 @@
       "id": "l01-q03",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما تبسيط المقدار ⁴√(16t⁴)؟",
+      "q": "Simplify the expression ⁴√(16t⁴):",
+      "qAr": "ما تبسيط المقدار ⁴√(16t⁴)؟",
       "options": ["2t", "4|t|", "2|t|", "16t"],
+      "optionsAr": ["2t", "4|t|", "2|t|", "16t"],
       "answer": 2,
-      "explain": "⁴√16 = 2 و ⁴√(t⁴) = |t| لأن الدليل زوجي، فيكون الناتج 2|t|.",
+      "explain": "⁴√16 = 2 and ⁴√(t⁴) = |t| because the index is even, so the result is 2|t|.",
+      "explainAr": "⁴√16 = 2 و ⁴√(t⁴) = |t| لأن الدليل زوجي، فيكون الناتج 2|t|.",
       "whyWrong": {
-        "0": "يجب وضع القيمة المطلقة |t| لأن دليل الجذر زوجي و t قد يكون سالباً.",
-        "1": "الجذر الرابع للعدد 16 هو 2 وليس 4 (لأن 2⁴ = 16).",
-        "3": "لم يُؤخذ الجذر الرابع للعدد 16 ولا القيمة المطلقة لـ t."
+        "0": "Absolute value bars |t| are required because the index is even and t may be negative.",
+        "1": "The fourth root of 16 is 2, not 4 (since 2⁴ = 16).",
+        "3": "Neither the fourth root of 16 nor the absolute value of t was taken."
       },
       "src": { "file": "calculus1-f02", "page": 4 }
     },
@@ -343,14 +415,17 @@
       "id": "l01-q04",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما قيمة المقدار 36^(-1/2)؟",
+      "q": "What is the value of 36^(-1/2)?",
+      "qAr": "ما قيمة المقدار 36^(-1/2)؟",
       "options": ["-6", "6", "1/6", "-1/6"],
+      "optionsAr": ["-6", "6", "1/6", "-1/6"],
       "answer": 2,
-      "explain": "الأس السالب يقلب العدد والأس 1/2 يعني الجذر التربيعي، إذن 36^(-1/2) = 1/√36 = 1/6.",
+      "explain": "A negative exponent takes the reciprocal and the 1/2 power is the square root, so 36^(-1/2) = 1/√36 = 1/6.",
+      "explainAr": "الأس السالب يقلب العدد والأس 1/2 يعني الجذر التربيعي، إذن 36^(-1/2) = 1/√36 = 1/6.",
       "whyWrong": {
-        "0": "الأس السالب لا يعني إشارة سالبة للنتيجة بل يعني المقلوب.",
-        "1": "هذه قيمة 36^(1/2) وليس 36^(-1/2).",
-        "3": "العدد الموجب المرفوع لأي أس حقيقي يبقى موجباً."
+        "0": "A negative exponent means reciprocal, not a negative result.",
+        "1": "This is the value of 36^(1/2), not 36^(-1/2).",
+        "3": "A positive base raised to any real exponent remains positive."
       },
       "src": { "file": "calculus1-f02", "page": 5 }
     },
@@ -358,14 +433,17 @@
       "id": "l01-q05",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما تبسيط المقدار (5x)³؟",
+      "q": "Simplify the expression (5x)³:",
+      "qAr": "ما تبسيط المقدار (5x)³؟",
       "options": ["5x³", "15x³", "125x³", "25x³"],
+      "optionsAr": ["5x³", "15x³", "125x³", "25x³"],
       "answer": 2,
-      "explain": "يتوزع الأس 3 على الضرب: (5x)³ = 5³ · x³ = 125x³.",
+      "explain": "The exponent 3 distributes over multiplication: (5x)³ = 5³ · x³ = 125x³.",
+      "explainAr": "يتوزع الأس 3 على الضرب: (5x)³ = 5³ · x³ = 125x³.",
       "whyWrong": {
-        "0": "نسيان رفع العدد 5 للأس 3.",
-        "1": "تم ضرب 5 في 3 بدلاً من حساب 5³.",
-        "3": "25 هي 5² وليست 5³."
+        "0": "Forgot to raise 5 to the 3rd power.",
+        "1": "Multiplied 5 by 3 instead of computing 5³.",
+        "3": "25 is 5², not 5³."
       },
       "src": { "file": "calculus1-f02", "page": 2 }
     },
@@ -373,14 +451,17 @@
       "id": "l01-q06",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما مجموعة حل المتباينة |3x - 4| > 2؟",
+      "q": "What is the solution set of the inequality |3x - 4| > 2?",
+      "qAr": "ما مجموعة حل المتباينة |3x - 4| > 2؟",
       "options": ["(2/3, 2)", "[2/3, 2]", "(-∞, 2/3) ∪ (2, ∞)", "(-∞, 2/3] ∪ [2, ∞)"],
+      "optionsAr": ["(2/3, 2)", "[2/3, 2]", "(-∞, 2/3) ∪ (2, ∞)", "(-∞, 2/3] ∪ [2, ∞)"],
       "answer": 2,
-      "explain": "نفك المتباينة إلى 3x - 4 > 2 (أي x > 2) أو 3x - 4 < -2 (أي x < 2/3)، فتكون مجموعة الحل (-∞, 2/3) ∪ (2, ∞).",
+      "explain": "Rewrite as 3x - 4 > 2 (x > 2) or 3x - 4 < -2 (x < 2/3), giving (-∞, 2/3) ∪ (2, ∞).",
+      "explainAr": "نفك المتباينة إلى 3x - 4 > 2 (أي x > 2) أو 3x - 4 < -2 (أي x < 2/3)، فتكون مجموعة الحل (-∞, 2/3) ∪ (2, ∞).",
       "whyWrong": {
-        "0": "هذه مجموعة حل |3x - 4| < 2.",
-        "1": "هذه مجموعة حل |3x - 4| ≤ 2.",
-        "3": "المتباينة لا تحتوي على مساواة، لذا يجب أن تكون الأقواس مفتوحة."
+        "0": "This is the solution set of |3x - 4| < 2.",
+        "1": "This is the solution set of |3x - 4| ≤ 2.",
+        "3": "The inequality is strict (>), so the intervals must be open."
       },
       "src": { "file": "calculus1-f02", "page": 10 }
     },
@@ -388,90 +469,104 @@
       "id": "l01-q07",
       "type": "tf",
       "origin": "exam",
-      "q": "قيمة المقدار (2/3)⁰ تساوي 1.",
+      "q": "The value of (2/3)⁰ equals 1.",
+      "qAr": "قيمة المقدار (2/3)⁰ تساوي 1.",
       "answer": true,
-      "explain": "صحيح؛ أي عدد حقيقي غير صفري مرفوع للأس صفر يساوي 1.",
-      "whyWrong": {
-        "false": "القاعدة تنص على أن a⁰ = 1 لكل a ≠ 0."
-      },
+      "explain": "True; any non-zero real number raised to the power 0 equals 1.",
+      "explainAr": "صحيح؛ أي عدد حقيقي غير صفري مرفوع للأس صفر يساوي 1.",
+      "whyWrong": "The zero-exponent rule states that a⁰ = 1 for every a ≠ 0.",
       "src": { "file": "calculus1-f02", "page": 1 }
     },
     {
       "id": "l01-q08",
       "type": "tf",
-      "q": "إذا كان المستقيمان متوازيين فإن حاصل ضرب ميليهما يساوي -1.",
+      "q": "If two lines are parallel, the product of their slopes equals -1.",
+      "qAr": "إذا كان المستقيمان متوازيين فإن حاصل ضرب ميليهما يساوي -1.",
       "answer": false,
-      "explain": "خطأ؛ شرط التوازي هو تساوي الميلين (m₁ = m₂)، أما m₁ · m₂ = -1 فهو شرط التعامد.",
-      "whyWrong": {
-        "true": "m₁ · m₂ = -1 هو شرط التعامد (Perpendicular) وليس التوازي (Parallel)."
-      },
+      "explain": "False; parallel lines have equal slopes (m₁ = m₂), whereas m₁ · m₂ = -1 is the condition for perpendicular lines.",
+      "explainAr": "خطأ؛ شرط التوازي هو تساوي الميلين (m₁ = m₂)، أما m₁ · m₂ = -1 فهو شرط التعامد.",
+      "whyWrong": "m₁ · m₂ = -1 is the condition for perpendicular lines, not parallel lines.",
       "src": { "file": "calculus1-f06", "page": 2 }
     },
     {
       "id": "l01-q09",
       "type": "fill",
       "origin": "exam",
-      "q": "قيمة المقدار 4⁻³ على صورة كسر هي ____.",
+      "q": "Written as a fraction, the value of 4⁻³ is ____.",
+      "qAr": "قيمة المقدار 4⁻³ على صورة كسر هي ____.",
       "answers": ["1/64"],
       "explain": "4⁻³ = 1 / 4³ = 1/64.",
+      "explainAr": "4⁻³ = 1 / 4³ = 1/64.",
       "src": { "file": "calculus1-f02", "page": 1 }
     },
     {
       "id": "l01-q10",
       "type": "fill",
       "origin": "exam",
-      "q": "عند كتابة x^(5/3) على صورة جذرية تصبح ____.",
+      "q": "Written in radical form, x^(5/3) equals ____.",
+      "qAr": "عند كتابة x^(5/3) على صورة جذرية تصبح ____.",
       "answers": ["³√(x⁵)", "³√x⁵", "(³√x)⁵"],
-      "explain": "المقام 3 يمثل دليل الجذر والبسط 5 يمثل الأس، إذن x^(5/3) = ³√(x⁵).",
+      "explain": "The denominator 3 is the root index and the numerator 5 is the power, so x^(5/3) = ³√(x⁵).",
+      "explainAr": "المقام 3 يمثل دليل الجذر والبسط 5 يمثل الأس، إذن x^(5/3) = ³√(x⁵).",
       "src": { "file": "calculus1-f02", "page": 5 }
     },
     {
       "id": "l01-q11",
       "type": "match",
-      "q": "طابق كل مصطلح إنجليزي من ملف أهم كلمات التفاضل بمعناه الرياضي الصحيح:",
+      "q": "Match each Calculus vocabulary term with its correct mathematical meaning:",
+      "qAr": "طابق كل مصطلح إنجليزي من ملف أهم كلمات التفاضل بمعناه الرياضي الصحيح:",
       "pairs": [
-        { "left": "Discriminant", "right": "المميز (b² - 4ac)" },
-        { "left": "Completing the square", "right": "إكمال المربع بإضافة (b/2)²" },
-        { "left": "Denominator", "right": "المقام" },
-        { "left": "Numerator", "right": "البسط" }
+        { "left": "Discriminant", "right": "The expression b² - 4ac" },
+        { "left": "Completing the square", "right": "Adding (b/2)² to form a perfect square" },
+        { "left": "Denominator", "right": "The bottom expression of a fraction" },
+        { "left": "Numerator", "right": "The top expression of a fraction" }
       ],
-      "explain": "هذه المصطلحات أساسية لقراءة أسئلة الاختبار باللغة الإنجليزية بدقة.",
+      "explain": "These terms are essential for reading English Calculus exam questions accurately.",
+      "explainAr": "هذه المصطلحات أساسية لقراءة أسئلة الاختبار باللغة الإنجليزية بدقة.",
       "src": { "file": "calculus1-f01", "page": 2 }
     },
     {
       "id": "l01-q12",
       "type": "order",
-      "q": "رتّب خطوات حل المتباينة |3x - 4| ≤ 2 بالترتيب الصحيح:",
+      "q": "Arrange the steps for solving the inequality |3x - 4| ≤ 2 in the correct order:",
+      "qAr": "رتّب خطوات حل المتباينة |3x - 4| ≤ 2 بالترتيب الصحيح:",
       "items": [
-        "فك القيمة المطلقة إلى متباينة مركبة: -2 ≤ 3x - 4 ≤ 2",
-        "إضافة 4 لجميع الأطراف: 2 ≤ 3x ≤ 6",
-        "قسمة جميع الأطراف على 3: 2/3 ≤ x ≤ 2",
-        "كتابة مجموعة الحل على صورة فترة مغلقة: [2/3, 2]"
+        "Rewrite the absolute value as a compound inequality: -2 ≤ 3x - 4 ≤ 2",
+        "Add 4 to all three parts: 2 ≤ 3x ≤ 6",
+        "Divide all three parts by 3: 2/3 ≤ x ≤ 2",
+        "Write the solution set as a closed interval: [2/3, 2]"
       ],
-      "explain": "نفك القيمة المطلقة أولاً، ثم نعزل المتغير x بالجمع ثم القسمة، وأخيراً نكتب الفترة.",
+      "explain": "First remove the absolute value, then isolate x by adding and dividing, and finally write the interval.",
+      "explainAr": "نفك القيمة المطلقة أولاً، ثم نعزل المتغير x بالجمع ثم القسمة، وأخيراً نكتب الفترة.",
       "src": { "file": "calculus1-f02", "page": 10 }
     },
     {
       "id": "l01-q13",
       "type": "short",
-      "q": "كيف نفرّق بين عدد الحلول الحقيقية للمعادلة التربيعية ax² + bx + c = 0 باستخدام المميز؟",
-      "answer": "نحسب المميز Δ = b² - 4ac؛ إذا كان موجباً يوجد حلان حقيقيان مختلفان، وإذا كان صفراً يوجد حل حقيقي واحد، وإذا كان سالباً لا توجد حلول حقيقية.",
-      "keywords": ["b² - 4ac", "موجب", "حلان", "صفر", "سالب"],
-      "explain": "إشارة المميز تحت الجذر التربيعي في القانون العام تحدد مباشرة عدد الجذور الحقيقية.",
+      "q": "How do we determine the number of real solutions of ax² + bx + c = 0 using the discriminant?",
+      "qAr": "كيف نفرّق بين عدد الحلول الحقيقية للمعادلة التربيعية ax² + bx + c = 0 باستخدام المميز؟",
+      "answer": "Compute the discriminant Δ = b² - 4ac: if positive, there are two distinct real solutions; if zero, one real solution; if negative, no real solutions.",
+      "answerAr": "نحسب المميز Δ = b² - 4ac؛ إذا كان موجباً يوجد حلان حقيقيان مختلفان، وإذا كان صفراً يوجد حل حقيقي واحد، وإذا كان سالباً لا توجد حلول حقيقية.",
+      "keywords": ["b² - 4ac", "positive", "two", "zero", "negative"],
+      "explain": "The sign of the discriminant under the square root in the quadratic formula directly determines the number of real roots.",
+      "explainAr": "إشارة المميز تحت الجذر التربيعي في القانون العام تحدد مباشرة عدد الجذور الحقيقية.",
       "src": { "file": "calculus1-f02", "page": "7-8" }
     },
     {
       "id": "l01-q14",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما قيمة المقدار ³√(27 · 64)؟",
+      "q": "What is the value of ³√(27 · 64)?",
+      "qAr": "ما قيمة المقدار ³√(27 · 64)؟",
       "options": ["7", "12", "24", "36"],
+      "optionsAr": ["7", "12", "24", "36"],
       "answer": 1,
       "explain": "³√(27 · 64) = ³√27 · ³√64 = 3 · 4 = 12.",
+      "explainAr": "³√(27 · 64) = ³√27 · ³√64 = 3 · 4 = 12.",
       "whyWrong": {
-        "0": "تم جمع 3 + 4 بدلاً من ضربهما.",
-        "2": "3 · 4 = 12 وليس 24.",
-        "3": "³√64 = 4 وليس 12."
+        "0": "Added 3 + 4 instead of multiplying them.",
+        "2": "3 · 4 = 12, not 24.",
+        "3": "³√64 = 4, not 12."
       },
       "src": { "file": "calculus1-f02", "page": 3 }
     }

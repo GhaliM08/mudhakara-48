@@ -1,11 +1,13 @@
 {
   "id": "l05",
   "subjectId": "python1",
-  "title": "القوائم Lists",
+  "title": "Lists",
+  "ar": "القوائم Lists",
   "intro": [
     {
       "type": "p",
-      "text": "تُعد **القائمة (`List`)** من أكثر أنواع البيانات تنوعًا ومرونة في بايثون، وتنتمي إلى **مجموعات بايثون الأربعة (`Python Collections`)** إلى جانب `Tuple` و`Set` و`Dictionary`. وتُصنّف القائمة ضمن أنواع البيانات التسلسلية (`Sequence data type`) مثل النصوص، وتُكتب قيمها مفصولة بفواصل بين أقواس مربعة **`[ ]`**.",
+      "text": "The **List (`List`)** is one of the most versatile and flexible data types in Python, belonging to the **four Python Collections (`Python Collections`)** alongside `Tuple`, `Set`, and `Dictionary`. A list is classified as a sequence data type (`Sequence data type`) like strings, and its values are written separated by commas inside square brackets **`[ ]`**.",
+      "ar": "تُعد **القائمة (`List`)** من أكثر أنواع البيانات تنوعًا ومرونة في بايثون، وتنتمي إلى **مجموعات بايثون الأربعة (`Python Collections`)** إلى جانب `Tuple` و`Set` و`Dictionary`. وتُصنّف القائمة ضمن أنواع البيانات التسلسلية (`Sequence data type`) مثل النصوص، وتُكتب قيمها مفصولة بفواصل بين أقواس مربعة **`[ ]`**.",
       "src": [
         { "file": "python1-f14", "page": "1-2" },
         { "file": "python1-f07", "page": "1-2" }
@@ -13,7 +15,8 @@
     },
     {
       "type": "p",
-      "text": "تغطي المحاضرة الخامسة: مقارنة هياكل البيانات الأربعة، إنشاء القوائم وفهرستها وتقطيعها، التحديث والحذف، الدالتين المدمجتين `len()` و`sum()`، العمليات الأساسية (`+`, `*`, `in`)، دوال القوائم (`pop`, `count`, `append`, `extend`, `insert`, `sort`)، المرور بـ `for`، و**تعابير بناء القوائم (`List Comprehensions`)**.",
+      "text": "Lecture 5 covers: comparing the four collection data structures, creating, indexing, and slicing lists, updating and deleting elements, the built-in functions `len()` and `sum()`, basic operations (`+`, `*`, `in`), list methods (`pop`, `count`, `append`, `extend`, `insert`, `sort`), iterating with `for`, and **List Comprehensions (`List Comprehensions`)**.",
+      "ar": "تغطي المحاضرة الخامسة: مقارنة هياكل البيانات الأربعة، إنشاء القوائم وفهرستها وتقطيعها، التحديث والحذف، الدالتين المدمجتين `len()` و`sum()`، العمليات الأساسية (`+`, `*`, `in`)، دوال القوائم (`pop`, `count`, `append`, `extend`, `insert`, `sort`)، المرور بـ `for`، و**تعابير بناء القوائم (`List Comprehensions`)**.",
       "src": [
         { "file": "python1-f07", "page": 1 },
         { "file": "python1-f14", "page": "34-35" }
@@ -23,17 +26,19 @@
   "sections": [
     {
       "id": "s1",
-      "title": "مجموعات بايثون الأربعة وخصائص القوائم",
+      "title": "The Four Python Collections and List Properties",
+      "ar": "مجموعات بايثون الأربعة وخصائص القوائم",
       "blocks": [
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة هياكل بيانات المجموعات الأربعة في بايثون",
+          "title": "Comparison of the Four Collection Data Structures in Python",
+          "titleAr": "مقارنة هياكل بيانات المجموعات الأربعة في بايثون",
           "columns": ["List [ ]", "Tuple ( )", "Set { }", "Dictionary {k: v}"],
           "rows": [
-            { "label": "مرتب (Ordered)", "cells": ["نعم ✓", "نعم ✓", "لا ✗ (وغير مفهرس)", "نعم ✓"] },
-            { "label": "قابل للتغيير (Changeable)", "cells": ["نعم ✓", "لا ✗", "لا ✗*", "نعم ✓"] },
-            { "label": "يسمح بالتكرار (Duplicates)", "cells": ["نعم ✓", "نعم ✓", "لا ✗", "لا ✗ (للمفاتيح)"] }
+            { "label": "Ordered", "cells": ["Yes ✓", "Yes ✓", "No ✗ (and unindexed)", "Yes ✓"] },
+            { "label": "Changeable", "cells": ["Yes ✓", "No ✗", "No ✗*", "Yes ✓"] },
+            { "label": "Allows Duplicates", "cells": ["Yes ✓", "Yes ✓", "No ✗", "No ✗ (for keys)"] }
           ],
           "src": [
             { "file": "python1-f14", "page": "1, 34" },
@@ -43,6 +48,12 @@
         {
           "type": "list",
           "items": [
+            "**Ordered (`Ordered`)**: Elements have a defined order that does not change, and newly added items are placed at the end of the list.",
+            "**Changeable (`Changeable / Mutable`)**: Elements can be replaced, added, or removed after the list is created.",
+            "**Allow Duplicates (`Allow Duplicates`)**: Because each item has a distinct index (`Index`), the same value can appear multiple times, such as `[\"apple\", \"banana\", \"cherry\", \"apple\"]`.",
+            "**Heterogeneous (`Heterogeneous`)**: Elements do not have to be of the same data type; you can mix numbers, strings, booleans, and even nested lists (`Nested Lists`), such as `[\"abc\", 34, True, 40, \"male\"]`."
+          ],
+          "itemsAr": [
             "**مرتبة (`Ordered`)**: للعناصر ترتيب محدد لا يتغير، والعناصر الجديدة المُضافة توضع في نهاية القائمة.",
             "**قابلة للتغيير (`Changeable / Mutable`)**: يمكن استبدال عناصرها أو إضافتها أو حذفها بعد إنشاء القائمة.",
             "**تسمح بالتكرار (`Allow Duplicates`)**: بما أن لكل عنصر فهرسًا (`Index`) يميزه، يمكن تكرار نفس القيمة أكثر من مرة مثل `[\"apple\", \"banana\", \"cherry\", \"apple\"]`.",
@@ -55,7 +66,8 @@
         },
         {
           "type": "p",
-          "text": "تُسمى كل قيمة داخل القائمة **عنصرًا (`Element`)**، وتبدأ الفهرسة الموجبة من **`0`** للعنصر الأول و`1` للثاني وهكذا، بينما تبدأ الفهرسة السالبة من اليمين بالرقم **`-1`** للعنصر الأخير و`-2` لقبل الأخير.",
+          "text": "Each value inside a list is called an **element (`Element`)**. Positive indexing starts at **`0`** for the first element, `1` for the second, and so on, while negative indexing starts from the right at **`-1`** for the last element, `-2` for the second-to-last, and so on.",
+          "ar": "تُسمى كل قيمة داخل القائمة **عنصرًا (`Element`)**، وتبدأ الفهرسة الموجبة من **`0`** للعنصر الأول و`1` للثاني وهكذا، بينما تبدأ الفهرسة السالبة من اليمين بالرقم **`-1`** للعنصر الأخير و`-2` لقبل الأخير.",
           "src": [
             { "file": "python1-f14", "page": "2-3, 13" },
             { "file": "python1-f07", "page": "2-3" }
@@ -68,15 +80,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي هيكل بيانات في بايثون يتميز بأنه مرتب (`Ordered`) وقابل للتغيير (`Changeable`) ويسمح بالتكرار (`Allows duplicates`)؟",
+          "q": "Which Python data structure is ordered (`Ordered`), changeable (`Changeable`), and allows duplicates (`Allows duplicates`)?",
+          "qAr": "أي هيكل بيانات في بايثون يتميز بأنه مرتب (`Ordered`) وقابل للتغيير (`Changeable`) ويسمح بالتكرار (`Allows duplicates`)؟",
           "options": ["Tuple", "List", "Set", "Dictionary"],
+          "optionsAr": ["Tuple", "List", "Set", "Dictionary"],
           "answer": 1,
           "whyWrong": {
-            "0": "`Tuple` غير قابل للتغيير (`Unchangeable`).",
-            "2": "`Set` غير مرتبة ولا تسمح بالتكرار.",
-            "3": "`Dictionary` لا يسمح بتكرار المفاتيح."
+            "0": "`Tuple` is unchangeable (`Unchangeable`).",
+            "2": "`Set` is unordered and does not allow duplicates.",
+            "3": "`Dictionary` does not allow duplicate keys."
           },
-          "explain": "القائمة (`List`) هي الوحيدة التي تجمع الصفات الثلاث: مرتبة وقابلة للتغيير وتسمح بالتكرار.",
+          "explain": "A `List` is the only one that combines all three properties: ordered, changeable, and allows duplicates.",
+          "explainAr": "القائمة (`List`) هي الوحيدة التي تجمع الصفات الثلاث: مرتبة وقابلة للتغيير وتسمح بالتكرار.",
           "src": { "file": "python1-f14", "page": "1, 36" }
         },
         {
@@ -84,23 +99,33 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "يجب أن تكون جميع عناصر القائمة (`List`) في بايثون من نفس نوع البيانات.",
+          "q": "All elements of a Python `List` must have the same data type.",
+          "qAr": "يجب أن تكون جميع عناصر القائمة (`List`) في بايثون من نفس نوع البيانات.",
           "answer": false,
-          "whyWrong": "من مزايا القوائم في بايثون أنها تقبل خلط أنواع مختلفة مثل الأرقام والنصوص والقيم المنطقية والقوائم المتداخلة.",
-          "explain": "لا يُشترط أن تكون عناصر القائمة من نفس النوع.",
+          "whyWrong": "One advantage of Python lists is that they can mix different types such as numbers, strings, booleans, and nested lists.",
+          "explain": "Elements of a list do not have to be of the same data type.",
+          "explainAr": "لا يُشترط أن تكون عناصر القائمة من نفس النوع.",
           "src": { "file": "python1-f14", "page": "2, 36" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "الوصول والتقطيع والتحديث والحذف والعمليات الأساسية",
+      "title": "Accessing, Slicing, Updating, Deleting, and Basic Operations",
+      "ar": "الوصول والتقطيع والتحديث والحذف والعمليات الأساسية",
       "blocks": [
         {
           "type": "table",
-          "caption": "الفهرسة والتقطيع (`Indexing & Slicing`) على القائمة `L = ['spam', 'Spam', 'SPAM!']` و`x = [10, 40, 50, 30, 20]`",
-          "headers": ["التعبير", "المعنى", "مثال", "الناتج"],
+          "caption": "Indexing & Slicing (`Indexing & Slicing`) on `L = ['spam', 'Spam', 'SPAM!']` and `x = [10, 40, 50, 30, 20]`",
+          "headers": ["Expression", "Meaning", "Example", "Result"],
           "rows": [
+            ["`L[i]`", "Single element at positive index `i` (starts at `0`)", "`L[2]`", "`'SPAM!'`"],
+            ["`L[-i]`", "Single element from the right (starts at `-1`)", "`L[-2]`", "`'Spam'`"],
+            ["`x[a:b]`", "Slice returning a list from `a` up to `b - 1` (`b` is excluded)", "`x[1:3]`", "`[40, 50]`"],
+            ["`x[:b]`", "From the beginning up to index `b - 1`", "`x[:3]`", "`[10, 40, 50]`"],
+            ["`x[a:]`", "From index `a` to the end of the list", "`x[3:]`", "`[30, 20]`"]
+          ],
+          "rowsAr": [
             ["`L[i]`", "عنصر واحد عند الفهرس الموجب `i` (يبدأ من `0`)", "`L[2]`", "`'SPAM!'`"],
             ["`L[-i]`", "عنصر واحد من اليمين (يبدأ من `-1`)", "`L[-2]`", "`'Spam'`"],
             ["`x[a:b]`", "تقطيع يرجع قائمة من `a` حتى `b - 1` (`b` غير مشمول)", "`x[1:3]`", "`[40, 50]`"],
@@ -112,6 +137,12 @@
         {
           "type": "list",
           "items": [
+            "**Updating an element**: Place the indexed element on the left of `=`, such as `list1[2] = 2001` (replaces the element at index `2`).",
+            "**Deleting by value `list.remove(value)`**: Removes only the **first** element matching the value (if the value repeats, later occurrences remain).",
+            "**Deleting by index `del list[index]`**: Directly deletes the element at the specified index (e.g., `del my_list[2]`).",
+            "**The three basic operations**: Concatenation **`+`** (`Concatenation`) joins two lists into a new list, Repetition **`*`** (`Repetition`) repeats list elements, and Membership **`in`** (`Membership`) checks whether an element is present and returns `True` or `False`."
+          ],
+          "itemsAr": [
             "**تحديث عنصر**: نضع الفهرس يسار علامة `=` مثل `list1[2] = 2001` (استبدال العنصر في الموقع `2`).",
             "**الحذف بالقيمة `list.remove(value)`**: يحذف **أول** عنصر يطابق القيمة فقط (إذا تكررت القيمة تبقى النسخ التالية).",
             "**الحذف بالفهرس `del list[index]`**: يحذف العنصر الموجود عند الفهرس المحدد مباشرة (مثل `del my_list[2]`).",
@@ -124,18 +155,20 @@
         },
         {
           "type": "example",
-          "title": "التحديث والحذف والعمليات الأساسية على القوائم",
+          "title": "Updating, Deleting, and Basic Operations on Lists",
           "code": "fruits = ['apple', 'banana', 'cherry', 'banana']\nfruits.remove('banana')   # يحذف أول banana فقط\nprint(fruits)\n\nmy_list = [10, 20, 30, 40, 50]\ndel my_list[2]            # يحذف 30 عند الفهرس 2\nprint(my_list)\n\nprint([10, 20, 30] + ['a', 'b', 'c'])\nprint([10, 20, 30] * 2)\nprint(10 in [10, 20, 30])",
           "lang": "python",
           "output": "['apple', 'cherry', 'banana']\n[10, 20, 40, 50]\n[10, 20, 30, 'a', 'b', 'c']\n[10, 20, 30, 10, 20, 30]\nTrue",
-          "explain": "تُبقي `remove('banana')` على `'banana'` الثانية. وتدمج `+` القائمتين دون جمع الأرقام، وتكرر `*` العناصر دون ضرب الأرقام.",
+          "explain": "`remove('banana')` keeps the second `'banana'`. `+` concatenates the two lists without adding numbers, and `*` repeats the elements without multiplying numbers.",
+          "explainAr": "تُبقي `remove('banana')` على `'banana'` الثانية. وتدمج `+` القائمتين دون جمع الأرقام، وتكرر `*` العناصر دون ضرب الأرقام.",
           "src": { "file": "python1-f14", "page": "6-7, 11-12" }
         },
         {
           "type": "note",
           "variant": "exam",
-          "title": "الدالتان المدمجتان len() و sum() والأخطاء الشائعة",
-          "text": "**`len(list)`** ترجع عدد العناصر (لأي نوع)، و**`sum(list)`** ترجع مجموع العناصر بشرط أن تكون كلها رقمية (لا تغيران القائمة الأصلية).\nانتبه للأخطاء الثلاثة الشهيرة:\n- `x.len()` أو `x.sum()` ← **`AttributeError`** (لأنهما دالتان عامتان وليستا `methods`؛ الصحيح `len(x)` و`sum(x)`).\n- `sum([10, 20, 30, 'a'])` ← **`TypeError`** (لوجود نص مع أرقام).\n- `x = 0; x.append(10)` ← **`AttributeError`** (لأن `x` عدد صحيح وليس قائمة `[0]`).",
+          "title": "Built-in Functions len() and sum() and Common Errors",
+          "text": "**`len(list)`** returns the number of elements (for any type), and **`sum(list)`** returns the sum of elements provided they are all numeric (neither modifies the original list).\nWatch out for three famous errors:\n- `x.len()` or `x.sum()` → **`AttributeError`** (because they are built-in functions, not `methods`; the correct form is `len(x)` and `sum(x)`).\n- `sum([10, 20, 30, 'a'])` → **`TypeError`** (due to mixing a string with numbers).\n- `x = 0; x.append(10)` → **`AttributeError`** (because `x` is an integer, not a list `[0]`).",
+          "ar": "**`len(list)`** ترجع عدد العناصر (لأي نوع)، و**`sum(list)`** ترجع مجموع العناصر بشرط أن تكون كلها رقمية (لا تغيران القائمة الأصلية).\nانتبه للأخطاء الثلاثة الشهيرة:\n- `x.len()` أو `x.sum()` ← **`AttributeError`** (لأنهما دالتان عامتان وليستا `methods`؛ الصحيح `len(x)` و`sum(x)`).\n- `sum([10, 20, 30, 'a'])` ← **`TypeError`** (لوجود نص مع أرقام).\n- `x = 0; x.append(10)` ← **`AttributeError`** (لأن `x` عدد صحيح وليس قائمة `[0]`).",
           "src": [
             { "file": "python1-f14", "page": "7-10, 20" },
             { "file": "python1-f07", "page": "4, 8" }
@@ -148,15 +181,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "ما ناتج `[10, 20, 30] * 2` في بايثون؟",
+          "q": "What is the result of `[10, 20, 30] * 2` in Python?",
+          "qAr": "ما ناتج `[10, 20, 30] * 2` في بايثون؟",
           "options": ["[20, 40, 60]", "[10, 20, 30, 2]", "[10, 20, 30, 10, 20, 30]", "TypeError"],
+          "optionsAr": ["[20, 40, 60]", "[10, 20, 30, 2]", "[10, 20, 30, 10, 20, 30]", "TypeError"],
           "answer": 2,
           "whyWrong": {
-            "0": "العامل `*` مع القوائم يكرر القائمة ولا يضرب عناصرها.",
-            "1": "لا يضيف الرقم `2` إلى نهاية القائمة.",
-            "3": "ضرب قائمة في عدد صحيح عملية صحيحة للتكرار."
+            "0": "The `*` operator on lists repeats the list rather than multiplying its elements.",
+            "1": "It does not append the number `2` to the end of the list.",
+            "3": "Multiplying a list by an integer is a valid repetition operation."
           },
-          "explain": "العامل `*` يكرر عناصر القائمة بعدد المرات المحدد لينتج `[10, 20, 30, 10, 20, 30]`.",
+          "explain": "The `*` operator repeats the list's elements the specified number of times, producing `[10, 20, 30, 10, 20, 30]`.",
+          "explainAr": "العامل `*` يكرر عناصر القائمة بعدد المرات المحدد لينتج `[10, 20, 30, 10, 20, 30]`.",
           "src": { "file": "python1-f14", "page": "11, 39" }
         },
         {
@@ -164,33 +200,46 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "ما نوع الخطأ عند تنفيذ `x = [10, 20, 30]; s = x.sum()`؟",
+          "q": "What type of error occurs when executing `x = [10, 20, 30]; s = x.sum()`?",
+          "qAr": "ما نوع الخطأ عند تنفيذ `x = [10, 20, 30]; s = x.sum()`؟",
           "options": ["TypeError", "ValueError", "AttributeError", "SyntaxError"],
+          "optionsAr": ["TypeError", "ValueError", "AttributeError", "SyntaxError"],
           "answer": 2,
           "whyWrong": {
-            "0": "`TypeError` يحدث عند تمرير قائمة فيها نص إلى `sum(x)`.",
-            "1": "`ValueError` يتعلق بقيمة غير صالحة.",
-            "3": "الصيغة صحيحة لغويًا لكن الكائن `list` لا يملك سمة `sum`."
+            "0": "`TypeError` occurs when passing a list containing a string to `sum(x)`.",
+            "1": "`ValueError` relates to an invalid value.",
+            "3": "The syntax is valid, but the `list` object has no attribute `sum`."
           },
-          "explain": "`sum` و`len` دالتان مدمجتان عامتان تُكتبان `sum(x)` و`len(x)`، واستدعاؤهما بنقطة يسبب `AttributeError`.",
+          "explain": "`sum` and `len` are general built-in functions written as `sum(x)` and `len(x)`; calling them with dot notation raises `AttributeError`.",
+          "explainAr": "`sum` و`len` دالتان مدمجتان عامتان تُكتبان `sum(x)` و`len(x)`، واستدعاؤهما بنقطة يسبب `AttributeError`.",
           "src": { "file": "python1-f14", "page": "9-10, 38" }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "دوال القوائم المدمجة (List Methods)",
+      "title": "Built-in List Methods (List Methods)",
+      "ar": "دوال القوائم المدمجة (List Methods)",
       "blocks": [
         {
           "type": "p",
-          "text": "تصنّف المحاضرة دوال القوائم (`Methods`) التي تُستدعى بالنقطة `list.method()` إلى مجموعتين: دوال **تُرجع قيمة** (`pop`, `count`)، ودوال **تعدّل القائمة الأصلية مباشرة** (`append`, `extend`, `insert`, `sort`).",
+          "text": "The lecture classifies list methods (`Methods`) called with dot notation `list.method()` into two groups: methods that **return a value** (`pop`, `count`), and methods that **modify the original list directly** (`append`, `extend`, `insert`, `sort`).",
+          "ar": "تصنّف المحاضرة دوال القوائم (`Methods`) التي تُستدعى بالنقطة `list.method()` إلى مجموعتين: دوال **تُرجع قيمة** (`pop`, `count`)، ودوال **تعدّل القائمة الأصلية مباشرة** (`append`, `extend`, `insert`, `sort`).",
           "src": { "file": "python1-f14", "page": 15 }
         },
         {
           "type": "table",
-          "caption": "ملخص دوال القوائم الستة مع أمثلة على `x = [3, 5, 1, 7]`",
-          "headers": ["الدالة (Method)", "الوظيفة", "التأثير على القائمة", "مثال ونتيجة"],
+          "caption": "Summary of the six list methods with examples on `x = [3, 5, 1, 7]`",
+          "headers": ["Method", "Purpose", "Effect on List", "Example & Result"],
           "rows": [
+            ["`pop(index)`", "Removes the element at `index` and returns it (can be assigned to a variable)", "Modifies list + returns element", "`m = x.pop(2)` → `m = 1` and `x = [3, 5, 7]`"],
+            ["`count(value)`", "Counts how many times a given value appears in the list", "Does not modify list + returns count", "`[3, 7, 1, 7].count(7)` → `2`"],
+            ["`append(val)`", "Adds a single element to the end of the list", "Modifies list", "`x.append(100)` → `[3, 5, 1, 7, 100]`"],
+            ["`extend(lst)`", "Adds elements of another list to the end of the list (unpacks them)", "Modifies list", "`x.extend([100, 200])` → `[3, 5, 1, 7, 100, 200]`"],
+            ["`insert(i, val)`", "Inserts an element at index `i` and shifts subsequent elements right", "Modifies list", "`x.insert(2, 100)` → `[3, 5, 100, 1, 7]`"],
+            ["`sort()`", "Sorts the list in ascending order (or descending with `reverse=True`)", "Modifies list", "`x.sort()` → `[1, 3, 5, 7]`, `x.sort(reverse=True)` → `[7, 5, 3, 1]`"]
+          ],
+          "rowsAr": [
             ["`pop(index)`", "تحذف العنصر عند الفهرس وتُرجعه (ويمكن إسناده لمتغير)", "تعدّل القائمة + تُرجع العنصر", "`m = x.pop(2)` ← `m = 1` و`x = [3, 5, 7]`"],
             ["`count(value)`", "تحسب عدد مرات تكرار قيمة معينة في القائمة", "لا تعدّل القائمة + تُرجع عددًا", "`[3, 7, 1, 7].count(7)` ← `2`"],
             ["`append(val)`", "تضيف عنصرًا واحدًا إلى نهاية القائمة", "تعدّل القائمة", "`x.append(100)` ← `[3, 5, 1, 7, 100]`"],
@@ -206,8 +255,9 @@
         {
           "type": "note",
           "variant": "warning",
-          "title": "فروقات دقيقة يكثر السؤال عنها في الاختبار",
-          "text": "1) **`append([3, 4])` مقابل `extend([3, 4])`**: على `[1, 2]`، تضيف `append` القائمة كعنصر واحد متداخل `[1, 2, [3, 4]]`، بينما تفكها `extend` لتصبح `[1, 2, 3, 4]`.\n2) **`insert(index, value)`**: الفهرس أولًا ثم القيمة.\n3) **`pop(2)` مقابل `count(2)`**: على `L = [1, 2, 3]`، الرقم `2` في `pop(2)` هو **فهرس** فيُرجع `3`، أما في `count(2)` فهو **قيمة** فيُرجع `1`.",
+          "title": "Subtle Distinctions Frequently Tested on Exams",
+          "text": "1) **`append([3, 4])` vs. `extend([3, 4])`**: On `[1, 2]`, `append` adds the list as a single nested element `[1, 2, [3, 4]]`, whereas `extend` unpacks it to produce `[1, 2, 3, 4]`.\n2) **`insert(index, value)`**: Index comes first, then value.\n3) **`pop(2)` vs. `count(2)`**: On `L = [1, 2, 3]`, the `2` in `pop(2)` is an **index**, so it returns `3`, whereas in `count(2)` it is a **value**, so it returns `1`.",
+          "ar": "1) **`append([3, 4])` مقابل `extend([3, 4])`**: على `[1, 2]`، تضيف `append` القائمة كعنصر واحد متداخل `[1, 2, [3, 4]]`، بينما تفكها `extend` لتصبح `[1, 2, 3, 4]`.\n2) **`insert(index, value)`**: الفهرس أولًا ثم القيمة.\n3) **`pop(2)` مقابل `count(2)`**: على `L = [1, 2, 3]`، الرقم `2` في `pop(2)` هو **فهرس** فيُرجع `3`، أما في `count(2)` فهو **قيمة** فيُرجع `1`.",
           "src": { "file": "python1-f14", "page": "21, 23, 27, 35" }
         }
       ],
@@ -217,15 +267,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "إذا كانت `x = [3, 5, 1, 7]` ونفّذنا `x.insert(2, 100)` فما قيمة `x`؟",
+          "q": "If `x = [3, 5, 1, 7]` and we execute `x.insert(2, 100)`, what is the value of `x`?",
+          "qAr": "إذا كانت `x = [3, 5, 1, 7]` ونفّذنا `x.insert(2, 100)` فما قيمة `x`؟",
           "options": ["[3, 5, 100, 1, 7]", "[3, 100, 5, 1, 7]", "[3, 5, 1, 7, 100]", "[3, 5, 100, 7]"],
+          "optionsAr": ["[3, 5, 100, 1, 7]", "[3, 100, 5, 1, 7]", "[3, 5, 1, 7, 100]", "[3, 5, 100, 7]"],
           "answer": 0,
           "whyWrong": {
-            "1": "الفهرس `2` هو موقع الرقم `1` وليس `5`.",
-            "2": "الإضافة في النهاية تكون بـ `append`.",
-            "3": "`insert` تزيح العناصر ولا تستبدلها."
+            "1": "Index `2` is the position of `1`, not `5`.",
+            "2": "Adding to the end is done with `append`.",
+            "3": "`insert` shifts elements rather than replacing them."
           },
-          "explain": "تدرج `insert(2, 100)` القيمة `100` عند الفهرس `2` وتزيح `1` و`7` إلى اليمين.",
+          "explain": "`insert(2, 100)` inserts `100` at index `2` and shifts `1` and `7` to the right.",
+          "explainAr": "تدرج `insert(2, 100)` القيمة `100` عند الفهرس `2` وتزيح `1` و`7` إلى اليمين.",
           "src": { "file": "python1-f14", "page": "22, 40" }
         },
         {
@@ -233,26 +286,31 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "إذا كانت `L = [1, 2, 3]` فماذا ترجع `L.pop(2)`؟",
+          "q": "If `L = [1, 2, 3]`, what does `L.pop(2)` return?",
+          "qAr": "إذا كانت `L = [1, 2, 3]` فماذا ترجع `L.pop(2)`؟",
           "options": ["2", "1", "3", "[1, 2]"],
+          "optionsAr": ["2", "1", "3", "[1, 2]"],
           "answer": 2,
           "whyWrong": {
-            "0": "`2` هو الفهرس وليس القيمة عند الفهرس `2`.",
-            "1": "`1` عند الفهرس `0`.",
-            "3": "`[1, 2]` هو ما يتبقى في القائمة، أما القيمة المُرجعة فهي العنصر المحذوف `3`."
+            "0": "`2` is the index, not the value at index `2`.",
+            "1": "`1` is at index `0`.",
+            "3": "`[1, 2]` is what remains in the list, whereas the returned value is the removed element `3`."
           },
-          "explain": "العنصر عند الفهرس `2` في `[1, 2, 3]` هو `3`، فتحذفه `pop(2)` وترجعه.",
+          "explain": "The element at index `2` in `[1, 2, 3]` is `3`, so `pop(2)` removes and returns it.",
+          "explainAr": "العنصر عند الفهرس `2` في `[1, 2, 3]` هو `3`، فتحذفه `pop(2)` وترجعه.",
           "src": { "file": "python1-f14", "page": "26-27, 41" }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "المرور على القوائم بـ for وتعابير بناء القوائم (List Comprehensions)",
+      "title": "Iterating Over Lists with for and List Comprehensions",
+      "ar": "المرور على القوائم بـ for وتعابير بناء القوائم (List Comprehensions)",
       "blocks": [
         {
           "type": "p",
-          "text": "تُستخدم حلقة **`for`** للمرور تلقائيًا على كل عنصر في القائمة باستخدام متغير مؤقت يحمل العنصر الحالي في كل دورة، وتعمل مع أي نوع بيانات داخل القائمة.",
+          "text": "A **`for`** loop is used to automatically iterate over every element in a list using a temporary variable that holds the current element in each iteration, and it works with any data type inside the list.",
+          "ar": "تُستخدم حلقة **`for`** للمرور تلقائيًا على كل عنصر في القائمة باستخدام متغير مؤقت يحمل العنصر الحالي في كل دورة، وتعمل مع أي نوع بيانات داخل القائمة.",
           "src": [
             { "file": "python1-f14", "page": "28-29" },
             { "file": "python1-f07", "page": "6-7" }
@@ -260,8 +318,9 @@
         },
         {
           "type": "def",
-          "term": "تعبير بناء القائمة (List Comprehension)",
-          "text": "طريقة مختصرة وأكثر قابلية للقراءة لبناء قائمة جديدة في سطر واحد كبديل عن حلقة `for`، وتدعم شروط `if` والحلقات المتداخلة. صيغتها: `new_list = [expression for variable in sequence]` (ويمكن إضافة `if condition` في النهاية للفلترة).",
+          "term": "List Comprehension",
+          "text": "A concise and more readable way to build a new list in a single line as an alternative to a `for` loop, supporting `if` conditions and nested loops. Syntax: `new_list = [expression for variable in sequence]` (with an optional `if condition` at the end for filtering).",
+          "ar": "طريقة مختصرة وأكثر قابلية للقراءة لبناء قائمة جديدة في سطر واحد كبديل عن حلقة `for`، وتدعم شروط `if` والحلقات المتداخلة. صيغتها: `new_list = [expression for variable in sequence]` (ويمكن إضافة `if condition` في النهاية للفلترة).",
           "src": [
             { "file": "python1-f14", "page": "30, 33" },
             { "file": "python1-f07", "page": "7-8" }
@@ -269,11 +328,12 @@
         },
         {
           "type": "example",
-          "title": "أمثلة المحاضرة على List Comprehensions (تربيع، نصوص، ضرب تقاطعي، وشرط if)",
+          "title": "Lecture Examples of List Comprehensions (Squaring, Strings, Pairwise Product, and if Filter)",
           "code": "numbers = [1, 2, 3, 4, 5]\nsquared = [num ** 2 for num in numbers]\nprint(squared)\n\nfruits = [\"apple\", \"banana\", \"cherry\"]\nupper_fruits = [fruit.upper() for fruit in fruits]\nprint(upper_fruits)\n\nvec = [1, 2, 3]\nfiltered = [3 * x for x in vec if x > 2]\nprint(filtered)\n\nvec1 = [2, 4, 6]\nvec2 = [4, 3, -9]\npairwise = [vec1[i] * vec2[i] for i in range(len(vec1))]\nprint(pairwise)",
           "lang": "python",
           "output": "[1, 4, 9, 16, 25]\n['APPLE', 'BANANA', 'CHERRY']\n[9]\n[8, 12, -54]",
-          "explain": "في `[3 * x for x in vec if x > 2]` يُطبّق الشرط `if x > 2` أولًا على `x` الأصلي فيُختار `3` فقط ثم يُضرب في `3` ليكون الناتج `[9]`. أما الحلقات المتداخلة `[x * y for x in vec1 for y in vec2]` فتنتج `3 × 3 = 9` عناصر، بينما `range(len(vec1))` تضرب كل عنصر بنظيره فقط فتنتج `3` عناصر.",
+          "explain": "In `[3 * x for x in vec if x > 2]`, the condition `if x > 2` is evaluated first on the original `x`, selecting only `3`, which is then multiplied by `3` to give `[9]`. Nested loops `[x * y for x in vec1 for y in vec2]` produce `3 × 3 = 9` elements, whereas `range(len(vec1))` multiplies each element only by its counterpart, producing `3` elements.",
+          "explainAr": "في `[3 * x for x in vec if x > 2]` يُطبّق الشرط `if x > 2` أولًا على `x` الأصلي فيُختار `3` فقط ثم يُضرب في `3` ليكون الناتج `[9]`. أما الحلقات المتداخلة `[x * y for x in vec1 for y in vec2]` فتنتج `3 × 3 = 9` عناصر، بينما `range(len(vec1))` تضرب كل عنصر بنظيره فقط فتنتج `3` عناصر.",
           "src": { "file": "python1-f14", "page": "31-33" }
         }
       ],
@@ -283,15 +343,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "إذا كانت `vec = [1, 2, 3]` فما قيمة `[3 * x for x in vec if x <= 2]`؟",
+          "q": "If `vec = [1, 2, 3]`, what is the value of `[3 * x for x in vec if x <= 2]`?",
+          "qAr": "إذا كانت `vec = [1, 2, 3]` فما قيمة `[3 * x for x in vec if x <= 2]`؟",
           "options": ["[9]", "[3, 6]", "[3, 6, 9]", "[1, 2]"],
+          "optionsAr": ["[9]", "[3, 6]", "[3, 6, 9]", "[1, 2]"],
           "answer": 1,
           "whyWrong": {
-            "0": "`[9]` هي نتيجة `if x > 2`.",
-            "2": "العنصر `3` لا يحقق الشرط `x <= 2`.",
-            "3": "تُضرب العناصر المختارة في `3`."
+            "0": "`[9]` is the result of `if x > 2`.",
+            "2": "The element `3` does not satisfy `x <= 2`.",
+            "3": "The selected elements are multiplied by `3`."
           },
-          "explain": "العناصر التي تحقق `x <= 2` هي `1` و`2`، وبضربها في `3` نحصل على `[3, 6]`.",
+          "explain": "The elements satisfying `x <= 2` are `1` and `2`; multiplying them by `3` yields `[3, 6]`.",
+          "explainAr": "العناصر التي تحقق `x <= 2` هي `1` و`2`، وبضربها في `3` نحصل على `[3, 6]`.",
           "src": { "file": "python1-f14", "page": 33 }
         },
         {
@@ -299,10 +362,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "لا يمكن استخدام شروط `if` أو حلقات متداخلة داخل `List Comprehension`.",
+          "q": "`if` conditions and nested loops cannot be used inside a `List Comprehension`.",
+          "qAr": "لا يمكن استخدام شروط `if` أو حلقات متداخلة داخل `List Comprehension`.",
           "answer": false,
-          "whyWrong": "تدعم `List Comprehension` كلًا من شروط `if` للفلترة والحلقات المتداخلة.",
-          "explain": "أوضحت الشرائح 41 و44 و45 دعم `List Comprehension` لكل من الشروط والحلقات المتداخلة.",
+          "whyWrong": "`List Comprehension` supports both `if` conditions for filtering and nested loops.",
+          "explain": "Slides 41, 44, and 45 demonstrate that `List Comprehension` supports both conditions and nested loops.",
+          "explainAr": "أوضحت الشرائح 41 و44 و45 دعم `List Comprehension` لكل من الشروط والحلقات المتداخلة.",
           "src": { "file": "python1-f14", "page": "30-33, 43" }
         }
       ]
@@ -311,12 +376,18 @@
   "summary": [
     {
       "type": "p",
-      "text": "القائمة (`List`) هي هيكل بيانات تسلسلي مرتب وقابل للتغيير ويسمح بالتكرار وخلط الأنواع، وتُكتب بين `[ ]`. تدعم الفهرسة الموجبة والسالبة والتقطيع والعمليات الأساسية (`+`, `*`, `in`) والدوال المدمجة (`len`, `sum`) ودوال التعديل والاستعلام.",
+      "text": "A `List` is an ordered, changeable sequence data structure that allows duplicates and mixed types, written inside `[ ]`. It supports positive and negative indexing, slicing, basic operations (`+`, `*`, `in`), built-in functions (`len`, `sum`), and modification/query methods.",
+      "ar": "القائمة (`List`) هي هيكل بيانات تسلسلي مرتب وقابل للتغيير ويسمح بالتكرار وخلط الأنواع، وتُكتب بين `[ ]`. تدعم الفهرسة الموجبة والسالبة والتقطيع والعمليات الأساسية (`+`, `*`, `in`) والدوال المدمجة (`len`, `sum`) ودوال التعديل والاستعلام.",
       "src": { "file": "python1-f14", "page": "34-35" }
     },
     {
       "type": "list",
       "items": [
+        "**Deletion**: `remove(value)` by value (first match only), `del list[i]` by index, `pop(i)` by index while returning the element.",
+        "**Adding & Sorting**: `append(v)` adds one element to the end, `extend(lst)` adds a list of elements to the end, `insert(i, v)` inserts at a specific index, `sort()` sorts ascending and `sort(reverse=True)` sorts descending.",
+        "**`List Comprehension`**: `[expression for variable in sequence if condition]` to build a list in one line."
+      ],
+      "itemsAr": [
         "**الحذف**: `remove(value)` بالقيمة (أول تطابق فقط)، `del list[i]` بالفهرس، `pop(i)` بالفهرس مع إرجاع العنصر.",
         "**الإضافة والترتيب**: `append(v)` عنصر واحد بالنهاية، `extend(lst)` قائمة عناصر بالنهاية، `insert(i, v)` بفهرس محدد، `sort()` تصاعدي و`sort(reverse=True)` تنازلي.",
         "**`List Comprehension`**: `[expression for variable in sequence if condition]` لبناء قائمة بسطر واحد."
@@ -325,22 +396,22 @@
     }
   ],
   "glossary": [
-    { "term": "List", "def": "القائمة: مجموعة مرتبة وقابلة للتغيير تسمح بالتكرار وتُكتب بين أقواس مربعة `[ ]`.", "src": { "file": "python1-f14", "page": 34 } },
-    { "term": "Element", "def": "عنصر: كل قيمة فردية مخزّنة داخل القائمة (يمكن أن تكون أي نوع أو قائمة متداخلة).", "src": { "file": "python1-f14", "page": 34 } },
-    { "term": "Mutable", "def": "قابل للتعديل: إمكانية استبدال أو إضافة أو حذف العناصر بعد إنشاء القائمة.", "src": { "file": "python1-f14", "page": 34 } },
-    { "term": "Slicing", "def": "التقطيع: استخراج جزء من القائمة بصيغة `list[start:stop]` حيث `stop` غير مشمول.", "src": { "file": "python1-f14", "page": 34 } },
-    { "term": "Concatenation (+)", "def": "الدمج: ربط قائمتين معًا لتكوين قائمة جديدة دون تعديل الأصلية.", "src": { "file": "python1-f14", "page": 34 } },
-    { "term": "Repetition (*)", "def": "التكرار: تكرار عناصر القائمة عددًا معينًا من المرات.", "src": { "file": "python1-f14", "page": 34 } },
-    { "term": "Membership (in)", "def": "العضوية: فحص وجود عنصر داخل القائمة وإرجاع `True` أو `False`.", "src": { "file": "python1-f14", "page": 34 } },
-    { "term": "List Comprehension", "def": "تعبير بناء القائمة: إنشاء قائمة جديدة بسطر واحد `[expr for var in seq if cond]`.", "src": { "file": "python1-f14", "page": 34 } }
+    { "term": "List", "def": "An ordered, changeable collection that allows duplicates and is written inside square brackets `[ ]`.", "ar": "القائمة: مجموعة مرتبة وقابلة للتغيير تسمح بالتكرار وتُكتب بين أقواس مربعة `[ ]`.", "src": { "file": "python1-f14", "page": 34 } },
+    { "term": "Element", "def": "Each individual value stored inside a list (can be any data type or a nested list).", "ar": "عنصر: كل قيمة فردية مخزّنة داخل القائمة (يمكن أن تكون أي نوع أو قائمة متداخلة).", "src": { "file": "python1-f14", "page": 34 } },
+    { "term": "Mutable", "def": "Changeable: the ability to replace, add, or delete elements after creating the list.", "ar": "قابل للتعديل: إمكانية استبدال أو إضافة أو حذف العناصر بعد إنشاء القائمة.", "src": { "file": "python1-f14", "page": 34 } },
+    { "term": "Slicing", "def": "Extracting a portion of a list using `list[start:stop]`, where `stop` is excluded.", "ar": "التقطيع: استخراج جزء من القائمة بصيغة `list[start:stop]` حيث `stop` غير مشمول.", "src": { "file": "python1-f14", "page": 34 } },
+    { "term": "Concatenation (+)", "def": "Joining two lists together to form a new list without modifying the originals.", "ar": "الدمج: ربط قائمتين معًا لتكوين قائمة جديدة دون تعديل الأصلية.", "src": { "file": "python1-f14", "page": 34 } },
+    { "term": "Repetition (*)", "def": "Repeating the elements of a list a specified number of times.", "ar": "التكرار: تكرار عناصر القائمة عددًا معينًا من المرات.", "src": { "file": "python1-f14", "page": 34 } },
+    { "term": "Membership (in)", "def": "Checking whether an element exists inside a list, returning `True` or `False`.", "ar": "العضوية: فحص وجود عنصر داخل القائمة وإرجاع `True` أو `False`.", "src": { "file": "python1-f14", "page": 34 } },
+    { "term": "List Comprehension", "def": "Creating a new list in a single line using `[expr for var in seq if cond]`.", "ar": "تعبير بناء القائمة: إنشاء قائمة جديدة بسطر واحد `[expr for var in seq if cond]`.", "src": { "file": "python1-f14", "page": 34 } }
   ],
   "dontForget": [
-    { "text": "الفهرسة تبدأ من `0` لليسار و`-1` للعنصر الأخير من اليمين، وفي التقطيع `x[a:b]` لا يدخل الفهرس `b`.", "src": { "file": "python1-f14", "page": 35 } },
-    { "text": "الدالتان `len(x)` و`sum(x)` دالتان عامتان وليستا `methods`؛ كتابة `x.len()` أو `x.sum()` تعطي `AttributeError`.", "src": { "file": "python1-f14", "page": 35 } },
-    { "text": "`remove(val)` تحذف **أول تطابق فقط**، بينما `pop(i)` تحذف بالفهرس وتُرجع العنصر المحذوف.", "src": { "file": "python1-f14", "page": 35 } },
-    { "text": "`append([3, 4])` تضيفها كعنصر متداخل واحد، أما `extend([3, 4])` فتفك عناصرها وتضيفها للنهاية.", "src": { "file": "python1-f14", "page": 35 } },
-    { "text": "العاملان `+` و`*` على القوائم للدمج والتكرار وليسا لجمع أو ضرب الأرقام داخلها.", "src": { "file": "python1-f14", "page": 35 } },
-    { "text": "`sort()` ترتب تصاعديًا افتراضيًا وتعدّل القائمة الأصلية، وللترتيب التنازلي نستخدم `sort(reverse=True)`.", "src": { "file": "python1-f14", "page": 35 } }
+    { "text": "Indexing starts at `0` from the left and `-1` for the last element from the right; in slicing `x[a:b]`, index `b` is not included.", "ar": "الفهرسة تبدأ من `0` لليسار و`-1` للعنصر الأخير من اليمين، وفي التقطيع `x[a:b]` لا يدخل الفهرس `b`.", "src": { "file": "python1-f14", "page": 35 } },
+    { "text": "`len(x)` and `sum(x)` are general built-in functions, not `methods`; writing `x.len()` or `x.sum()` raises `AttributeError`.", "ar": "الدالتان `len(x)` و`sum(x)` دالتان عامتان وليستا `methods`؛ كتابة `x.len()` أو `x.sum()` تعطي `AttributeError`.", "src": { "file": "python1-f14", "page": 35 } },
+    { "text": "`remove(val)` deletes **only the first match**, while `pop(i)` deletes by index and returns the removed element.", "ar": "`remove(val)` تحذف **أول تطابق فقط**، بينما `pop(i)` تحذف بالفهرس وتُرجع العنصر المحذوف.", "src": { "file": "python1-f14", "page": 35 } },
+    { "text": "`append([3, 4])` adds it as a single nested element, whereas `extend([3, 4])` unpacks its elements and adds them to the end.", "ar": "`append([3, 4])` تضيفها كعنصر متداخل واحد، أما `extend([3, 4])` فتفك عناصرها وتضيفها للنهاية.", "src": { "file": "python1-f14", "page": 35 } },
+    { "text": "The `+` and `*` operators on lists perform concatenation and repetition, not numerical addition or multiplication of elements.", "ar": "العاملان `+` و`*` على القوائم للدمج والتكرار وليسا لجمع أو ضرب الأرقام داخلها.", "src": { "file": "python1-f14", "page": 35 } },
+    { "text": "`sort()` sorts in ascending order by default and modifies the original list; for descending order, use `sort(reverse=True)`.", "ar": "`sort()` ترتب تصاعديًا افتراضيًا وتعدّل القائمة الأصلية، وللترتيب التنازلي نستخدم `sort(reverse=True)`.", "src": { "file": "python1-f14", "page": 35 } }
   ],
   "questions": [
     {
@@ -348,15 +419,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "بأي أقواس تُكتب القوائم (`Lists`) في بايثون؟",
-      "options": ["أقواس عادية ( )", "أقواس معقوفة { }", "أقواس زاوية < >", "أقواس مربعة [ ]"],
+      "q": "Which brackets are used to write `Lists` in Python?",
+      "qAr": "بأي أقواس تُكتب القوائم (`Lists`) في بايثون؟",
+      "options": ["Parentheses ( )", "Curly braces { }", "Angle brackets < >", "Square brackets [ ]"],
+      "optionsAr": ["أقواس عادية ( )", "أقواس معقوفة { }", "أقواس زاوية < >", "أقواس مربعة [ ]"],
       "answer": 3,
       "whyWrong": {
-        "0": "`( )` للصفوف (`Tuples`).",
-        "1": "`{ }` للمجموعات والقواميس.",
-        "2": "ليست أقواس هياكل بيانات."
+        "0": "`( )` are for `Tuples`.",
+        "1": "`{ }` are for sets and dictionaries.",
+        "2": "Not used as data structure brackets."
       },
-      "explain": "تُكتب القوائم بين أقواس مربعة `[ ]`.",
+      "explain": "Lists are written inside square brackets `[ ]`.",
+      "explainAr": "تُكتب القوائم بين أقواس مربعة `[ ]`.",
       "src": { "file": "python1-f14", "page": 36 }
     },
     {
@@ -364,15 +438,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "applied",
-      "q": "إذا كانت `x = [10, 40, 50, 30, 20]` فما قيمة `x[:3]`؟",
+      "q": "If `x = [10, 40, 50, 30, 20]`, what is the value of `x[:3]`?",
+      "qAr": "إذا كانت `x = [10, 40, 50, 30, 20]` فما قيمة `x[:3]`؟",
       "options": ["[40, 50]", "[30, 20]", "[10, 40, 50, 30]", "[10, 40, 50]"],
+      "optionsAr": ["[40, 50]", "[30, 20]", "[10, 40, 50, 30]", "[10, 40, 50]"],
       "answer": 3,
       "whyWrong": {
-        "0": "هذه نتيجة `x[1:3]`.",
-        "1": "هذه نتيجة `x[3:]`.",
-        "2": "الفهرس `3` غير مشمول في `x[:3]`."
+        "0": "That is the result of `x[1:3]`.",
+        "1": "That is the result of `x[3:]`.",
+        "2": "Index `3` is not included in `x[:3]`."
       },
-      "explain": "يأخذ التقطيع `x[:3]` الفهارس `0, 1, 2` فقط فيكون الناتج `[10, 40, 50]`.",
+      "explain": "The slice `x[:3]` takes only indices `0, 1, 2`, resulting in `[10, 40, 50]`.",
+      "explainAr": "يأخذ التقطيع `x[:3]` الفهارس `0, 1, 2` فقط فيكون الناتج `[10, 40, 50]`.",
       "src": { "file": "python1-f14", "page": 39 }
     },
     {
@@ -380,15 +457,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما قيمة `fruits` بعد تنفيذ `fruits = ['apple', 'banana', 'cherry', 'banana']; fruits.remove('banana')`؟",
+      "q": "What is the value of `fruits` after executing `fruits = ['apple', 'banana', 'cherry', 'banana']; fruits.remove('banana')`?",
+      "qAr": "ما قيمة `fruits` بعد تنفيذ `fruits = ['apple', 'banana', 'cherry', 'banana']; fruits.remove('banana')`؟",
       "options": ["['apple', 'cherry']", "['apple', 'banana', 'cherry']", "['banana', 'cherry', 'banana']", "['apple', 'cherry', 'banana']"],
+      "optionsAr": ["['apple', 'cherry']", "['apple', 'banana', 'cherry']", "['banana', 'cherry', 'banana']", "['apple', 'cherry', 'banana']"],
       "answer": 3,
       "whyWrong": {
-        "0": "`remove()` لا تحذف كل النسخ المكررة.",
-        "1": "تحذف النسخة الأولى لا الأخيرة.",
-        "2": "لم تُحذف `'apple'`."
+        "0": "`remove()` does not delete all duplicate occurrences.",
+        "1": "It removes the first occurrence, not the last.",
+        "2": "`'apple'` was not removed."
       },
-      "explain": "تحذف `remove('banana')` أول تطابق فقط وتبقى `'banana'` الثانية في النهاية.",
+      "explain": "`remove('banana')` deletes only the first match, leaving the second `'banana'` at the end.",
+      "explainAr": "تحذف `remove('banana')` أول تطابق فقط وتبقى `'banana'` الثانية في النهاية.",
       "src": { "file": "python1-f14", "page": 37 }
     },
     {
@@ -396,15 +476,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما ناتج `sum([1, 3, -1, 10])`؟",
+      "q": "What is the result of `sum([1, 3, -1, 10])`?",
+      "qAr": "ما ناتج `sum([1, 3, -1, 10])`؟",
       "options": ["14", "4", "13", "15"],
+      "optionsAr": ["14", "4", "13", "15"],
       "answer": 2,
       "whyWrong": {
-        "0": "تُطرح القيمة السالبة `-1` من المجموع.",
-        "1": "`4` هو طول القائمة `len()` وليس مجموعها.",
-        "3": "جمع غير صحيح للأرقام."
+        "0": "The negative value `-1` is subtracted from the total.",
+        "1": "`4` is the length of the list `len()`, not its sum.",
+        "3": "Incorrect addition of the numbers."
       },
       "explain": "`1 + 3 + (-1) + 10 = 13`.",
+      "explainAr": "`1 + 3 + (-1) + 10 = 13`.",
       "src": { "file": "python1-f14", "page": 38 }
     },
     {
@@ -412,15 +495,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما قيمة `x` بعد تنفيذ `x = [3, 5, 1, 7]; x.extend([100, 200])`؟",
+      "q": "What is the value of `x` after executing `x = [3, 5, 1, 7]; x.extend([100, 200])`?",
+      "qAr": "ما قيمة `x` بعد تنفيذ `x = [3, 5, 1, 7]; x.extend([100, 200])`؟",
       "options": ["[3, 5, 1, 7, [100, 200]]", "[3, 5, 1, 7, 100, 200]", "[100, 200, 3, 5, 1, 7]", "[3, 5, 1, 7, 300]"],
+      "optionsAr": ["[3, 5, 1, 7, [100, 200]]", "[3, 5, 1, 7, 100, 200]", "[100, 200, 3, 5, 1, 7]", "[3, 5, 1, 7, 300]"],
       "answer": 1,
       "whyWrong": {
-        "0": "هذا ناتج `x.append([100, 200])` وليس `extend`.",
-        "2": "`extend` تضيف إلى نهاية القائمة لا بدايتها.",
-        "3": "لا تجمع العنصرين معًا."
+        "0": "That is the result of `x.append([100, 200])`, not `extend`.",
+        "2": "`extend` adds to the end of the list, not the beginning.",
+        "3": "It does not sum the two elements together."
       },
-      "explain": "تفك `extend()` عناصر القائمة الجديدة وتضيفها كعناصر مستقلة في نهاية `x`.",
+      "explain": "`extend()` unpacks the elements of the new list and appends them as individual elements at the end of `x`.",
+      "explainAr": "تفك `extend()` عناصر القائمة الجديدة وتضيفها كعناصر مستقلة في نهاية `x`.",
       "src": { "file": "python1-f14", "page": 40 }
     },
     {
@@ -428,15 +514,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما قيمة `X` بعد تنفيذ `X = [5, 7, 1, -5, 10]; X.sort(reverse=True)`؟",
+      "q": "What is the value of `X` after executing `X = [5, 7, 1, -5, 10]; X.sort(reverse=True)`?",
+      "qAr": "ما قيمة `X` بعد تنفيذ `X = [5, 7, 1, -5, 10]; X.sort(reverse=True)`؟",
       "options": ["[-5, 1, 5, 7, 10]", "[10, 7, 5, 1, -5]", "[5, 7, 1, -5, 10]", "[10, -5, 1, 7, 5]"],
+      "optionsAr": ["[-5, 1, 5, 7, 10]", "[10, 7, 5, 1, -5]", "[5, 7, 1, -5, 10]", "[10, -5, 1, 7, 5]"],
       "answer": 1,
       "whyWrong": {
-        "0": "هذا هو الترتيب التصاعدي (`X.sort()`).",
-        "2": "`sort()` تعدّل القائمة الأصلية.",
-        "3": "ترتيب غير صحيح."
+        "0": "That is ascending order (`X.sort()`).",
+        "2": "`sort()` modifies the original list.",
+        "3": "Incorrect ordering."
       },
-      "explain": "الوسيط `reverse=True` يرتب القائمة تنازليًا من الأكبر إلى الأصغر.",
+      "explain": "The argument `reverse=True` sorts the list in descending order from largest to smallest.",
+      "explainAr": "الوسيط `reverse=True` يرتب القائمة تنازليًا من الأكبر إلى الأصغر.",
       "src": { "file": "python1-f14", "page": 41 }
     },
     {
@@ -444,10 +533,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "الفهرسة السالبة في القوائم تبدأ العدّ من اليمين بدءًا من `0`.",
+      "q": "Negative indexing in lists starts counting from the right beginning at `0`.",
+      "qAr": "الفهرسة السالبة في القوائم تبدأ العدّ من اليمين بدءًا من `0`.",
       "answer": false,
-      "whyWrong": "الفهرسة السالبة تبدأ من `-1` للعنصر الأخير ثم `-2` لقبل الأخير وهكذا.",
-      "explain": "الفهرس `0` هو الأول من اليسار، أما الأخير من اليمين ففهرسه `-1`.",
+      "whyWrong": "Negative indexing starts at `-1` for the last element, then `-2` for the second-to-last, and so on.",
+      "explain": "Index `0` is the first element from the left, whereas the last element from the right has index `-1`.",
+      "explainAr": "الفهرس `0` هو الأول من اليسار، أما الأخير من اليمين ففهرسه `-1`.",
       "src": { "file": "python1-f14", "page": 42 }
     },
     {
@@ -455,10 +546,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "تحذف الدالة `count()` العناصر المكررة من القائمة وتغيّر طولها.",
+      "q": "The `count()` method removes duplicate elements from a list and changes its length.",
+      "qAr": "تحذف الدالة `count()` العناصر المكررة من القائمة وتغيّر طولها.",
       "answer": false,
-      "whyWrong": "`count(value)` تحسب عدد مرات تكرار القيمة فقط ولا تعدّل القائمة الأصلية أبدًا.",
-      "explain": "`count()` دالة استعلام تُرجع عدد التكرارات دون تغيير القائمة.",
+      "whyWrong": "`count(value)` only counts how many times a value appears and never modifies the original list.",
+      "explain": "`count()` is a query method that returns the number of occurrences without modifying the list.",
+      "explainAr": "`count()` دالة استعلام تُرجع عدد التكرارات دون تغيير القائمة.",
       "src": { "file": "python1-f14", "page": 42 }
     },
     {
@@ -466,10 +559,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "recall",
-      "q": "الدوال `append` و`extend` و`insert` و`sort` تؤثر مباشرة على القائمة الأصلية وتعدّلها.",
+      "q": "The methods `append`, `extend`, `insert`, and `sort` directly affect and modify the original list.",
+      "qAr": "الدوال `append` و`extend` و`insert` و`sort` تؤثر مباشرة على القائمة الأصلية وتعدّلها.",
       "answer": true,
-      "whyWrong": "هذه الدوال الأربع تعدّل القائمة في مكانها (`in-place`).",
-      "explain": "تصنفها الشريحة 21 ضمن الدوال التي تؤثر على القائمة الأصلية.",
+      "whyWrong": "All four of these methods modify the list `in-place`.",
+      "explain": "Slide 21 classifies them among the methods that affect the original list.",
+      "explainAr": "تصنفها الشريحة 21 ضمن الدوال التي تؤثر على القائمة الأصلية.",
       "src": { "file": "python1-f14", "page": "15, 42" }
     },
     {
@@ -477,9 +572,11 @@
       "type": "fill",
       "difficulty": 1,
       "skill": "applied",
-      "q": "إذا كانت `L = ['spam', 'Spam', 'SPAM!']` فإن قيمة `L[-2]` هي ____.",
+      "q": "If `L = ['spam', 'Spam', 'SPAM!']`, then the value of `L[-2]` is ____.",
+      "qAr": "إذا كانت `L = ['spam', 'Spam', 'SPAM!']` فإن قيمة `L[-2]` هي ____.",
       "answers": ["'Spam'", "Spam", "\"Spam\""],
-      "explain": "الفهرس `-1` هو `'SPAM!'`، والفهرس `-2` هو `'Spam'`.",
+      "explain": "Index `-1` is `'SPAM!'`, and index `-2` is `'Spam'`.",
+      "explainAr": "الفهرس `-1` هو `'SPAM!'`، والفهرس `-2` هو `'Spam'`.",
       "src": { "file": "python1-f14", "page": 39 }
     },
     {
@@ -487,9 +584,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "إذا كانت `x = [3, 7, 1, 7]` فإن ناتج `x.count(7)` هو ____.",
+      "q": "If `x = [3, 7, 1, 7]`, then the result of `x.count(7)` is ____.",
+      "qAr": "إذا كانت `x = [3, 7, 1, 7]` فإن ناتج `x.count(7)` هو ____.",
       "answers": ["2"],
-      "explain": "العدد `7` يتكرر مرتين في القائمة.",
+      "explain": "The number `7` appears twice in the list.",
+      "explainAr": "العدد `7` يتكرر مرتين في القائمة.",
       "src": { "file": "python1-f14", "page": 40 }
     },
     {
@@ -497,14 +596,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق كل دالة أو عملية قائمة بوظيفتها الصحيحة:",
+      "q": "Match each list method or operation with its correct function:",
+      "qAr": "طابق كل دالة أو عملية قائمة بوظيفتها الصحيحة:",
       "pairs": [
-        { "left": "del list[index]", "right": "حذف عنصر حسب فهرسه دون إرجاعه" },
-        { "left": "list.pop(index)", "right": "حذف عنصر حسب فهرسه وإرجاعه" },
-        { "left": "list.remove(val)", "right": "حذف أول عنصر يطابق القيمة" },
-        { "left": "list.insert(i, val)", "right": "إدراج عنصر في فهرس محدد مع إزاحة البقية" }
+        { "left": "del list[index]", "right": "Deletes an element by its index without returning it" },
+        { "left": "list.pop(index)", "right": "Deletes an element by its index and returns it" },
+        { "left": "list.remove(val)", "right": "Deletes the first element matching the value" },
+        { "left": "list.insert(i, val)", "right": "Inserts an element at a given index and shifts the rest" }
       ],
-      "explain": "التمييز بين طرق الحذف والإدراج من أهم مهارات التعامل مع القوائم.",
+      "explain": "Distinguishing between deletion and insertion methods is one of the most important list skills.",
+      "explainAr": "التمييز بين طرق الحذف والإدراج من أهم مهارات التعامل مع القوائم.",
       "src": { "file": "python1-f14", "page": 34 }
     },
     {
@@ -512,14 +613,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "رتّب خطوات تتبع التعبير `[3 * x for x in [1, 2, 3] if x > 2]`:",
+      "q": "Order the steps for tracing the expression `[3 * x for x in [1, 2, 3] if x > 2]`:",
+      "qAr": "رتّب خطوات تتبع التعبير `[3 * x for x in [1, 2, 3] if x > 2]`:",
       "items": [
-        "المرور على عناصر القائمة [1, 2, 3] عنصرًا تلو الآخر",
-        "تطبيق شرط الفلترة if x > 2 على كل عنصر x",
-        "اختيار العنصر 3 فقط لأنه الوحيد الذي يحقق الشرط",
-        "تطبيق التعبير 3 * x لإنتاج القائمة النهائية [9]"
+        "Iterate over the elements of [1, 2, 3] one by one",
+        "Apply the filter condition if x > 2 to each element x",
+        "Select only 3 because it is the only element satisfying the condition",
+        "Apply the expression 3 * x to produce the final list [9]"
       ],
-      "explain": "يُفحص الشرط `if` على العنصر الأصلي قبل تطبيق التعبير `3 * x`.",
+      "explain": "The `if` condition is checked on the original element before applying the expression `3 * x`.",
+      "explainAr": "يُفحص الشرط `if` على العنصر الأصلي قبل تطبيق التعبير `3 * x`.",
       "src": { "file": "python1-f14", "page": 33 }
     },
     {
@@ -527,10 +630,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "اشرح الفرق بين `x.append([100, 200])` و`x.extend([100, 200])` على القائمة `x = [1, 2]`، ولماذا يسبب الكود `x = 0; x.append(10)` خطأ `AttributeError`؟",
-      "answer": "الدالة `append([100, 200])` تضيف القائمة كاملة كعنصر واحد متداخل في النهاية فتصبح `[1, 2, [100, 200]]` ويزيد الطول بمقدار 1، بينما `extend([100, 200])` تفك عناصر القائمة وتضيفها كعناصر مستقلة لتصبح `[1, 2, 100, 200]` ويزيد الطول بمقدار 2. أما `x = 0; x.append(10)` فيسبب `AttributeError` لأن `x` هنا عدد صحيح (`int`) وليس قائمة (`list`)، ولا توجد دالة `append` للأعداد الصحيحة (الصحيح `x = [0]`).",
-      "keywords": ["عنصر واحد", "متداخل", "تفك", "AttributeError", "int", "list"],
-      "explain": "يميز هذا السؤال بين `append` و`extend` وأهمية الأقواس المربعة لتعريف القائمة.",
+      "q": "Explain the difference between `x.append([100, 200])` and `x.extend([100, 200])` on `x = [1, 2]`, and why `x = 0; x.append(10)` causes an `AttributeError`.",
+      "qAr": "اشرح الفرق بين `x.append([100, 200])` و`x.extend([100, 200])` على القائمة `x = [1, 2]`، ولماذا يسبب الكود `x = 0; x.append(10)` خطأ `AttributeError`؟",
+      "answer": "`append([100, 200])` adds the entire list as a single nested element at the end, producing `[1, 2, [100, 200]]` and increasing the length by 1, whereas `extend([100, 200])` unpacks the list's elements and adds them as separate elements, producing `[1, 2, 100, 200]` and increasing the length by 2. As for `x = 0; x.append(10)`, it raises `AttributeError` because `x` is an integer (`int`), not a `list`, and integers have no `append` method (the correct form is `x = [0]`).",
+      "answerAr": "الدالة `append([100, 200])` تضيف القائمة كاملة كعنصر واحد متداخل في النهاية فتصبح `[1, 2, [100, 200]]` ويزيد الطول بمقدار 1، بينما `extend([100, 200])` تفك عناصر القائمة وتضيفها كعناصر مستقلة لتصبح `[1, 2, 100, 200]` ويزيد الطول بمقدار 2. أما `x = 0; x.append(10)` فيسبب `AttributeError` لأن `x` هنا عدد صحيح (`int`) وليس قائمة (`list`)، ولا توجد دالة `append` للأعداد الصحيحة (الصحيح `x = [0]`).",
+      "keywords": ["single element", "nested", "unpacks", "AttributeError", "int", "list"],
+      "explain": "This question distinguishes between `append` and `extend` and highlights the importance of square brackets for defining a list.",
+      "explainAr": "يميز هذا السؤال بين `append` و`extend` وأهمية الأقواس المربعة لتعريف القائمة.",
       "src": { "file": "python1-f14", "page": "20-21" }
     }
   ]

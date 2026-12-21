@@ -1,41 +1,47 @@
 {
   "id": "l06",
   "unitId": "u3",
-  "title": "تطبيقات الاشتقاق: القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة",
+  "title": "Applications of Derivatives: Extrema, Monotonicity, Concavity & MVT",
+  "ar": "تطبيقات الاشتقاق: القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة",
   "intro": [
     {
       "type": "p",
-      "text": "يوظّف هذا الدرس المشتقة الأولى والثانية لدراسة سلوك الدوال: تحديد النقاط الحرجة وإيجاد القيم العظمى والصغرى المطلقة على فترة مغلقة، فترات التزايد والتناقص (Monotonicity)، فترات التقعر لأعلى ولأسفل ونقاط الانقلاب (Concavity & Inflection Points)، وأخيراً نظرية القيمة المتوسطة (Mean Value Theorem).",
+      "text": "This lesson uses the first and second derivatives to analyze function behavior: identifying critical points and absolute extrema on a closed interval, finding increasing and decreasing intervals (monotonicity), determining concavity and inflection points, and applying the Mean Value Theorem (MVT).",
+      "ar": "يوظّف هذا الدرس المشتقة الأولى والثانية لدراسة سلوك الدوال: تحديد النقاط الحرجة وإيجاد القيم العظمى والصغرى المطلقة على فترة مغلقة، فترات التزايد والتناقص (Monotonicity)، فترات التقعر لأعلى ولأسفل ونقاط الانقلاب (Concavity & Inflection Points)، وأخيراً نظرية القيمة المتوسطة (Mean Value Theorem).",
       "src": { "file": "calculus1-f04", "page": "16-21" }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "النقاط الحرجة والقيم العظمى والصغرى (Maxima and Minima)",
+      "title": "Critical Points & Absolute Maxima and Minima",
+      "ar": "النقاط الحرجة والقيم العظمى والصغرى",
       "blocks": [
         {
           "type": "def",
-          "term": "النقاط الحرجة (Critical Points)",
-          "text": "هي النقاط المرشحة لوجود قيم عظمى أو صغرى مطلقة على فترة مغلقة [a, b]، وتنقسم إلى ثلاثة أنواع:\n1) النقاط الطرفية (Endpoints): x = a و x = b.\n2) النقاط الحرجة الساكنة (Stationary Points): حيث f'(x) = 0.\n3) النقاط الشاذة (Singular Points): حيث f'(x) غير موجودة (DNE).",
+          "term": "Critical Points",
+          "text": "Candidate points for absolute maxima or minima on a closed interval [a, b], divided into three types:\n1) Endpoints: x = a and x = b.\n2) Stationary Points: where f'(x) = 0.\n3) Singular Points: where f'(x) does not exist (DNE).",
+          "ar": "هي النقاط المرشحة لوجود قيم عظمى أو صغرى مطلقة على فترة مغلقة [a, b]، وتنقسم إلى ثلاثة أنواع: 1) النقاط الطرفية (Endpoints)، 2) النقاط الساكنة (Stationary: f'(x) = 0)، 3) النقاط الشاذة (Singular: f'(x) DNE).",
           "src": { "file": "calculus1-f04", "page": 16 }
         },
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "خطوات إيجاد القيم العظمى والصغرى المطلقة على [a, b]",
+          "title": "Steps to Find Absolute Maxima & Minima on [a, b]",
+          "titleAr": "خطوات إيجاد القيم العظمى والصغرى المطلقة على [a, b]",
           "steps": [
-            { "label": "1. اشتقاق الدالة", "detail": "احسب المشتقة الأولى f'(x)." },
-            { "label": "2. إيجاد النقاط الحرجة", "detail": "حدّد النقاط الطرفية a, b، وحل f'(x) = 0، وتحقق من نقاط عدم وجود f'(x) داخل (a, b)." },
-            { "label": "3. التعويض في الدالة الأصلية", "detail": "احسب قيمة f(x) عند كل نقطة حرجة في الدالة الأصلية (وليس في المشتقة)." },
-            { "label": "4. المقارنة", "detail": "أكبر قيمة ناتجة هي القيمة العظمى المطلقة (Max)، وأصغر قيمة هي الصغرى المطلقة (Min)." }
+            { "label": "1. Differentiate f(x)", "detail": "Compute the first derivative f'(x).", "ar": "احسب المشتقة الأولى f'(x)." },
+            { "label": "2. Find Critical Points", "detail": "List the endpoints a, b, solve f'(x) = 0, and check where f'(x) DNE in (a, b).", "ar": "حدّد النقاط الطرفية a, b، وحل f'(x) = 0، وتحقق من نقاط عدم وجود f'(x) داخل (a, b)." },
+            { "label": "3. Evaluate Original f(x)", "detail": "Substitute every critical point into the original function f(x) (NOT into f'(x)).", "ar": "احسب قيمة f(x) عند كل نقطة حرجة في الدالة الأصلية (وليس في المشتقة)." },
+            { "label": "4. Compare Values", "detail": "The largest value is the absolute maximum (Max), and the smallest is the absolute minimum (Min).", "ar": "أكبر قيمة ناتجة هي القيمة العظمى المطلقة (Max)، وأصغر قيمة هي الصغرى المطلقة (Min)." }
           ],
           "src": { "file": "calculus1-f04", "page": "16-18" }
         },
         {
           "type": "example",
-          "title": "إيجاد القيم العظمى والصغرى المطلقة (من ملخص ما بعد الميد)",
-          "text": "1) أوجد القيم القصوى للدالة f(x) = x³ على الفترة [-2, 2]:\nالحل:\n• النقاط الطرفية: x = -2 و x = 2.\n• الساكنة: f'(x) = 3x² = 0 ⇒ x = 0.\n• نعوّض في f(x): f(-2) = -8، f(0) = 0، f(2) = 8.\nإذن: القيمة العظمى (Max) = 8 عند x = 2، والقيمة الصغرى (Min) = -8 عند x = -2.\n\n2) أوجد القيم القصوى للدالة f(x) = -2x³ + 3x² على الفترة [-1/2, 2]:\nالحل:\n• الطرفية: x = -1/2 و x = 2.\n• الساكنة: f'(x) = -6x² + 6x = -6x(x - 1) = 0 ⇒ x = 0 و x = 1.\n• نعوّض في f(x):\n  f(-1/2) = -2(-1/8) + 3(1/4) = 1/4 + 3/4 = 1\n  f(0) = 0\n  f(1) = -2(1) + 3(1) = 1\n  f(2) = -2(8) + 3(4) = -16 + 12 = -4.\nإذن: القيمة العظمى (Max) = 1 (تتحقق عند x = -1/2 و x = 1)، والقيمة الصغرى (Min) = -4 عند x = 2.",
+          "title": "Finding Absolute Maxima & Minima (Post-Midterm Summary)",
+          "text": "1) Find the absolute extrema of f(x) = x³ on [-2, 2]:\nSolution:\n• Endpoints: x = -2 and x = 2.\n• Stationary: f'(x) = 3x² = 0 ⇒ x = 0.\n• Evaluate f(x): f(-2) = -8, f(0) = 0, f(2) = 8.\nThus: Absolute Max = 8 at x = 2, and Absolute Min = -8 at x = -2.\n\n2) Find the absolute extrema of f(x) = -2x³ + 3x² on [-1/2, 2]:\nSolution:\n• Endpoints: x = -1/2 and x = 2.\n• Stationary: f'(x) = -6x² + 6x = -6x(x - 1) = 0 ⇒ x = 0 and x = 1.\n• Evaluate f(x):\n  f(-1/2) = -2(-1/8) + 3(1/4) = 1/4 + 3/4 = 1\n  f(0) = 0\n  f(1) = -2(1) + 3(1) = 1\n  f(2) = -2(8) + 3(4) = -16 + 12 = -4.\nThus: Absolute Max = 1 (attained at both x = -1/2 and x = 1), and Absolute Min = -4 at x = 2.",
+          "ar": "1) للدالة x³ على [-2, 2]: العظمى المطلقة 8 عند x = 2 والصغرى -8 عند x = -2.\n2) للدالة -2x³ + 3x² على [-1/2, 2]: العظمى المطلقة 1 (عند x = -1/2 و x = 1) والصغرى المطلقة -4 عند x = 2.",
           "src": { "file": "calculus1-f04", "page": "17-18" }
         }
       ],
@@ -43,53 +49,67 @@
         {
           "id": "l06-s1-c1",
           "type": "mcq",
-          "q": "ما القيمة الصغرى المطلقة للدالة f(x) = -2x³ + 3x² على الفترة [-1/2, 2]؟",
+          "q": "What is the absolute minimum value of f(x) = -2x³ + 3x² on [-1/2, 2]?",
+          "qAr": "ما القيمة الصغرى المطلقة للدالة f(x) = -2x³ + 3x² على الفترة [-1/2, 2]؟",
           "options": ["0", "1", "-4", "-1/2"],
+          "optionsAr": ["0", "1", "-4", "-1/2"],
           "answer": 2,
-          "explain": "بتعويض النقاط الحرجة {-1/2, 0, 1, 2} نجد القيم {1, 0, 1, -4}، فأصغرها هي -4 عند x = 2.",
+          "explain": "Evaluating at critical points {-1/2, 0, 1, 2} gives {1, 0, 1, -4}; the smallest value is -4 at x = 2.",
+          "explainAr": "بتعويض النقاط الحرجة {-1/2, 0, 1, 2} نجد القيم {1, 0, 1, -4}، فأصغرها هي -4 عند x = 2.",
           "whyWrong": {
-            "0": "0 هي قيمة f(0) وتوجد قيمة أصغر منها وهي f(2) = -4.",
-            "1": "1 هي القيمة العظمى المطلقة وليست الصغرى.",
-            "3": "-1/2 هي نقطة طرفية (قيمة x) وليست قيمة الدالة."
+            "0": "0 is f(0), and f(2) = -4 is smaller.",
+            "1": "1 is the absolute maximum, not the minimum.",
+            "3": "-1/2 is an x-endpoint, not a function value."
           },
           "src": { "file": "calculus1-f04", "page": 18 }
         },
         {
           "id": "l06-s1-c2",
           "type": "tf",
-          "q": "النقاط الحرجة (Critical Points) تشمل النقاط الطرفية والساكنة والشاذة.",
+          "q": "Critical points include endpoints, stationary points, and singular points.",
+          "qAr": "النقاط الحرجة (Critical Points) تشمل النقاط الطرفية والساكنة والشاذة.",
           "answer": true,
-          "explain": "صحيح؛ النقاط الحرجة على [a, b] هي Endpoints و Stationary Points (f'=0) و Singular Points (f' DNE).",
-          "whyWrong": {
-            "false": "تحديد جميع الأنواع الثلاثة ضروري لئلا تفوتنا القيمة العظمى أو الصغرى عند الأطراف."
-          },
+          "explain": "True; critical points on [a, b] consist of Endpoints, Stationary Points (f'=0), and Singular Points (f' DNE).",
+          "explainAr": "صحيح؛ النقاط الحرجة على [a, b] هي Endpoints و Stationary Points (f'=0) و Singular Points (f' DNE).",
+          "whyWrong": "Checking all three types ensures we never miss an extreme value at an endpoint or singular point.",
           "src": { "file": "calculus1-f04", "page": 16 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "الاطراد والتقعر والقيم القصوى المحلية ونقاط الانقلاب",
+      "title": "Monotonicity, Concavity, Local Extrema & Inflection Points",
+      "ar": "الاطراد والتقعر والقيم القصوى المحلية ونقاط الانقلاب",
       "blocks": [
         {
           "type": "table",
-          "caption": "دلالات إشارات المشتقة الأولى f'(x) والمشتقة الثانية f''(x)",
-          "headers": ["المشتقة", "الإشارة / الشرط", "المعنى الهندسي وسلوك الدالة"],
+          "caption": "Geometric Meaning of Signs of f'(x) and f''(x)",
+          "headers": ["Derivative", "Sign / Condition", "Geometric Meaning & Behavior"],
           "rows": [
-            ["f'(x)", "f'(x) > 0 (موجبة)", "الدالة متزايدة (Increasing)"],
-            ["f'(x)", "f'(x) < 0 (سالبة)", "الدالة متناقصة (Decreasing)"],
-            ["f'(x)", "تتغير من (+) إلى (-)", "قيمة عظمى محلية (Local Maximum)"],
-            ["f'(x)", "تتغير من (-) إلى (+)", "قيمة صغرى محلية (Local Minimum)"],
-            ["f''(x)", "f''(x) > 0 (موجبة)", "الدالة مقعرة لأعلى (Concave Up ∪)"],
-            ["f''(x)", "f''(x) < 0 (سالبة)", "الدالة مقعرة لأسفل (Concave Down ∩)"],
-            ["f''(x)", "f''(x) = 0 مع تغير إشارة f''", "نقطة انقلاب (Inflection Point)"]
+            ["f'(x)", "f'(x) > 0 (positive)", "Function is Increasing"],
+            ["f'(x)", "f'(x) < 0 (negative)", "Function is Decreasing"],
+            ["f'(x)", "Changes from (+) to (-)", "Local Maximum"],
+            ["f'(x)", "Changes from (-) to (+)", "Local Minimum"],
+            ["f''(x)", "f''(x) > 0 (positive)", "Concave Up (∪)"],
+            ["f''(x)", "f''(x) < 0 (negative)", "Concave Down (∩)"],
+            ["f''(x)", "f''(x) = 0 with sign change of f''", "Inflection Point"]
+          ],
+          "rowsAr": [
+            ["f'(x)", "f'(x) > 0 (موجبة)", "الدالة متزايدة"],
+            ["f'(x)", "f'(x) < 0 (سالبة)", "الدالة متناقصة"],
+            ["f'(x)", "تتغير من (+) إلى (-)", "قيمة عظمى محلية"],
+            ["f'(x)", "تتغير من (-) إلى (+)", "قيمة صغرى محلية"],
+            ["f''(x)", "f''(x) > 0 (موجبة)", "الدالة مقعرة لأعلى (∪)"],
+            ["f''(x)", "f''(x) < 0 (سالبة)", "الدالة مقعرة لأسفل (∩)"],
+            ["f''(x)", "f''(x) = 0 مع تغير إشارة f''", "نقطة انقلاب"]
           ],
           "src": { "file": "calculus1-f04", "page": 19 }
         },
         {
           "type": "example",
-          "title": "دراسة شاملة للدالة f(x) = 2x³ - 3x² - 12x + 7 (من ملخص ما بعد الميد)",
-          "text": "أوجد فترات التزايد والتناقص، والقيم القصوى المحلية، وفترات التقعر، ونقطة الانقلاب للدالة:\nf(x) = 2x³ - 3x² - 12x + 7\n\nأولاً — من المشتقة الأولى:\nf'(x) = 6x² - 6x - 12 = 6(x² - x - 2) = 6(x - 2)(x + 1) = 0  ⇒  x = -1  أو  x = 2.\nبفحص إشارة f'(x) على خط الأعداد:\n• على (-∞, -1): f' > 0 (متزايدة).\n• على (-1, 2): f' < 0 (متناقصة).\n• على (2, ∞): f' > 0 (متزايدة).\nإذن:\n• عظمى محلية (Local Max) عند x = -1: f(-1) = 2(-1) - 3(1) + 12 + 7 = 14 ← النقطة (-1, 14).\n• صغرى محلية (Local Min) عند x = 2: f(2) = 16 - 12 - 24 + 7 = -13 ← النقطة (2, -13).\n\nثانياً — من المشتقة الثانية:\nf''(x) = 12x - 6 = 0  ⇒  x = 1/2.\n• على (-∞, 1/2): f'' < 0 (مقعرة لأسفل).\n• على (1/2, ∞): f'' > 0 (مقعرة لأعلى).\n• نقطة الانقلاب (Inflection Point): عند x = 1/2 نجد f(1/2) = 2(1/8) - 3(1/4) - 6 + 7 = 1/2 ← النقطة (1/2, 1/2).",
+          "title": "Full Analysis of f(x) = 2x³ - 3x² - 12x + 7 (Post-Midterm Summary)",
+          "text": "Find increasing/decreasing intervals, local extrema, concavity intervals, and inflection point of:\nf(x) = 2x³ - 3x² - 12x + 7\n\nPart 1 — First Derivative:\nf'(x) = 6x² - 6x - 12 = 6(x² - x - 2) = 6(x - 2)(x + 1) = 0  ⇒  x = -1  or  x = 2.\nTesting signs of f'(x):\n• On (-∞, -1): f' > 0 (increasing).\n• On (-1, 2): f' < 0 (decreasing).\n• On (2, ∞): f' > 0 (increasing).\nThus:\n• Local Max at x = -1: f(-1) = 2(-1) - 3(1) + 12 + 7 = 14 → (-1, 14).\n• Local Min at x = 2: f(2) = 16 - 12 - 24 + 7 = -13 → (2, -13).\n\nPart 2 — Second Derivative:\nf''(x) = 12x - 6 = 0  ⇒  x = 1/2.\n• On (-∞, 1/2): f'' < 0 (concave down).\n• On (1/2, ∞): f'' > 0 (concave up).\n• Inflection Point: at x = 1/2, f(1/2) = 2(1/8) - 3(1/4) - 6 + 7 = 1/2 → (1/2, 1/2).",
+          "ar": "دراسة الدالة f(x) = 2x³ - 3x² - 12x + 7: متناقصة على (-1, 2) ومتزايدة خارجها؛ عظمى محلية (-1, 14) وصغرى محلية (2, -13)؛ مقعرة لأسفل على (-∞, 1/2) ولأعلى على (1/2, ∞) ونقطة الانقلاب (1/2, 1/2).",
           "src": { "file": "calculus1-f04", "page": "19-20" }
         }
       ],
@@ -97,35 +117,42 @@
         {
           "id": "l06-s2-c1",
           "type": "mcq",
-          "q": "للدالة f(x) = 2x³ - 3x² - 12x + 7، على أي فترة تكون الدالة متناقصة (Decreasing)؟",
+          "q": "For f(x) = 2x³ - 3x² - 12x + 7, on which interval is the function decreasing?",
+          "qAr": "للدالة f(x) = 2x³ - 3x² - 12x + 7، على أي فترة تكون الدالة متناقصة (Decreasing)؟",
           "options": ["(-∞, -1)", "(-1, 2)", "(2, ∞)", "(-∞, 1/2)"],
+          "optionsAr": ["(-∞, -1)", "(-1, 2)", "(2, ∞)", "(-∞, 1/2)"],
           "answer": 1,
-          "explain": "f'(x) = 6(x - 2)(x + 1) تكون سالبة بين الجذرين -1 و 2، فتكون الدالة متناقصة على (-1, 2).",
+          "explain": "f'(x) = 6(x - 2)(x + 1) is negative between the roots -1 and 2, so f is decreasing on (-1, 2).",
+          "explainAr": "f'(x) = 6(x - 2)(x + 1) تكون سالبة بين الجذرين -1 و 2، فتكون الدالة متناقصة على (-1, 2).",
           "whyWrong": {
-            "0": "على (-∞, -1) تكون f'(x) موجبة (متزايدة).",
-            "2": "على (2, ∞) تكون f'(x) موجبة (متزايدة).",
-            "3": "(-∞, 1/2) هي فترة التقعر لأسفل وليست فترة التناقص."
+            "0": "On (-∞, -1), f'(x) > 0 (increasing).",
+            "2": "On (2, ∞), f'(x) > 0 (increasing).",
+            "3": "(-∞, 1/2) is the concave-down interval, not the decreasing interval."
           },
           "src": { "file": "calculus1-f04", "page": 19 }
         },
         {
           "id": "l06-s2-c2",
           "type": "fill",
-          "q": "تكون الدالة مقعرة لأعلى (Concave Up) على الفترة التي تحقق فيها المشتقة الثانية الشرط f''(x) ____ 0.",
-          "answers": [">", "أكبر من"],
-          "explain": "التقعر لأعلى يرتبط بإشارة موجبة للمشتقة الثانية: f''(x) > 0.",
+          "q": "A function is concave up on an interval where the second derivative satisfies f''(x) ____ 0.",
+          "qAr": "تكون الدالة مقعرة لأعلى (Concave Up) على الفترة التي تحقق فيها المشتقة الثانية الشرط f''(x) ____ 0.",
+          "answers": [">", "greater than", "أكبر من"],
+          "explain": "Concave up corresponds to a positive second derivative: f''(x) > 0.",
+          "explainAr": "التقعر لأعلى يرتبط بإشارة موجبة للمشتقة الثانية: f''(x) > 0.",
           "src": { "file": "calculus1-f04", "page": 19 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "نظرية القيمة المتوسطة (Mean Value Theorem — MVT)",
+      "title": "The Mean Value Theorem (MVT)",
+      "ar": "نظرية القيمة المتوسطة",
       "blocks": [
         {
           "type": "def",
-          "term": "نظرية القيمة المتوسطة (Mean Value Theorem)",
-          "text": "إذا كانت الدالة f متصلة على الفترة المغلقة [a, b] وقابلة للاشتقاق على الفترة المفتوحة (a, b)، فإنه يوجد عدد واحد على الأقل c ∈ (a, b) يحقق أن ميل المماس عند c يساوي ميل القاطع الواصل بين طرفي الفترة:",
+          "term": "Mean Value Theorem (MVT)",
+          "text": "If f is continuous on the closed interval [a, b] and differentiable on the open interval (a, b), then there exists at least one number c ∈ (a, b) where the slope of the tangent line equals the slope of the secant line connecting the endpoints:",
+          "ar": "إذا كانت الدالة f متصلة على الفترة المغلقة [a, b] وقابلة للاشتقاق على الفترة المفتوحة (a, b)، فإنه يوجد عدد واحد على الأقل c ∈ (a, b) يحقق أن ميل المماس عند c يساوي ميل القاطع الواصل بين طرفي الفترة:",
           "src": [
             { "file": "calculus1-f04", "page": 21 },
             { "file": "calculus1-f06", "page": 2 }
@@ -133,7 +160,7 @@
         },
         {
           "type": "math",
-          "text": "f'(c) = (f(b) - f(a)) / (b - a)   ،   حيث  c ∈ (a, b)",
+          "text": "f'(c) = (f(b) - f(a)) / (b - a)   ,   where  c ∈ (a, b)",
           "src": [
             { "file": "calculus1-f04", "page": 21 },
             { "file": "calculus1-f06", "page": 2 }
@@ -141,8 +168,9 @@
         },
         {
           "type": "example",
-          "title": "تطبيق نظرية القيمة المتوسطة على f(x) = 2√x (من ملخص ما بعد الميد)",
-          "text": "أوجد قيمة c التي تحقق نظرية القيمة المتوسطة للدالة f(x) = 2√x على الفترة [1, 4]:\nالحل:\n1) نتحقق من الشروط: f(x) = 2√x متصلة على [1, 4] وقابلة للاشتقاق على (1, 4).\n2) نحسب ميل القاطع:\n(f(4) - f(1)) / (4 - 1) = (2√4 - 2√1) / 3 = (4 - 2) / 3 = 2/3.\n3) نشتق الدالة: f'(x) = 2 · (1 / (2√x)) = 1 / √x  ⇒  f'(c) = 1 / √c.\n4) نساوي المشتقة بميل القاطع:\n1 / √c = 2/3  ⇒  √c = 3/2  ⇒  بتربيع الطرفين: c = 9/4 = 2.25.\nونلاحظ أن 9/4 ∈ (1, 4)، إذن c = 9/4 هو الحل الصحيح.",
+          "title": "Applying the Mean Value Theorem to f(x) = 2√x (Post-Midterm Summary)",
+          "text": "Find the value of c guaranteed by the Mean Value Theorem for f(x) = 2√x on [1, 4]:\nSolution:\n1) Verify hypotheses: f(x) = 2√x is continuous on [1, 4] and differentiable on (1, 4).\n2) Compute the secant slope:\n(f(4) - f(1)) / (4 - 1) = (2√4 - 2√1) / 3 = (4 - 2) / 3 = 2/3.\n3) Differentiate: f'(x) = 2 · (1 / (2√x)) = 1 / √x  ⇒  f'(c) = 1 / √c.\n4) Set tangent slope equal to secant slope:\n1 / √c = 2/3  ⇒  √c = 3/2  ⇒  squaring both sides: c = 9/4 = 2.25.\nSince 9/4 ∈ (1, 4), c = 9/4 is the valid solution.",
+          "ar": "أوجد c وفق نظرية القيمة المتوسطة للدالة f(x) = 2√x على [1, 4]: ميل القاطع 2/3 والمشتقة 1/√c، وبالمساواة نجد √c = 3/2 ومنها c = 9/4 ∈ (1, 4).",
           "src": { "file": "calculus1-f04", "page": 21 }
         }
       ],
@@ -150,26 +178,29 @@
         {
           "id": "l06-s3-c1",
           "type": "mcq",
-          "q": "ما قيمة c التي تحقق نظرية القيمة المتوسطة للدالة f(x) = 2√x على الفترة [1, 4]؟",
+          "q": "What value of c satisfies the Mean Value Theorem for f(x) = 2√x on [1, 4]?",
+          "qAr": "ما قيمة c التي تحقق نظرية القيمة المتوسطة للدالة f(x) = 2√x على الفترة [1, 4]؟",
           "options": ["3/2", "9/4", "2/3", "4/9"],
+          "optionsAr": ["3/2", "9/4", "2/3", "4/9"],
           "answer": 1,
           "explain": "1/√c = (f(4) - f(1))/(4 - 1) = 2/3 ⇒ √c = 3/2 ⇒ c = 9/4.",
+          "explainAr": "1/√c = (f(4) - f(1))/(4 - 1) = 2/3 ⇒ √c = 3/2 ⇒ c = 9/4.",
           "whyWrong": {
-            "0": "3/2 هي قيمة √c قبل تربيع الطرفين.",
-            "2": "2/3 هي قيمة ميل القاطع f'(c) وليست قيمة c.",
-            "3": "4/9 هي مربع 2/3 بعد قلب الكسر خطأً."
+            "0": "3/2 is √c before squaring both sides.",
+            "2": "2/3 is the secant slope f'(c), not c.",
+            "3": "4/9 is (2/3)² from failing to take the reciprocal first."
           },
           "src": { "file": "calculus1-f04", "page": 21 }
         },
         {
           "id": "l06-s3-c2",
           "type": "tf",
-          "q": "من شروط نظرية القيمة المتوسطة أن تكون الدالة متصلة على [a, b] وقابلة للاشتقاق على (a, b).",
+          "q": "The Mean Value Theorem requires f to be continuous on [a, b] and differentiable on (a, b).",
+          "qAr": "من شروط نظرية القيمة المتوسطة أن تكون الدالة متصلة على [a, b] وقابلة للاشتقاق على (a, b).",
           "answer": true,
-          "explain": "صحيح؛ الاتصال على الفترة المغلقة وقابلية الاشتقاق على المفتوحة هما شرطا تطبيق MVT.",
-          "whyWrong": {
-            "false": "هذان هما الشرطان الأساسيان لضمان وجود c ∈ (a, b) يحقق f'(c) = (f(b)-f(a))/(b-a)."
-          },
+          "explain": "True; continuity on the closed interval and differentiability on the open interval are the two MVT hypotheses.",
+          "explainAr": "صحيح؛ الاتصال على الفترة المغلقة وقابلية الاشتقاق على المفتوحة هما شرطا تطبيق MVT.",
+          "whyWrong": "These are the exact two hypotheses guaranteeing a c ∈ (a, b) with f'(c) = (f(b)-f(a))/(b-a).",
           "src": { "file": "calculus1-f04", "page": 21 }
         }
       ]
@@ -179,6 +210,12 @@
     {
       "type": "list",
       "items": [
+        "To find absolute extrema on [a, b], evaluate the original function f(x) at all critical points: endpoints, stationary points (f'=0), and singular points (f' DNE).",
+        "The sign of f'(x) determines increasing (+), decreasing (-), and local extrema.",
+        "The sign of f''(x) determines concave up (+), concave down (-), and inflection points where the sign changes.",
+        "The Mean Value Theorem guarantees c ∈ (a, b) such that f'(c) = (f(b) - f(a)) / (b - a)."
+      ],
+      "itemsAr": [
         "لإيجاد القيم العظمى والصغرى المطلقة على [a, b] نختبر النقاط الحرجة الثلاث: الطرفية والساكنة (f'=0) والشاذة (f' DNE) في الدالة الأصلية.",
         "إشارة f'(x) تحدد التزايد (+) والتناقص (-) والقيم القصوى المحلية.",
         "إشارة f''(x) تحدد التقعر لأعلى (+) ولأسفل (-) ونقاط الانقلاب حيث تنقلب الإشارة.",
@@ -188,186 +225,218 @@
     }
   ],
   "glossary": [
-    { "term": "Critical Points (النقاط الحرجة)", "def": "النقاط الطرفية والساكنة (f'=0) والشاذة (f' DNE) التي قد تظهر عندها قيم قصوى.", "src": { "file": "calculus1-f04", "page": 16 } },
-    { "term": "Increasing / Decreasing (التزايد والتناقص)", "def": "تزايد الدالة عندما f'(x) > 0 وتناقصها عندما f'(x) < 0.", "src": { "file": "calculus1-f04", "page": 19 } },
-    { "term": "Concave Up / Down (التقعر لأعلى ولأسفل)", "def": "تقعر المنحنى لأعلى عندما f''(x) > 0 ولأسفل عندما f''(x) < 0.", "src": { "file": "calculus1-f04", "page": 19 } },
-    { "term": "Inflection Point (نقطة الانقلاب)", "def": "نقطة على المنحنى يتغير عندها اتجاه التقعر من أعلى لأسفل أو العكس.", "src": { "file": "calculus1-f04", "page": 20 } },
-    { "term": "Mean Value Theorem (نظرية القيمة المتوسطة)", "def": "نظرية تضمن وجود c ∈ (a, b) يتساوى عنده ميل المماس f'(c) مع ميل القاطع.", "src": { "file": "calculus1-f04", "page": 21 } }
+    { "term": "Critical Points", "def": "Endpoints, stationary points (f'=0), and singular points (f' DNE) where extrema may occur.", "ar": "النقاط الحرجة: النقاط الطرفية والساكنة (f'=0) والشاذة (f' DNE) التي قد تظهر عندها قيم قصوى.", "src": { "file": "calculus1-f04", "page": 16 } },
+    { "term": "Increasing / Decreasing", "def": "A function is increasing where f'(x) > 0 and decreasing where f'(x) < 0.", "ar": "التزايد والتناقص: تزايد الدالة عندما f'(x) > 0 وتناقصها عندما f'(x) < 0.", "src": { "file": "calculus1-f04", "page": 19 } },
+    { "term": "Concave Up / Down", "def": "A curve is concave up where f''(x) > 0 and concave down where f''(x) < 0.", "ar": "التقعر لأعلى ولأسفل: تقعر المنحنى لأعلى عندما f''(x) > 0 ولأسفل عندما f''(x) < 0.", "src": { "file": "calculus1-f04", "page": 19 } },
+    { "term": "Inflection Point", "def": "A point on the curve where concavity changes from up to down or vice versa.", "ar": "نقطة الانقلاب: نقطة على المنحنى يتغير عندها اتجاه التقعر من أعلى لأسفل أو العكس.", "src": { "file": "calculus1-f04", "page": 20 } },
+    { "term": "Mean Value Theorem", "def": "Theorem guaranteeing c ∈ (a, b) where the tangent slope f'(c) equals the secant slope.", "ar": "نظرية القيمة المتوسطة: نظرية تضمن وجود c ∈ (a, b) يتساوى عنده ميل المماس f'(c) مع ميل القاطع.", "src": { "file": "calculus1-f04", "page": 21 } }
   ],
   "dontForget": [
-    { "text": "عند إيجاد القيم العظمى والصغرى المطلقة، عوّض النقاط الحرجة في الدالة الأصلية f(x) وليس في المشتقة f'(x).", "src": { "file": "calculus1-f04", "page": 17 } },
-    { "text": "في نظرية القيمة المتوسطة، تأكد دائماً أن قيمة c التي حصلت عليها تقع داخل الفترة المفتوحة (a, b).", "src": { "file": "calculus1-f04", "page": 21 } },
-    { "text": "لا يكفي أن تكون f''(x) = 0 لتسمى النقطة نقطة انقلاب؛ بل يجب أن تتغير إشارة f''(x) حولها.", "src": { "file": "calculus1-f04", "page": 20 } }
+    { "text": "When finding absolute maxima and minima, plug critical points into the original function f(x), NOT into f'(x).", "ar": "عند إيجاد القيم العظمى والصغرى المطلقة، عوّض النقاط الحرجة في الدالة الأصلية f(x) وليس في المشتقة f'(x).", "src": { "file": "calculus1-f04", "page": 17 } },
+    { "text": "In the Mean Value Theorem, always verify that your value of c lies strictly inside the open interval (a, b).", "ar": "في نظرية القيمة المتوسطة، تأكد دائماً أن قيمة c التي حصلت عليها تقع داخل الفترة المفتوحة (a, b).", "src": { "file": "calculus1-f04", "page": 21 } },
+    { "text": "f''(x) = 0 alone is not enough for an inflection point; the sign of f''(x) must actually change across it.", "ar": "لا يكفي أن تكون f''(x) = 0 لتسمى النقطة نقطة انقلاب؛ بل يجب أن تتغير إشارة f''(x) حولها.", "src": { "file": "calculus1-f04", "page": 20 } }
   ],
   "questions": [
     {
       "id": "l06-q01",
       "type": "mcq",
-      "q": "ما القيمة العظمى المطلقة للدالة f(x) = x³ على الفترة [-2, 2]؟",
+      "q": "What is the absolute maximum value of f(x) = x³ on [-2, 2]?",
+      "qAr": "ما القيمة العظمى المطلقة للدالة f(x) = x³ على الفترة [-2, 2]؟",
       "options": ["0", "2", "8", "-8"],
+      "optionsAr": ["0", "2", "8", "-8"],
       "answer": 2,
-      "explain": "قيم الدالة عند النقاط الحرجة {-2, 0, 2} هي {-8, 0, 8}، فأكبرها 8 عند x = 2.",
+      "explain": "Values at critical points {-2, 0, 2} are {-8, 0, 8}; the largest is 8 at x = 2.",
+      "explainAr": "قيم الدالة عند النقاط الحرجة {-2, 0, 2} هي {-8, 0, 8}، فأكبرها 8 عند x = 2.",
       "whyWrong": {
-        "0": "0 هي قيمة f(0) وهي ليست الأكبر.",
-        "1": "2 هي قيمة x وليست قيمة الدالة f(2).",
-        "3": "-8 هي القيمة الصغرى المطلقة وليست العظمى."
+        "0": "0 is f(0), not the maximum.",
+        "1": "2 is the x-coordinate, not the function value f(2).",
+        "3": "-8 is the absolute minimum, not the maximum."
       },
       "src": { "file": "calculus1-f04", "page": 17 }
     },
     {
       "id": "l06-q02",
       "type": "mcq",
-      "q": "للدالة f(x) = 2x³ - 3x² - 12x + 7، ما إحداثيات نقطة الانقلاب (Inflection Point)؟",
+      "q": "For f(x) = 2x³ - 3x² - 12x + 7, what are the coordinates of the inflection point?",
+      "qAr": "للدالة f(x) = 2x³ - 3x² - 12x + 7، ما إحداثيات نقطة الانقلاب (Inflection Point)؟",
       "options": ["(-1, 14)", "(2, -13)", "(1/2, 1/2)", "(0, 7)"],
+      "optionsAr": ["(-1, 14)", "(2, -13)", "(1/2, 1/2)", "(0, 7)"],
       "answer": 2,
-      "explain": "f''(x) = 12x - 6 = 0 ⇒ x = 1/2 وتتغير الإشارة حولها، وبالتعويض f(1/2) = 1/2.",
+      "explain": "f''(x) = 12x - 6 = 0 ⇒ x = 1/2 with a sign change, and f(1/2) = 1/2.",
+      "explainAr": "f''(x) = 12x - 6 = 0 ⇒ x = 1/2 وتتغير الإشارة حولها، وبالتعويض f(1/2) = 1/2.",
       "whyWrong": {
-        "0": "(-1, 14) هي نقطة عظمى محلية.",
-        "1": "(2, -13) هي نقطة صغرى محلية.",
-        "3": "(0, 7) هو المقطع الصادي وليس نقطة انقلاب."
+        "0": "(-1, 14) is a local maximum.",
+        "1": "(2, -13) is a local minimum.",
+        "3": "(0, 7) is the y-intercept, not an inflection point."
       },
       "src": { "file": "calculus1-f04", "page": 20 }
     },
     {
       "id": "l06-q03",
       "type": "mcq",
-      "q": "للدالة f(x) = 2x³ - 3x² - 12x + 7، ما القيمة العظمى المحلية (Local Maximum)؟",
-      "options": ["14 عند x = -1", "-13 عند x = 2", "1/2 عند x = 1/2", "7 عند x = 0"],
+      "q": "For f(x) = 2x³ - 3x² - 12x + 7, what is the local maximum?",
+      "qAr": "للدالة f(x) = 2x³ - 3x² - 12x + 7، ما القيمة العظمى المحلية (Local Maximum)؟",
+      "options": ["14 at x = -1", "-13 at x = 2", "1/2 at x = 1/2", "7 at x = 0"],
+      "optionsAr": ["14 عند x = -1", "-13 عند x = 2", "1/2 عند x = 1/2", "7 عند x = 0"],
       "answer": 0,
-      "explain": "تتغير إشارة f'(x) من موجبة إلى سالبة عند x = -1، وقيمة الدالة f(-1) = 14.",
+      "explain": "f'(x) changes from positive to negative at x = -1, and f(-1) = 14.",
+      "explainAr": "تتغير إشارة f'(x) من موجبة إلى سالبة عند x = -1، وقيمة الدالة f(-1) = 14.",
       "whyWrong": {
-        "1": "-13 عند x = 2 هي القيمة الصغرى المحلية.",
-        "2": "(1/2, 1/2) هي نقطة الانقلاب.",
-        "3": "x = 0 ليست نقطة حرجة."
+        "1": "-13 at x = 2 is the local minimum.",
+        "2": "(1/2, 1/2) is the inflection point.",
+        "3": "x = 0 is not a critical point."
       },
       "src": { "file": "calculus1-f04", "page": 19 }
     },
     {
       "id": "l06-q04",
       "type": "mcq",
-      "q": "إذا كانت f''(x) < 0 على فترة معينة، فإن منحنى الدالة على هذه الفترة يكون:",
-      "options": ["متزايداً", "متناقصاً", "مقعراً لأعلى", "مقعراً لأسفل"],
+      "q": "If f''(x) < 0 on an interval, then the graph of f on that interval is:",
+      "qAr": "إذا كانت f''(x) < 0 على فترة معينة، فإن منحنى الدالة على هذه الفترة يكون:",
+      "options": ["Increasing", "Decreasing", "Concave up", "Concave down"],
+      "optionsAr": ["متزايداً", "متناقصاً", "مقعراً لأعلى", "مقعراً لأسفل"],
       "answer": 3,
-      "explain": "إشارة المشتقة الثانية السالبة (f'' < 0) تعني التقعر لأسفل (Concave Down).",
+      "explain": "A negative second derivative (f'' < 0) means the graph is concave down.",
+      "explainAr": "إشارة المشتقة الثانية السالبة (f'' < 0) تعني التقعر لأسفل (Concave Down).",
       "whyWrong": {
-        "0": "التزايد تحدده إشارة المشتقة الأولى f' > 0.",
-        "1": "التناقص تحدده إشارة المشتقة الأولى f' < 0.",
-        "2": "التقعر لأعلى يكون عندما f'' > 0."
+        "0": "Increasing is determined by f' > 0.",
+        "1": "Decreasing is determined by f' < 0.",
+        "2": "Concave up corresponds to f'' > 0."
       },
       "src": { "file": "calculus1-f04", "page": 19 }
     },
     {
       "id": "l06-q05",
       "type": "mcq",
-      "q": "عند أي قيم لـ x تتحقق القيمة العظمى المطلقة (= 1) للدالة f(x) = -2x³ + 3x² على [-1/2, 2]؟",
-      "options": ["x = 1 فقط", "x = -1/2 فقط", "عند x = -1/2 و x = 1 معاً", "عند x = 2"],
+      "q": "At which x-value(s) does f(x) = -2x³ + 3x² attain its absolute maximum (= 1) on [-1/2, 2]?",
+      "qAr": "عند أي قيم لـ x تتحقق القيمة العظمى المطلقة (= 1) للدالة f(x) = -2x³ + 3x² على [-1/2, 2]؟",
+      "options": ["x = 1 only", "x = -1/2 only", "Both x = -1/2 and x = 1", "x = 2"],
+      "optionsAr": ["x = 1 فقط", "x = -1/2 فقط", "عند x = -1/2 و x = 1 معاً", "عند x = 2"],
       "answer": 2,
-      "explain": "بالتعويض نجد f(-1/2) = 1 و f(1) = 1، فتتحقق القيمة العظمى المطلقة عند النقطتين معاً.",
+      "explain": "Direct evaluation gives f(-1/2) = 1 and f(1) = 1, so the absolute maximum is attained at both points.",
+      "explainAr": "بالتعويض نجد f(-1/2) = 1 و f(1) = 1، فتتحقق القيمة العظمى المطلقة عند النقطتين معاً.",
       "whyWrong": {
-        "0": "النقطة الطرفية -1/2 تعطي نفس القيمة العظمى 1 أيضاً.",
-        "1": "النقطة الساكنة x = 1 تعطي نفس القيمة العظمى 1 أيضاً.",
-        "3": "عند x = 2 تكون القيمة -4 وهي الصغرى المطلقة."
+        "0": "The endpoint x = -1/2 also yields the maximum value 1.",
+        "1": "The stationary point x = 1 also yields the maximum value 1.",
+        "3": "At x = 2, f(2) = -4, which is the absolute minimum."
       },
       "src": { "file": "calculus1-f04", "page": 18 }
     },
     {
       "id": "l06-q06",
       "type": "mcq",
-      "q": "ما فترة التقعر لأعلى (Concave Up) للدالة f(x) = 2x³ - 3x² - 12x + 7؟",
+      "q": "On which interval is f(x) = 2x³ - 3x² - 12x + 7 concave up?",
+      "qAr": "ما فترة التقعر لأعلى (Concave Up) للدالة f(x) = 2x³ - 3x² - 12x + 7؟",
       "options": ["(-∞, 1/2)", "(1/2, ∞)", "(-1, 2)", "(2, ∞)"],
+      "optionsAr": ["(-∞, 1/2)", "(1/2, ∞)", "(-1, 2)", "(2, ∞)"],
       "answer": 1,
-      "explain": "f''(x) = 12x - 6 > 0 ⇔ x > 1/2، أي الفترة (1/2, ∞).",
+      "explain": "f''(x) = 12x - 6 > 0 ⇔ x > 1/2, which is the interval (1/2, ∞).",
+      "explainAr": "f''(x) = 12x - 6 > 0 ⇔ x > 1/2، أي الفترة (1/2, ∞).",
       "whyWrong": {
-        "0": "على (-∞, 1/2) تكون f''(x) < 0 (مقعرة لأسفل).",
-        "2": "(-1, 2) هي فترة التناقص.",
-        "3": "التقعر لأعلى يبدأ من 1/2 وليس من 2."
+        "0": "On (-∞, 1/2), f''(x) < 0 (concave down).",
+        "2": "(-1, 2) is the decreasing interval.",
+        "3": "Concave up begins at x = 1/2, not x = 2."
       },
       "src": { "file": "calculus1-f04", "page": 20 }
     },
     {
       "id": "l06-q07",
       "type": "tf",
-      "q": "إذا تغيرت إشارة f'(x) من سالبة إلى موجبة عند نقطة حرجة c، فإن للدالة قيمة صغرى محلية عند c.",
+      "q": "If f'(x) changes sign from negative to positive at a critical point c, then f has a local minimum at c.",
+      "qAr": "إذا تغيرت إشارة f'(x) من سالبة إلى موجبة عند نقطة حرجة c، فإن للدالة قيمة صغرى محلية عند c.",
       "answer": true,
-      "explain": "صحيح؛ الدالة تتناقص قبل c ثم تتزايد بعدها، مما يشكل قاعاً (صغرى محلية).",
-      "whyWrong": {
-        "false": "الانتقال من تناقص (-) إلى تزايد (+) يعطي قيمة صغرى محلية (Local Minimum)."
-      },
+      "explain": "True; the function decreases before c and increases after c, forming a local minimum.",
+      "explainAr": "صحيح؛ الدالة تتناقص قبل c ثم تتزايد بعدها، مما يشكل قاعاً (صغرى محلية).",
+      "whyWrong": "Changing from decreasing (-) to increasing (+) produces a local minimum.",
       "src": { "file": "calculus1-f04", "page": 19 }
     },
     {
       "id": "l06-q08",
       "type": "tf",
-      "q": "النقطة التي تكون عندها f'(x) = 0 تُسمى نقطة شاذة (Singular Point).",
+      "q": "A point where f'(x) = 0 is called a singular point.",
+      "qAr": "النقطة التي تكون عندها f'(x) = 0 تُسمى نقطة شاذة (Singular Point).",
       "answer": false,
-      "explain": "خطأ؛ النقطة التي عندها f'(x) = 0 تُسمى نقطة ساكنة (Stationary Point)، أما النقطة الشاذة فهي التي لا توجد عندها f'(x).",
-      "whyWrong": {
-        "true": "التمييز الدقيق: f'(x) = 0 هي Stationary، و f'(x) DNE هي Singular."
-      },
+      "explain": "False; a point where f'(x) = 0 is a stationary point, whereas a singular point is where f'(x) does not exist.",
+      "explainAr": "خطأ؛ النقطة التي عندها f'(x) = 0 تُسمى نقطة ساكنة (Stationary Point)، أما النقطة الشاذة فهي التي لا توجد عندها f'(x).",
+      "whyWrong": "f'(x) = 0 defines a stationary point; f'(x) DNE defines a singular point.",
       "src": { "file": "calculus1-f04", "page": 16 }
     },
     {
       "id": "l06-q09",
       "type": "fill",
-      "q": "الصيغة الرياضية لنظرية القيمة المتوسطة على الفترة [a, b] هي f'(c) = (f(b) - f(a)) / (____).",
+      "q": "The formula for the Mean Value Theorem on [a, b] is f'(c) = (f(b) - f(a)) / (____).",
+      "qAr": "الصيغة الرياضية لنظرية القيمة المتوسطة على الفترة [a, b] هي f'(c) = (f(b) - f(a)) / (____).",
       "answers": ["b - a"],
-      "explain": "يمثل (f(b) - f(a)) / (b - a) ميل القاطع الواصل بين نقطتي طرفي الفترة.",
+      "explain": "(f(b) - f(a)) / (b - a) is the slope of the secant line joining the endpoints.",
+      "explainAr": "يمثل (f(b) - f(a)) / (b - a) ميل القاطع الواصل بين نقطتي طرفي الفترة.",
       "src": { "file": "calculus1-f04", "page": 21 }
     },
     {
       "id": "l06-q10",
       "type": "fill",
-      "q": "النقاط التي تكون عندها f'(x) = 0 تُسمى نقاطاً ____ (Stationary Points).",
-      "answers": ["ساكنة", "حرجة ساكنة", "Stationary"],
-      "explain": "النوع الثاني من النقاط الحرجة هو النقاط الساكنة حيث ينعدم ميل المماس.",
+      "q": "Points where f'(x) = 0 are called ____ points.",
+      "qAr": "النقاط التي تكون عندها f'(x) = 0 تُسمى نقاطاً ____ (Stationary Points).",
+      "answers": ["stationary", "Stationary", "ساكنة"],
+      "explain": "The second type of critical points are stationary points, where the tangent slope is zero.",
+      "explainAr": "النوع الثاني من النقاط الحرجة هو النقاط الساكنة حيث ينعدم ميل المماس.",
       "src": { "file": "calculus1-f04", "page": 16 }
     },
     {
       "id": "l06-q11",
       "type": "match",
-      "q": "طابق كل شرط تفاضلي بدلالته على منحنى الدالة f:",
+      "q": "Match each derivative condition with its meaning for the graph of f:",
+      "qAr": "طابق كل شرط تفاضلي بدلالته على منحنى الدالة f:",
       "pairs": [
-        { "left": "f'(x) > 0", "right": "الدالة متزايدة (Increasing)" },
-        { "left": "f'(x) < 0", "right": "الدالة متناقصة (Decreasing)" },
-        { "left": "f''(x) > 0", "right": "مقعرة لأعلى (Concave Up)" },
-        { "left": "f''(x) < 0", "right": "مقعرة لأسفل (Concave Down)" }
+        { "left": "f'(x) > 0", "right": "Increasing" },
+        { "left": "f'(x) < 0", "right": "Decreasing" },
+        { "left": "f''(x) > 0", "right": "Concave Up" },
+        { "left": "f''(x) < 0", "right": "Concave Down" }
       ],
-      "explain": "المشتقة الأولى تتحكم في الاتجاه (تزايد/تناقص)، والثانية في الانحناء (تقعر).",
+      "explain": "The first derivative controls direction (increasing/decreasing), and the second controls curvature (concavity).",
+      "explainAr": "المشتقة الأولى تتحكم في الاتجاه (تزايد/تناقص)، والثانية في الانحناء (تقعر).",
       "src": { "file": "calculus1-f04", "page": 19 }
     },
     {
       "id": "l06-q12",
       "type": "order",
-      "q": "رتّب خطوات إيجاد قيمة c حسب نظرية القيمة المتوسطة للدالة f(x) = 2√x على [1, 4]:",
+      "q": "Arrange the steps to find c by the Mean Value Theorem for f(x) = 2√x on [1, 4]:",
+      "qAr": "رتّب خطوات إيجاد قيمة c حسب نظرية القيمة المتوسطة للدالة f(x) = 2√x على [1, 4]:",
       "items": [
-        "حساب ميل القاطع: (f(4) - f(1)) / (4 - 1) = (4 - 2) / 3 = 2/3",
-        "إيجاد المشتقة الأولى: f'(x) = 1 / √x",
-        "مساواة المشتقة بميل القاطع: 1 / √c = 2/3",
-        "حل المعادلة بقلب الكسر وتربيع الطرفين: c = 9/4 ∈ (1, 4)"
+        "Compute the secant slope: (f(4) - f(1)) / (4 - 1) = (4 - 2) / 3 = 2/3",
+        "Find the first derivative: f'(x) = 1 / √x",
+        "Set the derivative equal to the secant slope: 1 / √c = 2/3",
+        "Solve by taking the reciprocal and squaring: c = 9/4 ∈ (1, 4)"
       ],
-      "explain": "نتحقق أولاً من ميل القاطع ثم المشتقة ثم نساويهما ونحل لإيجاد c داخل الفترة.",
+      "explain": "Compute the secant slope and derivative, equate them, and solve for c inside (a, b).",
+      "explainAr": "نتحقق أولاً من ميل القاطع ثم المشتقة ثم نساويهما ونحل لإيجاد c داخل الفترة.",
       "src": { "file": "calculus1-f04", "page": 21 }
     },
     {
       "id": "l06-q13",
       "type": "short",
-      "q": "اذكر الأنواع الثلاثة للنقاط الحرجة (Critical Points) عند البحث عن القيم العظمى والصغرى المطلقة على فترة مغلقة [a, b].",
-      "answer": "1) النقاط الطرفية (Endpoints: a و b)، 2) النقاط الساكنة (Stationary Points: حيث f'(x) = 0)، 3) النقاط الشاذة (Singular Points: حيث f'(x) غير موجودة).",
-      "keywords": ["الطرفية", "الساكنة", "الشاذة", "f'(x) = 0", "غير موجودة"],
-      "explain": "حصر هذه الأنواع الثلاثة يضمن إيجاد القيم القصوى المطلقة بدقة.",
+      "q": "List the three types of critical points when finding absolute maxima and minima on a closed interval [a, b].",
+      "qAr": "اذكر الأنواع الثلاثة للنقاط الحرجة (Critical Points) عند البحث عن القيم العظمى والصغرى المطلقة على فترة مغلقة [a, b].",
+      "answer": "1) Endpoints (a and b), 2) Stationary points (where f'(x) = 0), and 3) Singular points (where f'(x) does not exist).",
+      "answerAr": "1) النقاط الطرفية (Endpoints: a و b)، 2) النقاط الساكنة (Stationary Points: حيث f'(x) = 0)، 3) النقاط الشاذة (Singular Points: حيث f'(x) غير موجودة).",
+      "keywords": ["endpoints", "stationary", "singular", "f'(x) = 0", "DNE"],
+      "explain": "Checking all three types guarantees finding the true absolute extrema.",
+      "explainAr": "حصر هذه الأنواع الثلاثة يضمن إيجاد القيم القصوى المطلقة بدقة.",
       "src": { "file": "calculus1-f04", "page": 16 }
     },
     {
       "id": "l06-q14",
       "type": "mcq",
-      "q": "للدالة f(x) = 2x³ - 3x² - 12x + 7، ما القيمة الصغرى المحلية (Local Minimum)؟",
-      "options": ["14 عند x = -1", "-13 عند x = 2", "-12 عند x = 2", "0 عند x = 1/2"],
+      "q": "For f(x) = 2x³ - 3x² - 12x + 7, what is the local minimum?",
+      "qAr": "للدالة f(x) = 2x³ - 3x² - 12x + 7، ما القيمة الصغرى المحلية (Local Minimum)؟",
+      "options": ["14 at x = -1", "-13 at x = 2", "-12 at x = 2", "0 at x = 1/2"],
+      "optionsAr": ["14 عند x = -1", "-13 عند x = 2", "-12 عند x = 2", "0 عند x = 1/2"],
       "answer": 1,
-      "explain": "عند x = 2 تتغير إشارة f'(x) من سالبة إلى موجبة، وقيمة الدالة f(2) = 16 - 12 - 24 + 7 = -13.",
+      "explain": "At x = 2, f'(x) changes from negative to positive, and f(2) = 16 - 12 - 24 + 7 = -13.",
+      "explainAr": "عند x = 2 تتغير إشارة f'(x) من سالبة إلى موجبة، وقيمة الدالة f(2) = 16 - 12 - 24 + 7 = -13.",
       "whyWrong": {
-        "0": "14 عند x = -1 هي العظمى المحلية.",
-        "2": "التعويض الصحيح يعطي -13 وليس -12.",
-        "3": "x = 1/2 هي نقطة انقلاب وليست قيمة صغرى محلية."
+        "0": "14 at x = -1 is the local maximum.",
+        "2": "Correct evaluation gives -13, not -12.",
+        "3": "x = 1/2 is an inflection point, not a local minimum."
       },
       "src": { "file": "calculus1-f04", "page": 19 }
     }

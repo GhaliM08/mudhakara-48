@@ -1,49 +1,59 @@
 {
   "id": "l06",
   "subjectId": "python1",
-  "title": "الصفوف والمجموعات Tuples & Sets",
+  "title": "Tuples & Sets",
+  "ar": "الصفوف والمجموعات Tuples & Sets",
   "intro": [
     {
       "type": "p",
-      "text": "تغطي المحاضرة السادسة نوعين أساسيين من أنواع البيانات التجميعية (`Collection Data Types`) في بايثون: **الصفوف (`Tuples`)** وهي مجموعات مرتبة وثابتة غير قابلة للتغيير وتُكتب بين `( )`، و**المجموعات (`Sets`)** وهي مجموعات غير مرتبة وقابلة للتغيير ولا تسمح بالتكرار وتُكتب بين `{ }`.",
+      "text": "Lecture 6 covers two fundamental collection data types (`Collection Data Types`) in Python: **Tuples (`Tuples`)**, which are ordered, immutable collections written inside `( )`, and **Sets (`Sets`)**, which are unordered, mutable collections that do not allow duplicates and are written inside `{ }`.",
+      "ar": "تغطي المحاضرة السادسة نوعين أساسيين من أنواع البيانات التجميعية (`Collection Data Types`) في بايثون: **الصفوف (`Tuples`)** وهي مجموعات مرتبة وثابتة غير قابلة للتغيير وتُكتب بين `( )`، و**المجموعات (`Sets`)** وهي مجموعات غير مرتبة وقابلة للتغيير ولا تسمح بالتكرار وتُكتب بين `{ }`.",
       "src": { "file": "python1-f15", "page": "1-2, 24" }
     },
     {
       "type": "image",
       "file": "lecture6-tuples-sets.png",
-      "alt": "خريطة مفاهيم Tuples و Sets",
-      "caption": "خريطة مفاهيم شاملة لمحاضرة الصفوف (Tuples) والمجموعات (Sets)",
+      "alt": "Concept map of Tuples and Sets",
+      "caption": "Comprehensive concept map for the Tuples and Sets lecture",
       "src": { "file": "python1-f01", "page": 1 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "الصفوف (Tuples): التعريف والمزايا والإنشاء والصف الأحادي",
+      "title": "Tuples: Definition, Advantages, Creation, and Singleton Tuple",
+      "ar": "الصفوف (Tuples): التعريف والمزايا والإنشاء والصف الأحادي",
       "blocks": [
         {
           "type": "def",
-          "term": "الصف (Tuple)",
-          "text": "مجموعة مرتبة من القيم المفصولة بفواصل ومحاطة بأقواس هلالية `( )` (أو بدون أقواس). يشبه القائمة (`List`) في أنه مرتب ومفهرس ويسمح بالتكرار وخلط الأنواع، لكن **الفرق الجوهري (`Key Difference`)** أن القائمة قابلة للتغيير (`Mutable`) بينما الصف **غير قابل للتغيير (`Immutable`)**.",
+          "term": "Tuple",
+          "text": "An ordered collection of comma-separated values enclosed in parentheses `( )` (or without parentheses). It is similar to a `List` in being ordered, indexed, and allowing duplicates and mixed types, but the **key difference (`Key Difference`)** is that a list is changeable (`Mutable`) whereas a tuple is **unchangeable (`Immutable`)**.",
+          "ar": "مجموعة مرتبة من القيم المفصولة بفواصل ومحاطة بأقواس هلالية `( )` (أو بدون أقواس). يشبه القائمة (`List`) في أنه مرتب ومفهرس ويسمح بالتكرار وخلط الأنواع، لكن **الفرق الجوهري (`Key Difference`)** أن القائمة قابلة للتغيير (`Mutable`) بينما الصف **غير قابل للتغيير (`Immutable`)**.",
           "src": { "file": "python1-f15", "page": "2-4" }
         },
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة بين القائمة (List) والصف (Tuple) والمجموعة (Set)",
+          "title": "Comparison of List, Tuple, and Set",
+          "titleAr": "مقارنة بين القائمة (List) والصف (Tuple) والمجموعة (Set)",
           "columns": ["List [ ]", "Tuple ( )", "Set { }"],
           "rows": [
-            { "label": "قابل للتعديل (Mutable)", "cells": ["نعم ✓ (Mutable)", "لا ✗ (Immutable)", "نعم ✓ (Mutable)"] },
-            { "label": "مرتب ومفهرس (Ordered)", "cells": ["نعم ✓", "نعم ✓", "لا ✗ (Unordered)"] },
-            { "label": "التكرار (Duplicates)", "cells": ["مسموح ✓", "مسموح ✓", "ممنوع ✗ (يُحذف تلقائيًا)"] },
-            { "label": "الإنشاء الفارغ", "cells": ["[ ]", "( )", "set() وليس { }"] },
-            { "label": "سرعة التكرار", "cells": ["أبطأ قليلًا من Tuple", "أسرع من List", "سريع في اختبار العضوية in"] }
+            { "label": "Mutable", "cells": ["Yes ✓ (Mutable)", "No ✗ (Immutable)", "Yes ✓ (Mutable)"] },
+            { "label": "Ordered & Indexed", "cells": ["Yes ✓", "Yes ✓", "No ✗ (Unordered)"] },
+            { "label": "Duplicates", "cells": ["Allowed ✓", "Allowed ✓", "Not allowed ✗ (auto-removed)"] },
+            { "label": "Empty Creation", "cells": ["[ ]", "( )", "set() not { }"] },
+            { "label": "Iteration Speed", "cells": ["Slightly slower than Tuple", "Faster than List", "Fast for membership testing (in)"] }
           ],
           "src": { "file": "python1-f15", "page": "1, 3, 38" }
         },
         {
           "type": "list",
           "items": [
+            "**Advantages of `Tuple` over `List`**: 1) Its elements are `Immutable`, protecting constant data, 2) It is enclosed in parentheses `( )` instead of square brackets `[ ]`, 3) **Iterating (`Iterating`) over its elements is faster** than over a list.",
+            "**Ways to create a tuple**: empty `t = ()`, with parentheses `t1 = (1, 2, 4, 10, 'A', 'Ali')`, without parentheses `t2 = 1, 2, 4, 10, 'A', 'Ali'` (no functional difference; the comma is what creates the tuple), or from a list using **`tuple([1, 2, 4, 10, 'A'])`**.",
+            "**Singleton Tuple (`Singleton Tuple`)**: When creating a tuple with only one element, **you must place a comma after the element**, such as `t = (10,)`; without the comma, `(10)` is treated as a regular data type (`int`), not a `tuple`!"
+          ],
+          "itemsAr": [
             "**مزايا الصف (`Tuple`) على القائمة (`List`)**: 1) عناصره غير قابلة للتعديل (`Immutable`) مما يحمي البيانات الثابتة، 2) يُحاط بأقواس هلالية `( )` بدل المربعة `[ ]`، 3) **المرور على عناصره (`Iterating`) أسرع** من القائمة.",
             "**طرق إنشاء الصف**: فارغ `t = ()`، بأقواس `t1 = (1, 2, 4, 10, 'A', 'Ali')`، بدون أقواس `t2 = 1, 2, 4, 10, 'A', 'Ali'` (لا فرق وظيفيًا؛ فالفاصلة هي التي تصنع الصف)، أو من قائمة باستخدام **`tuple([1, 2, 4, 10, 'A'])`**.",
             "**الصف الأحادي (`Singleton Tuple`)**: عند إنشاء صف بعنصر واحد فقط **يجب وضع فاصلة بعد العنصر** مثل `t = (10,)`؛ فبدون الفاصلة يُعامل `(10)` كنوع بيانات عادي (`int`) وليس `tuple`!"
@@ -52,11 +62,12 @@
         },
         {
           "type": "example",
-          "title": "الفرق بين (10) و (10,) باستخدام type() والتحويل بـ tuple()",
+          "title": "Difference Between (10) and (10,) Using type() and Converting with tuple()",
           "code": "a = (10)\nb = (10,)\nprint(type(a))\nprint(type(b))\n\ntuple_of_list = tuple([1, 2, 4, 10, 'A'])\nprint(tuple_of_list)",
           "lang": "python",
           "output": "<class 'int'>\n<class 'tuple'>\n(1, 2, 4, 10, 'A')",
-          "explain": "الفاصلة في `(10,)` هي التي تخبر بايثون أن هذا صف أحادي (`Singleton tuple`)، أما `(10)` فمجرد أقواس حسابية حول عدد صحيح `int`. والدالة `tuple()` تحوّل قائمة `[...]` إلى صف `(...)` مع الحفاظ على العناصر وترتيبها.",
+          "explain": "The comma in `(10,)` tells Python that this is a `Singleton tuple`, whereas `(10)` is just arithmetic parentheses around an `int`. The `tuple()` function converts a list `[...]` into a tuple `(...)` while preserving the elements and their order.",
+          "explainAr": "الفاصلة في `(10,)` هي التي تخبر بايثون أن هذا صف أحادي (`Singleton tuple`)، أما `(10)` فمجرد أقواس حسابية حول عدد صحيح `int`. والدالة `tuple()` تحوّل قائمة `[...]` إلى صف `(...)` مع الحفاظ على العناصر وترتيبها.",
           "src": { "file": "python1-f15", "page": "8-10" }
         }
       ],
@@ -66,15 +77,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ما هو الفرق الجوهري (`Key Difference`) بين `List` و`Tuple`؟",
-          "options": ["القائمة أسرع من الصف", "القائمة قابلة للتغيير (Mutable) والصف غير قابل للتغيير (Immutable)", "الصف لا يقبل النصوص", "القائمة لا تسمح بالتكرار"],
+          "q": "What is the key difference (`Key Difference`) between a `List` and a `Tuple`?",
+          "qAr": "ما هو الفرق الجوهري (`Key Difference`) بين `List` و`Tuple`؟",
+          "options": ["A list is faster than a tuple", "A list is mutable (Mutable) and a tuple is immutable (Immutable)", "A tuple does not accept strings", "A list does not allow duplicates"],
+          "optionsAr": ["القائمة أسرع من الصف", "القائمة قابلة للتغيير (Mutable) والصف غير قابل للتغيير (Immutable)", "الصف لا يقبل النصوص", "القائمة لا تسمح بالتكرار"],
           "answer": 1,
           "whyWrong": {
-            "0": "العكس: المرور على الصف أسرع من القائمة.",
-            "2": "الصف يقبل النصوص وأنواعًا مختلطة.",
-            "3": "القائمة تسمح بالتكرار."
+            "0": "The opposite: iterating over a tuple is faster than over a list.",
+            "2": "A tuple accepts strings and mixed types.",
+            "3": "A list allows duplicates."
           },
-          "explain": "الفرق الجوهري هو أن عناصر `List` قابلة للتعديل (`Mutable`) بينما عناصر `Tuple` ثابتة (`Immutable`).",
+          "explain": "The key difference is that `List` elements are changeable (`Mutable`) while `Tuple` elements are fixed (`Immutable`).",
+          "explainAr": "الفرق الجوهري هو أن عناصر `List` قابلة للتعديل (`Mutable`) بينما عناصر `Tuple` ثابتة (`Immutable`).",
           "src": { "file": "python1-f15", "page": "3, 42" }
         },
         {
@@ -82,26 +96,37 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "applied",
-          "q": "ما مخرج `print(type((10)))`؟",
+          "q": "What is the output of `print(type((10)))`?",
+          "qAr": "ما مخرج `print(type((10)))`؟",
           "options": ["<class 'tuple'>", "<class 'int'>", "<class 'list'>", "TypeError"],
+          "optionsAr": ["<class 'tuple'>", "<class 'int'>", "<class 'list'>", "TypeError"],
           "answer": 1,
           "whyWrong": {
-            "0": "ليكون `tuple` يجب كتابة فاصلة `(10,)`.",
-            "2": "ليست بين أقواس مربعة.",
-            "3": "الصيغة صحيحة وتعطي `int`."
+            "0": "To be a `tuple`, a trailing comma is required: `(10,)`.",
+            "2": "It is not enclosed in square brackets.",
+            "3": "The syntax is valid and produces `int`."
           },
-          "explain": "بدون فاصلة بعد العنصر الوحيد، يعتبر بايثون `(10)` عددًا صحيحًا عاديًا (`int`).",
+          "explain": "Without a comma after the single element, Python treats `(10)` as an ordinary integer (`int`).",
+          "explainAr": "بدون فاصلة بعد العنصر الوحيد، يعتبر بايثون `(10)` عددًا صحيحًا عاديًا (`int`).",
           "src": { "file": "python1-f15", "page": "9-10, 42" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "الفهرسة والتقطيع والعمليات على الصفوف والصفوف المتداخلة",
+      "title": "Indexing, Slicing, Tuple Operations, and Nested Tuples",
+      "ar": "الفهرسة والتقطيع والعمليات على الصفوف والصفوف المتداخلة",
       "blocks": [
         {
           "type": "list",
           "items": [
+            "**Indexing & Slicing (`Indexing & Slicing`)**: Just like lists; use square brackets `t[i]` to access elements (positive starts at `0`, negative starts at `-1`), and slicing `t[start:stop:step]` returns a new tuple with `stop` excluded.",
+            "**Updating & Deleting**: You cannot modify an element `t[0] = 9` or delete an element `del t[0]` (both raise **`TypeError`**). Instead, you can **concatenate two tuples with `+`** to produce a new tuple, or **delete the entire tuple with `del tuple_name`** (printing it afterward raises **`NameError`**).",
+            "**Tuple Assignment / Unpacking (`Tuple Assignment / Unpacking`)**: Assigns tuple values to multiple variables at once by position, such as `(a, b, c) = (7, 8, 9)` (mismatched counts raise `ValueError`).",
+            "**Returning multiple values from a function**: Writing `return (a, b)` or `return a, b` packs the values into a single **`tuple`** that can be unpacked directly by the caller.",
+            "**Nested Tuples (`Nested Tuples`)**: A tuple inside a tuple; **each inner tuple counts as a single element** for `len()`, and inner elements are accessed with two indices `t[i][j]` or a `for` loop."
+          ],
+          "itemsAr": [
             "**الفهرسة والتقطيع (`Indexing & Slicing`)**: تمامًا مثل القوائم؛ نستخدم الأقواس المربعة `t[i]` للوصول (يبدأ الموجب من `0` والسالب من `-1`)، والتقطيع `t[start:stop:step]` يعيد صفًا جديدًا حيث `stop` غير مشمول.",
             "**التحديث والحذف**: لا يمكن تعديل عنصر `t[0] = 9` أو حذف عنصر `del t[0]` (كلاهما يسبب **`TypeError`**). بدلًا من ذلك يمكن **دمج صفين بـ `+`** لإنتاج صف جديد، أو **حذف الصف بالكامل بـ `del tuple_name`** (وطباعته بعد ذلك تعطي **`NameError`**).",
             "**إسناد الصفوف (`Tuple Assignment / Unpacking`)**: توزيع قيم الصف على عدة متغيرات دفعة واحدة حسب الموقع مثل `(a, b, c) = (7, 8, 9)` (عدم تساوي العدد يعطي `ValueError`).",
@@ -112,11 +137,12 @@
         },
         {
           "type": "example",
-          "title": "التقطيع بخطوة، دالة ترجع قيمتين في Tuple، والصف المتداخل",
+          "title": "Slicing with a Step, Function Returning Two Values in a Tuple, and Nested Tuple",
           "code": "tup = (10, 90, 105, 'A', 'bus', 200)\nprint(tup[-5])\nprint(tup[1:4])\nprint(tup[0:5:2])\n\ndef Min_Max(n):\n    return max(n), min(n)\n\nNum = (12, 65, 84, 1, 18, 85, 99)\n(Max_Num, Min_Num) = Min_Max(Num)\nprint(\"Maximum value =\", Max_Num, \"Minimum value =\", Min_Num)\n\nMylist = ((3.4, .76, 65, 786), (4, 6, 7), (65, 65, 43, 4))\nprint(\"Length:\", len(Mylist))",
           "lang": "python",
           "output": "90\n(90, 105, 'A')\n(10, 105, 'bus')\nMaximum value = 99 Minimum value = 1\nLength: 3",
-          "explain": "الفهرس `-5` في صف طوله 6 يقابل الفهرس `6 - 5 = 1` وهو `90`. والتقطيع `tup[0:5:2]` يأخذ الفهارس `0, 2, 4`. والدالة `Min_Max` ترجع `(99, 1)` يُفكّ مباشرة في `Max_Num` و`Min_Num`. وطول `Mylist` هو `3` (عدد الصفوف الداخلية وليس الأرقام الـ 11).",
+          "explain": "Index `-5` in a tuple of length 6 corresponds to index `6 - 5 = 1`, which is `90`. The slice `tup[0:5:2]` takes indices `0, 2, 4`. The function `Min_Max` returns `(99, 1)`, unpacked directly into `Max_Num` and `Min_Num`. The length of `Mylist` is `3` (the number of inner tuples, not the 11 individual numbers).",
+          "explainAr": "الفهرس `-5` في صف طوله 6 يقابل الفهرس `6 - 5 = 1` وهو `90`. والتقطيع `tup[0:5:2]` يأخذ الفهارس `0, 2, 4`. والدالة `Min_Max` ترجع `(99, 1)` يُفكّ مباشرة في `Max_Num` و`Min_Num`. وطول `Mylist` هو `3` (عدد الصفوف الداخلية وليس الأرقام الـ 11).",
           "src": { "file": "python1-f15", "page": "12-13, 20-23" }
         }
       ],
@@ -126,15 +152,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "ما قيمة `len(((1, 2), (3, 4, 5), (6,)))`؟",
+          "q": "What is the value of `len(((1, 2), (3, 4, 5), (6,)))`?",
+          "qAr": "ما قيمة `len(((1, 2), (3, 4, 5), (6,)))`؟",
           "options": ["6", "3", "2", "1"],
+          "optionsAr": ["6", "3", "2", "1"],
           "answer": 1,
           "whyWrong": {
-            "0": "`6` هو مجموع الأرقام داخل الصفوف الفرعية، لكن `len()` تعد العناصر المباشرة فقط.",
-            "2": "يوجد 3 صفوف داخلية وليس 2.",
-            "3": "الصف الخارجي يحتوي 3 عناصر."
+            "0": "`6` is the total number of integers inside the sub-tuples, but `len()` counts only top-level elements.",
+            "2": "There are 3 inner tuples, not 2.",
+            "3": "The outer tuple contains 3 elements."
           },
-          "explain": "في الصف المتداخل (`Nested Tuple`) يُحسب كل صف داخلي كعنصر واحد، إذن الطول `3`.",
+          "explain": "In a `Nested Tuple`, each inner tuple is counted as one element, so the length is `3`.",
+          "explainAr": "في الصف المتداخل (`Nested Tuple`) يُحسب كل صف داخلي كعنصر واحد، إذن الطول `3`.",
           "src": { "file": "python1-f15", "page": "21-23, 47" }
         },
         {
@@ -142,32 +171,42 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "ما الخطأ الذي يظهر عند طباعة صف بعد حذفه بالكامل باستخدام `del t`؟",
+          "q": "What error occurs when printing a tuple after deleting it completely with `del t`?",
+          "qAr": "ما الخطأ الذي يظهر عند طباعة صف بعد حذفه بالكامل باستخدام `del t`؟",
           "options": ["TypeError", "IndexError", "NameError", "ValueError"],
+          "optionsAr": ["TypeError", "IndexError", "NameError", "ValueError"],
           "answer": 2,
           "whyWrong": {
-            "0": "`TypeError` يظهر عند محاولة تعديل أو حذف عنصر واحد مثل `t[0] = 5`.",
-            "1": "`IndexError` عند تجاوز الفهرس.",
-            "3": "`ValueError` عند عدم تساوي العدد في فك التعبئة."
+            "0": "`TypeError` occurs when trying to modify or delete a single element like `t[0] = 5`.",
+            "1": "`IndexError` occurs when an index is out of range.",
+            "3": "`ValueError` occurs when unpacking counts do not match."
           },
-          "explain": "بعد `del t` يُحذف المتغير من الذاكرة تمامًا، فطباعته تسبب `NameError: name 't' is not defined`.",
+          "explain": "After `del t`, the variable is completely removed from memory, so printing it raises `NameError: name 't' is not defined`.",
+          "explainAr": "بعد `del t` يُحذف المتغير من الذاكرة تمامًا، فطباعته تسبب `NameError: name 't' is not defined`.",
           "src": { "file": "python1-f15", "page": "14, 43" }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "المجموعات (Sets) والعمليات الرياضية عليها",
+      "title": "Sets and Their Mathematical Operations",
+      "ar": "المجموعات (Sets) والعمليات الرياضية عليها",
       "blocks": [
         {
           "type": "def",
-          "term": "المجموعة (Set)",
-          "text": "نوع تجميعي **قابل للتغيير (`Mutable`)** و**غير مرتب (`Unordered`)** و**غير مفهرس** و**بدون تكرار (`Without Duplicates`)**. تُستخدم أساسًا في **اختبار العضوية (`Membership Testing` بـ `in`)** و**إزالة العناصر المكررة (`Eliminating Duplicates`)**.",
+          "term": "Set",
+          "text": "A **mutable (`Mutable`)**, **unordered (`Unordered`)**, unindexed collection type **without duplicates (`Without Duplicates`)**. It is primarily used for **membership testing (`Membership Testing` with `in`)** and **eliminating duplicate entries (`Eliminating Duplicates`)**.",
+          "ar": "نوع تجميعي **قابل للتغيير (`Mutable`)** و**غير مرتب (`Unordered`)** و**غير مفهرس** و**بدون تكرار (`Without Duplicates`)**. تُستخدم أساسًا في **اختبار العضوية (`Membership Testing` بـ `in`)** و**إزالة العناصر المكررة (`Eliminating Duplicates`)**.",
           "src": { "file": "python1-f15", "page": 24 }
         },
         {
           "type": "list",
           "items": [
+            "**Creating a set**: With curly braces `{1, 2, 3}` (duplicates are removed automatically, e.g., `{1, 2, 2, 3} → {1, 2, 3}`), or with `set()` to convert a list or tuple into a set: `set(L)` and `set(T)`.",
+            "**Empty set trap**: Writing `{}` creates an empty **dictionary (`dict`)**, not a set! To create an empty set, you must use **`set()`** only.",
+            "**No indexing**: Because a set is unordered, `s[0]` raises `TypeError` and the print order of its elements is not guaranteed."
+          ],
+          "itemsAr": [
             "**إنشاء المجموعة**: بالأقواس المعقوفة `{1, 2, 3}` (يُحذف التكرار تلقائيًا مثل `{1, 2, 2, 3} → {1, 2, 3}`), أو بالدالة `set()` لتحويل قائمة أو صف إلى مجموعة: `set(L)` و`set(T)`.",
             "**فخ المجموعة الفارغة**: كتابة `{}` تُنشئ **قاموسًا (`dict`)** وليس مجموعة! لإنشاء مجموعة فارغة يجب استخدام **`set()`** فقط.",
             "**لا توجد فهارس**: لأن المجموعة غير مرتبة، فإن `s[0]` تعطي `TypeError` وترتيب طباعة عناصرها غير مضمون."
@@ -176,13 +215,20 @@
         },
         {
           "type": "h",
-          "text": "عمليات المجموعات الأربعة (Set Operations)"
+          "text": "The Four Set Operations",
+          "ar": "عمليات المجموعات الأربعة (Set Operations)"
         },
         {
           "type": "table",
-          "caption": "عمليات المجموعات الأربعة على `A = {0, 2, 4, 6, 8}` و`B = {1, 2, 3, 4, 5}`",
-          "headers": ["العملية", "الرمز (Operator)", "الدالة (Method)", "المعنى", "الناتج على A و B"],
+          "caption": "The four set operations on `A = {0, 2, 4, 6, 8}` and `B = {1, 2, 3, 4, 5}`",
+          "headers": ["Operation", "Operator", "Method", "Meaning", "Result on A and B"],
           "rows": [
+            ["Union (`Union`)", "`A | B`", "`A.union(B)`", "All elements from both sets without duplicates", "`{0, 1, 2, 3, 4, 5, 6, 8}`"],
+            ["Intersection (`Intersection`)", "`A & B`", "`A.intersection(B)`", "Only elements common to both sets", "`{2, 4}`"],
+            ["Difference (`Difference`)", "`A - B`", "`A.difference(B)`", "Elements in the first set (`A`) but not in the second (`B`) — **non-commutative**", "`{0, 6, 8}` (while `B - A = {1, 3, 5}`)"],
+            ["Symmetric Difference (`Symmetric Difference`)", "`A ^ B`", "`A.symmetric_difference(B)`", "Elements in either set but not both: `(A | B) - (A & B)`", "`{0, 1, 3, 5, 6, 8}`"]
+          ],
+          "rowsAr": [
             ["الاتحاد (`Union`)", "`A | B`", "`A.union(B)`", "جميع العناصر من المجموعتين دون تكرار", "`{0, 1, 2, 3, 4, 5, 6, 8}`"],
             ["التقاطع (`Intersection`)", "`A & B`", "`A.intersection(B)`", "العناصر المشتركة بين المجموعتين فقط", "`{2, 4}`"],
             ["الفرق (`Difference`)", "`A - B`", "`A.difference(B)`", "العناصر الموجودة في الأولى (`A`) وليست في الثانية (`B`) — **غير تبديلي**", "`{0, 6, 8}` (بينما `B - A = {1, 3, 5}`)"],
@@ -192,18 +238,20 @@
         },
         {
           "type": "example",
-          "title": "تنفيذ عمليات المجموعات الأربع بالرموز والدوال",
+          "title": "Performing the Four Set Operations with Operators and Methods",
           "code": "A = {0, 2, 4, 6, 8}\nB = {1, 2, 3, 4, 5}\nprint(A | B)   # Union\nprint(A & B)   # Intersection\nprint(A - B)   # Difference\nprint(A ^ B)   # Symmetric Difference",
           "lang": "python",
           "output": "{0, 1, 2, 3, 4, 5, 6, 8}\n{2, 4}\n{0, 6, 8}\n{0, 1, 3, 5, 6, 8}",
-          "explain": "الاتحاد والتقاطع والفرق المتماثل عمليات تبديلية (`A | B == B | A`)، أما الفرق (`A - B`) فغير تبديلي (`A - B != B - A`).",
+          "explain": "Union, intersection, and symmetric difference are commutative (`A | B == B | A`), whereas difference (`A - B`) is not commutative (`A - B != B - A`).",
+          "explainAr": "الاتحاد والتقاطع والفرق المتماثل عمليات تبديلية (`A | B == B | A`)، أما الفرق (`A - B`) فغير تبديلي (`A - B != B - A`).",
           "src": { "file": "python1-f15", "page": "30-37" }
         },
         {
           "type": "note",
           "variant": "warning",
-          "title": "تصحيح أخطاء مطبعية وردت في الشرائح 33 و 36",
-          "text": "1) في الشريحة 33 كُتب خطأً أن `difference()` تُستخدم للتقاطع؛ والصحيح أنها لإيجاد **الفرق (`Difference`)**.\n2) في الشريحة 36 كُتب في النص المطبوع `A - B` و`A.difference(B)` بالخطأ، بينما الكود الفعلي المنفذ صحيح وهو `A ^ B` و`A.symmetric_difference(B)`.",
+          "title": "Correction of Typos in Slides 33 and 36",
+          "text": "1) Slide 33 mistakenly stated that `difference()` is used for intersection; in fact, it computes the **Difference (`Difference`)**.\n2) Slide 36 mistakenly printed `A - B` and `A.difference(B)` in the prose text, whereas the actual executed code is correct: `A ^ B` and `A.symmetric_difference(B)`.",
+          "ar": "1) في الشريحة 33 كُتب خطأً أن `difference()` تُستخدم للتقاطع؛ والصحيح أنها لإيجاد **الفرق (`Difference`)**.\n2) في الشريحة 36 كُتب في النص المطبوع `A - B` و`A.difference(B)` بالخطأ، بينما الكود الفعلي المنفذ صحيح وهو `A ^ B` و`A.symmetric_difference(B)`.",
           "src": { "file": "python1-f15", "page": "34, 37, 39" }
         }
       ],
@@ -213,15 +261,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي مما يلي يُنشئ مجموعة فارغة (`Empty Set`) بشكل صحيح؟",
+          "q": "Which of the following correctly creates an empty set (`Empty Set`)?",
+          "qAr": "أي مما يلي يُنشئ مجموعة فارغة (`Empty Set`) بشكل صحيح؟",
           "options": ["{}", "set()", "()", "[]"],
+          "optionsAr": ["{}", "set()", "()", "[]"],
           "answer": 1,
           "whyWrong": {
-            "0": "`{}` تُنشئ قاموسًا فارغًا (`dict`) وليس مجموعة.",
-            "2": "`()` تُنشئ صفًا فارغًا (`tuple`).",
-            "3": "`[]` تُنشئ قائمة فارغة (`list`)."
+            "0": "`{}` creates an empty dictionary (`dict`), not a set.",
+            "2": "`()` creates an empty `tuple`.",
+            "3": "`[]` creates an empty `list`."
           },
-          "explain": "لإنشاء مجموعة فارغة نستخدم `set()` فقط لأن `{}` محجوزة للقاموس الفارغ.",
+          "explain": "To create an empty set, use `set()` only, because `{}` is reserved for an empty dictionary.",
+          "explainAr": "لإنشاء مجموعة فارغة نستخدم `set()` فقط لأن `{}` محجوزة للقاموس الفارغ.",
           "src": { "file": "python1-f15", "page": "25, 44" }
         },
         {
@@ -229,15 +280,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "للمجموعتين `A = {1, 2, 3, 4}` و`B = {3, 4, 5}`، ما ناتج `A ^ B`؟",
+          "q": "For the sets `A = {1, 2, 3, 4}` and `B = {3, 4, 5}`, what is the result of `A ^ B`?",
+          "qAr": "للمجموعتين `A = {1, 2, 3, 4}` و`B = {3, 4, 5}`، ما ناتج `A ^ B`؟",
           "options": ["{3, 4}", "{1, 2}", "{1, 2, 5}", "{1, 2, 3, 4, 5}"],
+          "optionsAr": ["{3, 4}", "{1, 2}", "{1, 2, 5}", "{1, 2, 3, 4, 5}"],
           "answer": 2,
           "whyWrong": {
-            "0": "`{3, 4}` هو التقاطع `A & B`.",
-            "1": "`{1, 2}` هو الفرق `A - B`.",
-            "3": "`{1, 2, 3, 4, 5}` هو الاتحاد `A | B`."
+            "0": "`{3, 4}` is the intersection `A & B`.",
+            "1": "`{1, 2}` is the difference `A - B`.",
+            "3": "`{1, 2, 3, 4, 5}` is the union `A | B`."
           },
-          "explain": "الفرق المتماثل `A ^ B` يشمل العناصر الموجودة في إحدى المجموعتين فقط باستثناء المشترك `{3, 4}`، فيكون الناتج `{1, 2, 5}`.",
+          "explain": "The symmetric difference `A ^ B` includes elements in either set except the common ones `{3, 4}`, giving `{1, 2, 5}`.",
+          "explainAr": "الفرق المتماثل `A ^ B` يشمل العناصر الموجودة في إحدى المجموعتين فقط باستثناء المشترك `{3, 4}`، فيكون الناتج `{1, 2, 5}`.",
           "src": { "file": "python1-f15", "page": 48 }
         }
       ]
@@ -246,29 +300,30 @@
   "summary": [
     {
       "type": "p",
-      "text": "**الصف (`Tuple`)** مرتب، غير قابل للتعديل (`Immutable`)، يسمح بالتكرار، أسرع من القائمة في التكرار، ويُنشأ بالفاصلة `(10,)` أو `1, 2` أو `tuple(list)`. أما **المجموعة (`Set`)** فغير مرتبة، قابلة للتعديل (`Mutable`)، بلا تكرار وبلا فهارس، وتدعم عمليات الاتحاد `|` والتقاطع `&` والفرق `-` والفرق المتماثل `^`.",
+      "text": "A **`Tuple`** is ordered, unchangeable (`Immutable`), allows duplicates, is faster than a list when iterating, and is created with commas `(10,)`, `1, 2`, or `tuple(list)`. A **`Set`** is unordered, changeable (`Mutable`), has no duplicates and no indices, and supports union `|`, intersection `&`, difference `-`, and symmetric difference `^`.",
+      "ar": "**الصف (`Tuple`)** مرتب، غير قابل للتعديل (`Immutable`)، يسمح بالتكرار، أسرع من القائمة في التكرار، ويُنشأ بالفاصلة `(10,)` أو `1, 2` أو `tuple(list)`. أما **المجموعة (`Set`)** فغير مرتبة، قابلة للتعديل (`Mutable`)، بلا تكرار وبلا فهارس، وتدعم عمليات الاتحاد `|` والتقاطع `&` والفرق `-` والفرق المتماثل `^`.",
       "src": { "file": "python1-f15", "page": "38-39" }
     }
   ],
   "glossary": [
-    { "term": "Tuple", "def": "الصف: مجموعة مرتبة وغير قابلة للتغيير (`Immutable`) تسمح بالتكرار وتُكتب بين `( )`.", "src": { "file": "python1-f15", "page": 40 } },
-    { "term": "Immutable", "def": "غير قابل للتعديل: لا يمكن تغيير أو حذف عناصره بعد الإنشاء (مثل `Tuple`).", "src": { "file": "python1-f15", "page": 40 } },
-    { "term": "Singleton Tuple", "def": "صف أحادي يحتوي عنصرًا واحدًا فقط ويجب وضع فاصلة بعده مثل `(10,)`.", "src": { "file": "python1-f15", "page": 40 } },
-    { "term": "Tuple Assignment (Unpacking)", "def": "توزيع قيم الصف على عدة متغيرات دفعة واحدة حسب الموقع مثل `a, b = (1, 2)`.", "src": { "file": "python1-f15", "page": 41 } },
-    { "term": "Nested Tuple", "def": "صف متداخل: صف يحتوي صفوفًا أخرى، ويُحسب كل صف داخلي كعنصر واحد.", "src": { "file": "python1-f15", "page": 41 } },
-    { "term": "Set", "def": "المجموعة: تجميعة غير مرتبة وقابلة للتعديل (`Mutable`) بلا تكرار وبلا فهارس تُكتب بين `{ }`.", "src": { "file": "python1-f15", "page": 40 } },
-    { "term": "Union (|)", "def": "الاتحاد: جميع العناصر من المجموعتين دون تكرار (`A.union(B)`).", "src": { "file": "python1-f15", "page": 41 } },
-    { "term": "Intersection (&)", "def": "التقاطع: العناصر المشتركة فقط بين المجموعتين (`A.intersection(B)`).", "src": { "file": "python1-f15", "page": 41 } },
-    { "term": "Difference (-)", "def": "الفرق: العناصر الموجودة في المجموعة الأولى وليست في الثانية (`A.difference(B)`).", "src": { "file": "python1-f15", "page": 41 } },
-    { "term": "Symmetric Difference (^)", "def": "الفرق المتماثل: العناصر الموجودة في إحدى المجموعتين فقط دون المشترك (`A.symmetric_difference(B)`).", "src": { "file": "python1-f15", "page": 41 } }
+    { "term": "Tuple", "def": "An ordered, unchangeable (`Immutable`) collection that allows duplicates and is written inside `( )`.", "ar": "الصف: مجموعة مرتبة وغير قابلة للتغيير (`Immutable`) تسمح بالتكرار وتُكتب بين `( )`.", "src": { "file": "python1-f15", "page": 40 } },
+    { "term": "Immutable", "def": "Unchangeable: its elements cannot be modified or deleted after creation (such as `Tuple`).", "ar": "غير قابل للتعديل: لا يمكن تغيير أو حذف عناصره بعد الإنشاء (مثل `Tuple`).", "src": { "file": "python1-f15", "page": 40 } },
+    { "term": "Singleton Tuple", "def": "A single-element tuple that requires a trailing comma after the element, such as `(10,)`.", "ar": "صف أحادي يحتوي عنصرًا واحدًا فقط ويجب وضع فاصلة بعده مثل `(10,)`.", "src": { "file": "python1-f15", "page": 40 } },
+    { "term": "Tuple Assignment (Unpacking)", "def": "Assigning tuple values to multiple variables at once by position, such as `a, b = (1, 2)`.", "ar": "توزيع قيم الصف على عدة متغيرات دفعة واحدة حسب الموقع مثل `a, b = (1, 2)`.", "src": { "file": "python1-f15", "page": 41 } },
+    { "term": "Nested Tuple", "def": "A tuple containing other tuples, where each inner tuple counts as a single element.", "ar": "صف متداخل: صف يحتوي صفوفًا أخرى، ويُحسب كل صف داخلي كعنصر واحد.", "src": { "file": "python1-f15", "page": 41 } },
+    { "term": "Set", "def": "An unordered, changeable (`Mutable`) collection with no duplicates and no indices, written inside `{ }`.", "ar": "المجموعة: تجميعة غير مرتبة وقابلة للتعديل (`Mutable`) بلا تكرار وبلا فهارس تُكتب بين `{ }`.", "src": { "file": "python1-f15", "page": 40 } },
+    { "term": "Union (|)", "def": "All elements from both sets without duplicates (`A.union(B)`).", "ar": "الاتحاد: جميع العناصر من المجموعتين دون تكرار (`A.union(B)`).", "src": { "file": "python1-f15", "page": 41 } },
+    { "term": "Intersection (&)", "def": "Only the elements common to both sets (`A.intersection(B)`).", "ar": "التقاطع: العناصر المشتركة فقط بين المجموعتين (`A.intersection(B)`).", "src": { "file": "python1-f15", "page": 41 } },
+    { "term": "Difference (-)", "def": "Elements in the first set that are not in the second (`A.difference(B)`).", "ar": "الفرق: العناصر الموجودة في المجموعة الأولى وليست في الثانية (`A.difference(B)`).", "src": { "file": "python1-f15", "page": 41 } },
+    { "term": "Symmetric Difference (^)", "def": "Elements in either set but not in both (`A.symmetric_difference(B)`).", "ar": "الفرق المتماثل: العناصر الموجودة في إحدى المجموعتين فقط دون المشترك (`A.symmetric_difference(B)`).", "src": { "file": "python1-f15", "page": 41 } }
   ],
   "dontForget": [
-    { "text": "`(10)` نوعه `int`، بينما `(10,)` نوعه `tuple` — الفاصلة هي التي تصنع الصف الأحادي (`Singleton`).", "src": { "file": "python1-f15", "page": 39 } },
-    { "text": "`{}` تُنشئ قاموسًا فارغًا (`dict`)، ولإنشاء مجموعة فارغة نستخدم `set()` فقط.", "src": { "file": "python1-f15", "page": 39 } },
-    { "text": "لا يمكن تعديل عنصر في `Tuple` (`TypeError`)، ولكن يمكن دمج صفين بـ `+` أو حذف الصف كاملًا بـ `del t` (ثم طباعته تعطي `NameError`).", "src": { "file": "python1-f15", "page": 39 } },
-    { "text": "في `Nested Tuple`، تحسب `len()` عدد الصفوف الداخلية فقط (كل صف داخلي = عنصر واحد).", "src": { "file": "python1-f15", "page": 39 } },
-    { "text": "رموز عمليات المجموعات: `|` اتحاد، `&` تقاطع، `-` فرق (غير تبديلي)، `^` فرق متماثل.", "src": { "file": "python1-f15", "page": 39 } },
-    { "text": "عند كتابة `return a, b` في دالة، يُرجع بايثون القيمتين معًا داخل `tuple` واحد.", "src": { "file": "python1-f15", "page": 39 } }
+    { "text": "`(10)` has type `int`, whereas `(10,)` has type `tuple` — the comma is what creates a `Singleton` tuple.", "ar": "`(10)` نوعه `int`، بينما `(10,)` نوعه `tuple` — الفاصلة هي التي تصنع الصف الأحادي (`Singleton`).", "src": { "file": "python1-f15", "page": 39 } },
+    { "text": "`{}` creates an empty dictionary (`dict`); to create an empty set, use `set()` only.", "ar": "`{}` تُنشئ قاموسًا فارغًا (`dict`)، ولإنشاء مجموعة فارغة نستخدم `set()` فقط.", "src": { "file": "python1-f15", "page": 39 } },
+    { "text": "You cannot modify an element in a `Tuple` (`TypeError`), but you can concatenate two tuples with `+` or delete the entire tuple with `del t` (printing it afterward raises `NameError`).", "ar": "لا يمكن تعديل عنصر في `Tuple` (`TypeError`)، ولكن يمكن دمج صفين بـ `+` أو حذف الصف كاملًا بـ `del t` (ثم طباعته تعطي `NameError`).", "src": { "file": "python1-f15", "page": 39 } },
+    { "text": "In a `Nested Tuple`, `len()` counts only the number of inner tuples (each inner tuple = 1 element).", "ar": "في `Nested Tuple`، تحسب `len()` عدد الصفوف الداخلية فقط (كل صف داخلي = عنصر واحد).", "src": { "file": "python1-f15", "page": 39 } },
+    { "text": "Set operation operators: `|` union, `&` intersection, `-` difference (non-commutative), `^` symmetric difference.", "ar": "رموز عمليات المجموعات: `|` اتحاد، `&` تقاطع، `-` فرق (غير تبديلي)، `^` فرق متماثل.", "src": { "file": "python1-f15", "page": 39 } },
+    { "text": "When writing `return a, b` in a function, Python returns both values together inside a single `tuple`.", "ar": "عند كتابة `return a, b` في دالة، يُرجع بايثون القيمتين معًا داخل `tuple` واحد.", "src": { "file": "python1-f15", "page": 39 } }
   ],
   "questions": [
     {
@@ -276,15 +331,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "يُسمى الصف الذي يحتوي عنصرًا واحدًا فقط مثل `(10,)`:",
+      "q": "A tuple containing only one element such as `(10,)` is called a:",
+      "qAr": "يُسمى الصف الذي يحتوي عنصرًا واحدًا فقط مثل `(10,)`:",
       "options": ["Nested tuple", "Empty tuple", "Singleton tuple", "Single set"],
+      "optionsAr": ["Nested tuple", "Empty tuple", "Singleton tuple", "Single set"],
       "answer": 2,
       "whyWrong": {
-        "0": "`Nested tuple` صف داخل صف.",
-        "1": "`Empty tuple` صف فارغ `()`.",
-        "3": "ليست مجموعة بل صف."
+        "0": "A `Nested tuple` is a tuple inside another tuple.",
+        "1": "An `Empty tuple` is `()`.",
+        "3": "It is a tuple, not a set."
       },
-      "explain": "يُطلق على الصف ذي العنصر الواحد `Singleton tuple` ويشترط وجود الفاصلة.",
+      "explain": "A single-element tuple is called a `Singleton tuple` and requires a trailing comma.",
+      "explainAr": "يُطلق على الصف ذي العنصر الواحد `Singleton tuple` ويشترط وجود الفاصلة.",
       "src": { "file": "python1-f15", "page": 42 }
     },
     {
@@ -292,15 +350,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ما الدالة المستخدمة لإنشاء صف (`Tuple`) من قائمة (`List`)؟",
+      "q": "Which function is used to create a `Tuple` from a `List`?",
+      "qAr": "ما الدالة المستخدمة لإنشاء صف (`Tuple`) من قائمة (`List`)؟",
       "options": ["list()", "tuple()", "set()", "del"],
+      "optionsAr": ["list()", "tuple()", "set()", "del"],
       "answer": 1,
       "whyWrong": {
-        "0": "`list()` تنشئ قائمة.",
-        "2": "`set()` تنشئ مجموعة.",
-        "3": "`del` للحذف."
+        "0": "`list()` creates a list.",
+        "2": "`set()` creates a set.",
+        "3": "`del` is used for deletion."
       },
-      "explain": "تُستخدم `tuple([list elements])` لتحويل قائمة إلى صف.",
+      "explain": "`tuple([list elements])` is used to convert a list into a tuple.",
+      "explainAr": "تُستخدم `tuple([list elements])` لتحويل قائمة إلى صف.",
       "src": { "file": "python1-f15", "page": 43 }
     },
     {
@@ -308,15 +369,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ما العامل المستخدم لحساب التقاطع (`Intersection`) بين مجموعتين في بايثون؟",
+      "q": "Which operator computes the `Intersection` of two sets in Python?",
+      "qAr": "ما العامل المستخدم لحساب التقاطع (`Intersection`) بين مجموعتين في بايثون؟",
       "options": ["|", "&", "-", "^"],
+      "optionsAr": ["|", "&", "-", "^"],
       "answer": 1,
       "whyWrong": {
-        "0": "`|` للاتحاد (`Union`).",
-        "2": "`-` للفرق (`Difference`).",
-        "3": "`^` للفرق المتماثل (`Symmetric Difference`)."
+        "0": "`|` is for `Union`.",
+        "2": "`-` is for `Difference`.",
+        "3": "`^` is for `Symmetric Difference`."
       },
-      "explain": "العامل `&` (أو الدالة `intersection()`) يحسب العناصر المشتركة بين المجموعتين.",
+      "explain": "The `&` operator (or the `intersection()` method) computes the elements common to both sets.",
+      "explainAr": "العامل `&` (أو الدالة `intersection()`) يحسب العناصر المشتركة بين المجموعتين.",
       "src": { "file": "python1-f15", "page": 44 }
     },
     {
@@ -324,15 +388,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "يكافئ الفرق المتماثل `A ^ B` التعبير التالي:",
-      "options": ["A & B", "(A | B) - (A & B)", "A - B فقط", "B - A فقط"],
+      "q": "The symmetric difference `A ^ B` is equivalent to which of the following expressions?",
+      "qAr": "يكافئ الفرق المتماثل `A ^ B` التعبير التالي:",
+      "options": ["A & B", "(A | B) - (A & B)", "A - B only", "B - A only"],
+      "optionsAr": ["A & B", "(A | B) - (A & B)", "A - B فقط", "B - A فقط"],
       "answer": 1,
       "whyWrong": {
-        "0": "`A & B` هو المشترك فقط، والفرق المتماثل يستبعد المشترك.",
-        "2": "`A - B` يأخذ عناصر `A` فقط دون عناصر `B` الفريدة.",
-        "3": "`B - A` يأخذ عناصر `B` فقط دون عناصر `A` الفريدة."
+        "0": "`A & B` is only the common elements, while symmetric difference excludes common elements.",
+        "2": "`A - B` takes only elements unique to `A`, omitting those unique to `B`.",
+        "3": "`B - A` takes only elements unique to `B`, omitting those unique to `A`."
       },
-      "explain": "الفرق المتماثل هو كل العناصر في المجموعتين (`A | B`) مطروحًا منها المشترك (`A & B`).",
+      "explain": "Symmetric difference is all elements in both sets (`A | B`) minus the common elements (`A & B`).",
+      "explainAr": "الفرق المتماثل هو كل العناصر في المجموعتين (`A | B`) مطروحًا منها المشترك (`A & B`).",
       "src": { "file": "python1-f15", "page": 44 }
     },
     {
@@ -340,15 +407,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "إذا كانت `s = {1, 2, 2, 3, 3, 3}` فما قيمة `len(s)`؟",
+      "q": "If `s = {1, 2, 2, 3, 3, 3}`, what is the value of `len(s)`?",
+      "qAr": "إذا كانت `s = {1, 2, 2, 3, 3, 3}` فما قيمة `len(s)`؟",
       "options": ["6", "3", "2", "1"],
+      "optionsAr": ["6", "3", "2", "1"],
       "answer": 1,
       "whyWrong": {
-        "0": "المجموعة تحذف العناصر المكررة تلقائيًا عند الإنشاء.",
-        "2": "توجد 3 قيم فريدة هي `1, 2, 3`.",
-        "3": "تحتوي 3 عناصر فريدة."
+        "0": "A set automatically removes duplicate elements upon creation.",
+        "2": "There are 3 unique values: `1, 2, 3`.",
+        "3": "It contains 3 unique elements."
       },
-      "explain": "تحذف المجموعة التكرار تلقائيًا فتصبح `{1, 2, 3}` وطولها `3`.",
+      "explain": "The set automatically removes duplicates, becoming `{1, 2, 3}` with a length of `3`.",
+      "explainAr": "تحذف المجموعة التكرار تلقائيًا فتصبح `{1, 2, 3}` وطولها `3`.",
       "src": { "file": "python1-f15", "page": 47 }
     },
     {
@@ -356,15 +426,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما مخرج الكود `(a, b, c) = (7, 8, 9); print(a + c)`؟",
+      "q": "What is the output of `(a, b, c) = (7, 8, 9); print(a + c)`?",
+      "qAr": "ما مخرج الكود `(a, b, c) = (7, 8, 9); print(a + c)`؟",
       "options": ["15", "16", "17", "TypeError"],
+      "optionsAr": ["15", "16", "17", "TypeError"],
       "answer": 1,
       "whyWrong": {
-        "0": "`7 + 8 = 15` هي `a + b` وليس `a + c`.",
-        "2": "`8 + 9 = 17` هي `b + c`.",
-        "3": "فك الصف (`Tuple Assignment`) صحيح هنا."
+        "0": "`7 + 8 = 15` is `a + b`, not `a + c`.",
+        "2": "`8 + 9 = 17` is `b + c`.",
+        "3": "`Tuple Assignment` is valid here."
       },
-      "explain": "يأخذ `a = 7` و`b = 8` و`c = 9`، فيكون `a + c = 7 + 9 = 16`.",
+      "explain": "`a = 7`, `b = 8`, and `c = 9`, so `a + c = 7 + 9 = 16`.",
+      "explainAr": "يأخذ `a = 7` و`b = 8` و`c = 9`، فيكون `a + c = 7 + 9 = 16`.",
       "src": { "file": "python1-f15", "page": 47 }
     },
     {
@@ -372,10 +445,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "الأقواس الهلالية `( )` إجبارية دائمًا عند إنشاء صف (`Tuple`) متعدد العناصر في بايثون.",
+      "q": "Parentheses `( )` are always mandatory when creating a multi-element `Tuple` in Python.",
+      "qAr": "الأقواس الهلالية `( )` إجبارية دائمًا عند إنشاء صف (`Tuple`) متعدد العناصر في بايثون.",
       "answer": false,
-      "whyWrong": "يمكن إنشاء الصف بدون أقواس مثل `t = 1, 2, 3` ولا فرق في وظيفته؛ فالفاصلة هي التي تصنع الصف.",
-      "explain": "الأقواس اختيارية مع الصف متعدد العناصر، والفاصلة هي الأساس.",
+      "whyWrong": "A tuple can be created without parentheses, such as `t = 1, 2, 3`, with no functional difference; the comma is what creates the tuple.",
+      "explain": "Parentheses are optional for multi-element tuples; the comma is what defines them.",
+      "explainAr": "الأقواس اختيارية مع الصف متعدد العناصر، والفاصلة هي الأساس.",
       "src": { "file": "python1-f15", "page": "4, 44" }
     },
     {
@@ -383,10 +458,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "المرور التكراري (`Iterating`) على عناصر الصف (`Tuple`) أسرع من المرور على عناصر القائمة (`List`).",
+      "q": "`Iterating` over the elements of a `Tuple` is faster than iterating over the elements of a `List`.",
+      "qAr": "المرور التكراري (`Iterating`) على عناصر الصف (`Tuple`) أسرع من المرور على عناصر القائمة (`List`).",
       "answer": true,
-      "whyWrong": "لأن الصف ثابت الحجم والمحتوى فإن بايثون تخزّنه بشكل أخف وأسرع في التكرار.",
-      "explain": "من مزايا `Tuple` على `List` سرعة التكرار على عناصره.",
+      "whyWrong": "Because a tuple has fixed size and content, Python stores it more compactly and iterates over it faster.",
+      "explain": "Faster iteration is one of the advantages of `Tuple` over `List`.",
+      "explainAr": "من مزايا `Tuple` على `List` سرعة التكرار على عناصره.",
       "src": { "file": "python1-f15", "page": "3, 45" }
     },
     {
@@ -394,10 +471,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "في عمليات المجموعات، يكون `A - B` مساويًا دائمًا لـ `B - A`.",
+      "q": "In set operations, `A - B` is always equal to `B - A`.",
+      "qAr": "في عمليات المجموعات، يكون `A - B` مساويًا دائمًا لـ `B - A`.",
       "answer": false,
-      "whyWrong": "عملية الفرق غير تبديلية؛ `A - B` تعطي ما في `A` وليس في `B`، بينما `B - A` تعطي ما في `B` وليس في `A`.",
-      "explain": "الاتحاد والتقاطع والفرق المتماثل تبديلية، أما الفرق فغير تبديلي.",
+      "whyWrong": "Difference is non-commutative: `A - B` returns elements in `A` not in `B`, whereas `B - A` returns elements in `B` not in `A`.",
+      "explain": "Union, intersection, and symmetric difference are commutative, whereas difference is not.",
+      "explainAr": "الاتحاد والتقاطع والفرق المتماثل تبديلية، أما الفرق فغير تبديلي.",
       "src": { "file": "python1-f15", "page": "34, 45" }
     },
     {
@@ -405,9 +484,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "للمجموعتين `A = {0, 2, 4, 6, 8}` و`B = {1, 2, 3, 4, 5}`، فإن ناتج `A & B` هو ____.",
+      "q": "For the sets `A = {0, 2, 4, 6, 8}` and `B = {1, 2, 3, 4, 5}`, the result of `A & B` is ____.",
+      "qAr": "للمجموعتين `A = {0, 2, 4, 6, 8}` و`B = {1, 2, 3, 4, 5}`، فإن ناتج `A & B` هو ____.",
       "answers": ["{2, 4}", "{4, 2}"],
-      "explain": "العناصر المشتركة بين `A` و`B` هي `2` و`4` فقط.",
+      "explain": "The only elements common to `A` and `B` are `2` and `4`.",
+      "explainAr": "العناصر المشتركة بين `A` و`B` هي `2` و`4` فقط.",
       "src": { "file": "python1-f15", "page": 32 }
     },
     {
@@ -415,9 +496,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "عند كتابة `return a, b` في دالة ببايثون، يكون نوع القيمة التي ترجعها الدالة هو ____.",
-      "answers": ["tuple", "Tuple", "صف"],
-      "explain": "تجمع بايثون القيم المتعددة في `return` داخل صف (`tuple`) واحد.",
+      "q": "When writing `return a, b` in a Python function, the type of the value returned by the function is ____.",
+      "qAr": "عند كتابة `return a, b` في دالة ببايثون، يكون نوع القيمة التي ترجعها الدالة هو ____.",
+      "answers": ["tuple", "Tuple"],
+      "explain": "Python packs multiple returned values in `return` into a single `tuple`.",
+      "explainAr": "تجمع بايثون القيم المتعددة في `return` داخل صف (`tuple`) واحد.",
       "src": { "file": "python1-f15", "page": 20 }
     },
     {
@@ -425,14 +508,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق كل رمز من رموز عمليات المجموعات بالدالة المكافئة له:",
+      "q": "Match each set operation operator with its equivalent method:",
+      "qAr": "طابق كل رمز من رموز عمليات المجموعات بالدالة المكافئة له:",
       "pairs": [
         { "left": "A | B", "right": "A.union(B)" },
         { "left": "A & B", "right": "A.intersection(B)" },
         { "left": "A - B", "right": "A.difference(B)" },
         { "left": "A ^ B", "right": "A.symmetric_difference(B)" }
       ],
-      "explain": "لكل عملية رياضية على المجموعات رمز (`Operator`) ودالة (`Method`) متكافئان.",
+      "explain": "Each mathematical set operation has an equivalent `Operator` and `Method`.",
+      "explainAr": "لكل عملية رياضية على المجموعات رمز (`Operator`) ودالة (`Method`) متكافئان.",
       "src": { "file": "python1-f15", "page": 29 }
     },
     {
@@ -440,14 +525,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "رتّب خطوات إزالة التكرار من قائمة أرقام طلاب `ids = [101, 102, 101, 103]` باستخدام مجموعة:",
+      "q": "Order the steps for removing duplicates from a list of student IDs `ids = [101, 102, 101, 103]` using a set:",
+      "qAr": "رتّب خطوات إزالة التكرار من قائمة أرقام طلاب `ids = [101, 102, 101, 103]` باستخدام مجموعة:",
       "items": [
-        "إنشاء القائمة الأصلية التي تحتوي التكرار: ids = [101, 102, 101, 103]",
-        "تمرير القائمة كوسيط إلى دالة التحويل: unique = set(ids)",
-        "حذف بايثون للعناصر المكررة تلقائيًا لتكوين {101, 102, 103}",
-        "طباعة المجموعة الناتجة unique"
+        "Create the original list containing duplicates: ids = [101, 102, 101, 103]",
+        "Pass the list as an argument to the conversion function: unique = set(ids)",
+        "Python automatically removes duplicate elements to form {101, 102, 103}",
+        "Print the resulting set unique"
       ],
-      "explain": "تحويل القائمة إلى `set()` يزيل جميع العناصر المكررة تلقائيًا.",
+      "explain": "Converting a list to `set()` automatically eliminates all duplicate elements.",
+      "explainAr": "تحويل القائمة إلى `set()` يزيل جميع العناصر المكررة تلقائيًا.",
       "src": { "file": "python1-f15", "page": "27, 49" }
     },
     {
@@ -455,10 +542,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "اشرح لماذا يسبب `t[0] = 5` خطأ `TypeError` في الصف، وكيف يمكننا دمج صفين أو حذف صف بالكامل؟ وماذا يحدث لو حاولنا الوصول لعنصر في مجموعة بـ `s[0]`؟",
-      "answer": "يسبب `t[0] = 5` خطأ `TypeError` لأن الصف غير قابل للتعديل (`Immutable`). بدلًا من التعديل يمكن دمج صفين بـ `+` لإنشاء صف جديد (`c = a + b`) أو حذف الصف بالكامل بـ `del t` (وطباعته بعدها تعطي `NameError`). أما الوصول لـ `s[0]` في المجموعة فيسبب `TypeError` أيضًا لأن المجموعة غير مرتبة (`Unordered`) ولا تملك فهارس.",
-      "keywords": ["Immutable", "TypeError", "+", "del", "Unordered", "فهارس"],
-      "explain": "يربط السؤال بين ثبات الصفوف وعدم ترتيب المجموعات والنتائج المترتبة على كل منهما.",
+      "q": "Explain why `t[0] = 5` raises a `TypeError` on a tuple, how to concatenate two tuples or delete a tuple completely, and what happens if we try to access an element in a set using `s[0]`.",
+      "qAr": "اشرح لماذا يسبب `t[0] = 5` خطأ `TypeError` في الصف، وكيف يمكننا دمج صفين أو حذف صف بالكامل؟ وماذا يحدث لو حاولنا الوصول لعنصر في مجموعة بـ `s[0]`؟",
+      "answer": "`t[0] = 5` raises `TypeError` because a tuple is `Immutable`. Instead of modifying it, you can concatenate two tuples with `+` to create a new tuple (`c = a + b`) or delete the entire tuple with `del t` (printing it afterward raises `NameError`). Accessing `s[0]` on a set also raises `TypeError` because a set is `Unordered` and does not support indexing.",
+      "answerAr": "يسبب `t[0] = 5` خطأ `TypeError` لأن الصف غير قابل للتعديل (`Immutable`). بدلًا من التعديل يمكن دمج صفين بـ `+` لإنشاء صف جديد (`c = a + b`) أو حذف الصف بالكامل بـ `del t` (وطباعته بعدها تعطي `NameError`). أما الوصول لـ `s[0]` في المجموعة فيسبب `TypeError` أيضًا لأن المجموعة غير مرتبة (`Unordered`) ولا تملك فهارس.",
+      "keywords": ["Immutable", "TypeError", "+", "del", "Unordered", "indexing"],
+      "explain": "This question connects tuple immutability and set unorderness with the resulting behaviors of each.",
+      "explainAr": "يربط السؤال بين ثبات الصفوف وعدم ترتيب المجموعات والنتائج المترتبة على كل منهما.",
       "src": { "file": "python1-f15", "page": "14, 24, 38" }
     }
   ]

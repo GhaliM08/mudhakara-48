@@ -1,11 +1,13 @@
 {
   "id": "l12",
   "subjectId": "datascience",
-  "title": "استراتيجية علم البيانات والعوامل البشرية - المحاضرة 12",
+  "title": "Lecture 12: Data Science Strategy & Human Factors",
+  "ar": "استراتيجية علم البيانات والعوامل البشرية - المحاضرة 12",
   "intro": [
     {
       "type": "p",
-      "text": "في بيئة الأعمال التنافسية اليوم، لا يكفي امتلاك البيانات والأدوات التقنية وحدها؛ بل يجب أن تخدم البيانات **الأولويات الاستراتيجية للأعمال (Strategic Imperatives)** عبر **استراتيجية حديثة لعلم البيانات** ترتكز على أولويات المؤسسة.",
+      "text": "In today's competitive business environment, possessing data and technical tools alone is not enough; data must serve the organization's **Strategic Imperatives** through a **modern data science strategy** anchored in business priorities.",
+      "ar": "في بيئة الأعمال التنافسية اليوم، لا يكفي امتلاك البيانات والأدوات التقنية وحدها؛ بل يجب أن تخدم البيانات **الأولويات الاستراتيجية للأعمال (Strategic Imperatives)** عبر **استراتيجية حديثة لعلم البيانات** ترتكز على أولويات المؤسسة.",
       "src": [
         { "file": "datascience-f07", "page": 5 },
         { "file": "datascience-f07", "page": 6 }
@@ -13,7 +15,8 @@
     },
     {
       "type": "p",
-      "text": "ومع صعود البيانات الضخمة والذكاء الاصطناعي، تبقى حقيقة محورية لا غنى عنها: **البيانات لا تروي القصة بأكملها**. لذا تتناول هذه المحاضرة جزأين متكاملين: **استراتيجية علم البيانات وارتباطها باستراتيجية الأعمال**، و**العوامل البشرية (Human Factors)** بما تشمله من البشر في الحلقة، والخصوصية والأخلاقيات، والحكم البشري، والتصوير البياني، والتواصل، ومستقبل المجال.",
+      "text": "With the rise of big data and artificial intelligence, one core truth remains indispensable: **data does not tell the whole story**. Therefore, this lecture covers two complementary parts: **Data Science Strategy and its alignment with Business Strategy**, and **Human Factors**, including humans in the loop, privacy and ethics, human judgment, data visualization, communication, and the future of the field.",
+      "ar": "ومع صعود البيانات الضخمة والذكاء الاصطناعي، تبقى حقيقة محورية لا غنى عنها: **البيانات لا تروي القصة بأكملها**. لذا تتناول هذه المحاضرة جزأين متكاملين: **استراتيجية علم البيانات وارتباطها باستراتيجية الأعمال**، و**العوامل البشرية (Human Factors)** بما تشمله من البشر في الحلقة، والخصوصية والأخلاقيات، والحكم البشري، والتصوير البياني، والتواصل، ومستقبل المجال.",
       "src": [
         { "file": "datascience-f07", "page": 3 },
         { "file": "datascience-f07", "page": 13 },
@@ -24,12 +27,14 @@
   "sections": [
     {
       "id": "s1",
-      "title": "استراتيجية علم البيانات وارتباطها باستراتيجية الأعمال",
+      "title": "Data Science Strategy & Alignment with Business Strategy",
+      "ar": "استراتيجية علم البيانات وارتباطها باستراتيجية الأعمال",
       "blocks": [
         {
           "type": "def",
-          "term": "استراتيجية البيانات الحديثة (Modern Data Strategy)",
-          "text": "**خارطة طريق (Roadmap)** لتمكين اتخاذ القرارات المبنية على البيانات (`Data-driven decision-making`) والتطبيقات التي تساعد المؤسسة على تحقيق أولوياتها الاستراتيجية (`Strategic imperatives`)، وتعينها على اتخاذ قرارات تكنولوجية مرتكزة على **أولويات الأعمال** لاستخلاص أكبر قيمة من بياناتها.",
+          "term": "Modern Data Strategy",
+          "text": "A **roadmap** for enabling `Data-driven decision-making` and applications that help an organization achieve its `Strategic imperatives`, enabling it to make technology decisions centered on **business priorities** to extract maximum value from its data.",
+          "ar": "**استراتيجية البيانات الحديثة:** **خارطة طريق (Roadmap)** لتمكين اتخاذ القرارات المبنية على البيانات (`Data-driven decision-making`) والتطبيقات التي تساعد المؤسسة على تحقيق أولوياتها الاستراتيجية (`Strategic imperatives`)، وتعينها على اتخاذ قرارات تكنولوجية مرتكزة على **أولويات الأعمال** لاستخلاص أكبر قيمة من بياناتها.",
           "src": [
             { "file": "datascience-f07", "page": 5 },
             { "file": "datascience-f07", "page": 6 }
@@ -37,8 +42,9 @@
         },
         {
           "type": "def",
-          "term": "استراتيجية الأعمال (Business Strategy)",
-          "text": "الأهداف والإجراءات المحددة التي يجب على الشركة اتخاذها من أجل تحقيق استراتيجيتها المؤسسية (`Corporate strategy`). ويجب تعديل **استراتيجية علم البيانات** تبعًا لتغير أولويات وأهداف الأعمال (وليس العكس).",
+          "term": "Business Strategy",
+          "text": "The specific goals and actions a company must take to achieve its `Corporate strategy`. The **data science strategy** must be adjusted as business priorities and objectives change (not the other way around).",
+          "ar": "**استراتيجية الأعمال:** الأهداف والإجراءات المحددة التي يجب على الشركة اتخاذها من أجل تحقيق استراتيجيتها المؤسسية (`Corporate strategy`). ويجب تعديل **استراتيجية علم البيانات** تبعًا لتغير أولويات وأهداف الأعمال (وليس العكس).",
           "src": [
             { "file": "datascience-f07", "page": 9 },
             { "file": "datascience-f07", "page": 10 }
@@ -47,6 +53,12 @@
         {
           "type": "list",
           "items": [
+            "**An ideal data science strategy supports business objectives in the best possible way; its hallmarks include:**",
+            "Every decision, regardless of function or department, is based on **data-centric evidence**.",
+            "**Data assets** are not kept within the restricted access of `Senior executives` alone.",
+            "Customer issues are resolved in **real time** through **graphical dashboards** that bring performance issues at remote locations closer to data analytics teams."
+          ],
+          "itemsAr": [
             "**الاستراتيجية المثالية لعلم البيانات تدعم أهداف الأعمال بأفضل صورة ممكنة، ومن علاماتها:**",
             "كل قرار، بغض النظر عن الوظيفة أو القسم، يستند إلى **أدلة مرتكزة على البيانات (Data-centric evidence)**.",
             "**أصول البيانات (Data assets)** لا تُحتفظ بها ضمن وصول مقصور على كبار التنفيذيين (`Senior executives`) فقط.",
@@ -59,9 +71,27 @@
         },
         {
           "type": "table",
-          "caption": "العناصر العشرة التي يجب أن تتضمنها استراتيجية علم البيانات (مجمّعة لتسهيل الفهم)",
-          "headers": ["المجموعة", "الأسئلة التي تغطيها الاستراتيجية"],
+          "caption": "The 10 Elements a Data Science Strategy Should Include (Grouped for Clarity)",
+          "headers": ["Category", "Questions Covered by the Strategy"],
           "rows": [
+            [
+              "Collection & Retention",
+              "1. What data should be collected? · 2. How long should data be retained? · 7. What level of detail should be retained?"
+            ],
+            [
+              "Storage & Access",
+              "3. Where is the data stored? · 5. From where can it be accessed? · 6. What data can be displayed?"
+            ],
+            [
+              "Protection & Accountability",
+              "4. How are data privacy and security managed? · 8. Who is responsible for the data (**Governance**)?"
+            ],
+            [
+              "Integration & Distribution",
+              "9. How is data integrated? · 10. How is data distributed (**Virtualization**?)?"
+            ]
+          ],
+          "rowsAr": [
             [
               "الجمع والحفظ",
               "1. ما البيانات التي يجب جمعها؟ · 2. كم مدة الاحتفاظ بالبيانات؟ · 7. ما مستوى التفاصيل الواجب الاحتفاظ به؟"
@@ -87,23 +117,28 @@
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "المبادئ الأربعة لاستراتيجية علم البيانات الناجحة",
+          "title": "The Four Principles of a Successful Data Science Strategy",
+          "titleAr": "المبادئ الأربعة لاستراتيجية علم البيانات الناجحة",
           "items": [
             {
-              "label": "1. توليد القيمة (Value)",
-              "detail": "كيف تولّد البيانات قيمة حقيقية للأعمال؟"
+              "label": "1. Value Generation",
+              "detail": "How does data generate real value for the business?",
+              "ar": "1. توليد القيمة (Value): كيف تولّد البيانات قيمة حقيقية للأعمال؟"
             },
             {
-              "label": "2. أصول البيانات الحرجة (Critical Data Assets)",
-              "detail": "ما هي أهم أصول البيانات الحيوية لدينا؟"
+              "label": "2. Critical Data Assets",
+              "detail": "What are our most critical data assets?",
+              "ar": "2. أصول البيانات الحرجة (Critical Data Assets): ما هي أهم أصول البيانات الحيوية لدينا؟"
             },
             {
-              "label": "3. النظام البيئي للبيانات (Data Ecosystem)",
-              "detail": "ما هو النظام البيئي للبيانات (الأنظمة والأدوات والمصادر) لدينا؟"
+              "label": "3. Data Ecosystem",
+              "detail": "What is our data ecosystem (systems, tools, and sources)?",
+              "ar": "3. النظام البيئي للبيانات (Data Ecosystem): ما هو النظام البيئي للبيانات (الأنظمة والأدوات والمصادر) لدينا؟"
             },
             {
-              "label": "4. الحوكمة (Governance)",
-              "detail": "كيف نحكم إدارة البيانات ونحدد المسؤوليات والقواعد؟"
+              "label": "4. Governance",
+              "detail": "How do we govern data management and define responsibilities and rules?",
+              "ar": "4. الحوكمة (Governance): كيف نحكم إدارة البيانات ونحدد المسؤوليات والقواعد؟"
             }
           ],
           "src": [
@@ -114,8 +149,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "ملاحظة مهمة حول الشريحة 11",
-          "text": "كررت الشريحة 11 المبادئ الأربعة مرتين (1–4 ثم 5–8)، لذا فإن المبادئ المختلفة فعليًا لاستراتيجية علم البيانات الناجحة هي **أربعة مبادئ فقط**، أما العناصر التي تتضمنها الاستراتيجية فهي **عشرة عناصر**.",
+          "title": "Important Note on Slide 11",
+          "text": "Slide 11 repeats the same four principles twice (1–4 and then 5–8). Therefore, the number of distinct principles for a successful data science strategy is **only 4**, whereas the elements a strategy should include are **10 elements**.",
+          "ar": "كررت الشريحة 11 المبادئ الأربعة مرتين (1–4 ثم 5–8)، لذا فإن المبادئ المختلفة فعليًا لاستراتيجية علم البيانات الناجحة هي **أربعة مبادئ فقط**، أما العناصر التي تتضمنها الاستراتيجية فهي **عشرة عناصر**.",
           "src": { "file": "datascience-f28", "page": 4 }
         }
       ],
@@ -126,8 +162,15 @@
           "difficulty": 1,
           "skill": "recall",
           "origin": "exam",
-          "q": "ما الهدف الرئيسي من استراتيجية علم البيانات؟",
+          "q": "What is the primary goal of a data science strategy?",
+          "qAr": "ما الهدف الرئيسي من استراتيجية علم البيانات؟",
           "options": [
+            "Generating random data",
+            "Simplifying data storage only",
+            "Enabling data-driven decision-making and supporting business objectives",
+            "Reducing data complexity only"
+          ],
+          "optionsAr": [
             "توليد بيانات عشوائية",
             "تبسيط تخزين البيانات فقط",
             "تمكين اتخاذ القرارات المبنية على البيانات ودعم أهداف الأعمال",
@@ -135,11 +178,12 @@
           ],
           "answer": 2,
           "whyWrong": {
-            "0": "الاستراتيجية لا تهدف لتوليد بيانات عشوائية.",
-            "1": "التخزين جزء واحد فقط من الاستراتيجية وليس هدفها الرئيسي.",
-            "3": "الهدف هو تحقيق الأولويات الاستراتيجية للأعمال وليس مجرد تقليل التعقيد."
+            "0": "A strategy does not aim to generate random data.",
+            "1": "Storage is only one element of the strategy, not its primary goal.",
+            "3": "The goal is achieving strategic business imperatives, not merely reducing complexity."
           },
-          "explain": "سؤال مباشر من الاختبار النهائي: استراتيجية علم البيانات خارطة طريق لتمكين القرارات المبنية على البيانات ودعم أهداف الأعمال.",
+          "explain": "Direct final exam question: a data science strategy is a roadmap for enabling data-driven decision-making and supporting business objectives.",
+          "explainAr": "سؤال مباشر من الاختبار النهائي: استراتيجية علم البيانات خارطة طريق لتمكين القرارات المبنية على البيانات ودعم أهداف الأعمال.",
           "src": { "file": "datascience-f15", "page": 5 }
         },
         {
@@ -147,21 +191,25 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "في الاستراتيجية المثالية لعلم البيانات، تظل أصول البيانات محصورة فقط في نطاق وصول كبار التنفيذيين.",
+          "q": "In an ideal data science strategy, data assets remain restricted exclusively to senior executives.",
+          "qAr": "في الاستراتيجية المثالية لعلم البيانات، تظل أصول البيانات محصورة فقط في نطاق وصول كبار التنفيذيين.",
           "answer": false,
-          "whyWrong": "تنص الشريحة 9 على أن أصول البيانات لا تُحصر ضمن وصول كبار التنفيذيين، بل تُتاح لدعم القرارات المبنية على البيانات في كل الوظائف.",
-          "explain": "من سمات الاستراتيجية المثالية أن أصول البيانات ليست حكرًا على كبار التنفيذيين (not kept within the restricted access of senior executives).",
+          "whyWrong": "Slide 9 states that data assets are not kept within the restricted access of senior executives, but are made accessible to support data-driven decisions across all functions.",
+          "explain": "A hallmark of an ideal strategy is that data assets are not kept within the restricted access of senior executives.",
+          "explainAr": "من سمات الاستراتيجية المثالية أن أصول البيانات ليست حكرًا على كبار التنفيذيين (not kept within the restricted access of senior executives).",
           "src": { "file": "datascience-f07", "page": 9 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "دور الإنسان في علم البيانات: البشر في الحلقة (Humans in the Loop)",
+      "title": "The Human Role in Data Science: Humans in the Loop",
+      "ar": "دور الإنسان في علم البيانات: البشر في الحلقة (Humans in the Loop)",
       "blocks": [
         {
           "type": "p",
-          "text": "رغم قوة البيانات الضخمة وخوارزميات التعلم الآلي، فإن **البيانات لا تستطيع رواية القصة بأكملها**؛ إذ نحتاج إلى وجود **البشر في الحلقة (Humans in the Loop)** لأداء ثلاثة أدوار أساسية: **توفير السياق (Provide context)**، و**تفسير النتائج (Interpret results)**، و**اتخاذ القرارات (Make decisions)**.",
+          "text": "Despite the power of big data and machine learning algorithms, **data cannot tell the whole story**. We need **Humans in the Loop** to perform three essential roles: **provide context**, **interpret results**, and **make decisions**.",
+          "ar": "رغم قوة البيانات الضخمة وخوارزميات التعلم الآلي، فإن **البيانات لا تستطيع رواية القصة بأكملها**؛ إذ نحتاج إلى وجود **البشر في الحلقة (Humans in the Loop)** لأداء ثلاثة أدوار أساسية: **توفير السياق (Provide context)**، و**تفسير النتائج (Interpret results)**، و**اتخاذ القرارات (Make decisions)**.",
           "src": [
             { "file": "datascience-f07", "page": 13 },
             { "file": "datascience-f07", "page": 14 }
@@ -170,6 +218,11 @@
         {
           "type": "list",
           "items": [
+            "**What Data Can't Do:** Data cannot tell us how people feel about an issue or product, nor can it capture the `Nuances` of human behavior or emotions.",
+            "**Subjectivity & Human Judgment:** Humans add a level of **subjectivity** that is necessary for effective decision-making; data-driven insights have no value unless they are `Acted upon`, which requires human judgment.",
+            "**Ensuring Effectiveness & Ethics:** Keeping humans in the loop ensures that data is used effectively and ethically to achieve positive outcomes."
+          ],
+          "itemsAr": [
             "**ما لا تستطيع البيانات فعله (What Data Can't Do):** لا تستطيع البيانات إخبارنا بمشاعر الناس تجاه قضية أو منتج، ولا التقاط التفاصيل الدقيقة (`Nuances`) للسلوك البشري أو المشاعر.",
             "**الذاتية والحكم البشري (Subjectivity & Human Judgment):** يضيف البشر مستوى من **الذاتية** الضرورية لاتخاذ قرارات فعّالة؛ فالرؤى المبنية على البيانات لا قيمة لها إلا إذا **اتُّخذ إجراء بناءً عليها (`Acted upon`)**، وهو ما يتطلب حكمًا بشريًا.",
             "**ضمان الفعالية والأخلاقيات:** يضمن وجود البشر في الحلقة استخدام البيانات بفعالية وأخلاقية لتحقيق نتائج إيجابية."
@@ -181,9 +234,11 @@
         },
         {
           "type": "example",
-          "title": "ثلاثة أمثلة من المحاضرة تبرز التكامل بين الآلة والإنسان",
-          "text": "1. **الشراء عبر الإنترنت مقابل البائع البشري (شريحة 15):** يقترح الموقع منتجات بناءً على سجل التصفح والمشتريات السابقة، لكنه لا يدرك احتياجاتك الحالية؛ بينما يسألك البائع البشري ويفصّل توصياته بأسلوب شخصي (`Personalized approach`) تعجز عنه البيانات وحدها.\n2. **توقع مغادرة العملاء (`Customer Churn`) في شركة اتصالات (شريحة 17):** تكتشف الخوارزمية أنماطًا تدل على ارتفاع احتمال المغادرة، لكن الإنسان هو من يفهم **لماذا** توجد هذه الأنماط وما الإجراءات اللازمة لمنع العملاء من الرحيل.\n3. **فريق التسويق (شريحة 17):** تحدد البيانات الجمهور المستهدف لمنتج جديد، لكن الإنسان يقرر كيفية الوصول إليهم والرسالة التي ستلقى صدى لديهم.",
-          "explain": "تبرع الآلة في معالجة البيانات الضخمة واكتشاف الأنماط بسرعة، بينما يتفرد الإنسان بفهم السياق والأسباب وتحديد الإجراء المناسب.",
+          "title": "Three Lecture Examples Highlighting Human–Machine Complementarity",
+          "text": "1. **Online Shopping vs. Human Salesperson (Slide 15):** A website recommends products based on browsing and purchase history, but it does not know your current needs; a human salesperson asks questions and tailors recommendations with a `Personalized approach` that data alone cannot match.\n2. **Predicting `Customer Churn` at a Telecom Company (Slide 17):** An algorithm identifies patterns indicating a high likelihood of churn, but humans understand **why** those patterns exist and what actions are needed to prevent customers from leaving.\n3. **Marketing Team (Slide 17):** Data identifies the target audience for a new product, but humans decide how to reach them and what message will resonate with them.",
+          "ar": "1. **الشراء عبر الإنترنت مقابل البائع البشري (شريحة 15):** يقترح الموقع منتجات بناءً على سجل التصفح والمشتريات السابقة، لكنه لا يدرك احتياجاتك الحالية؛ بينما يسألك البائع البشري ويفصّل توصياته بأسلوب شخصي (`Personalized approach`) تعجز عنه البيانات وحدها.\n2. **توقع مغادرة العملاء (`Customer Churn`) في شركة اتصالات (شريحة 17):** تكتشف الخوارزمية أنماطًا تدل على ارتفاع احتمال المغادرة، لكن الإنسان هو من يفهم **لماذا** توجد هذه الأنماط وما الإجراءات اللازمة لمنع العملاء من الرحيل.\n3. **فريق التسويق (شريحة 17):** تحدد البيانات الجمهور المستهدف لمنتج جديد، لكن الإنسان يقرر كيفية الوصول إليهم والرسالة التي ستلقى صدى لديهم.",
+          "explain": "Machines excel at processing massive data and spotting patterns quickly, whereas humans uniquely understand context, root causes, and the right course of action.",
+          "explainAr": "تبرع الآلة في معالجة البيانات الضخمة واكتشاف الأنماط بسرعة، بينما يتفرد الإنسان بفهم السياق والأسباب وتحديد الإجراء المناسب.",
           "src": [
             { "file": "datascience-f07", "page": 15 },
             { "file": "datascience-f07", "page": 17 }
@@ -192,8 +247,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقطة اختبارية مهمة",
-          "text": "في المحاضرة، **الذاتية البشرية (Subjectivity)** ليست عيبًا يجب إزالته، بل هي عنصر **ضروري لاتخاذ القرارات الفعّالة**. كما ورد في الاختبار النهائي أن **البيانات وحدها لا تستطيع التقاط المشاعر والسلوك البشري بالكامل دون تفسير بشري**.",
+          "title": "Important Exam Point",
+          "text": "In this lecture, **human subjectivity** is not a flaw to be eliminated; it is an element **necessary for effective decision-making**. The final exam also tested that **data alone cannot fully capture human emotions and behaviors without human interpretation**.",
+          "ar": "في المحاضرة، **الذاتية البشرية (Subjectivity)** ليست عيبًا يجب إزالته، بل هي عنصر **ضروري لاتخاذ القرارات الفعّالة**. كما ورد في الاختبار النهائي أن **البيانات وحدها لا تستطيع التقاط المشاعر والسلوك البشري بالكامل دون تفسير بشري**.",
           "src": [
             { "file": "datascience-f15", "page": 2 },
             { "file": "datascience-f28", "page": 6 }
@@ -207,10 +263,12 @@
           "difficulty": 1,
           "skill": "understanding",
           "origin": "exam",
-          "q": "تستطيع البيانات وحدها التقاط المشاعر والسلوكيات البشرية بالكامل دون الحاجة إلى تفسير بشري.",
+          "q": "Data alone can fully capture human emotions and behaviors without the need for human interpretation.",
+          "qAr": "تستطيع البيانات وحدها التقاط المشاعر والسلوكيات البشرية بالكامل دون الحاجة إلى تفسير بشري.",
           "answer": false,
-          "whyWrong": "البيانات لا تستطيع التقاط تفاصيل السلوك البشري أو المشاعر، وتحتاج لتفسير وسياق بشري.",
-          "explain": "سؤال مباشر من الاختبار النهائي؛ تؤكد الشريحة 15 أن البيانات لا تستطيع التقاط الفروق الدقيقة للمشاعر والسلوك البشري.",
+          "whyWrong": "Data cannot capture the nuances of human behavior or emotions and requires human interpretation and context.",
+          "explain": "Direct final exam question; Slide 15 emphasizes that data cannot capture the nuances of human emotions and behavior.",
+          "explainAr": "سؤال مباشر من الاختبار النهائي؛ تؤكد الشريحة 15 أن البيانات لا تستطيع التقاط الفروق الدقيقة للمشاعر والسلوك البشري.",
           "src": { "file": "datascience-f15", "page": 2 }
         },
         {
@@ -218,8 +276,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "في مثال توقع مغادرة العملاء (Customer Churn) لشركة اتصالات، ما الدور الذي يتفرد به الإنسان مقارنة بخوارزمية التعلم الآلي؟",
+          "q": "In the telecom customer churn prediction example, what role is unique to humans compared to the machine learning algorithm?",
+          "qAr": "في مثال توقع مغادرة العملاء (Customer Churn) لشركة اتصالات، ما الدور الذي يتفرد به الإنسان مقارنة بخوارزمية التعلم الآلي؟",
           "options": [
+            "Processing millions of records faster than a machine",
+            "Understanding why churn patterns exist and deciding on actions to prevent customers from leaving",
+            "Storing call logs in databases",
+            "Eliminating the need for predictive algorithms"
+          ],
+          "optionsAr": [
             "معالجة ملايين السجلات أسرع من الآلة",
             "فهم أسباب وجود أنماط المغادرة وتحديد الإجراءات اللازمة لمنع رحيل العملاء",
             "تخزين سجلات المكالمات في قواعد البيانات",
@@ -227,22 +292,25 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "الآلات هي الأسرع في معالجة كميات كبيرة من البيانات.",
-            "2": "التخزين وظيفة الأنظمة وقواعد البيانات.",
-            "3": "الخوارزمية والإنسان يعملان معًا في الحلقة ولا يُلغي أحدهما الآخر."
+            "0": "Machines are faster at processing large volumes of data.",
+            "2": "Storage is handled by systems and databases.",
+            "3": "Algorithms and humans work together in the loop; neither eliminates the other."
           },
-          "explain": "تحدد الخوارزمية أنماط احتمال المغادرة، بينما يفهم الإنسان سبب وجودها ويقرر الإجراء الوقائي المناسب.",
+          "explain": "The algorithm detects patterns of likely churn, while humans understand why those patterns occur and decide on the appropriate preventive action.",
+          "explainAr": "تحدد الخوارزمية أنماط احتمال المغادرة، بينما يفهم الإنسان سبب وجودها ويقرر الإجراء الوقائي المناسب.",
           "src": { "file": "datascience-f07", "page": 17 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "الخصوصية والأخلاقيات وتنقيب البيانات عن الأفراد",
+      "title": "Privacy, Ethics & Mining Data About Individuals",
+      "ar": "الخصوصية والأخلاقيات وتنقيب البيانات عن الأفراد",
       "blocks": [
         {
           "type": "p",
-          "text": "أثار انتشار جمع وتحليل البيانات الشخصية مخاوف متزايدة بشأن **الخصوصية (Privacy)** و**الأخلاقيات (Ethics)**. وتُظهر دراسات الحالة أن الممارسات غير الأخلاقية قد تؤدي إلى عواقب خطيرة مثل **التمييز (Discrimination)** وإلحاق الضرر بـ **الفئات الضعيفة (Vulnerable populations)**.",
+          "text": "The widespread collection and analysis of personal data have raised growing concerns about **Privacy** and **Ethics**. Case studies show that unethical practices can lead to serious consequences such as **discrimination** and harm to **vulnerable populations**.",
+          "ar": "أثار انتشار جمع وتحليل البيانات الشخصية مخاوف متزايدة بشأن **الخصوصية (Privacy)** و**الأخلاقيات (Ethics)**. وتُظهر دراسات الحالة أن الممارسات غير الأخلاقية قد تؤدي إلى عواقب خطيرة مثل **التمييز (Discrimination)** وإلحاق الضرر بـ **الفئات الضعيفة (Vulnerable populations)**.",
           "src": [
             { "file": "datascience-f07", "page": 19 },
             { "file": "datascience-f07", "page": 20 }
@@ -250,19 +318,27 @@
         },
         {
           "type": "example",
-          "title": "مثال التمييز في تقنية التعرف على الوجوه (Facial Recognition)",
-          "text": "ثبت أن تقنية التعرف على الوجوه أقل دقة مع أصحاب **البشرة الداكنة**، مما قد يؤدي إلى تمييز محتمل في مجالات حساسة مثل **إنفاذ القانون (Law enforcement)** و**ممارسات التوظيف (Hiring practices)**. لذا يجب على علماء البيانات مراعاة الأبعاد الأخلاقية وعدم تكريس الانحيازات الضارة (`Perpetuating harmful biases`).",
-          "explain": "يوضح هذا المثال خطورة إهمال البعد الأخلاقي وتأثيره المباشر على عدالة القرارات في الواقع.",
+          "title": "Example of Discrimination in Facial Recognition Technology",
+          "text": "Facial recognition technology has been shown to be less accurate for people with **darker skin tones**, which can lead to potential discrimination in sensitive areas such as **law enforcement** and **hiring practices**. Data scientists must therefore consider ethical implications and avoid `Perpetuating harmful biases`.",
+          "ar": "ثبت أن تقنية التعرف على الوجوه أقل دقة مع أصحاب **البشرة الداكنة**، مما قد يؤدي إلى تمييز محتمل في مجالات حساسة مثل **إنفاذ القانون (Law enforcement)** و**ممارسات التوظيف (Hiring practices)**. لذا يجب على علماء البيانات مراعاة الأبعاد الأخلاقية وعدم تكريس الانحيازات الضارة (`Perpetuating harmful biases`).",
+          "explain": "This example illustrates the danger of neglecting ethical considerations and its direct impact on real-world fairness.",
+          "explainAr": "يوضح هذا المثال خطورة إهمال البعد الأخلاقي وتأثيره المباشر على عدالة القرارات في الواقع.",
           "src": { "file": "datascience-f07", "page": 19 }
         },
         {
           "type": "h",
-          "text": "التحديات الثلاثة في تنقيب البيانات عن الأفراد (Mining Data About Individuals)"
+          "text": "Three Challenges in Mining Data About Individuals",
+          "ar": "التحديات الثلاثة في تنقيب البيانات عن الأفراد (Mining Data About Individuals)"
         },
         {
           "type": "list",
           "ordered": true,
           "items": [
+            "**Balancing the need for data with the need for privacy:** Collecting too much data can be **invasive** and cause unintended consequences, while collecting too little data limits the usefulness of the analysis.",
+            "**Ensuring data is accurate and unbiased:** Requires considering three factors: **sample size**, **selection bias**, and **measurement error**.",
+            "**Not overlooking human factors:** Relying on data alone in **healthcare** may overlook an individual patient's needs and preferences, and in **financial institutions (lending decisions)** it may cause unintended discrimination against certain groups. Accounting for human factors ensures decisions are **fair, ethical, and effective**."
+          ],
+          "itemsAr": [
             "**الموازنة بين الحاجة للبيانات والحاجة للخصوصية:** جمع بيانات كثيرة جدًا قد يكون **تطفليًا (Invasive)** ويسبب عواقب غير مقصودة، بينما جمع بيانات قليلة جدًا يحد من فائدة التحليل.",
             "**ضمان دقة البيانات وعدم انحيازها (Accurate & Unbiased):** يتطلب مراعاة ثلاثة عوامل هي **حجم العينة (Sample size)**، و**انحياز الانتقاء (Selection bias)**، و**خطأ القياس (Measurement error)**.",
             "**عدم تجاهل العوامل البشرية:** الاعتماد على البيانات وحدها في **الرعاية الصحية** قد يتجاهل احتياجات المريض الفردية وتفضيلاته، وفي **المؤسسات المالية (قرارات الإقراض)** قد يؤدي إلى تمييز غير مقصود ضد فئات معينة. ومراعاة العوامل البشرية تضمن قرارات **عادلة وأخلاقية وفعّالة (Fair, ethical, and effective)**."
@@ -280,8 +356,15 @@
           "difficulty": 1,
           "skill": "recall",
           "origin": "exam",
-          "q": "ما الذي يجب مراعاته عند جمع البيانات الشخصية؟",
+          "q": "What must be considered when collecting personal data?",
+          "qAr": "ما الذي يجب مراعاته عند جمع البيانات الشخصية؟",
           "options": [
+            "Privacy & ethics",
+            "Financial income only",
+            "Data richness only",
+            "Speed only"
+          ],
+          "optionsAr": [
             "الخصوصية والأخلاقيات (Privacy & ethics)",
             "الدخل المادي فقط",
             "ثراء البيانات فقط",
@@ -289,11 +372,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "الخصوصية والأخلاقيات هي الأساس المذكور لحماية الأفراد.",
-            "2": "جمع بيانات أكثر من اللازم قد يكون تطفليًا وضارًا.",
-            "3": "السرعة لا تغني عن الالتزام بالخصوصية والأخلاقيات."
+            "1": "Privacy and ethics are the stated foundation for protecting individuals.",
+            "2": "Collecting too much data can be invasive and harmful.",
+            "3": "Speed does not replace adherence to privacy and ethics."
           },
-          "explain": "سؤال مباشر من الاختبار النهائي: يجب مراعاة الخصوصية والأخلاقيات عند جمع البيانات الشخصية وتحليلها.",
+          "explain": "Direct final exam question: privacy and ethics must be considered when collecting and analyzing personal data.",
+          "explainAr": "سؤال مباشر من الاختبار النهائي: يجب مراعاة الخصوصية والأخلاقيات عند جمع البيانات الشخصية وتحليلها.",
           "src": { "file": "datascience-f15", "page": 5 }
         },
         {
@@ -301,8 +385,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "ما العوامل الثلاثة التي يجب مراعاتها لضمان دقة البيانات وعدم انحيازها عند تنقيب بيانات الأفراد؟",
+          "q": "Which three factors must be considered to ensure data accuracy and lack of bias when mining data about individuals?",
+          "qAr": "ما العوامل الثلاثة التي يجب مراعاتها لضمان دقة البيانات وعدم انحيازها عند تنقيب بيانات الأفراد؟",
           "options": [
+            "Sample size, selection bias, and measurement error",
+            "Server speed, disk type, and interface color",
+            "Cloud storage, backup, and encryption",
+            "Heat maps, dashboards, and line charts"
+          ],
+          "optionsAr": [
             "حجم العينة، وانحياز الانتقاء، وخطأ القياس",
             "سرعة الخادم، ونوع القرص، ولون الواجهة",
             "التخزين السحابي، والنسخ الاحتياطي، والتشفير",
@@ -310,22 +401,25 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "عوامل تقنية وشكلية لا علاقة لها بدقة العينة.",
-            "2": "هذه تتعلق بالبنية التحتية والأمن وليس بجودة العينة الإحصائية.",
-            "3": "هذه أدوات تصوير بياني."
+            "1": "These are technical/cosmetic factors unrelated to sample accuracy.",
+            "2": "These pertain to infrastructure and security rather than statistical sample quality.",
+            "3": "These are data visualization tools."
           },
-          "explain": "تحدد الشريحة 21 ثلاثة عوامل لضمان الدقة وعدم الانحياز: sample size، و selection bias، و measurement error.",
+          "explain": "Slide 21 specifies three factors for ensuring accuracy and avoiding bias: sample size, selection bias, and measurement error.",
+          "explainAr": "تحدد الشريحة 21 ثلاثة عوامل لضمان الدقة وعدم الانحياز: sample size، و selection bias، و measurement error.",
           "src": { "file": "datascience-f07", "page": 21 }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "الحكم البشري والتصوير البياني والتواصل ومستقبل علم البيانات",
+      "title": "Human Judgment, Data Visualization, Communication & Future of Data Science",
+      "ar": "الحكم البشري والتصوير البياني والتواصل ومستقبل علم البيانات",
       "blocks": [
         {
           "type": "p",
-          "text": "يلعب **الحكم البشري (Human Judgment)** دورًا محوريًا في تفسير البيانات؛ فلا ينبغي الاعتماد على الرؤى المبنية على البيانات وحدها أبدًا. فمثلًا عند ارتفاع مبيعات منتج ما، يساعد الحكم البشري في تحديد ما إذا كانت المبيعات **مستدامة (Sustainable)** أم مجرد **توجه مؤقت (Temporary trend)**، كما يأخذ في الحسبان عوامل خارجية مثل **اتجاهات السوق** أو **سلوك المستهلك**.",
+          "text": "**Human Judgment** plays a pivotal role in interpreting data; data-driven insights should never be relied upon alone. For example, when a product's sales increase, human judgment helps determine whether the sales are **sustainable** or merely a **temporary trend**, while also factoring in external considerations such as **market trends** or **consumer behavior**.",
+          "ar": "يلعب **الحكم البشري (Human Judgment)** دورًا محوريًا في تفسير البيانات؛ فلا ينبغي الاعتماد على الرؤى المبنية على البيانات وحدها أبدًا. فمثلًا عند ارتفاع مبيعات منتج ما، يساعد الحكم البشري في تحديد ما إذا كانت المبيعات **مستدامة (Sustainable)** أم مجرد **توجه مؤقت (Temporary trend)**، كما يأخذ في الحسبان عوامل خارجية مثل **اتجاهات السوق** أو **سلوك المستهلك**.",
           "src": [
             { "file": "datascience-f07", "page": 23 },
             { "file": "datascience-f07", "page": 24 }
@@ -333,7 +427,8 @@
         },
         {
           "type": "p",
-          "text": "يساعد **التصوير البياني الفعّال (Data Visualization)** أصحاب المصلحة (`Stakeholders`) على فهم المعلومات المعقدة بسرعة ووضوح. ومن أمثلته المذكورة:\n- **خرائط الحرارة (Heat Maps):** توضح أكثر أجزاء صفحة الويب جذبًا لانتباه العملاء لتحسين التصميم وتحقيق أعلى تفاعل.\n- **لوحات المعلومات التفاعلية (Interactive Dashboards):** تراقب **مؤشرات الأداء الرئيسية (KPIs)** في الوقت الحقيقي وتُخصّص لعرض أهم البيانات لاتخاذ قرارات فورية.",
+          "text": "Effective **Data Visualization** helps `Stakeholders` understand complex information quickly and clearly. Lecture examples include:\n- **Heat Maps:** Show which parts of a web page attract the most customer attention to optimize design and maximize engagement.\n- **Interactive Dashboards:** Monitor **Key Performance Indicators (KPIs)** in real time and can be customized to display the most critical data for immediate decision-making.",
+          "ar": "يساعد **التصوير البياني الفعّال (Data Visualization)** أصحاب المصلحة (`Stakeholders`) على فهم المعلومات المعقدة بسرعة ووضوح. ومن أمثلته المذكورة:\n- **خرائط الحرارة (Heat Maps):** توضح أكثر أجزاء صفحة الويب جذبًا لانتباه العملاء لتحسين التصميم وتحقيق أعلى تفاعل.\n- **لوحات المعلومات التفاعلية (Interactive Dashboards):** تراقب **مؤشرات الأداء الرئيسية (KPIs)** في الوقت الحقيقي وتُخصّص لعرض أهم البيانات لاتخاذ قرارات فورية.",
           "src": [
             { "file": "datascience-f07", "page": 25 },
             { "file": "datascience-f07", "page": 26 }
@@ -341,7 +436,8 @@
         },
         {
           "type": "p",
-          "text": "يضمن **التواصل الفعّال (Effective Communication)** فهم الرؤى والعمل بها، بينما قد يؤدي سوء التواصل إلى إساءة تفسيرها أو تجاهلها مما يسبب **خسائر مالية أو فقدان فرص**. ويمكن أن يحدث سوء التواصل **في أي مرحلة** من العملية: في **جمع البيانات** (عند غياب تعليمات واضحة فينتج dataset ناقص أو غير دقيق)، أو في **عرض النتائج** (عند استخدام **مصطلحات تقنية معقدة `Technical jargon`** أو غياب السياق المناسب).",
+          "text": "**Effective Communication** ensures that insights are understood and acted upon, whereas miscommunication can lead to insights being misinterpreted or ignored, resulting in **financial losses or missed opportunities**. Miscommunication can occur **at any stage** of the process: during **data collection** (when unclear instructions produce an incomplete or inaccurate dataset) or during **presentation of results** (when using `Technical jargon` or omitting proper context).",
+          "ar": "يضمن **التواصل الفعّال (Effective Communication)** فهم الرؤى والعمل بها، بينما قد يؤدي سوء التواصل إلى إساءة تفسيرها أو تجاهلها مما يسبب **خسائر مالية أو فقدان فرص**. ويمكن أن يحدث سوء التواصل **في أي مرحلة** من العملية: في **جمع البيانات** (عند غياب تعليمات واضحة فينتج dataset ناقص أو غير دقيق)، أو في **عرض النتائج** (عند استخدام **مصطلحات تقنية معقدة `Technical jargon`** أو غياب السياق المناسب).",
           "src": [
             { "file": "datascience-f07", "page": 27 },
             { "file": "datascience-f07", "page": 28 }
@@ -350,22 +446,25 @@
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مستقبل علم البيانات: التقنيات الناشئة (AI & ML) مقابل الإشراف البشري",
-          "columns": ["الفرص والإيجابيات (AI & ML)", "المخاوف عند الاعتماد المفرط"],
+          "title": "Future of Data Science: Emerging Technologies (AI & ML) vs. Human Oversight",
+          "titleAr": "مستقبل علم البيانات: التقنيات الناشئة (AI & ML) مقابل الإشراف البشري",
+          "columns": ["Opportunities & Benefits (AI & ML)", "Concerns with Over-Reliance"],
           "rows": [
             {
-              "label": "الأتمتة والكفاءة",
+              "label": "Automation & Efficiency",
               "cells": [
-                "أتمتة جوانب كثيرة من التحليل وزيادة الكفاءة والدقة.",
-                "تطرح تساؤلات مهمة حول قيمة الحكم البشري والخبرة."
-              ]
+                "Automates many aspects of analysis, increasing efficiency and accuracy.",
+                "Raises important questions about the value of human judgment and expertise."
+              ],
+              "ar": "الأتمتة والكفاءة: أتمتة جوانب كثيرة من التحليل وزيادة الكفاءة والدقة مقابل تساؤلات حول قيمة الحكم البشري والخبرة."
             },
             {
-              "label": "اكتشاف الأنماط والسياق",
+              "label": "Pattern Discovery & Context",
               "cells": [
-                "اكتشاف أنماط ورؤى في بيانات ضخمة يصعب على البشر رصدها وحدهم.",
-                "بدون إشراف ومساهمة بشرية (Human oversight)، يظهر خطر إغفال السياق المهم أو اتخاذ قرارات مبنية على البيانات وحدها."
-              ]
+                "Uncovers patterns and insights in massive datasets that are difficult for humans to spot alone.",
+                "Without human oversight and input, there is a risk of missing important context or making decisions based solely on data."
+              ],
+              "ar": "اكتشاف الأنماط والسياق: اكتشاف أنماط في بيانات ضخمة مقابل خطر إغفال السياق المهم بدون إشراف بشري."
             }
           ],
           "src": [
@@ -381,8 +480,15 @@
           "difficulty": 1,
           "skill": "understanding",
           "origin": "exam",
-          "q": "لماذا يُعد الحكم البشري (Human Judgment) مهمًا في علم البيانات؟",
+          "q": "Why is Human Judgment important in data science?",
+          "qAr": "لماذا يُعد الحكم البشري (Human Judgment) مهمًا في علم البيانات؟",
           "options": [
+            "To completely replace data",
+            "To provide context",
+            "To complicate the analysis process",
+            "To prevent algorithms from running"
+          ],
+          "optionsAr": [
             "لاستبدال البيانات بالكامل",
             "لتوفير السياق (Provide context)",
             "لتعقيد عملية التحليل",
@@ -390,11 +496,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "الحكم البشري يكمل البيانات ولا يستبدلها.",
-            "2": "الحكم البشري يوضح المعنى ويساعد على قرارات مستنيرة لا معقدة.",
-            "3": "الحكم البشري يعمل بالتكامل مع الخوارزميات."
+            "0": "Human judgment complements data rather than replacing it.",
+            "2": "Human judgment clarifies meaning and enables informed, not complicated, decisions.",
+            "3": "Human judgment works alongside algorithms."
           },
-          "explain": "سؤال مباشر من الاختبار النهائي: يوفر الحكم البشري السياق والحدس لفهم البيانات واتخاذ قرارات أكثر استنارة.",
+          "explain": "Direct final exam question: human judgment provides context and intuition to interpret data and make more informed decisions.",
+          "explainAr": "سؤال مباشر من الاختبار النهائي: يوفر الحكم البشري السياق والحدس لفهم البيانات واتخاذ قرارات أكثر استنارة.",
           "src": { "file": "datascience-f15", "page": 5 }
         },
         {
@@ -402,10 +509,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "يحدث سوء التواصل في علم البيانات فقط عند مرحلة عرض النتائج النهائية.",
+          "q": "Miscommunication in data science occurs only during the final results presentation stage.",
+          "qAr": "يحدث سوء التواصل في علم البيانات فقط عند مرحلة عرض النتائج النهائية.",
           "answer": false,
-          "whyWrong": "سوء التواصل قد يحدث في أي مرحلة من عملية علم البيانات، بدءًا من جمع البيانات وحتى عرض الرؤى.",
-          "explain": "توضح الشريحة 27 أن سوء التواصل قد يقع في أي مرحلة، مثل جمع البيانات دون تعليمات واضحة مما ينتج بيانات ناقصة أو غير دقيقة.",
+          "whyWrong": "Miscommunication can happen at any stage of the data science process, from data collection all the way to presenting insights.",
+          "explain": "Slide 27 explains that miscommunication can occur at any stage, such as during data collection without clear instructions, resulting in incomplete or inaccurate data.",
+          "explainAr": "توضح الشريحة 27 أن سوء التواصل قد يقع في أي مرحلة، مثل جمع البيانات دون تعليمات واضحة مما ينتج بيانات ناقصة أو غير دقيقة.",
           "src": { "file": "datascience-f07", "page": 27 }
         }
       ]
@@ -414,12 +523,18 @@
   "summary": [
     {
       "type": "p",
-      "text": "جمعت المحاضرة الثانية عشرة بين البعد الاستراتيجي والبعد الإنساني لعلم البيانات: فـ **استراتيجية علم البيانات** خارطة طريق تتبع أولويات الأعمال وتدعمها عبر 10 عناصر أساسية و4 مبادئ للنجاح.",
+      "text": "Lecture 12 connects the strategic and human dimensions of data science: a **data science strategy** is a roadmap aligned with business priorities and supported by 10 core elements and 4 principles for success.",
+      "ar": "جمعت المحاضرة الثانية عشرة بين البعد الاستراتيجي والبعد الإنساني لعلم البيانات: فـ **استراتيجية علم البيانات** خارطة طريق تتبع أولويات الأعمال وتدعمها عبر 10 عناصر أساسية و4 مبادئ للنجاح.",
       "src": { "file": "datascience-f28", "page": 12 }
     },
     {
       "type": "list",
       "items": [
+        "**Humans in the Loop:** Data does not tell the whole story or capture emotions; humans are needed to provide context, interpret results, and make effective, ethical decisions.",
+        "**Privacy & Ethics:** Balance data needs with privacy, account for sample size, selection bias, and measurement error, and prevent discrimination (e.g., facial recognition, healthcare, lending).",
+        "**Visualization, Communication & the Future:** Heat maps and KPI dashboards support rapid understanding, clear communication prevents losses, and the future of data science combines AI/ML automation with **human oversight**."
+      ],
+      "itemsAr": [
         "**البشر في الحلقة:** البيانات لا تروي القصة كاملة ولا تلتقط المشاعر؛ لذا نحتاج الإنسان لتوفير السياق وتفسير النتائج واتخاذ القرارات بفعالية وأخلاقية.",
         "**الخصوصية والأخلاقيات:** يجب الموازنة بين البيانات والخصوصية، ومراعاة حجم العينة وانحياز الانتقاء وخطأ القياس، وتجنب التمييز (مثل أمثلة التعرف على الوجوه والرعاية الصحية والإقراض).",
         "**التصوير والتواصل والمستقبل:** خرائط الحرارة ولوحات KPIs تدعم الفهم السريع، والتواصل الواضح يمنع الخسائر، ومستقبل علم البيانات يجمع بين أتمتة AI/ML و**الإشراف البشري**."
@@ -432,75 +547,89 @@
   ],
   "glossary": [
     {
-      "term": "الأولويات الاستراتيجية (Strategic Imperatives)",
-      "def": "الطموحات الأساسية التي تحدد الرؤية المستقبلية للمنظمة، ويجب أن تخدمها البيانات.",
+      "term": "Strategic Imperatives",
+      "def": "Core ambitions that define an organization's future vision and that data must serve.",
+      "ar": "الأولويات الاستراتيجية: الطموحات الأساسية التي تحدد الرؤية المستقبلية للمنظمة، ويجب أن تخدمها البيانات.",
       "src": { "file": "datascience-f07", "page": 5 }
     },
     {
-      "term": "استراتيجية البيانات الحديثة (Modern Data Strategy)",
-      "def": "خارطة طريق لتمكين اتخاذ القرارات المبنية على البيانات والتطبيقات لتحقيق الأولويات الاستراتيجية واختيار التقنيات وفق أولويات الأعمال.",
+      "term": "Modern Data Strategy",
+      "def": "A roadmap for enabling data-driven decision-making and applications to achieve strategic imperatives and make technology choices based on business priorities.",
+      "ar": "استراتيجية البيانات الحديثة: خارطة طريق لتمكين اتخاذ القرارات المبنية على البيانات والتطبيقات لتحقيق الأولويات الاستراتيجية واختيار التقنيات وفق أولويات الأعمال.",
       "src": { "file": "datascience-f07", "page": 5 }
     },
     {
-      "term": "استراتيجية الأعمال (Business Strategy)",
-      "def": "الأهداف والإجراءات المحددة التي تتخذها الشركة لتحقيق استراتيجيتها المؤسسية.",
+      "term": "Business Strategy",
+      "def": "The specific goals and actions a company takes to achieve its corporate strategy.",
+      "ar": "استراتيجية الأعمال: الأهداف والإجراءات المحددة التي تتخذها الشركة لتحقيق استراتيجيتها المؤسسية.",
       "src": { "file": "datascience-f07", "page": 9 }
     },
     {
-      "term": "الحوكمة (Governance)",
-      "def": "تحديد من المسؤول عن البيانات وقواعد إدارتها (السؤال الثامن في عناصر الاستراتيجية وأحد مبادئها الأربعة).",
+      "term": "Governance",
+      "def": "Defining who is responsible for the data and the rules for managing it (the 8th element of a data strategy and one of its 4 principles).",
+      "ar": "الحوكمة: تحديد من المسؤول عن البيانات وقواعد إدارتها (السؤال الثامن في عناصر الاستراتيجية وأحد مبادئها الأربعة).",
       "src": [
         { "file": "datascience-f07", "page": 7 },
         { "file": "datascience-f28", "page": 2 }
       ]
     },
     {
-      "term": "البشر في الحلقة (Humans in the Loop)",
-      "def": "إشراك الإنسان في عملية علم البيانات لتوفير السياق وتفسير النتائج واتخاذ القرارات لضمان الاستخدام الفعّال والأخلاقي للبيانات.",
+      "term": "Humans in the Loop",
+      "def": "Involving humans in the data science process to provide context, interpret results, and make decisions to ensure effective and ethical use of data.",
+      "ar": "البشر في الحلقة: إشراك الإنسان في عملية علم البيانات لتوفير السياق وتفسير النتائج واتخاذ القرارات لضمان الاستخدام الفعّال والأخلاقي للبيانات.",
       "src": [
         { "file": "datascience-f07", "page": 13 },
         { "file": "datascience-f07", "page": 17 }
       ]
     },
     {
-      "term": "خرائط الحرارة (Heat Maps)",
-      "def": "أداة تصوير بياني تُظهر أجزاء صفحة الويب التي تتلقى أكبر قدر من انتباه العملاء لتحسين التصميم وزيادة التفاعل.",
+      "term": "Heat Maps",
+      "def": "A data visualization tool that shows which parts of a web page receive the most customer attention to improve design and maximize engagement.",
+      "ar": "خرائط الحرارة: أداة تصوير بياني تُظهر أجزاء صفحة الويب التي تتلقى أكبر قدر من انتباه العملاء لتحسين التصميم وزيادة التفاعل.",
       "src": { "file": "datascience-f07", "page": 25 }
     },
     {
-      "term": "لوحات المعلومات التفاعلية (Interactive Dashboards)",
-      "def": "لوحات قابلة للتخصيص تُستخدم لمراقبة مؤشرات الأداء الرئيسية (KPIs) في الوقت الحقيقي وتزويد صناع القرار بمعلومات محدثة.",
+      "term": "Interactive Dashboards",
+      "def": "Customizable dashboards used to monitor Key Performance Indicators (KPIs) in real time and provide decision-makers with up-to-date information.",
+      "ar": "لوحات المعلومات التفاعلية: لوحات قابلة للتخصيص تُستخدم لمراقبة مؤشرات الأداء الرئيسية (KPIs) في الوقت الحقيقي وتزويد صناع القرار بمعلومات محدثة.",
       "src": { "file": "datascience-f07", "page": 25 }
     },
     {
-      "term": "المصطلحات التقنية المعقدة (Technical Jargon)",
-      "def": "لغة تقنية قد تعيق فهم أصحاب المصلحة للتوصيات والتبعات عند عرض الرؤى دون سياق مناسب.",
+      "term": "Technical Jargon",
+      "def": "Complex technical language that can hinder stakeholders from understanding recommendations and implications when insights are presented without proper context.",
+      "ar": "المصطلحات التقنية المعقدة: لغة تقنية قد تعيق فهم أصحاب المصلحة للتوصيات والتبعات عند عرض الرؤى دون سياق مناسب.",
       "src": { "file": "datascience-f07", "page": 27 }
     }
   ],
   "dontForget": [
     {
-      "text": "**استراتيجية علم البيانات** تتعدّل حسب **استراتيجية الأعمال** وأولوياتها (وليس العكس)، والقرارات التكنولوجية ترتكز على أولويات الأعمال.",
+      "text": "The **data science strategy** adapts to the **business strategy** and its priorities (not the reverse), and technology decisions are centered on business priorities.",
+      "ar": "**استراتيجية علم البيانات** تتعدّل حسب **استراتيجية الأعمال** وأولوياتها (وليس العكس)، والقرارات التكنولوجية ترتكز على أولويات الأعمال.",
       "src": { "file": "datascience-f28", "page": 12 }
     },
     {
-      "text": "عناصر الاستراتيجية **10** (منها الحوكمة والافتراضية)، بينما مبادئ الاستراتيجية الناجحة **4 فقط** (توليد القيمة، الأصول الحرجة، النظام البيئي، الحوكمة).",
+      "text": "There are **10** strategy elements (including governance and virtualization), whereas there are **only 4** distinct principles of a successful strategy (value, critical data assets, data ecosystem, governance).",
+      "ar": "عناصر الاستراتيجية **10** (منها الحوكمة والافتراضية)، بينما مبادئ الاستراتيجية الناجحة **4 فقط** (توليد القيمة، الأصول الحرجة، النظام البيئي، الحوكمة).",
       "src": { "file": "datascience-f28", "page": 4 }
     },
     {
-      "text": "البيانات لا تروي القصة كاملة؛ نحتاج البشر في الحلقة لـ **السياق والتفسير واتخاذ القرار**، والذاتية البشرية **ضرورية** للقرار الفعّال.",
+      "text": "Data does not tell the whole story; we need Humans in the Loop for **context, interpretation, and decision-making**, and human subjectivity is **necessary** for effective decisions.",
+      "ar": "البيانات لا تروي القصة كاملة؛ نحتاج البشر في الحلقة لـ **السياق والتفسير واتخاذ القرار**، والذاتية البشرية **ضرورية** للقرار الفعّال.",
       "src": { "file": "datascience-f07", "page": 17 }
     },
     {
-      "text": "الرؤى المبنية على البيانات لا قيمة لها إلا إذا **اتُّخذ إجراء بناءً عليها (`Acted upon`)**.",
+      "text": "Data-driven insights are only valuable if they are **`Acted upon`**.",
+      "ar": "الرؤى المبنية على البيانات لا قيمة لها إلا إذا **اتُّخذ إجراء بناءً عليها (`Acted upon`)**.",
       "src": { "file": "datascience-f07", "page": 17 }
     },
     {
-      "text": "في تنقيب بيانات الأفراد: جمع بيانات كثيرة جدًا = **تطفلي (Invasive)**، وقليلة جدًا = **تحليل محدود الفائدة**؛ وعوامل الدقة الثلاثة: **حجم العينة، انحياز الانتقاء، خطأ القياس**.",
+      "text": "In mining data about individuals: collecting too much data = **invasive**, too little = **limited usefulness**; the three accuracy factors are **sample size, selection bias, and measurement error**.",
+      "ar": "في تنقيب بيانات الأفراد: جمع بيانات كثيرة جدًا = **تطفلي (Invasive)**، وقليلة جدًا = **تحليل محدود الفائدة**؛ وعوامل الدقة الثلاثة: **حجم العينة، انحياز الانتقاء، خطأ القياس**.",
       "src": { "file": "datascience-f07", "page": 21 }
     },
     {
-      "text": "سوء التواصل قد يقع في **أي مرحلة** (حتى جمع البيانات)، والاعتماد المفرط على الذكاء الاصطناعي بدون **إشراف بشري** يهدد بإغفال السياق المهم.",
+      "text": "Miscommunication can occur at **any stage** (even data collection), and over-reliance on AI without **human oversight** risks missing crucial context.",
+      "ar": "سوء التواصل قد يقع في **أي مرحلة** (حتى جمع البيانات)، والاعتماد المفرط على الذكاء الاصطناعي بدون **إشراف بشري** يهدد بإغفال السياق المهم.",
       "src": [
         { "file": "datascience-f07", "page": 27 },
         { "file": "datascience-f07", "page": 29 }
@@ -514,8 +643,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تساعد استراتيجية البيانات الفعّالة المؤسسة على اتخاذ قرارات تكنولوجية مرتكزة على:",
+      "q": "An effective data strategy helps an organization make technology decisions centered on:",
+      "qAr": "تساعد استراتيجية البيانات الفعّالة المؤسسة على اتخاذ قرارات تكنولوجية مرتكزة على:",
       "options": [
+        "Popular trends only",
+        "Always the cheapest option",
+        "Business priorities",
+        "Random selection"
+      ],
+      "optionsAr": [
         "الصيحات الشائعة فقط",
         "الخيار الأرخص دائمًا",
         "أولويات الأعمال (Business priorities)",
@@ -523,11 +659,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "اختيار التقنية لا يعتمد على شهرتها بل على خدمتها للأعمال.",
-        "1": "السعر وحده لا يحدد الأولوية الاستراتيجية.",
-        "3": "الاستراتيجية خارطة طريق مدروسة لا عشوائية."
+        "0": "Technology selection is based on serving the business, not on popularity.",
+        "1": "Price alone does not determine strategic priority.",
+        "3": "A strategy is a deliberate roadmap, not random selection."
       },
-      "explain": "تنص الشريحة 5 على أن الاستراتيجية الفعالة تساعد المؤسسة على اتخاذ قرارات تكنولوجية مرتكزة على أولويات الأعمال.",
+      "explain": "Slide 5 states that an effective data strategy enables an organization to make technology decisions centered on business priorities.",
+      "explainAr": "تنص الشريحة 5 على أن الاستراتيجية الفعالة تساعد المؤسسة على اتخاذ قرارات تكنولوجية مرتكزة على أولويات الأعمال.",
       "src": { "file": "datascience-f28", "page": 13 }
     },
     {
@@ -536,8 +673,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "يشير السؤال «من المسؤول عن البيانات؟» ضمن عناصر استراتيجية علم البيانات إلى مفهوم:",
+      "q": "Within the elements of a data science strategy, the question 'Who is responsible for the data?' refers to the concept of:",
+      "qAr": "يشير السؤال «من المسؤول عن البيانات؟» ضمن عناصر استراتيجية علم البيانات إلى مفهوم:",
       "options": [
+        "Governance",
+        "Virtualization",
+        "Visualization",
+        "Integration"
+      ],
+      "optionsAr": [
         "الحوكمة (Governance)",
         "المحاكاة الافتراضية (Virtualization)",
         "التصوير البياني (Visualization)",
@@ -545,11 +689,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "Virtualization مرتبطة بتوزيع البيانات (السؤال 10).",
-        "2": "التصوير البياني لعرض الرؤى بصريًا.",
-        "3": "الدمج يتعلق بكيفية تكامل البيانات (السؤال 9)."
+        "1": "Virtualization is associated with data distribution (Question 10).",
+        "2": "Visualization is for presenting insights visually.",
+        "3": "Integration relates to how data is combined (Question 9)."
       },
-      "explain": "السؤال الثامن في الشريحة 7 هو: Who is responsible for the data (governance)?",
+      "explain": "Question 8 on Slide 7 is explicitly: 'Who is responsible for the data (governance)?'",
+      "explainAr": "السؤال الثامن في الشريحة 7 هو: Who is responsible for the data (governance)?",
       "src": { "file": "datascience-f28", "page": 13 }
     },
     {
@@ -558,15 +703,28 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "كم عدد المبادئ المختلفة (Distinct principles) لاستراتيجية علم البيانات الناجحة الواردة في الشريحة 11؟",
-      "options": ["8 مبادئ مختلفة", "10 مبادئ", "مبدآن فقط", "4 مبادئ مختلفة"],
+      "q": "How many distinct principles of a successful data science strategy are listed on Slide 11?",
+      "qAr": "كم عدد المبادئ المختلفة (Distinct principles) لاستراتيجية علم البيانات الناجحة الواردة في الشريحة 11؟",
+      "options": [
+        "8 distinct principles",
+        "10 principles",
+        "Only 2 principles",
+        "4 distinct principles"
+      ],
+      "optionsAr": [
+        "8 مبادئ مختلفة",
+        "10 مبادئ",
+        "مبدآن فقط",
+        "4 مبادئ مختلفة"
+      ],
       "answer": 3,
       "whyWrong": {
-        "0": "الأرقام 5 إلى 8 هي تكرار حرفي للأرقام 1 إلى 4 في الشريحة.",
-        "1": "10 هو عدد العناصر التي يجب أن تتضمنها الاستراتيجية وليس عدد المبادئ.",
-        "2": "المبادئ أربعة: القيمة، الأصول الحرجة، النظام البيئي، الحوكمة."
+        "0": "Items 5 to 8 on the slide are a verbatim repetition of items 1 to 4.",
+        "1": "10 is the number of elements a strategy should include, not the number of principles.",
+        "2": "There are four principles: Value, Critical Data Assets, Data Ecosystem, and Governance."
       },
-      "explain": "تكرر الشريحة 11 نفس المبادئ الأربعة مرتين، لذا فالمبادئ المختلفة فعليًا هي 4 فقط.",
+      "explain": "Slide 11 repeats the same four principles twice, so there are only 4 distinct principles.",
+      "explainAr": "تكرر الشريحة 11 نفس المبادئ الأربعة مرتين، لذا فالمبادئ المختلفة فعليًا هي 4 فقط.",
       "src": { "file": "datascience-f28", "page": 13 }
     },
     {
@@ -575,8 +733,15 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "أظهرت دراسات الحالة أن انخفاض دقة تقنية التعرف على الوجوه مع أصحاب البشرة الداكنة قد يؤدي إلى تمييز محتمل في:",
+      "q": "Case studies showed that lower accuracy of facial recognition technology for people with darker skin tones can lead to potential discrimination in:",
+      "qAr": "أظهرت دراسات الحالة أن انخفاض دقة تقنية التعرف على الوجوه مع أصحاب البشرة الداكنة قد يؤدي إلى تمييز محتمل في:",
       "options": [
+        "Sports and music",
+        "Weather forecasting",
+        "Online shopping only",
+        "Law enforcement and hiring practices"
+      ],
+      "optionsAr": [
         "الرياضة والموسيقى",
         "التنبؤ بالطقس",
         "التسوق الإلكتروني فقط",
@@ -584,11 +749,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "غير مذكور في الشريحة.",
-        "1": "غير مذكور في الشريحة.",
-        "2": "غير مذكور في مثال التعرف على الوجوه."
+        "0": "Not mentioned in the slide.",
+        "1": "Not mentioned in the slide.",
+        "2": "Not mentioned in the facial recognition example."
       },
-      "explain": "تذكر الشريحة 19 صراحةً مجالَي إنفاذ القانون (law enforcement) وممارسات التوظيف (hiring practices).",
+      "explain": "Slide 19 explicitly mentions law enforcement and hiring practices as areas affected by potential discrimination.",
+      "explainAr": "تذكر الشريحة 19 صراحةً مجالَي إنفاذ القانون (law enforcement) وممارسات التوظيف (hiring practices).",
       "src": { "file": "datascience-f28", "page": 14 }
     },
     {
@@ -597,8 +763,15 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "متى تكون الرؤى المبنية على البيانات (Data-driven insights) ذات قيمة حقيقية بحسب المحاضرة؟",
+      "q": "According to the lecture, when are data-driven insights truly valuable?",
+      "qAr": "متى تكون الرؤى المبنية على البيانات (Data-driven insights) ذات قيمة حقيقية بحسب المحاضرة؟",
       "options": [
+        "When they are acted upon",
+        "As soon as they are stored in databases",
+        "When they are very complex",
+        "When they are kept secret by executives"
+      ],
+      "optionsAr": [
         "عندما يُتخذ إجراء بناءً عليها (Acted upon)",
         "بمجرد تخزينها في قواعد البيانات",
         "عندما تكون معقدة جدًا",
@@ -606,11 +779,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "التخزين وحده لا يحقق قيمة دون عمل أو قرار.",
-        "2": "التعقيد ليس مقياسًا للقيمة.",
-        "3": "أصول البيانات لا ينبغي حصرها على كبار التنفيذيين."
+        "1": "Storage alone creates no value without action or decision-making.",
+        "2": "Complexity is not a measure of value.",
+        "3": "Data assets should not be restricted to senior executives."
       },
-      "explain": "تنص الشريحة 17 على أن الرؤى المبنية على البيانات لا تكون ذات قيمة إلا إذا اتُّخذ إجراء بناءً عليها، وهو ما يتطلب حكمًا بشريًا.",
+      "explain": "Slide 17 states that data-driven insights are only valuable if they are acted upon, which requires human judgment.",
+      "explainAr": "تنص الشريحة 17 على أن الرؤى المبنية على البيانات لا تكون ذات قيمة إلا إذا اتُّخذ إجراء بناءً عليها، وهو ما يتطلب حكمًا بشريًا.",
       "src": { "file": "datascience-f28", "page": 14 }
     },
     {
@@ -619,8 +793,15 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "فيمَ تُستخدم خرائط الحرارة (Heat Maps) على المواقع الإلكترونية بحسب مثال المحاضرة؟",
+      "q": "According to the lecture example, what are Heat Maps used for on websites?",
+      "qAr": "فيمَ تُستخدم خرائط الحرارة (Heat Maps) على المواقع الإلكترونية بحسب مثال المحاضرة؟",
       "options": [
+        "Showing which parts of a web page receive the most customer attention",
+        "Measuring server temperature",
+        "Calculating sales tax",
+        "Scheduling employee shifts"
+      ],
+      "optionsAr": [
         "لإظهار أجزاء صفحة الويب التي تتلقى أكبر قدر من انتباه العملاء",
         "لقياس درجة حرارة الخوادم",
         "لحساب ضريبة المبيعات",
@@ -628,11 +809,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "خرائط الحرارة هنا أداة تصوير بياني لسلوك المستخدمين وليست لقياس الحرارة الفعلية.",
-        "2": "ليست أداة محاسبية.",
-        "3": "ليست أداة جدولة."
+        "1": "Heat maps here are a visualization tool for user behavior, not physical temperature measurement.",
+        "2": "It is not an accounting tool.",
+        "3": "It is not a scheduling tool."
       },
-      "explain": "توضح الشريحة 25 أن خرائط الحرارة تُظهر المناطق الأكثر جذبًا للانتباه على صفحة الويب لتحسين التصميم وتحقيق أقصى تفاعل.",
+      "explain": "Slide 25 explains that heat maps highlight the areas of a web page receiving the most attention to optimize design and maximize engagement.",
+      "explainAr": "توضح الشريحة 25 أن خرائط الحرارة تُظهر المناطق الأكثر جذبًا للانتباه على صفحة الويب لتحسين التصميم وتحقيق أقصى تفاعل.",
       "src": { "file": "datascience-f28", "page": 15 }
     },
     {
@@ -641,10 +823,12 @@
       "difficulty": 1,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "يجب تعديل استراتيجية الأعمال (Business Strategy) بناءً على استراتيجية علم البيانات.",
+      "q": "Business strategy should be modified based on the data science strategy.",
+      "qAr": "يجب تعديل استراتيجية الأعمال (Business Strategy) بناءً على استراتيجية علم البيانات.",
       "answer": false,
-      "whyWrong": "العكس هو الصحيح: استراتيجية علم البيانات هي التي يجب تعديلها بناءً على تغير أولويات وأهداف استراتيجية الأعمال.",
-      "explain": "تؤكد الشريحة 9 أن استراتيجية علم البيانات تتبع وتدعم استراتيجية الأعمال وتتعدل بتغير أولوياتها.",
+      "whyWrong": "The opposite is true: the data science strategy must be adjusted based on changing business strategy priorities and goals.",
+      "explain": "Slide 9 confirms that the data science strategy follows and supports business strategy and adapts as business priorities change.",
+      "explainAr": "تؤكد الشريحة 9 أن استراتيجية علم البيانات تتبع وتدعم استراتيجية الأعمال وتتعدل بتغير أولوياتها.",
       "src": { "file": "datascience-f28", "page": 15 }
     },
     {
@@ -653,10 +837,12 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "تؤكد المحاضرة أنه يجب إزالة الذاتية البشرية (Human Subjectivity) تمامًا من عملية علم البيانات.",
+      "q": "The lecture emphasizes that human subjectivity must be completely eliminated from the data science process.",
+      "qAr": "تؤكد المحاضرة أنه يجب إزالة الذاتية البشرية (Human Subjectivity) تمامًا من عملية علم البيانات.",
       "answer": false,
-      "whyWrong": "على العكس، تذكر الشريحة 17 أن البشر يضيفون مستوى من الذاتية ضروريًا لاتخاذ القرارات بشكل فعّال.",
-      "explain": "الذاتية والحكم البشري عنصران ضروريان لترجمة الرؤى إلى قرارات فعّالة وأخلاقية.",
+      "whyWrong": "On the contrary, Slide 17 states that humans add a level of subjectivity necessary for effective decision-making.",
+      "explain": "Human subjectivity and judgment are essential for translating insights into effective and ethical decisions.",
+      "explainAr": "الذاتية والحكم البشري عنصران ضروريان لترجمة الرؤى إلى قرارات فعّالة وأخلاقية.",
       "src": { "file": "datascience-f28", "page": 15 }
     },
     {
@@ -665,10 +851,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "الاعتماد المفرط على الذكاء الاصطناعي والتعلم الآلي دون إشراف بشري يحمل خطر إغفال السياق المهم.",
+      "q": "Over-reliance on artificial intelligence and machine learning without human oversight carries the risk of missing important context.",
+      "qAr": "الاعتماد المفرط على الذكاء الاصطناعي والتعلم الآلي دون إشراف بشري يحمل خطر إغفال السياق المهم.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة؛ تشير الشريحة 29 إلى هذا الخطر بوضوح عند غياب الإشراف والمساهمة البشرية.",
-      "explain": "رغم كفاءة AI و ML، فإن غياب الإشراف البشري قد يؤدي لتجاهل السياق المهم أو اتخاذ قرارات تعتمد على البيانات وحدها.",
+      "whyWrong": "The statement is true; Slide 29 clearly highlights this risk in the absence of human oversight and input.",
+      "explain": "Despite the efficiency of AI and ML, lacking human oversight can lead to overlooking important context or making decisions solely based on data.",
+      "explainAr": "رغم كفاءة AI و ML، فإن غياب الإشراف البشري قد يؤدي لتجاهل السياق المهم أو اتخاذ قرارات تعتمد على البيانات وحدها.",
       "src": { "file": "datascience-f28", "page": 16 }
     },
     {
@@ -676,9 +864,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "recall",
-      "q": "تُستخدم لوحات المعلومات التفاعلية لمراقبة ____ في الوقت الحقيقي.",
-      "answers": ["KPIs", "مؤشرات الأداء الرئيسية", "مؤشرات الأداء الرئيسة", "key performance indicators"],
-      "explain": "تنص الشريحة 25 على استخدام اللوحات التفاعلية لمراقبة مؤشرات الأداء الرئيسية (KPIs) في الوقت الحقيقي.",
+      "q": "Interactive dashboards are used to monitor ____ in real time.",
+      "qAr": "تُستخدم لوحات المعلومات التفاعلية لمراقبة ____ في الوقت الحقيقي.",
+      "answers": ["KPIs", "key performance indicators", "KPI"],
+      "explain": "Slide 25 states that interactive dashboards are used to monitor Key Performance Indicators (KPIs) in real time.",
+      "explainAr": "تنص الشريحة 25 على استخدام اللوحات التفاعلية لمراقبة مؤشرات الأداء الرئيسية (KPIs) في الوقت الحقيقي.",
       "src": { "file": "datascience-f07", "page": 25 }
     },
     {
@@ -686,9 +876,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "recall",
-      "q": "يساعد الحكم البشري عند ارتفاع مبيعات منتج ما في تحديد ما إذا كانت هذه المبيعات مستدامة أم مجرد ____ .",
-      "answers": ["توجه مؤقت", "ترند مؤقت", "temporary trend", "اتجاه مؤقت"],
-      "explain": "تذكر الشريحة 23 مثال المبيعات المرتفعة حيث يميز الحكم البشري بين المبيعات المستدامة (sustainable) والتوجه المؤقت (temporary trend).",
+      "q": "When a product's sales increase, human judgment helps determine whether the sales are sustainable or just a ____.",
+      "qAr": "يساعد الحكم البشري عند ارتفاع مبيعات منتج ما في تحديد ما إذا كانت هذه المبيعات مستدامة أم مجرد ____ .",
+      "answers": ["temporary trend", "short-term trend", "trend"],
+      "explain": "Slide 23 cites the rising sales example where human judgment distinguishes sustainable sales from a temporary trend.",
+      "explainAr": "تذكر الشريحة 23 مثال المبيعات المرتفعة حيث يميز الحكم البشري بين المبيعات المستدامة (sustainable) والتوجه المؤقت (temporary trend).",
       "src": { "file": "datascience-f07", "page": 23 }
     },
     {
@@ -696,15 +888,17 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "طابقي كل مثال من أمثلة المحاضرة 12 بالمفهوم الذي يوضحه:",
+      "q": "Match each example from Lecture 12 with the concept it illustrates:",
+      "qAr": "طابقي كل مثال من أمثلة المحاضرة 12 بالمفهوم الذي يوضحه:",
       "pairs": [
-        { "left": "توصيات الموقع مقابل البائع البشري", "right": "حدود البيانات والحاجة للأسلوب الشخصي" },
-        { "left": "مغادرة العملاء (Churn) في شركة اتصالات", "right": "البشر في الحلقة لفهم الأسباب وتحديد الإجراء" },
-        { "left": "التعرف على الوجوه والبشرة الداكنة", "right": "مخاطر التمييز والممارسات غير الأخلاقية" },
-        { "left": "خرائط الحرارة ولوحات KPIs", "right": "تأثير التصوير البياني الفعّال" },
-        { "left": "عرض الرؤى بـ Technical Jargon", "right": "سوء التواصل وعدم فهم أصحاب المصلحة للتوصيات" }
+        { "left": "Website recommendations vs. human salesperson", "right": "Limitations of data and the need for a personalized approach" },
+        { "left": "Customer churn in a telecom company", "right": "Humans in the loop to understand causes and decide actions" },
+        { "left": "Facial recognition and darker skin tones", "right": "Risks of discrimination and unethical practices" },
+        { "left": "Heat maps and KPI dashboards", "right": "Impact of effective data visualization" },
+        { "left": "Presenting insights using technical jargon", "right": "Miscommunication and stakeholders failing to understand recommendations" }
       ],
-      "explain": "يربط هذا التمرين الأمثلة الواقعية في المحاضرة 12 بمفاهيمها الأساسية.",
+      "explain": "This exercise links the real-world examples in Lecture 12 to their core concepts.",
+      "explainAr": "يربط هذا التمرين الأمثلة الواقعية في المحاضرة 12 بمفاهيمها الأساسية.",
       "src": { "file": "datascience-f28", "page": 12 }
     },
     {
@@ -712,14 +906,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "رتّبي تسلسل أثر سوء التواصل في علم البيانات كما ورد في الشريحة 27:",
+      "q": "Order the sequence of the impact of miscommunication in data science as presented on Slide 27:",
+      "qAr": "رتّبي تسلسل أثر سوء التواصل في علم البيانات كما ورد في الشريحة 27:",
       "items": [
-        "حدوث سوء تواصل (مثل تعليمات غير واضحة أو مصطلحات تقنية بدون سياق)",
-        "إساءة تفسير الرؤى أو تجاهلها من قبل أصحاب المصلحة",
-        "اتخاذ قرارات سيئة (Poor decision-making)",
-        "عواقب وخيمة مثل الخسائر المالية أو فقدان الفرص"
+        "Miscommunication occurs (e.g., unclear instructions or technical jargon without context)",
+        "Insights are misinterpreted or ignored by stakeholders",
+        "Poor decision-making",
+        "Severe consequences such as financial losses or missed opportunities"
       ],
-      "explain": "يوضح التسلسل كيف يؤدي غياب التواصل المناسب إلى سوء فهم الرؤى ثم قرارات خاطئة وخسائر مالية أو فرص ضائعة.",
+      "explain": "The sequence shows how lack of proper communication leads to misunderstood insights, poor decisions, and financial losses or missed opportunities.",
+      "explainAr": "يوضح التسلسل كيف يؤدي غياب التواصل المناسب إلى سوء فهم الرؤى ثم قرارات خاطئة وخسائر مالية أو فرص ضائعة.",
       "src": [
         { "file": "datascience-f07", "page": 27 },
         { "file": "datascience-f28", "page": 10 }
@@ -730,10 +926,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "applied",
-      "q": "اشرحي التحدي الأكبر في تنقيب البيانات عن الأفراد المتعلق بالتوازن بين البيانات والخصوصية، واذكري أثر مراعاة العوامل البشرية على جودة القرارات.",
-      "answer": "يتمثل التحدي في الموازنة بين الحاجة للبيانات والحفاظ على الخصوصية؛ فجمع بيانات كثيرة جدًا قد يكون تطفليًا (invasive) ويؤدي لعواقب غير مقصودة، بينما جمع بيانات قليلة جدًا يحد من فائدة التحليل. وتضمن مراعاة العوامل البشرية أن تكون القرارات عادلة (fair) وأخلاقية (ethical) وفعّالة (effective).",
-      "keywords": ["التوازن", "تطفلي", "invasive", "محدود", "عادلة", "أخلاقية", "فعالة"],
-      "explain": "تجمع الشريحة 21 بين تحدي التوازن في جمع البيانات وبين النتيجة الثلاثية لمراعاة العوامل البشرية.",
+      "q": "Explain the main challenge in mining data about individuals regarding balancing data and privacy, and state how considering human factors affects decision quality.",
+      "qAr": "اشرحي التحدي الأكبر في تنقيب البيانات عن الأفراد المتعلق بالتوازن بين البيانات والخصوصية، واذكري أثر مراعاة العوامل البشرية على جودة القرارات.",
+      "answer": "The challenge is balancing the need for data with preserving privacy: collecting too much data can be invasive and cause unintended consequences, while collecting too little data limits the usefulness of the analysis. Considering human factors ensures that decisions are fair, ethical, and effective.",
+      "answerAr": "يتمثل التحدي في الموازنة بين الحاجة للبيانات والحفاظ على الخصوصية؛ فجمع بيانات كثيرة جدًا قد يكون تطفليًا (invasive) ويؤدي لعواقب غير مقصودة، بينما جمع بيانات قليلة جدًا يحد من فائدة التحليل. وتضمن مراعاة العوامل البشرية أن تكون القرارات عادلة (fair) وأخلاقية (ethical) وفعّالة (effective).",
+      "keywords": ["balance", "invasive", "limited", "fair", "ethical", "effective"],
+      "explain": "Slide 21 combines the data-collection balance challenge with the threefold outcome of incorporating human factors.",
+      "explainAr": "تجمع الشريحة 21 بين تحدي التوازن في جمع البيانات وبين النتيجة الثلاثية لمراعاة العوامل البشرية.",
       "src": { "file": "datascience-f07", "page": 21 }
     }
   ]

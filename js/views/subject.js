@@ -18,7 +18,7 @@ export function renderSubject(container, subjectId) {
   const total = (s.lessons || []).length;
   const done = (s.lessons || []).filter((l) => prog[lessonKey(s.id, l.id)]?.completed).length;
   const pct = total ? Math.round((done / total) * 100) : 0;
-  const isEn = s.lang === 'en';
+  const isEn = s.lang === 'en' || !!s.bilingual;
   const showAr = isEn && !!store.data.settings?.enTranslate;
 
   const unitsHtml = (s.units || [])

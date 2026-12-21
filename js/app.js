@@ -41,7 +41,7 @@ function renderShell(activeRoute, currentSubject) {
   const d = store.data;
   const collapsed = !!d.settings?.sidebarCollapsed;
   const dark = document.documentElement.dataset.theme === 'dark';
-  const isEnSubj = currentSubject?.lang === 'en';
+  const isEnSubj = currentSubject?.lang === 'en' || !!currentSubject?.bilingual || activeRoute === 'exams' || activeRoute === 'review';
   const enTr = !!d.settings?.enTranslate;
 
   const navLink = (href, ic, label, isActive, extra = '') =>

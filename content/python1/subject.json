@@ -1,10 +1,12 @@
 {
   "id": "python1",
-  "title": "برمجة بايثون 1",
+  "title": "برمجة بايثون 1 — Python 1",
   "lang": "ar",
+  "bilingual": true,
   "icon": "code",
   "color": "#6366f1",
-  "description": "مقرر CS1011 — البرمجة بلغة بايثون: من أساسيات التفكير الحاسوبي والمتغيرات والتحكم في التدفق والحلقات والدوال، إلى هياكل البيانات (القوائم والصفوف والمجموعات والقواميس) والتعامل مع الملفات ومكتبتي NumPy وPandas.",
+  "description": "CS1011 — Python Programming: from computational thinking, variables, control flow, loops, and functions to data structures (lists, tuples, sets, dictionaries), file handling, and NumPy & Pandas libraries.",
+  "descriptionAr": "مقرر CS1011 — البرمجة بلغة بايثون: من أساسيات التفكير الحاسوبي والمتغيرات والتحكم في التدفق والحلقات والدوال، إلى هياكل البيانات (القوائم والصفوف والمجموعات والقواميس) والتعامل مع الملفات ومكتبتي NumPy وPandas.",
   "driveFolder": "برمجة بايثون 1",
   "sources": [
     {
@@ -137,17 +139,20 @@
   "units": [
     {
       "id": "u1",
-      "title": "الوحدة 1: أساسيات البرمجة والتحكم في التدفق",
+      "title": "Unit 1: Programming Fundamentals & Control Flow",
+      "ar": "الوحدة 1: أساسيات البرمجة والتحكم في التدفق",
       "lessons": ["l01", "l02", "l03"]
     },
     {
       "id": "u2",
-      "title": "الوحدة 2: الدوال وهياكل البيانات",
+      "title": "Unit 2: Functions & Data Structures",
+      "ar": "الوحدة 2: الدوال وهياكل البيانات",
       "lessons": ["l04", "l05", "l06", "l07"]
     },
     {
       "id": "u3",
-      "title": "الوحدة 3: الملفات ومكتبات تحليل البيانات",
+      "title": "Unit 3: Files & Data Analysis Libraries",
+      "ar": "الوحدة 3: الملفات ومكتبات تحليل البيانات",
       "lessons": ["l08", "l09", "l10"]
     }
   ],
@@ -155,81 +160,91 @@
     {
       "id": "l01",
       "unitId": "u1",
-      "title": "مقدمة علوم الحاسب والبرمجة",
+      "title": "Lecture 1: Introduction to Computer Science & Programming",
+      "ar": "مقدمة علوم الحاسب والبرمجة",
       "minutes": 35,
-      "summary": "التفكير الحاسوبي، مراحل تطوير البرمجيات، بايثون ومكوناتها، العمليات الرياضية، المتغيرات وأنواع البيانات، والإدخال والإخراج.",
+      "summary": "Computational thinking, software development lifecycle, Python basics and components, arithmetic operations, variables and data types, and input/output.",
       "status": "ready"
     },
     {
       "id": "l02",
       "unitId": "u1",
-      "title": "المتغيرات وأنواع البيانات والتحكم في التدفق",
+      "title": "Lecture 2: Variables, Data Types & Control Flow",
+      "ar": "المتغيرات وأنواع البيانات والتحكم في التدفق",
       "minutes": 35,
-      "summary": "العمليات المركبة، السلاسل النصية والفهرسة والتقطيع، عوامل المقارنة والمنطق، والجمل الشرطية if / elif / else.",
+      "summary": "Compound assignment operators, strings, indexing and slicing, comparison and logical operators, and conditional statements (if / elif / else).",
       "status": "ready"
     },
     {
       "id": "l03",
       "unitId": "u1",
-      "title": "الحلقات التكرارية",
+      "title": "Lecture 3: Loops & Iteration",
+      "ar": "الحلقات التكرارية",
       "minutes": 35,
-      "summary": "حلقات while وfor، الدالة range()، جمل التحكم break وcontinue، والحلقات المتداخلة.",
+      "summary": "while and for loops, the range() function, loop control statements (break and continue), and nested loops.",
       "status": "ready"
     },
     {
       "id": "l04",
       "unitId": "u2",
-      "title": "الدوال Functions",
+      "title": "Lecture 4: Functions",
+      "ar": "الدوال Functions",
       "minutes": 35,
-      "summary": "تعريف واستدعاء الدوال، المعاملات والوسائط (*args و**kwargs)، جملة return، نطاق المتغيرات (local وglobal)، والاستدعاء الذاتي (Recursion).",
+      "summary": "Defining and calling functions, parameters and arguments (*args and **kwargs), return statements, variable scope (local vs. global), and recursion.",
       "status": "ready"
     },
     {
       "id": "l05",
       "unitId": "u2",
-      "title": "القوائم Lists",
+      "title": "Lecture 5: Lists",
+      "ar": "القوائم Lists",
       "minutes": 35,
-      "summary": "إنشاء القوائم وفهرستها وتقطيعها، تعديل عناصرها ودوالها المدمجة، التكرار عليها، والقوائم المتداخلة.",
+      "summary": "Creating, indexing, and slicing lists, modifying elements and built-in list methods, iterating over lists, and nested lists.",
       "status": "ready"
     },
     {
       "id": "l06",
       "unitId": "u2",
-      "title": "الصفوف والمجموعات Tuples & Sets",
+      "title": "Lecture 6: Tuples & Sets",
+      "ar": "الصفوف والمجموعات Tuples & Sets",
       "minutes": 35,
-      "summary": "الصفوف غير القابلة للتعديل (Tuples) وعملياتها وفك التعبئة، والمجموعات (Sets) وعملياتها الرياضية والمقارنة مع القوائم.",
+      "summary": "Immutable tuples, tuple operations and unpacking, sets and mathematical set operations, and comparison with lists.",
       "status": "ready"
     },
     {
       "id": "l07",
       "unitId": "u2",
-      "title": "القواميس Dictionaries",
+      "title": "Lecture 7: Dictionaries",
+      "ar": "القواميس Dictionaries",
       "minutes": 35,
-      "summary": "بنية أزواج المفتاح والقيمة، الوصول والتعديل والحذف، دوال القواميس، التكرار عليها، والقواميس المتداخلة.",
+      "summary": "Key-value pair structure, accessing, modifying, and deleting entries, dictionary methods, iterating over dictionaries, and nested dictionaries.",
       "status": "ready"
     },
     {
       "id": "l08",
       "unitId": "u3",
-      "title": "التعامل مع الملفات Working with Files",
+      "title": "Lecture 8: Working with Files",
+      "ar": "التعامل مع الملفات Working with Files",
       "minutes": 35,
-      "summary": "أنواع الملفات، فتح الملفات وأوضاعها، القراءة والكتابة والإلحاق، جملة with، ومعالجة الاستثناءات الأساسية.",
+      "summary": "File types, opening files and file modes, reading, writing, and appending, the with statement, and basic exception handling.",
       "status": "ready"
     },
     {
       "id": "l09",
       "unitId": "u3",
-      "title": "مكتبة NumPy",
+      "title": "Lecture 9: NumPy Library",
+      "ar": "مكتبة NumPy",
       "minutes": 55,
-      "summary": "مصفوفات ndarray، الأبعاد والخصائص (ndim وshape وdtype)، الإنشاء وتغيير الشكل، الفهرسة والتقطيع (View مقابل Copy)، العمليات المتجهة، وقواعد البث Broadcasting.",
+      "summary": "ndarray arrays, dimensions and attributes (ndim, shape, dtype), array creation and reshaping, indexing and slicing (View vs. Copy), vectorized operations, and Broadcasting rules.",
       "status": "ready"
     },
     {
       "id": "l10",
       "unitId": "u3",
-      "title": "مكتبة Pandas",
+      "title": "Lecture 10: Pandas Library",
+      "ar": "مكتبة Pandas",
       "minutes": 65,
-      "summary": "بنيتا Series وDataFrame، الفهرسة بـ loc وiloc والفلترة، قراءة وتصدير CSV، معالجة القيم المفقودة وتعديل الجداول، والإحصاء الوصفي.",
+      "summary": "Series and DataFrame structures, loc and iloc indexing and filtering, reading and exporting CSV files, handling missing values and modifying tables, and descriptive statistics.",
       "status": "ready"
     }
   ],

@@ -100,7 +100,8 @@ export async function renderLesson(container, subjectId, lessonId, initialTab = 
   const idx = allL.findIndex((x) => x.id === lessonId);
   const prevL = idx > 0 ? allL[idx - 1] : null;
   const nextL = idx >= 0 && idx < allL.length - 1 ? allL[idx + 1] : null;
-  const showAr = s.lang === 'en' && !!store.data.settings?.enTranslate;
+  const isEnContent = s.lang === 'en' || !!s.bilingual;
+  const showAr = isEnContent && !!store.data.settings?.enTranslate;
   let tab = initialTab || 'lesson';
   const cleanups = [];
 
@@ -130,7 +131,7 @@ export async function renderLesson(container, subjectId, lessonId, initialTab = 
       ];
 
       bodyHtml = `<div class="lesson-layout">
-        <article class="lesson-article prose">
+        <article class="lesson-article prose ${isEnContent ? 'en-content' : ''}">
           ${L.intro?.length ? `<section class="lesson-section" id="sec-intro"><div class="card">
             <div class="lesson-block-title" style="color:var(--primary)">${icon('sparkles')} ${t('intro')}</div>
             ${L.intro.map((b) => renderBlock(b, s, showAr, lk)).join('')}
@@ -200,7 +201,7 @@ export async function renderLesson(container, subjectId, lessonId, initialTab = 
     } else if (tab === 'quiz') {
       bodyHtml = `<div id="lesson-quiz-host"></div>`;
     } else if (tab === 'glossary') {
-      bodyHtml = `<div class="grid grid-2">${(L.glossary || [])
+      bodyHtml = `<div class="grid grid-2 ${isEnContent ? 'en-content' : ''}">${(L.glossary || [])
         .map(
           (g) => `<div class="card">
           <div style="font-weight:700;color:var(--primary);margin-bottom:6px">${fmt(g.term)} ${renderSrc(g.src, s)}</div>

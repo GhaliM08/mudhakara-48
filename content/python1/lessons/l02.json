@@ -1,11 +1,13 @@
 {
   "id": "l02",
   "subjectId": "python1",
-  "title": "المتغيرات وأنواع البيانات والتحكم في التدفق",
+  "title": "Variables, Data Types, and Control Flow",
+  "ar": "المتغيرات وأنواع البيانات والتحكم في التدفق",
   "intro": [
     {
       "type": "p",
-      "text": "تغطي المحاضرة الثانية أربعة محاور مترابطة: **المتغيرات والإسناد واصطلاحات التسمية (`Variables, assignment, and naming conventions`)**، **العمليات الحسابية وأولوية تنفيذها (`Arithmetic operations and precedence`)**، **عوامل المقارنة والمنطق (`Comparison & Logical operators`)**، و**الجمل الشرطية للتحكم في التدفق (`Conditional statements: if, elif, else`)**.",
+      "text": "Lecture 2 covers four interconnected topics: **Variables, assignment, and naming conventions**, **Arithmetic operations and precedence**, **Comparison & Logical operators**, and **Conditional statements (`if`, `elif`, `else`)** for control flow.",
+      "ar": "تغطي المحاضرة الثانية أربعة محاور مترابطة: **المتغيرات والإسناد واصطلاحات التسمية (`Variables, assignment, and naming conventions`)**، **العمليات الحسابية وأولوية تنفيذها (`Arithmetic operations and precedence`)**، **عوامل المقارنة والمنطق (`Comparison & Logical operators`)**، و**الجمل الشرطية للتحكم في التدفق (`Conditional statements: if, elif, else`)**.",
       "src": [
         { "file": "python1-f10", "page": 1 },
         { "file": "python1-f04", "page": 1 }
@@ -13,7 +15,8 @@
     },
     {
       "type": "p",
-      "text": "**التحكم في التدفق (`Control Flow`)** يعني التحكم في المسار الذي يسلكه البرنامج وأي الأسطر تُنفَّذ بناءً على شروط معينة، بدلًا من تنفيذ جميع الأسطر بالتسلسل دائمًا.",
+      "text": "**Control Flow** means controlling the path a program takes and which lines are executed based on specific conditions, rather than always executing every line sequentially.",
+      "ar": "**التحكم في التدفق (`Control Flow`)** يعني التحكم في المسار الذي يسلكه البرنامج وأي الأسطر تُنفَّذ بناءً على شروط معينة، بدلًا من تنفيذ جميع الأسطر بالتسلسل دائمًا.",
       "src": [
         { "file": "python1-f10", "page": "1-2" },
         { "file": "python1-f04", "page": 2 }
@@ -23,12 +26,14 @@
   "sections": [
     {
       "id": "s1",
-      "title": "المتغيرات والأسماء التذكيرية (Mnemonic Variable Names)",
+      "title": "Variables and Mnemonic Variable Names",
+      "ar": "المتغيرات والأسماء التذكيرية (Mnemonic Variable Names)",
       "blocks": [
         {
           "type": "def",
-          "term": "المتغير (Variable)",
-          "text": "مكان مسمّى في الذاكرة يستطيع المبرمج أن يخزّن فيه بيانات ويسترجعها لاحقًا باستخدام اسم المتغير، ويختار المبرمج أسماء المتغيرات، ويمكن تغيير محتوى المتغير في جملة لاحقة (فيُستبدل المحتوى القديم بالجديد).",
+          "term": "Variable",
+          "text": "A named place in memory where a programmer can store data and later retrieve it using the variable name. The programmer chooses variable names, and a variable's contents can be changed in a later statement (replacing the old content with the new value).",
+          "ar": "مكان مسمّى في الذاكرة يستطيع المبرمج أن يخزّن فيه بيانات ويسترجعها لاحقًا باستخدام اسم المتغير، ويختار المبرمج أسماء المتغيرات، ويمكن تغيير محتوى المتغير في جملة لاحقة (فيُستبدل المحتوى القديم بالجديد).",
           "src": [
             { "file": "python1-f10", "page": "2-3" },
             { "file": "python1-f04", "page": 1 }
@@ -36,16 +41,21 @@
         },
         {
           "type": "example",
-          "title": "تحديث قيمة متغير في الذاكرة",
+          "title": "Updating a Variable's Value in Memory",
           "code": "x = 12.2\ny = 14\nx = 100\nprint(x, y)",
           "lang": "python",
           "output": "100 14",
-          "explain": "في البداية خزّن `x` القيمة `12.2`، ثم عند تنفيذ `x = 100` تُمحى القيمة القديمة تمامًا ويحمل `x` آخر قيمة أُسندت إليه فقط، بينما يبقى `y` كما هو `14`.",
+          "explain": "Initially `x` stores `12.2`, then when `x = 100` runs, the old value is completely overwritten and `x` holds only the most recently assigned value, while `y` remains `14`.",
+          "explainAr": "في البداية خزّن `x` القيمة `12.2`، ثم عند تنفيذ `x = 100` تُمحى القيمة القديمة تمامًا ويحمل `x` آخر قيمة أُسندت إليه فقط، بينما يبقى `y` كما هو `14`.",
           "src": { "file": "python1-f10", "page": "3-4" }
         },
         {
           "type": "list",
           "items": [
+            "**Mandatory Variable Naming Rules**: Must start with a letter or `_`, consist only of letters, digits, and `_`, are case-sensitive (`spam ≠ Spam ≠ SPAM`), and cannot be a reserved keyword.",
+            "**Mnemonic Variable Names**: The word `mnemonic` means \"memory aid\". It is a **Best Practice** rather than a mandatory rule: we choose variable names that describe their contents such as `hours`, `rate`, and `pay` instead of cryptic names."
+          ],
+          "itemsAr": [
             "**قواعد تسمية المتغيرات الإلزامية (`Rules`)**: يجب أن يبدأ بحرف أو `_`، ويتكون فقط من حروف وأرقام و`_`، وحساس لحالة الأحرف (`spam ≠ Spam ≠ SPAM`)، ولا يكون كلمة محجوزة.",
             "**الأسماء التذكيرية (`Mnemonic Variable Names`)**: كلمة `mnemonic` تعني «مُعين على التذكر (`memory aid`)». وهي من **أفضل الممارسات (`Best Practice`)** وليست قاعدة إلزامية؛ حيث نسمي المتغيرات بأسماء تعبر عن محتواها مثل `hours`, `rate`, `pay` بدلًا من أسماء مبهمة."
           ],
@@ -56,11 +66,12 @@
         },
         {
           "type": "example",
-          "title": "مقارنة كود بأسماء مبهمة مقابل أسماء تذكيرية (Mnemonic)",
+          "title": "Comparing Cryptic Names vs. Mnemonic Variable Names",
           "code": "# أسماء مبهمة\nx1q3z9ocd = 35.0\nx1q3z9afd = 12.50\nx1q3p9afd = x1q3z9ocd * x1q3z9afd\nprint(x1q3p9afd)\n\n# أسماء تذكيرية (Mnemonic)\nhours = 35.0\nrate = 12.50\npay = hours * rate\nprint(pay)",
           "lang": "python",
           "output": "437.5\n437.5",
-          "explain": "الكودان متطابقان تمامًا بالنسبة للحاسوب ويعطيان نفس الناتج `437.5`، لكن الكود الثاني أسهل بكثير للفهم والصيانة وتجنب الأخطاء البشرية.",
+          "explain": "Both snippets are completely identical to the computer and produce the same result `437.5`, but the second snippet is far easier for humans to understand, maintain, and debug.",
+          "explainAr": "الكودان متطابقان تمامًا بالنسبة للحاسوب ويعطيان نفس الناتج `437.5`، لكن الكود الثاني أسهل بكثير للفهم والصيانة وتجنب الأخطاء البشرية.",
           "src": { "file": "python1-f10", "page": "5-6" }
         }
       ],
@@ -70,15 +81,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ماذا تعني كلمة `Mnemonic` عند تسمية المتغيرات؟",
-          "options": ["اسم قصير جدًا من حرف واحد", "اسم يعبر عن محتوى المتغير ليساعد على التذكر", "اسم بأحرف كبيرة بالكامل", "كلمة محجوزة في بايثون"],
+          "q": "What does the word `Mnemonic` mean when naming variables?",
+          "qAr": "ماذا تعني كلمة `Mnemonic` عند تسمية المتغيرات؟",
+          "options": ["A very short single-letter name", "A name that describes the variable's content to serve as a memory aid", "A name written in all uppercase letters", "A reserved keyword in Python"],
+          "optionsAr": ["اسم قصير جدًا من حرف واحد", "اسم يعبر عن محتوى المتغير ليساعد على التذكر", "اسم بأحرف كبيرة بالكامل", "كلمة محجوزة في بايثون"],
           "answer": 1,
           "whyWrong": {
-            "0": "الأسماء المختصرة المبهمة مثل `x` ليست تذكيرية.",
-            "2": "الأحرف الكبيرة بالكامل هي أسلوب الثوابت (`Constants`).",
-            "3": "الكلمات المحجوزة ممنوعة كأسماء متغيرات."
+            "0": "Cryptic short names like `x` are not mnemonic.",
+            "2": "All-uppercase letters are the naming convention for `Constants`.",
+            "3": "Reserved keywords are disallowed as variable names."
           },
-          "explain": "`Mnemonic` تعني مُعين على التذكر (`memory aid`)، وهي أفضل ممارسة لاختيار أسماء متغيرات تصف محتواها.",
+          "explain": "`Mnemonic` means a \"memory aid\" and is a best practice for choosing variable names that describe their contents.",
+          "explainAr": "`Mnemonic` تعني مُعين على التذكر (`memory aid`)، وهي أفضل ممارسة لاختيار أسماء متغيرات تصف محتواها.",
           "src": { "file": "python1-f10", "page": 31 }
         },
         {
@@ -86,25 +100,30 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "استخدام الأسماء التذكيرية (`Mnemonic Names`) قاعدة إلزامية في بايثون، وإذا لم تتبعها يتوقف البرنامج عن العمل.",
+          "q": "Using `Mnemonic Names` is a mandatory rule in Python; if you do not follow it, the program will fail to run.",
+          "qAr": "استخدام الأسماء التذكيرية (`Mnemonic Names`) قاعدة إلزامية في بايثون، وإذا لم تتبعها يتوقف البرنامج عن العمل.",
           "answer": false,
-          "whyWrong": "الأسماء التذكيرية من أفضل الممارسات (`Best Practice`) لتسهيل القراءة على البشر فقط، والحاسوب ينفذ الكود حتى لو كانت الأسماء مبهمة طالما التزمت بقواعد التسمية.",
-          "explain": "الأسماء التذكيرية ليست قاعدة إلزامية بل أفضل ممارسة (`Best Practice`).",
+          "whyWrong": "Mnemonic names are a `Best Practice` for human readability only; the computer executes the code even with cryptic names as long as they follow the naming rules.",
+          "explain": "Mnemonic names are not a mandatory rule; they are a `Best Practice`.",
+          "explainAr": "الأسماء التذكيرية ليست قاعدة إلزامية بل أفضل ممارسة (`Best Practice`).",
           "src": { "file": "python1-f10", "page": "5, 31" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "عوامل المقارنة والمنطق وأولوية العمليات (Precedence)",
+      "title": "Comparison & Logical Operators and Operator Precedence",
+      "ar": "عوامل المقارنة والمنطق وأولوية العمليات (Precedence)",
       "blocks": [
         {
           "type": "h",
-          "text": "عوامل المقارنة (Comparison Operators)"
+          "text": "Comparison Operators",
+          "ar": "عوامل المقارنة (Comparison Operators)"
         },
         {
           "type": "p",
-          "text": "تقارن عوامل المقارنة بين قيمتين وتُرجع دائمًا قيمة منطقية (`True` أو `False`).",
+          "text": "Comparison operators compare two values and always return a boolean value (`True` or `False`).",
+          "ar": "تقارن عوامل المقارنة بين قيمتين وتُرجع دائمًا قيمة منطقية (`True` أو `False`).",
           "src": [
             { "file": "python1-f10", "page": 8 },
             { "file": "python1-f04", "page": 1 }
@@ -112,9 +131,17 @@
         },
         {
           "type": "table",
-          "caption": "عوامل المقارنة الستة في بايثون",
-          "headers": ["العامل", "المعنى", "مثال", "النتيجة الصحيحة"],
+          "caption": "The Six Comparison Operators in Python",
+          "headers": ["Operator", "Meaning", "Example", "Correct Result"],
           "rows": [
+            ["`>`", "Greater than", "`5 > 1`", "`True`"],
+            ["`<`", "Less than", "`5 < 2`", "`False`"],
+            ["`==`", "Equal", "`5 == 1`", "`False`"],
+            ["`!=`", "Not Equal", "`4 != 10`", "`True`"],
+            ["`>=`", "Greater than or equal to", "`5 >= 6`", "`False` (and `5 >= 5` gives `True`)"],
+            ["`<=`", "Less than or equal to", "`5 <= 6`", "`True`"]
+          ],
+          "rowsAr": [
             ["`>`", "أكبر من", "`5 > 1`", "`True`"],
             ["`<`", "أصغر من", "`5 < 2`", "`False`"],
             ["`==`", "يساوي (`Equal`)", "`5 == 1`", "`False`"],
@@ -127,19 +154,27 @@
         {
           "type": "note",
           "variant": "warning",
-          "title": "تنبيه مهم حول = و == وخطأ الشريحة 9",
-          "text": "1) علامة `=` واحدة هي **إسناد (`Assignment`)** مثل `x = 5`، أما `==` فهي **مقارنة مساواة** مثل `x == 5`.\n2) انتبه: ورد خطأ مطبعي في الشريحة 9 بكتابة `5 == 1 → true`، والصحيح قطعًا هو `False` لأن 5 لا تساوي 1.",
+          "title": "Important Warning About = vs. == and Slide 9 Typo",
+          "text": "1) A single `=` is **Assignment** (e.g., `x = 5`), whereas `==` is an **equality comparison** (e.g., `x == 5`).\n2) Watch out: Slide 9 contains a typo writing `5 == 1 → true`; the correct result is definitely `False` because 5 does not equal 1.",
+          "ar": "1) علامة `=` واحدة هي **إسناد (`Assignment`)** مثل `x = 5`، أما `==` فهي **مقارنة مساواة** مثل `x == 5`.\n2) انتبه: ورد خطأ مطبعي في الشريحة 9 بكتابة `5 == 1 → true`، والصحيح قطعًا هو `False` لأن 5 لا تساوي 1.",
           "src": { "file": "python1-f10", "page": "8-9" }
         },
         {
           "type": "h",
-          "text": "العوامل المنطقية (Logical Operators) وجدول الحقيقة"
+          "text": "Logical Operators and Truth Table",
+          "ar": "العوامل المنطقية (Logical Operators) وجدول الحقيقة"
         },
         {
           "type": "table",
-          "caption": "جدول الحقيقة (Truth Table) للعوامل and و or و not",
+          "caption": "Truth Table for and, or, and not",
           "headers": ["A", "B", "`A and B`", "`A or B`", "`not A`"],
           "rows": [
+            ["`True`", "`True`", "`True`", "`True`", "`False`"],
+            ["`True`", "`False`", "`False`", "`True`", "`False`"],
+            ["`False`", "`True`", "`False`", "`True`", "`True`"],
+            ["`False`", "`False`", "`False`", "`False`", "`True`"]
+          ],
+          "rowsAr": [
             ["`True`", "`True`", "`True`", "`True`", "`False`"],
             ["`True`", "`False`", "`False`", "`True`", "`False`"],
             ["`False`", "`True`", "`False`", "`True`", "`True`"],
@@ -152,38 +187,81 @@
         },
         {
           "type": "example",
-          "title": "مثال شامل يجمع العمليات الحسابية والمنطقية والمقارنة",
+          "title": "Comprehensive Example Combining Arithmetic, Logical, and Comparison Operations",
           "code": "x = 15\ny = 4\nz = x - y\n# arithmetic\nprint(z)\nprint(\"x % y = \", x % y)\nprint(\"x ** y = \", x ** y)\n# logical\nprint((5 == 1) and (43 > 4))\n# comparison\nprint(4 != 10)",
           "lang": "python",
           "output": "11\nx % y =  3\nx ** y =  50625\nFalse\nTrue",
-          "explain": "`15 - 4 = 11`، و`15 % 4 = 3`، و`15 ** 4 = 50625`. وفي المنطقي: `(5 == 1)` هي `False` و`(43 > 4)` هي `True`، و`False and True` تعطي `False`. وفي المقارنة: `4 != 10` تعطي `True`.",
+          "explain": "`15 - 4 = 11`, `15 % 4 = 3`, and `15 ** 4 = 50625`. For the logical expression: `(5 == 1)` is `False` and `(43 > 4)` is `True`, so `False and True` evaluates to `False`. For the comparison: `4 != 10` evaluates to `True`.",
+          "explainAr": "`15 - 4 = 11`، و`15 % 4 = 3`، و`15 ** 4 = 50625`. وفي المنطقي: `(5 == 1)` هي `False` و`(43 > 4)` هي `True`، و`False and True` تعطي `False`. وفي المقارنة: `4 != 10` تعطي `True`.",
           "src": { "file": "python1-f10", "page": "11-12" }
         },
         {
           "type": "h",
-          "text": "أولوية تنفيذ العمليات (Order of Operations / Precedence)"
+          "text": "Order of Operations / Precedence",
+          "ar": "أولوية تنفيذ العمليات (Order of Operations / Precedence)"
         },
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "ترتيب أولوية العمليات من الأعلى إلى الأدنى (High → Low)",
+          "title": "Operator Precedence from Highest to Lowest (High → Low)",
+          "titleAr": "ترتيب أولوية العمليات من الأعلى إلى الأدنى (High → Low)",
           "steps": [
-            { "label": "1. الأقواس ( )", "detail": "تُحسب أولًا دائمًا قبل أي عملية أخرى." },
-            { "label": "2. الأس **", "detail": "يأتي مباشرة بعد الأقواس." },
-            { "label": "3. الضرب والقسمة والباقي * / %", "detail": "في نفس المستوى؛ وعند اجتماعها تُنفذ من اليسار إلى اليمين." },
-            { "label": "4. الجمع والطرح + -", "detail": "في نفس المستوى؛ تُنفذ من اليسار إلى اليمين." },
-            { "label": "5. عوامل المقارنة < > <= >= != ==", "detail": "تُنفذ بعد الانتهاء من جميع العمليات الحسابية." },
-            { "label": "6. النفي not", "detail": "أعلى أولوية بين العوامل المنطقية." },
-            { "label": "7. العطف and", "detail": "أعلى أولوية من or وأقل من not." },
-            { "label": "8. الفصل or", "detail": "أدنى أولوية في الجدول." }
+            {
+              "label": "1. Parentheses ( )",
+              "detail": "Always evaluated first before any other operation.",
+              "ar": "الأقواس ( ): تُحسب أولًا دائمًا قبل أي عملية أخرى."
+            },
+            {
+              "label": "2. Exponentiation **",
+              "detail": "Comes immediately after parentheses.",
+              "ar": "الأس **: يأتي مباشرة بعد الأقواس."
+            },
+            {
+              "label": "3. Multiplication, Division, Modulus * / %",
+              "detail": "Same precedence level; evaluated left to right when combined.",
+              "ar": "الضرب والقسمة والباقي * / %: في نفس المستوى؛ وعند اجتماعها تُنفذ من اليسار إلى اليمين."
+            },
+            {
+              "label": "4. Addition and Subtraction + -",
+              "detail": "Same precedence level; evaluated left to right.",
+              "ar": "الجمع والطرح + -: في نفس المستوى؛ تُنفذ من اليسار إلى اليمين."
+            },
+            {
+              "label": "5. Comparison Operators < > <= >= != ==",
+              "detail": "Evaluated after all arithmetic operations finish.",
+              "ar": "عوامل المقارنة < > <= >= != ==: تُنفذ بعد الانتهاء من جميع العمليات الحسابية."
+            },
+            {
+              "label": "6. Logical Negation not",
+              "detail": "Highest precedence among logical operators.",
+              "ar": "النفي not: أعلى أولوية بين العوامل المنطقية."
+            },
+            {
+              "label": "7. Logical Conjunction and",
+              "detail": "Higher precedence than or and lower than not.",
+              "ar": "العطف and: أعلى أولوية من or وأقل من not."
+            },
+            {
+              "label": "8. Logical Disjunction or",
+              "detail": "Lowest precedence in the table.",
+              "ar": "الفصل or: أدنى أولوية في الجدول."
+            }
           ],
           "src": { "file": "python1-f10", "page": "13-14, 29" }
         },
         {
           "type": "table",
-          "caption": "أمثلة محلولة على أولوية العمليات من الشريحة 13",
-          "headers": ["التعبير", "الخطوات", "الناتج"],
+          "caption": "Solved Precedence Examples from Slide 13",
+          "headers": ["Expression", "Steps", "Result"],
           "rows": [
+            ["`16 - 2 * 5 / 2 + 1`", "`2*5=10` → `10/2=5.0` → `16-5.0=11.0` → `11.0+1=12.0`", "`12.0` (`12` on slide)"],
+            ["`10 * 5 + 2 / (8 + 2)`", "`(8+2)=10` → `10*5=50` → `2/10=0.2` → `50+0.2`", "`50.2`"],
+            ["`45 % 10 / 2`", "`45%10=5` (left to right) → `5/2=2.5`", "`2.5`"],
+            ["`10 - 4 * 2`", "`4*2=8` → `10-8=2`", "`2`"],
+            ["`(10 - 4) * 2`", "`(10-4)=6` → `6*2=12`", "`12`"],
+            ["`(12 + 0) - 4 > 2 * 3 / 4`", "`12-4=8` and `6/4=1.5` → `8 > 1.5`", "`True`"]
+          ],
+          "rowsAr": [
             ["`16 - 2 * 5 / 2 + 1`", "`2*5=10` ← `10/2=5.0` ← `16-5.0=11.0` ← `11.0+1=12.0`", "`12.0` (في الشريحة `12`)"],
             ["`10 * 5 + 2 / (8 + 2)`", "`(8+2)=10` ← `10*5=50` ← `2/10=0.2` ← `50+0.2`", "`50.2`"],
             ["`45 % 10 / 2`", "`45%10=5` (من اليسار لليمين) ← `5/2=2.5`", "`2.5`"],
@@ -200,15 +278,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "ما ناتج التعبير `45 % 10 / 2` في بايثون؟",
+          "q": "What is the result of the expression `45 % 10 / 2` in Python?",
+          "qAr": "ما ناتج التعبير `45 % 10 / 2` في بايثون؟",
           "options": ["22.5", "2.5", "4.5", "5"],
+          "optionsAr": ["22.5", "2.5", "4.5", "5"],
           "answer": 1,
           "whyWrong": {
-            "0": "لا نبدأ بـ `10 / 2` أولًا؛ بل من اليسار لليمين.",
-            "2": "`45 % 10` تساوي `5` وليس `9`.",
-            "3": "`5` هي ناتج `45 % 10` قبل القسمة على `2`."
+            "0": "We do not evaluate `10 / 2` first; operators of equal precedence run left to right.",
+            "2": "`45 % 10` equals `5`, not `9`.",
+            "3": "`5` is only the result of `45 % 10` before dividing by `2`."
           },
-          "explain": "العاملان `%` و`/` في نفس مستوى الأولوية فتُنفذ من اليسار إلى اليمين: `45 % 10 = 5` ثم `5 / 2 = 2.5`.",
+          "explain": "The operators `%` and `/` have the same precedence and are evaluated left to right: `45 % 10 = 5`, then `5 / 2 = 2.5`.",
+          "explainAr": "العاملان `%` و`/` في نفس مستوى الأولوية فتُنفذ من اليسار إلى اليمين: `45 % 10 = 5` ثم `5 / 2 = 2.5`.",
           "src": { "file": "python1-f10", "page": 30 }
         },
         {
@@ -216,27 +297,32 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "ما ناتج `not (3 > 2)`؟",
-          "options": ["True", "False", "خطأ SyntaxError", "3"],
+          "q": "What is the result of `not (3 > 2)`?",
+          "qAr": "ما ناتج `not (3 > 2)`؟",
+          "options": ["True", "False", "SyntaxError", "3"],
+          "optionsAr": ["True", "False", "خطأ SyntaxError", "3"],
           "answer": 1,
           "whyWrong": {
-            "0": "`3 > 2` تعطي `True` لكن `not` تعكسها إلى `False`.",
-            "2": "الصيغة صحيحة تمامًا في بايثون.",
-            "3": "العامل `not` يرجع قيمة منطقية."
+            "0": "`3 > 2` evaluates to `True`, but `not` flips it to `False`.",
+            "2": "The syntax is completely valid in Python.",
+            "3": "The `not` operator returns a boolean value."
           },
-          "explain": "`3 > 2` قيمتها `True`، وعند تطبيق `not` تنعكس إلى `False`.",
+          "explain": "`3 > 2` is `True`, and applying `not` negates it to `False`.",
+          "explainAr": "`3 > 2` قيمتها `True`، وعند تطبيق `not` تنعكس إلى `False`.",
           "src": { "file": "python1-f10", "page": 31 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "القرارات والجمل الشرطية: if و else و الإزاحة (Indentation)",
+      "title": "Decisions, Conditional Statements (`if` / `else`), and Indentation",
+      "ar": "القرارات والجمل الشرطية: if و else و الإزاحة (Indentation)",
       "blocks": [
         {
           "type": "def",
-          "term": "جمل القرار / الجمل الشرطية (Decision / Conditional Statements)",
-          "text": "تتيح تشغيل جزء معين من الكود أو جزء آخر بناءً على نتيجة اختبار شرط محدد (`True` أو `False`). وتشمل في بايثون: `if` و`else` و`elif`.",
+          "term": "Decision / Conditional Statements",
+          "text": "Statements that allow running one block of code or another based on testing a specific condition (`True` or `False`). In Python, they include `if`, `else`, and `elif`.",
+          "ar": "تتيح تشغيل جزء معين من الكود أو جزء آخر بناءً على نتيجة اختبار شرط محدد (`True` أو `False`). وتشمل في بايثون: `if` و`else` و`elif`.",
           "src": [
             { "file": "python1-f10", "page": 15 },
             { "file": "python1-f04", "page": 2 }
@@ -245,6 +331,12 @@
         {
           "type": "list",
           "items": [
+            "**`if` statement**: Executes the indented code inside it **only** when the condition is `True`; if `False`, it skips it and continues the program.",
+            "**Colon `:`**: Mandatory at the end of `if`, `elif`, and `else` lines; omitting it causes a `SyntaxError`.",
+            "**Indentation**: Leading whitespace (typically 4 spaces or a `Tab`) is not cosmetic — it is how Python defines which lines belong to `if`/`elif`/`else`, and omitting it raises an `IndentationError`.",
+            "**Flowchart**: A **Diamond (`◇`)** represents a condition/decision (with `true` and `false` branches), and a **Rectangle (`▭`)** represents statements/operations."
+          ],
+          "itemsAr": [
             "**جملة `if`**: تنفّذ الكود بداخلها **فقط** إذا كان الشرط `True`، وإذا كان `False` تتجاهله وتكمل البرنامج.",
             "**النقطتان `:`**: إلزاميتان في نهاية سطر `if` و`elif` و`else`، ونسيانهما يسبب `SyntaxError`.",
             "**الإزاحة (`Indentation`)**: المسافات في بداية السطر (عادة 4 مسافات أو `Tab`) ليست للتجميل بل هي الطريقة التي يحدد بها بايثون الأسطر التابعة لـ `if`/`elif`/`else`، ونسيانها يسبب `IndentationError`.",
@@ -254,18 +346,20 @@
         },
         {
           "type": "example",
-          "title": "تطبيق if ثم تطويره بـ else ثم شرط مركّب بـ or",
+          "title": "Using if, Extending with else, and Compound Conditions with or",
           "code": "day = input(\"Enter the day: \")\nif (day == \"thu\") or (day == \"fri\") or (day == \"sat\"):\n    print(\"have a nice weekend\")\nelse:\n    print(\"have a nice day\")",
           "lang": "python",
           "output": "Enter the day: fri\nhave a nice weekend",
-          "explain": "في `if + else` يُنفَّذ أحد الفرعين دائمًا ولا يمكن تنفيذ كليهما معًا. عند إدخال `fri` تصبح العبارة `False or True or False` نتيجتها `True` فيُنفّذ فرع `if`. وعند إدخال `tue` أو نص عشوائي `werret` تكون النتيجة `False` فيُنفّذ فرع `else`.",
+          "explain": "In `if + else`, exactly one branch executes — never both. Entering `fri` evaluates to `False or True or False`, which is `True`, running the `if` branch. Entering `tue` or random text like `werret` evaluates to `False`, running the `else` branch.",
+          "explainAr": "في `if + else` يُنفَّذ أحد الفرعين دائمًا ولا يمكن تنفيذ كليهما معًا. عند إدخال `fri` تصبح العبارة `False or True or False` نتيجتها `True` فيُنفّذ فرع `if`. وعند إدخال `tue` أو نص عشوائي `werret` تكون النتيجة `False` فيُنفّذ فرع `else`.",
           "src": { "file": "python1-f10", "page": "18-23" }
         },
         {
           "type": "note",
           "variant": "exam",
-          "title": "أخطاء شائعة جدًا في if و else",
-          "text": "1) **جملة `else:` لا تأخذ شرطًا أبدًا**؛ كتابة `else day == \"sun\":` خطأ برمجي (`SyntaxError`).\n2) **المقارنة النصية حساسة لحالة الأحرف**: `\"Thu\" != \"thu\"`.\n3) **لا تكتب `if day == \"thu\" or \"fri\":`** لأن بايثون يفسّر `\"fri\"` كقيمة صحيحة (`True`) دائمًا! الصحيح تكرار `day ==` مع كل قيمة: `if (day == \"thu\") or (day == \"fri\"):`.",
+          "title": "Very Common Mistakes with if and else",
+          "text": "1) **`else:` never takes a condition**; writing `else day == \"sun\":` is a `SyntaxError`.\n2) **String comparisons are case-sensitive**: `\"Thu\" != \"thu\"`.\n3) **Never write `if day == \"thu\" or \"fri\":`** because Python treats the non-empty string `\"fri\"` as always `True`! Always repeat `day ==` for each value: `if (day == \"thu\") or (day == \"fri\"):`.",
+          "ar": "1) **جملة `else:` لا تأخذ شرطًا أبدًا**؛ كتابة `else day == \"sun\":` خطأ برمجي (`SyntaxError`).\n2) **المقارنة النصية حساسة لحالة الأحرف**: `\"Thu\" != \"thu\"`.\n3) **لا تكتب `if day == \"thu\" or \"fri\":`** لأن بايثون يفسّر `\"fri\"` كقيمة صحيحة (`True`) دائمًا! الصحيح تكرار `day ==` مع كل قيمة: `if (day == \"thu\") or (day == \"fri\"):`.",
           "src": { "file": "python1-f10", "page": "19-20, 23, 30" }
         }
       ],
@@ -275,15 +369,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي جملة شرطية في بايثون **لا** تأخذ شرطًا بعدها أبدًا؟",
-          "options": ["if", "elif", "else", "جميعها تأخذ شرطًا"],
+          "q": "Which conditional statement in Python **never** takes a condition after it?",
+          "qAr": "أي جملة شرطية في بايثون **لا** تأخذ شرطًا بعدها أبدًا؟",
+          "options": ["if", "elif", "else", "All of them take a condition"],
+          "optionsAr": ["if", "elif", "else", "جميعها تأخذ شرطًا"],
           "answer": 2,
           "whyWrong": {
-            "0": "`if` تتطلب شرطًا دائمًا.",
-            "1": "`elif` تتطلب شرطًا دائمًا.",
-            "3": "`else` تمثل الحالة الافتراضية دون شرط."
+            "0": "`if` always requires a condition.",
+            "1": "`elif` always requires a condition.",
+            "3": "`else` represents the default fallback case without a condition."
           },
-          "explain": "تُكتب `else:` وحدها دون أي شرط لأنها تُنفّذ تلقائيًا عندما تكون كل الشروط السابقة `False`.",
+          "explain": "`else:` is written alone with no condition because it runs automatically whenever all preceding conditions are `False`.",
+          "explainAr": "تُكتب `else:` وحدها دون أي شرط لأنها تُنفّذ تلقائيًا عندما تكون كل الشروط السابقة `False`.",
           "src": { "file": "python1-f10", "page": 31 }
         },
         {
@@ -291,21 +388,25 @@
           "type": "tf",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "الإزاحة (`Indentation`) في بايثون اختيارية وتُستخدم لتحسين شكل الكود فقط.",
+          "q": "`Indentation` in Python is optional and used only to make code look neat.",
+          "qAr": "الإزاحة (`Indentation`) في بايثون اختيارية وتُستخدم لتحسين شكل الكود فقط.",
           "answer": false,
-          "whyWrong": "الإزاحة إلزامية في بايثون لتحديد الكتل البرمجية التابعة لـ `if`/`elif`/`else`، وتركها يسبب `IndentationError`.",
-          "explain": "تحدد الإزاحة أي الأسطر تقع داخل الكتلة الشرطية وأيها خارجها.",
+          "whyWrong": "Indentation is mandatory in Python to define the code blocks belonging to `if`/`elif`/`else`, and omitting it raises an `IndentationError`.",
+          "explain": "Indentation determines which lines belong inside the conditional block and which are outside it.",
+          "explainAr": "تحدد الإزاحة أي الأسطر تقع داخل الكتلة الشرطية وأيها خارجها.",
           "src": { "file": "python1-f10", "page": "16, 32" }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "الجملة الشرطية المتعددة elif وترتيب الشروط",
+      "title": "Multi-Way Conditionals (`elif`) and Condition Ordering",
+      "ar": "الجملة الشرطية المتعددة elif وترتيب الشروط",
       "blocks": [
         {
           "type": "p",
-          "text": "تُستخدم **`elif`** (اختصارًا لـ `else if`) لتنفيذ إجراءات مختلفة بناءً على أكثر من شرطين. يفحص بايثون الشروط **بالترتيب من الأعلى إلى الأسفل**، و**ينفّذ أول شرط قيمته `True` فقط** ثم يقفز إلى نهاية الهيكل متجاهلًا باقي الشروط، وإذا كانت كل الشروط `False` يُنفّذ فرع `else` الافتراضي (وهو اختياري).",
+          "text": "**`elif`** (short for `else if`) is used to perform different actions based on more than two conditions. Python checks conditions **in order from top to bottom**, executes **only the first condition that is `True`**, and then jumps to the end of the structure skipping the remaining conditions. If all conditions are `False`, the default `else` branch runs (which is optional).",
+          "ar": "تُستخدم **`elif`** (اختصارًا لـ `else if`) لتنفيذ إجراءات مختلفة بناءً على أكثر من شرطين. يفحص بايثون الشروط **بالترتيب من الأعلى إلى الأسفل**، و**ينفّذ أول شرط قيمته `True` فقط** ثم يقفز إلى نهاية الهيكل متجاهلًا باقي الشروط، وإذا كانت كل الشروط `False` يُنفّذ فرع `else` الافتراضي (وهو اختياري).",
           "src": [
             { "file": "python1-f10", "page": "24-26" },
             { "file": "python1-f04", "page": 2 }
@@ -314,22 +415,24 @@
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة بين هياكل القرار الثلاثة في بايثون",
-          "columns": ["if وحدها", "if + else", "if + elif + else"],
+          "title": "Comparison of the Three Decision Structures in Python",
+          "titleAr": "مقارنة بين هياكل القرار الثلاثة في بايثون",
+          "columns": ["if alone", "if + else", "if + elif + else"],
           "rows": [
-            { "label": "عدد الحالات", "cells": ["حالة واحدة", "حالتان", "3 حالات أو أكثر"] },
-            { "label": "عند فشل الشرط", "cells": ["لا يُنفّذ شيء", "يُنفّذ فرع else", "يُفحص الشرط التالي ثم else"] },
-            { "label": "وجود شرط", "cells": ["if تأخذ شرطًا", "else لا تأخذ شرطًا", "elif تأخذ شرطًا وelse لا تأخذ"] }
+            { "label": "Number of cases", "cells": ["1 case", "2 cases", "3 or more cases"] },
+            { "label": "When condition is False", "cells": ["Nothing executes", "The else branch executes", "Next condition is checked, then else"] },
+            { "label": "Condition required", "cells": ["if takes a condition", "else takes no condition", "elif takes a condition; else takes none"] }
           ],
           "src": { "file": "python1-f10", "page": "29-30" }
         },
         {
           "type": "example",
-          "title": "برنامج تحويل درجة الطالب إلى تقدير حرفي (A+ إلى F)",
+          "title": "Program Converting a Student's Score to a Letter Grade (A+ to F)",
           "code": "score = float(input(\"enter the score: \"))\nif score >= 95:\n    letter = \"A+\"\nelif score >= 90:\n    letter = \"A\"\nelif score >= 85:\n    letter = \"B+\"\nelif score >= 80:\n    letter = \"B\"\nelif score >= 75:\n    letter = \"C+\"\nelif score >= 70:\n    letter = \"C\"\nelif score >= 65:\n    letter = \"D+\"\nelif score >= 60:\n    letter = \"D\"\nelse:\n    letter = \"F\"\nprint(\"the letter grade is: \", letter)",
           "lang": "python",
           "output": "enter the score: 82\nthe letter grade is:  B",
-          "explain": "عند إدخال `82`: يفشل `>= 95` و`>= 90` و`>= 85`، ثم يتحقق `82 >= 80` فتصبح `letter = \"B\"` ويقفز بايثون مباشرة إلى سطر `print()` (غير المُزاح) دون فحص الشروط التالية.",
+          "explain": "When `82` is entered: `>= 95`, `>= 90`, and `>= 85` fail; then `82 >= 80` succeeds, setting `letter = \"B\"`, and Python jumps directly to the unindented `print()` statement without checking the remaining conditions.",
+          "explainAr": "عند إدخال `82`: يفشل `>= 95` و`>= 90` و`>= 85`، ثم يتحقق `82 >= 80` فتصبح `letter = \"B\"` ويقفز بايثون مباشرة إلى سطر `print()` (غير المُزاح) دون فحص الشروط التالية.",
           "src": [
             { "file": "python1-f10", "page": "27-28" },
             { "file": "python1-f04", "page": 2 }
@@ -338,8 +441,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "لماذا ترتيب شروط elif من الأعلى للأدنى إلزامي منطقيًا؟",
-          "text": "لو عكست الشروط وبدأت بـ `if score >= 60: letter = \"D\"` فإن الطالب الحاصل على `99` سيحصل على `D` لأن أول شرط يتحقق (`99 >= 60`) سيُوقف الفحص فورًا! هذا خطأ منطقي (`Logic Error`) يعمل فيه البرنامج بلا رسالة خطأ لكن بنتيجة خاطئة.",
+          "title": "Why Ordering elif Conditions from Highest to Lowest Is Logically Mandatory",
+          "text": "If you reversed the conditions and started with `if score >= 60: letter = \"D\"`, a student scoring `99` would receive `D` because the very first condition (`99 >= 60`) succeeds and stops further checks! This is a **Logic Error** where the program runs without an error message but produces the wrong result.",
+          "ar": "لو عكست الشروط وبدأت بـ `if score >= 60: letter = \"D\"` فإن الطالب الحاصل على `99` سيحصل على `D` لأن أول شرط يتحقق (`99 >= 60`) سيُوقف الفحص فورًا! هذا خطأ منطقي (`Logic Error`) يعمل فيه البرنامج بلا رسالة خطأ لكن بنتيجة خاطئة.",
           "src": { "file": "python1-f10", "page": 28 }
         }
       ],
@@ -349,15 +453,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "في برنامج التقديرات السابق، ما التقدير المطبوع إذا أدخل المستخدم `59.9`؟",
-          "options": ["D", "D+", "F", "لا يُطبع شيء"],
+          "q": "In the grade conversion program above, what letter grade is printed if the user enters `59.9`?",
+          "qAr": "في برنامج التقديرات السابق، ما التقدير المطبوع إذا أدخل المستخدم `59.9`؟",
+          "options": ["D", "D+", "F", "Nothing is printed"],
+          "optionsAr": ["D", "D+", "F", "لا يُطبع شيء"],
           "answer": 2,
           "whyWrong": {
-            "0": "`59.9 >= 60` قيمتها `False`.",
-            "1": "`59.9 >= 65` قيمتها `False`.",
-            "3": "لوجود فرع `else` تُسند القيمة `F` وتُطبع."
+            "0": "`59.9 >= 60` is `False`.",
+            "1": "`59.9 >= 65` is `False`.",
+            "3": "Because there is an `else` branch, `F` is assigned and printed."
           },
-          "explain": "تفشل جميع الشروط من `>= 95` حتى `>= 60`، فينفذ فرع `else` وتصبح النتيجة `F`.",
+          "explain": "All conditions from `>= 95` down to `>= 60` fail, so the `else` branch runs and assigns `F`.",
+          "explainAr": "تفشل جميع الشروط من `>= 95` حتى `>= 60`، فينفذ فرع `else` وتصبح النتيجة `F`.",
           "src": { "file": "python1-f10", "page": 28 }
         },
         {
@@ -365,10 +472,12 @@
           "type": "tf",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "في هيكل `if + elif + else`، إذا تحققت عدة شروط معًا فإن بايثون ينفذ جميع الفروع المتحققة.",
+          "q": "In an `if + elif + else` structure, if multiple conditions are true, Python executes all matching branches.",
+          "qAr": "في هيكل `if + elif + else`، إذا تحققت عدة شروط معًا فإن بايثون ينفذ جميع الفروع المتحققة.",
           "answer": false,
-          "whyWrong": "ينفّذ بايثون **أول فرع يتحقق شرطه فقط** ثم يتجاهل بقية الفروع في الهيكل.",
-          "explain": "في سلسلة `if / elif / else` يُنفَّذ فرع واحد على الأكثر وهو أول شرط قيمته `True`.",
+          "whyWrong": "Python executes **only the first branch whose condition is true** and skips all remaining branches in the structure.",
+          "explain": "In an `if / elif / else` chain, at most one branch executes — the first condition that evaluates to `True`.",
+          "explainAr": "في سلسلة `if / elif / else` يُنفَّذ فرع واحد على الأكثر وهو أول شرط قيمته `True`.",
           "src": { "file": "python1-f10", "page": "25, 32" }
         }
       ]
@@ -377,12 +486,18 @@
   "summary": [
     {
       "type": "p",
-      "text": "تنتقل المحاضرة الثانية بالبرنامج من التنفيذ الخطي الثابت إلى اتخاذ القرارات: نخزّن القيم في متغيرات بأسماء تذكيرية (`Mnemonic`)، ونحسب التعابير وفق جدول الأولوية (`Precedence`)، ونقارن ونربط الشروط بالعوامل المنطقية (`and`, `or`, `not`) لاتخاذ القرار عبر `if / elif / else`.",
+      "text": "Lecture 2 moves programs from fixed linear execution to decision-making: we store values in variables with `Mnemonic` names, evaluate expressions following operator `Precedence`, and compare and combine conditions using logical operators (`and`, `or`, `not`) to make decisions with `if / elif / else`.",
+      "ar": "تنتقل المحاضرة الثانية بالبرنامج من التنفيذ الخطي الثابت إلى اتخاذ القرارات: نخزّن القيم في متغيرات بأسماء تذكيرية (`Mnemonic`)، ونحسب التعابير وفق جدول الأولوية (`Precedence`)، ونقارن ونربط الشروط بالعوامل المنطقية (`and`, `or`, `not`) لاتخاذ القرار عبر `if / elif / else`.",
       "src": { "file": "python1-f10", "page": 29 }
     },
     {
       "type": "list",
       "items": [
+        "**Precedence (High → Low)**: `()` → `**` → `* / %` → `+ -` → `< > <= >= != ==` → `not` → `and` → `or`.",
+        "**`and`** is strict (`True` only if both sides are `True`), **`or`** is permissive (`False` only if both sides are `False`), and **`not`** flips the boolean value.",
+        "**Conditionals**: Both the colon `:` and `Indentation` are mandatory, `else:` takes no condition, and in `elif` chains only the first true condition executes."
+      ],
+      "itemsAr": [
         "**الأولوية من الأعلى للأدنى**: `()` ← `**` ← `* / %` ← `+ -` ← `< > <= >= != ==` ← `not` ← `and` ← `or`.",
         "**`and`** صارمة (`True` فقط إذا كان كلا الطرفين `True`)، و**`or`** متساهلة (`False` فقط إذا كان كلا الطرفين `False`)، و**`not`** تعكس القيمة.",
         "**الجمل الشرطية**: النقطتان `:` والإزاحة (`Indentation`) إلزاميتان، و`else:` بلا شرط، وفي `elif` يُنفَّذ أول شرط صحيح فقط."
@@ -391,22 +506,86 @@
     }
   ],
   "glossary": [
-    { "term": "Control Flow", "def": "التحكم في التدفق: تحديد مسار تنفيذ تعليمات البرنامج وأي الأسطر تُنفَّذ.", "src": { "file": "python1-f04", "page": 2 } },
-    { "term": "Mnemonic Name", "def": "اسم تذكيري للمتغير يعبر عن محتواه ليساعد على التذكر (أفضل ممارسة وليست قاعدة إلزامية).", "src": { "file": "python1-f10", "page": 29 } },
-    { "term": "Precedence", "def": "الأولوية: ترتيب تنفيذ العمليات الحسابية والمقارنة والمنطقية داخل التعبير.", "src": { "file": "python1-f10", "page": 29 } },
-    { "term": "Comparison Operator", "def": "عامل مقارنة بين قيمتين (`==`, `!=`, `<`, `>`, `<=`, `>=`) يُرجع `True` أو `False`.", "src": { "file": "python1-f10", "page": 29 } },
-    { "term": "Logical Operator", "def": "عامل منطقي (`and`, `or`, `not`) لربط الشروط أو عكسها.", "src": { "file": "python1-f10", "page": 29 } },
-    { "term": "Indentation", "def": "الإزاحة: المسافات البادئة التي تحدد الأسطر التابعة لجملة `if`/`elif`/`else` في بايثون.", "src": { "file": "python1-f10", "page": 29 } },
-    { "term": "Flowchart", "def": "المخطط الانسيابي: رسم يوضح مسار البرنامج؛ المعين `◇` للشرط والمستطيل `▭` للأوامر.", "src": { "file": "python1-f10", "page": 29 } },
-    { "term": "Logic Error", "def": "خطأ منطقي: يعمل البرنامج دون رسالة خطأ لكنه يعطي نتيجة غير صحيحة (مثل عكس ترتيب `elif`).", "src": { "file": "python1-f10", "page": 28 } }
+    {
+      "term": "Control Flow",
+      "def": "Controlling the execution path of a program and which lines are executed.",
+      "ar": "التحكم في التدفق: تحديد مسار تنفيذ تعليمات البرنامج وأي الأسطر تُنفَّذ.",
+      "src": { "file": "python1-f04", "page": 2 }
+    },
+    {
+      "term": "Mnemonic Name",
+      "def": "A descriptive variable name that serves as a memory aid (a best practice, not a mandatory rule).",
+      "ar": "اسم تذكيري للمتغير يعبر عن محتواه ليساعد على التذكر (أفضل ممارسة وليست قاعدة إلزامية).",
+      "src": { "file": "python1-f10", "page": 29 }
+    },
+    {
+      "term": "Precedence",
+      "def": "The order in which arithmetic, comparison, and logical operations are evaluated inside an expression.",
+      "ar": "الأولوية: ترتيب تنفيذ العمليات الحسابية والمقارنة والمنطقية داخل التعبير.",
+      "src": { "file": "python1-f10", "page": 29 }
+    },
+    {
+      "term": "Comparison Operator",
+      "def": "An operator that compares two values (`==`, `!=`, `<`, `>`, `<=`, `>=`) and returns `True` or `False`.",
+      "ar": "عامل مقارنة بين قيمتين (`==`, `!=`, `<`, `>`, `<=`, `>=`) يُرجع `True` أو `False`.",
+      "src": { "file": "python1-f10", "page": 29 }
+    },
+    {
+      "term": "Logical Operator",
+      "def": "An operator (`and`, `or`, `not`) used to combine or negate conditions.",
+      "ar": "عامل منطقي (`and`, `or`, `not`) لربط الشروط أو عكسها.",
+      "src": { "file": "python1-f10", "page": 29 }
+    },
+    {
+      "term": "Indentation",
+      "def": "Leading spaces that define which lines belong to an `if`/`elif`/`else` block in Python.",
+      "ar": "الإزاحة: المسافات البادئة التي تحدد الأسطر التابعة لجملة `if`/`elif`/`else` في بايثون.",
+      "src": { "file": "python1-f10", "page": 29 }
+    },
+    {
+      "term": "Flowchart",
+      "def": "A diagram illustrating program flow; a diamond `◇` represents a condition and a rectangle `▭` represents statements.",
+      "ar": "المخطط الانسيابي: رسم يوضح مسار البرنامج؛ المعين `◇` للشرط والمستطيل `▭` للأوامر.",
+      "src": { "file": "python1-f10", "page": 29 }
+    },
+    {
+      "term": "Logic Error",
+      "def": "An error where the program runs without crashing or raising an error message but produces an incorrect result (e.g., reversing `elif` order).",
+      "ar": "خطأ منطقي: يعمل البرنامج دون رسالة خطأ لكنه يعطي نتيجة غير صحيحة (مثل عكس ترتيب `elif`).",
+      "src": { "file": "python1-f10", "page": 28 }
+    }
   ],
   "dontForget": [
-    { "text": "علامة `=` للإسناد، أما `==` فهي للمقارنة، ولا يجوز استخدام `=` داخل شرط `if`.", "src": { "file": "python1-f10", "page": 30 } },
-    { "text": "العوامل في نفس مستوى الأولوية مثل `* / %` أو `+ -` تُنفّذ من **اليسار إلى اليمين**.", "src": { "file": "python1-f10", "page": "14, 30" } },
-    { "text": "لا تنسَ النقطتين `:` بعد `if` و`elif` و`else` ولا تنسَ الإزاحة (`Indentation`) داخلها.", "src": { "file": "python1-f10", "page": 30 } },
-    { "text": "جملة `else:` لا تأخذ شرطًا أبدًا، ووجودها اختياري في نهاية سلسلة `elif`.", "src": { "file": "python1-f10", "page": "25, 30" } },
-    { "text": "عند المقارنة بعدة قيم مع `or` كرّر `day ==` مع كل قيمة؛ لا تكتب `day == \"thu\" or \"fri\"`.", "src": { "file": "python1-f10", "page": 30 } },
-    { "text": "في سلسلة `elif` للدرجات يجب ترتيب الشروط من الأعلى إلى الأدنى؛ لأن أول شرط متحقق يُوقف الفحص.", "src": { "file": "python1-f10", "page": "28, 30" } }
+    {
+      "text": "`=` is for assignment, whereas `==` is for comparison; never use `=` inside an `if` condition.",
+      "ar": "علامة `=` للإسناد، أما `==` فهي للمقارنة، ولا يجوز استخدام `=` داخل شرط `if`.",
+      "src": { "file": "python1-f10", "page": 30 }
+    },
+    {
+      "text": "Operators at the same precedence level (like `* / %` or `+ -`) are evaluated from **left to right**.",
+      "ar": "العوامل في نفس مستوى الأولوية مثل `* / %` أو `+ -` تُنفّذ من **اليسار إلى اليمين**.",
+      "src": { "file": "python1-f10", "page": "14, 30" }
+    },
+    {
+      "text": "Never forget the colon `:` after `if`, `elif`, and `else`, nor the `Indentation` inside them.",
+      "ar": "لا تنسَ النقطتين `:` بعد `if` و`elif` و`else` ولا تنسَ الإزاحة (`Indentation`) داخلها.",
+      "src": { "file": "python1-f10", "page": 30 }
+    },
+    {
+      "text": "`else:` never takes a condition, and including it at the end of an `elif` chain is optional.",
+      "ar": "جملة `else:` لا تأخذ شرطًا أبدًا، ووجودها اختياري في نهاية سلسلة `elif`.",
+      "src": { "file": "python1-f10", "page": "25, 30" }
+    },
+    {
+      "text": "When comparing against multiple values with `or`, repeat `day ==` for every value; never write `day == \"thu\" or \"fri\"`.",
+      "ar": "عند المقارنة بعدة قيم مع `or` كرّر `day ==` مع كل قيمة؛ لا تكتب `day == \"thu\" or \"fri\"`.",
+      "src": { "file": "python1-f10", "page": 30 }
+    },
+    {
+      "text": "In a grading `elif` chain, conditions must be ordered from highest to lowest because the first true condition stops checking.",
+      "ar": "في سلسلة `elif` للدرجات يجب ترتيب الشروط من الأعلى إلى الأدنى؛ لأن أول شرط متحقق يُوقف الفحص.",
+      "src": { "file": "python1-f10", "page": "28, 30" }
+    }
   ],
   "questions": [
     {
@@ -414,15 +593,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "applied",
-      "q": "ما ناتج التعبير `10 - 4 * 2` في بايثون؟",
+      "q": "What is the result of `10 - 4 * 2` in Python?",
+      "qAr": "ما ناتج التعبير `10 - 4 * 2` في بايثون؟",
       "options": ["12", "2", "8", "6"],
+      "optionsAr": ["12", "2", "8", "6"],
       "answer": 1,
       "whyWrong": {
-        "0": "الناتج 12 يحدث فقط عند وجود أقواس `(10 - 4) * 2`.",
-        "2": "`8` هو ناتج `4 * 2` فقط قبل الطرح من `10`.",
-        "3": "`6` هو ناتج `10 - 4` فقط."
+        "0": "12 only occurs with parentheses: `(10 - 4) * 2`.",
+        "2": "`8` is only the result of `4 * 2` before subtracting from `10`.",
+        "3": "`6` is only the result of `10 - 4`."
       },
-      "explain": "للضرب أولوية أعلى من الطرح، لذا يُحسب `4 * 2 = 8` أولًا ثم `10 - 8 = 2`.",
+      "explain": "Multiplication has higher precedence than subtraction, so `4 * 2 = 8` is computed first, then `10 - 8 = 2`.",
+      "explainAr": "للضرب أولوية أعلى من الطرح، لذا يُحسب `4 * 2 = 8` أولًا ثم `10 - 8 = 2`.",
       "src": { "file": "python1-f10", "page": 30 }
     },
     {
@@ -430,15 +612,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "applied",
-      "q": "ما ناتج التعبير `(10 - 4) * 2`؟",
+      "q": "What is the result of `(10 - 4) * 2`?",
+      "qAr": "ما ناتج التعبير `(10 - 4) * 2`؟",
       "options": ["12", "2", "16", "6"],
+      "optionsAr": ["12", "2", "16", "6"],
       "answer": 0,
       "whyWrong": {
-        "1": "الأقواس تغيّر الأولوية فتُنفذ عملية الطرح قبل الضرب.",
-        "2": "حساب خاطئ للعملية.",
-        "3": "`6` هو ناتج القوس فقط قبل الضرب في 2."
+        "1": "Parentheses change the precedence so subtraction runs before multiplication.",
+        "2": "Incorrect arithmetic calculation.",
+        "3": "`6` is only the value inside the parentheses before multiplying by 2."
       },
-      "explain": "الأقواس لها أعلى أولوية: `(10 - 4) = 6` ثم `6 * 2 = 12`.",
+      "explain": "Parentheses have the highest precedence: `(10 - 4) = 6`, then `6 * 2 = 12`.",
+      "explainAr": "الأقواس لها أعلى أولوية: `(10 - 4) = 6` ثم `6 * 2 = 12`.",
       "src": { "file": "python1-f10", "page": 30 }
     },
     {
@@ -446,15 +631,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "أي العوامل التالية له الأولوية الأعلى بين الخيارات؟",
+      "q": "Which of the following operators has the highest precedence?",
+      "qAr": "أي العوامل التالية له الأولوية الأعلى بين الخيارات؟",
       "options": ["*", "+", "**", "and"],
+      "optionsAr": ["*", "+", "**", "and"],
       "answer": 2,
       "whyWrong": {
-        "0": "الضرب `*` يأتي بعد الأس `**`.",
-        "1": "الجمع `+` أقل أولوية من الضرب والأس.",
-        "3": "العامل المنطقي `and` في المراتب الأخيرة."
+        "0": "Multiplication `*` comes after exponentiation `**`.",
+        "1": "Addition `+` has lower precedence than multiplication and exponentiation.",
+        "3": "The logical operator `and` is near the bottom of the precedence table."
       },
-      "explain": "بعد الأقواس `()`، يأتي الأس `**` كأعلى عامل أولوية.",
+      "explain": "Right after parentheses `()`, exponentiation `**` has the highest operator precedence.",
+      "explainAr": "بعد الأقواس `()`، يأتي الأس `**` كأعلى عامل أولوية.",
       "src": { "file": "python1-f10", "page": "30-31" }
     },
     {
@@ -462,15 +650,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "ما نتيجة التعبير المنطقي `(5 != 1) or (9 >= 10)`؟",
-      "options": ["True", "False", "خطأ TypeError", "5"],
+      "q": "What is the result of the logical expression `(5 != 1) or (9 >= 10)`?",
+      "qAr": "ما نتيجة التعبير المنطقي `(5 != 1) or (9 >= 10)`؟",
+      "options": ["True", "False", "TypeError", "5"],
+      "optionsAr": ["True", "False", "خطأ TypeError", "5"],
       "answer": 0,
       "whyWrong": {
-        "1": "العامل `or` يعطي `True` بمجرد تحقق أحد الطرفين.",
-        "2": "المقارنتان صحيحتان وتنتجان قيمتين منطقيتين.",
-        "3": "النتيجة منطقية وليست رقمية."
+        "1": "The `or` operator returns `True` as soon as either side is true.",
+        "2": "Both comparisons are valid and produce boolean values.",
+        "3": "The result is a boolean, not a number."
       },
-      "explain": "`5 != 1` هي `True` و`9 >= 10` هي `False`، و`True or False` تعطي `True`.",
+      "explain": "`5 != 1` is `True` and `9 >= 10` is `False`, so `True or False` evaluates to `True`.",
+      "explainAr": "`5 != 1` هي `True` و`9 >= 10` هي `False`، و`True or False` تعطي `True`.",
       "src": { "file": "python1-f10", "page": 31 }
     },
     {
@@ -478,15 +669,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "متى تكون قيمة `A or B` تساوي `False`؟",
-      "options": ["إذا كانت إحداهما False", "إذا كانت كلتاهما False", "إذا كانت كلتاهما True", "أبدًا"],
+      "q": "When does `A or B` evaluate to `False`?",
+      "qAr": "متى تكون قيمة `A or B` تساوي `False`؟",
+      "options": ["When either one is False", "When both are False", "When both are True", "Never"],
+      "optionsAr": ["إذا كانت إحداهما False", "إذا كانت كلتاهما False", "إذا كانت كلتاهما True", "أبدًا"],
       "answer": 1,
       "whyWrong": {
-        "0": "إذا كانت إحداهما `True` فستكون النتيجة `True`.",
-        "2": "إذا كانت كلتاهما `True` فستكون النتيجة `True`.",
-        "3": "تكون `False` في حالة واحدة من جدول الحقيقة."
+        "0": "If the other operand is `True`, the result will be `True`.",
+        "2": "If both are `True`, the result is `True`.",
+        "3": "It is `False` in one row of the truth table."
       },
-      "explain": "وفق جدول الحقيقة، تكون `A or B` تساوي `False` فقط عندما تكون كل من `A` و`B` تساوي `False`.",
+      "explain": "According to the truth table, `A or B` is `False` only when both `A` and `B` are `False`.",
+      "explainAr": "وفق جدول الحقيقة، تكون `A or B` تساوي `False` فقط عندما تكون كل من `A` و`B` تساوي `False`.",
       "src": { "file": "python1-f10", "page": 31 }
     },
     {
@@ -494,15 +688,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ما الرمز الصحيح لمقارنة المساواة («يساوي») في بايثون؟",
+      "q": "What is the correct operator for checking equality (\"equal to\") in Python?",
+      "qAr": "ما الرمز الصحيح لمقارنة المساواة («يساوي») في بايثون؟",
       "options": ["=", "==", "===", "=>"],
+      "optionsAr": ["=", "==", "===", "=>"],
       "answer": 1,
       "whyWrong": {
-        "0": "`=` للإسناد وليس للمقارنة.",
-        "2": "لا يوجد عامل `===` في بايثون.",
-        "3": "صيغة غير صحيحة؛ الأكبر من أو يساوي تُكتب `>=`."
+        "0": "`=` is for assignment, not comparison.",
+        "2": "There is no `===` operator in Python.",
+        "3": "Invalid syntax; greater than or equal to is written `>=`."
       },
-      "explain": "تُستخدم `==` لمقارنة المساواة بين قيمتين، بينما `=` للإسناد.",
+      "explain": "`==` is used to compare two values for equality, whereas `=` is used for assignment.",
+      "explainAr": "تُستخدم `==` لمقارنة المساواة بين قيمتين، بينما `=` للإسناد.",
       "src": { "file": "python1-f10", "page": 31 }
     },
     {
@@ -510,15 +707,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "في المخطط الانسيابي (`Flowchart`)، ما الشكل الذي يمثل الشرط أو القرار (`condition`)؟",
-      "options": ["المستطيل", "المعيّن (Diamond)", "الدائرة", "السهم"],
+      "q": "In a `Flowchart`, which shape represents a `condition` or decision?",
+      "qAr": "في المخطط الانسيابي (`Flowchart`)، ما الشكل الذي يمثل الشرط أو القرار (`condition`)؟",
+      "options": ["Rectangle", "Diamond", "Circle", "Arrow"],
+      "optionsAr": ["المستطيل", "المعيّن (Diamond)", "الدائرة", "السهم"],
       "answer": 1,
       "whyWrong": {
-        "0": "المستطيل يمثل الأوامر والعمليات (`statements`).",
-        "2": "لم يُذكر كرمز للشرط في المحاضرة.",
-        "3": "السهم يمثل اتجاه سير البرنامج."
+        "0": "A rectangle represents `statements` / operations.",
+        "2": "Not mentioned as a condition symbol in the lecture.",
+        "3": "An arrow shows the direction of program flow."
       },
-      "explain": "المعيّن `◇` يمثل الشرط/القرار وله مخرجان `true` و`false`، والمستطيل `▭` يمثل الأوامر.",
+      "explain": "A diamond `◇` represents a condition/decision with `true` and `false` exits, while a rectangle `▭` represents statements.",
+      "explainAr": "المعيّن `◇` يمثل الشرط/القرار وله مخرجان `true` و`false`، والمستطيل `▭` يمثل الأوامر.",
       "src": { "file": "python1-f10", "page": "17, 31" }
     },
     {
@@ -526,10 +726,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "بعد تنفيذ السطرين `x = 12.2` ثم `x = 100`، يحتفظ المتغير `x` بالقيمتين معًا.",
+      "q": "After executing `x = 12.2` followed by `x = 100`, the variable `x` holds both values at the same time.",
+      "qAr": "بعد تنفيذ السطرين `x = 12.2` ثم `x = 100`، يحتفظ المتغير `x` بالقيمتين معًا.",
       "answer": false,
-      "whyWrong": "المتغير يحمل قيمة واحدة فقط في أي لحظة، والإسناد الجديد `x = 100` يستبدل القيمة القديمة `12.2` تمامًا.",
-      "explain": "تغيير محتوى المتغير يمحو القيمة السابقة ويحتفظ بآخر قيمة أُسندت إليه فقط.",
+      "whyWrong": "A variable holds only one value at any given time; the new assignment `x = 100` completely replaces the old value `12.2`.",
+      "explain": "Changing a variable's content overwrites the previous value and retains only the most recently assigned value.",
+      "explainAr": "تغيير محتوى المتغير يمحو القيمة السابقة ويحتفظ بآخر قيمة أُسندت إليه فقط.",
       "src": { "file": "python1-f10", "page": "3, 31" }
     },
     {
@@ -537,10 +739,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "أولوية العمليات الحسابية أعلى من أولوية عوامل المقارنة في بايثون.",
+      "q": "Arithmetic operations have higher precedence than comparison operators in Python.",
+      "qAr": "أولوية العمليات الحسابية أعلى من أولوية عوامل المقارنة في بايثون.",
       "answer": true,
-      "whyWrong": "تُحسب العمليات الحسابية أولًا ثم تُقارن النواتج بعوامل المقارنة.",
-      "explain": "في التعبير `(12 + 0) - 4 > 2 * 3 / 4` يُحسب الطرفان حسابيًا (`8` و`1.5`) أولًا ثم تُجرى المقارنة `8 > 1.5`.",
+      "whyWrong": "Arithmetic operations are evaluated first, and then their results are compared using comparison operators.",
+      "explain": "In `(12 + 0) - 4 > 2 * 3 / 4`, both sides are computed arithmetically (`8` and `1.5`) first, then `8 > 1.5` is compared.",
+      "explainAr": "في التعبير `(12 + 0) - 4 > 2 * 3 / 4` يُحسب الطرفان حسابيًا (`8` و`1.5`) أولًا ثم تُجرى المقارنة `8 > 1.5`.",
       "src": { "file": "python1-f10", "page": "13-14, 32" }
     },
     {
@@ -548,10 +752,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "في هيكل `if + elif` يكون وجود فرع `else` إلزاميًا دائمًا.",
+      "q": "In an `if + elif` structure, an `else` branch is always mandatory.",
+      "qAr": "في هيكل `if + elif` يكون وجود فرع `else` إلزاميًا دائمًا.",
       "answer": false,
-      "whyWrong": "فرع `else` اختياري؛ وإذا لم يوجد وفشلت كل الشروط ببساطة لا يُنفّذ أي فرع.",
-      "explain": "وجود `else` في نهاية سلسلة `elif` اختياري.",
+      "whyWrong": "The `else` branch is optional; if omitted and all conditions fail, simply no branch executes.",
+      "explain": "Including `else` at the end of an `elif` chain is optional.",
+      "explainAr": "وجود `else` في نهاية سلسلة `elif` اختياري.",
       "src": { "file": "python1-f10", "page": "25, 32" }
     },
     {
@@ -559,9 +765,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ناتج التعبير الحسابي `10 * 5 + 2 / (8 + 2)` هو ____.",
+      "q": "The result of the arithmetic expression `10 * 5 + 2 / (8 + 2)` is ____.",
+      "qAr": "ناتج التعبير الحسابي `10 * 5 + 2 / (8 + 2)` هو ____.",
       "answers": ["50.2"],
-      "explain": "الأقواس أولًا `(8 + 2) = 10`، ثم الضرب والقسمة `10 * 5 = 50` و`2 / 10 = 0.2`، وأخيرًا الجمع `50 + 0.2 = 50.2`.",
+      "explain": "Parentheses first `(8 + 2) = 10`, then multiplication and division `10 * 5 = 50` and `2 / 10 = 0.2`, and finally addition `50 + 0.2 = 50.2`.",
+      "explainAr": "الأقواس أولًا `(8 + 2) = 10`، ثم الضرب والقسمة `10 * 5 = 50` و`2 / 10 = 0.2`، وأخيرًا الجمع `50 + 0.2 = 50.2`.",
       "src": { "file": "python1-f10", "page": "13-14" }
     },
     {
@@ -569,14 +777,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق كل عامل أو مفهوم بدوره الصحيح:",
+      "q": "Match each operator or concept with its correct role:",
+      "qAr": "طابق كل عامل أو مفهوم بدوره الصحيح:",
       "pairs": [
-        { "left": "==", "right": "مقارنة المساواة بين قيمتين" },
-        { "left": "!=", "right": "مقارنة عدم المساواة" },
-        { "left": "and", "right": "يعطي True فقط إذا كان كلا الطرفين True" },
-        { "left": "Indentation", "right": "تحديد الأسطر التابعة للكتلة الشرطية" }
+        { "left": "==", "right": "Checks equality between two values" },
+        { "left": "!=", "right": "Checks inequality between two values" },
+        { "left": "and", "right": "Returns True only if both sides are True" },
+        { "left": "Indentation", "right": "Defines which lines belong to a conditional block" }
       ],
-      "explain": "هذه هي الأدوار الأساسية لعوامل المقارنة والمنطق والإزاحة في المحاضرة الثانية.",
+      "explain": "These are the core roles of comparison operators, logical operators, and indentation in Lecture 2.",
+      "explainAr": "هذه هي الأدوار الأساسية لعوامل المقارنة والمنطق والإزاحة في المحاضرة الثانية.",
       "src": { "file": "python1-f10", "page": 29 }
     },
     {
@@ -584,16 +794,18 @@
       "type": "order",
       "difficulty": 3,
       "skill": "recall",
-      "q": "رتّب مجموعات العوامل التالية حسب أولوية التنفيذ في بايثون من الأعلى إلى الأدنى:",
+      "q": "Order the following operator groups by their execution precedence in Python from highest to lowest:",
+      "qAr": "رتّب مجموعات العوامل التالية حسب أولوية التنفيذ في بايثون من الأعلى إلى الأدنى:",
       "items": [
-        "الأقواس ()",
-        "الأس **",
-        "الضرب والقسمة والباقي * / %",
-        "الجمع والطرح + -",
-        "عوامل المقارنة < > <= >= != ==",
-        "العوامل المنطقية (not ثم and ثم or)"
+        "Parentheses ()",
+        "Exponentiation **",
+        "Multiplication, Division, and Modulus * / %",
+        "Addition and Subtraction + -",
+        "Comparison Operators < > <= >= != ==",
+        "Logical Operators (not, then and, then or)"
       ],
-      "explain": "هذا هو الترتيب الرسمي لأولوية العمليات (`Precedence`) في بايثون.",
+      "explain": "This is the official order of operator `Precedence` in Python.",
+      "explainAr": "هذا هو الترتيب الرسمي لأولوية العمليات (`Precedence`) في بايثون.",
       "src": { "file": "python1-f10", "page": "13, 29" }
     },
     {
@@ -601,10 +813,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "applied",
-      "q": "لماذا يُعد الشرط `if day == \"thu\" or \"fri\":` خاطئًا منطقيًا في بايثون؟ وكيف نكتبه بشكل صحيح؟",
-      "answer": "يفسّر بايثون الشرط على أنه `(day == \"thu\") or (\"fri\")`، وبما أن النص غير الفارغ `\"fri\"` يُعامل كقيمة صحيحة (`True`) دائمًا، فسيصبح الشرط صحيحًا مهما أدخل المستخدم. والصحيح تكرار المقارنة مع كل قيمة: `if (day == \"thu\") or (day == \"fri\"):`.",
-      "keywords": ["day ==", "True", "تكرار المقارنة", "or"],
-      "explain": "يجب أن يكون كل طرف من طرفي `or` مقارنة كاملة مستقلّة.",
+      "q": "Why is the condition `if day == \"thu\" or \"fri\":` logically wrong in Python, and how should it be written correctly?",
+      "qAr": "لماذا يُعد الشرط `if day == \"thu\" or \"fri\":` خاطئًا منطقيًا في بايثون؟ وكيف نكتبه بشكل صحيح؟",
+      "answer": "Python interprets the condition as `(day == \"thu\") or (\"fri\")`. Because the non-empty string `\"fri\"` is always treated as `True`, the condition evaluates to `True` regardless of what the user enters. The correct way is to repeat the comparison for each value: `if (day == \"thu\") or (day == \"fri\"):`.",
+      "answerAr": "يفسّر بايثون الشرط على أنه `(day == \"thu\") or (\"fri\")`، وبما أن النص غير الفارغ `\"fri\"` يُعامل كقيمة صحيحة (`True`) دائمًا، فسيصبح الشرط صحيحًا مهما أدخل المستخدم. والصحيح تكرار المقارنة مع كل قيمة: `if (day == \"thu\") or (day == \"fri\"):`.",
+      "keywords": ["day ==", "True", "repeat", "or"],
+      "explain": "Each side of `or` must be a complete, independent comparison.",
+      "explainAr": "يجب أن يكون كل طرف من طرفي `or` مقارنة كاملة مستقلّة.",
       "src": { "file": "python1-f10", "page": 23 }
     }
   ]

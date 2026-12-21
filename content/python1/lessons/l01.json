@@ -1,11 +1,13 @@
 {
   "id": "l01",
   "subjectId": "python1",
-  "title": "مقدمة علوم الحاسب والبرمجة",
+  "title": "Introduction to Computer Science and Programming",
+  "ar": "مقدمة علوم الحاسب والبرمجة",
   "intro": [
     {
       "type": "p",
-      "text": "تمهّد هذه المحاضرة لمقرر **CS1011 (البرمجة بلغة بايثون)** وتغطي ستة أهداف أساسية: التفكير الحاسوبي وحل المشكلات (`Computational Thinking & Problem Solving`)، لغة بايثون ومنظومتها (`Python & its Ecosystem`)، العمليات الرياضية (`Mathematical Operations`)، القواعد الأساسية للكتابة (`Basic Syntax`)، أنواع البيانات (`Data Types`)، والإدخال والإخراج الأساسي (`print` و`input`).",
+      "text": "This lecture introduces **CS1011 (Programming with Python)** and covers six core objectives: **Computational Thinking & Problem Solving**, **Python & its Ecosystem**, **Mathematical Operations**, **Basic Syntax**, **Data Types**, and basic input/output (`print` and `input`).",
+      "ar": "تمهّد هذه المحاضرة لمقرر **CS1011 (البرمجة بلغة بايثون)** وتغطي ستة أهداف أساسية: التفكير الحاسوبي وحل المشكلات (`Computational Thinking & Problem Solving`)، لغة بايثون ومنظومتها (`Python & its Ecosystem`)، العمليات الرياضية (`Mathematical Operations`)، القواعد الأساسية للكتابة (`Basic Syntax`)، أنواع البيانات (`Data Types`)، والإدخال والإخراج الأساسي (`print` و`input`).",
       "src": [
         { "file": "python1-f09", "page": 1 },
         { "file": "python1-f03", "page": 1 }
@@ -13,19 +15,22 @@
     },
     {
       "type": "p",
-      "text": "الحاسوب جهاز سريع جدًا لكنه لا يفكر؛ بل ينفذ ما يُعطى له بالضبط. **البرنامج (`Program`)** هو مجموعة أوامر مكتوبة بترتيب معين يقرؤها الحاسوب وينفذها واحدًا تلو الآخر، و**الكود (`Code`)** هو هذه الأوامر مكتوبة بلغة برمجة مثل **بايثون (`Python`)**.",
+      "text": "A computer is a very fast machine, but it does not think; it executes exactly what it is told. A **Program** is a sequence of instructions written in a specific order that the computer reads and executes one after another, and **Code** is those instructions written in a programming language such as **Python**.",
+      "ar": "الحاسوب جهاز سريع جدًا لكنه لا يفكر؛ بل ينفذ ما يُعطى له بالضبط. **البرنامج (`Program`)** هو مجموعة أوامر مكتوبة بترتيب معين يقرؤها الحاسوب وينفذها واحدًا تلو الآخر، و**الكود (`Code`)** هو هذه الأوامر مكتوبة بلغة برمجة مثل **بايثون (`Python`)**.",
       "src": { "file": "python1-f09", "page": 1 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "التفكير الحاسوبي ومراحل تطوير البرمجيات",
+      "title": "Computational Thinking & The Software Development Process",
+      "ar": "التفكير الحاسوبي ومراحل تطوير البرمجيات",
       "blocks": [
         {
           "type": "def",
-          "term": "التفكير الحاسوبي (Computational Thinking - CT)",
-          "text": "وفق تعريف **Wing (2014)**: هو العمليات الذهنية المتضمنة في صياغة مشكلة والتعبير عن حلها (أو حلولها) بطريقة يستطيع حاسوب — سواء كان إنسانًا أو آلة — تنفيذها بفعالية.",
+          "term": "Computational Thinking (CT)",
+          "text": "According to **Wing (2014)**: the thought processes involved in formulating a problem and expressing its solution(s) in such a way that a computer — human or machine — can effectively carry out.",
+          "ar": "وفق تعريف **Wing (2014)**: هو العمليات الذهنية المتضمنة في صياغة مشكلة والتعبير عن حلها (أو حلولها) بطريقة يستطيع حاسوب — سواء كان إنسانًا أو آلة — تنفيذها بفعالية.",
           "src": [
             { "file": "python1-f09", "page": 2 },
             { "file": "python1-f03", "page": 1 }
@@ -33,9 +38,15 @@
         },
         {
           "type": "table",
-          "caption": "تعريفات التفكير الحاسوبي الواردة في المحاضرة",
-          "headers": ["المصدر", "التعريف", "المفاهيم المحورية"],
+          "caption": "Definitions of Computational Thinking Covered in the Lecture",
+          "headers": ["Source", "Definition", "Core Concepts"],
           "rows": [
+            ["Wing (2014)", "The thought processes involved in formulating a problem and expressing its solution(s) so that a computer (human or machine) can effectively carry it out.", "Problem formulation, clear execution (human or machine)"],
+            ["Yadav et al. (2014)", "The mental activity for abstracting problems and formulating solutions that can be automated.", "`Abstraction`, `Automated`"],
+            ["Furbe / Furber (2012)", "The process of recognizing aspects of computation in the world that surrounds us and applying tools and techniques from Computer Science to understand natural and artificial systems.", "Computer Science tools and techniques"],
+            ["Denning (2009)", "A mental orientation to formulating problems as conversions of some input to an output and looking for algorithms to perform the conversions, involving levels of abstraction, mathematics, and scalability (`Scales`).", "`Input → Output`, algorithms, abstraction, scalability"]
+          ],
+          "rowsAr": [
             ["Wing (2014)", "العمليات الذهنية لصياغة المشكلة والتعبير عن حلها بطريقة ينفذها حاسوب (إنسان أو آلة) بفعالية.", "صياغة المشكلة، تنفيذ واضح (إنسان أو آلة)"],
             ["Yadav et al. (2014)", "النشاط الذهني لتجريد المشكلات وصياغة حلول يمكن أتمتتها.", "التجريد (`Abstraction`)، الأتمتة (`Automated`)"],
             ["Furbe / Furber (2012)", "عملية التعرف على جوانب الحوسبة في العالم المحيط وتطبيق أدوات وتقنيات علوم الحاسب لفهم الأنظمة الطبيعية والاصطناعية.", "أدوات وتقنيات علوم الحاسب"],
@@ -46,6 +57,11 @@
         {
           "type": "list",
           "items": [
+            "**Abstraction**: Ignoring irrelevant details and focusing on the core of the problem.",
+            "**Automation**: Designing solutions that can be executed automatically without continuous human intervention.",
+            "**Algorithm**: Ordered, logical, and well-defined steps to convert `Input` into `Output`."
+          ],
+          "itemsAr": [
             "**التجريد (`Abstraction`)**: تجاهل التفاصيل غير المهمة والتركيز على جوهر المشكلة.",
             "**الأتمتة (`Automation`)**: تصميم حلول يمكن تنفيذها آليًا دون تدخل بشري مستمر.",
             "**الخوارزمية (`Algorithm`)**: خطوات مرتبة ومنطقية ومحددة لتحويل المدخلات (`Input`) إلى مخرجات (`Output`)."
@@ -57,11 +73,13 @@
         },
         {
           "type": "h",
-          "text": "عملية تطوير البرمجيات (The Software Development Process)"
+          "text": "The Software Development Process",
+          "ar": "عملية تطوير البرمجيات (The Software Development Process)"
         },
         {
           "type": "p",
-          "text": "لا تُكتب البرامج الحقيقية عشوائيًا، بل تُقسّم عملية إنشاء البرنامج إلى **6 مراحل متتالية** بحسب المعلومات التي تُنتَج في كل مرحلة لتعتمد عليها المرحلة التالية.",
+          "text": "Real programs are not written randomly; instead, the process of creating a program is divided into **6 sequential phases** based on the information produced in each phase for the next phase to rely on.",
+          "ar": "لا تُكتب البرامج الحقيقية عشوائيًا، بل تُقسّم عملية إنشاء البرنامج إلى **6 مراحل متتالية** بحسب المعلومات التي تُنتَج في كل مرحلة لتعتمد عليها المرحلة التالية.",
           "src": [
             { "file": "python1-f09", "page": 4 },
             { "file": "python1-f03", "page": 1 }
@@ -70,32 +88,65 @@
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "مراحل تطوير البرمجيات الست (Software Development Process)",
+          "title": "The Six Phases of the Software Development Process",
+          "titleAr": "مراحل تطوير البرمجيات الست (Software Development Process)",
           "steps": [
-            { "label": "1. Analyze the Problem", "detail": "تحليل المشكلة: اكتشاف المشكلة المطلوب حلها بدقة وفهمها قدر الإمكان قبل كتابة أي كود." },
-            { "label": "2. Determine Specifications", "detail": "تحديد المواصفات: وصف ما سيفعله البرنامج (What) بدقة — يشمل المدخلات (Inputs) والمخرجات (Outputs) والعلاقة بينهما دون القلق حول كيفية العمل." },
-            { "label": "3. Create a Design", "detail": "إنشاء التصميم: صياغة البنية العامة وتحديد كيف سيعمل البرنامج (How) وتطوير الخوارزمية (مثل نمط IPO والـ Pseudocode)." },
-            { "label": "4. Implement the Design", "detail": "تنفيذ التصميم: ترجمة التصميم والخوارزمية إلى لغة برمجة فعلية (مثل Python في هذا المقرر)." },
-            { "label": "5. Test / Debug the Program", "detail": "الاختبار وتصحيح الأخطاء: تجربة البرنامج لاكتشاف الأخطاء (Bugs) وإصلاحها (Debugging) — والهدف هو محاولة «كسر» البرنامج لاكتشاف الأخطاء." },
-            { "label": "6. Maintain the Program", "detail": "صيانة البرنامج: الاستمرار في التطوير استجابةً لاحتياجات المستخدمين؛ ففي الواقع معظم البرامج لا تكتمل نهائيًا بل تتطور مع الوقت." }
+            {
+              "label": "1. Analyze the Problem",
+              "detail": "Figure out exactly what problem needs to be solved and understand it as much as possible before writing any code.",
+              "ar": "تحليل المشكلة: اكتشاف المشكلة المطلوب حلها بدقة وفهمها قدر الإمكان قبل كتابة أي كود."
+            },
+            {
+              "label": "2. Determine Specifications",
+              "detail": "Describe exactly **what** the program will do — including Inputs, Outputs, and the relationship between them — without worrying about how it works.",
+              "ar": "تحديد المواصفات: وصف ما سيفعله البرنامج (What) بدقة — يشمل المدخلات (Inputs) والمخرجات (Outputs) والعلاقة بينهما دون القلق حول كيفية العمل."
+            },
+            {
+              "label": "3. Create a Design",
+              "detail": "Formulate the overall structure, determine **how** the program will work, and develop the algorithm (such as the IPO pattern and Pseudocode).",
+              "ar": "إنشاء التصميم: صياغة البنية العامة وتحديد كيف سيعمل البرنامج (How) وتطوير الخوارزمية (مثل نمط IPO والـ Pseudocode)."
+            },
+            {
+              "label": "4. Implement the Design",
+              "detail": "Translate the design and algorithm into an actual programming language (such as Python in this course).",
+              "ar": "تنفيذ التصميم: ترجمة التصميم والخوارزمية إلى لغة برمجة فعلية (مثل Python في هذا المقرر)."
+            },
+            {
+              "label": "5. Test / Debug the Program",
+              "detail": "Try out the program to find errors (Bugs) and fix them (Debugging) — the goal is to try to \"break\" the program to uncover bugs.",
+              "ar": "الاختبار وتصحيح الأخطاء: تجربة البرنامج لاكتشاف الأخطاء (Bugs) وإصلاحها (Debugging) — والهدف هو محاولة «كسر» البرنامج لاكتشاف الأخطاء."
+            },
+            {
+              "label": "6. Maintain the Program",
+              "detail": "Continue developing the program in response to user needs; in practice, most programs are never completely finished and evolve over time.",
+              "ar": "صيانة البرنامج: الاستمرار في التطوير استجابةً لاحتياجات المستخدمين؛ ففي الواقع معظم البرامج لا تكتمل نهائيًا بل تتطور مع الوقت."
+            }
           ],
           "src": { "file": "python1-f09", "page": "4-9" }
         },
         {
           "type": "note",
           "variant": "exam",
-          "title": "تمييز مهم جدًا للاختبار",
-          "text": "مرحلة **المواصفات (`Specifications`)** تجيب عن سؤال **ماذا (`What`)** سيفعل البرنامج (المدخلات والمخرجات والعلاقة بينها)، بينما مرحلة **التصميم (`Design`)** تجيب عن سؤال **كيف (`How`)** سيعمل البرنامج (البنية العامة والخوارزمية). كما أن هدف مرحلة الاختبار هو **إيجاد الأخطاء (`Bugs`)** وليس فقط إثبات أن البرنامج يعمل في حالة واحدة.",
+          "title": "Critical Exam Distinction",
+          "text": "The **Specifications** phase answers **What** the program will do (inputs, outputs, and their relationship), whereas the **Design** phase answers **How** the program will work (overall structure and algorithm). Also, the goal of testing is to **find bugs**, not merely to prove the program works for a single case.",
+          "ar": "مرحلة **المواصفات (`Specifications`)** تجيب عن سؤال **ماذا (`What`)** سيفعل البرنامج (المدخلات والمخرجات والعلاقة بينها)، بينما مرحلة **التصميم (`Design`)** تجيب عن سؤال **كيف (`How`)** سيعمل البرنامج (البنية العامة والخوارزمية). كما أن هدف مرحلة الاختبار هو **إيجاد الأخطاء (`Bugs`)** وليس فقط إثبات أن البرنامج يعمل في حالة واحدة.",
           "src": { "file": "python1-f09", "page": "5-8" }
         },
         {
           "type": "h",
-          "text": "مثال تطبيقي كامل: محوّل درجة الحرارة (Temperature Converter)"
+          "text": "Complete Worked Example: Temperature Converter",
+          "ar": "مثال تطبيقي كامل: محوّل درجة الحرارة (Temperature Converter)"
         },
         {
           "type": "list",
           "ordered": true,
           "items": [
+            "**Analysis**: The temperature is given in `Celsius`, and the user wants it in `Fahrenheit`.",
+            "**Specification**: Input = temperature in Celsius, Output = temperature in Fahrenheit, Relationship: `$Output = (9/5)(input) + 32$`.",
+            "**Design using `IPO` (`Input, Process, Output`)**: Request temperature in Celsius → process it using `$F = (9/5)C + 32$` → display the result on screen.",
+            "**Pseudocode**: Precise English describing the program step by step to focus on the algorithm rather than a specific programming language: `Input celsius` → `Calculate fahrenheit as (9/5)*celsius+32` → `Output fahrenheit`."
+          ],
+          "itemsAr": [
             "**التحليل (`Analysis`)**: درجة الحرارة معطاة بالمئوي (`Celsius`) والمستخدم يريدها بالفهرنهايت (`Fahrenheit`).",
             "**المواصفات (`Specification`)**: المدخل = درجة الحرارة بالمئوي، المخرج = درجة الحرارة بالفهرنهايت، العلاقة: `$Output = (9/5)(input) + 32$`.",
             "**التصميم بنمط `IPO` (`Input, Process, Output`)**: طلب درجة الحرارة بالمئوي ← معالجتها بالمعادلة `$F = (9/5)C + 32$` ← عرض النتيجة على الشاشة.",
@@ -105,11 +156,12 @@
         },
         {
           "type": "example",
-          "title": "تنفيذ واختبار برنامج محوّل درجة الحرارة ببايثون",
+          "title": "Implementing and Testing the Temperature Converter in Python",
           "code": "# Celsius to Fahrenheit Converter\n# Take input from the user\ncelsius = float(input(\"Enter temperature in Celsius: \"))\n# Convert to Fahrenheit\nfahrenheit = (celsius * 9/5) + 32\n# Display the result\nprint(f\"{celsius}°C is equal to {fahrenheit}°F\")",
           "lang": "python",
           "output": "Enter temperature in Celsius: 34.5\n34.5°C is equal to 94.1°F",
-          "explain": "السطر المبدوء بـ `#` هو تعليق (`Comment`) يتجاهله بايثون. الدالة `input()` تقرأ النص ثم تحوّله `float()` إلى عدد عشري، وتُحسب المعادلة ثم تُطبع باستخدام `f-string` لاستبدال `{celsius}` و`{fahrenheit}` بقيمهما. وعند الاختبار بالقيمة `34.5` يكون الناتج `94.1`.",
+          "explain": "A line starting with `#` is a `Comment` ignored by Python. `input()` reads text, then `float()` converts it to a decimal number, the formula is computed, and an `f-string` prints the result by substituting `{celsius}` and `{fahrenheit}` with their values. Testing with `34.5` produces `94.1`.",
+          "explainAr": "السطر المبدوء بـ `#` هو تعليق (`Comment`) يتجاهله بايثون. الدالة `input()` تقرأ النص ثم تحوّله `float()` إلى عدد عشري، وتُحسب المعادلة ثم تُطبع باستخدام `f-string` لاستبدال `{celsius}` و`{fahrenheit}` بقيمهما. وعند الاختبار بالقيمة `34.5` يكون الناتج `94.1`.",
           "src": { "file": "python1-f09", "page": "12-13" }
         }
       ],
@@ -119,15 +171,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "في أي مرحلة من مراحل تطوير البرمجيات يتم تحديد المدخلات والمخرجات والعلاقة بينهما (ماذا سيفعل البرنامج)؟",
+          "q": "In which phase of the software development process are the inputs, outputs, and their relationship (**what** the program will do) determined?",
+          "qAr": "في أي مرحلة من مراحل تطوير البرمجيات يتم تحديد المدخلات والمخرجات والعلاقة بينهما (ماذا سيفعل البرنامج)؟",
           "options": ["Analyze the Problem", "Determine Specifications", "Create a Design", "Implement the Design"],
+          "optionsAr": ["Analyze the Problem", "Determine Specifications", "Create a Design", "Implement the Design"],
           "answer": 1,
           "whyWrong": {
-            "0": "التحليل يركز على فهم المشكلة نفسها بدقة.",
-            "2": "التصميم يحدد كيف (How) سيعمل البرنامج ويطور الخوارزمية.",
-            "3": "التنفيذ يترجم التصميم إلى كود برمجي."
+            "0": "Analysis focuses on understanding the problem itself accurately.",
+            "2": "Design determines **how** the program will work and develops the algorithm.",
+            "3": "Implementation translates the design into actual programming code."
           },
-          "explain": "مرحلة تحديد المواصفات (`Determine Specifications`) تصف بدقة ماذا (`What`) سيفعل البرنامج وتشمل المدخلات والمخرجات والعلاقة بينهما.",
+          "explain": "The `Determine Specifications` phase describes exactly **what** the program will do, including inputs, outputs, and the relationship between them.",
+          "explainAr": "مرحلة تحديد المواصفات (`Determine Specifications`) تصف بدقة ماذا (`What`) سيفعل البرنامج وتشمل المدخلات والمخرجات والعلاقة بينهما.",
           "src": { "file": "python1-f09", "page": "5-6" }
         },
         {
@@ -135,21 +190,25 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "تُكتب الشيفرة الزائفة (`Pseudocode`) بقواعد لغة بايثون الصارمة قبل كتابة الخوارزمية.",
+          "q": "`Pseudocode` is written using strict Python syntax before writing the algorithm.",
+          "qAr": "تُكتب الشيفرة الزائفة (`Pseudocode`) بقواعد لغة بايثون الصارمة قبل كتابة الخوارزمية.",
           "answer": false,
-          "whyWrong": "الشيفرة الزائفة تُكتب بلغة إنجليزية دقيقة تصف خطوات البرنامج دون التقيد بلغة برمجة محددة، وذلك للتركيز على الخوارزمية نفسها.",
-          "explain": "`Pseudocode` هي لغة إنجليزية دقيقة تصف ما يفعله البرنامج خطوة بخطوة للتركيز على الخوارزمية بدلًا من لغة البرمجة.",
+          "whyWrong": "Pseudocode is written in precise English describing program steps without being tied to a specific programming language, in order to focus on the algorithm itself.",
+          "explain": "`Pseudocode` is precise English that describes what a program does step by step to focus on the algorithm rather than a programming language.",
+          "explainAr": "`Pseudocode` هي لغة إنجليزية دقيقة تصف ما يفعله البرنامج خطوة بخطوة للتركيز على الخوارزمية بدلًا من لغة البرمجة.",
           "src": { "file": "python1-f09", "page": "10-11" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "لغة بايثون ومكوناتها والعمليات الرياضية",
+      "title": "Python, Its Components, and Mathematical Operations",
+      "ar": "لغة بايثون ومكوناتها والعمليات الرياضية",
       "blocks": [
         {
           "type": "p",
-          "text": "**بايثون (`Python`)** هي لغة برمجة **متعددة الأغراض (`General-purpose`)**، صدرت عام **1991**، وتدعم عدة أنماط برمجية (`Multiple programming paradigms`) مثل البرمجة كائنية التوجه (`Object-Oriented`).",
+          "text": "**Python** is a **general-purpose** programming language released in **1991** that supports **multiple programming paradigms**, such as **Object-Oriented** programming.",
+          "ar": "**بايثون (`Python`)** هي لغة برمجة **متعددة الأغراض (`General-purpose`)**، صدرت عام **1991**، وتدعم عدة أنماط برمجية (`Multiple programming paradigms`) مثل البرمجة كائنية التوجه (`Object-Oriented`).",
           "src": [
             { "file": "python1-f09", "page": 14 },
             { "file": "python1-f03", "page": 2 }
@@ -158,6 +217,11 @@
         {
           "type": "list",
           "items": [
+            "**Cross-platform**: Runs on different operating systems such as Windows, macOS, and Linux.",
+            "**Simple syntax**: Easy to read and write.",
+            "**Interpreted**: Code can be executed as soon as it is written without needing a prior compilation step (`Compilation`)."
+          ],
+          "itemsAr": [
             "**تعمل على أنظمة تشغيل مختلفة (`Cross-platform`)**: مثل Windows وmacOS وLinux.",
             "**قواعد كتابة بسيطة (`Simple syntax`)**: سهلة القراءة والكتابة.",
             "**تنفيذ فوري (`Interpreted`)**: يمكن تنفيذ الكود بمجرد كتابته لأنها لغة مفسَّرة لا تحتاج مرحلة ترجمة مسبقة (`Compilation`)."
@@ -170,17 +234,28 @@
         {
           "type": "diagram",
           "kind": "hierarchy",
-          "title": "مكونات بايثون من الأكبر إلى الأصغر (Python Components)",
+          "title": "Python Components from Largest to Smallest",
+          "titleAr": "مكونات بايثون من الأكبر إلى الأصغر (Python Components)",
           "root": {
-            "label": "Package (الحزمة)",
-            "detail": "مجلد يضم مجموعة من الوحدات (Modules)، مثل حزمة numpy.",
+            "label": "Package",
+            "detail": "A folder containing a collection of modules, such as the numpy package.",
+            "ar": "الحزمة: مجلد يضم مجموعة من الوحدات (Modules)، مثل حزمة numpy.",
             "children": [
               {
-                "label": "Module (الوحدة)",
-                "detail": "ملف بايثون (.py) يحتوي على مجموعة من الدوال (Functions) والأصناف (Classes)، مثل وحدة math.",
+                "label": "Module",
+                "detail": "A Python file (.py) containing a collection of functions and classes, such as the math module.",
+                "ar": "الوحدة: ملف بايثون (.py) يحتوي على مجموعة من الدوال (Functions) والأصناف (Classes)، مثل وحدة math.",
                 "children": [
-                  { "label": "Functions (الدوال)", "detail": "مجموعة أوامر برمجية لها اسم تؤدي مهمة محددة مثل print وinput." },
-                  { "label": "Classes (الأصناف)", "detail": "قالب يجمع بيانات وسلوكيات لصنع كائنات متشابهة." }
+                  {
+                    "label": "Functions",
+                    "detail": "Named groups of instructions that perform a specific task, such as print and input.",
+                    "ar": "الدوال: مجموعة أوامر برمجية لها اسم تؤدي مهمة محددة مثل print وinput."
+                  },
+                  {
+                    "label": "Classes",
+                    "detail": "A blueprint bundling data and behaviors to create similar objects.",
+                    "ar": "الأصناف: قالب يجمع بيانات وسلوكيات لصنع كائنات متشابهة."
+                  }
                 ]
               }
             ]
@@ -192,13 +267,22 @@
         },
         {
           "type": "h",
-          "text": "العمليات الرياضية في بايثون (Mathematical Operations)"
+          "text": "Mathematical Operations in Python",
+          "ar": "العمليات الرياضية في بايثون (Mathematical Operations)"
         },
         {
           "type": "table",
-          "caption": "العوامل الرياضية الستة في بايثون",
-          "headers": ["العامل (Operator)", "المعنى (Meaning)", "مثال", "الناتج (y)"],
+          "caption": "The Six Mathematical Operators in Python",
+          "headers": ["Operator", "Meaning", "Example", "Result (y)"],
           "rows": [
+            ["`+`", "Addition", "`x = 10; y = x + 3`", "`13`"],
+            ["`-`", "Subtraction", "`x = 6; y = x - 4`", "`2`"],
+            ["`*`", "Multiplication", "`x = 2; y = x * 5`", "`10`"],
+            ["`/`", "Division — always produces a `float`", "`x = 10; y = x / 7`", "`1.428...` (`1.4` on slide)"],
+            ["`%`", "Modulus / Remainder", "`x = 10; y = x % 7`", "`3`"],
+            ["`**`", "Exponent", "`x = 3; y = x ** 3`", "`27`"]
+          ],
+          "rowsAr": [
             ["`+`", "الجمع (`Addition`)", "`x = 10; y = x + 3`", "`13`"],
             ["`-`", "الطرح (`Subtraction`)", "`x = 6; y = x - 4`", "`2`"],
             ["`*`", "الضرب (`Multiplication`)", "`x = 2; y = x * 5`", "`10`"],
@@ -214,8 +298,9 @@
         {
           "type": "note",
           "variant": "warning",
-          "title": "انتبه عند استخدام القسمة والأس وباقي القسمة",
-          "text": "1) القسمة `/` تعطي دائمًا عددًا عشريًا (`float`) حتى لو كانت تامة: `10 / 2` ناتجها `5.0` وليس `5`.\n2) رمز الأس في بايثون هو `**` وليس `^` (مثال: `3 ** 3 = 27`).\n3) عامل `%` يعطي **باقي القسمة** وليس ناتجها (مثال: `10 % 7 = 3`، `17 % 5 = 2`، وإذا كان `n % 2 == 0` فالعدد زوجي).",
+          "title": "Watch Out with Division, Exponent, and Modulus",
+          "text": "1) Division `/` always returns a decimal (`float`) even when exact: `10 / 2` gives `5.0`, not `5`.\n2) The exponent operator in Python is `**`, not `^` (e.g., `3 ** 3 = 27`).\n3) The `%` operator returns the **remainder**, not the quotient (e.g., `10 % 7 = 3`, `17 % 5 = 2`, and if `n % 2 == 0` then `n` is even).",
+          "ar": "1) القسمة `/` تعطي دائمًا عددًا عشريًا (`float`) حتى لو كانت تامة: `10 / 2` ناتجها `5.0` وليس `5`.\n2) رمز الأس في بايثون هو `**` وليس `^` (مثال: `3 ** 3 = 27`).\n3) عامل `%` يعطي **باقي القسمة** وليس ناتجها (مثال: `10 % 7 = 3`، `17 % 5 = 2`، وإذا كان `n % 2 == 0` فالعدد زوجي).",
           "src": { "file": "python1-f09", "page": 17 }
         }
       ],
@@ -225,15 +310,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ما هو الوصف الصحيح للوحدة (`Module`) في مكونات بايثون؟",
-          "options": ["مجموعة من الحزم (Packages)", "مجموعة من الدوال (Functions) والأصناف (Classes)", "كلمة محجوزة في بايثون", "نوع بيانات رقمي"],
+          "q": "Which of the following correctly describes a `Module` in Python's components?",
+          "qAr": "ما هو الوصف الصحيح للوحدة (`Module`) في مكونات بايثون؟",
+          "options": ["A collection of Packages", "A collection of Functions and Classes", "A reserved keyword in Python", "A numeric data type"],
+          "optionsAr": ["مجموعة من الحزم (Packages)", "مجموعة من الدوال (Functions) والأصناف (Classes)", "كلمة محجوزة في بايثون", "نوع بيانات رقمي"],
           "answer": 1,
           "whyWrong": {
-            "0": "العكس صحيح: الحزمة (`Package`) هي مجموعة من الوحدات (`Modules`).",
-            "2": "الوحدة ملف كود وليست كلمة محجوزة.",
-            "3": "الوحدة من مكونات تنظيم الكود وليست نوع بيانات."
+            "0": "The opposite is true: a `Package` is a collection of `Modules`.",
+            "2": "A module is a code file, not a reserved keyword.",
+            "3": "A module is a code organization component, not a data type."
           },
-          "explain": "الوحدة (`Module`) هي ملف يحتوي على مجموعة من الدوال (`Functions`) والأصناف (`Classes`)، أما الحزمة (`Package`) فهي مجموعة من الوحدات.",
+          "explain": "A `Module` is a file containing a collection of `Functions` and `Classes`, whereas a `Package` is a collection of modules.",
+          "explainAr": "الوحدة (`Module`) هي ملف يحتوي على مجموعة من الدوال (`Functions`) والأصناف (`Classes`)، أما الحزمة (`Package`) فهي مجموعة من الوحدات.",
           "src": { "file": "python1-f09", "page": "15-16" }
         },
         {
@@ -241,21 +329,25 @@
           "type": "fill",
           "difficulty": 2,
           "skill": "applied",
-          "q": "في بايثون، ناتج العملية `17 % 5` هو ____ وناتج `10 / 2` هو `5.0`.",
+          "q": "In Python, the result of `17 % 5` is ____ and the result of `10 / 2` is `5.0`.",
+          "qAr": "في بايثون، ناتج العملية `17 % 5` هو ____ وناتج `10 / 2` هو `5.0`.",
           "answers": ["2"],
-          "explain": "الرقم 5 يدخل في 17 ثلاث مرات (`3 × 5 = 15`) ويتبقى `2`، لذلك `17 % 5 = 2`.",
+          "explain": "5 goes into 17 three times (`3 × 5 = 15`) with a remainder of `2`, so `17 % 5 = 2`.",
+          "explainAr": "الرقم 5 يدخل في 17 ثلاث مرات (`3 × 5 = 15`) ويتبقى `2`، لذلك `17 % 5 = 2`.",
           "src": { "file": "python1-f09", "page": 17 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "المتغيرات والثوابت والكلمات المحجوزة والتعابير",
+      "title": "Variables, Constants, Keywords, and Expressions",
+      "ar": "المتغيرات والثوابت والكلمات المحجوزة والتعابير",
       "blocks": [
         {
           "type": "def",
-          "term": "المتغير (Variable)",
-          "text": "موقع مسمّى في الذاكرة (`named location in memory`) يمكنه تخزين قيمة. يُنشأ المتغير عند أول إسناد قيمة إليه باستخدام علامة الإسناد `=` (`variable_name = value`)، ولا يحتاج إلى التصريح بنوعه مسبقًا، بل يمكنه حتى تغيير نوعه بعد تعيينه (`Dynamic Typing`).",
+          "term": "Variable",
+          "text": "A **named location in memory** that can store a value. A variable is created upon its first assignment using `=` (`variable_name = value`), does not need its type declared in advance, and can even change its type after being set (**Dynamic Typing**).",
+          "ar": "موقع مسمّى في الذاكرة (`named location in memory`) يمكنه تخزين قيمة. يُنشأ المتغير عند أول إسناد قيمة إليه باستخدام علامة الإسناد `=` (`variable_name = value`)، ولا يحتاج إلى التصريح بنوعه مسبقًا، بل يمكنه حتى تغيير نوعه بعد تعيينه (`Dynamic Typing`).",
           "src": [
             { "file": "python1-f09", "page": "17-18" },
             { "file": "python1-f03", "page": 3 }
@@ -263,21 +355,29 @@
         },
         {
           "type": "example",
-          "title": "إنشاء المتغيرات وتغيير قيمتها ونوعها",
+          "title": "Creating Variables and Changing Their Value and Type",
           "code": "x = 5\ny = \"John\"\nz = x + 3.5\nprint(x)\nprint(y)\nprint(z)\nx = \"Robert\"\nprint(x)",
           "lang": "python",
           "output": "5\nJohn\n8.5\nRobert",
-          "explain": "في البداية خزّن `x` العدد الصحيح `5` وحُسب `z = 5 + 3.5 = 8.5`. في السطر `x = \"Robert\"` تغيّرت قيمة `x` ونوعه معًا من عدد صحيح إلى نص، ومُسحت القيمة السابقة `5`.",
+          "explain": "Initially, `x` stores the integer `5` and `z = 5 + 3.5 = 8.5` is computed. On the line `x = \"Robert\"`, both the value and type of `x` change from an integer to a string, overwriting the previous value `5`.",
+          "explainAr": "في البداية خزّن `x` العدد الصحيح `5` وحُسب `z = 5 + 3.5 = 8.5`. في السطر `x = \"Robert\"` تغيّرت قيمة `x` ونوعه معًا من عدد صحيح إلى نص، ومُسحت القيمة السابقة `5`.",
           "src": { "file": "python1-f09", "page": "18-19" }
         },
         {
           "type": "h",
-          "text": "قواعد تسمية المتغيرات (Variable Naming Rules)"
+          "text": "Variable Naming Rules",
+          "ar": "قواعد تسمية المتغيرات (Variable Naming Rules)"
         },
         {
           "type": "list",
           "ordered": true,
           "items": [
+            "A variable name must start with a letter or an underscore `_` (never a digit).",
+            "It can only contain letters, digits, and underscores `_` (no spaces or symbols like `-`, `&`, or `:`).",
+            "**Case-Sensitive**: `age`, `Age`, and `AGE` are three completely different variables.",
+            "It cannot be a reserved **Keyword** such as `if`, `for`, or `import`."
+          ],
+          "itemsAr": [
             "يجب أن يبدأ اسم المتغير بحرف أو شرطة سفلية `_` (لا يبدأ برقم أبدًا).",
             "يحتوي فقط على حروف وأرقام وشرطة سفلية `_` (لا مسافات ولا رموز مثل `-` أو `&` أو `:`).",
             "**حساس لحالة الأحرف (`Case-Sensitive`)**: فالمتغيرات `age` و`Age` و`AGE` ثلاثة متغيرات مختلفة تمامًا.",
@@ -290,9 +390,17 @@
         },
         {
           "type": "table",
-          "caption": "أمثلة الشرائح على أسماء متغيرات صحيحة وخاطئة",
-          "headers": ["الاسم", "الحالة", "السبب"],
+          "caption": "Slide Examples of Valid and Invalid Variable Names",
+          "headers": ["Name", "Status", "Reason"],
           "rows": [
+            ["`1st_num`", "✗ Invalid", "Starts with a digit (`1`)"],
+            ["`Buffer_20`", "✓ Valid", "Starts with a letter and contains only letters, digits, and `_`"],
+            ["`_city`", "✓ Valid", "Starting with an underscore `_` is allowed"],
+            ["`std id:`", "✗ Invalid", "Contains a space and the symbol `:`"],
+            ["`sum&avg`", "✗ Invalid", "Contains the disallowed symbol `&`"],
+            ["`import`", "✗ Invalid", "A reserved `Keyword` in Python"]
+          ],
+          "rowsAr": [
             ["`1st_num`", "✗ خطأ", "يبدأ برقم (`1`)"],
             ["`Buffer_20`", "✓ صحيح", "يبدأ بحرف ويحتوي حروفًا وأرقامًا و`_` فقط"],
             ["`_city`", "✓ صحيح", "مسموح البدء بالشرطة السفلية `_`"],
@@ -304,8 +412,9 @@
         },
         {
           "type": "def",
-          "term": "الثوابت (Constants)",
-          "text": "متغير لا يُفترض تغيير قيمته أثناء البرنامج. يتبع نفس قواعد تسمية المتغيرات، وقد تعارف المبرمجون (`Convention`) على كتابته بأحرف كبيرة بالكامل مع فصل الكلمات بـ `_` مثل `CONSTANT_NAME = value` (مثل `STUDENT_NAME` و`_CITY` و`RATE`). بايثون لا تمنع تغييره برمجيًا؛ فهو اتفاق أسلوبي (`Style`) وليس قاعدة إلزامية (`Rule`).",
+          "term": "Constants",
+          "text": "A variable whose value is not meant to change during the program. It follows the same variable naming rules, and programmers follow the **convention** of writing it in all uppercase with words separated by `_` such as `CONSTANT_NAME = value` (e.g., `STUDENT_NAME`, `_CITY`, `RATE`). Python does not prevent changing it; it is a **style convention**, not an enforced **rule**.",
+          "ar": "متغير لا يُفترض تغيير قيمته أثناء البرنامج. يتبع نفس قواعد تسمية المتغيرات، وقد تعارف المبرمجون (`Convention`) على كتابته بأحرف كبيرة بالكامل مع فصل الكلمات بـ `_` مثل `CONSTANT_NAME = value` (مثل `STUDENT_NAME` و`_CITY` و`RATE`). بايثون لا تمنع تغييره برمجيًا؛ فهو اتفاق أسلوبي (`Style`) وليس قاعدة إلزامية (`Rule`).",
           "src": [
             { "file": "python1-f09", "page": "21-23" },
             { "file": "python1-f03", "page": 3 }
@@ -313,24 +422,28 @@
         },
         {
           "type": "def",
-          "term": "الكلمات المحجوزة (Keywords / Reserved Words)",
-          "text": "معرّفات (`Identifiers`) تمثل جزءًا من لغة بايثون نفسها ولها وظيفة خاصة، فلا يجوز استخدامها كأسماء متغيرات. من أبرزها: `and`, `as`, `break`, `class`, `continue`, `def`, `elif`, `else`, `for`, `from`, `if`, `import`, `in`, `is`, `not`, `or`, `pass`, `return`, `while`, `with`, `True`, `False`, `None`.",
+          "term": "Keywords / Reserved Words",
+          "text": "Identifiers that are part of the Python language itself and have special meanings, so they cannot be used as variable names. Key examples include: `and`, `as`, `break`, `class`, `continue`, `def`, `elif`, `else`, `for`, `from`, `if`, `import`, `in`, `is`, `not`, `or`, `pass`, `return`, `while`, `with`, `True`, `False`, `None`.",
+          "ar": "معرّفات (`Identifiers`) تمثل جزءًا من لغة بايثون نفسها ولها وظيفة خاصة، فلا يجوز استخدامها كأسماء متغيرات. من أبرزها: `and`, `as`, `break`, `class`, `continue`, `def`, `elif`, `else`, `for`, `from`, `if`, `import`, `in`, `is`, `not`, `or`, `pass`, `return`, `while`, `with`, `True`, `False`, `None`.",
           "src": { "file": "python1-f09", "page": "24-25" }
         },
         {
           "type": "note",
           "variant": "important",
-          "title": "انتبه لحالة الأحرف في True وFalse وNone",
-          "text": "الكلمات المحجوزة `True` و`False` و`None` تبدأ دائمًا بحرف كبير. أما `true` بحرف صغير فليست كلمة محجوزة وسيعتبرها بايثون اسم متغير غير معرّف!",
+          "title": "Watch the Capitalization of True, False, and None",
+          "text": "The keywords `True`, `False`, and `None` always begin with an uppercase letter. Lowercase `true` is not a keyword and Python will treat it as an undefined variable name!",
+          "ar": "الكلمات المحجوزة `True` و`False` و`None` تبدأ دائمًا بحرف كبير. أما `true` بحرف صغير فليست كلمة محجوزة وسيعتبرها بايثون اسم متغير غير معرّف!",
           "src": { "file": "python1-f09", "page": 24 }
         },
         {
           "type": "h",
-          "text": "التعابير (Expressions) ودمج النصوص (Concatenation)"
+          "text": "Expressions and String Concatenation",
+          "ar": "التعابير (Expressions) ودمج النصوص (Concatenation)"
         },
         {
           "type": "p",
-          "text": "**التعبير (`Expression`)** هو تركيبة من قيم ومتغيرات وعوامل تنتج قيمة جديدة (رقمية أو نصية). لاحظ أن العامل `+` يؤدي الجمع الرياضي مع الأرقام، لكنه يؤدي **دمج النصوص (`Concatenation`)** مع السلاسل النصية، بينما يسبب خلط نص مع رقم خطأ `TypeError`.",
+          "text": "An **Expression** is a combination of values, variables, and operators that produces a new value (numeric or string). Note that the `+` operator performs arithmetic addition with numbers, but performs **Concatenation** with strings, whereas mixing a string and a number raises a `TypeError`.",
+          "ar": "**التعبير (`Expression`)** هو تركيبة من قيم ومتغيرات وعوامل تنتج قيمة جديدة (رقمية أو نصية). لاحظ أن العامل `+` يؤدي الجمع الرياضي مع الأرقام، لكنه يؤدي **دمج النصوص (`Concatenation`)** مع السلاسل النصية، بينما يسبب خلط نص مع رقم خطأ `TypeError`.",
           "src": { "file": "python1-f09", "page": "25-26" }
         },
         {
@@ -338,7 +451,7 @@
           "code": "x = 2 + 3\nprint(x)\nprint(5 * 7)\nprint(\"5\" + \"7\")",
           "lang": "python",
           "output": "5\n35\n57",
-          "caption": "الفرق بين الجمع الرياضي ودمج النصوص باستخدام +",
+          "caption": "Difference between arithmetic addition and string concatenation using +",
           "src": { "file": "python1-f09", "page": "25-26" }
         }
       ],
@@ -348,15 +461,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "applied",
-          "q": "أي مما يلي يُعد اسم متغير **صحيحًا** في بايثون؟",
+          "q": "Which of the following is a **valid** variable name in Python?",
+          "qAr": "أي مما يلي يُعد اسم متغير **صحيحًا** في بايثون؟",
           "options": ["2total", "total-sum", "total_sum", "total sum"],
+          "optionsAr": ["2total", "total-sum", "total_sum", "total sum"],
           "answer": 2,
           "whyWrong": {
-            "0": "يبدأ برقم وهو مخالف لقواعد التسمية.",
-            "1": "يحتوي على الشرطة العادية `-` وهي رمز الطرح وممنوعة في الأسماء.",
-            "3": "يحتوي على مسافة وهي ممنوعة في أسماء المتغيرات."
+            "0": "Starts with a digit, which violates naming rules.",
+            "1": "Contains a hyphen `-`, which is the subtraction operator and disallowed in names.",
+            "3": "Contains a space, which is disallowed in variable names."
           },
-          "explain": "`total_sum` يبدأ بحرف ويحتوي حروفًا وشرطة سفلية `_` فقط وليس كلمة محجوزة.",
+          "explain": "`total_sum` starts with a letter, contains only letters and an underscore `_`, and is not a reserved keyword.",
+          "explainAr": "`total_sum` يبدأ بحرف ويحتوي حروفًا وشرطة سفلية `_` فقط وليس كلمة محجوزة.",
           "src": { "file": "python1-f09", "page": 38 }
         },
         {
@@ -364,28 +480,38 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "ما ناتج تنفيذ `print(\"5\" + \"7\")`؟",
-          "options": ["12", "57", "خطأ TypeError", "5 7"],
+          "q": "What is the output of executing `print(\"5\" + \"7\")`?",
+          "qAr": "ما ناتج تنفيذ `print(\"5\" + \"7\")`؟",
+          "options": ["12", "57", "TypeError", "5 7"],
+          "optionsAr": ["12", "57", "خطأ TypeError", "5 7"],
           "answer": 1,
           "whyWrong": {
-            "0": "لا يحدث جمع رياضي لأن القيمتين داخل علامتي تنصيص (نصوص).",
-            "2": "يحدث `TypeError` فقط عند خلط نص مع رقم مثل `\"5\" + 7`.",
-            "3": "عامل `+` يلصق النصين دون إضافة مسافة بينهما."
+            "0": "Arithmetic addition does not occur because both values are enclosed in quotes (strings).",
+            "2": "`TypeError` only occurs when mixing a string with a number such as `\"5\" + 7`.",
+            "3": "The `+` operator joins the two strings without inserting a space between them."
           },
-          "explain": "بما أن `\"5\"` و`\"7\"` نصان (`str`)، يقوم `+` بدمجهما (`Concatenation`) ليكون الناتج `57`.",
+          "explain": "Since `\"5\"` and `\"7\"` are strings (`str`), `+` concatenates them (`Concatenation`), producing `57`.",
+          "explainAr": "بما أن `\"5\"` و`\"7\"` نصان (`str`)، يقوم `+` بدمجهما (`Concatenation`) ليكون الناتج `57`.",
           "src": { "file": "python1-f09", "page": "25-26" }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "أنواع البيانات والإدخال والإخراج ودوال التحويل",
+      "title": "Data Types, Input/Output, and Type Conversion",
+      "ar": "أنواع البيانات والإدخال والإخراج ودوال التحويل",
       "blocks": [
         {
           "type": "table",
-          "caption": "أنواع البيانات الأساسية الأربعة في بايثون",
-          "headers": ["النوع (Data Type)", "الاسم في بايثون", "الوصف", "أمثلة"],
+          "caption": "The Four Basic Data Types in Python",
+          "headers": ["Data Type", "Python Name", "Description", "Examples"],
           "rows": [
+            ["Integers", "`int`", "Whole numbers without a decimal point (positive, negative, or zero).", "`12`, `-5`, `0`"],
+            ["Floats", "`float`", "Numbers containing a decimal point (even `3.0` is a `float`).", "`2.75`, `-0.5`, `7.0`"],
+            ["Strings", "`str`", "Any text, characters, or digits enclosed in quotes `\" \"` or `' '`.", "`\"Hello friends\"`, `\"12\"`, `\"True\"`"],
+            ["Booleans", "`bool`", "One of only two values: `True` or `False`.", "`True`, `False`"]
+          ],
+          "rowsAr": [
             ["الأعداد الصحيحة (`Integers`)", "`int`", "أعداد كاملة دون فاصلة عشرية (موجبة أو سالبة أو صفر).", "`12`, `-5`, `0`"],
             ["الأعداد العشرية (`Floats`)", "`float`", "أعداد تحتوي فاصلة عشرية (حتى `3.0` يُعد `float`).", "`2.75`, `-0.5`, `7.0`"],
             ["النصوص (`Strings`)", "`str`", "أي نص أو أحرف أو أرقام موضوعة بين علامتي تنصيص `\" \"` أو `' '`.", "`\"Hello friends\"`, `\"12\"`, `\"True\"`"],
@@ -399,17 +525,25 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "فرق النوع بين 7 و 7.0 و \"7\"",
-          "text": "في بايثون، القيم `7` (`int`) و`7.0` (`float`) و`\"7\"` (`str`) مختلفة في النوع، وكذلك `True` (`bool`) تختلف عن `\"True\"` (`str`). ويمكن معرفة نوع أي قيمة باستخدام الدالة `type()`.",
+          "title": "Type Difference Between 7, 7.0, and \"7\"",
+          "text": "In Python, `7` (`int`), `7.0` (`float`), and `\"7\"` (`str`) have different types, and similarly `True` (`bool`) differs from `\"True\"` (`str`). You can inspect the type of any value using the `type()` function.",
+          "ar": "في بايثون، القيم `7` (`int`) و`7.0` (`float`) و`\"7\"` (`str`) مختلفة في النوع، وكذلك `True` (`bool`) تختلف عن `\"True\"` (`str`). ويمكن معرفة نوع أي قيمة باستخدام الدالة `type()`.",
           "src": { "file": "python1-f09", "page": 27 }
         },
         {
           "type": "h",
-          "text": "الإدخال `input()` والإخراج `print()`"
+          "text": "Input `input()` and Output `print()`",
+          "ar": "الإدخال `input()` والإخراج `print()`"
         },
         {
           "type": "list",
           "items": [
+            "**`input(\"prompt message\")`**: Displays the prompt message to the user, waits until they type something and press `Enter`, and **always returns the value as a string (`str`)** even if the user enters digits. It must be assigned to a variable to save the input: `variable_name = input(\"prompt\")`.",
+            "**`print()`**: Displays output on the standard output device (screen / `Console`).",
+            "**Comma `,` inside `print()`**: Allows mixing different types (strings and numbers) and automatically inserts a **single space** between arguments so words do not stick together.",
+            "**Plus `+` inside `print()`**: Concatenates strings only (requires converting numbers with `str()` first) and does not add automatic spaces."
+          ],
+          "itemsAr": [
             "**الدالة `input(\"prompt message\")`**: تعرض رسالة الطلب للمستخدم وتنتظره حتى يكتب شيئًا ويضغط `Enter`، ثم **ترجع القيمة دائمًا على شكل نص (`str`)** حتى لو أدخل المستخدم أرقامًا. ويجب إسنادها إلى متغير لحفظ المدخل: `variable_name = input(\"prompt\")`.",
             "**الدالة `print()`**: تعرض المخرجات على جهاز الإخراج القياسي (الشاشة / `Console`).",
             "**الفاصلة `,` داخل `print()`**: تسمح بخلط أنواع مختلفة (نصوص وأرقام) وتضيف **مسافة واحدة تلقائيًا** بين الوسائط حتى لا تلتصق الكلمات.",
@@ -423,22 +557,29 @@
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة بين الفاصلة (,) والزائد (+) داخل print()",
-          "columns": ["الفاصلة ( , )", "الزائد ( + )"],
+          "title": "Comparison Between Comma (,) and Plus (+) Inside print()",
+          "titleAr": "مقارنة بين الفاصلة (,) والزائد (+) داخل print()",
+          "columns": ["Comma ( , )", "Plus ( + )"],
           "rows": [
-            { "label": "خلط نص ورقم", "cells": ["مسموح مباشرة دون تحويل", "ممنوع — يجب تحويل الرقم بـ str() أولًا وإلا يحدث TypeError"] },
-            { "label": "المسافات بين الأجزاء", "cells": ["تُضاف مسافة واحدة تلقائيًا بين كل وسيطين", "لا تُضاف مسافات تلقائيًا؛ يجب وضعها يدويًا داخل النصوص"] },
-            { "label": "مثال المخرج", "cells": ["my fav num is 1 . x = 1", "my fav num is 1. x = 1"] }
+            { "label": "Mixing string and number", "cells": ["Allowed directly without conversion", "Not allowed — must convert the number with str() first or TypeError occurs"] },
+            { "label": "Spacing between parts", "cells": ["Adds one space automatically between each pair of arguments", "No automatic spaces; spaces must be placed manually inside strings"] },
+            { "label": "Output example", "cells": ["my fav num is 1 . x = 1", "my fav num is 1. x = 1"] }
           ],
           "src": { "file": "python1-f09", "page": "31-32" }
         },
         {
           "type": "h",
-          "text": "دوال التحويل (Type Conversion / Casting)"
+          "text": "Type Conversion / Casting Functions",
+          "ar": "دوال التحويل (Type Conversion / Casting)"
         },
         {
           "type": "list",
           "items": [
+            "**`int()`**: Converts a string or float to an integer. **Watch out**: when converting a float, it **truncates** the decimal part without rounding (`int(7.9) = 7`, not `8`). Also, `int(\"7.9\")` or `int(\"abc\")` raises a `ValueError`.",
+            "**`float()`**: Converts a string or integer to a floating-point number (`float(\"4.5\") = 4.5`, `float(3) = 3.0`).",
+            "**`str()`**: Converts any value to a string (`str(10) = \"10\"`)."
+          ],
+          "itemsAr": [
             "**`int()`**: تحوّل نصًا أو عددًا عشريًا إلى عدد صحيح. **انتبه**: عند تحويل عدد عشري تقوم **بقطع** الجزء العشري دون تقريب (`int(7.9) = 7`، وليس `8`). كما أن `int(\"7.9\")` أو `int(\"abc\")` يسبب `ValueError`.",
             "**`float()`**: تحوّل نصًا أو عددًا صحيحًا إلى عدد عشري (`float(\"4.5\") = 4.5`، `float(3) = 3.0`).",
             "**`str()`**: تحوّل أي قيمة إلى نص (`str(10) = \"10\"`)."
@@ -450,20 +591,22 @@
         },
         {
           "type": "example",
-          "title": "فخ input() الشهير: الضرب بدون تحويل مقابل مع التحويل",
+          "title": "The Famous input() Trap: Multiplying Without vs. With Conversion",
           "code": "# بدون تحويل\ntext = input(\"Type anything... \")  # أدخل المستخدم 8\nprint(5 * text)\n\n# مع التحويل إلى int\nnum = int(input(\"Type a number... \"))  # أدخل المستخدم 8\nprint(5 * num)",
           "lang": "python",
           "output": "88888\n40",
-          "explain": "في الحالة الأولى أعادت `input()` النص `\"8\"`، وضرب النص في 5 يكرره 5 مرات ليصبح `88888`. أما بعد التحويل بـ `int()` فأصبح `8` عددًا صحيحًا وضربه في 5 يعطي `40`.",
+          "explain": "In the first case, `input()` returned the string `\"8\"`, and multiplying a string by 5 repeats it 5 times to produce `88888`. After converting with `int()`, `8` becomes an integer and multiplying it by 5 gives `40`.",
+          "explainAr": "في الحالة الأولى أعادت `input()` النص `\"8\"`، وضرب النص في 5 يكرره 5 مرات ليصبح `88888`. أما بعد التحويل بـ `int()` فأصبح `8` عددًا صحيحًا وضربه في 5 يعطي `40`.",
           "src": { "file": "python1-f09", "page": "29-30" }
         },
         {
           "type": "example",
-          "title": "برنامج يطلب الاسم والعمر والوزن ويطبعها",
+          "title": "Program Requesting Name, Age, and Weight and Printing Them",
           "code": "x = input(\"Enter your name: \")\ny = int(input(\"Enter your age: \"))\nz = float(input(\"Enter your weight: \"))\nprint(\"name is\", x, \"age is\", y, \"weight is\", z)",
           "lang": "python",
           "output": "Enter your name: daliah\nEnter your age: 25\nEnter your weight: 48.5\nname is daliah age is 25 weight is 48.5",
-          "explain": "الاسم نص لا يحتاج تحويلًا، والعمر عدد صحيح فيُحوّل بـ `int()`، والوزن قد يحتوي كسرًا فيُحوّل بـ `float()`. والفاصلة في `print()` تفصل بين الوسائط بمسافة تلقائية.",
+          "explain": "The name is a string and needs no conversion, the age is a whole number converted with `int()`, and the weight may have a decimal part so it is converted with `float()`. Commas in `print()` separate arguments with an automatic space.",
+          "explainAr": "الاسم نص لا يحتاج تحويلًا، والعمر عدد صحيح فيُحوّل بـ `int()`، والوزن قد يحتوي كسرًا فيُحوّل بـ `float()`. والفاصلة في `print()` تفصل بين الوسائط بمسافة تلقائية.",
           "src": { "file": "python1-f09", "page": "35-36" }
         }
       ],
@@ -473,15 +616,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "ما ناتج `int(9.8)` في بايثون؟",
-          "options": ["10", "9", "9.8", "خطأ ValueError"],
+          "q": "What is the result of `int(9.8)` in Python?",
+          "qAr": "ما ناتج `int(9.8)` في بايثون؟",
+          "options": ["10", "9", "9.8", "ValueError"],
+          "optionsAr": ["10", "9", "9.8", "خطأ ValueError"],
           "answer": 1,
           "whyWrong": {
-            "0": "`int()` لا تقرّب العدد لأقرب عدد صحيح، بل تقطع الجزء العشري.",
-            "2": "`int()` ترجع عددًا صحيحًا دون فاصلة عشرية.",
-            "3": "`ValueError` يحدث عند تمرير نص مثل `int(\"9.8\")`، وليس عند تمرير عدد عشري."
+            "0": "`int()` does not round to the nearest integer; it truncates the decimal part.",
+            "2": "`int()` returns an integer without a decimal point.",
+            "3": "`ValueError` happens when passing a decimal string like `int(\"9.8\")`, not when passing a float."
           },
-          "explain": "الدالة `int()` تقطع الجزء العشري دون تقريب، لذلك `int(9.8)` تعطي `9`.",
+          "explain": "The `int()` function truncates the fractional part without rounding, so `int(9.8)` evaluates to `9`.",
+          "explainAr": "الدالة `int()` تقطع الجزء العشري دون تقريب، لذلك `int(9.8)` تعطي `9`.",
           "src": { "file": "python1-f09", "page": 38 }
         },
         {
@@ -489,15 +635,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "إذا أدخل المستخدم `4` ثم `5` في الكود: `n1 = input(); n2 = input(); print(n1 + n2)` فما المخرج؟",
-          "options": ["9", "9.0", "45", "خطأ TypeError"],
+          "q": "If the user enters `4` then `5` for the code `n1 = input(); n2 = input(); print(n1 + n2)`, what is the output?",
+          "qAr": "إذا أدخل المستخدم `4` ثم `5` في الكود: `n1 = input(); n2 = input(); print(n1 + n2)` فما المخرج؟",
+          "options": ["9", "9.0", "45", "TypeError"],
+          "optionsAr": ["9", "9.0", "45", "خطأ TypeError"],
           "answer": 2,
           "whyWrong": {
-            "0": "لا يحدث جمع رياضي لعدم استخدام `int()` أو `float()`.",
-            "1": "القيمتان نصيتان وليستا عشريتين.",
-            "3": "كلاهما من نوع `str` فدمجهما بـ `+` صحيح."
+            "0": "No arithmetic addition occurs because neither `int()` nor `float()` was used.",
+            "1": "Both values are strings, not floats.",
+            "3": "Both are of type `str`, so concatenating them with `+` is valid."
           },
-          "explain": "`input()` تعيد نصًا دائمًا، لذا `\"4\" + \"5\"` تدمج النصين ليكون الناتج `45`.",
+          "explain": "`input()` always returns a string, so `\"4\" + \"5\"` concatenates the two strings to output `45`.",
+          "explainAr": "`input()` تعيد نصًا دائمًا، لذا `\"4\" + \"5\"` تدمج النصين ليكون الناتج `45`.",
           "src": { "file": "python1-f09", "page": 40 }
         }
       ]
@@ -506,12 +655,19 @@
   "summary": [
     {
       "type": "p",
-      "text": "تسير المحاضرة في خط واحد متكامل: تفكر في المشكلة بالتفكير الحاسوبي (`Computational Thinking`) ← تخطط لها عبر مراحل تطوير البرمجيات الست (`Analyze → Specify → Design → Implement → Test/Debug → Maintain`) ← ثم تكتبها بلغة بايثون باستخدام المتغيرات وأنواع البيانات والعمليات الرياضية ودوال الإدخال والإخراج والتحويل.",
+      "text": "This lecture follows a cohesive path: think through the problem using **Computational Thinking** → plan it with the six software development phases (`Analyze → Specify → Design → Implement → Test/Debug → Maintain`) → then write it in Python using variables, data types, mathematical operations, input/output, and type conversion.",
+      "ar": "تسير المحاضرة في خط واحد متكامل: تفكر في المشكلة بالتفكير الحاسوبي (`Computational Thinking`) ← تخطط لها عبر مراحل تطوير البرمجيات الست (`Analyze → Specify → Design → Implement → Test/Debug → Maintain`) ← ثم تكتبها بلغة بايثون باستخدام المتغيرات وأنواع البيانات والعمليات الرياضية ودوال الإدخال والإخراج والتحويل.",
       "src": { "file": "python1-f09", "page": "36-37" }
     },
     {
       "type": "list",
       "items": [
+        "**Python**: General-purpose, released in `1991`, multi-paradigm, cross-platform, simple syntax, and `Interpreted`.",
+        "**Python Components**: `Functions` and `Classes` live inside a `Module`, and `Modules` live inside a `Package`.",
+        "**Mathematical Operators**: `+`, `-`, `*`, `/` (always returns `float`), `%` (remainder), `**` (exponent).",
+        "**Input & Conversion**: `input()` always returns `str`; convert it with `int()` or `float()` before calculating, and use `str()` when concatenating with `+`."
+      ],
+      "itemsAr": [
         "**بايثون**: متعددة الأغراض، صدرت عام `1991`، متعددة الأنماط، متعددة الأنظمة، بسيطة الصيغة، ومفسَّرة (`Interpreted`).",
         "**مكونات بايثون**: `Functions` و`Classes` داخل `Module`، و`Modules` داخل `Package`.",
         "**العوامل الرياضية**: `+`, `-`, `*`, `/` (ناتجها `float` دائمًا)، `%` (باقي القسمة)، `**` (الأس).",
@@ -521,24 +677,98 @@
     }
   ],
   "glossary": [
-    { "term": "Computational Thinking", "def": "التفكير الحاسوبي: صياغة المشكلة والتعبير عن حلها بطريقة يمكن لحاسوب (إنسان أو آلة) تنفيذها بفعالية.", "src": { "file": "python1-f09", "page": 41 } },
-    { "term": "Abstraction", "def": "التجريد: إهمال التفاصيل غير المهمة والتركيز على جوهر المشكلة.", "src": { "file": "python1-f09", "page": 41 } },
-    { "term": "Algorithm", "def": "الخوارزمية: خطوات مرتبة ومحددة لحل المشكلة وتحويل المدخلات إلى مخرجات.", "src": { "file": "python1-f09", "page": 41 } },
-    { "term": "Pseudocode", "def": "الشيفرة الزائفة: لغة إنجليزية دقيقة تصف خطوات البرنامج دون التقيد بلغة برمجة.", "src": { "file": "python1-f09", "page": 42 } },
-    { "term": "Debugging", "def": "تصحيح الأخطاء: عملية تحديد مكان الأخطاء البرمجية (Bugs) وإصلاحها.", "src": { "file": "python1-f09", "page": 42 } },
-    { "term": "Module", "def": "الوحدة: ملف بايثون (.py) يحتوي على مجموعة من الدوال (Functions) والأصناف (Classes).", "src": { "file": "python1-f09", "page": 42 } },
-    { "term": "Package", "def": "الحزمة: مجلد يحتوي على مجموعة من الوحدات (Modules).", "src": { "file": "python1-f09", "page": 42 } },
-    { "term": "Variable", "def": "المتغير: موقع مسمّى في الذاكرة لتخزين قيمة، يُنشأ عند أول إسناد بـ `=`.", "src": { "file": "python1-f09", "page": 42 } },
-    { "term": "Keyword", "def": "كلمة محجوزة: كلمة خاصة بلغة بايثون لا يجوز استخدامها كاسم متغير.", "src": { "file": "python1-f09", "page": 43 } },
-    { "term": "Cast / Type Conversion", "def": "تحويل النوع: تغيير نوع قيمة من نوع بيانات إلى آخر مثل `int()` و`float()` و`str()`.", "src": { "file": "python1-f09", "page": 43 } }
+    {
+      "term": "Computational Thinking",
+      "def": "Formulating a problem and expressing its solution in a way that a computer (human or machine) can effectively carry out.",
+      "ar": "التفكير الحاسوبي: صياغة المشكلة والتعبير عن حلها بطريقة يمكن لحاسوب (إنسان أو آلة) تنفيذها بفعالية.",
+      "src": { "file": "python1-f09", "page": 41 }
+    },
+    {
+      "term": "Abstraction",
+      "def": "Ignoring irrelevant details and focusing on the core of the problem.",
+      "ar": "التجريد: إهمال التفاصيل غير المهمة والتركيز على جوهر المشكلة.",
+      "src": { "file": "python1-f09", "page": 41 }
+    },
+    {
+      "term": "Algorithm",
+      "def": "Ordered, well-defined steps to solve a problem and convert inputs into outputs.",
+      "ar": "الخوارزمية: خطوات مرتبة ومحددة لحل المشكلة وتحويل المدخلات إلى مخرجات.",
+      "src": { "file": "python1-f09", "page": 41 }
+    },
+    {
+      "term": "Pseudocode",
+      "def": "Precise English describing the steps of a program without being tied to a programming language.",
+      "ar": "الشيفرة الزائفة: لغة إنجليزية دقيقة تصف خطوات البرنامج دون التقيد بلغة برمجة.",
+      "src": { "file": "python1-f09", "page": 42 }
+    },
+    {
+      "term": "Debugging",
+      "def": "The process of locating software errors (Bugs) and fixing them.",
+      "ar": "تصحيح الأخطاء: عملية تحديد مكان الأخطاء البرمجية (Bugs) وإصلاحها.",
+      "src": { "file": "python1-f09", "page": 42 }
+    },
+    {
+      "term": "Module",
+      "def": "A Python file (.py) containing a collection of Functions and Classes.",
+      "ar": "الوحدة: ملف بايثون (.py) يحتوي على مجموعة من الدوال (Functions) والأصناف (Classes).",
+      "src": { "file": "python1-f09", "page": 42 }
+    },
+    {
+      "term": "Package",
+      "def": "A folder containing a collection of Modules.",
+      "ar": "الحزمة: مجلد يحتوي على مجموعة من الوحدات (Modules).",
+      "src": { "file": "python1-f09", "page": 42 }
+    },
+    {
+      "term": "Variable",
+      "def": "A named location in memory for storing a value, created upon first assignment with `=`.",
+      "ar": "المتغير: موقع مسمّى في الذاكرة لتخزين قيمة، يُنشأ عند أول إسناد بـ `=`.",
+      "src": { "file": "python1-f09", "page": 42 }
+    },
+    {
+      "term": "Keyword",
+      "def": "A reserved word built into Python that cannot be used as a variable name.",
+      "ar": "كلمة محجوزة: كلمة خاصة بلغة بايثون لا يجوز استخدامها كاسم متغير.",
+      "src": { "file": "python1-f09", "page": 43 }
+    },
+    {
+      "term": "Cast / Type Conversion",
+      "def": "Changing a value from one data type to another, such as with `int()`, `float()`, and `str()`.",
+      "ar": "تحويل النوع: تغيير نوع قيمة من نوع بيانات إلى آخر مثل `int()` و`float()` و`str()`.",
+      "src": { "file": "python1-f09", "page": 43 }
+    }
   ],
   "dontForget": [
-    { "text": "`Specifications` تجيب عن **ماذا (`What`)**، بينما `Design` تجيب عن **كيف (`How`)**.", "src": { "file": "python1-f09", "page": 37 } },
-    { "text": "القسمة `/` تعطي دائمًا `float` حتى لو كانت تامة (`10 / 2 = 5.0`)، و`%` تعطي باقي القسمة، و`**` للأس (وليس `^`).", "src": { "file": "python1-f09", "page": 37 } },
-    { "text": "الدالة `input()` ترجع دائمًا نصًا (`str`) حتى لو أدخل المستخدم أرقامًا، فيجب تحويلها بـ `int()` أو `float()` قبل أي حساب.", "src": { "file": "python1-f09", "page": 37 } },
-    { "text": "الدالة `int()` عند تحويل عدد عشري **تقطع** الجزء العشري ولا تقرّب (`int(7.9) = 7`)، بينما `int(\"7.9\")` يعطي `ValueError`.", "src": { "file": "python1-f09", "page": 37 } },
-    { "text": "الفاصلة `,` في `print()` تقبل أنواعًا مختلفة وتضيف مسافة تلقائيًا، أما `+` فيدمج نصوصًا فقط ولا يضيف مسافات.", "src": { "file": "python1-f09", "page": 37 } },
-    { "text": "كتابة الثوابت بأحرف كبيرة (`CONSTANT_NAME`) اتفاق أسلوبي (`Convention`) وليس قاعدة تفرضها بايثون.", "src": { "file": "python1-f09", "page": 37 } }
+    {
+      "text": "`Specifications` answers **What**, whereas `Design` answers **How**.",
+      "ar": "`Specifications` تجيب عن **ماذا (`What`)**، بينما `Design` تجيب عن **كيف (`How`)**.",
+      "src": { "file": "python1-f09", "page": 37 }
+    },
+    {
+      "text": "Division `/` always returns a `float` even when exact (`10 / 2 = 5.0`), `%` returns the remainder, and `**` is exponentiation (not `^`).",
+      "ar": "القسمة `/` تعطي دائمًا `float` حتى لو كانت تامة (`10 / 2 = 5.0`)، و`%` تعطي باقي القسمة، و`**` للأس (وليس `^`).",
+      "src": { "file": "python1-f09", "page": 37 }
+    },
+    {
+      "text": "`input()` always returns a string (`str`) even if the user enters digits, so convert it with `int()` or `float()` before any calculation.",
+      "ar": "الدالة `input()` ترجع دائمًا نصًا (`str`) حتى لو أدخل المستخدم أرقامًا، فيجب تحويلها بـ `int()` أو `float()` قبل أي حساب.",
+      "src": { "file": "python1-f09", "page": 37 }
+    },
+    {
+      "text": "When converting a float, `int()` **truncates** the decimal part without rounding (`int(7.9) = 7`), whereas `int(\"7.9\")` raises a `ValueError`.",
+      "ar": "الدالة `int()` عند تحويل عدد عشري **تقطع** الجزء العشري ولا تقرّب (`int(7.9) = 7`)، بينما `int(\"7.9\")` يعطي `ValueError`.",
+      "src": { "file": "python1-f09", "page": 37 }
+    },
+    {
+      "text": "A comma `,` in `print()` accepts mixed types and inserts a space automatically, while `+` concatenates strings only and adds no spaces.",
+      "ar": "الفاصلة `,` في `print()` تقبل أنواعًا مختلفة وتضيف مسافة تلقائيًا، أما `+` فيدمج نصوصًا فقط ولا يضيف مسافات.",
+      "src": { "file": "python1-f09", "page": 37 }
+    },
+    {
+      "text": "Writing constants in uppercase (`CONSTANT_NAME`) is a style `Convention`, not a rule enforced by Python.",
+      "ar": "كتابة الثوابت بأحرف كبيرة (`CONSTANT_NAME`) اتفاق أسلوبي (`Convention`) وليس قاعدة تفرضها بايثون.",
+      "src": { "file": "python1-f09", "page": 37 }
+    }
   ],
   "questions": [
     {
@@ -546,15 +776,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "في أي عام صدرت لغة بايثون (`Python`)؟",
+      "q": "In what year was `Python` released?",
+      "qAr": "في أي عام صدرت لغة بايثون (`Python`)؟",
       "options": ["1981", "1991", "2001", "2011"],
+      "optionsAr": ["1981", "1991", "2001", "2011"],
       "answer": 1,
       "whyWrong": {
-        "0": "لم تكن بايثون قد صدرت بعد في 1981.",
-        "2": "صدرت قبل 2001 بعشر سنوات.",
-        "3": "تاريخ متأخر جدًا مقارنة بصدورها الفعلي."
+        "0": "Python had not yet been released in 1981.",
+        "2": "Python was released ten years before 2001.",
+        "3": "This date is far too late compared to its actual release."
       },
-      "explain": "صدرت لغة بايثون عام `1991` وهي لغة متعددة الأغراض والأنماط.",
+      "explain": "Python was released in `1991` as a general-purpose, multi-paradigm language.",
+      "explainAr": "صدرت لغة بايثون عام `1991` وهي لغة متعددة الأغراض والأنماط.",
       "src": { "file": "python1-f09", "page": 38 }
     },
     {
@@ -562,15 +795,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "في أي مرحلة من مراحل تطوير البرمجيات يُحدَّد «كيف» (`How`) سيعمل البرنامج وتُطوَّر الخوارزمية؟",
+      "q": "In which phase of the software development process is **how** the program will work determined and the algorithm developed?",
+      "qAr": "في أي مرحلة من مراحل تطوير البرمجيات يُحدَّد «كيف» (`How`) سيعمل البرنامج وتُطوَّر الخوارزمية؟",
       "options": ["Analyze", "Specifications", "Design", "Maintain"],
+      "optionsAr": ["Analyze", "Specifications", "Design", "Maintain"],
       "answer": 2,
       "whyWrong": {
-        "0": "التحليل لفهم المشكلة المطلوب حلها.",
-        "1": "المواصفات تحدد ماذا (`What`) سيفعل البرنامج لا كيف.",
-        "3": "الصيانة تكون بعد تشغيل البرنامج لتطويره استجابة لاحتياجات المستخدمين."
+        "0": "Analysis is for understanding the problem to be solved.",
+        "1": "Specifications define **what** the program will do, not how.",
+        "3": "Maintenance takes place after the program is deployed to evolve it for user needs."
       },
-      "explain": "مرحلة التصميم (`Create a Design`) هي التي تحدد البنية العامة وكيفية عمل البرنامج والخوارزمية.",
+      "explain": "The `Create a Design` phase defines the overall structure, how the program will work, and the algorithm.",
+      "explainAr": "مرحلة التصميم (`Create a Design`) هي التي تحدد البنية العامة وكيفية عمل البرنامج والخوارزمية.",
       "src": { "file": "python1-f09", "page": 38 }
     },
     {
@@ -578,15 +814,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "applied",
-      "q": "ما ناتج العملية `2 ** 3` في بايثون؟",
+      "q": "What is the result of `2 ** 3` in Python?",
+      "qAr": "ما ناتج العملية `2 ** 3` في بايثون؟",
       "options": ["6", "8", "9", "5"],
+      "optionsAr": ["6", "8", "9", "5"],
       "answer": 1,
       "whyWrong": {
-        "0": "`2 * 3 = 6` لكن `**` هو الأس وليس الضرب.",
-        "2": "`3 ** 2 = 9` وليس `2 ** 3`.",
+        "0": "`2 * 3 = 6`, but `**` is exponentiation, not multiplication.",
+        "2": "`3 ** 2 = 9`, not `2 ** 3`.",
         "3": "`2 + 3 = 5`."
       },
-      "explain": "العامل `**` هو الأس، لذا `2 ** 3 = 2 × 2 × 2 = 8`.",
+      "explain": "The `**` operator is exponentiation, so `2 ** 3 = 2 × 2 × 2 = 8`.",
+      "explainAr": "العامل `**` هو الأس، لذا `2 ** 3 = 2 × 2 × 2 = 8`.",
       "src": { "file": "python1-f09", "page": 38 }
     },
     {
@@ -594,15 +833,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "أي مما يلي **ليس** اسم متغير صالحًا في بايثون؟",
+      "q": "Which of the following is **not** a valid variable name in Python?",
+      "qAr": "أي مما يلي **ليس** اسم متغير صالحًا في بايثون؟",
       "options": ["_name", "Name2", "for", "my_age"],
+      "optionsAr": ["_name", "Name2", "for", "my_age"],
       "answer": 2,
       "whyWrong": {
-        "0": "البدء بـ `_` مسموح.",
-        "1": "يبدأ بحرف ويحتوي رقمًا بعده، وهو صالح.",
-        "3": "يحتوي حروفًا و`_` فقط، وهو صالح."
+        "0": "Starting with `_` is allowed.",
+        "1": "Starts with a letter followed by a digit, which is valid.",
+        "3": "Contains only letters and `_`, which is valid."
       },
-      "explain": "`for` كلمة محجوزة (`Keyword`) في بايثون، فلا يجوز استخدامها كاسم متغير.",
+      "explain": "`for` is a reserved `Keyword` in Python, so it cannot be used as a variable name.",
+      "explainAr": "`for` كلمة محجوزة (`Keyword`) في بايثون، فلا يجوز استخدامها كاسم متغير.",
       "src": { "file": "python1-f09", "page": 38 }
     },
     {
@@ -610,15 +852,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ما نوع القيمة `\"3.5\"` في بايثون؟",
+      "q": "What is the data type of `\"3.5\"` in Python?",
+      "qAr": "ما نوع القيمة `\"3.5\"` في بايثون؟",
       "options": ["int", "float", "str", "bool"],
+      "optionsAr": ["int", "float", "str", "bool"],
       "answer": 2,
       "whyWrong": {
-        "0": "ليست عددًا صحيحًا بل نص داخل علامتي تنصيص.",
-        "1": "وجود علامتي التنصيص يجعلها نصًا (`str`) وليس `float`.",
-        "3": "النوع `bool` يقتصر على `True` و`False`."
+        "0": "It is not an integer; it is text enclosed in quotation marks.",
+        "1": "The quotation marks make it a string (`str`), not a `float`.",
+        "3": "The `bool` type is limited to `True` and `False`."
       },
-      "explain": "أي قيمة موضوعة بين علامتي تنصيص هي نص من نوع `str` حتى لو احتوت أرقامًا أو فاصلة عشرية.",
+      "explain": "Any value enclosed in quotes is a string of type `str`, even if it contains digits or a decimal point.",
+      "explainAr": "أي قيمة موضوعة بين علامتي تنصيص هي نص من نوع `str` حتى لو احتوت أرقامًا أو فاصلة عشرية.",
       "src": { "file": "python1-f09", "page": 38 }
     },
     {
@@ -626,15 +871,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما مخرجات الكود التالي؟\n```python\na = 4\nb = a * 2\na = 10\nprint(a, b)\n```",
+      "q": "What is the output of the following code?\n```python\na = 4\nb = a * 2\na = 10\nprint(a, b)\n```",
+      "qAr": "ما مخرجات الكود التالي؟\n```python\na = 4\nb = a * 2\na = 10\nprint(a, b)\n```",
       "options": ["4 8", "10 20", "10 8", "4 20"],
+      "optionsAr": ["4 8", "10 20", "10 8", "4 20"],
       "answer": 2,
       "whyWrong": {
-        "0": "تغيّرت قيمة `a` إلى `10` قبل الطباعة.",
-        "1": "تغيير `a` لاحقًا لا يعيد حساب `b` تلقائيًا.",
-        "3": "`a` أصبحت `10` و`b` بقيت `8`."
+        "0": "`a` was updated to `10` before printing.",
+        "1": "Changing `a` later does not automatically recalculate `b`.",
+        "3": "`a` became `10` and `b` remained `8`."
       },
-      "explain": "حُسبت `b` عندما كانت `a = 4` فأصبحت `8`، ثم تغيرت `a` إلى `10` دون أن تتأثر `b`، فتطبع الدالة `10 8`.",
+      "explain": "`b` was calculated when `a = 4`, making `b = 8`; then `a` changed to `10` without affecting `b`, so `print` outputs `10 8`.",
+      "explainAr": "حُسبت `b` عندما كانت `a = 4` فأصبحت `8`، ثم تغيرت `a` إلى `10` دون أن تتأثر `b`، فتطبع الدالة `10 8`.",
       "src": { "file": "python1-f09", "page": 39 }
     },
     {
@@ -642,10 +890,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "في بايثون، يجب تحديد نوع المتغير قبل استخدامه ولا يمكن تغيير نوعه لاحقًا.",
+      "q": "In Python, you must declare a variable's type before using it, and its type cannot be changed later.",
+      "qAr": "في بايثون، يجب تحديد نوع المتغير قبل استخدامه ولا يمكن تغيير نوعه لاحقًا.",
       "answer": false,
-      "whyWrong": "تتميز بايثون بالأنواع الديناميكية (`Dynamic Typing`)؛ فلا تحتاج لتصريح بنوع المتغير ويمكن تغيير نوعه عند إسناد قيمة من نوع آخر.",
-      "explain": "يُنشأ المتغير عند أول إسناد دون الحاجة لتحديد نوعه، ويمكن أن يتغير نوعه بعد تعيينه (مثل تغير `x` من `5` إلى `\"Robert\"`).",
+      "whyWrong": "Python features `Dynamic Typing`; you do not need to declare a variable's type and its type can change when assigned a value of another type.",
+      "explain": "A variable is created upon first assignment without declaring a type, and its type can change after being set (such as `x` changing from `5` to `\"Robert\"`).",
+      "explainAr": "يُنشأ المتغير عند أول إسناد دون الحاجة لتحديد نوعه، ويمكن أن يتغير نوعه بعد تعيينه (مثل تغير `x` من `5` إلى `\"Robert\"`).",
       "src": { "file": "python1-f09", "page": 39 }
     },
     {
@@ -653,10 +903,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "المتغيران `age` و`Age` يشيران إلى نفس المتغير في بايثون.",
+      "q": "The variables `age` and `Age` refer to the same variable in Python.",
+      "qAr": "المتغيران `age` و`Age` يشيران إلى نفس المتغير في بايثون.",
       "answer": false,
-      "whyWrong": "أسماء المتغيرات في بايثون حساسة لحالة الأحرف (`Case-Sensitive`)، لذلك `age` و`Age` متغيران مختلفان تمامًا.",
-      "explain": "بايثون حساسة لحالة الأحرف (`age ≠ Age ≠ AGE`).",
+      "whyWrong": "Variable names in Python are `Case-Sensitive`, so `age` and `Age` are two completely different variables.",
+      "explain": "Python is case-sensitive (`age ≠ Age ≠ AGE`).",
+      "explainAr": "بايثون حساسة لحالة الأحرف (`age ≠ Age ≠ AGE`).",
       "src": { "file": "python1-f09", "page": 39 }
     },
     {
@@ -664,10 +916,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "كتابة أسماء الثوابت بأحرف كبيرة مثل `MAX_SPEED` هي قاعدة إلزامية تفرضها لغة بايثون وتمنع تغيير قيمتها.",
+      "q": "Writing constant names in uppercase like `MAX_SPEED` is a mandatory rule enforced by Python that prevents changing their values.",
+      "qAr": "كتابة أسماء الثوابت بأحرف كبيرة مثل `MAX_SPEED` هي قاعدة إلزامية تفرضها لغة بايثون وتمنع تغيير قيمتها.",
       "answer": false,
-      "whyWrong": "كتابة الثوابت بأحرف كبيرة هي اتفاق أسلوبي (`Convention`) بين المبرمجين فقط، ولا تمنع بايثون تغيير قيمة الثابت.",
-      "explain": "بايثون نفسها لا تمنع تغيير قيمة الثابت؛ الكتابة بأحرف كبيرة هي أسلوب متعارف عليه للتمييز عن المتغيرات.",
+      "whyWrong": "Writing constants in uppercase is only a `Convention` among programmers, and Python does not prevent changing a constant's value.",
+      "explain": "Python itself does not prevent modifying a constant; uppercase naming is simply a style convention to distinguish constants from variables.",
+      "explainAr": "بايثون نفسها لا تمنع تغيير قيمة الثابت؛ الكتابة بأحرف كبيرة هي أسلوب متعارف عليه للتمييز عن المتغيرات.",
       "src": { "file": "python1-f09", "page": 39 }
     },
     {
@@ -675,9 +929,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "إذا أدخل المستخدم الرقم `3` في الكود `text = input(\"Enter: \"); print(text * 4)` فإن المخرج سيكون ____.",
+      "q": "If the user enters `3` in the code `text = input(\"Enter: \"); print(text * 4)`, the output will be ____.",
+      "qAr": "إذا أدخل المستخدم الرقم `3` في الكود `text = input(\"Enter: \"); print(text * 4)` فإن المخرج سيكون ____.",
       "answers": ["3333"],
-      "explain": "الدالة `input()` تعيد النص `\"3\"`، وضرب النص في `4` يكرره 4 مرات ليطبع `3333`.",
+      "explain": "`input()` returns the string `\"3\"`, and multiplying a string by `4` repeats it 4 times to print `3333`.",
+      "explainAr": "الدالة `input()` تعيد النص `\"3\"`، وضرب النص في `4` يكرره 4 مرات ليطبع `3333`.",
       "src": { "file": "python1-f09", "page": 40 }
     },
     {
@@ -685,9 +941,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "لقيمتي `x = 7` و`y = 2`، فإن ناتج `print(x % y, x ** y, x / y)` هو `1 49` ثم ____.",
+      "q": "Given `x = 7` and `y = 2`, the output of `print(x % y, x ** y, x / y)` is `1 49` followed by ____.",
+      "qAr": "لقيمتي `x = 7` و`y = 2`، فإن ناتج `print(x % y, x ** y, x / y)` هو `1 49` ثم ____.",
       "answers": ["3.5"],
-      "explain": "`7 % 2 = 1`، و`7 ** 2 = 49`، و`7 / 2 = 3.5`.",
+      "explain": "`7 % 2 = 1`, `7 ** 2 = 49`, and `7 / 2 = 3.5`.",
+      "explainAr": "`7 % 2 = 1`، و`7 ** 2 = 49`، و`7 / 2 = 3.5`.",
       "src": { "file": "python1-f09", "page": 40 }
     },
     {
@@ -695,14 +953,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق كل مصطلح من مصطلحات المحاضرة الأولى بمعناه الصحيح:",
+      "q": "Match each term from Lecture 1 with its correct meaning:",
+      "qAr": "طابق كل مصطلح من مصطلحات المحاضرة الأولى بمعناه الصحيح:",
       "pairs": [
-        { "left": "Abstraction", "right": "تجاهل التفاصيل غير المهمة والتركيز على جوهر المشكلة" },
-        { "left": "Debugging", "right": "تحديد مكان الأخطاء (Bugs) وإصلاحها" },
-        { "left": "Package", "right": "مجموعة من الوحدات (Modules)" },
-        { "left": "Concatenation", "right": "دمج النصوص معًا باستخدام +" }
+        { "left": "Abstraction", "right": "Ignoring irrelevant details and focusing on the core of the problem" },
+        { "left": "Debugging", "right": "Locating software errors (Bugs) and fixing them" },
+        { "left": "Package", "right": "A collection of Modules" },
+        { "left": "Concatenation", "right": "Joining strings together using +" }
       ],
-      "explain": "كل مصطلح يطابق تعريفه الرسمي الوارد في المحاضرة الأولى.",
+      "explain": "Each term matches its official definition presented in Lecture 1.",
+      "explainAr": "كل مصطلح يطابق تعريفه الرسمي الوارد في المحاضرة الأولى.",
       "src": { "file": "python1-f09", "page": "41-43" }
     },
     {
@@ -710,16 +970,18 @@
       "type": "order",
       "difficulty": 2,
       "skill": "recall",
-      "q": "رتّب مراحل عملية تطوير البرمجيات (`Software Development Process`) الست بالترتيب الصحيح:",
+      "q": "Order the six phases of the `Software Development Process` in the correct sequence:",
+      "qAr": "رتّب مراحل عملية تطوير البرمجيات (`Software Development Process`) الست بالترتيب الصحيح:",
       "items": [
-        "Analyze the Problem (تحليل المشكلة)",
-        "Determine Specifications (تحديد المواصفات)",
-        "Create a Design (إنشاء التصميم)",
-        "Implement the Design (تنفيذ التصميم)",
-        "Test / Debug the Program (الاختبار وتصحيح الأخطاء)",
-        "Maintain the Program (صيانة البرنامج)"
+        "Analyze the Problem",
+        "Determine Specifications",
+        "Create a Design",
+        "Implement the Design",
+        "Test / Debug the Program",
+        "Maintain the Program"
       ],
-      "explain": "تبدأ العملية بتحليل المشكلة ثم تحديد المواصفات فالتصميم فالتنفيذ فالاختبار والتصحيح وأخيرًا الصيانة المستمرة.",
+      "explain": "The process starts by analyzing the problem, then determining specifications, creating a design, implementing it, testing/debugging, and finally ongoing maintenance.",
+      "explainAr": "تبدأ العملية بتحليل المشكلة ثم تحديد المواصفات فالتصميم فالتنفيذ فالاختبار والتصحيح وأخيرًا الصيانة المستمرة.",
       "src": { "file": "python1-f09", "page": 40 }
     },
     {
@@ -727,10 +989,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "اشرح الفرق بين الطباعة باستخدام الفاصلة `,` والطباعة باستخدام الزائد `+` داخل الدالة `print()`، ولماذا نحتاج `int()` أو `float()` مع `input()`؟",
-      "answer": "الفاصلة `,` في `print()` تقبل خلط النصوص والأرقام مباشرة وتضيف مسافة واحدة تلقائيًا بين الوسائط، بينما `+` يدمج النصوص فقط (يتطلب تحويل الأرقام بـ `str()`) ولا يضيف مسافات تلقائيًا. ونحتاج `int()` أو `float()` مع `input()` لأن `input()` ترجع دائمًا نصًا (`str`) حتى لو أدخل المستخدم أرقامًا، ولا يمكن إجراء الحسابات الرياضية على النصوص قبل تحويلها.",
-      "keywords": ["الفاصلة", "مسافة تلقائية", "نصوص فقط", "str()", "input()", "str"],
-      "explain": "هذا الفرق من أكثر نقاط الاختبار تكرارًا في المحاضرة الأولى.",
+      "q": "Explain the difference between printing with a comma `,` and printing with a plus `+` inside `print()`, and why we need `int()` or `float()` with `input()`.",
+      "qAr": "اشرح الفرق بين الطباعة باستخدام الفاصلة `,` والطباعة باستخدام الزائد `+` داخل الدالة `print()`، ولماذا نحتاج `int()` أو `float()` مع `input()`؟",
+      "answer": "A comma `,` in `print()` allows mixing strings and numbers directly and automatically inserts a single space between arguments, whereas `+` concatenates strings only (requiring numbers to be converted with `str()`) and adds no automatic spaces. We need `int()` or `float()` with `input()` because `input()` always returns a string (`str`) even when the user enters digits, and mathematical calculations cannot be performed on strings before converting them.",
+      "answerAr": "الفاصلة `,` في `print()` تقبل خلط النصوص والأرقام مباشرة وتضيف مسافة واحدة تلقائيًا بين الوسائط، بينما `+` يدمج النصوص فقط (يتطلب تحويل الأرقام بـ `str()`) ولا يضيف مسافات تلقائيًا. ونحتاج `int()` أو `float()` مع `input()` لأن `input()` ترجع دائمًا نصًا (`str`) حتى لو أدخل المستخدم أرقامًا، ولا يمكن إجراء الحسابات الرياضية على النصوص قبل تحويلها.",
+      "keywords": ["comma", "automatic space", "strings only", "str()", "input()", "str"],
+      "explain": "This distinction is one of the most frequently tested points in Lecture 1.",
+      "explainAr": "هذا الفرق من أكثر نقاط الاختبار تكرارًا في المحاضرة الأولى.",
       "src": { "file": "python1-f09", "page": 41 }
     }
   ]

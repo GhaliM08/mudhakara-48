@@ -1,18 +1,21 @@
 {
   "id": "l01",
   "subjectId": "datascience",
-  "title": "التفكير التحليلي للبيانات - المحاضرة 1",
+  "title": "Lecture 1: Data-Analytic Thinking",
+  "ar": "التفكير التحليلي للبيانات - المحاضرة 1",
   "intro": [
     {
       "type": "p",
-      "text": "شهدت السنوات الأخيرة استثمارات ضخمة في البنية التحتية للأعمال، مما جعل كل جانب من جوانب المؤسسة مفتوحاً ومجهزاً لجمع البيانات. يتناول هذا الدرس **التفكير التحليلي القائم على البيانات (Data-Analytic Thinking)**، وكيف تحوّلت البيانات من مجرد ناتج ثانوي إلى **أصل استراتيجي** يمنح الشركات ميزة تنافسية عبر اتخاذ القرارات المبنية على البيانات (DDD) ومعالجة البيانات الضخمة.",
+      "text": "Recent years have witnessed massive investments in business infrastructure, making virtually every aspect of an organization open to and instrumented for data collection. This lesson introduces **Data-Analytic Thinking** and explains how data has shifted from a mere byproduct to a **strategic asset** that gives companies a competitive advantage through Data-Driven Decision Making (DDD) and Big Data processing.",
+      "ar": "شهدت السنوات الأخيرة استثمارات ضخمة في البنية التحتية للأعمال، مما جعل كل جانب من جوانب المؤسسة مفتوحاً ومجهزاً لجمع البيانات. يتناول هذا الدرس **التفكير التحليلي القائم على البيانات (Data-Analytic Thinking)**، وكيف تحوّلت البيانات من مجرد ناتج ثانوي إلى **أصل استراتيجي** يمنح الشركات ميزة تنافسية عبر اتخاذ القرارات المبنية على البيانات (DDD) ومعالجة البيانات الضخمة.",
       "src": { "file": "datascience-f04", "page": 6 }
     },
     {
       "type": "note",
       "variant": "exam",
-      "title": "تركيز الاختبارات والكويزات",
-      "text": "تتكرر في اختبارات الميد والكويزات أسئلة حول: الفرق بين **التحليل اللحظي للبيانات** و**النمذجة التنبؤية**، وتعريف **اتخاذ القرار المبني على البيانات (DDD)** واعتماده على تحليل البيانات لا الحدس، وتعريف **البيانات الضخمة (Big Data)**، وتطبيقات التنقيب في البيانات في التسويق والمالية والرياضة.",
+      "title": "Exam & Quiz Focus",
+      "text": "Midterms and quizzes frequently test: the difference between **Real-time Data Analysis** and **Predictive Modeling**, the definition of **Data-Driven Decision Making (DDD)** and its reliance on data analysis rather than intuition, the definition of **Big Data**, and applications of data mining in marketing, finance, and sports.",
+      "ar": "تتكرر في اختبارات الميد والكويزات أسئلة حول: الفرق بين **التحليل اللحظي للبيانات** و**النمذجة التنبؤية**، وتعريف **اتخاذ القرار المبني على البيانات (DDD)** واعتماده على تحليل البيانات لا الحدس، وتعريف **البيانات الضخمة (Big Data)**، وتطبيقات التنقيب في البيانات في التسويق والمالية والرياضة.",
       "src": [
         { "file": "datascience-f17", "page": 2 },
         { "file": "datascience-f39", "page": 1 },
@@ -23,16 +26,26 @@
   "sections": [
     {
       "id": "s1",
-      "title": "انتشار فرص البيانات وتطبيقات علم البيانات",
+      "title": "Ubiquity of Data Opportunities and Data Science Applications",
+      "ar": "انتشار فرص البيانات وتطبيقات علم البيانات",
       "blocks": [
         {
           "type": "p",
-          "text": "أدّت الاستثمارات الواسعة في **البنية التحتية للأعمال (Business Infrastructure)** إلى تحسين القدرة على جمع البيانات في جميع أنحاء المؤسسة. وأصبح كل جانب من جوانب العمل مفتوحاً لجمع البيانات وغالباً ما يكون **مجهزاً بأدوات لجمعها تلقائياً (Instrumented for Data Collection)**.",
+          "text": "Extensive investments in **Business Infrastructure** have greatly improved the ability to collect data throughout the enterprise. Virtually every aspect of business is now open to data collection and often **instrumented for data collection**.",
+          "ar": "أدّت الاستثمارات الواسعة في **البنية التحتية للأعمال (Business Infrastructure)** إلى تحسين القدرة على جمع البيانات في جميع أنحاء المؤسسة. وأصبح كل جانب من جوانب العمل مفتوحاً لجمع البيانات وغالباً ما يكون **مجهزاً بأدوات لجمعها تلقائياً (Instrumented for Data Collection)**.",
           "src": { "file": "datascience-f04", "page": 6 }
         },
         {
           "type": "list",
           "items": [
+            "**Operations:** such as tracking order fulfillment times.",
+            "**Manufacturing:** such as monitoring production quality and defective item counts.",
+            "**Supply-chain Management:** tracking shipments and delivery schedules.",
+            "**Customer Behavior:** what customers buy and when.",
+            "**Marketing Campaign Performance:** measuring customer engagement with advertisements.",
+            "**Workflow Procedures:** tracking steps to complete business transactions."
+          ],
+          "itemsAr": [
             "**العمليات (Operations):** مثل متابعة مدة إنجاز الطلبات.",
             "**التصنيع (Manufacturing):** مثل رصد جودة الإنتاج وعدد القطع المعيبة.",
             "**إدارة سلسلة الإمداد (Supply-chain Management):** تتبع الشحنات ومواعيد وصولها.",
@@ -47,21 +60,29 @@
         },
         {
           "type": "p",
-          "text": "أدّى هذا التوفر الواسع للبيانات إلى تزايد الاهتمام بطرق استخراج المعلومات والمعرفة المفيدة من البيانات، وهو مجال **علم البيانات (Data Science)**. ومع توافر كميات هائلة من البيانات، تركز الشركات في معظم القطاعات على استغلال البيانات لتحقيق **ميزة تنافسية (Competitive Advantage)**.",
+          "text": "This widespread availability of data has led to growing interest in methods for extracting useful information and knowledge from data—the realm of **Data Science**. With vast amounts of data now available, companies in almost every industry are focused on exploiting data for **competitive advantage**.",
+          "ar": "أدّى هذا التوفر الواسع للبيانات إلى تزايد الاهتمام بطرق استخراج المعلومات والمعرفة المفيدة من البيانات، وهو مجال **علم البيانات (Data Science)**. ومع توافر كميات هائلة من البيانات، تركز الشركات في معظم القطاعات على استغلال البيانات لتحقيق **ميزة تنافسية (Competitive Advantage)**.",
           "src": { "file": "datascience-f04", "page": 8 }
         },
         {
           "type": "note",
           "variant": "important",
-          "title": "لماذا لم يعد التحليل اليدوي كافياً؟",
-          "text": "تجاوز **حجم البيانات (Volume)** و**تنوعها (Variety)** بكثير قدرة التحليل اليدوي (Manual Analysis). وفي الوقت نفسه أصبحت الحواسيب أقوى بكثير، وطُوّرت خوارزميات قادرة على ربط مجموعات البيانات لإتاحة تحليلات أوسع وأعمق، مما أدى إلى الانتشار المتزايد لتطبيق مبادئ علم البيانات وتقنيات **التنقيب في البيانات (Data Mining)** في الأعمال.",
+          "title": "Why Is Manual Analysis No Longer Sufficient?",
+          "text": "The **volume** and **variety** of data have far outstripped the capacity of **manual analysis**. At the same time, computers have become far more powerful, and algorithms have been developed to connect datasets and enable broader, deeper analyses—driving the widespread application of data science principles and **data mining** techniques in business.",
+          "ar": "تجاوز **حجم البيانات (Volume)** و**تنوعها (Variety)** بكثير قدرة التحليل اليدوي (Manual Analysis). وفي الوقت نفسه أصبحت الحواسيب أقوى بكثير، وطُوّرت خوارزميات قادرة على ربط مجموعات البيانات لإتاحة تحليلات أوسع وأعمق، مما أدى إلى الانتشار المتزايد لتطبيق مبادئ علم البيانات وتقنيات **التنقيب في البيانات (Data Mining)** في الأعمال.",
           "src": { "file": "datascience-f04", "page": 8 }
         },
         {
           "type": "table",
-          "caption": "أبرز تطبيقات التنقيب في البيانات وعلم البيانات في القطاعات المختلفة",
-          "headers": ["القطاع / المجال", "التطبيقات والمهام المذكورة في المحاضرة"],
+          "caption": "Key Applications of Data Mining and Data Science Across Industries",
+          "headers": ["Industry / Domain", "Applications and Tasks Covered in the Lecture"],
           "rows": [
+            ["**Marketing** — broadest applications of data mining", "Targeted marketing, online advertising, and recommendations for cross-selling/selling."],
+            ["**Customer Relationship Management (CRM)**", "Analyzing customer behavior in order to maximize expected customer value."],
+            ["**Finance Industry**", "Using data mining in operations for **fraud detection** and **workforce management**."],
+            ["**Sports**", "Analyzing player performance and making strategic decisions about gameplay; e.g., the **Golden State Warriors** basketball team tracks player movements on the court to optimize offensive strategy and win more games."]
+          ],
+          "rowsAr": [
             ["**التسويق (Marketing)** — أوسع تطبيقات التنقيب في البيانات", "التسويق المستهدف (Targeted Marketing)، الإعلان عبر الإنترنت (Online Advertising)، والتوصيات لزيادة المبيعات (Recommendations for Selling)."],
             ["**إدارة علاقات العملاء (CRM)**", "تحليل سلوك العملاء بهدف تعظيم القيمة المتوقعة من العميل (Maximize Expected Customer Value)."],
             ["**صناعة التمويل والمال (Finance)**", "استخدام التنقيب في البيانات في العمليات عبر **كشف الاحتيال (Fraud Detection)** و**إدارة القوى العاملة (Workforce Management)**."],
@@ -75,20 +96,24 @@
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة بين مثالين لتطبيق علم البيانات: التحليل اللحظي مقابل النمذجة التنبؤية",
-          "columns": ["التحليل اللحظي للبيانات (Real-time Data Analysis)", "النمذجة التنبؤية (Predictive Modeling)"],
+          "title": "Comparison of Two Data Science Examples: Real-Time Analysis vs. Predictive Modeling",
+          "titleAr": "مقارنة بين مثالين لتطبيق علم البيانات: التحليل اللحظي مقابل النمذجة التنبؤية",
+          "columns": ["Real-Time Data Analysis", "Predictive Modeling"],
           "rows": [
             {
-              "label": "نوع البيانات المستخدمة",
-              "cells": ["معالجة البيانات فور توليدها (بيانات حالية)", "البيانات التاريخية (السابقة)"]
+              "label": "Data Used",
+              "cells": ["Processing data as it is generated (current data)", "Historical (past) data"],
+              "ar": "نوع البيانات المستخدمة: معالجة البيانات فور توليدها (بيانات حالية) مقابل البيانات التاريخية (السابقة)"
             },
             {
-              "label": "الهدف الأساسي",
-              "cells": ["اتخاذ قرارات سريعة بناءً على المعلومات الحالية", "التنبؤ بالأحداث أو الاتجاهات المستقبلية"]
+              "label": "Primary Goal",
+              "cells": ["Making rapid decisions based on current information", "Predicting future events or trends"],
+              "ar": "الهدف الأساسي: اتخاذ قرارات سريعة بناءً على المعلومات الحالية مقابل التنبؤ بالأحداث أو الاتجاهات المستقبلية"
             },
             {
-              "label": "القطاعات المشتركة",
-              "cells": ["المالية، الرعاية الصحية، التسويق", "المالية، الرعاية الصحية، التسويق"]
+              "label": "Common Industries",
+              "cells": ["Finance, Healthcare, Marketing", "Finance, Healthcare, Marketing"],
+              "ar": "القطاعات المشتركة: المالية، الرعاية الصحية، التسويق"
             }
           ],
           "src": [
@@ -103,15 +128,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي قطاع يُعد غالباً أوسع مجال لتطبيقات تقنيات التنقيب في البيانات حسب المحاضرة؟",
-          "options": ["التسويق (Marketing)", "الرياضة (Sports)", "الزراعة", "التعليم"],
+          "q": "Which industry is cited in the lecture as having the broadest applications of data mining techniques?",
+          "qAr": "أي قطاع يُعد غالباً أوسع مجال لتطبيقات تقنيات التنقيب في البيانات حسب المحاضرة؟",
+          "options": ["Marketing", "Sports", "Agriculture", "Education"],
+          "optionsAr": ["التسويق (Marketing)", "الرياضة (Sports)", "الزراعة", "التعليم"],
           "answer": 0,
           "whyWrong": {
-            "1": "الرياضة مثال مثير للاهتمام لعلم البيانات لكنها ليست أوسع تطبيقات التنقيب في البيانات.",
-            "2": "لم تُذكر الزراعة ضمن تطبيقات المحاضرة.",
-            "3": "لم يُذكر التعليم كأوسع تطبيقات التنقيب في البيانات."
+            "1": "Sports is an interesting example of data science, but not the broadest application of data mining.",
+            "2": "Agriculture was not mentioned among the lecture's applications.",
+            "3": "Education was not cited as the broadest application of data mining."
           },
-          "explain": "ذكرت المحاضرة أن أوسع تطبيقات تقنيات التنقيب في البيانات هي في التسويق لمهام مثل التسويق المستهدف والإعلانات عبر الإنترنت والتوصيات.",
+          "explain": "The lecture states that the broadest applications of data mining techniques are in marketing for tasks such as targeted marketing, online advertising, and recommendations.",
+          "explainAr": "ذكرت المحاضرة أن أوسع تطبيقات تقنيات التنقيب في البيانات هي في التسويق لمهام مثل التسويق المستهدف والإعلانات عبر الإنترنت والتوصيات.",
           "src": { "file": "datascience-f04", "page": 10 }
         },
         {
@@ -119,27 +147,32 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "تستخدم النمذجة التنبؤية (Predictive Modeling) معالجة البيانات فور توليدها لاتخاذ قرارات سريعة بناءً على المعلومات الحالية.",
+          "q": "Predictive Modeling involves processing data as it is generated to make rapid decisions based on current information.",
+          "qAr": "تستخدم النمذجة التنبؤية (Predictive Modeling) معالجة البيانات فور توليدها لاتخاذ قرارات سريعة بناءً على المعلومات الحالية.",
           "answer": false,
-          "whyWrong": "هذا تعريف التحليل اللحظي للبيانات (Real-time Data Analysis)، أما النمذجة التنبؤية فتستخدم البيانات التاريخية للتنبؤ بالأحداث والاتجاهات المستقبلية.",
-          "explain": "العبارة خاطئة؛ لأن معالجة البيانات فور توليدها هي التحليل اللحظي للبيانات، بينما تعتمد النمذجة التنبؤية على البيانات التاريخية.",
+          "whyWrong": "That is the definition of Real-time Data Analysis; Predictive Modeling uses historical data to predict future events and trends.",
+          "explain": "False. Processing data as it is generated describes Real-time Data Analysis, whereas Predictive Modeling relies on historical data.",
+          "explainAr": "العبارة خاطئة؛ لأن معالجة البيانات فور توليدها هي التحليل اللحظي للبيانات، بينما تعتمد النمذجة التنبؤية على البيانات التاريخية.",
           "src": { "file": "datascience-f04", "page": 12 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "علم البيانات والهندسة واتخاذ القرار المبني على البيانات (DDD)",
+      "title": "Data Science, Engineering, and Data-Driven Decision Making (DDD)",
+      "ar": "علم البيانات والهندسة واتخاذ القرار المبني على البيانات (DDD)",
       "blocks": [
         {
           "type": "p",
-          "text": "علم البيانات والهندسة مجالان مرتبطان ارتباطاً وثيقاً ويعملان معاً لتوفير الأساس لـ **اتخاذ القرار المبني على البيانات (Data-Driven Decision Making)**.",
+          "text": "Data science and engineering are closely related fields that work together to provide the foundation for **Data-Driven Decision Making (DDD)**.",
+          "ar": "علم البيانات والهندسة مجالان مرتبطان ارتباطاً وثيقاً ويعملان معاً لتوفير الأساس لـ **اتخاذ القرار المبني على البيانات (Data-Driven Decision Making)**.",
           "src": { "file": "datascience-f04", "page": 14 }
         },
         {
           "type": "def",
-          "term": "علم البيانات (Data Science - DS)",
-          "text": "يتضمن جمع البيانات (Collection) وتحليلها (Analysis) وتفسيرها (Interpretation) لاستخراج الرؤى المفيدة.",
+          "term": "Data Science (DS)",
+          "text": "Involves the **collection**, **analysis**, and **interpretation** of data to extract useful insights.",
+          "ar": "يتضمن جمع البيانات (Collection) وتحليلها (Analysis) وتفسيرها (Interpretation) لاستخراج الرؤى المفيدة.",
           "src": [
             { "file": "datascience-f04", "page": 14 },
             { "file": "datascience-f25", "page": 14 }
@@ -147,8 +180,9 @@
         },
         {
           "type": "def",
-          "term": "الهندسة / هندسة البيانات (Engineering)",
-          "text": "تركز على تطوير وتنفيذ الأنظمة والعمليات لإدارة البيانات وتخزينها ومعالجتها بفعالية وكفاءة.",
+          "term": "Engineering (Data Engineering)",
+          "text": "Focuses on developing and implementing the systems and processes to manage, store, and process data effectively and efficiently.",
+          "ar": "تركز على تطوير وتنفيذ الأنظمة والعمليات لإدارة البيانات وتخزينها ومعالجتها بفعالية وكفاءة.",
           "src": [
             { "file": "datascience-f04", "page": 14 },
             { "file": "datascience-f25", "page": 14 }
@@ -156,19 +190,37 @@
         },
         {
           "type": "def",
-          "term": "اتخاذ القرار المبني على البيانات (Data-Driven Decision Making - DDD)",
-          "text": "عملية صنع القرارات استناداً إلى تحليل البيانات بدلاً من الحدس (Intuition) أو الخبرة الشخصية (Personal Experience). ويتضمن ذلك جمع البيانات وتحليلها لاكتشاف الأنماط والاتجاهات، ثم استخدام هذه المعلومات لتوجيه قرارات الأعمال.",
+          "term": "Data-Driven Decision Making (DDD)",
+          "text": "The process of making decisions based on **data analysis** rather than **intuition** or **personal experience**. It involves collecting and analyzing data to identify patterns and trends, and then using that information to guide business decisions.",
+          "ar": "عملية صنع القرارات استناداً إلى تحليل البيانات بدلاً من الحدس (Intuition) أو الخبرة الشخصية (Personal Experience). ويتضمن ذلك جمع البيانات وتحليلها لاكتشاف الأنماط والاتجاهات، ثم استخدام هذه المعلومات لتوجيه قرارات الأعمال.",
           "src": { "file": "datascience-f04", "page": 16 }
         },
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "خطوات اتخاذ القرار المبني على البيانات (DDD)",
+          "title": "Steps of Data-Driven Decision Making (DDD)",
+          "titleAr": "خطوات اتخاذ القرار المبني على البيانات (DDD)",
           "steps": [
-            { "label": "1. جمع البيانات", "detail": "جمع البيانات ذات الصلة عبر الأنظمة والعمليات التي تطورها الهندسة." },
-            { "label": "2. تحليل البيانات", "detail": "فحص البيانات باستخدام أساليب علم البيانات لاستخراج المعلومات." },
-            { "label": "3. تحديد الأنماط والاتجاهات", "detail": "اكتشاف الأنماط (Patterns) والاتجاهات (Trends) الكامنة في البيانات." },
-            { "label": "4. توجيه قرارات الأعمال", "detail": "اتخاذ قرارات مبنية على الأدلة والتحليل بدلاً من الحدس أو التجربة الشخصية." }
+            {
+              "label": "1. Collect Data",
+              "detail": "Gather relevant data through systems and processes developed by engineering.",
+              "ar": "1. جمع البيانات: جمع البيانات ذات الصلة عبر الأنظمة والعمليات التي تطورها الهندسة."
+            },
+            {
+              "label": "2. Analyze Data",
+              "detail": "Examine data using data science methods to extract information.",
+              "ar": "2. تحليل البيانات: فحص البيانات باستخدام أساليب علم البيانات لاستخراج المعلومات."
+            },
+            {
+              "label": "3. Identify Patterns & Trends",
+              "detail": "Discover underlying patterns and trends within the data.",
+              "ar": "3. تحديد الأنماط والاتجاهات: اكتشاف الأنماط (Patterns) والاتجاهات (Trends) الكامنة في البيانات."
+            },
+            {
+              "label": "4. Guide Business Decisions",
+              "detail": "Make evidence-based decisions rather than relying on intuition or personal experience.",
+              "ar": "4. توجيه قرارات الأعمال: اتخاذ قرارات مبنية على الأدلة والتحليل بدلاً من الحدس أو التجربة الشخصية."
+            }
           ],
           "src": [
             { "file": "datascience-f04", "page": 16 },
@@ -178,6 +230,11 @@
         {
           "type": "list",
           "items": [
+            "**Reduce Risk:** Making informed decisions lowers the likelihood of loss.",
+            "**Increase Efficiency:** Achieving better outcomes with less effort and cost.",
+            "**Improve Overall Performance:** Raising organizational performance and providing a competitive advantage."
+          ],
+          "itemsAr": [
             "**تقليل المخاطر (Reduce Risk):** اتخاذ قرارات مدروسة تقلل احتمالية الخسارة.",
             "**زيادة الكفاءة (Increase Efficiency):** تحقيق نتائج أفضل بجهد وتكلفة أقل.",
             "**تحسين الأداء العام (Improve Overall Performance):** رفع مستوى أداء المؤسسة ومنحها ميزة تنافسية."
@@ -187,8 +244,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "سؤال مكرر في اختبارات الميد",
-          "text": "تكرر في ميد الطلاب (س2) وميد الطالبات (س3 وص8) التأكيد على أن **DDD** يعتمد على **تحليل البيانات** وليس على الحدس (Intuition) أو الخبرة الشخصية، وأن علم البيانات والهندسة مجالان مترابطان يعملان معاً وليسا منفصلين.",
+          "title": "Recurring Midterm Question",
+          "text": "Both the male midterm (Q2) and female midterm (Q3 & p.8) emphasized that **DDD** relies on **data analysis** rather than intuition or personal experience, and that data science and engineering are closely related fields working together—not separate disciplines.",
+          "ar": "تكرر في ميد الطلاب (س2) وميد الطالبات (س3 وص8) التأكيد على أن **DDD** يعتمد على **تحليل البيانات** وليس على الحدس (Intuition) أو الخبرة الشخصية، وأن علم البيانات والهندسة مجالان مترابطان يعملان معاً وليسا منفصلين.",
           "src": [
             { "file": "datascience-f39", "page": 1 },
             { "file": "datascience-f01", "page": 1 },
@@ -202,10 +260,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "اتخاذ القرار المبني على البيانات (DDD) يعتمد على الحدس والخبرة الشخصية بدلاً من تحليل البيانات.",
+          "q": "Data-Driven Decision Making (DDD) relies on intuition and personal experience rather than data analysis.",
+          "qAr": "اتخاذ القرار المبني على البيانات (DDD) يعتمد على الحدس والخبرة الشخصية بدلاً من تحليل البيانات.",
           "answer": false,
-          "whyWrong": "العكس هو الصحيح؛ DDD يعتمد على تحليل البيانات بدلاً من الحدس أو الخبرة الشخصية.",
-          "explain": "العبارة خاطئة؛ لأن DDD هو عملية اتخاذ القرارات بناءً على تحليل البيانات لاكتشاف الأنماط والاتجاهات بدلاً من الحدس أو الخبرة الشخصية.",
+          "whyWrong": "The opposite is true: DDD relies on data analysis rather than intuition or personal experience.",
+          "explain": "False. DDD is the process of making decisions based on data analysis to uncover patterns and trends rather than relying on intuition or personal experience.",
+          "explainAr": "العبارة خاطئة؛ لأن DDD هو عملية اتخاذ القرارات بناءً على تحليل البيانات لاكتشاف الأنماط والاتجاهات بدلاً من الحدس أو الخبرة الشخصية.",
           "src": { "file": "datascience-f04", "page": 16 }
         },
         {
@@ -213,8 +273,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "على ماذا تركز الهندسة (Engineering) في سياق البيانات؟",
+          "q": "What does Engineering focus on in the context of data?",
+          "qAr": "على ماذا تركز الهندسة (Engineering) في سياق البيانات؟",
           "options": [
+            "Developing and implementing systems and processes to manage data effectively",
+            "Making decisions using personal intuition",
+            "Marketing products to customers only",
+            "Manually interpreting survey responses"
+          ],
+          "optionsAr": [
             "تطوير وتنفيذ الأنظمة والعمليات لإدارة البيانات بفعالية",
             "اتخاذ القرارات بالحدس الشخصي",
             "تسويق المنتجات للعملاء فقط",
@@ -222,47 +289,58 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "الحدس الشخصي يتعارض مع النهج المبني على البيانات.",
-            "2": "التسويق مجال تطبيق وليس دور الهندسة.",
-            "3": "التحليل والتفسير من مهام علم البيانات، وليس الهندسة."
+            "1": "Personal intuition contradicts a data-driven approach.",
+            "2": "Marketing is an application domain, not the role of engineering.",
+            "3": "Analysis and interpretation are data science tasks, not engineering."
           },
-          "explain": "تركز الهندسة على تطوير وتنفيذ الأنظمة والعمليات لإدارة البيانات بفعالية، بينما يركز علم البيانات على جمع البيانات وتحليلها وتفسيرها.",
+          "explain": "Engineering focuses on developing and implementing systems and processes to manage data effectively, whereas Data Science focuses on collecting, analyzing, and interpreting data.",
+          "explainAr": "تركز الهندسة على تطوير وتنفيذ الأنظمة والعمليات لإدارة البيانات بفعالية، بينما يركز علم البيانات على جمع البيانات وتحليلها وتفسيرها.",
           "src": { "file": "datascience-f04", "page": 14 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "البيانات الضخمة (Big Data) والبيانات كأصل استراتيجي",
+      "title": "Big Data and Data as a Strategic Asset",
+      "ar": "البيانات الضخمة (Big Data) والبيانات كأصل استراتيجي",
       "blocks": [
         {
           "type": "def",
-          "term": "البيانات الضخمة (Big Data)",
-          "text": "مجموعات بيانات ضخمة جداً تتجاوز قدرة أنظمة معالجة البيانات التقليدية (Traditional Data Processing Systems)، ولذلك تتطلب تقنيات معالجة جديدة.",
+          "term": "Big Data",
+          "text": "Datasets that are too large for **traditional data processing systems** and therefore require new processing technologies.",
+          "ar": "مجموعات بيانات ضخمة جداً تتجاوز قدرة أنظمة معالجة البيانات التقليدية (Traditional Data Processing Systems)، ولذلك تتطلب تقنيات معالجة جديدة.",
           "src": { "file": "datascience-f04", "page": 20 }
         },
         {
           "type": "p",
-          "text": "تُعد معالجة البيانات الضخمة مهمة **معقدة وصعبة** تتطلب أدوات وخبرات متخصصة؛ فالحجم الهائل للبيانات قد يكون مُربكاً ويصعّب استخراج رؤى ذات معنى. ومع ذلك، فإن المعالجة الفعالة للبيانات الضخمة تفتح **فرصاً كبيرة** للشركات والمنظمات.",
+          "text": "Processing Big Data is a **complex and challenging** task requiring specialized tools and expertise; the sheer volume of data can be overwhelming and make it difficult to extract meaningful insights. Nevertheless, effective Big Data processing opens up **significant opportunities** for businesses and organizations.",
+          "ar": "تُعد معالجة البيانات الضخمة مهمة **معقدة وصعبة** تتطلب أدوات وخبرات متخصصة؛ فالحجم الهائل للبيانات قد يكون مُربكاً ويصعّب استخراج رؤى ذات معنى. ومع ذلك، فإن المعالجة الفعالة للبيانات الضخمة تفتح **فرصاً كبيرة** للشركات والمنظمات.",
           "src": { "file": "datascience-f04", "page": 20 }
         },
         {
           "type": "example",
-          "title": "مثال قطاع الرعاية الصحية (Healthcare)",
-          "text": "يُعد قطاع الرعاية الصحية مثالاً بارزاً على أهمية المعالجة الفعالة للبيانات الضخمة.",
-          "explain": "من خلال تحليل كميات كبيرة من بيانات المرضى، يستطيع الباحثون اكتشاف أنماط وارتباطات (Patterns and Correlations) تقود إلى **علاجات جديدة ونتائج صحية أفضل**؛ كما يساعد تحليل البيانات الضخمة مقدمي الرعاية الصحية على **تحسين الكفاءة التشغيلية وخفض التكاليف**.",
+          "title": "Healthcare Industry Example",
+          "text": "The healthcare industry is a prominent example of the value of effective Big Data processing.",
+          "ar": "يُعد قطاع الرعاية الصحية مثالاً بارزاً على أهمية المعالجة الفعالة للبيانات الضخمة.",
+          "explain": "By analyzing large volumes of patient data, researchers can uncover **patterns and correlations** that lead to **new treatments and improved health outcomes**. Big Data analytics also helps healthcare providers **improve operational efficiency and reduce costs**.",
+          "explainAr": "من خلال تحليل كميات كبيرة من بيانات المرضى، يستطيع الباحثون اكتشاف أنماط وارتباطات (Patterns and Correlations) تقود إلى **علاجات جديدة ونتائج صحية أفضل**؛ كما يساعد تحليل البيانات الضخمة مقدمي الرعاية الصحية على **تحسين الكفاءة التشغيلية وخفض التكاليف**.",
           "src": { "file": "datascience-f04", "page": 20 }
         },
         {
           "type": "p",
-          "text": "البيانات ليست مجرد **ناتج ثانوي (Byproduct)** لعمليات الأعمال، بل هي **أصل استراتيجي (Strategic Asset)** يمنح الشركات ميزة تنافسية. ومع امتلاك قدرات علم البيانات المناسبة، تحصل الشركات على رؤى حول: **سلوك العملاء، اتجاهات السوق، وأوجه القصور التشغيلية (Operational Inefficiencies)**. وتكون الشركات التي تجعل البيانات أولوية أقدر على: **التكيّف مع ظروف السوق المتغيرة، اكتشاف مصادر دخل جديدة، وتحسين عملياتها لتحقيق أقصى كفاءة**.",
+          "text": "Data is not merely a **byproduct** of business operations—it is a **strategic asset** that gives companies a competitive advantage. With the right data science capabilities, companies gain insights into **customer behavior, market trends, and operational inefficiencies**. Companies that prioritize data are better positioned to **adapt to changing market conditions, identify new revenue streams, and optimize their operations for maximum efficiency**.",
+          "ar": "البيانات ليست مجرد **ناتج ثانوي (Byproduct)** لعمليات الأعمال، بل هي **أصل استراتيجي (Strategic Asset)** يمنح الشركات ميزة تنافسية. ومع امتلاك قدرات علم البيانات المناسبة، تحصل الشركات على رؤى حول: **سلوك العملاء، اتجاهات السوق، وأوجه القصور التشغيلية (Operational Inefficiencies)**. وتكون الشركات التي تجعل البيانات أولوية أقدر على: **التكيّف مع ظروف السوق المتغيرة، اكتشاف مصادر دخل جديدة، وتحسين عملياتها لتحقيق أقصى كفاءة**.",
           "src": { "file": "datascience-f04", "page": 22 }
         },
         {
           "type": "table",
-          "caption": "أمثلة استخدام علم البيانات في استراتيجية الأعمال (Business Strategy)",
-          "headers": ["نوع الشركة", "كيف تستخدم تحليل البيانات؟", "الأثر على استراتيجية الأعمال"],
+          "caption": "Examples of Using Data Science in Business Strategy",
+          "headers": ["Company Type", "How It Uses Data Analysis", "Impact on Business Strategy"],
           "rows": [
+            ["**Retail Company**", "Identifying which products sell well and which do not.", "Adjusting inventory and optimizing pricing strategy."],
+            ["**Financial Services Firm**", "Identifying potential market risks and opportunities.", "Making more informed investment decisions."]
+          ],
+          "rowsAr": [
             ["**شركة بيع بالتجزئة (Retail Company)**", "تحديد المنتجات التي تحقق مبيعات جيدة وتلك التي لا تحقق مبيعات جيدة.", "تعديل المخزون (Adjust Inventory) وتحسين استراتيجية التسعير (Optimize Pricing)."],
             ["**شركة خدمات مالية (Financial Services Firm)**", "تحديد المخاطر والفرص المحتملة في السوق.", "اتخاذ قرارات استثمارية أكثر استنارة ووعياً."]
           ],
@@ -271,8 +349,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "ملاحظة اختبارية من ميد الطلاب",
-          "text": "جاء في اختبار الميد (س11): بفضل القدرات المناسبة في علم البيانات يمكن للشركة اكتساب رؤى حول **سلوك العملاء، واتجاهات السوق، وأوجه القصور التشغيلية** (جميع ما سبق). كما جاء سؤال صح/خطأ (س3) حول تعريف البيانات الضخمة وحاجتها لتقنيات معالجة جديدة.",
+          "title": "Midterm Exam Note",
+          "text": "Male Midterm (Q11): With the right data science capabilities, a company can gain insights into **customer behavior, market trends, and operational inefficiencies** (all of the above). There was also a True/False question (Q3) on the definition of Big Data and its need for new processing technologies.",
+          "ar": "جاء في اختبار الميد (س11): بفضل القدرات المناسبة في علم البيانات يمكن للشركة اكتساب رؤى حول **سلوك العملاء، واتجاهات السوق، وأوجه القصور التشغيلية** (جميع ما سبق). كما جاء سؤال صح/خطأ (س3) حول تعريف البيانات الضخمة وحاجتها لتقنيات معالجة جديدة.",
           "src": [
             { "file": "datascience-f39", "page": 1 },
             { "file": "datascience-f39", "page": 3 }
@@ -285,8 +364,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "في مثال استراتيجية الأعمال، كيف تستخدم شركة البيع بالتجزئة (Retail) تحليل البيانات؟",
+          "q": "In the business strategy example, how does a retail company use data analysis?",
+          "qAr": "في مثال استراتيجية الأعمال، كيف تستخدم شركة البيع بالتجزئة (Retail) تحليل البيانات؟",
           "options": [
+            "To adjust inventory and optimize pricing strategy",
+            "To track player movements on a basketball court",
+            "To detect banking fraud only",
+            "To reduce the number of customers"
+          ],
+          "optionsAr": [
             "لتعديل المخزون وتحسين استراتيجية التسعير",
             "لتتبع تحركات اللاعبين في الملعب",
             "لكشف الاحتيال المصرفي فقط",
@@ -294,11 +380,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "تتبع اللاعبين مثال على الرياضة (غولدن ستيت ووريرز).",
-            "2": "كشف الاحتيال مثال على قطاع المالية.",
-            "3": "الهدف هو دعم النمو والربحية لا تقليل العملاء."
+            "1": "Tracking player movements is the sports example (Golden State Warriors).",
+            "2": "Fraud detection is an example from the finance industry.",
+            "3": "The goal is to support growth and profitability, not reduce customers."
           },
-          "explain": "تستخدم شركة التجزئة تحليل البيانات لمعرفة المنتجات التي تُباع جيداً وتلك التي لا تُباع، مما يتيح لها تعديل المخزون وتحسين التسعير.",
+          "explain": "A retail company uses data analysis to see which products sell well and which do not, enabling it to adjust inventory and optimize pricing.",
+          "explainAr": "تستخدم شركة التجزئة تحليل البيانات لمعرفة المنتجات التي تُباع جيداً وتلك التي لا تُباع، مما يتيح لها تعديل المخزون وتحسين التسعير.",
           "src": { "file": "datascience-f04", "page": 24 }
         },
         {
@@ -306,27 +393,36 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "تُعد معالجة البيانات الضخمة مهمة بسيطة لا تحتاج إلى أدوات أو خبرات متخصصة.",
+          "q": "Processing Big Data is a simple task that requires no specialized tools or expertise.",
+          "qAr": "تُعد معالجة البيانات الضخمة مهمة بسيطة لا تحتاج إلى أدوات أو خبرات متخصصة.",
           "answer": false,
-          "whyWrong": "معالجة البيانات الضخمة مهمة معقدة وصعبة تتطلب أدوات وخبرات متخصصة لأن حجمها يتجاوز الأنظمة التقليدية.",
-          "explain": "العبارة خاطئة؛ تنص المحاضرة صراحةً على أن معالجة البيانات الضخمة مهمة معقدة وتحدٍّ يتطلب أدوات وخبرات متخصصة.",
+          "whyWrong": "Processing Big Data is complex and challenging, requiring specialized tools and expertise because its size exceeds traditional systems.",
+          "explain": "False. The lecture explicitly states that processing Big Data is a complex and challenging task requiring specialized tools and expertise.",
+          "explainAr": "العبارة خاطئة؛ تنص المحاضرة صراحةً على أن معالجة البيانات الضخمة مهمة معقدة وتحدٍّ يتطلب أدوات وخبرات متخصصة.",
           "src": { "file": "datascience-f04", "page": 20 }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "التفكير التحليلي القائم على البيانات ومستقبله",
+      "title": "Data-Analytic Thinking and Its Future",
+      "ar": "التفكير التحليلي القائم على البيانات ومستقبله",
       "blocks": [
         {
           "type": "def",
-          "term": "التفكير التحليلي القائم على البيانات (Data-Analytic Thinking)",
-          "text": "القدرة على التعامل مع المشكلات بطريقة منظمة ومنطقية (Structured and Logical Manner)، باستخدام البيانات لإرشاد القرارات، مما يتيح اكتشاف الأنماط والاتجاهات والعلاقات التي قد لا تكون واضحة على الفور.",
+          "term": "Data-Analytic Thinking",
+          "text": "The ability to approach problems in a **structured and logical manner**, using data to inform decisions—enabling the discovery of patterns, trends, and relationships that may not be immediately apparent.",
+          "ar": "القدرة على التعامل مع المشكلات بطريقة منظمة ومنطقية (Structured and Logical Manner)، باستخدام البيانات لإرشاد القرارات، مما يتيح اكتشاف الأنماط والاتجاهات والعلاقات التي قد لا تكون واضحة على الفور.",
           "src": { "file": "datascience-f04", "page": 26 }
         },
         {
           "type": "list",
           "items": [
+            "**Improved Decision Making:** Making more informed decisions based on facts and evidence rather than intuition or guesswork.",
+            "**Increased Efficiency:** Identifying inefficiencies and areas for improvement across processes, leading to greater efficiency and cost savings.",
+            "**Better Problem-Solving:** Using data to uncover patterns and trends and develop effective solutions to complex problems."
+          ],
+          "itemsAr": [
             "**تحسين اتخاذ القرار (Improved Decision Making):** اتخاذ قرارات أكثر استنارة مبنية على الحقائق والأدلة بدلاً من الحدس أو التخمين (Guesswork).",
             "**زيادة الكفاءة (Increased Efficiency):** تحديد أوجه القصور ومجالات التحسين في العمليات المختلفة، مما يؤدي إلى زيادة الكفاءة وخفض التكاليف (Cost Savings).",
             "**حل المشكلات بشكل أفضل (Better Problem-Solving):** استخدام البيانات لاكتشاف الأنماط والاتجاهات وتطوير حلول فعّالة للمشكلات المعقدة."
@@ -336,8 +432,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "انتبهي للفخ المتكرر في الأسئلة!",
-          "text": "في أسئلة الفصل والكويزات يتكرر سؤال: «أي مما يلي ليس من فوائد التفكير التحليلي للبيانات؟» والإجابة هي **زيادة التخمين (Increased Guesswork)**؛ لأن التفكير التحليلي يعتمد على الحقائق والأدلة ويقلّل التخمين لا يزيده. كما يُلاحظ أن هذه الفوائد تعود على **الأفراد والشركات** معاً.",
+          "title": "Watch Out for This Recurring Question Trap!",
+          "text": "Chapter quizzes frequently ask: \"Which of the following is NOT a benefit of Data-Analytic Thinking?\" The answer is **Increased Guesswork**, because data-analytic thinking relies on facts and evidence and reduces guesswork rather than increasing it. Note also that these benefits apply to both **individuals and businesses**.",
+          "ar": "في أسئلة الفصل والكويزات يتكرر سؤال: «أي مما يلي ليس من فوائد التفكير التحليلي للبيانات؟» والإجابة هي **زيادة التخمين (Increased Guesswork)**؛ لأن التفكير التحليلي يعتمد على الحقائق والأدلة ويقلّل التخمين لا يزيده. كما يُلاحظ أن هذه الفوائد تعود على **الأفراد والشركات** معاً.",
           "src": [
             { "file": "datascience-f25", "page": 12 },
             { "file": "datascience-f17", "page": 4 }
@@ -345,7 +442,8 @@
         },
         {
           "type": "p",
-          "text": "يُعد التفكير التحليلي للبيانات **مهارة حاسمة (Crucial Skill)** في عالم اليوم وستزداد أهميتها مستقبلاً. ومن خلال استخدام البيانات لقيادة اتخاذ القرار، تستطيع الشركات والمنظمات تحسين الكفاءة، وحل المشكلات المعقدة، و**دفع الابتكار (Drive Innovation)**. ومع تطور التكنولوجيا وانتشار البيانات بشكل أوسع، يصبح من الضروري للأفراد والمنظمات تطوير **مهارات الثقافة البيانية (Data Literacy Skills)** وتبنّي التفكير التحليلي للبيانات.",
+          "text": "Data-analytic thinking is a **crucial skill** in today's world and will only grow in importance. By using data to drive decision-making, businesses and organizations can improve efficiency, solve complex problems, and **drive innovation**. As technology evolves and data becomes even more ubiquitous, it is essential for both individuals and organizations to develop **data literacy skills** and embrace data-analytic thinking.",
+          "ar": "يُعد التفكير التحليلي للبيانات **مهارة حاسمة (Crucial Skill)** في عالم اليوم وستزداد أهميتها مستقبلاً. ومن خلال استخدام البيانات لقيادة اتخاذ القرار، تستطيع الشركات والمنظمات تحسين الكفاءة، وحل المشكلات المعقدة، و**دفع الابتكار (Drive Innovation)**. ومع تطور التكنولوجيا وانتشار البيانات بشكل أوسع، يصبح من الضروري للأفراد والمنظمات تطوير **مهارات الثقافة البيانية (Data Literacy Skills)** وتبنّي التفكير التحليلي للبيانات.",
           "src": { "file": "datascience-f04", "page": 30 }
         }
       ],
@@ -355,15 +453,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي مما يلي ليس من فوائد التفكير التحليلي القائم على البيانات؟",
-          "options": ["تحسين اتخاذ القرار", "زيادة الكفاءة", "حل المشكلات بشكل أفضل", "زيادة التخمين (Increased Guesswork)"],
+          "q": "Which of the following is NOT a benefit of Data-Analytic Thinking?",
+          "qAr": "أي مما يلي ليس من فوائد التفكير التحليلي القائم على البيانات؟",
+          "options": ["Improved Decision Making", "Increased Efficiency", "Better Problem-Solving", "Increased Guesswork"],
+          "optionsAr": ["تحسين اتخاذ القرار", "زيادة الكفاءة", "حل المشكلات بشكل أفضل", "زيادة التخمين (Increased Guesswork)"],
           "answer": 3,
           "whyWrong": {
-            "0": "تحسين اتخاذ القرار من الفوائد الثلاث الأساسية المذكورة.",
-            "1": "زيادة الكفاءة وخفض التكاليف من الفوائد المذكورة.",
-            "2": "حل المشكلات بشكل أفضل من الفوائد المذكورة."
+            "0": "Improved decision making is one of the three core benefits listed.",
+            "1": "Increased efficiency and cost savings is one of the listed benefits.",
+            "2": "Better problem-solving is one of the listed benefits."
           },
-          "explain": "التفكير التحليلي للبيانات يعتمد على الحقائق والأدلة بدلاً من الحدس أو التخمين، ولذلك فإن «زيادة التخمين» ليست من فوائده.",
+          "explain": "Data-analytic thinking relies on facts and evidence rather than intuition or guesswork, so 'Increased Guesswork' is NOT a benefit.",
+          "explainAr": "التفكير التحليلي للبيانات يعتمد على الحقائق والأدلة بدلاً من الحدس أو التخمين، ولذلك فإن «زيادة التخمين» ليست من فوائده.",
           "src": { "file": "datascience-f04", "page": 28 }
         },
         {
@@ -371,10 +472,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "مع انتشار البيانات أكثر، يجب على الأفراد والمنظمات تطوير مهارات الثقافة البيانية (Data Literacy Skills).",
+          "q": "As data becomes more ubiquitous, individuals and organizations must develop data literacy skills.",
+          "qAr": "مع انتشار البيانات أكثر، يجب على الأفراد والمنظمات تطوير مهارات الثقافة البيانية (Data Literacy Skills).",
           "answer": true,
-          "whyWrong": "العبارة صحيحة؛ تشدد المحاضرة على أن تطوير الثقافة البيانية وتبني التفكير التحليلي ضروريان لإطلاق الإمكانات الكاملة للبيانات.",
-          "explain": "العبارة صحيحة؛ فمع تطور التقنية وانتشار البيانات في كل مكان تزداد أهمية الثقافة البيانية والتفكير التحليلي مستقبلاً.",
+          "whyWrong": "This statement is true; the lecture stresses that developing data literacy and embracing data-analytic thinking are essential to unlock data's full potential.",
+          "explain": "True. As technology advances and data becomes ubiquitous, data literacy and data-analytic thinking will only become more important.",
+          "explainAr": "العبارة صحيحة؛ فمع تطور التقنية وانتشار البيانات في كل مكان تزداد أهمية الثقافة البيانية والتفكير التحليلي مستقبلاً.",
           "src": { "file": "datascience-f04", "page": 30 }
         }
       ]
@@ -384,6 +487,14 @@
     {
       "type": "list",
       "items": [
+        "Widespread data availability has increased interest in methods for extracting useful information and knowledge from data—the field of **Data Science**.",
+        "**Data Science** (collecting, analyzing, and interpreting data) and **Engineering** (developing data management systems) work together to establish **Data-Driven Decision Making (DDD)**.",
+        "**DDD** relies on data analysis rather than intuition or personal experience, reducing risk, increasing efficiency, and improving overall performance.",
+        "Effective **Big Data** processing unlocks major opportunities (such as developing new treatments and cutting costs in healthcare).",
+        "Data is a **strategic asset**, not merely a byproduct; leveraging analytics yields insights into customer behavior, market trends, and industry dynamics.",
+        "**Data-Analytic Thinking** means approaching problems in a structured, logical way using data, and its importance will grow alongside the need for **data literacy** skills."
+      ],
+      "itemsAr": [
         "أدّى التوفر الواسع للبيانات إلى زيادة الاهتمام بطرق استخراج المعلومات والمعرفة المفيدة منها، وهو مجال **علم البيانات**.",
         "يعمل **علم البيانات** (جمع وتحليل وتفسير البيانات) و**الهندسة** (تطوير أنظمة إدارة البيانات) معاً لتأسيس **اتخاذ القرار المبني على البيانات (DDD)**.",
         "يعتمد **DDD** على تحليل البيانات بدلاً من الحدس أو الخبرة الشخصية، مما يقلل المخاطر ويزيد الكفاءة ويحسن الأداء العام.",
@@ -399,56 +510,65 @@
     {
       "type": "note",
       "variant": "tip",
-      "title": "مفتاح المراجعة السريعة",
-      "text": "احفظ الكلمة المفتاحية لكل مصطلح في هذا الدرس: **التحليل اللحظي** = فور توليدها، **النمذجة التنبؤية** = بيانات تاريخية ← مستقبل، **DDD** = قرار بالبيانات بدلاً من الحدس، **الهندسة** = بناء أنظمة، **البيانات الضخمة** = أكبر من الأنظمة التقليدية، **التفكير التحليلي** = منطقي ومنظم.",
+      "title": "Quick Review Key",
+      "text": "Memorize the keyword for each term in this lesson: **Real-time Analysis** = as it is generated, **Predictive Modeling** = historical data → future, **DDD** = decisions from data instead of intuition, **Engineering** = building systems, **Big Data** = exceeds traditional systems, **Data-Analytic Thinking** = structured and logical.",
+      "ar": "احفظ الكلمة المفتاحية لكل مصطلح في هذا الدرس: **التحليل اللحظي** = فور توليدها، **النمذجة التنبؤية** = بيانات تاريخية ← مستقبل، **DDD** = قرار بالبيانات بدلاً من الحدس، **الهندسة** = بناء أنظمة، **البيانات الضخمة** = أكبر من الأنظمة التقليدية، **التفكير التحليلي** = منطقي ومنظم.",
       "src": { "file": "datascience-f25", "page": 15 }
     }
   ],
   "glossary": [
     {
-      "term": "علم البيانات (Data Science - DS)",
-      "def": "ممارسة جمع البيانات وتحليلها وتفسيرها لاستخراج المعلومات والمعرفة والرؤى المفيدة.",
+      "term": "Data Science (DS)",
+      "def": "The practice of collecting, analyzing, and interpreting data to extract useful information, knowledge, and insights.",
+      "ar": "علم البيانات (Data Science - DS): ممارسة جمع البيانات وتحليلها وتفسيرها لاستخراج المعلومات والمعرفة والرؤى المفيدة.",
       "src": [
         { "file": "datascience-f04", "page": 14 },
         { "file": "datascience-f25", "page": 14 }
       ]
     },
     {
-      "term": "هندسة البيانات (Data Engineering)",
-      "def": "تطوير وتنفيذ وبناء الأنظمة والعمليات التي تخزن البيانات وتعالجها وتديرها بكفاءة.",
+      "term": "Data Engineering",
+      "def": "Developing, implementing, and building the systems and processes that store, process, and manage data efficiently.",
+      "ar": "هندسة البيانات (Data Engineering): تطوير وتنفيذ وبناء الأنظمة والعمليات التي تخزن البيانات وتعالجها وتديرها بكفاءة.",
       "src": [
         { "file": "datascience-f04", "page": 14 },
         { "file": "datascience-f25", "page": 14 }
       ]
     },
     {
-      "term": "اتخاذ القرار المبني على البيانات (DDD)",
-      "def": "عملية اتخاذ القرارات استناداً إلى تحليل البيانات بدلاً من الحدس أو الخبرة الشخصية.",
+      "term": "Data-Driven Decision Making (DDD)",
+      "def": "The process of making decisions based on data analysis rather than intuition or personal experience.",
+      "ar": "اتخاذ القرار المبني على البيانات (DDD): عملية اتخاذ القرارات استناداً إلى تحليل البيانات بدلاً من الحدس أو الخبرة الشخصية.",
       "src": { "file": "datascience-f04", "page": 16 }
     },
     {
-      "term": "البيانات الضخمة (Big Data)",
-      "def": "مجموعات بيانات كبيرة للغاية تتجاوز قدرة أنظمة المعالجة التقليدية وتتطلب تقنيات وأدوات معالجة جديدة.",
+      "term": "Big Data",
+      "def": "Datasets that are too large for traditional data processing systems and require new processing technologies and tools.",
+      "ar": "البيانات الضخمة (Big Data): مجموعات بيانات كبيرة للغاية تتجاوز قدرة أنظمة المعالجة التقليدية وتتطلب تقنيات وأدوات معالجة جديدة.",
       "src": { "file": "datascience-f04", "page": 20 }
     },
     {
-      "term": "التحليل اللحظي للبيانات (Real-time Data Analysis)",
-      "def": "معالجة البيانات فور توليدها، مما يتيح اتخاذ قرارات سريعة بناءً على المعلومات الحالية.",
+      "term": "Real-time Data Analysis",
+      "def": "Processing data as it is generated, enabling rapid decisions based on current information.",
+      "ar": "التحليل اللحظي للبيانات (Real-time Data Analysis): معالجة البيانات فور توليدها، مما يتيح اتخاذ قرارات سريعة بناءً على المعلومات الحالية.",
       "src": { "file": "datascience-f04", "page": 12 }
     },
     {
-      "term": "النمذجة التنبؤية (Predictive Modeling)",
-      "def": "استخدام البيانات التاريخية (السابقة) للتنبؤ بالأحداث أو الاتجاهات أو النتائج المستقبلية.",
+      "term": "Predictive Modeling",
+      "def": "Using historical (past) data to predict future events, trends, or outcomes.",
+      "ar": "النمذجة التنبؤية (Predictive Modeling): استخدام البيانات التاريخية (السابقة) للتنبؤ بالأحداث أو الاتجاهات أو النتائج المستقبلية.",
       "src": { "file": "datascience-f04", "page": 12 }
     },
     {
-      "term": "التفكير التحليلي للبيانات (Data-Analytic Thinking)",
-      "def": "القدرة على التعامل مع المشكلات بطريقة منظمة ومنطقية باستخدام البيانات لاكتشاف الأنماط وإرشاد القرارات.",
+      "term": "Data-Analytic Thinking",
+      "def": "The ability to approach problems in a structured and logical manner using data to uncover patterns and inform decisions.",
+      "ar": "التفكير التحليلي للبيانات (Data-Analytic Thinking): القدرة على التعامل مع المشكلات بطريقة منظمة ومنطقية باستخدام البيانات لاكتشاف الأنماط وإرشاد القرارات.",
       "src": { "file": "datascience-f04", "page": 26 }
     },
     {
-      "term": "الثقافة البيانية (Data Literacy)",
-      "def": "مهارات فهم البيانات وقراءتها والتعامل معها، وهي ضرورية للأفراد والمنظمات مع تزايد انتشار البيانات.",
+      "term": "Data Literacy",
+      "def": "Skills for understanding, reading, and working with data—essential for individuals and organizations as data becomes ubiquitous.",
+      "ar": "الثقافة البيانية (Data Literacy): مهارات فهم البيانات وقراءتها والتعامل معها، وهي ضرورية للأفراد والمنظمات مع تزايد انتشار البيانات.",
       "src": [
         { "file": "datascience-f04", "page": 30 },
         { "file": "datascience-f25", "page": 12 }
@@ -457,27 +577,33 @@
   ],
   "dontForget": [
     {
-      "text": "أوسع تطبيقات تقنيات **التنقيب في البيانات** هي في **التسويق** (التسويق المستهدف، الإعلان عبر الإنترنت، توصيات البيع).",
+      "text": "The broadest applications of **data mining** techniques are in **marketing** (targeted marketing, online advertising, selling recommendations).",
+      "ar": "أوسع تطبيقات تقنيات **التنقيب في البيانات** هي في **التسويق** (التسويق المستهدف، الإعلان عبر الإنترنت، توصيات البيع).",
       "src": { "file": "datascience-f04", "page": 10 }
     },
     {
-      "text": "لا تخلط بين **التحليل اللحظي** (معالجة البيانات فور توليدها ← قرار سريع) و**النمذجة التنبؤية** (بيانات تاريخية ← توقع المستقبل).",
+      "text": "Do not confuse **Real-time Data Analysis** (processing data as it is generated → rapid decision) with **Predictive Modeling** (historical data → predicting the future).",
+      "ar": "لا تخلط بين **التحليل اللحظي** (معالجة البيانات فور توليدها ← قرار سريع) و**النمذجة التنبؤية** (بيانات تاريخية ← توقع المستقبل).",
       "src": { "file": "datascience-f04", "page": 12 }
     },
     {
-      "text": "**علم البيانات** يجمع ويحلل ويفسر البيانات، بينما **الهندسة** تطوّر وتنفّذ الأنظمة والعمليات لإدارة البيانات، ويعملان معاً في **DDD**.",
+      "text": "**Data Science** collects, analyzes, and interprets data, while **Engineering** develops and implements systems and processes to manage data; together they power **DDD**.",
+      "ar": "**علم البيانات** يجمع ويحلل ويفسر البيانات، بينما **الهندسة** تطوّر وتنفّذ الأنظمة والعمليات لإدارة البيانات، ويعملان معاً في **DDD**.",
       "src": { "file": "datascience-f04", "page": 14 }
     },
     {
-      "text": "**البيانات الضخمة** ليست مجرد بيانات كثيرة، بل بيانات تتجاوز قدرة الأنظمة التقليدية وتتطلب تقنيات وأدوات وخبرات متخصصة.",
+      "text": "**Big Data** is not just a lot of data—it refers to datasets too large for traditional processing systems that require specialized tools, technologies, and expertise.",
+      "ar": "**البيانات الضخمة** ليست مجرد بيانات كثيرة، بل بيانات تتجاوز قدرة الأنظمة التقليدية وتتطلب تقنيات وأدوات وخبرات متخصصة.",
       "src": { "file": "datascience-f04", "page": 20 }
     },
     {
-      "text": "البيانات **أصل استراتيجي** وليست مجرد ناتج ثانوي (Byproduct)، وتمنح رؤى في سلوك العملاء واتجاهات السوق وأوجه القصور التشغيلية.",
+      "text": "Data is a **strategic asset**, not just a byproduct, providing insights into customer behavior, market trends, and operational inefficiencies.",
+      "ar": "البيانات **أصل استراتيجي** وليست مجرد ناتج ثانوي (Byproduct)، وتمنح رؤى في سلوك العملاء واتجاهات السوق وأوجه القصور التشغيلية.",
       "src": { "file": "datascience-f04", "page": 22 }
     },
     {
-      "text": "فوائد **التفكير التحليلي للبيانات** الثلاث هي: تحسين اتخاذ القرار، زيادة الكفاءة (وتوفير التكاليف)، وحل المشكلات بشكل أفضل — وليس زيادة التخمين.",
+      "text": "The three benefits of **Data-Analytic Thinking** are improved decision making, increased efficiency (and cost savings), and better problem-solving—NOT increased guesswork.",
+      "ar": "فوائد **التفكير التحليلي للبيانات** الثلاث هي: تحسين اتخاذ القرار، زيادة الكفاءة (وتوفير التكاليف)، وحل المشكلات بشكل أفضل — وليس زيادة التخمين.",
       "src": { "file": "datascience-f04", "page": 28 }
     }
   ],
@@ -488,8 +614,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "حسب المحاضرة، ما الذي حسّن القدرة على جمع البيانات عبر المؤسسة بأكملها؟",
+      "q": "According to the lecture, what has improved the ability to collect data throughout the entire enterprise?",
+      "qAr": "حسب المحاضرة، ما الذي حسّن القدرة على جمع البيانات عبر المؤسسة بأكملها؟",
       "options": [
+        "Extensive investments in business infrastructure",
+        "Reducing the number of employees in the company",
+        "Stopping online marketing",
+        "Manual data recording"
+      ],
+      "optionsAr": [
         "الاستثمارات الواسعة في البنية التحتية للأعمال",
         "تقليل عدد الموظفين في الشركة",
         "إيقاف التسويق الإلكتروني",
@@ -497,11 +630,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "تقليل الموظفين لا يحسّن جمع البيانات.",
-        "2": "إيقاف التسويق الإلكتروني يقلل مصادر البيانات.",
-        "3": "التسجيل اليدوي محدود ولا يواكب التوسع الحديث."
+        "1": "Reducing employees does not improve data collection.",
+        "2": "Stopping online marketing reduces data sources.",
+        "3": "Manual recording is limited and cannot keep up with modern scale."
       },
-      "explain": "ذكرت المحاضرة أن الاستثمارات الواسعة في البنية التحتية للأعمال خلال السنوات الماضية حسّنت القدرة على جمع البيانات في جميع أنحاء المؤسسة.",
+      "explain": "The lecture states that extensive investments in business infrastructure over recent years have improved the ability to collect data throughout the enterprise.",
+      "explainAr": "ذكرت المحاضرة أن الاستثمارات الواسعة في البنية التحتية للأعمال خلال السنوات الماضية حسّنت القدرة على جمع البيانات في جميع أنحاء المؤسسة.",
       "src": { "file": "datascience-f17", "page": 2 }
     },
     {
@@ -510,8 +644,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "لماذا لم يعد التحليل اليدوي (Manual Analysis) كافياً في الوقت الحاضر؟",
+      "q": "Why is manual analysis no longer sufficient today?",
+      "qAr": "لماذا لم يعد التحليل اليدوي (Manual Analysis) كافياً في الوقت الحاضر؟",
       "options": [
+        "Because data is always small",
+        "Because computers have become weaker",
+        "Because companies stopped using data",
+        "Because the volume and variety of data have far outstripped its capacity"
+      ],
+      "optionsAr": [
         "لأن البيانات دائماً صغيرة",
         "لأن الحواسيب أصبحت أضعف",
         "لأن الشركات توقفت عن استخدام البيانات",
@@ -519,11 +660,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "البيانات أصبحت هائلة وليست صغيرة.",
-        "1": "الحواسيب أصبحت أقوى بكثير وليس أضعف.",
-        "2": "الشركات زادت اعتمادها على البيانات."
+        "0": "Data has grown massive, not small.",
+        "1": "Computers have become far more powerful, not weaker.",
+        "2": "Companies have increased their reliance on data."
       },
-      "explain": "تجاوز حجم البيانات وتنوعها بكثير قدرة التحليل اليدوي، مما استدعى استخدام حواسيب أقوى وخوارزميات متقدمة.",
+      "explain": "The volume and variety of data have far outstripped the capacity of manual analysis, necessitating more powerful computers and advanced algorithms.",
+      "explainAr": "تجاوز حجم البيانات وتنوعها بكثير قدرة التحليل اليدوي، مما استدعى استخدام حواسيب أقوى وخوارزميات متقدمة.",
       "src": { "file": "datascience-f17", "page": 2 }
     },
     {
@@ -532,8 +674,15 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "exam",
-      "q": "بامتلاك القدرات المناسبة في علم البيانات، يمكن للشركات اكتساب رؤى حول:",
+      "q": "With the right data science capabilities, companies can gain insights into:",
+      "qAr": "بامتلاك القدرات المناسبة في علم البيانات، يمكن للشركات اكتساب رؤى حول:",
       "options": [
+        "Customer behavior",
+        "Market trends",
+        "Operational inefficiencies",
+        "All of the above"
+      ],
+      "optionsAr": [
         "سلوك العملاء (Customer Behavior)",
         "اتجاهات السوق (Market Trends)",
         "أوجه القصور التشغيلية (Operational Inefficiencies)",
@@ -541,11 +690,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "صحيحة لكنها ليست الوحيدة؛ فالمحاضرة تذكر الثلاثة معاً.",
-        "1": "صحيحة لكنها جزء من الإجابة الكاملة.",
-        "2": "صحيحة لكنها جزء من الإجابة الكاملة."
+        "0": "Correct, but not the only one—the lecture lists all three together.",
+        "1": "Correct, but only part of the complete answer.",
+        "2": "Correct, but only part of the complete answer."
       },
-      "explain": "بفضل قدرات علم البيانات المناسبة تحصل الشركات على رؤى حول سلوك العملاء، واتجاهات السوق، وأوجه القصور التشغيلية لتوجيه القرارات الاستراتيجية.",
+      "explain": "With the right data science capabilities, companies gain insights into customer behavior, market trends, and operational inefficiencies to guide strategic decisions.",
+      "explainAr": "بفضل قدرات علم البيانات المناسبة تحصل الشركات على رؤى حول سلوك العملاء، واتجاهات السوق، وأوجه القصور التشغيلية لتوجيه القرارات الاستراتيجية.",
       "src": { "file": "datascience-f39", "page": 3 }
     },
     {
@@ -554,8 +704,15 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "exam",
-      "q": "ما هو أحد تطبيقات النمذجة التنبؤية (Predictive Modeling)؟",
+      "q": "Which of the following is an application of Predictive Modeling?",
+      "qAr": "ما هو أحد تطبيقات النمذجة التنبؤية (Predictive Modeling)؟",
       "options": [
+        "Identifying past events only",
+        "Analyzing data without looking ahead to the future",
+        "Processing real-time data as it is generated",
+        "Making predictions about future events using historical data"
+      ],
+      "optionsAr": [
         "تحديد الأحداث الماضية فقط",
         "تحليل البيانات دون استشراف المستقبل",
         "معالجة البيانات اللحظية فور توليدها",
@@ -563,11 +720,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "النمذجة التنبؤية تستهدف المستقبل لا الماضي فقط.",
-        "1": "هدفها الأساسي هو التنبؤ.",
-        "2": "معالجة البيانات فور توليدها هي التحليل اللحظي للبيانات."
+        "0": "Predictive modeling targets the future, not just the past.",
+        "1": "Its core goal is making predictions.",
+        "2": "Processing data as it is generated is Real-time Data Analysis."
       },
-      "explain": "تستخدم النمذجة التنبؤية البيانات التاريخية لإجراء تنبؤات حول الأحداث أو الاتجاهات المستقبلية.",
+      "explain": "Predictive modeling uses historical data to make predictions about future events or trends.",
+      "explainAr": "تستخدم النمذجة التنبؤية البيانات التاريخية لإجراء تنبؤات حول الأحداث أو الاتجاهات المستقبلية.",
       "src": { "file": "datascience-f01", "page": 5 }
     },
     {
@@ -576,10 +734,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "اتخاذ القرار المبني على البيانات (DDD) هو عملية صنع القرارات استناداً إلى تحليل البيانات بدلاً من الحدس أو الخبرة الشخصية.",
+      "q": "Data-Driven Decision Making (DDD) is the process of making decisions based on data analysis rather than intuition or personal experience.",
+      "qAr": "اتخاذ القرار المبني على البيانات (DDD) هو عملية صنع القرارات استناداً إلى تحليل البيانات بدلاً من الحدس أو الخبرة الشخصية.",
       "answer": true,
-      "whyWrong": "هذا هو التعريف الدقيق المعتمد في المحاضرة واختبار الميد.",
-      "explain": "العبارة صحيحة؛ يعتمد DDD على جمع وتحليل البيانات لاكتشاف الأنماط والاتجاهات وتوجيه قرارات الأعمال بدلاً من الحدس أو التجربة الشخصية.",
+      "whyWrong": "This is the exact definition given in the lecture and midterm exam.",
+      "explain": "True. DDD relies on collecting and analyzing data to uncover patterns and trends and guide business decisions instead of relying on intuition or personal experience.",
+      "explainAr": "العبارة صحيحة؛ يعتمد DDD على جمع وتحليل البيانات لاكتشاف الأنماط والاتجاهات وتوجيه قرارات الأعمال بدلاً من الحدس أو التجربة الشخصية.",
       "src": { "file": "datascience-f39", "page": 1 }
     },
     {
@@ -588,10 +748,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "البيانات الضخمة (Big Data) تعني مجموعات بيانات كبيرة جداً تتجاوز قدرة أنظمة المعالجة التقليدية، ولذلك تتطلب تقنيات معالجة جديدة.",
+      "q": "Big Data refers to datasets that are too large for traditional data processing systems and therefore require new processing technologies.",
+      "qAr": "البيانات الضخمة (Big Data) تعني مجموعات بيانات كبيرة جداً تتجاوز قدرة أنظمة المعالجة التقليدية، ولذلك تتطلب تقنيات معالجة جديدة.",
       "answer": true,
-      "whyWrong": "هذا هو التعريف الأساسي للبيانات الضخمة في المحاضرة الأولى.",
-      "explain": "العبارة صحيحة؛ فالبيانات الضخمة تفوق قدرة الأنظمة التقليدية وتتطلب أدوات وتقنيات معالجة متخصصة.",
+      "whyWrong": "This is the core definition of Big Data in Lecture 1.",
+      "explain": "True. Big Data exceeds the capacity of traditional processing systems and requires specialized processing tools and technologies.",
+      "explainAr": "العبارة صحيحة؛ فالبيانات الضخمة تفوق قدرة الأنظمة التقليدية وتتطلب أدوات وتقنيات معالجة متخصصة.",
       "src": { "file": "datascience-f39", "page": 1 }
     },
     {
@@ -600,10 +762,12 @@
       "difficulty": 1,
       "skill": "understanding",
       "origin": "exam",
-      "q": "علم البيانات وهندسة البيانات مجالان غير مرتبطين ببعضهما إطلاقاً.",
+      "q": "Data science and data engineering are completely unrelated fields.",
+      "qAr": "علم البيانات وهندسة البيانات مجالان غير مرتبطين ببعضهما إطلاقاً.",
       "answer": false,
-      "whyWrong": "علم البيانات والهندسة مجالان مترابطان ارتباطاً وثيقاً ويعملان معاً كأساس لاتخاذ القرار المبني على البيانات.",
-      "explain": "العبارة خاطئة؛ إذ تنص المحاضرة على أن علم البيانات والهندسة مجالان مرتبطان ارتباطاً وثيقاً ويعملان معاً في DDD.",
+      "whyWrong": "Data science and engineering are closely related fields that work together as the foundation for Data-Driven Decision Making.",
+      "explain": "False. The lecture states that data science and engineering are closely related fields that work together in DDD.",
+      "explainAr": "العبارة خاطئة؛ إذ تنص المحاضرة على أن علم البيانات والهندسة مجالان مرتبطان ارتباطاً وثيقاً ويعملان معاً في DDD.",
       "src": { "file": "datascience-f01", "page": 8 }
     },
     {
@@ -612,14 +776,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "يشير الاختصار DDD في علم البيانات إلى ____.",
+      "q": "In data science, the abbreviation DDD stands for ____.",
+      "qAr": "يشير الاختصار DDD في علم البيانات إلى ____.",
       "answers": [
         "Data-Driven Decision Making",
         "Data Driven Decision Making",
-        "اتخاذ القرار المبني على البيانات",
-        "اتخاذ القرار المستند إلى البيانات"
+        "Data-Driven Decision-Making"
       ],
-      "explain": "DDD هو اختصار Data-Driven Decision Making أي اتخاذ القرار المبني على البيانات.",
+      "explain": "DDD stands for Data-Driven Decision Making.",
+      "explainAr": "DDD هو اختصار Data-Driven Decision Making أي اتخاذ القرار المبني على البيانات.",
       "src": { "file": "datascience-f01", "page": 7 }
     },
     {
@@ -628,13 +793,15 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "يستخدم فريق كرة السلة ____ علم البيانات لتتبع تحركات اللاعبين في الملعب وتحسين استراتيجيته الهجومية.",
+      "q": "The basketball team ____ uses data science to track player movements on the court and optimize its offensive strategy.",
+      "qAr": "يستخدم فريق كرة السلة ____ علم البيانات لتتبع تحركات اللاعبين في الملعب وتحسين استراتيجيته الهجومية.",
       "answers": [
         "Golden State Warriors",
-        "غولدن ستيت ووريرز",
-        "جولدن ستيت ووريورز"
+        "the Golden State Warriors",
+        "Warriors"
       ],
-      "explain": "ضربت المحاضرة مثال فريق Golden State Warriors على استخدام علم البيانات في المجال الرياضي لتحليل الأداء وتحسين الهجوم.",
+      "explain": "The lecture uses the Golden State Warriors as an example of applying data science in sports to analyze performance and optimize offensive strategy.",
+      "explainAr": "ضربت المحاضرة مثال فريق Golden State Warriors على استخدام علم البيانات في المجال الرياضي لتحليل الأداء وتحسين الهجوم.",
       "src": { "file": "datascience-f17", "page": 2 }
     },
     {
@@ -643,14 +810,16 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "طابق بين القطاع أو المجال واستخدام البيانات المذكور له في المحاضرة:",
+      "q": "Match each industry or domain with its data usage as described in the lecture:",
+      "qAr": "طابق بين القطاع أو المجال واستخدام البيانات المذكور له في المحاضرة:",
       "pairs": [
-        { "left": "التسويق (Marketing)", "right": "التسويق المستهدف والإعلانات عبر الإنترنت والتوصيات" },
-        { "left": "إدارة علاقات العملاء (CRM)", "right": "تحليل سلوك العملاء لتعظيم القيمة المتوقعة للعميل" },
-        { "left": "القطاع المالي (Finance)", "right": "كشف الاحتيال وإدارة القوى العاملة" },
-        { "left": "الرعاية الصحية (Healthcare)", "right": "تحليل بيانات المرضى لتطوير علاجات جديدة وخفض التكاليف" }
+        { "left": "Marketing", "right": "Targeted marketing, online advertising, and recommendations" },
+        { "left": "Customer Relationship Management (CRM)", "right": "Analyzing customer behavior to maximize expected customer value" },
+        { "left": "Finance", "right": "Fraud detection and workforce management" },
+        { "left": "Healthcare", "right": "Analyzing patient data to develop new treatments and reduce costs" }
       ],
-      "explain": "كل قطاع يوظف التنقيب في البيانات وعلم البيانات بما يناسب طبيعة عملياته وأهدافه كما ورد في المحاضرة.",
+      "explain": "Each industry applies data mining and data science in ways tailored to its operations and goals as covered in the lecture.",
+      "explainAr": "كل قطاع يوظف التنقيب في البيانات وعلم البيانات بما يناسب طبيعة عملياته وأهدافه كما ورد في المحاضرة.",
       "src": [
         { "file": "datascience-f04", "page": 10 },
         { "file": "datascience-f04", "page": 20 }
@@ -661,14 +830,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق بين المصطلح وتعريفه المختصر:",
+      "q": "Match each term with its concise definition:",
+      "qAr": "طابق بين المصطلح وتعريفه المختصر:",
       "pairs": [
-        { "left": "التحليل اللحظي للبيانات", "right": "معالجة البيانات فور توليدها لاتخاذ قرارات سريعة" },
-        { "left": "النمذجة التنبؤية", "right": "استخدام البيانات التاريخية للتنبؤ بالأحداث المستقبلية" },
-        { "left": "هندسة البيانات", "right": "تطوير وتنفيذ الأنظمة والعمليات لإدارة البيانات بفعالية" },
-        { "left": "التفكير التحليلي للبيانات", "right": "التعامل مع المشكلات بطريقة منظمة ومنطقية باستخدام البيانات" }
+        { "left": "Real-time Data Analysis", "right": "Processing data as it is generated to make rapid decisions" },
+        { "left": "Predictive Modeling", "right": "Using historical data to predict future events" },
+        { "left": "Data Engineering", "right": "Developing and implementing systems and processes to manage data effectively" },
+        { "left": "Data-Analytic Thinking", "right": "Approaching problems in a structured and logical manner using data" }
       ],
-      "explain": "توضح هذه المطابقة التعريفات الأساسية الواردة في جدول المصطلحات الرئيسية للمحاضرة الأولى.",
+      "explain": "This matching summarizes the core definitions from the Lecture 1 key terms table.",
+      "explainAr": "توضح هذه المطابقة التعريفات الأساسية الواردة في جدول المصطلحات الرئيسية للمحاضرة الأولى.",
       "src": { "file": "datascience-f25", "page": 14 }
     },
     {
@@ -676,14 +847,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "رتّب خطوات اتخاذ القرار المبني على البيانات (DDD) بالتسلسل الصحيح كما وردت في التعريف:",
+      "q": "Arrange the steps of Data-Driven Decision Making (DDD) in the correct sequence according to its definition:",
+      "qAr": "رتّب خطوات اتخاذ القرار المبني على البيانات (DDD) بالتسلسل الصحيح كما وردت في التعريف:",
       "items": [
-        "جمع البيانات ذات الصلة",
-        "تحليل البيانات المجموعة",
-        "تحديد الأنماط والاتجاهات",
-        "استخدام المعلومات لتوجيه قرارات الأعمال"
+        "Collect relevant data",
+        "Analyze the collected data",
+        "Identify patterns and trends",
+        "Use the information to guide business decisions"
       ],
-      "explain": "يبدأ DDD بجمع البيانات ثم تحليلها لاكتشاف الأنماط والاتجاهات، وأخيراً استخدام هذه المعلومات لتوجيه قرارات الأعمال.",
+      "explain": "DDD begins by collecting data, then analyzing it to uncover patterns and trends, and finally using that information to guide business decisions.",
+      "explainAr": "يبدأ DDD بجمع البيانات ثم تحليلها لاكتشاف الأنماط والاتجاهات، وأخيراً استخدام هذه المعلومات لتوجيه قرارات الأعمال.",
       "src": { "file": "datascience-f25", "page": 6 }
     },
     {
@@ -691,10 +864,13 @@
       "type": "short",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "اذكر الفوائد الثلاث لاتخاذ القرار المبني على البيانات (DDD) كما وردت في المحاضرة.",
-      "answer": "تقليل المخاطر (Reduce Risk)، وزيادة الكفاءة (Increase Efficiency)، وتحسين الأداء العام (Improve Overall Performance).",
-      "keywords": ["تقليل المخاطر", "زيادة الكفاءة", "تحسين الأداء العام", "reduce risk", "increase efficiency"],
-      "explain": "بتطبيق DDD تستطيع الشركات تقليل المخاطر وزيادة الكفاءة وتحسين الأداء العام، مما يمنحها ميزة تنافسية.",
+      "q": "State the three benefits of Data-Driven Decision Making (DDD) mentioned in the lecture.",
+      "qAr": "اذكر الفوائد الثلاث لاتخاذ القرار المبني على البيانات (DDD) كما وردت في المحاضرة.",
+      "answer": "Reduce risk, increase efficiency, and improve overall performance.",
+      "answerAr": "تقليل المخاطر (Reduce Risk)، وزيادة الكفاءة (Increase Efficiency)، وتحسين الأداء العام (Improve Overall Performance).",
+      "keywords": ["reduce risk", "increase efficiency", "improve overall performance", "risk", "efficiency", "performance"],
+      "explain": "By practicing DDD, companies can reduce risk, increase efficiency, and improve overall performance, giving them a competitive advantage.",
+      "explainAr": "بتطبيق DDD تستطيع الشركات تقليل المخاطر وزيادة الكفاءة وتحسين الأداء العام، مما يمنحها ميزة تنافسية.",
       "src": { "file": "datascience-f04", "page": 18 }
     },
     {
@@ -702,10 +878,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "applied",
-      "q": "اشرح كيف تُعد البيانات أصلاً استراتيجياً وليست مجرد ناتج ثانوي، مع ذكر مثال واحد من استراتيجية الأعمال (التجزئة أو الخدمات المالية).",
-      "answer": "البيانات أصل استراتيجي يمنح الشركات ميزة تنافسية عبر اكتساب رؤى حول سلوك العملاء واتجاهات السوق وأوجه القصور التشغيلية، ومساعدتها على التكيف مع السوق واكتشاف مصادر دخل جديدة. مثال: شركة التجزئة تحلل بيانات المبيعات لتعديل المخزون وتحسين التسعير (أو شركة الخدمات المالية تحدد المخاطر والفرص لاتخاذ قرارات استثمارية مستنيرة).",
-      "keywords": ["أصل استراتيجي", "ميزة تنافسية", "سلوك العملاء", "المخزون", "التسعير", "المخاطر"],
-      "explain": "التحول من اعتبار البيانات ناتجاً ثانوياً إلى أصل استراتيجي يمكّن الشركات من تطوير استراتيجيات أعمال ناجحة تدفع النمو والربحية.",
+      "q": "Explain how data is a strategic asset rather than a mere byproduct, and give one business strategy example (retail or financial services).",
+      "qAr": "اشرح كيف تُعد البيانات أصلاً استراتيجياً وليست مجرد ناتج ثانوي، مع ذكر مثال واحد من استراتيجية الأعمال (التجزئة أو الخدمات المالية).",
+      "answer": "Data is a strategic asset that gives companies a competitive advantage by providing insights into customer behavior, market trends, and operational inefficiencies, helping them adapt to market conditions and identify new revenue streams. Example: a retail company analyzes sales data to adjust inventory and optimize pricing (or a financial services firm identifies market risks and opportunities to make informed investment decisions).",
+      "answerAr": "البيانات أصل استراتيجي يمنح الشركات ميزة تنافسية عبر اكتساب رؤى حول سلوك العملاء واتجاهات السوق وأوجه القصور التشغيلية، ومساعدتها على التكيف مع السوق واكتشاف مصادر دخل جديدة. مثال: شركة التجزئة تحلل بيانات المبيعات لتعديل المخزون وتحسين التسعير (أو شركة الخدمات المالية تحدد المخاطر والفرص لاتخاذ قرارات استثمارية مستنيرة).",
+      "keywords": ["strategic asset", "competitive advantage", "customer behavior", "inventory", "pricing", "risks", "investment"],
+      "explain": "Shifting from viewing data as a byproduct to treating it as a strategic asset enables companies to build successful business strategies that drive growth and profitability.",
+      "explainAr": "التحول من اعتبار البيانات ناتجاً ثانوياً إلى أصل استراتيجي يمكّن الشركات من تطوير استراتيجيات أعمال ناجحة تدفع النمو والربحية.",
       "src": [
         { "file": "datascience-f04", "page": 22 },
         { "file": "datascience-f04", "page": 24 }

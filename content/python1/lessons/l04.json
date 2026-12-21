@@ -1,11 +1,13 @@
 {
   "id": "l04",
   "subjectId": "python1",
-  "title": "الدوال Functions",
+  "title": "Functions",
+  "ar": "الدوال Functions",
   "intro": [
     {
       "type": "p",
-      "text": "**الدالة (`Function`)** هي كتلة كود قابلة لإعادة الاستخدام (`reusable code`) تتبع نمط **«التخزين وإعادة الاستخدام» (`Store and Reuse Pattern`)**: تأخذ مدخلات (وسائط)، وتجري حسابات، ثم تُرجع نتيجة أو تنفّذ مهمة محددة.",
+      "text": "A **Function** is a block of `reusable code` that follows the **Store and Reuse Pattern**: it takes inputs (arguments), performs computations, and returns a result or carries out a specific task.",
+      "ar": "**الدالة (`Function`)** هي كتلة كود قابلة لإعادة الاستخدام (`reusable code`) تتبع نمط **«التخزين وإعادة الاستخدام» (`Store and Reuse Pattern`)**: تأخذ مدخلات (وسائط)، وتجري حسابات، ثم تُرجع نتيجة أو تنفّذ مهمة محددة.",
       "src": [
         { "file": "python1-f13", "page": "1-2" },
         { "file": "python1-f06", "page": 1 }
@@ -13,7 +15,8 @@
     },
     {
       "type": "p",
-      "text": "تغطي المحاضرة الرابعة: أنواع الدوال والتحويلات الضمنية والصريحة للأنواع، بناء الدوال واستدعاءها، الفرق بين المعاملات (`Parameters`) والوسائط (`Arguments`) و`*args` و`**kwargs`، القيم المرجعة (`Fruitful` مقابل `Void`)، نطاق المتغيرات (`Local` و`Global` و`global`)، و**الاستدعاء الذاتي (`Recursion`)**.",
+      "text": "Lecture 4 covers: types of functions and implicit/explicit type conversions, defining and calling functions, the difference between `Parameters` and `Arguments` along with `*args` and `**kwargs`, return values (`Fruitful` vs. `Void`), variable scopes (`Local`, `Global`, and `global`), and **Recursion**.",
+      "ar": "تغطي المحاضرة الرابعة: أنواع الدوال والتحويلات الضمنية والصريحة للأنواع، بناء الدوال واستدعاءها، الفرق بين المعاملات (`Parameters`) والوسائط (`Arguments`) و`*args` و`**kwargs`، القيم المرجعة (`Fruitful` مقابل `Void`)، نطاق المتغيرات (`Local` و`Global` و`global`)، و**الاستدعاء الذاتي (`Recursion`)**.",
       "src": [
         { "file": "python1-f06", "page": 1 },
         { "file": "python1-f13", "page": "31-32" }
@@ -23,11 +26,17 @@
   "sections": [
     {
       "id": "s1",
-      "title": "أنواع الدوال والتحويل الضمني والصريح وبناء الدوال",
+      "title": "Types of Functions, Type Conversions, and Defining Functions",
+      "ar": "أنواع الدوال والتحويل الضمني والصريح وبناء الدوال",
       "blocks": [
         {
           "type": "list",
           "items": [
+            "**Built-in Functions**: Ready-to-use functions provided as part of Python, such as `print()`, `input()`, `type()`, `float()`, `int()`, `max()`, and `min()`.",
+            "**User-defined Functions**: Functions we create ourselves using the **`def`** keyword followed by the function name, parentheses `()`, a colon `:`, and an `Indented` body.",
+            "**Important Rule**: Treat function names as new reserved words—avoid using them as variable names so you do not overwrite the function."
+          ],
+          "itemsAr": [
             "**دوال مدمجة (`Built-in Functions`)**: جاهزة كجزء من بايثون للاستخدام المباشر مثل `print()`, `input()`, `type()`, `float()`, `int()`, `max()`, `min()`.",
             "**دوال يعرّفها المبرمج (`User-defined Functions`)**: ننشئها بأنفسنا باستخدام الكلمة المحجوزة **`def`** متبوعة باسم الدالة والأقواس `()` والنقطتين `:` ثم جسم مزاح (`Indented`).",
             "**قاعدة مهمة**: نتعامل مع أسماء الدوال ككلمات محجوزة جديدة، أي نتجنب استخدامها كأسماء للمتغيرات حتى لا نغطي على الدالة."
@@ -39,22 +48,31 @@
         },
         {
           "type": "example",
-          "title": "تعريف دالة واستدعاؤها (Store and Reuse) + دالة max()",
+          "title": "Defining and Calling a Function (Store and Reuse) + max()",
           "code": "def thing():\n    print('Hello')\n    print('Fun')\n\nthing()\nprint('Zip')\nthing()\n\nbig = max('Hello world')\nprint(big)",
           "lang": "python",
           "output": "Hello\nFun\nZip\nHello\nFun\nw",
-          "explain": "سطر `def thing():` يخزّن الخطوات فقط ولا ينفذها؛ التنفيذ يحدث عند استدعاء `thing()` فيُطبع `Hello` و`Fun` مرتين وبينهما `Zip`. وفي `big = max('Hello world')`، `'Hello world'` هو الوسيط (`Argument`)، و`'w'` هي النتيجة (أكبر حرف أبجديًا؛ فالحروف الصغيرة أكبر من الكبيرة والمسافة)، و`big` هو متغير الإسناد (`Assignment`).",
+          "explain": "The line `def thing():` only stores the steps without executing them; execution happens when `thing()` is called, printing `Hello` and `Fun` twice with `Zip` in between. In `big = max('Hello world')`, `'Hello world'` is the `Argument`, `'w'` is the result (the largest character alphabetically, since lowercase letters are greater than uppercase letters and spaces), and `big` is the `Assignment` variable.",
+          "explainAr": "سطر `def thing():` يخزّن الخطوات فقط ولا ينفذها؛ التنفيذ يحدث عند استدعاء `thing()` فيُطبع `Hello` و`Fun` مرتين وبينهما `Zip`. وفي `big = max('Hello world')`، `'Hello world'` هو الوسيط (`Argument`)، و`'w'` هي النتيجة (أكبر حرف أبجديًا؛ فالحروف الصغيرة أكبر من الكبيرة والمسافة)، و`big` هو متغير الإسناد (`Assignment`).",
           "src": { "file": "python1-f13", "page": "1-4" }
         },
         {
           "type": "h",
-          "text": "تحويل أنواع البيانات (Type Conversions) وتحويل النصوص"
+          "text": "Type Conversions and String Conversions",
+          "ar": "تحويل أنواع البيانات (Type Conversions) وتحويل النصوص"
         },
         {
           "type": "table",
-          "caption": "مقارنة التحويل الضمني والصريح وأخطاء تحويل النصوص",
-          "headers": ["النوع / الحالة", "من يقوم بالتحويل؟", "مثال", "النتيجة / الخطأ"],
+          "caption": "Comparison of implicit and explicit conversions and string conversion errors",
+          "headers": ["Type / Case", "Who performs the conversion?", "Example", "Result / Error"],
           "rows": [
+            ["`Implicit Conversion`", "Python automatically when mixing `int` and `float`", "`5 + 2.0`", "`7.0` (type `float`)"],
+            ["`Explicit Conversion`", "The programmer manually using `int()` and `float()`", "`float(42)`", "`42.0` (type `float`)"],
+            ["Adding a string and a number without conversion", "—", "`\"123\" + 1`", "`TypeError` (incompatible types)"],
+            ["Converting a numeric string then adding", "Explicit with `int()`", "`int(\"123\") + 1`", "`124`"],
+            ["Converting a non-numeric string", "Explicit with `int()`", "`int(\"hello bob\")`", "`ValueError` (invalid value for conversion)"]
+          ],
+          "rowsAr": [
             ["التحويل الضمني (`Implicit Conversion`)", "بايثون تلقائيًا عند خلط `int` مع `float`", "`5 + 2.0`", "`7.0` (من نوع `float`)"],
             ["التحويل الصريح (`Explicit Conversion`)", "المبرمج يدويًا باستخدام `int()` و`float()`", "`float(42)`", "`42.0` (من نوع `float`)"],
             ["جمع نص مع رقم دون تحويل", "—", "`\"123\" + 1`", "`TypeError` (نوعان لا يُجمعان)"],
@@ -69,8 +87,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "فخاخ مهمة: def والفرق بين TypeError و ValueError",
-          "text": "1) **تعريف الدالة بـ `def` لا ينفّذ جسمها**؛ ترتيب المخرجات يتبع ترتيب **الاستدعاء** وليس ترتيب التعريف.\n2) **`TypeError`** يحدث عند خلط نوعين غير متوافقين مثل `\"123\" + 1`، بينما **`ValueError`** يحدث عند محاولة تحويل نص غير رقمي مثل `int(\"hello bob\")`.",
+          "title": "Key Traps: def and the Difference Between TypeError and ValueError",
+          "text": "1) **Defining a function with `def` does not execute its body**; the order of output follows the order of **calls**, not the order of definitions.\n2) **`TypeError`** occurs when combining incompatible types such as `\"123\" + 1`, whereas **`ValueError`** occurs when attempting to convert a non-numeric string such as `int(\"hello bob\")`.",
+          "ar": "1) **تعريف الدالة بـ `def` لا ينفّذ جسمها**؛ ترتيب المخرجات يتبع ترتيب **الاستدعاء** وليس ترتيب التعريف.\n2) **`TypeError`** يحدث عند خلط نوعين غير متوافقين مثل `\"123\" + 1`، بينما **`ValueError`** يحدث عند محاولة تحويل نص غير رقمي مثل `int(\"hello bob\")`.",
           "src": { "file": "python1-f13", "page": "2, 7-9" }
         }
       ],
@@ -80,15 +99,28 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ماذا يفعل تعريف دالة باستخدام `def` دون استدعائها؟",
-          "options": ["ينفّذ جسم الدالة فورًا", "يطبع اسم الدالة", "يعرّف الدالة ويخزن كودها دون تنفيذ جسمها", "يسبب خطأ SyntaxError"],
+          "q": "What does defining a function with `def` without calling it do?",
+          "qAr": "ماذا يفعل تعريف دالة باستخدام `def` دون استدعائها؟",
+          "options": [
+            "Executes the function body immediately",
+            "Prints the function name",
+            "Defines the function and stores its code without executing its body",
+            "Causes a SyntaxError"
+          ],
+          "optionsAr": [
+            "ينفّذ جسم الدالة فورًا",
+            "يطبع اسم الدالة",
+            "يعرّف الدالة ويخزن كودها دون تنفيذ جسمها",
+            "يسبب خطأ SyntaxError"
+          ],
           "answer": 2,
           "whyWrong": {
-            "0": "التنفيذ لا يحدث إلا عند الاستدعاء (`Call/Invoke`).",
-            "1": "لا يُطبع أي شيء عند التعريف فقط.",
-            "3": "تعريف دالة دون استدعائها صحيح صياغيًا."
+            "0": "Execution only occurs when the function is called (`Call/Invoke`).",
+            "1": "Nothing is printed upon definition alone.",
+            "3": "Defining a function without calling it is syntactically valid."
           },
-          "explain": "جملة `def` تخزّن خطوات الدالة في الذاكرة ولا تنفذ جسمها حتى يتم استدعاؤها.",
+          "explain": "The `def` statement stores the function's steps in memory and does not execute its body until it is called.",
+          "explainAr": "جملة `def` تخزّن خطوات الدالة في الذاكرة ولا تنفذ جسمها حتى يتم استدعاؤها.",
           "src": { "file": "python1-f13", "page": "8, 33" }
         },
         {
@@ -96,32 +128,37 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "ما نوع الخطأ الناتج من `int('hello bob')`؟",
+          "q": "What type of error is raised by `int('hello bob')`?",
+          "qAr": "ما نوع الخطأ الناتج من `int('hello bob')`؟",
           "options": ["TypeError", "ValueError", "NameError", "SyntaxError"],
+          "optionsAr": ["TypeError", "ValueError", "NameError", "SyntaxError"],
           "answer": 1,
           "whyWrong": {
-            "0": "`TypeError` يحدث عند خلط نوعين مثل `'123' + 1`.",
-            "2": "`NameError` عند استخدام متغير غير معرّف.",
-            "3": "الصيغة صحيحة لغويًا."
+            "0": "`TypeError` occurs when mixing incompatible types like `'123' + 1`.",
+            "2": "`NameError` occurs when referencing an undefined variable.",
+            "3": "The syntax is valid."
           },
-          "explain": "النص `'hello bob'` لا يحتوي أحرفًا رقمية، فتحويله بـ `int()` ينتج `ValueError`.",
+          "explain": "The string `'hello bob'` does not contain numeric characters, so converting it with `int()` raises a `ValueError`.",
+          "explainAr": "النص `'hello bob'` لا يحتوي أحرفًا رقمية، فتحويله بـ `int()` ينتج `ValueError`.",
           "src": { "file": "python1-f13", "page": "7, 34" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "المعاملات والوسائط (*args و **kwargs) والقيم المرجعة",
+      "title": "Parameters, Arguments (*args and **kwargs), and Return Values",
+      "ar": "المعاملات والوسائط (*args و **kwargs) والقيم المرجعة",
       "blocks": [
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "الفرق بين المعامل (Parameter) والوسيط (Argument)",
-          "columns": ["المعامل (Parameter)", "الوسيط (Argument)"],
+          "title": "Difference Between Parameter and Argument",
+          "titleAr": "الفرق بين المعامل (Parameter) والوسيط (Argument)",
+          "columns": ["Parameter", "Argument"],
           "rows": [
-            { "label": "أين يُكتب؟", "cells": ["في سطر تعريف الدالة (def)", "عند استدعاء الدالة (Call)"] },
-            { "label": "ما هو؟", "cells": ["متغير («مقبض») يستقبل البيانات", "القيمة الفعلية المُمرَّرة للدالة"] },
-            { "label": "مثال", "cells": ["lang في def greet(lang):", "'es' في greet('es')"] }
+            { "label": "Where is it written?", "cells": ["In the function definition header (def)", "In the function call (Call)"] },
+            { "label": "What is it?", "cells": ["A variable (handle) that receives data", "The actual value passed to the function"] },
+            { "label": "Example", "cells": ["lang in def greet(lang):", "'es' in greet('es')"] }
           ],
           "src": [
             { "file": "python1-f13", "page": "10-11, 31" },
@@ -132,6 +169,13 @@
           "type": "list",
           "ordered": true,
           "items": [
+            "**No Argument**: Such as `def displayMessage():` (parentheses `()` are mandatory in both definition and call).",
+            "**Single Argument**: Such as `def displayMessage(msg):`.",
+            "**Multiple Arguments**: The **number and order** of arguments must match the formal parameters, such as `addtwo(a, b)`.",
+            "**Variable Positional Arguments (`*args`)**: A single asterisk `*` before a parameter name accepts an arbitrary number of positional arguments, collected into a **`tuple`**.",
+            "**Variable Keyword Arguments (`**kwargs`)**: Double asterisks `**` before a parameter name accept an arbitrary number of named arguments (`key=value`), collected into a **`dictionary`**."
+          ],
+          "itemsAr": [
             "**بلا وسائط (`No Argument`)**: مثل `def displayMessage():` (الأقواس `()` إلزامية في التعريف والاستدعاء).",
             "**وسيط واحد (`Single Argument`)**: مثل `def displayMessage(msg):`.",
             "**وسائط متعددة محددة مسبقًا (`Multiple Arguments`)**: يجب مطابقة **عدد وترتيب** الوسائط للمعاملات الرسمية، مثل `addtwo(a, b)`.",
@@ -145,20 +189,28 @@
         },
         {
           "type": "example",
-          "title": "الجمع بين المعامل العادي و *args و **kwargs بالترتيب الصحيح",
+          "title": "Combining Regular Parameters, *args, and **kwargs in the Proper Order",
           "code": "def calculateTotalSum(*arguments):\n    total = 0\n    for num in arguments:\n        total += num\n    print(total)\n\ncalculateTotalSum(5, 4, 3, 2, 1)\n\ndef show_kwargs(**kwargs):\n    print(kwargs)\n\nshow_kwargs(name=\"Ali\", age=25)",
           "lang": "python",
           "output": "15\n{'name': 'Ali', 'age': 25}",
-          "explain": "في `calculateTotalSum` تُجمع الأرقام في `tuple` هو `(5, 4, 3, 2, 1)` فيكون المجموع `15`. وفي `show_kwargs` تُجمع الوسائط المسماة في قاموس `{'name': 'Ali', 'age': 25}`. وعند جمع الأنواع الثلاثة في دالة واحدة يجب أن يكون الترتيب: **العادي ثم `*args` ثم `**kwargs`**.",
+          "explain": "In `calculateTotalSum`, the numbers are collected into the `tuple` `(5, 4, 3, 2, 1)`, yielding a total of `15`. In `show_kwargs`, the keyword arguments are collected into the dictionary `{'name': 'Ali', 'age': 25}`. When combining all three parameter types in one function, the required order is: **regular parameters, then `*args`, then `**kwargs`**.",
+          "explainAr": "في `calculateTotalSum` تُجمع الأرقام في `tuple` هو `(5, 4, 3, 2, 1)` فيكون المجموع `15`. وفي `show_kwargs` تُجمع الوسائط المسماة في قاموس `{'name': 'Ali', 'age': 25}`. وعند جمع الأنواع الثلاثة في دالة واحدة يجب أن يكون الترتيب: **العادي ثم `*args` ثم `**kwargs`**.",
           "src": { "file": "python1-f13", "page": "15-17" }
         },
         {
           "type": "h",
-          "text": "القيم المرجعة: الدوال المثمرة (Fruitful) مقابل الخالية (Void)"
+          "text": "Return Values: Fruitful vs. Void Functions",
+          "ar": "القيم المرجعة: الدوال المثمرة (Fruitful) مقابل الخالية (Void)"
         },
         {
           "type": "list",
           "items": [
+            "**`return` statement**: Performs two jobs at once: 1) **Immediately terminates the function** (any lines after it on the same path are not executed), and 2) **Sends the result back** to the caller for use in expressions.",
+            "**Fruitful Function**: A function that returns a value using `return` (e.g., `def greet(): return 'Hello'`).",
+            "**Void / non-fruitful Function**: A function that performs an action (such as `print`) without returning a value via `return` (implicitly returning `None`).",
+            "**Four Reasons to Use Functions**: Organizing code into named paragraphs, avoiding repetition (`Don't repeat yourself`), breaking long or complex code into logical parts, and building a shared library."
+          ],
+          "itemsAr": [
             "**جملة `return`**: تؤدي وظيفتين معًا: 1) **تُنهي تنفيذ الدالة فورًا** (أي أسطر بعدها في نفس المسار لا تُنفذ)، 2) **تُعيد النتيجة** إلى مكان الاستدعاء لاستخدامها في التعابير.",
             "**دالة مثمرة (`Fruitful Function`)**: دالة تُرجع قيمة باستخدام `return` (مثل `def greet(): return 'Hello'`).",
             "**دالة خالية (`Void / non-fruitful Function`)**: دالة تؤدي عملًا (مثل `print`) ولا تُرجع قيمة بـ `return` (تُرجع `None` ضمنيًا).",
@@ -176,15 +228,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "في ماذا يجمع بايثون الوسائط المُمرَّرة عبر `*args` و`**kwargs` على الترتيب؟",
-          "options": ["dictionary ثم tuple", "tuple ثم dictionary", "list ثم set", "set ثم list"],
+          "q": "Into what data structures does Python collect arguments passed via `*args` and `**kwargs`, respectively?",
+          "qAr": "في ماذا يجمع بايثون الوسائط المُمرَّرة عبر `*args` و`**kwargs` على الترتيب؟",
+          "options": ["dictionary then tuple", "tuple then dictionary", "list then set", "set then list"],
+          "optionsAr": ["dictionary ثم tuple", "tuple ثم dictionary", "list ثم set", "set ثم list"],
           "answer": 1,
           "whyWrong": {
-            "0": "الترتيب معكوس.",
-            "2": "`*args` يجمعها في `tuple` و`**kwargs` في `dictionary`.",
-            "3": "ليست `set` ولا `list`."
+            "0": "The order is reversed.",
+            "2": "`*args` collects into a `tuple` and `**kwargs` into a `dictionary`.",
+            "3": "Neither `set` nor `list` is used."
           },
-          "explain": "`*args` تجمع الوسائط العادية في `tuple`، بينما `**kwargs` تجمع الوسائط المسماة في `dictionary`.",
+          "explain": "`*args` collects positional arguments into a `tuple`, whereas `**kwargs` collects keyword arguments into a `dictionary`.",
+          "explainAr": "`*args` تجمع الوسائط العادية في `tuple`، بينما `**kwargs` تجمع الوسائط المسماة في `dictionary`.",
           "src": { "file": "python1-f13", "page": "16, 32" }
         },
         {
@@ -192,22 +247,26 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "الدالة التي تطبع النتيجة باستخدام `print()` فقط دون جملة `return` تُعد دالة مثمرة (`Fruitful Function`).",
+          "q": "A function that only prints a result using `print()` without a `return` statement is considered a `Fruitful Function`.",
+          "qAr": "الدالة التي تطبع النتيجة باستخدام `print()` فقط دون جملة `return` تُعد دالة مثمرة (`Fruitful Function`).",
           "answer": false,
-          "whyWrong": "الدالة المثمرة (`Fruitful`) لا بد أن تُرجع قيمة باستخدام `return`، أما الطباعة بـ `print()` فقط فتجعلها دالة خالية (`Void`).",
-          "explain": "الطباعة تعرض على الشاشة فقط ولا تعيد قيمة للتعبير المستدعي، لذا فهي `Void`.",
+          "whyWrong": "A `Fruitful` function must return a value using `return`; only printing with `print()` makes it a `Void` function.",
+          "explain": "Printing only displays output on the screen and does not return a value to the calling expression, so it is `Void`.",
+          "explainAr": "الطباعة تعرض على الشاشة فقط ولا تعيد قيمة للتعبير المستدعي، لذا فهي `Void`.",
           "src": { "file": "python1-f13", "page": "19, 39" }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "فضاءات الأسماء ونطاق المتغيرات (Namespaces & Scopes)",
+      "title": "Namespaces and Variable Scopes",
+      "ar": "فضاءات الأسماء ونطاق المتغيرات (Namespaces & Scopes)",
       "blocks": [
         {
           "type": "def",
-          "term": "فضاء الأسماء (Namespace) والنطاق (Scope)",
-          "text": "**فضاء الأسماء (`Namespace`)** هو نظام تسمية يجعل الأسماء فريدة لتجنب الالتباس. أما **النطاق (`Scope`)** فهو المنطقة في البرنامج التي يمكن فيها استخدام الاسم دون التباس. ويحدد بايثون فضاء الاسم بناءً على **مكان إسناد الاسم (`location of assignment`)** في الكود.",
+          "term": "Namespace and Scope",
+          "text": "A **Namespace** is a naming system that makes names unique to avoid ambiguity. A **Scope** is the region of a program where a name can be used unambiguously. Python determines a name's namespace based on the **location of assignment** in the code.",
+          "ar": "**فضاء الأسماء (`Namespace`)** هو نظام تسمية يجعل الأسماء فريدة لتجنب الالتباس. أما **النطاق (`Scope`)** فهو المنطقة في البرنامج التي يمكن فيها استخدام الاسم دون التباس. ويحدد بايثون فضاء الاسم بناءً على **مكان إسناد الاسم (`location of assignment`)** في الكود.",
           "src": [
             { "file": "python1-f13", "page": "20-21" },
             { "file": "python1-f06", "page": 4 }
@@ -215,9 +274,16 @@
         },
         {
           "type": "table",
-          "caption": "حالات المتغيرات المحلية والعالمية ونتائجها",
-          "headers": ["الحالة", "التصرف والنتيجة"],
+          "caption": "Local and global variable cases and their outcomes",
+          "headers": ["Case", "Behavior and Result"],
           "rows": [
+            ["`Local` variable defined inside `def` and printed outside", "**`NameError`** (only visible inside the function)"],
+            ["`Global` variable defined outside functions **before** calling the function", "The function can read it without needing `global`"],
+            ["Global variable defined **after** calling the function", "**`NameError`**"],
+            ["Assigning `x = 88` inside a function when global `x = 99` exists", "A separate local copy is created: `Inside 88` and `Outside 99`"],
+            ["Modifying a global variable inside a function using `global x` then `x = x + 1`", "The global variable itself is modified: `Inside 89` and `Outside 89`"]
+          ],
+          "rowsAr": [
             ["متغير محلي (`Local`) معرّف داخل `def` ويُطبع خارجها", "خطأ **`NameError`** (لا يُرى إلا داخل الدالة)"],
             ["متغير عالمي (`Global`) معرّف خارج الدوال **قبل** استدعاء الدالة", "يمكن للدالة قراءته دون الحاجة لـ `global`"],
             ["متغير عالمي معرّف **بعد** استدعاء الدالة", "خطأ **`NameError`**"],
@@ -231,11 +297,12 @@
         },
         {
           "type": "example",
-          "title": "الفرق بين تعديل متغير عالمي بدون global ومع global",
+          "title": "Modifying a Global Variable Without global vs. With global",
           "code": "# بدون global: نسختان منفصلتان\nx = 99\ndef func1():\n    x = 88\n    print(\"Inside\", x)\nfunc1()\nprint(\"Outside\", x)\n\n# مع global: تعديل نفس المتغير العالمي\ny = 88\ndef func2():\n    global y\n    y = y + 1\n    print(\"Inside\", y)\nfunc2()\nprint(\"Outside\", y)",
           "lang": "python",
           "output": "Inside 88\nOutside 99\nInside 89\nOutside 89",
-          "explain": "في `func1()` أنشأ السطر `x = 88` متغيرًا محليًا منفصلًا ولم يتأثر `x` العالمي (`99`). أما في `func2()` فسمحت `global y` بتعديل المتغير العالمي `y` ليصبح `89` داخل الدالة وخارجها.",
+          "explain": "In `func1()`, the line `x = 88` created a separate local variable, leaving the global `x` (`99`) unaffected. In `func2()`, `global y` allowed modifying the global variable `y` so it became `89` both inside and outside the function.",
+          "explainAr": "في `func1()` أنشأ السطر `x = 88` متغيرًا محليًا منفصلًا ولم يتأثر `x` العالمي (`99`). أما في `func2()` فسمحت `global y` بتعديل المتغير العالمي `y` ليصبح `89` داخل الدالة وخارجها.",
           "src": { "file": "python1-f13", "page": "32, 37-38" }
         }
       ],
@@ -245,15 +312,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "ما مخرج الكود: `x = 99; def f(): x = 88; print('In', x); f(); print('Out', x)`؟",
+          "q": "What is the output of the code: `x = 99; def f(): x = 88; print('In', x); f(); print('Out', x)`?",
+          "qAr": "ما مخرج الكود: `x = 99; def f(): x = 88; print('In', x); f(); print('Out', x)`؟",
           "options": ["In 88 / Out 88", "In 88 / Out 99", "In 99 / Out 99", "NameError"],
+          "optionsAr": ["In 88 / Out 88", "In 88 / Out 99", "In 99 / Out 99", "NameError"],
           "answer": 1,
           "whyWrong": {
-            "0": "بدون `global x` لا يتغير المتغير العالمي `x`.",
-            "2": "داخل الدالة تُطبع النسخة المحلية `88`.",
-            "3": "كلا المتغيرين معرّف في نطاقه."
+            "0": "Without `global x`, the global variable `x` is not modified.",
+            "2": "Inside the function, the local copy `88` is printed.",
+            "3": "Both variables are defined within their respective scopes."
           },
-          "explain": "الإسناد داخل الدالة ينشئ نسخة محلية منفصلة (`88`)، بينما تبقى النسخة العالمية (`99`) كما هي.",
+          "explain": "Assigning inside the function creates a separate local copy (`88`), while the global copy (`99`) remains unchanged.",
+          "explainAr": "الإسناد داخل الدالة ينشئ نسخة محلية منفصلة (`88`)، بينما تبقى النسخة العالمية (`99`) كما هي.",
           "src": { "file": "python1-f13", "page": 37 }
         },
         {
@@ -261,22 +331,26 @@
           "type": "tf",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "لقراءة قيمة متغير عالمي داخل دالة (دون تعديله)، يجب دائمًا كتابة الكلمة `global` أولًا.",
+          "q": "To read the value of a global variable inside a function (without modifying it), you must always write the `global` keyword first.",
+          "qAr": "لقراءة قيمة متغير عالمي داخل دالة (دون تعديله)، يجب دائمًا كتابة الكلمة `global` أولًا.",
           "answer": false,
-          "whyWrong": "تُستخدم `global` فقط عند **تعديل** المتغير العالمي داخل الدالة؛ أما القراءة فقط فلا تحتاجها بشرط تعريف المتغير قبل استدعاء الدالة.",
-          "explain": "قراءة المتغير العالمي ممكنة مباشرة، أما تعديله فيتطلب `global`.",
+          "whyWrong": "`global` is only needed when **modifying** a global variable inside a function; reading it requires no `global` statement as long as the variable is defined before the call.",
+          "explain": "Reading a global variable works directly, whereas modifying it requires `global`.",
+          "explainAr": "قراءة المتغير العالمي ممكنة مباشرة، أما تعديله فيتطلب `global`.",
           "src": { "file": "python1-f13", "page": 40 }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "الاستدعاء الذاتي / العودية (Recursion)",
+      "title": "Recursion",
+      "ar": "الاستدعاء الذاتي / العودية (Recursion)",
       "blocks": [
         {
           "type": "def",
-          "term": "الدالة التعاودية (Recursive Function)",
-          "text": "دالة تستدعي نفسها كجزء من تنفيذها لحل مشكلات يمكن تقسيمها إلى نسخ أصغر من نفس المشكلة، حتى تصل إلى **حالة الأساس (`Base Case`)** التي تعطي حلًا مباشرًا دون استدعاء إضافي وتوقف التكرار لمنع **التعاود اللانهائي (`Infinite Recursion`)**.",
+          "term": "Recursive Function",
+          "text": "A function that calls itself as part of its execution to solve problems that can be broken down into smaller instances of the same problem, until reaching a **Base Case** that provides a direct solution without further recursive calls, preventing **Infinite Recursion**.",
+          "ar": "دالة تستدعي نفسها كجزء من تنفيذها لحل مشكلات يمكن تقسيمها إلى نسخ أصغر من نفس المشكلة، حتى تصل إلى **حالة الأساس (`Base Case`)** التي تعطي حلًا مباشرًا دون استدعاء إضافي وتوقف التكرار لمنع **التعاود اللانهائي (`Infinite Recursion`)**.",
           "src": [
             { "file": "python1-f13", "page": 29 },
             { "file": "python1-f06", "page": 4 }
@@ -284,11 +358,12 @@
         },
         {
           "type": "example",
-          "title": "حساب مضروب العدد (Factorial) بالاستدعاء الذاتي: n! = n × (n - 1)!",
+          "title": "Computing Factorial with Recursion: n! = n × (n - 1)!",
           "code": "def factorial(n):\n    if n == 0:        # Base case\n        return 1\n    else:             # Recursive case\n        return n * factorial(n - 1)\n\nprint(factorial(5))",
           "lang": "python",
           "output": "120",
-          "explain": "تستدعي `factorial(5)` ← `5 * factorial(4)` ← `4 * factorial(3)` ← `3 * factorial(2)` ← `2 * factorial(1)` ← `1 * factorial(0)` حيث تصل لحالة الأساس (`n == 0`) فترجع `1`، ثم تتجمع النتائج صعودًا: `1 → 2 → 6 → 24 → 120`. لاحظ أن عدد الاستدعاءات الكلي لـ `factorial(5)` هو **6 استدعاءات** (من `5` إلى `0`).",
+          "explain": "`factorial(5)` calls `5 * factorial(4)` → `4 * factorial(3)` → `3 * factorial(2)` → `2 * factorial(1)` → `1 * factorial(0)`, where it reaches the base case (`n == 0`) and returns `1`, then combines results upward: `1 → 2 → 6 → 24 → 120`. Note that the total number of calls for `factorial(5)` is **6 calls** (from `5` down to `0`).",
+          "explainAr": "تستدعي `factorial(5)` ← `5 * factorial(4)` ← `4 * factorial(3)` ← `3 * factorial(2)` ← `2 * factorial(1)` ← `1 * factorial(0)` حيث تصل لحالة الأساس (`n == 0`) فترجع `1`، ثم تتجمع النتائج صعودًا: `1 → 2 → 6 → 24 → 120`. لاحظ أن عدد الاستدعاءات الكلي لـ `factorial(5)` هو **6 استدعاءات** (من `5` إلى `0`).",
           "src": [
             { "file": "python1-f13", "page": "29-30" },
             { "file": "python1-f06", "page": 4 }
@@ -301,15 +376,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "في دالة المضروب التعاودية `factorial(n)`، ما هي حالة الأساس (`Base Case`)؟",
+          "q": "In the recursive `factorial(n)` function, what is the `Base Case`?",
+          "qAr": "في دالة المضروب التعاودية `factorial(n)`، ما هي حالة الأساس (`Base Case`)؟",
           "options": ["n == 0 returns 1", "n == 1 returns 0", "n * factorial(n-1)", "n == 5 returns 120"],
+          "optionsAr": ["n == 0 returns 1", "n == 1 returns 0", "n * factorial(n-1)", "n == 5 returns 120"],
           "answer": 0,
           "whyWrong": {
-            "1": "مضروب الصفر يساوي `1` وليس `0`.",
-            "2": "هذه هي الحالة التعاودية (`Recursive Case`).",
-            "3": "هذا مثال لاستدعاء محدد وليس حالة الأساس."
+            "1": "The factorial of zero is `1`, not `0`.",
+            "2": "That is the `Recursive Case`.",
+            "3": "That is an example of a specific call, not the base case."
           },
-          "explain": "حالة الأساس التي توقف الاستدعاء الذاتي هي `if n == 0: return 1`.",
+          "explain": "The base case that stops the recursion is `if n == 0: return 1`.",
+          "explainAr": "حالة الأساس التي توقف الاستدعاء الذاتي هي `if n == 0: return 1`.",
           "src": { "file": "python1-f13", "page": 38 }
         },
         {
@@ -317,10 +395,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "نسيان حالة الأساس (`Base Case`) في دالة تعاودية يؤدي إلى تعاود لا نهائي (`Infinite Recursion`).",
+          "q": "Omitting the `Base Case` in a recursive function leads to `Infinite Recursion`.",
+          "qAr": "نسيان حالة الأساس (`Base Case`) في دالة تعاودية يؤدي إلى تعاود لا نهائي (`Infinite Recursion`).",
           "answer": true,
-          "whyWrong": "حالة الأساس هي الشرط الوحيد الذي يوقف استدعاء الدالة لنفسها.",
-          "explain": "بدون `Base Case` تستمر الدالة في استدعاء نفسها بلا توقف حتى يتعطل البرنامج.",
+          "whyWrong": "The base case is the only condition that stops a function from calling itself.",
+          "explain": "Without a `Base Case`, the function keeps calling itself endlessly until the program crashes.",
+          "explainAr": "بدون `Base Case` تستمر الدالة في استدعاء نفسها بلا توقف حتى يتعطل البرنامج.",
           "src": { "file": "python1-f13", "page": "29, 32" }
         }
       ]
@@ -329,12 +409,18 @@
   "summary": [
     {
       "type": "p",
-      "text": "تُعرّف الدوال في بايثون بـ `def` لتخزين خطوات قابلة لإعادة الاستخدام، وتستقبل مدخلاتها عبر المعاملات (`Parameters`) بأنواعها (بلا وسائط، محدد، `*args` كـ `tuple`، و`**kwargs` كـ `dictionary`)، وتعيد نتائجها بـ `return` (`Fruitful`) أو لا تعيد شيئًا (`Void`).",
+      "text": "Functions in Python are defined with `def` to store reusable steps, accept inputs via `Parameters` (no arguments, fixed, `*args` as a `tuple`, and `**kwargs` as a `dictionary`), and return results with `return` (`Fruitful`) or return nothing (`Void`).",
+      "ar": "تُعرّف الدوال في بايثون بـ `def` لتخزين خطوات قابلة لإعادة الاستخدام، وتستقبل مدخلاتها عبر المعاملات (`Parameters`) بأنواعها (بلا وسائط، محدد، `*args` كـ `tuple`، و`**kwargs` كـ `dictionary`)، وتعيد نتائجها بـ `return` (`Fruitful`) أو لا تعيد شيئًا (`Void`).",
       "src": { "file": "python1-f13", "page": "31-32" }
     },
     {
       "type": "list",
       "items": [
+        "**Conversion**: `Implicit` (automatic, such as `5 + 2.0 = 7.0`) and `Explicit` (using `int()` and `float()`).",
+        "**Scope**: A variable assigned inside a function is `Local` and outside is `Global`; modifying a global variable inside a function requires `global`.",
+        "**Recursion**: A function calling itself on a smaller subproblem until it reaches the `Base Case`."
+      ],
+      "itemsAr": [
         "**التحويل**: ضمني (`Implicit`) تلقائي مثل `5 + 2.0 = 7.0`، وصريح (`Explicit`) بـ `int()` و`float()`.",
         "**النطاق**: المتغير داخل الدالة محلي (`Local`) وخارجها عالمي (`Global`)، ولتعديل عالمي داخل دالة نستخدم `global`.",
         "**التعاود (`Recursion`)**: دالة تستدعي نفسها على نسخة أصغر حتى تصل لحالة الأساس (`Base Case`)."
@@ -343,24 +429,98 @@
     }
   ],
   "glossary": [
-    { "term": "Function", "def": "دالة: كتلة كود قابلة لإعادة الاستخدام تأخذ مدخلات وتجري حسابات وتُرجع نتيجة أو تنفّذ مهمة.", "src": { "file": "python1-f13", "page": 31 } },
-    { "term": "Built-in Function", "def": "دالة مدمجة: دالة جاهزة متوفرة مع بايثون مثل `print()` و`max()` و`int()`.", "src": { "file": "python1-f13", "page": 31 } },
-    { "term": "Parameter", "def": "معامل: متغير يُكتب في تعريف الدالة (`def`) لاستقبال قيمة الوسيط.", "src": { "file": "python1-f13", "page": 31 } },
-    { "term": "Argument", "def": "وسيط: القيمة الفعلية التي نمررها للدالة عند استدعائها.", "src": { "file": "python1-f13", "page": 31 } },
-    { "term": "*args", "def": "صيغة لقبول عدد غير محدد من الوسائط العادية غير المسماة وتُخزَّن في `tuple`.", "src": { "file": "python1-f13", "page": 31 } },
-    { "term": "**kwargs", "def": "صيغة لقبول عدد غير محدد من الوسائط المسماة (`key=value`) وتُخزَّن في `dictionary`.", "src": { "file": "python1-f13", "page": 31 } },
-    { "term": "Fruitful Function", "def": "دالة مثمرة: دالة تُرجع قيمة باستخدام جملة `return`.", "src": { "file": "python1-f13", "page": 31 } },
-    { "term": "Void Function", "def": "دالة خالية: دالة لا تُرجع قيمة (مثل دالة تطبع فقط بـ `print`).", "src": { "file": "python1-f13", "page": 31 } },
-    { "term": "Scope", "def": "النطاق: المنطقة في البرنامج التي يمكن فيها رؤية الاسم واستخدامه دون التباس.", "src": { "file": "python1-f13", "page": 31 } },
-    { "term": "Recursion", "def": "الاستدعاء الذاتي/العودية: استدعاء الدالة لنفسها حتى تصل إلى حالة الأساس (`Base Case`).", "src": { "file": "python1-f13", "page": 31 } }
+    {
+      "term": "Function",
+      "def": "A reusable block of code that takes inputs, performs computations, and returns a result or executes a task.",
+      "ar": "دالة: كتلة كود قابلة لإعادة الاستخدام تأخذ مدخلات وتجري حسابات وتُرجع نتيجة أو تنفّذ مهمة.",
+      "src": { "file": "python1-f13", "page": 31 }
+    },
+    {
+      "term": "Built-in Function",
+      "def": "A ready-to-use function included with Python, such as `print()`, `max()`, and `int()`.",
+      "ar": "دالة مدمجة: دالة جاهزة متوفرة مع بايثون مثل `print()` و`max()` و`int()`.",
+      "src": { "file": "python1-f13", "page": 31 }
+    },
+    {
+      "term": "Parameter",
+      "def": "A variable written in a function's `def` header to receive the value of an argument.",
+      "ar": "معامل: متغير يُكتب في تعريف الدالة (`def`) لاستقبال قيمة الوسيط.",
+      "src": { "file": "python1-f13", "page": 31 }
+    },
+    {
+      "term": "Argument",
+      "def": "The actual value passed to a function when it is called.",
+      "ar": "وسيط: القيمة الفعلية التي نمررها للدالة عند استدعائها.",
+      "src": { "file": "python1-f13", "page": 31 }
+    },
+    {
+      "term": "*args",
+      "def": "Syntax for accepting an arbitrary number of positional arguments, stored in a `tuple`.",
+      "ar": "صيغة لقبول عدد غير محدد من الوسائط العادية غير المسماة وتُخزَّن في `tuple`.",
+      "src": { "file": "python1-f13", "page": 31 }
+    },
+    {
+      "term": "**kwargs",
+      "def": "Syntax for accepting an arbitrary number of keyword arguments (`key=value`), stored in a `dictionary`.",
+      "ar": "صيغة لقبول عدد غير محدد من الوسائط المسماة (`key=value`) وتُخزَّن في `dictionary`.",
+      "src": { "file": "python1-f13", "page": 31 }
+    },
+    {
+      "term": "Fruitful Function",
+      "def": "A function that returns a value using a `return` statement.",
+      "ar": "دالة مثمرة: دالة تُرجع قيمة باستخدام جملة `return`.",
+      "src": { "file": "python1-f13", "page": 31 }
+    },
+    {
+      "term": "Void Function",
+      "def": "A function that does not return a value (e.g., a function that only prints with `print`).",
+      "ar": "دالة خالية: دالة لا تُرجع قيمة (مثل دالة تطبع فقط بـ `print`).",
+      "src": { "file": "python1-f13", "page": 31 }
+    },
+    {
+      "term": "Scope",
+      "def": "The region of a program where a name is visible and can be used without ambiguity.",
+      "ar": "النطاق: المنطقة في البرنامج التي يمكن فيها رؤية الاسم واستخدامه دون التباس.",
+      "src": { "file": "python1-f13", "page": 31 }
+    },
+    {
+      "term": "Recursion",
+      "def": "A technique in which a function calls itself until it reaches a `Base Case`.",
+      "ar": "الاستدعاء الذاتي/العودية: استدعاء الدالة لنفسها حتى تصل إلى حالة الأساس (`Base Case`).",
+      "src": { "file": "python1-f13", "page": 31 }
+    }
   ],
   "dontForget": [
-    { "text": "تعريف الدالة بـ `def` لا ينفّذ جسمها؛ التنفيذ يحدث فقط عند الاستدعاء (`Call`).", "src": { "file": "python1-f13", "page": 32 } },
-    { "text": "`Parameter` متغير في التعريف (`def`)، و`Argument` قيمة فعلية في الاستدعاء.", "src": { "file": "python1-f13", "page": 32 } },
-    { "text": "الترتيب الصحيح للمعاملات عند اجتماعها: العادي ثم `*args` (`tuple`) ثم `**kwargs` (`dictionary`).", "src": { "file": "python1-f13", "page": "17, 36" } },
-    { "text": "جملة `return` تُنهي الدالة فورًا وتُرجع القيمة، والدالة التي تطبع فقط بلا `return` هي `Void` وليست `Fruitful`.", "src": { "file": "python1-f13", "page": 32 } },
-    { "text": "الإسناد داخل الدالة ينشئ متغيرًا محليًا منفصلًا؛ لتعديل متغير عالمي داخل الدالة يجب كتابة `global x`.", "src": { "file": "python1-f13", "page": 32 } },
-    { "text": "في الدوال التعاودية لا بد من `Base Case` (مثل `n == 0` في المضروب) لمنع التعاود اللانهائي.", "src": { "file": "python1-f13", "page": 32 } }
+    {
+      "text": "Defining a function with `def` does not execute its body; execution happens only on a `Call`.",
+      "ar": "تعريف الدالة بـ `def` لا ينفّذ جسمها؛ التنفيذ يحدث فقط عند الاستدعاء (`Call`).",
+      "src": { "file": "python1-f13", "page": 32 }
+    },
+    {
+      "text": "A `Parameter` is the variable in the definition (`def`), and an `Argument` is the actual value in the call.",
+      "ar": "`Parameter` متغير في التعريف (`def`)، و`Argument` قيمة فعلية في الاستدعاء.",
+      "src": { "file": "python1-f13", "page": 32 }
+    },
+    {
+      "text": "The correct parameter order when combined is: regular parameters, then `*args` (`tuple`), then `**kwargs` (`dictionary`).",
+      "ar": "الترتيب الصحيح للمعاملات عند اجتماعها: العادي ثم `*args` (`tuple`) ثم `**kwargs` (`dictionary`).",
+      "src": { "file": "python1-f13", "page": "17, 36" }
+    },
+    {
+      "text": "`return` immediately ends the function and returns a value; a function that only prints without `return` is `Void`, not `Fruitful`.",
+      "ar": "جملة `return` تُنهي الدالة فورًا وتُرجع القيمة، والدالة التي تطبع فقط بلا `return` هي `Void` وليست `Fruitful`.",
+      "src": { "file": "python1-f13", "page": 32 }
+    },
+    {
+      "text": "Assigning inside a function creates a separate local variable; to modify a global variable inside a function, you must write `global x`.",
+      "ar": "الإسناد داخل الدالة ينشئ متغيرًا محليًا منفصلًا؛ لتعديل متغير عالمي داخل الدالة يجب كتابة `global x`.",
+      "src": { "file": "python1-f13", "page": 32 }
+    },
+    {
+      "text": "Every recursive function requires a `Base Case` (such as `n == 0` in factorial) to prevent infinite recursion.",
+      "ar": "في الدوال التعاودية لا بد من `Base Case` (مثل `n == 0` في المضروب) لمنع التعاود اللانهائي.",
+      "src": { "file": "python1-f13", "page": 32 }
+    }
   ],
   "questions": [
     {
@@ -368,15 +528,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "ما الكلمة المحجوزة المستخدمة لتعريف دالة جديدة في بايثون؟",
+      "q": "Which keyword is used to define a new function in Python?",
+      "qAr": "ما الكلمة المحجوزة المستخدمة لتعريف دالة جديدة في بايثون؟",
       "options": ["func", "def", "function", "define"],
+      "optionsAr": ["func", "def", "function", "define"],
       "answer": 1,
       "whyWrong": {
-        "0": "ليست كلمة محجوزة في بايثون.",
-        "2": "تُستخدم في لغات أخرى مثل JavaScript.",
-        "3": "ليست صيغة بايثون."
+        "0": "Not a Python keyword.",
+        "2": "Used in other languages such as JavaScript.",
+        "3": "Not valid Python syntax."
       },
-      "explain": "تُعرّف الدوال في بايثون باستخدام الكلمة المحجوزة `def`.",
+      "explain": "Functions in Python are defined using the `def` keyword.",
+      "explainAr": "تُعرّف الدوال في بايثون باستخدام الكلمة المحجوزة `def`.",
       "src": { "file": "python1-f13", "page": 33 }
     },
     {
@@ -384,15 +547,18 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "ما قيمة `big` بعد تنفيذ `big = max('Hello world')`؟",
+      "q": "What is the value of `big` after executing `big = max('Hello world')`?",
+      "qAr": "ما قيمة `big` بعد تنفيذ `big = max('Hello world')`؟",
       "options": ["'H'", "'o'", "'w'", "'d'"],
+      "optionsAr": ["'H'", "'o'", "'w'", "'d'"],
       "answer": 2,
       "whyWrong": {
-        "0": "الحروف الكبيرة لها قيم أصغر من الحروف الصغيرة.",
-        "1": "الحرف `'w'` يأتي بعد `'o'` أبجديًا.",
-        "3": "`'d'` أصغر من `'w'`."
+        "0": "Uppercase letters have smaller values than lowercase letters.",
+        "1": "The letter `'w'` comes after `'o'` alphabetically.",
+        "3": "`'d'` is smaller than `'w'`."
       },
-      "explain": "تُرجع `max()` أكبر حرف أبجديًا وهو `'w'`.",
+      "explain": "`max()` returns the largest character alphabetically, which is `'w'`.",
+      "explainAr": "تُرجع `max()` أكبر حرف أبجديًا وهو `'w'`.",
       "src": { "file": "python1-f13", "page": 33 }
     },
     {
@@ -400,15 +566,28 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "عند جمع عدد صحيح (`int`) مع عدد عشري (`float`) في بايثون، ماذا يحدث؟",
-      "options": ["يحدث خطأ TypeError", "يحوّل العشري إلى صحيح", "يتجاهل الجزء العشري", "يحوّل الصحيح ضمنيًا (Implicitly) إلى float"],
+      "q": "When adding an integer (`int`) and a floating-point number (`float`) in Python, what happens?",
+      "qAr": "عند جمع عدد صحيح (`int`) مع عدد عشري (`float`) في بايثون، ماذا يحدث؟",
+      "options": [
+        "A TypeError is raised",
+        "The float is converted to an integer",
+        "The fractional part is ignored",
+        "The integer is implicitly converted to a float"
+      ],
+      "optionsAr": [
+        "يحدث خطأ TypeError",
+        "يحوّل العشري إلى صحيح",
+        "يتجاهل الجزء العشري",
+        "يحوّل الصحيح ضمنيًا (Implicitly) إلى float"
+      ],
       "answer": 3,
       "whyWrong": {
-        "0": "جمع `int` و`float` مسموح تمامًا.",
-        "1": "التحويل يكون إلى `float` لعدم فقدان الجزء العشري.",
-        "2": "لا يُهمل الجزء العشري."
+        "0": "Adding `int` and `float` is completely valid.",
+        "1": "Conversion is to `float` so that the fractional part is preserved.",
+        "2": "The fractional part is not discarded."
       },
-      "explain": "يقوم بايثون بتحويل ضمني (`Implicit Conversion`) للعدد الصحيح إلى `float` ليكون الناتج `float`.",
+      "explain": "Python performs an `Implicit Conversion` of the integer to a `float` so that the result is a `float`.",
+      "explainAr": "يقوم بايثون بتحويل ضمني (`Implicit Conversion`) للعدد الصحيح إلى `float` ليكون الناتج `float`.",
       "src": { "file": "python1-f13", "page": 34 }
     },
     {
@@ -416,15 +595,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "ما الترتيب الصحيح لأنواع المعاملات عند اجتماعها في تعريف دالة واحدة؟",
-      "options": ["**kwargs, *args, regular", "*args, regular, **kwargs", "regular, *args, **kwargs", "أي ترتيب مسموح"],
+      "q": "What is the correct order of parameter types when combined in a single function definition?",
+      "qAr": "ما الترتيب الصحيح لأنواع المعاملات عند اجتماعها في تعريف دالة واحدة؟",
+      "options": ["**kwargs, *args, regular", "*args, regular, **kwargs", "regular, *args, **kwargs", "Any order is allowed"],
+      "optionsAr": ["**kwargs, *args, regular", "*args, regular, **kwargs", "regular, *args, **kwargs", "أي ترتيب مسموح"],
       "answer": 2,
       "whyWrong": {
-        "0": "يجب أن يبدأ بالمعاملات العادية وينتهي بـ `**kwargs`.",
-        "1": "المعاملات العادية تسبق `*args`.",
-        "3": "مخالفة الترتيب تسبب `SyntaxError`."
+        "0": "It must begin with regular parameters and end with `**kwargs`.",
+        "1": "Regular parameters must precede `*args`.",
+        "3": "Violating the order raises a `SyntaxError`."
       },
-      "explain": "الترتيب الإلزامي هو: المعامل العادي أولًا ثم `*args` ثم `**kwargs`.",
+      "explain": "The required order is: regular parameters first, then `*args`, then `**kwargs`.",
+      "explainAr": "الترتيب الإلزامي هو: المعامل العادي أولًا ثم `*args` ثم `**kwargs`.",
       "src": { "file": "python1-f13", "page": 36 }
     },
     {
@@ -432,15 +614,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما مخرج الكود التالي؟\n```python\nx = 88\ndef func():\n    global x\n    x = x + 1\n    print('Inside', x)\nfunc()\nprint('Outside', x)\n```",
+      "q": "What is the output of the following code?\n```python\nx = 88\ndef func():\n    global x\n    x = x + 1\n    print('Inside', x)\nfunc()\nprint('Outside', x)\n```",
+      "qAr": "ما مخرج الكود التالي؟\n```python\nx = 88\ndef func():\n    global x\n    x = x + 1\n    print('Inside', x)\nfunc()\nprint('Outside', x)\n```",
       "options": ["Inside 89 / Outside 88", "Inside 88 / Outside 89", "Inside 89 / Outside 89", "NameError"],
+      "optionsAr": ["Inside 89 / Outside 88", "Inside 88 / Outside 89", "Inside 89 / Outside 89", "NameError"],
       "answer": 2,
       "whyWrong": {
-        "0": "بسبب `global x` تعدّل المتغير العالمي نفسه إلى `89`.",
-        "1": "تُزاد `x` قبل الطباعة داخل الدالة.",
-        "3": "`x` معرّف قبل الاستدعاء."
+        "0": "Because of `global x`, the global variable itself is updated to `89`.",
+        "1": "`x` is incremented before being printed inside the function.",
+        "3": "`x` is defined before the function call."
       },
-      "explain": "الكلمة `global x` تربط المتغير داخل الدالة بالمتغير العالمي فيصبح `89` داخليًا وخارجيًا.",
+      "explain": "The `global x` statement binds the name inside the function to the global variable, making it `89` both inside and outside.",
+      "explainAr": "الكلمة `global x` تربط المتغير داخل الدالة بالمتغير العالمي فيصبح `89` داخليًا وخارجيًا.",
       "src": { "file": "python1-f13", "page": 38 }
     },
     {
@@ -448,15 +633,18 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ماذا يحدث إذا استُدعيت دالة تقرأ متغيرًا عالميًا `x` قبل تعريف `x = 88` في الكود؟",
-      "options": ["تطبع 0", "تطبع None", "يحدث NameError", "تطبع 88"],
+      "q": "What happens if a function that reads a global variable `x` is called before `x = 88` is defined in the code?",
+      "qAr": "ماذا يحدث إذا استُدعيت دالة تقرأ متغيرًا عالميًا `x` قبل تعريف `x = 88` في الكود؟",
+      "options": ["It prints 0", "It prints None", "A NameError occurs", "It prints 88"],
+      "optionsAr": ["تطبع 0", "تطبع None", "يحدث NameError", "تطبع 88"],
       "answer": 2,
       "whyWrong": {
-        "0": "بايثون لا يعطي قيمة افتراضية `0` لمتغير غير معرّف.",
-        "1": "لا يعطي `None` بل خطأ.",
-        "3": "لم يكن `x` معرّفًا لحظة الاستدعاء."
+        "0": "Python does not default an undefined variable to `0`.",
+        "1": "It raises an error rather than returning `None`.",
+        "3": "`x` was not yet defined at the moment of the call."
       },
-      "explain": "يشترط لرؤية المتغير العالمي داخل الدالة أن يكون قد عُرّف **قبل** استدعاء الدالة، وإلا يحدث `NameError`.",
+      "explain": "For a global variable to be visible inside a function, it must be defined **before** the function is called; otherwise a `NameError` occurs.",
+      "explainAr": "يشترط لرؤية المتغير العالمي داخل الدالة أن يكون قد عُرّف **قبل** استدعاء الدالة، وإلا يحدث `NameError`.",
       "src": { "file": "python1-f13", "page": 37 }
     },
     {
@@ -464,10 +652,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "يُعد استخدام أسماء الدوال المدمجة مثل `print` كأسماء للمتغيرات من الممارسات الجيدة في بايثون.",
+      "q": "Using built-in function names such as `print` as variable names is considered good practice in Python.",
+      "qAr": "يُعد استخدام أسماء الدوال المدمجة مثل `print` كأسماء للمتغيرات من الممارسات الجيدة في بايثون.",
       "answer": false,
-      "whyWrong": "نتعامل مع أسماء الدوال ككلمات محجوزة جديدة ونتجنب استخدامها كأسماء متغيرات حتى لا نغطي على الدالة.",
-      "explain": "إسناد قيمة لمتغير باسم دالة مدمجة يمنع استخدام الدالة لاحقًا.",
+      "whyWrong": "We treat function names like new reserved words and avoid using them as variable names so we do not shadow the function.",
+      "explain": "Assigning a value to a variable with the same name as a built-in function prevents using that function afterward.",
+      "explainAr": "إسناد قيمة لمتغير باسم دالة مدمجة يمنع استخدام الدالة لاحقًا.",
       "src": { "file": "python1-f13", "page": "2, 38" }
     },
     {
@@ -475,10 +665,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "المعامل (`Parameter`) هو القيمة الفعلية التي نمررها عند استدعاء الدالة.",
+      "q": "A `Parameter` is the actual value passed when calling a function.",
+      "qAr": "المعامل (`Parameter`) هو القيمة الفعلية التي نمررها عند استدعاء الدالة.",
       "answer": false,
-      "whyWrong": "القيمة الفعلية عند الاستدعاء هي **الوسيط (`Argument`)**، أما المعامل (`Parameter`) فهو المتغير في تعريف الدالة.",
-      "explain": "`Parameter` في التعريف، و`Argument` في الاستدعاء.",
+      "whyWrong": "The actual value passed in a call is the **Argument**; a `Parameter` is the variable in the function definition.",
+      "explain": "`Parameter` appears in the definition, and `Argument` appears in the call.",
+      "explainAr": "`Parameter` في التعريف، و`Argument` في الاستدعاء.",
       "src": { "file": "python1-f13", "page": 39 }
     },
     {
@@ -486,10 +678,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "يحدد بايثون فضاء الأسماء (`Namespace`) للمتغير بناءً على مكان إسناده في الكود.",
+      "q": "Python determines a variable's `Namespace` based on where it is assigned in the code.",
+      "qAr": "يحدد بايثون فضاء الأسماء (`Namespace`) للمتغير بناءً على مكان إسناده في الكود.",
       "answer": true,
-      "whyWrong": "مكان إسناد الاسم (`def` داخل الدالة أم خارجها) هو الذي يحدد ما إذا كان محليًا أم عالميًا.",
-      "explain": "المتغيرات المسندة داخل `def` محلية (`Local`)، والمسندة خارج الدوال عالمية (`Global`).",
+      "whyWrong": "The location of assignment (inside `def` vs. outside functions) determines whether a variable is local or global.",
+      "explain": "Variables assigned inside `def` are `Local`, and those assigned outside functions are `Global`.",
+      "explainAr": "المتغيرات المسندة داخل `def` محلية (`Local`)، والمسندة خارج الدوال عالمية (`Global`).",
       "src": { "file": "python1-f13", "page": "21, 37" }
     },
     {
@@ -497,9 +691,11 @@
       "type": "fill",
       "difficulty": 1,
       "skill": "applied",
-      "q": "ناتج استدعاء `factorial(5)` باستخدام الدالة التعاودية للمضروب هو ____.",
+      "q": "The result of calling `factorial(5)` using the recursive factorial function is ____.",
+      "qAr": "ناتج استدعاء `factorial(5)` باستخدام الدالة التعاودية للمضروب هو ____.",
       "answers": ["120"],
       "explain": "`5! = 5 × 4 × 3 × 2 × 1 = 120`.",
+      "explainAr": "`5! = 5 × 4 × 3 × 2 × 1 = 120`.",
       "src": { "file": "python1-f13", "page": 38 }
     },
     {
@@ -507,9 +703,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "recall",
-      "q": "الدالة التي لا تُرجع قيمة باستخدام `return` تُسمى دالة ____ (`non-fruitful`).",
-      "answers": ["Void", "void", "خالية", "الدالة الخالية"],
-      "explain": "تُسمى الدالة التي لا تُرجع قيمة دالة خالية (`Void function`).",
+      "q": "A function that does not return a value using `return` is called a ____ (`non-fruitful`) function.",
+      "qAr": "الدالة التي لا تُرجع قيمة باستخدام `return` تُسمى دالة ____ (`non-fruitful`).",
+      "answers": ["Void", "void"],
+      "explain": "A function that does not return a value is called a `Void function`.",
+      "explainAr": "تُسمى الدالة التي لا تُرجع قيمة دالة خالية (`Void function`).",
       "src": { "file": "python1-f13", "page": 19 }
     },
     {
@@ -517,14 +715,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق كل مصطلح من مصطلحات المحاضرة الرابعة بتعريفه الصحيح:",
+      "q": "Match each Lecture 4 term with its correct definition:",
+      "qAr": "طابق كل مصطلح من مصطلحات المحاضرة الرابعة بتعريفه الصحيح:",
       "pairs": [
-        { "left": "Fruitful Function", "right": "دالة ترجع قيمة باستخدام return" },
-        { "left": "Void Function", "right": "دالة تؤدي عملًا ولا ترجع قيمة" },
-        { "left": "Namespace", "right": "نظام تسمية يجعل الأسماء فريدة لتجنب الالتباس" },
-        { "left": "Base Case", "right": "الشرط الذي يوقف الاستدعاء الذاتي في Recursion" }
+        { "left": "Fruitful Function", "right": "A function that returns a value using return" },
+        { "left": "Void Function", "right": "A function that performs an action without returning a value" },
+        { "left": "Namespace", "right": "A naming system that makes names unique to avoid ambiguity" },
+        { "left": "Base Case", "right": "The condition that stops self-calls in Recursion" }
       ],
-      "explain": "كل مصطلح يرتبط بتعريفه الرسمي في المحاضرة الرابعة.",
+      "explain": "Each term matches its formal definition from Lecture 4.",
+      "explainAr": "كل مصطلح يرتبط بتعريفه الرسمي في المحاضرة الرابعة.",
       "src": { "file": "python1-f13", "page": 31 }
     },
     {
@@ -532,14 +732,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "رتّب خطوات تنفيذ الدالة `big = max('Hello world')` من دخول البيانات حتى تخزين النتيجة:",
+      "q": "Order the execution steps of `big = max('Hello world')` from passing data to storing the result:",
+      "qAr": "رتّب خطوات تنفيذ الدالة `big = max('Hello world')` من دخول البيانات حتى تخزين النتيجة:",
       "items": [
-        "تمرير الوسيط (Argument) وهو النص 'Hello world' عند الاستدعاء",
-        "استلام القيمة داخل المعامل (Parameter) وهو inp في الدالة",
-        "تنفيذ الحساب داخل الدالة لإيجاد أكبر حرف أبجديًا",
-        "إرجاع النتيجة 'w' عبر return وإسنادها للمتغير big"
+        "Pass the Argument 'Hello world' at the function call",
+        "Receive the value into the Parameter inp inside the function",
+        "Run the computation inside the function to find the largest letter alphabetically",
+        "Return the result 'w' via return and assign it to the variable big"
       ],
-      "explain": "يمر استدعاء الدالة المثمرة بتمرير الوسيط ← استلامه في المعامل ← الحساب ← إرجاع النتيجة وإسنادها.",
+      "explain": "Calling a fruitful function proceeds by passing the argument → receiving it in the parameter → computing → returning and assigning the result.",
+      "explainAr": "يمر استدعاء الدالة المثمرة بتمرير الوسيط ← استلامه في المعامل ← الحساب ← إرجاع النتيجة وإسنادها.",
       "src": { "file": "python1-f13", "page": "11-12" }
     },
     {
@@ -547,10 +749,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "اذكر أربعة أسباب لاستخدام الدوال في البرمجة، ووضّح الفرق بين `Local Variable` و`Global Variable`.",
-      "answer": "الأسباب الأربعة: (1) تنظيم الكود في فقرات مسمّاة، (2) عدم تكرار نفسك (`Don't repeat yourself`)، (3) تقسيم الكود الطويل أو المعقد إلى أجزاء منطقية، (4) بناء مكتبة من المهام الشائعة لمشاركتها. أما المتغير المحلي (`Local`) فيُعرَّف داخل الدالة ولا يُرى خارجها (محاولة استخدامه خارجها تعطي `NameError`)، بينما المتغير العالمي (`Global`) يُعرَّف خارج الدوال ويمكن قراءته داخلها إذا عُرّف قبل الاستدعاء، ويتطلب `global` لتعديله داخل الدالة.",
-      "keywords": ["تنظيم", "عدم التكرار", "تقسيم", "مكتبة", "Local", "Global", "global"],
-      "explain": "يجمع هذا السؤال بين الفائدة الهندسية للدوال وقواعد النطاق في بايثون.",
+      "q": "State four reasons for using functions in programming, and explain the difference between a `Local Variable` and a `Global Variable`.",
+      "qAr": "اذكر أربعة أسباب لاستخدام الدوال في البرمجة، ووضّح الفرق بين `Local Variable` و`Global Variable`.",
+      "answer": "Four reasons: (1) organizing code into named paragraphs, (2) avoiding repetition (`Don't repeat yourself`), (3) breaking long or complex code into logical parts, and (4) building a library of common tasks to share. A `Local` variable is defined inside a function and is not visible outside it (referencing it outside raises `NameError`), whereas a `Global` variable is defined outside functions, can be read inside them if defined before the call, and requires `global` to be modified inside a function.",
+      "answerAr": "الأسباب الأربعة: (1) تنظيم الكود في فقرات مسمّاة، (2) عدم تكرار نفسك (`Don't repeat yourself`)، (3) تقسيم الكود الطويل أو المعقد إلى أجزاء منطقية، (4) بناء مكتبة من المهام الشائعة لمشاركتها. أما المتغير المحلي (`Local`) فيُعرَّف داخل الدالة ولا يُرى خارجها (محاولة استخدامه خارجها تعطي `NameError`)، بينما المتغير العالمي (`Global`) يُعرَّف خارج الدوال ويمكن قراءته داخلها إذا عُرّف قبل الاستدعاء، ويتطلب `global` لتعديله داخل الدالة.",
+      "keywords": ["organize", "repeat", "break", "library", "Local", "Global", "global"],
+      "explain": "This question combines the software-engineering benefits of functions with Python's scoping rules.",
+      "explainAr": "يجمع هذا السؤال بين الفائدة الهندسية للدوال وقواعد النطاق في بايثون.",
       "src": { "file": "python1-f13", "page": "19-20, 31-32" }
     }
   ]

@@ -1,11 +1,13 @@
 {
   "id": "l03",
   "unitId": "u1",
-  "title": "النهايات وخطوط التقارب واتصال الدوال",
+  "title": "Limits, Asymptotes & Continuity of Functions",
+  "ar": "النهايات وخطوط التقارب واتصال الدوال",
   "intro": [
     {
       "type": "p",
-      "text": "تُشكّل النهايات (Limits) واتصال الدوال (Continuity) الجسر الذي ينقلنا من الجبر إلى التفاضل. ندرس في هذا الدرس حساب النهايات بالتعويض المباشر وبالتحليل والضرب في المرافق، والنهايات من جهة واحدة، والنهايات اللانهائية والنهايات عند اللانهاية وخطوط التقارب، والنهايات المثلثية، وشروط الاتصال وأنواع عدم الاتصال.",
+      "text": "Limits and continuity form the bridge from algebra to calculus. This lesson covers evaluating limits by direct substitution, factoring, and rationalizing, one-sided limits, infinite limits and limits at infinity, asymptotes, trigonometric limits, and continuity conditions and types of discontinuities.",
+      "ar": "تُشكّل النهايات (Limits) واتصال الدوال (Continuity) الجسر الذي ينقلنا من الجبر إلى التفاضل. ندرس في هذا الدرس حساب النهايات بالتعويض المباشر وبالتحليل والضرب في المرافق، والنهايات من جهة واحدة، والنهايات اللانهائية والنهايات عند اللانهاية وخطوط التقارب، والنهايات المثلثية، وشروط الاتصال وأنواع عدم الاتصال.",
       "src": [
         { "file": "calculus1-f02", "page": "15-21" },
         { "file": "calculus1-f04", "page": "1-4" }
@@ -14,8 +16,9 @@
     {
       "type": "note",
       "variant": "exam",
-      "title": "ثقل الدرس في التجميعات وما بعد الميد",
-      "text": "تغطي النهايات والاتصال الأسئلة من Q90 إلى Q129 في التجميعات (40 سؤالاً كاملاً)، كما يبدأ ملخص ما بعد الميد بصفحاته الأربع الأولى بشرح تفصيلي لاتصال الدوال المتعددة التعريف.",
+      "title": "Exam Weight in Past Exams & Post-Midterm Summary",
+      "text": "Limits and continuity cover questions Q90 through Q129 in the past-exam compilation (40 full questions), and the post-midterm summary opens with four pages dedicated to continuity of piecewise functions.",
+      "ar": "تغطي النهايات والاتصال الأسئلة من Q90 إلى Q129 في التجميعات (40 سؤالاً كاملاً)، كما يبدأ ملخص ما بعد الميد بصفحاته الأربع الأولى بشرح تفصيلي لاتصال الدوال المتعددة التعريف.",
       "src": [
         { "file": "calculus1-f02", "page": "15-21" },
         { "file": "calculus1-f04", "page": "1-4" }
@@ -25,41 +28,46 @@
   "sections": [
     {
       "id": "s1",
-      "title": "حساب النهايات عند نقطة (lim x→c) والنهايات من جهة واحدة",
+      "title": "Evaluating Limits at a Point (lim x→c) & One-Sided Limits",
+      "ar": "حساب النهايات عند نقطة والنهايات من جهة واحدة",
       "blocks": [
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "خطوات حساب النهاية عند نقطة lim(x→c) f(x)",
+          "title": "Steps to Evaluate lim(x→c) f(x)",
+          "titleAr": "خطوات حساب النهاية عند نقطة lim(x→c) f(x)",
           "steps": [
-            { "label": "1. التعويض المباشر", "detail": "عوّض x = c في الدالة مباشرة." },
-            { "label": "2. ناتج عددي حقيقي", "detail": "إذا ظهر عدد حقيقي محدد فهو قيمة النهاية." },
-            { "label": "3. عدد غير صفري / 0", "detail": "النهاية غير موجودة (أو ±∞ من اليمين واليسار)." },
-            { "label": "4. صيغة عدم تعيين 0/0", "detail": "استخدم التحليل أو الضرب في المرافق أو توحيد المقامات لاختصار العامل (x - c) ثم أعد التعويض." }
+            { "label": "1. Direct Substitution", "detail": "Substitute x = c directly into the function.", "ar": "عوّض x = c في الدالة مباشرة." },
+            { "label": "2. Finite Real Number", "detail": "If a finite real number results, that is the limit.", "ar": "إذا ظهر عدد حقيقي محدد فهو قيمة النهاية." },
+            { "label": "3. Non-Zero / 0", "detail": "The limit does not exist (or approaches ±∞ from the left/right).", "ar": "النهاية غير موجودة (أو ±∞ من اليمين واليسار)." },
+            { "label": "4. Indeterminate Form 0/0", "detail": "Use factoring, multiplying by the conjugate, or finding a common denominator to cancel (x - c), then substitute again.", "ar": "استخدم التحليل أو الضرب في المرافق أو توحيد المقامات لاختصار العامل (x - c) ثم أعد التعويض." }
           ],
           "src": { "file": "calculus1-f06", "page": 3 }
         },
         {
           "type": "def",
-          "term": "شرط وجود النهاية (Two-sided Limit)",
-          "text": "تكون النهاية lim(x→c) f(x) = L موجودة إذا وفقط إذا كانت النهاية من اليمين تساوي النهاية من اليسار وتساوي L:\nlim(x→c⁺) f(x) = lim(x→c⁻) f(x) = L.",
+          "term": "Existence of a Two-Sided Limit",
+          "text": "The limit lim(x→c) f(x) = L exists if and only if the right-hand limit equals the left-hand limit and both equal L:\nlim(x→c⁺) f(x) = lim(x→c⁻) f(x) = L.",
+          "ar": "تكون النهاية lim(x→c) f(x) = L موجودة إذا وفقط إذا كانت النهاية من اليمين تساوي النهاية من اليسار وتساوي L.",
           "src": { "file": "calculus1-f02", "page": 15 }
         },
         {
           "type": "example",
-          "title": "أمثلة محلولة من التجميعات (صيغة 0/0 ونهاية القيمة المطلقة)",
-          "text": "1) احسب: lim(x→4) (x - 4) / (√x - 2)\nالحل: التعويض المباشر يعطي 0/0. نحلل البسط كفرق بين مربعين: x - 4 = (√x - 2)(√x + 2)، نختصر (√x - 2) فنحصل على lim(x→4) (√x + 2) = √4 + 2 = 4.\n\n2) احسب: lim(x→1) |x - 1| / (x - 1)\nالحل:\n• من اليمين (x → 1⁺): |x - 1| = x - 1 ⇒ النهاية = +1.\n• من اليسار (x → 1⁻): |x - 1| = -(x - 1) ⇒ النهاية = -1.\nبما أن النهاية اليمنى ≠ النهاية اليسرى، إذن النهاية عند x = 1 غير موجودة (DNE).",
+          "title": "Worked Examples from Past Exams (0/0 Form & Absolute Value Limit)",
+          "text": "1) Evaluate: lim(x→4) (x - 4) / (√x - 2)\nSolution: Direct substitution gives 0/0. Factor the numerator as a difference of squares: x - 4 = (√x - 2)(√x + 2). Cancel (√x - 2) to get lim(x→4) (√x + 2) = √4 + 2 = 4.\n\n2) Evaluate: lim(x→1) |x - 1| / (x - 1)\nSolution:\n• From the right (x → 1⁺): |x - 1| = x - 1 ⇒ limit = +1.\n• From the left (x → 1⁻): |x - 1| = -(x - 1) ⇒ limit = -1.\nSince the right-hand limit ≠ left-hand limit, the limit at x = 1 does not exist (DNE).",
+          "ar": "1) lim(x→4) (x - 4)/(√x - 2): نحلل البسط إلى (√x - 2)(√x + 2) ونختصر فنحصل على √4 + 2 = 4.\n2) lim(x→1) |x - 1|/(x - 1): النهاية اليمنى = +1 واليسرى = -1، وبما أنهما غير متساويتين فالنهاية غير موجودة (DNE).",
           "src": { "file": "calculus1-f02", "page": "15-16" }
         },
         {
           "type": "math",
-          "text": "النهاية المثلثية الأساسية:  lim(x→0) [sin(x) / x] = 1",
+          "text": "Fundamental Trigonometric Limit:  lim(x→0) [sin(x) / x] = 1",
           "src": { "file": "calculus1-f02", "page": 19 }
         },
         {
           "type": "example",
-          "title": "حساب نهاية مثلثية (من التجميعات)",
-          "text": "احسب: lim(x→0) sin(x) / (x(x + 2))\nالحل:\nنوزع النهاية إلى حاصل ضرب نهايتين:\nlim(x→0) [sin(x)/x] · lim(x→0) [1/(x + 2)] = 1 · (1/2) = 1/2.",
+          "title": "Evaluating a Trigonometric Limit (Past Exams)",
+          "text": "Evaluate: lim(x→0) sin(x) / (x(x + 2))\nSolution:\nSplit into a product of two limits:\nlim(x→0) [sin(x)/x] · lim(x→0) [1/(x + 2)] = 1 · (1/2) = 1/2.",
+          "ar": "احسب lim(x→0) sin(x)/(x(x + 2)): نوزعها إلى [sin(x)/x] · [1/(x + 2)] = 1 · (1/2) = 1/2.",
           "src": { "file": "calculus1-f02", "page": 19 }
         }
       ],
@@ -67,50 +75,63 @@
         {
           "id": "l03-s1-c1",
           "type": "mcq",
-          "q": "ما قيمة lim(x→4) (x - 4) / (√x - 2)؟",
-          "options": ["0", "2", "4", "غير موجودة"],
+          "q": "What is the value of lim(x→4) (x - 4) / (√x - 2)?",
+          "qAr": "ما قيمة lim(x→4) (x - 4) / (√x - 2)؟",
+          "options": ["0", "2", "4", "Does not exist"],
+          "optionsAr": ["0", "2", "4", "غير موجودة"],
           "answer": 2,
-          "explain": "بتحليل البسط إلى (√x - 2)(√x + 2) والاختصار نحصل على √4 + 2 = 4.",
+          "explain": "Factoring the numerator as (√x - 2)(√x + 2) and canceling gives √4 + 2 = 4.",
+          "explainAr": "بتحليل البسط إلى (√x - 2)(√x + 2) والاختصار نحصل على √4 + 2 = 4.",
           "whyWrong": {
-            "0": "0/0 صيغة عدم تعيين وليست صفراً.",
-            "1": "√4 + 2 = 2 + 2 = 4 وليس 2.",
-            "3": "النهاية موجودة بعد إزالة العامل الصفري (√x - 2)."
+            "0": "0/0 is an indeterminate form, not zero.",
+            "1": "√4 + 2 = 2 + 2 = 4, not 2.",
+            "3": "The limit exists after canceling the zero factor (√x - 2)."
           },
           "src": { "file": "calculus1-f02", "page": 16 }
         },
         {
           "id": "l03-s1-c2",
           "type": "tf",
-          "q": "النهاية lim(x→1) |x - 1| / (x - 1) موجودة وتساوي 1.",
+          "q": "The limit lim(x→1) |x - 1| / (x - 1) exists and equals 1.",
+          "qAr": "النهاية lim(x→1) |x - 1| / (x - 1) موجودة وتساوي 1.",
           "answer": false,
-          "explain": "خطأ؛ النهاية من اليمين تساوي +1 ومن اليسار تساوي -1، وبما أنهما غير متساويتين فالنهاية غير موجودة (DNE).",
-          "whyWrong": {
-            "true": "+1 هي النهاية من اليمين فقط (x → 1⁺)."
-          },
+          "explain": "False; the right-hand limit is +1 and the left-hand limit is -1. Since they are unequal, the limit does not exist (DNE).",
+          "explainAr": "خطأ؛ النهاية من اليمين تساوي +1 ومن اليسار تساوي -1، وبما أنهما غير متساويتين فالنهاية غير موجودة (DNE).",
+          "whyWrong": "+1 is only the right-hand limit (x → 1⁺).",
           "src": { "file": "calculus1-f02", "page": 15 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "النهايات عند اللانهاية وخطوط التقارب (Asymptotes)",
+      "title": "Limits at Infinity & Asymptotes",
+      "ar": "النهايات عند اللانهاية وخطوط التقارب",
       "blocks": [
         {
           "type": "p",
-          "text": "عند حساب نهاية دالة كسرية عندما x → ±∞ نستخدم القواعد الأساسية: عدد/∞ = 0، و 0/عدد = 0، ونقارن درجة البسط (n) بدرجة المقام (m) لتحديد قيمة النهاية بسرعة.",
+          "text": "When evaluating the limit of a rational function as x → ±∞, use the basic rules: (number)/∞ = 0 and 0/(non-zero number) = 0, and compare the degree of the numerator (n) to the degree of the denominator (m) to find the limit quickly.",
+          "ar": "عند حساب نهاية دالة كسرية عندما x → ±∞ نستخدم القواعد الأساسية: عدد/∞ = 0، و 0/عدد = 0، ونقارن درجة البسط (n) بدرجة المقام (m) لتحديد قيمة النهاية بسرعة.",
           "src": { "file": "calculus1-f05", "page": 4 }
         },
         {
           "type": "table",
-          "caption": "قواعد حساب lim(x→±∞) لدالة كسرية وخطوط التقارب",
-          "headers": ["الحالة / نوع الخط", "القاعدة والنتيجة"],
+          "caption": "Rules for lim(x→±∞) of Rational Functions & Asymptotes",
+          "headers": ["Case / Asymptote Type", "Rule & Result"],
           "rows": [
+            ["deg(numerator) < deg(denominator)", "Limit = 0  (Horizontal asymptote y = 0)"],
+            ["deg(numerator) = deg(denominator)", "Limit = ratio of leading coefficients"],
+            ["deg(numerator) > deg(denominator)", "Limit = +∞ or -∞ (depending on sign; no horizontal asymptote)"],
+            ["Vertical Asymptote", "Line x = a where lim(x→a⁺) f(x) = ±∞ or lim(x→a⁻) f(x) = ±∞ (zeros of denominator after simplification)"],
+            ["Horizontal Asymptote", "Line y = b where lim(x→∞) f(x) = b or lim(x→-∞) f(x) = b"],
+            ["Oblique (Slant) Asymptote", "Exists when deg(numerator) = deg(denominator) + 1; found by polynomial long division"]
+          ],
+          "rowsAr": [
             ["درجة البسط < درجة المقام", "النهاية = 0  (وخط التقارب الأفقي y = 0)"],
             ["درجة البسط = درجة المقام", "النهاية = معامل أكبر أس في البسط / معامل أكبر أس في المقام"],
             ["درجة البسط > درجة المقام", "النهاية = +∞ أو -∞ (حسب الإشارة ولا يوجد خط تقارب أفقي)"],
-            ["خط التقارب الرأسي (Vertical Asymptote)", "المستقيم x = a إذا كان lim(x→a⁺) f(x) = ±∞ أو lim(x→a⁻) f(x) = ±∞ (أصفار المقام بعد التبسيط)"],
-            ["خط التقارب الأفقي (Horizontal Asymptote)", "المستقيم y = b إذا كان lim(x→∞) f(x) = b أو lim(x→-∞) f(x) = b"],
-            ["خط التقارب المائل (Oblique/Diagonal)", "يوجد إذا زادت درجة البسط عن درجة المقام بمقدار 1، ويُحسب بالقسمة المطولة"]
+            ["خط التقارب الرأسي", "المستقيم x = a إذا كان lim(x→a⁺) f(x) = ±∞ أو lim(x→a⁻) f(x) = ±∞ (أصفار المقام بعد التبسيط)"],
+            ["خط التقارب الأفقي", "المستقيم y = b إذا كان lim(x→∞) f(x) = b أو lim(x→-∞) f(x) = b"],
+            ["خط التقارب المائل", "يوجد إذا زادت درجة البسط عن درجة المقام بمقدار 1، ويُحسب بالقسمة المطولة"]
           ],
           "src": [
             { "file": "calculus1-f05", "page": 4 },
@@ -119,8 +140,9 @@
         },
         {
           "type": "example",
-          "title": "نهايات لا نهائية وخطوط تقارب (من التجميعات)",
-          "text": "1) احسب: lim(x→4⁺) 1/(x - 4) و lim(x→4⁻) 1/(x - 4)\nالحل: عندما x → 4⁺ يكون (x - 4) موجباً صغيراً جداً فالناتج +∞؛ وعندما x → 4⁻ يكون سالباً صغيراً جداً فالناتج -∞. إذن x = 4 خط تقارب رأسي.\n\n2) احسب: lim(x→2) 1/(x - 2)²\nالحل: المقام (x - 2)² موجب دائماً من اليمين واليسار، إذن النهاية من الجهتين تساوي +∞.",
+          "title": "Infinite Limits & Vertical Asymptotes (Past Exams)",
+          "text": "1) Evaluate: lim(x→4⁺) 1/(x - 4) and lim(x→4⁻) 1/(x - 4)\nSolution: As x → 4⁺, (x - 4) is a tiny positive number → +∞; as x → 4⁻, (x - 4) is a tiny negative number → -∞. Thus x = 4 is a vertical asymptote.\n\n2) Evaluate: lim(x→2) 1/(x - 2)²\nSolution: The denominator (x - 2)² is always positive from both sides, so the two-sided limit equals +∞.",
+          "ar": "1) عندما x → 4⁺ يكون 1/(x - 4) يؤول إلى +∞، وعندما x → 4⁻ يؤول إلى -∞، إذن x = 4 خط تقارب رأسي.\n2) في lim(x→2) 1/(x - 2)² المقام موجب دائماً من الجهتين فالنهاية تساوي +∞.",
           "src": { "file": "calculus1-f02", "page": "17-18" }
         }
       ],
@@ -128,40 +150,48 @@
         {
           "id": "l03-s2-c1",
           "type": "mcq",
-          "q": "إذا كانت درجة البسط تساوي درجة المقام في دالة كسرية، فإن lim(x→∞) f(x) تساوي:",
-          "options": ["0", "∞", "نسبة معاملي أكبر أس في البسط والمقام", "غير موجودة"],
+          "q": "If the degree of the numerator equals the degree of the denominator in a rational function, then lim(x→∞) f(x) equals:",
+          "qAr": "إذا كانت درجة البسط تساوي درجة المقام في دالة كسرية، فإن lim(x→∞) f(x) تساوي:",
+          "options": ["0", "∞", "The ratio of the leading coefficients", "Does not exist"],
+          "optionsAr": ["0", "∞", "نسبة معاملي أكبر أس في البسط والمقام", "غير موجودة"],
           "answer": 2,
-          "explain": "عند تساوي الدرجتين تكون النهاية عند اللانهاية هي معامل أكبر أس في البسط مقسوماً على معامل أكبر أس في المقام.",
+          "explain": "When the degrees are equal, the limit at infinity is the leading coefficient of the numerator divided by the leading coefficient of the denominator.",
+          "explainAr": "عند تساوي الدرجتين تكون النهاية عند اللانهاية هي معامل أكبر أس في البسط مقسوماً على معامل أكبر أس في المقام.",
           "whyWrong": {
-            "0": "تكون 0 فقط عندما تكون درجة البسط أقل من درجة المقام.",
-            "1": "تكون ±∞ فقط عندما تكون درجة البسط أكبر من درجة المقام.",
-            "3": "النهاية موجودة وتحدد خط التقارب الأفقي."
+            "0": "The limit is 0 only when deg(numerator) < deg(denominator).",
+            "1": "The limit is ±∞ only when deg(numerator) > deg(denominator).",
+            "3": "The limit exists and gives the horizontal asymptote."
           },
           "src": { "file": "calculus1-f05", "page": 4 }
         },
         {
           "id": "l03-s2-c2",
           "type": "fill",
-          "q": "قيمة النهاية lim(x→2) 1 / (x - 2)² تساوي ____.",
-          "answers": ["∞", "+∞", "ما لا نهاية"],
-          "explain": "لأن المقام مربع كامل فهو موجب دائماً ويؤول إلى 0⁺ من الجهتين، فتكون النهاية +∞.",
+          "q": "The limit lim(x→2) 1 / (x - 2)² equals ____.",
+          "qAr": "قيمة النهاية lim(x→2) 1 / (x - 2)² تساوي ____.",
+          "answers": ["∞", "+∞", "infinity", "ما لا نهاية"],
+          "explain": "Because the denominator is a square, it approaches 0⁺ from both sides, so the limit is +∞.",
+          "explainAr": "لأن المقام مربع كامل فهو موجب دائماً ويؤول إلى 0⁺ من الجهتين، فتكون النهاية +∞.",
           "src": { "file": "calculus1-f02", "page": 18 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "اتصال الدوال (Continuity of Functions)",
+      "title": "Continuity of Functions",
+      "ar": "اتصال الدوال",
       "blocks": [
         {
           "type": "def",
-          "term": "شروط اتصال دالة عند نقطة x = a",
-          "text": "تكون الدالة f متصلة عند النقطة x = a إذا تحققت الشروط الثلاثة معاً:\n1) f(a) معرّفة (موجودة).\n2) النهاية lim(x→a) f(x) موجودة (أي النهاية اليمنى = النهاية اليسرى).\n3) قيمة النهاية تساوي قيمة الدالة: lim(x→a) f(x) = f(a).",
+          "term": "Three Conditions for Continuity at x = a",
+          "text": "A function f is continuous at x = a if all three conditions hold:\n1) f(a) is defined.\n2) The limit lim(x→a) f(x) exists (right-hand limit = left-hand limit).\n3) The limit equals the function value: lim(x→a) f(x) = f(a).",
+          "ar": "تكون الدالة f متصلة عند النقطة x = a إذا تحققت الشروط الثلاثة معاً: 1) f(a) معرّفة، 2) النهاية lim(x→a) f(x) موجودة، 3) lim(x→a) f(x) = f(a).",
           "src": { "file": "calculus1-f04", "page": 1 }
         },
         {
           "type": "p",
-          "text": "كل دالة كثيرة حدود متصلة على جميع الأعداد الحقيقية ℝ. وكل دالة كسرية متصلة على مجالها (ℝ ما عدا أصفار المقام). وإذا أمكن إزالة عدم الاتصال باختصار عامل مشترك أو إعادة تعريف قيمة الدالة عند النقطة سُمي عدم اتصال قابل للإزالة (Removable Discontinuity).",
+          "text": "Every polynomial function is continuous on all real numbers ℝ. Every rational function is continuous on its domain (ℝ excluding denominator zeros). If a discontinuity can be removed by canceling a common factor or redefining the function value at the point, it is called a Removable Discontinuity.",
+          "ar": "كل دالة كثيرة حدود متصلة على جميع الأعداد الحقيقية ℝ. وكل دالة كسرية متصلة على مجالها (ℝ ما عدا أصفار المقام). وإذا أمكن إزالة عدم الاتصال باختصار عامل مشترك أو إعادة تعريف قيمة الدالة عند النقطة سُمي عدم اتصال قابل للإزالة (Removable Discontinuity).",
           "src": [
             { "file": "calculus1-f04", "page": 1 },
             { "file": "calculus1-f02", "page": 21 }
@@ -169,14 +199,16 @@
         },
         {
           "type": "example",
-          "title": "اختبار الاتصال لدالة متعددة التعريف (من ملخص ما بعد الميد)",
-          "text": "اختبر اتصال الدالة عند x = 2:\nf(x) = 5 - x  عندما  x ≤ 2\nf(x) = x + 1  عندما  x > 2\n\nالحل:\n1) f(2) = 5 - 2 = 3 (معرّفة).\n2) النهاية من اليسار: lim(x→2⁻) (5 - x) = 5 - 2 = 3.\n   النهاية من اليمين: lim(x→2⁺) (x + 1) = 2 + 1 = 3.\n3) بما أن lim(x→2⁺) f(x) = lim(x→2⁻) f(x) = f(2) = 3، فإن الدالة متصلة عند x = 2.",
+          "title": "Testing Continuity of a Piecewise Function (Post-Midterm Summary)",
+          "text": "Test continuity at x = 2:\nf(x) = 5 - x  for  x ≤ 2\nf(x) = x + 1  for  x > 2\n\nSolution:\n1) f(2) = 5 - 2 = 3 (defined).\n2) Left-hand limit: lim(x→2⁻) (5 - x) = 5 - 2 = 3.\n   Right-hand limit: lim(x→2⁺) (x + 1) = 2 + 1 = 3.\n3) Since lim(x→2⁺) f(x) = lim(x→2⁻) f(x) = f(2) = 3, the function is continuous at x = 2.",
+          "ar": "اختبر اتصال الدالة عند x = 2: نجد f(2) = 3، والنهاية اليسرى = 3، واليمنى = 3، إذن الدالة متصلة عند x = 2.",
           "src": { "file": "calculus1-f04", "page": 4 }
         },
         {
           "type": "example",
-          "title": "عدم اتصال قابل للإزالة مقابل غير قابل للإزالة (من التجميعات وملخص ما بعد الميد)",
-          "text": "1) الدالة f(x) = (x² - 9)/(x - 3) عندما x ≠ 3 و f(3) = 5:\nالنهاية lim(x→3) (x - 3)(x + 3)/(x - 3) = lim(x→3) (x + 3) = 6، بينما f(3) = 5.\nبما أن 6 ≠ 5 فالدالة غير متصلة عند x = 3، ولكنه عدم اتصال قابل للإزالة (لو عرّفنا f(3) = 6 لأصبحت متصلة).\n\n2) الدالة g(x) = (x - 9) / ((x - 8)(x - 9)):\nعند x = 9 العامل (x - 9) يُختصر ← عدم اتصال قابل للإزالة.\nعند x = 8 المقام يساوي صفراً بعد التبسيط ← عدم اتصال غير قابل للإزالة (خط تقارب رأسي).",
+          "title": "Removable vs. Non-Removable Discontinuity (Past Exams & Post-Midterm Summary)",
+          "text": "1) f(x) = (x² - 9)/(x - 3) for x ≠ 3 and f(3) = 5:\nlim(x→3) (x - 3)(x + 3)/(x - 3) = lim(x→3) (x + 3) = 6, whereas f(3) = 5.\nSince 6 ≠ 5, f is discontinuous at x = 3, but it is a removable discontinuity (redefining f(3) = 6 makes it continuous).\n\n2) g(x) = (x - 9) / ((x - 8)(x - 9)):\nAt x = 9, the factor (x - 9) cancels → removable discontinuity.\nAt x = 8, the denominator is still zero after simplification → non-removable discontinuity (vertical asymptote).",
+          "ar": "1) للدالة f(x) عند x = 3: النهاية = 6 بينما f(3) = 5، فهو عدم اتصال قابل للإزالة.\n2) للدالة g(x) = (x - 9)/((x - 8)(x - 9)): عند x = 9 قابل للإزالة لاختصار العامل، وعند x = 8 غير قابل للإزالة (خط تقارب رأسي).",
           "src": [
             { "file": "calculus1-f04", "page": 2 },
             { "file": "calculus1-f02", "page": 21 }
@@ -187,31 +219,39 @@
         {
           "id": "l03-s3-c1",
           "type": "mcq",
-          "q": "للدالة g(x) = (x - 9) / ((x - 8)(x - 9))، ما نوع عدم الاتصال عند x = 9 وعند x = 8 على الترتيب؟",
+          "q": "For g(x) = (x - 9) / ((x - 8)(x - 9)), what types of discontinuities occur at x = 9 and x = 8, respectively?",
+          "qAr": "للدالة g(x) = (x - 9) / ((x - 8)(x - 9))، ما نوع عدم الاتصال عند x = 9 وعند x = 8 على الترتيب؟",
           "options": [
+            "Both removable",
+            "Both non-removable",
+            "Removable at 9, non-removable at 8",
+            "Non-removable at 9, removable at 8"
+          ],
+          "optionsAr": [
             "كلاهما قابل للإزالة",
             "كلاهما غير قابل للإزالة",
             "عند 9 قابل للإزالة، وعند 8 غير قابل للإزالة",
             "عند 9 غير قابل للإزالة، وعند 8 قابل للإزالة"
           ],
           "answer": 2,
-          "explain": "العامل (x - 9) يختصر من البسط والمقام فيكون عدم الاتصال عند x = 9 قابلاً للإزالة، بينما يبقى (x - 8) في المقام فيكون عند x = 8 غير قابل للإزالة.",
+          "explain": "The factor (x - 9) cancels from numerator and denominator (removable at x = 9), while (x - 8) remains in the denominator (non-removable at x = 8).",
+          "explainAr": "العامل (x - 9) يختصر من البسط والمقام فيكون عدم الاتصال عند x = 9 قابلاً للإزالة، بينما يبقى (x - 8) في المقام فيكون عند x = 8 غير قابل للإزالة.",
           "whyWrong": {
-            "0": "لا يمكن اختصار العامل (x - 8) من المقام.",
-            "1": "يمكن اختصار (x - 9) فتكون النهاية عند 9 موجودة وتساوي 1.",
-            "3": "الترتيب معكوس."
+            "0": "The factor (x - 8) cannot be canceled from the denominator.",
+            "1": "(x - 9) cancels, so the limit at x = 9 exists and equals 1.",
+            "3": "The order is reversed."
           },
           "src": { "file": "calculus1-f02", "page": 21 }
         },
         {
           "id": "l03-s3-c2",
           "type": "tf",
-          "q": "كل دالة كثيرة حدود متصلة على جميع الأعداد الحقيقية ℝ.",
+          "q": "Every polynomial function is continuous on all real numbers ℝ.",
+          "qAr": "كل دالة كثيرة حدود متصلة على جميع الأعداد الحقيقية ℝ.",
           "answer": true,
-          "explain": "صحيح؛ كثيرات الحدود لا تحتوي على مقامات أو جذور زوجية وهي متصلة دائماً على ℝ.",
-          "whyWrong": {
-            "false": "من القواعد الأساسية في ملخص ما بعد الميد (ص1) أن كثيرات الحدود متصلة دائماً على ℝ."
-          },
+          "explain": "True; polynomials have no denominators or even roots and are continuous everywhere on ℝ.",
+          "explainAr": "صحيح؛ كثيرات الحدود لا تحتوي على مقامات أو جذور زوجية وهي متصلة دائماً على ℝ.",
+          "whyWrong": "As stated in the post-midterm summary (p. 1), polynomials are always continuous on ℝ.",
           "src": { "file": "calculus1-f04", "page": 1 }
         }
       ]
@@ -221,6 +261,13 @@
     {
       "type": "list",
       "items": [
+        "Always start with direct substitution for lim(x→c) f(x); if 0/0 appears, use factoring or rationalizing.",
+        "A two-sided limit exists at c if and only if the right-hand and left-hand limits are equal.",
+        "Fundamental trigonometric limit: lim(x→0) sin(x)/x = 1.",
+        "Vertical asymptotes correspond to denominator zeros after simplification; horizontal asymptotes come from limits as x → ±∞.",
+        "Continuity of f at a requires: f(a) is defined, lim(x→a) f(x) exists, and lim(x→a) f(x) = f(a)."
+      ],
+      "itemsAr": [
         "نبدأ دائماً بالتعويض المباشر لحساب lim(x→c) f(x)، وإذا ظهرت صيغة 0/0 نستخدم التحليل أو المرافق.",
         "النهاية موجودة عند c إذا وفقط إذا تساوت النهاية اليمنى واليسرى.",
         "النهاية المثلثية الأساسية: lim(x→0) sin(x)/x = 1.",
@@ -235,30 +282,33 @@
     }
   ],
   "glossary": [
-    { "term": "Limit (النهاية)", "def": "القيمة التي تقترب منها الدالة f(x) كلما اقترب x من قيمة معينة a أو من اللانهاية.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Asymptote (خط التقارب)", "def": "مستقيم (رأسي أو أفقي أو مائل) يقترب منه منحنى الدالة دون أن يقطعه عند اللانهاية.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Continuity (الاتصال)", "def": "تحقق lim(x→a) f(x) = f(a) أي عدم وجود فجوة أو قفزة أو تقارب رأسي عند النقطة.", "src": { "file": "calculus1-f04", "page": 1 } },
-    { "term": "Polynomial (كثيرة حدود)", "def": "دالة على صورة مجموع حدود بأسس صحيحة غير سالبة وهي متصلة دائماً على ℝ.", "src": { "file": "calculus1-f01", "page": 2 } },
-    { "term": "Defined (معرّف)", "def": "أن يكون للنقطة قيمة حقيقية محددة في الدالة ولا تجعل المقام صفراً.", "src": { "file": "calculus1-f01", "page": 2 } }
+    { "term": "Limit", "def": "The value that f(x) approaches as x gets arbitrarily close to a number a or to infinity.", "ar": "النهاية: القيمة التي تقترب منها الدالة f(x) كلما اقترب x من قيمة معينة a أو من اللانهاية.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Asymptote", "def": "A line (vertical, horizontal, or oblique) that a curve approaches arbitrarily closely.", "ar": "خط التقارب: مستقيم (رأسي أو أفقي أو مائل) يقترب منه منحنى الدالة دون أن يقطعه عند اللانهاية.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Continuity", "def": "The property lim(x→a) f(x) = f(a), meaning no hole, jump, or vertical asymptote at x = a.", "ar": "الاتصال: تحقق lim(x→a) f(x) = f(a) أي عدم وجود فجوة أو قفزة أو تقارب رأسي عند النقطة.", "src": { "file": "calculus1-f04", "page": 1 } },
+    { "term": "Polynomial", "def": "A sum of terms with non-negative integer powers of x, always continuous on ℝ.", "ar": "كثيرة حدود: دالة على صورة مجموع حدود بأسس صحيحة غير سالبة وهي متصلة دائماً على ℝ.", "src": { "file": "calculus1-f01", "page": 2 } },
+    { "term": "Defined", "def": "Having a finite real output value at a point (not causing division by zero).", "ar": "معرّف: أن يكون للنقطة قيمة حقيقية محددة في الدالة ولا تجعل المقام صفراً.", "src": { "file": "calculus1-f01", "page": 2 } }
   ],
   "dontForget": [
-    { "text": "لا تتسرع وتكتب النهاية = 0 عند ظهور 0/0؛ بل هي صيغة عدم تعيين تتطلب التحليل أو المرافق.", "src": { "file": "calculus1-f06", "page": 3 } },
-    { "text": "في النهايات عند اللانهاية: عدد/∞ = 0، أما عند نقطة: عدد غير صفري / 0 يعطي ±∞.", "src": { "file": "calculus1-f05", "page": 4 } },
-    { "text": "تحقق من الشروط الثلاثة للاتصال عند نقاط التفرع في الدوال متعددة التعريف (القيمة، اليمنى، اليسرى).", "src": { "file": "calculus1-f04", "page": "1-4" } }
+    { "text": "Never rush and write limit = 0 when you get 0/0; it is an indeterminate form requiring factoring or rationalizing.", "ar": "لا تتسرع وتكتب النهاية = 0 عند ظهور 0/0؛ بل هي صيغة عدم تعيين تتطلب التحليل أو المرافق.", "src": { "file": "calculus1-f06", "page": 3 } },
+    { "text": "For limits at infinity: (number)/∞ = 0; at a finite point: (non-zero number)/0 gives ±∞.", "ar": "في النهايات عند اللانهاية: عدد/∞ = 0، أما عند نقطة: عدد غير صفري / 0 يعطي ±∞.", "src": { "file": "calculus1-f05", "page": 4 } },
+    { "text": "Always check all three continuity conditions at split points of piecewise functions (value, right limit, left limit).", "ar": "تحقق من الشروط الثلاثة للاتصال عند نقاط التفرع في الدوال متعددة التعريف (القيمة، اليمنى، اليسرى).", "src": { "file": "calculus1-f04", "page": "1-4" } }
   ],
   "questions": [
     {
       "id": "l03-q01",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما قيمة النهاية lim(x→0) sin(x) / (x(x + 2))؟",
+      "q": "What is the value of lim(x→0) sin(x) / (x(x + 2))?",
+      "qAr": "ما قيمة النهاية lim(x→0) sin(x) / (x(x + 2))؟",
       "options": ["0", "1", "1/2", "2"],
+      "optionsAr": ["0", "1", "1/2", "2"],
       "answer": 2,
-      "explain": "نكتبها lim(x→0) [sin(x)/x] · lim(x→0) [1/(x + 2)] = 1 · (1/2) = 1/2.",
+      "explain": "Write it as lim(x→0) [sin(x)/x] · lim(x→0) [1/(x + 2)] = 1 · (1/2) = 1/2.",
+      "explainAr": "نكتبها lim(x→0) [sin(x)/x] · lim(x→0) [1/(x + 2)] = 1 · (1/2) = 1/2.",
       "whyWrong": {
-        "0": "lim(x→0) sin(x)/x = 1 وليس 0.",
-        "1": "نسيان قسمة الناتج على (0 + 2) = 2.",
-        "3": "العدد 2 في المقام وليس في البسط."
+        "0": "lim(x→0) sin(x)/x = 1, not 0.",
+        "1": "Forgot to divide by (0 + 2) = 2.",
+        "3": "The factor 2 is in the denominator, not the numerator."
       },
       "src": { "file": "calculus1-f02", "page": 19 }
     },
@@ -266,14 +316,17 @@
       "id": "l03-q02",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما قيمة lim(x→4⁺) 1 / (x - 4)؟",
+      "q": "What is the value of lim(x→4⁺) 1 / (x - 4)?",
+      "qAr": "ما قيمة lim(x→4⁺) 1 / (x - 4)؟",
       "options": ["0", "+∞", "-∞", "1/4"],
+      "optionsAr": ["0", "+∞", "-∞", "1/4"],
       "answer": 1,
-      "explain": "عندما يقترب x من 4 من اليمين فإن (x - 4) يؤول إلى 0⁺، وبالتالي 1/0⁺ = +∞.",
+      "explain": "As x approaches 4 from the right, (x - 4) → 0⁺, so 1/0⁺ = +∞.",
+      "explainAr": "عندما يقترب x من 4 من اليمين فإن (x - 4) يؤول إلى 0⁺، وبالتالي 1/0⁺ = +∞.",
       "whyWrong": {
-        "0": "1/0⁺ ليس صفراً بل يؤول إلى +∞.",
-        "2": "-∞ هي قيمة النهاية من اليسار (x → 4⁻).",
-        "3": "المقام يؤول إلى صفر وليس إلى 4."
+        "0": "1/0⁺ is not zero; it approaches +∞.",
+        "2": "-∞ is the left-hand limit (x → 4⁻).",
+        "3": "The denominator approaches 0, not 4."
       },
       "src": { "file": "calculus1-f02", "page": 17 }
     },
@@ -281,155 +334,191 @@
       "id": "l03-q03",
       "type": "mcq",
       "origin": "exam",
-      "q": "على أي فترة تكون الدالة f(x) = √(x - 8) متصلة؟",
+      "q": "On which interval is the function f(x) = √(x - 8) continuous?",
+      "qAr": "على أي فترة تكون الدالة f(x) = √(x - 8) متصلة؟",
       "options": ["(-∞, ∞)", "(8, ∞)", "[8, ∞)", "(-∞, 8]"],
+      "optionsAr": ["(-∞, ∞)", "(8, ∞)", "[8, ∞)", "(-∞, 8]"],
       "answer": 2,
-      "explain": "الدالة معرّفة ومتصلة على مجالها [8, ∞)، وتكون متصلة من اليمين عند النقطة الطرفية x = 8.",
+      "explain": "The function is defined and continuous on its domain [8, ∞), including right-continuity at the endpoint x = 8.",
+      "explainAr": "الدالة معرّفة ومتصلة على مجالها [8, ∞)، وتكون متصلة من اليمين عند النقطة الطرفية x = 8.",
       "whyWrong": {
-        "0": "الدالة غير معرّفة للقيم الأقل من 8.",
-        "1": "الدالة متصلة أيضاً من اليمين عند x = 8.",
-        "3": "القيم الأقل من 8 تجعل ما تحت الجذر سالباً."
+        "0": "The function is undefined for x < 8.",
+        "1": "It is also right-continuous at x = 8.",
+        "3": "Values less than 8 make the radicand negative."
       },
       "src": { "file": "calculus1-f02", "page": 20 }
     },
     {
       "id": "l03-q04",
       "type": "mcq",
-      "q": "للدالة f(x) = (x² - 9)/(x - 3) عندما x ≠ 3 و f(3) = 5، أي عبارة صحيحة عند x = 3؟",
+      "q": "For f(x) = (x² - 9)/(x - 3) when x ≠ 3 and f(3) = 5, which statement is true at x = 3?",
+      "qAr": "للدالة f(x) = (x² - 9)/(x - 3) عندما x ≠ 3 و f(3) = 5، أي عبارة صحيحة عند x = 3؟",
       "options": [
+        "The function is continuous at x = 3",
+        "The limit does not exist at x = 3",
+        "The limit is 6, but f is discontinuous because f(3) = 5 ≠ 6",
+        "The limit is 5 and f is continuous"
+      ],
+      "optionsAr": [
         "الدالة متصلة عند x = 3",
         "النهاية غير موجودة عند x = 3",
         "النهاية تساوي 6 لكن الدالة غير متصلة لأن f(3) = 5 ≠ 6",
         "النهاية تساوي 5 والدالة متصلة"
       ],
       "answer": 2,
-      "explain": "بعد التحليل والاختصار lim(x→3) (x + 3) = 6، وبما أن f(3) = 5 ≠ 6 فالدالة غير متصلة عند x = 3.",
+      "explain": "After factoring and canceling, lim(x→3) (x + 3) = 6. Since f(3) = 5 ≠ 6, the function is discontinuous at x = 3.",
+      "explainAr": "بعد التحليل والاختصار lim(x→3) (x + 3) = 6، وبما أن f(3) = 5 ≠ 6 فالدالة غير متصلة عند x = 3.",
       "whyWrong": {
-        "0": "لم يتحقق الشرط الثالث للاتصال لأن 6 ≠ 5.",
-        "1": "النهاية موجودة وتساوي 6.",
-        "3": "قيمة النهاية هي 6 وليست 5."
+        "0": "The third continuity condition fails because 6 ≠ 5.",
+        "1": "The limit exists and equals 6.",
+        "3": "The limit equals 6, not 5."
       },
       "src": { "file": "calculus1-f04", "page": 2 }
     },
     {
       "id": "l03-q05",
       "type": "mcq",
-      "q": "متى يوجد خط تقارب مائل (Oblique Asymptote) لدالة كسرية؟",
+      "q": "When does a rational function have an oblique (slant) asymptote?",
+      "qAr": "متى يوجد خط تقارب مائل (Oblique Asymptote) لدالة كسرية؟",
       "options": [
+        "When deg(numerator) < deg(denominator)",
+        "When deg(numerator) = deg(denominator)",
+        "When deg(numerator) exceeds deg(denominator) by 1",
+        "When the denominator equals zero"
+      ],
+      "optionsAr": [
         "عندما درجة البسط < درجة المقام",
         "عندما درجة البسط = درجة المقام",
         "عندما تزيد درجة البسط عن درجة المقام بمقدار 1",
         "عندما يكون المقام صفراً"
       ],
       "answer": 2,
-      "explain": "يظهر خط التقارب المائل عندما تكون درجة البسط أكبر من درجة المقام بـ 1 ويُوجد بالقسمة المطولة.",
+      "explain": "An oblique asymptote occurs when deg(numerator) = deg(denominator) + 1 and is found by polynomial long division.",
+      "explainAr": "يظهر خط التقارب المائل عندما تكون درجة البسط أكبر من درجة المقام بـ 1 ويُوجد بالقسمة المطولة.",
       "whyWrong": {
-        "0": "هذه الحالة تعطي خط تقارب أفقي y = 0.",
-        "1": "هذه الحالة تعطي خط تقارب أفقي يساوي نسبة المعاملين الرئيسين.",
-        "3": "أصفار المقام تحدد خطوط التقارب الرأسية."
+        "0": "This case gives the horizontal asymptote y = 0.",
+        "1": "This case gives a horizontal asymptote equal to the ratio of leading coefficients.",
+        "3": "Denominator zeros determine vertical asymptotes."
       },
       "src": { "file": "calculus1-f06", "page": 2 }
     },
     {
       "id": "l03-q06",
       "type": "mcq",
-      "q": "ما قيمة lim(x→∞) (3x² + 5) / (2x² - 1)؟",
+      "q": "What is the value of lim(x→∞) (3x² + 5) / (2x² - 1)?",
+      "qAr": "ما قيمة lim(x→∞) (3x² + 5) / (2x² - 1)؟",
       "options": ["0", "3/2", "∞", "-5"],
+      "optionsAr": ["0", "3/2", "∞", "-5"],
       "answer": 1,
-      "explain": "درجة البسط (2) تساوي درجة المقام (2)، إذن النهاية تساوي نسبة معاملي x² أي 3/2.",
+      "explain": "The degree of the numerator (2) equals the degree of the denominator (2), so the limit is the ratio of the x² coefficients: 3/2.",
+      "explainAr": "درجة البسط (2) تساوي درجة المقام (2)، إذن النهاية تساوي نسبة معاملي x² أي 3/2.",
       "whyWrong": {
-        "0": "تكون صفراً فقط إذا كانت درجة البسط أصغر من درجة المقام.",
-        "2": "تكون ∞ فقط إذا كانت درجة البسط أكبر من درجة المقام.",
-        "3": "الحدود الثابتة لا تؤثر عند x → ∞."
+        "0": "The limit is 0 only if deg(numerator) < deg(denominator).",
+        "2": "The limit is ∞ only if deg(numerator) > deg(denominator).",
+        "3": "Constant terms do not affect the limit as x → ∞."
       },
       "src": { "file": "calculus1-f05", "page": 4 }
     },
     {
       "id": "l03-q07",
       "type": "tf",
-      "q": "إذا كانت f(x) = 5 - x عندما x ≤ 2 و f(x) = x + 1 عندما x > 2، فإن الدالة متصلة عند x = 2.",
+      "q": "If f(x) = 5 - x for x ≤ 2 and f(x) = x + 1 for x > 2, then f is continuous at x = 2.",
+      "qAr": "إذا كانت f(x) = 5 - x عندما x ≤ 2 و f(x) = x + 1 عندما x > 2، فإن الدالة متصلة عند x = 2.",
       "answer": true,
-      "explain": "صحيح؛ لأن f(2) = 3 والنهاية اليسرى = 3 والنهاية اليمنى = 3، فتساوت القيم الثلاث.",
-      "whyWrong": {
-        "false": "بالتعويض المباشر: 5 - 2 = 3 و 2 + 1 = 3، فالدالة متصلة عند x = 2."
-      },
+      "explain": "True; f(2) = 3, the left-hand limit is 3, and the right-hand limit is 3, so all three match.",
+      "explainAr": "صحيح؛ لأن f(2) = 3 والنهاية اليسرى = 3 والنهاية اليمنى = 3، فتساوت القيم الثلاث.",
+      "whyWrong": "By direct substitution, 5 - 2 = 3 and 2 + 1 = 3, so the function is continuous at x = 2.",
       "src": { "file": "calculus1-f04", "page": 4 }
     },
     {
       "id": "l03-q08",
       "type": "tf",
-      "q": "إذا كانت lim(x→a) f(x) موجودة، فإن الدالة f تكون بالضرورة متصلة عند x = a.",
+      "q": "If lim(x→a) f(x) exists, then f is necessarily continuous at x = a.",
+      "qAr": "إذا كانت lim(x→a) f(x) موجودة، فإن الدالة f تكون بالضرورة متصلة عند x = a.",
       "answer": false,
-      "explain": "خطأ؛ قد تكون النهاية موجودة لكن f(a) غير معرّفة أو لا تساوي قيمة النهاية.",
-      "whyWrong": {
-        "true": "وجود النهاية شرط ضروري لكنه غير كافٍ للاتصال؛ يجب أيضاً أن تكون f(a) معرّفة ومساوية للنهاية."
-      },
+      "explain": "False; the limit may exist while f(a) is undefined or differs from the limit value.",
+      "explainAr": "خطأ؛ قد تكون النهاية موجودة لكن f(a) غير معرّفة أو لا تساوي قيمة النهاية.",
+      "whyWrong": "Existence of the limit is necessary but not sufficient; f(a) must also be defined and equal to the limit.",
       "src": { "file": "calculus1-f04", "page": "1-2" }
     },
     {
       "id": "l03-q09",
       "type": "fill",
       "origin": "exam",
-      "q": "قيمة النهاية المثلثية الأساسية lim(x→0) (sin(x) / x) تساوي ____.",
+      "q": "The fundamental trigonometric limit lim(x→0) (sin(x) / x) equals ____.",
+      "qAr": "قيمة النهاية المثلثية الأساسية lim(x→0) (sin(x) / x) تساوي ____.",
       "answers": ["1"],
-      "explain": "النهاية المثلثية القياسية lim(x→0) sin(x)/x = 1.",
+      "explain": "The standard trigonometric limit is lim(x→0) sin(x)/x = 1.",
+      "explainAr": "النهاية المثلثية القياسية lim(x→0) sin(x)/x = 1.",
       "src": { "file": "calculus1-f02", "page": 19 }
     },
     {
       "id": "l03-q10",
       "type": "fill",
-      "q": "عند حساب النهايات عند اللانهاية، إذا كانت درجة البسط أصغر من درجة المقام فإن النهاية تساوي ____.",
-      "answers": ["0", "صفر"],
-      "explain": "عندما تكون درجة البسط < درجة المقام فإن قيمة الكسر تؤول إلى 0 عند x → ±∞.",
+      "q": "For limits at infinity of a rational function, if deg(numerator) < deg(denominator), the limit equals ____.",
+      "qAr": "عند حساب النهايات عند اللانهاية، إذا كانت درجة البسط أصغر من درجة المقام فإن النهاية تساوي ____.",
+      "answers": ["0", "zero", "صفر"],
+      "explain": "When deg(numerator) < deg(denominator), the fraction approaches 0 as x → ±∞.",
+      "explainAr": "عندما تكون درجة البسط < درجة المقام فإن قيمة الكسر تؤول إلى 0 عند x → ±∞.",
       "src": { "file": "calculus1-f05", "page": 4 }
     },
     {
       "id": "l03-q11",
       "type": "match",
-      "q": "طابق كل حالة نهاية بالنتيجة الصحيحة:",
+      "q": "Match each limit form with its correct result:",
+      "qAr": "طابق كل حالة نهاية بالنتيجة الصحيحة:",
       "pairs": [
-        { "left": "عدد / ∞", "right": "0" },
-        { "left": "0 / عدد غير صفري", "right": "0" },
-        { "left": "0 / 0", "right": "صيغة عدم تعيين تتطلب التبسيط" },
-        { "left": "lim(x→a⁺) f(x) = ±∞", "right": "خط تقارب رأسي x = a" }
+        { "left": "number / ∞", "right": "0" },
+        { "left": "0 / non-zero number", "right": "0" },
+        { "left": "0 / 0", "right": "Indeterminate form requiring simplification" },
+        { "left": "lim(x→a⁺) f(x) = ±∞", "right": "Vertical asymptote x = a" }
       ],
-      "explain": "التفريق الدقيق بين هذه الحالات الأربع يمنع أكثر أخطاء النهايات شيوعاً.",
+      "explain": "Distinguishing these four cases prevents the most common limit mistakes.",
+      "explainAr": "التفريق الدقيق بين هذه الحالات الأربع يمنع أكثر أخطاء النهايات شيوعاً.",
       "src": { "file": "calculus1-f05", "page": 4 }
     },
     {
       "id": "l03-q12",
       "type": "order",
-      "q": "رتّب خطوات التحقق من اتصال دالة متعددة التعريف عند نقطة التفرع x = a:",
+      "q": "Arrange the steps to check continuity of a piecewise function at a split point x = a:",
+      "qAr": "رتّب خطوات التحقق من اتصال دالة متعددة التعريف عند نقطة التفرع x = a:",
       "items": [
-        "حساب قيمة الدالة f(a) والتأكد من أنها معرّفة",
-        "حساب النهاية من اليمين lim(x→a⁺) f(x)",
-        "حساب النهاية من اليسار lim(x→a⁻) f(x)",
-        "التحقق من تساوي النهايتين وقيمة الدالة: lim(x→a⁺) = lim(x→a⁻) = f(a)"
+        "Compute f(a) and verify it is defined",
+        "Compute the right-hand limit lim(x→a⁺) f(x)",
+        "Compute the left-hand limit lim(x→a⁻) f(x)",
+        "Verify that both one-sided limits equal f(a): lim(x→a⁺) = lim(x→a⁻) = f(a)"
       ],
-      "explain": "هذا هو التسلسل المعتمد في أمثلة الاتصال بملخص ما بعد الميد.",
+      "explain": "This is the standard sequence used in the post-midterm summary continuity examples.",
+      "explainAr": "هذا هو التسلسل المعتمد في أمثلة الاتصال بملخص ما بعد الميد.",
       "src": { "file": "calculus1-f04", "page": "1-4" }
     },
     {
       "id": "l03-q13",
       "type": "short",
-      "q": "اذكر الشروط الثلاثة اللازمة لتكون الدالة f(x) متصلة عند النقطة x = a.",
-      "answer": "1) أن تكون f(a) معرّفة، 2) أن تكون النهاية lim(x→a) f(x) موجودة (اليمنى = اليسرى)، 3) أن تساوي النهاية قيمة الدالة lim(x→a) f(x) = f(a).",
-      "keywords": ["معرفة", "النهاية", "موجودة", "f(a)", "تساوي"],
-      "explain": "غياب أي شرط من هذه الشروط الثلاثة يعني أن الدالة غير متصلة عند a.",
+      "q": "State the three conditions required for f(x) to be continuous at x = a.",
+      "qAr": "اذكر الشروط الثلاثة اللازمة لتكون الدالة f(x) متصلة عند النقطة x = a.",
+      "answer": "1) f(a) is defined, 2) lim(x→a) f(x) exists (right limit = left limit), and 3) lim(x→a) f(x) = f(a).",
+      "answerAr": "1) أن تكون f(a) معرّفة، 2) أن تكون النهاية lim(x→a) f(x) موجودة (اليمنى = اليسرى)، 3) أن تساوي النهاية قيمة الدالة lim(x→a) f(x) = f(a).",
+      "keywords": ["defined", "limit", "exists", "f(a)", "equals"],
+      "explain": "If any of these three conditions fails, the function is discontinuous at a.",
+      "explainAr": "غياب أي شرط من هذه الشروط الثلاثة يعني أن الدالة غير متصلة عند a.",
       "src": { "file": "calculus1-f04", "page": 1 }
     },
     {
       "id": "l03-q14",
       "type": "mcq",
       "origin": "exam",
-      "q": "ما قيمة lim(x→4⁻) 1 / (x - 4)؟",
+      "q": "What is the value of lim(x→4⁻) 1 / (x - 4)?",
+      "qAr": "ما قيمة lim(x→4⁻) 1 / (x - 4)؟",
       "options": ["+∞", "-∞", "0", "-1/4"],
+      "optionsAr": ["+∞", "-∞", "0", "-1/4"],
       "answer": 1,
-      "explain": "عندما x → 4⁻ يكون x < 4، فالمقام (x - 4) سالب صغير جداً (0⁻)، ومن ثم 1/0⁻ = -∞.",
+      "explain": "As x → 4⁻, x < 4 so (x - 4) → 0⁻, and therefore 1/0⁻ = -∞.",
+      "explainAr": "عندما x → 4⁻ يكون x < 4، فالمقام (x - 4) سالب صغير جداً (0⁻)، ومن ثم 1/0⁻ = -∞.",
       "whyWrong": {
-        "0": "+∞ هي النهاية من اليمين (x → 4⁺).",
-        "2": "البسط 1 والمقام يؤول للصفر فالناتج لا نهائي وليس صفراً.",
-        "3": "المقام يؤول لصفر وليس لـ -4."
+        "0": "+∞ is the right-hand limit (x → 4⁺).",
+        "2": "The numerator is 1 and the denominator approaches 0, so the limit is infinite, not 0.",
+        "3": "The denominator approaches 0, not -4."
       },
       "src": { "file": "calculus1-f02", "page": 17 }
     }

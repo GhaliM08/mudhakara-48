@@ -1,18 +1,21 @@
 {
   "id": "l03",
   "subjectId": "datascience",
-  "title": "دورة حياة علم البيانات - المحاضرة 3",
+  "title": "Lecture 3: Data Science Life Cycle",
+  "ar": "دورة حياة علم البيانات - المحاضرة 3",
   "intro": [
     {
       "type": "p",
-      "text": "تتناول هذه المحاضرة **دورة حياة علم البيانات (Data Science Life Cycle)**، وهي العملية المنهجية المتسلسلة التي يتبعها علماء البيانات لحل المشكلات الواقعية باستخدام البيانات والأدوات المتنوعة، بدءاً من **تعريف المشكلة** وحتى **نشر النموذج ومراقبته**.",
+      "text": "This lecture covers the **Data Science Life Cycle**—the systematic, sequential process that data scientists follow to solve real-world problems using data and various tools, from **Problem Definition** through **Model Deployment** and **Model Monitoring**.",
+      "ar": "تتناول هذه المحاضرة **دورة حياة علم البيانات (Data Science Life Cycle)**، وهي العملية المنهجية المتسلسلة التي يتبعها علماء البيانات لحل المشكلات الواقعية باستخدام البيانات والأدوات المتنوعة، بدءاً من **تعريف المشكلة** وحتى **نشر النموذج ومراقبته**.",
       "src": { "file": "datascience-f14", "page": 22 }
     },
     {
       "type": "note",
       "variant": "exam",
-      "title": "نقاط محورية في الميد والكويزات",
-      "text": "تركّز الاختبارات على: **ترتيب الخطوات السبع** (الخطوة الأولى هي **تعريف المشكلة** — ميد الطلاب س13)، والمشكلات الخمس في **تنظيف البيانات** (وليس القيم الشاذة فقط — ميد الطلاب س4)، والهدف من **بناء النموذج** (ميد الطلاب س14)، والاسم الآخر لمراقبة النموذج (**Operationalization**)، ومفهوم **قابلية التوسع (Scalability)**.",
+      "title": "Core Focus on Midterms & Quizzes",
+      "text": "Exams emphasize: the **order of the seven steps** (Step 1 is **Problem Definition** — Male Midterm Q13), the five common issues in **Data Cleaning** (not just outliers — Male Midterm Q4), the purpose of **Model Building** (Male Midterm Q14), the alternative name for Model Monitoring (**Operationalization**), and the concept of **Scalability**.",
+      "ar": "تركّز الاختبارات على: **ترتيب الخطوات السبع** (الخطوة الأولى هي **تعريف المشكلة** — ميد الطلاب س13)، والمشكلات الخمس في **تنظيف البيانات** (وليس القيم الشاذة فقط — ميد الطلاب س4)، والهدف من **بناء النموذج** (ميد الطلاب س14)، والاسم الآخر لمراقبة النموذج (**Operationalization**)، ومفهوم **قابلية التوسع (Scalability)**.",
       "src": [
         { "file": "datascience-f39", "page": 1 },
         { "file": "datascience-f39", "page": 4 },
@@ -23,31 +26,63 @@
   "sections": [
     {
       "id": "s1",
-      "title": "مفهوم دورة حياة علم البيانات ومراحلها السبع",
+      "title": "Concept of the Data Science Life Cycle and Its Seven Stages",
+      "ar": "مفهوم دورة حياة علم البيانات ومراحلها السبع",
       "blocks": [
         {
           "type": "def",
-          "term": "دورة حياة علم البيانات (Data Science Life Cycle)",
-          "text": "عملية تُستخدم لحل المشكلات الواقعية (Real-world Problems) باستخدام البيانات وأدوات أخرى متنوعة. وتتبع سلسلة من الخطوات المترابطة التي تُبنى كل واحدة منها على الخطوة التي تسبقها.",
+          "term": "Data Science Life Cycle",
+          "text": "A process used to solve **real-world problems** using data and a variety of other tools. It follows a series of interconnected steps, where each step builds on the previous one.",
+          "ar": "عملية تُستخدم لحل المشكلات الواقعية (Real-world Problems) باستخدام البيانات وأدوات أخرى متنوعة. وتتبع سلسلة من الخطوات المترابطة التي تُبنى كل واحدة منها على الخطوة التي تسبقها.",
           "src": { "file": "datascience-f14", "page": 22 }
         },
         {
           "type": "p",
-          "text": "قد تبدو دورة حياة علم البيانات مختلفة قليلاً من مصدر لآخر، **ولا يوجد صواب أو خطأ هنا**؛ فجميعها تتضمن الخطوات الأساسية نفسها، لكن الخطوات أحياناً تُقسّم أو تُدمج فيُذكر عدد أكبر أو أقل من الخطوات. وباتباع هذه العملية يضمن علماء البيانات أن تكون حلولهم **دقيقة (Accurate)**، و**موثوقة (Reliable)**، و**فعّالة (Effective)**.",
+          "text": "The data science life cycle may look slightly different from one source to another, and **there is no right or wrong here**; all versions include the same core steps, though steps are sometimes split or combined so more or fewer steps are listed. By following this process, data scientists ensure their solutions are **accurate**, **reliable**, and **effective**.",
+          "ar": "قد تبدو دورة حياة علم البيانات مختلفة قليلاً من مصدر لآخر، **ولا يوجد صواب أو خطأ هنا**؛ فجميعها تتضمن الخطوات الأساسية نفسها، لكن الخطوات أحياناً تُقسّم أو تُدمج فيُذكر عدد أكبر أو أقل من الخطوات. وباتباع هذه العملية يضمن علماء البيانات أن تكون حلولهم **دقيقة (Accurate)**، و**موثوقة (Reliable)**، و**فعّالة (Effective)**.",
           "src": { "file": "datascience-f14", "page": 22 }
         },
         {
           "type": "diagram",
           "kind": "cycle",
-          "title": "المراحل السبع لدورة حياة علم البيانات",
+          "title": "The Seven Stages of the Data Science Life Cycle",
+          "titleAr": "المراحل السبع لدورة حياة علم البيانات",
           "steps": [
-            { "label": "1. تعريف المشكلة (Problem Definition)", "detail": "تحديد مشكلة العمل أو الفرصة التي يمكن معالجتها بالبيانات." },
-            { "label": "2. جمع البيانات (Data Collection)", "detail": "تحديد وجمع البيانات ذات الصلة من مصادر متنوعة." },
-            { "label": "3. تنظيف البيانات (Data Cleaning)", "detail": "تحديد وتصحيح الأخطاء والتناقضات والقيم المفقودة والشاذة." },
-            { "label": "4. تحليل البيانات (Data Analysis)", "detail": "استخدام الإحصاء وتعلم الآلة والتصوير لاكتشاف الأنماط والعلاقات." },
-            { "label": "5. بناء النموذج (Model Building)", "detail": "اختيار الخوارزمية وضبط معاملاتها وتدريب النموذج وتقييمه." },
-            { "label": "6. نشر النموذج (Model Deployment)", "detail": "دمج النموذج في بيئة الإنتاج للتعامل مع بيانات حقيقية." },
-            { "label": "7. مراقبة النموذج (Model Monitoring)", "detail": "متابعة الأداء بعد النشر (Operationalization) لضمان استمرار الدقة." }
+            {
+              "label": "1. Problem Definition",
+              "detail": "Identify the business problem or opportunity that can be addressed with data.",
+              "ar": "1. تعريف المشكلة (Problem Definition): تحديد مشكلة العمل أو الفرصة التي يمكن معالجتها بالبيانات."
+            },
+            {
+              "label": "2. Data Collection",
+              "detail": "Identify and gather relevant data from diverse sources.",
+              "ar": "2. جمع البيانات (Data Collection): تحديد وجمع البيانات ذات الصلة من مصادر متنوعة."
+            },
+            {
+              "label": "3. Data Cleaning",
+              "detail": "Identify and correct errors, inconsistencies, missing values, and outliers.",
+              "ar": "3. تنظيف البيانات (Data Cleaning): تحديد وتصحيح الأخطاء والتناقضات والقيم المفقودة والشاذة."
+            },
+            {
+              "label": "4. Data Analysis",
+              "detail": "Use statistics, machine learning, and visualization to discover patterns and relationships.",
+              "ar": "4. تحليل البيانات (Data Analysis): استخدام الإحصاء وتعلم الآلة والتصوير لاكتشاف الأنماط والعلاقات."
+            },
+            {
+              "label": "5. Model Building",
+              "detail": "Select an algorithm, tune its parameters, train the model, and evaluate it.",
+              "ar": "5. بناء النموذج (Model Building): اختيار الخوارزمية وضبط معاملاتها وتدريب النموذج وتقييمه."
+            },
+            {
+              "label": "6. Model Deployment",
+              "detail": "Integrate the model into a production environment to handle real-world data.",
+              "ar": "6. نشر النموذج (Model Deployment): دمج النموذج في بيئة الإنتاج للتعامل مع بيانات حقيقية."
+            },
+            {
+              "label": "7. Model Monitoring",
+              "detail": "Track post-deployment performance (Operationalization) to ensure continued accuracy.",
+              "ar": "7. مراقبة النموذج (Model Monitoring): متابعة الأداء بعد النشر (Operationalization) لضمان استمرار الدقة."
+            }
           ],
           "src": [
             { "file": "datascience-f14", "page": 24 },
@@ -57,8 +92,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "ملاحظة دقيقة حول المخطط الدائري",
-          "text": "يُظهر المخطط الدائري في الشرائح **6 خطوات** فقط تنتهي بـ **نشر النموذج (Model Deployment)**، بينما تُشرح **مراقبة النموذج (Model Monitoring)** كخطوة سابعة في النص (سؤال صح/خطأ في الكويز). كما أن كل خطوة تُبنى على السابقة: فلا يمكنك تحليل البيانات قبل جمعها وتنظيفها، ولا نشر نموذج قبل بنائه واختباره.",
+          "title": "Important Detail About the Cycle Diagram",
+          "text": "The circular diagram in the slides shows only **6 steps** ending with **Model Deployment**, while **Model Monitoring** is explained as the 7th step in the text (a True/False quiz question). Also, every step builds on the previous one: you cannot analyze data before collecting and cleaning it, nor deploy a model before building and testing it.",
+          "ar": "يُظهر المخطط الدائري في الشرائح **6 خطوات** فقط تنتهي بـ **نشر النموذج (Model Deployment)**، بينما تُشرح **مراقبة النموذج (Model Monitoring)** كخطوة سابعة في النص (سؤال صح/خطأ في الكويز). كما أن كل خطوة تُبنى على السابقة: فلا يمكنك تحليل البيانات قبل جمعها وتنظيفها، ولا نشر نموذج قبل بنائه واختباره.",
           "src": [
             { "file": "datascience-f14", "page": 22 },
             { "file": "datascience-f32", "page": 2 },
@@ -72,10 +108,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "كل خطوة في دورة حياة علم البيانات مهمة وتُبنى على الخطوة التي تسبقها.",
+          "q": "Every step in the data science life cycle is important and builds on the previous step.",
+          "qAr": "كل خطوة في دورة حياة علم البيانات مهمة وتُبنى على الخطوة التي تسبقها.",
           "answer": true,
-          "whyWrong": "الترتيب جوهري في الدورة؛ فلا تحليل قبل الجمع والتنظيف، ولا نشر قبل البناء والاختبار.",
-          "explain": "العبارة صحيحة؛ فكل خطوة تعتمد على الخطوة السابقة لضمان حلول دقيقة وموثوقة وفعالة.",
+          "whyWrong": "Order is essential in the cycle: no analysis before collection and cleaning, and no deployment before building and testing.",
+          "explain": "True. Each step depends on the preceding step to ensure accurate, reliable, and effective solutions.",
+          "explainAr": "العبارة صحيحة؛ فكل خطوة تعتمد على الخطوة السابقة لضمان حلول دقيقة وموثوقة وفعالة.",
           "src": { "file": "datascience-f14", "page": 22 }
         },
         {
@@ -83,8 +121,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "لماذا قد تبدو دورة حياة علم البيانات مختلفة قليلاً في المصادر المختلفة؟",
+          "q": "Why might the data science life cycle look slightly different across different sources?",
+          "qAr": "لماذا قد تبدو دورة حياة علم البيانات مختلفة قليلاً في المصادر المختلفة؟",
           "options": [
+            "Because steps are sometimes split or combined, resulting in more or fewer listed steps",
+            "Because some sources are completely wrong",
+            "Because there is no data cleaning step",
+            "Because models are never deployed"
+          ],
+          "optionsAr": [
             "لأن الخطوات تُقسَّم أو تُدمج أحياناً فيُذكر عدد أكبر أو أقل من الخطوات",
             "لأن بعض المصادر خاطئة تماماً",
             "لأنه لا توجد خطوة لتنظيف البيانات",
@@ -92,42 +137,55 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "تنص المحاضرة على أنه لا يوجد صواب أو خطأ هنا.",
-            "2": "تنظيف البيانات خطوة أساسية وحاسمة دائماً.",
-            "3": "نشر النموذج خطوة أساسية في الدورة."
+            "1": "The lecture explicitly states there is no right or wrong here.",
+            "2": "Data cleaning is always a crucial core step.",
+            "3": "Model deployment is a fundamental stage of the life cycle."
           },
-          "explain": "جميع المصادر تتضمن الخطوات الأساسية نفسها، لكن بعضها يدمج خطوتين أو يقسم خطوة واحدة، لذا يختلف عدد الخطوات المذكور دون أن يكون أحدها خطأ.",
+          "explain": "All sources contain the same core steps, but some combine two steps or split one into two, so the total count varies without any being wrong.",
+          "explainAr": "جميع المصادر تتضمن الخطوات الأساسية نفسها، لكن بعضها يدمج خطوتين أو يقسم خطوة واحدة، لذا يختلف عدد الخطوات المذكور دون أن يكون أحدها خطأ.",
           "src": { "file": "datascience-f14", "page": 22 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "الخطوة 1 و 2: تعريف المشكلة وجمع البيانات",
+      "title": "Steps 1 & 2: Problem Definition and Data Collection",
+      "ar": "الخطوة 1 و 2: تعريف المشكلة وجمع البيانات",
       "blocks": [
         {
           "type": "h",
-          "text": "الخطوة 1: تعريف المشكلة (Problem Definition)"
+          "text": "Step 1: Problem Definition",
+          "ar": "الخطوة 1: تعريف المشكلة (Problem Definition)"
         },
         {
           "type": "p",
-          "text": "تُعد **الخطوة الأولى والحاسمة** في دورة حياة علم البيانات، وتتضمن تحديد مشكلة تجارية أو فرصة يمكن معالجتها باستخدام البيانات. وتتطلب هذه الخطوة **تواصلاً واضحاً بين فريق علم البيانات وأصحاب المصلحة في الأعمال (Business Stakeholders)** لضمان توافق الجميع على ما يجب حله، مما يمكّن الفريق من تركيز جهوده على معالجة **السبب الجذري (Root Cause)** للمشكلة.",
+          "text": "This is the **first and most crucial step** in the data science life cycle. It involves identifying a business problem or opportunity that can be addressed using data. It requires **clear communication between the data science team and business stakeholders** so everyone agrees on what needs to be solved, enabling the team to focus on the **root cause** of the problem.",
+          "ar": "تُعد **الخطوة الأولى والحاسمة** في دورة حياة علم البيانات، وتتضمن تحديد مشكلة تجارية أو فرصة يمكن معالجتها باستخدام البيانات. وتتطلب هذه الخطوة **تواصلاً واضحاً بين فريق علم البيانات وأصحاب المصلحة في الأعمال (Business Stakeholders)** لضمان توافق الجميع على ما يجب حله، مما يمكّن الفريق من تركيز جهوده على معالجة **السبب الجذري (Root Cause)** للمشكلة.",
           "src": { "file": "datascience-f14", "page": 24 }
         },
         {
           "type": "example",
-          "title": "مثال زيادة مبيعات منتج معيّن",
-          "text": "افترض أن شركة ترغب في زيادة مبيعات منتج محدد.",
-          "explain": "يتضمن تعريف المشكلة فهم أسباب انخفاض المبيعات والعوامل المساهمة في ذلك، وقد يشمل تحليل **آراء وملاحظات العملاء (Customer Feedback)**، و**اتجاهات السوق (Market Trends)**، و**استراتيجيات المنافسين (Competitor Strategies)**.",
+          "title": "Example: Increasing Sales of a Specific Product",
+          "text": "Suppose a company wants to increase sales of a particular product.",
+          "ar": "افترض أن شركة ترغب في زيادة مبيعات منتج محدد.",
+          "explain": "Defining the problem involves understanding why sales are low and what factors contribute to that, which may include analyzing **customer feedback**, **market trends**, and **competitor strategies**.",
+          "explainAr": "يتضمن تعريف المشكلة فهم أسباب انخفاض المبيعات والعوامل المساهمة في ذلك، وقد يشمل تحليل **آراء وملاحظات العملاء (Customer Feedback)**، و**اتجاهات السوق (Market Trends)**، و**استراتيجيات المنافسين (Competitor Strategies)**.",
           "src": { "file": "datascience-f14", "page": 24 }
         },
         {
           "type": "h",
-          "text": "الخطوة 2: جمع البيانات (Data Collection)"
+          "text": "Step 2: Data Collection",
+          "ar": "الخطوة 2: جمع البيانات (Data Collection)"
         },
         {
           "type": "list",
           "items": [
+            "**Relevant data sources:** databases, application programming interfaces (**APIs**), or **web scraping**.",
+            "**Requirements for collected data:** must be **accurate**, **complete**, and **unbiased** to avoid problems during analysis.",
+            "**Data collection methods:** surveys, experiments, customer reviews, social media monitoring, online tracking, web scraping, transactional tracking, and online marketing analytics.",
+            "**Criterion for selecting a method:** each method has advantages and disadvantages; the choice depends on the **problem being addressed, the research question, and available resources**."
+          ],
+          "itemsAr": [
             "**مصادر جمع البيانات ذات الصلة:** قواعد البيانات (Databases)، واجهات برمجة التطبيقات (**APIs**)، أو استخراج البيانات من الويب (**Web Scraping**).",
             "**شروط البيانات المجموعة:** يجب أن تكون **دقيقة (Accurate)**، و**كاملة (Complete)**، و**غير منحازة (Unbiased)** لتجنب المشكلات في مرحلة التحليل.",
             "**طرق جمع البيانات:** الاستبيانات (Surveys)، التجارب (Experiments)، مراجعات العملاء، مراقبة وسائل التواصل الاجتماعي، التتبع عبر الإنترنت، استخراج البيانات من الويب، تتبع المعاملات (Transactional Tracking)، وتحليلات التسويق عبر الإنترنت.",
@@ -138,8 +196,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "سؤال مكرر في اختبار الميد",
-          "text": "جاء في ميد الطلاب (س13): «الخطوة الأولى في دورة حياة علم البيانات هي: **تعريف المشكلة (Problem Definition)**».",
+          "title": "Recurring Midterm Question",
+          "text": "Male Midterm (Q13): \"The first step in the data science life cycle is: **Problem Definition**.\"",
+          "ar": "جاء في ميد الطلاب (س13): «الخطوة الأولى في دورة حياة علم البيانات هي: **تعريف المشكلة (Problem Definition)**».",
           "src": { "file": "datascience-f39", "page": 4 }
         }
       ],
@@ -149,8 +208,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "بناءً على ماذا يتم اختيار طريقة جمع البيانات المناسبة؟",
+          "q": "On what basis should the appropriate data collection method be chosen?",
+          "qAr": "بناءً على ماذا يتم اختيار طريقة جمع البيانات المناسبة؟",
           "options": [
+            "The problem being addressed, the research question, and available resources",
+            "Always using surveys",
+            "Choosing the cheapest method only",
+            "Random selection"
+          ],
+          "optionsAr": [
             "المشكلة المعالَجة، وسؤال البحث، والموارد المتاحة",
             "استخدام الاستبيانات دائماً",
             "اختيار الطريقة الأرخص فقط",
@@ -158,11 +224,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "لكل طريقة مزايا وعيوب ولا تصلح طريقة واحدة لكل الحالات.",
-            "2": "التكلفة وحدها لا تكفي دون مراعاة المشكلة وسؤال البحث.",
-            "3": "الاختيار يجب أن يكون منهجياً لا عشوائياً."
+            "1": "Each method has pros and cons; no single method fits every case.",
+            "2": "Cost alone is insufficient without considering the problem and research question.",
+            "3": "Selection must be systematic, not random."
           },
-          "explain": "لكل طريقة جمع بيانات مزايا وعيوب، لذا يجب اختيار الأنسب بناءً على المشكلة وسؤال البحث والموارد المتاحة.",
+          "explain": "Every data collection method has advantages and disadvantages, so the best one is chosen based on the problem, research question, and available resources.",
+          "explainAr": "لكل طريقة جمع بيانات مزايا وعيوب، لذا يجب اختيار الأنسب بناءً على المشكلة وسؤال البحث والموارد المتاحة.",
           "src": { "file": "datascience-f14", "page": 26 }
         },
         {
@@ -170,25 +237,30 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "تتطلب خطوة تعريف المشكلة تواصلاً واضحاً بين فريق علم البيانات وأصحاب المصلحة في الأعمال.",
+          "q": "The Problem Definition step requires clear communication between the data science team and business stakeholders.",
+          "qAr": "تتطلب خطوة تعريف المشكلة تواصلاً واضحاً بين فريق علم البيانات وأصحاب المصلحة في الأعمال.",
           "answer": true,
-          "whyWrong": "التواصل الواضح مع أصحاب المصلحة ضروري لضمان اتفاق الجميع على المشكلة ومعالجة سببها الجذري.",
-          "explain": "العبارة صحيحة؛ إذ يضمن هذا التواصل أن يكون الجميع على فهم واحد لما يجب حله.",
+          "whyWrong": "Clear communication with stakeholders is necessary to align on the problem and address its root cause.",
+          "explain": "True. Clear communication ensures everyone shares the same understanding of what needs to be solved.",
+          "explainAr": "العبارة صحيحة؛ إذ يضمن هذا التواصل أن يكون الجميع على فهم واحد لما يجب حله.",
           "src": { "file": "datascience-f14", "page": 24 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "الخطوة 3 و 4: تنظيف البيانات وتحليلها",
+      "title": "Steps 3 & 4: Data Cleaning and Data Analysis",
+      "ar": "الخطوة 3 و 4: تنظيف البيانات وتحليلها",
       "blocks": [
         {
           "type": "h",
-          "text": "الخطوة 3: تنظيف البيانات (Data Cleaning)"
+          "text": "Step 3: Data Cleaning",
+          "ar": "الخطوة 3: تنظيف البيانات (Data Cleaning)"
         },
         {
           "type": "p",
-          "text": "خطوة حاسمة (وليست اختيارية حتى مع المصادر الموثوقة) تتضمن **تحديد وتصحيح الأخطاء والتناقضات** في البيانات لضمان أن تكون دقيقة وموثوقة. ومن المهم **توثيق جميع خطوات التنظيف** حتى يتمكن الآخرون من إعادة إنتاج النتائج (Reproduce Results) وفهم كيفية تحويل البيانات. وتتطلب هذه الخطوة انتباهاً دقيقاً للتفاصيل وفهماً شاملاً للبيانات.",
+          "text": "A crucial step (not optional even with trusted sources) that involves **identifying and correcting errors and inconsistencies** in the data to ensure it is accurate and reliable. It is important to **document all cleaning steps** so others can **reproduce results** and understand how the data was transformed. This step requires careful attention to detail and a thorough understanding of the data.",
+          "ar": "خطوة حاسمة (وليست اختيارية حتى مع المصادر الموثوقة) تتضمن **تحديد وتصحيح الأخطاء والتناقضات** في البيانات لضمان أن تكون دقيقة وموثوقة. ومن المهم **توثيق جميع خطوات التنظيف** حتى يتمكن الآخرون من إعادة إنتاج النتائج (Reproduce Results) وفهم كيفية تحويل البيانات. وتتطلب هذه الخطوة انتباهاً دقيقاً للتفاصيل وفهماً شاملاً للبيانات.",
           "src": [
             { "file": "datascience-f14", "page": 28 },
             { "file": "datascience-f32", "page": 13 }
@@ -196,9 +268,16 @@
         },
         {
           "type": "table",
-          "caption": "المشكلات الخمس الشائعة في تنظيف البيانات وكيفية معالجتها",
-          "headers": ["المشكلة الشائعة", "طريقة التعامل معها حسب المحاضرة"],
+          "caption": "Five Common Data Cleaning Issues and How to Handle Them",
+          "headers": ["Common Issue", "How to Handle It According to the Lecture"],
           "rows": [
+            ["**1. Missing Values**", "Either by removing rows or by **imputing** missing values using appropriate methods."],
+            ["**2. Outliers**", "Can **skew** analysis results; each outlier should be carefully examined before deciding whether to remove or keep it."],
+            ["**3. Standardizing Format**", "Making formats (such as dates and text) consistent across the dataset."],
+            ["**4. Duplicates**", "Detecting and handling duplicate records."],
+            ["**5. Correct Units**", "Ensuring all values are measured in the correct, consistent units."]
+          ],
+          "rowsAr": [
             ["**1. القيم المفقودة (Missing Values)**", "إما بحذف الصفوف (Removing Rows) أو بتعويض/تقدير القيم المفقودة (Imputing) بطرق مناسبة."],
             ["**2. القيم الشاذة (Outliers)**", "قد تُحرّف (Skew) نتائج التحليل؛ يجب فحص كل قيمة شاذة بعناية وتقرير حذفها أو الإبقاء عليها."],
             ["**3. توحيد تنسيق البيانات (Standardizing Format)**", "جعل الصيغ (مثل التواريخ والنصوص) موحّدة عبر مجموعة البيانات."],
@@ -210,8 +289,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "فخ اختباري من ميد الطلاب (س4)",
-          "text": "جاء في الميد: «عند تنظيف البيانات نتعامل فقط مع القيم الشاذة (Outliers)» والإجابة **خطأ (False)**؛ لأن التنظيف يعالج 5 مشكلات: القيم المفقودة، والقيم الشاذة، وتوحيد الصيغة، والمكررات، والوحدات.",
+          "title": "Midterm Exam Trap (Male Midterm Q4)",
+          "text": "The midterm asked: \"When cleaning data, we only deal with outliers.\" The answer is **False**, because data cleaning addresses 5 issues: missing values, outliers, standardizing format, duplicates, and correct units.",
+          "ar": "جاء في الميد: «عند تنظيف البيانات نتعامل فقط مع القيم الشاذة (Outliers)» والإجابة **خطأ (False)**؛ لأن التنظيف يعالج 5 مشكلات: القيم المفقودة، والقيم الشاذة، وتوحيد الصيغة، والمكررات، والوحدات.",
           "src": [
             { "file": "datascience-f39", "page": 1 },
             { "file": "datascience-f39", "page": 2 }
@@ -219,18 +299,25 @@
         },
         {
           "type": "h",
-          "text": "الخطوة 4: تحليل البيانات (Data Analysis)"
+          "text": "Step 4: Data Analysis",
+          "ar": "الخطوة 4: تحليل البيانات (Data Analysis)"
         },
         {
           "type": "p",
-          "text": "تأتي بعد الجمع والتنظيف، وتتضمن استخدام **التقنيات الإحصائية وخوارزميات التعلم الآلي** لتحديد الأنماط والعلاقات بهدف استخلاص الرؤى وإجراء التنبؤات. ويعتمد اختيار التقنية على **نوع البيانات** و**أهداف التحليل المحددة**.",
+          "text": "Follows collection and cleaning, and involves using **statistical techniques and machine learning algorithms** to identify patterns and relationships in order to extract insights and make predictions. The choice of technique depends on the **type of data** and the **specific analysis goals**.",
+          "ar": "تأتي بعد الجمع والتنظيف، وتتضمن استخدام **التقنيات الإحصائية وخوارزميات التعلم الآلي** لتحديد الأنماط والعلاقات بهدف استخلاص الرؤى وإجراء التنبؤات. ويعتمد اختيار التقنية على **نوع البيانات** و**أهداف التحليل المحددة**.",
           "src": { "file": "datascience-f14", "page": 30 }
         },
         {
           "type": "table",
-          "caption": "أبرز تقنيات تحليل البيانات المذكورة في المحاضرة",
-          "headers": ["التقنية", "وظيفتها الأساسية"],
+          "caption": "Key Data Analysis Techniques Mentioned in the Lecture",
+          "headers": ["Technique", "Primary Function"],
           "rows": [
+            ["**Regression Analysis**", "A technique for predicting numerical outcomes based on variables."],
+            ["**Clustering**", "Grouping similar data points together **without predefined labels** (unsupervised learning)."],
+            ["**Decision Trees**", "An analysis and prediction technique that branches decisions based on features."]
+          ],
+          "rowsAr": [
             ["**تحليل الانحدار (Regression Analysis)**", "تقنية للتنبؤ بنتائج رقمية بناءً على متغيرات."],
             ["**التجميع / العنقَدة (Clustering)**", "تجميع نقاط البيانات المتشابهة في مجموعات **بدون تسميات محددة مسبقاً** (تعلّم غير موجَّه Unsupervised)."],
             ["**أشجار القرار (Decision Trees)**", "تقنية تحليل وتنبؤ تعتمد على تفريع القرارات بناءً على الخصائص."]
@@ -242,9 +329,11 @@
         },
         {
           "type": "example",
-          "title": "تصوير البيانات ورباعية أنسكوم (Anscombe's Quartet)",
-          "text": "يساعد تصوير البيانات (Data Visualization) على استكشاف الأنماط الكامنة التي يصعب رؤيتها من الإحصاءات الملخصة أو البيانات الخام وحدها، ويجب أن يكون مناسباً وواضحاً للجمهور المستهدف.",
-          "explain": "تُظهر **رباعية أنسكوم** أربع مجموعات بيانات متطابقة تماماً في الإحصاءات الملخصة (مثل المتوسط)، لكنها تبدو مختلفة تماماً عند تمثيلها بصرياً، مما يثبت أهمية التصوير البياني.",
+          "title": "Data Visualization and Anscombe's Quartet",
+          "text": "Data visualization helps uncover underlying patterns that are difficult to see from summary statistics or raw data alone, and should be appropriate and clear for the target audience.",
+          "ar": "يساعد تصوير البيانات (Data Visualization) على استكشاف الأنماط الكامنة التي يصعب رؤيتها من الإحصاءات الملخصة أو البيانات الخام وحدها، ويجب أن يكون مناسباً وواضحاً للجمهور المستهدف.",
+          "explain": "**Anscombe's Quartet** consists of four datasets with nearly identical summary statistics (such as mean) that look completely different when plotted visually—demonstrating the importance of data visualization.",
+          "explainAr": "تُظهر **رباعية أنسكوم** أربع مجموعات بيانات متطابقة تماماً في الإحصاءات الملخصة (مثل المتوسط)، لكنها تبدو مختلفة تماماً عند تمثيلها بصرياً، مما يثبت أهمية التصوير البياني.",
           "src": { "file": "datascience-f14", "page": 30 }
         }
       ],
@@ -254,10 +343,12 @@
           "type": "tf",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "يجب حذف جميع القيم الشاذة (Outliers) تلقائياً دون فحصها أثناء تنظيف البيانات.",
+          "q": "All outliers should be automatically deleted without examination during data cleaning.",
+          "qAr": "يجب حذف جميع القيم الشاذة (Outliers) تلقائياً دون فحصها أثناء تنظيف البيانات.",
           "answer": false,
-          "whyWrong": "تنص المحاضرة على ضرورة فحص كل قيمة شاذة بعناية ثم اتخاذ قرار بحذفها أو الإبقاء عليها.",
-          "explain": "العبارة خاطئة؛ لأن القيم الشاذة قد تحرف النتائج لكن يجب فحص كل منها بعناية لتحديد هل تُحذف أم يُحتفظ بها.",
+          "whyWrong": "The lecture states that each outlier must be examined carefully before deciding whether to remove or keep it.",
+          "explain": "False. While outliers can skew results, each one should be carefully inspected to decide whether to remove or retain it.",
+          "explainAr": "العبارة خاطئة؛ لأن القيم الشاذة قد تحرف النتائج لكن يجب فحص كل منها بعناية لتحديد هل تُحذف أم يُحتفظ بها.",
           "src": { "file": "datascience-f14", "page": 28 }
         },
         {
@@ -265,46 +356,62 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "أي تقنية تُستخدم لتجميع نقاط البيانات المتشابهة بدون تسميات محددة مسبقاً؟",
-          "options": ["التجميع (Clustering)", "تحليل الانحدار (Regression)", "التصنيف (Classification)", "توحيد الصيغة"],
+          "q": "Which technique is used to group similar data points together without predefined labels?",
+          "qAr": "أي تقنية تُستخدم لتجميع نقاط البيانات المتشابهة بدون تسميات محددة مسبقاً؟",
+          "options": ["Clustering", "Regression Analysis", "Classification", "Format Standardization"],
+          "optionsAr": ["التجميع (Clustering)", "تحليل الانحدار (Regression)", "التصنيف (Classification)", "توحيد الصيغة"],
           "answer": 0,
           "whyWrong": {
-            "1": "الانحدار للتنبؤ بنتائج رقمية.",
-            "2": "التصنيف تعلّم موجّه يتطلب تسميات مسبقة.",
-            "3": "توحيد الصيغة من خطوات تنظيف البيانات."
+            "1": "Regression predicts numerical outcomes.",
+            "2": "Classification is supervised learning requiring predefined labels.",
+            "3": "Format standardization is a data cleaning step."
           },
-          "explain": "التجميع (Clustering) تقنية تعلّم غير موجَّه تجمّع النقاط المتشابهة بدون تسميات محددة مسبقاً.",
+          "explain": "Clustering is an unsupervised learning technique that groups similar data points without predefined labels.",
+          "explainAr": "التجميع (Clustering) تقنية تعلّم غير موجَّه تجمّع النقاط المتشابهة بدون تسميات محددة مسبقاً.",
           "src": { "file": "datascience-f32", "page": 12 }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "الخطوات 5 و 6 و 7: بناء النموذج، النشر، والمراقبة",
+      "title": "Steps 5, 6 & 7: Model Building, Deployment, and Monitoring",
+      "ar": "الخطوات 5 و 6 و 7: بناء النموذج، النشر، والمراقبة",
       "blocks": [
         {
           "type": "h",
-          "text": "الخطوة 5: بناء النموذج (Model Building)"
+          "text": "Step 5: Model Building",
+          "ar": "الخطوة 5: بناء النموذج (Model Building)"
         },
         {
           "type": "p",
-          "text": "نستخدم البيانات المجموعة والنظيفة لإنشاء نموذج يُستخدم **لإجراء التنبؤات أو حل المشكلات**. وتشمل هذه الخطوة **اختيار الخوارزمية المناسبة** للمهمة و**ضبط معاملاتها (Tuning Parameters)** لتحقيق أفضل أداء ممكن. ثم ندرّب النموذج على جزء فرعي من البيانات ونقيّم أداءه على جزء فرعي آخر لضمان عدم وقوعه في **فرط التخصيص (Overfitting)** أو **ضعف التخصيص (Underfitting)**.",
+          "text": "Uses the collected and cleaned data to create a model for **making predictions or solving problems**. This step includes **selecting the appropriate algorithm** for the task and **tuning its parameters** to achieve the best possible performance. The model is then trained on one subset of the data and evaluated on another subset to ensure it is neither **overfitting** nor **underfitting**.",
+          "ar": "نستخدم البيانات المجموعة والنظيفة لإنشاء نموذج يُستخدم **لإجراء التنبؤات أو حل المشكلات**. وتشمل هذه الخطوة **اختيار الخوارزمية المناسبة** للمهمة و**ضبط معاملاتها (Tuning Parameters)** لتحقيق أفضل أداء ممكن. ثم ندرّب النموذج على جزء فرعي من البيانات ونقيّم أداءه على جزء فرعي آخر لضمان عدم وقوعه في **فرط التخصيص (Overfitting)** أو **ضعف التخصيص (Underfitting)**.",
           "src": { "file": "datascience-f14", "page": 32 }
         },
         {
           "type": "example",
-          "title": "مثال التنبؤ بأسعار المساكن (Housing Prices)",
-          "text": "إذا أردنا التنبؤ بأسعار المساكن بناءً على خصائص مثل **الموقع، المساحة، وعدد غرف النوم**.",
-          "explain": "نختار خوارزمية انحدار مثل **الانحدار الخطي (Linear Regression)** أو **أشجار القرار (Decision Trees)**، ثم ندرّب النموذج على جزء من البيانات ونقيّمه على جزء آخر للتأكد من عدم حدوث Overfitting أو Underfitting.",
+          "title": "Example: Predicting Housing Prices",
+          "text": "Suppose we want to predict housing prices based on features such as **location, size, and number of bedrooms**.",
+          "ar": "إذا أردنا التنبؤ بأسعار المساكن بناءً على خصائص مثل **الموقع، المساحة، وعدد غرف النوم**.",
+          "explain": "We choose a regression algorithm such as **Linear Regression** or **Decision Trees**, then train the model on one subset of the data and evaluate it on another subset to ensure there is no overfitting or underfitting.",
+          "explainAr": "نختار خوارزمية انحدار مثل **الانحدار الخطي (Linear Regression)** أو **أشجار القرار (Decision Trees)**، ثم ندرّب النموذج على جزء من البيانات ونقيّمه على جزء آخر للتأكد من عدم حدوث Overfitting أو Underfitting.",
           "src": { "file": "datascience-f14", "page": 32 }
         },
         {
           "type": "h",
-          "text": "الخطوة 6: نشر النموذج (Model Deployment)"
+          "text": "Step 6: Model Deployment",
+          "ar": "الخطوة 6: نشر النموذج (Model Deployment)"
         },
         {
           "type": "list",
           "items": [
+            "**Definition:** Making the model available for use in a **production** environment by integrating it into the existing system and ensuring it can handle real-world data.",
+            "**Testing & Monitoring:** The model must be thoroughly tested before deployment and its performance monitored once in use.",
+            "**Scalability:** A key consideration asking whether the model can handle large volumes of data and **traffic**.",
+            "**Security & Privacy:** Especially critical if the model will handle sensitive data.",
+            "**Update & Maintenance Plan:** Having a plan to update and maintain the model over time."
+          ],
+          "itemsAr": [
             "**التعريف:** جعل النموذج متاحاً للاستخدام في **بيئة الإنتاج (Production)** بدمجه في النظام القائم وضمان قدرته على التعامل مع بيانات العالم الحقيقي.",
             "**الاختبار والمراقبة:** يجب اختبار النموذج بدقة قبل نشره ومراقبة أدائه بعد بدء استخدامه.",
             "**قابلية التوسع (Scalability):** اعتبار أساسي يجيب عن سؤال: هل سيتمكن النموذج من التعامل مع كميات كبيرة من البيانات وحركة الاستخدام (Traffic)؟",
@@ -315,18 +422,21 @@
         },
         {
           "type": "h",
-          "text": "الخطوة 7: مراقبة النموذج (Model Monitoring)"
+          "text": "Step 7: Model Monitoring",
+          "ar": "الخطوة 7: مراقبة النموذج (Model Monitoring)"
         },
         {
           "type": "p",
-          "text": "بعد نشر النموذج، يجب مراقبة أدائه للتأكد من استمراره في تقديم نتائج دقيقة ومفيدة عبر **تتبع المقاييس الرئيسية (Key Metrics)** وتحديد أي مشكلات أو حالات شاذة (Anomalies). وتُعرف هذه الخطوة أيضاً باسم **التشغيل (Operationalization)**. ومن الأساليب الشائعة إعداد **تنبيهات آلية (Automated Alerts)** تُخطر المختصين عند تجاوز حدود/عتبات معينة (Thresholds) أو اكتشاف أنماط غير متوقعة، مما يتيح التدخل السريع واتخاذ الإجراءات التصحيحية لتقليل الأثر على المؤسسة.",
+          "text": "After deployment, the model's performance must be monitored to ensure it continues delivering accurate and useful results by **tracking key metrics** and identifying any issues or **anomalies**. This step is also known as **Operationalization**. A common approach is setting up **automated alerts** that notify relevant personnel when certain **thresholds** are exceeded or unexpected patterns are detected, enabling quick intervention and corrective action to minimize impact on the organization.",
+          "ar": "بعد نشر النموذج، يجب مراقبة أدائه للتأكد من استمراره في تقديم نتائج دقيقة ومفيدة عبر **تتبع المقاييس الرئيسية (Key Metrics)** وتحديد أي مشكلات أو حالات شاذة (Anomalies). وتُعرف هذه الخطوة أيضاً باسم **التشغيل (Operationalization)**. ومن الأساليب الشائعة إعداد **تنبيهات آلية (Automated Alerts)** تُخطر المختصين عند تجاوز حدود/عتبات معينة (Thresholds) أو اكتشاف أنماط غير متوقعة، مما يتيح التدخل السريع واتخاذ الإجراءات التصحيحية لتقليل الأثر على المؤسسة.",
           "src": { "file": "datascience-f14", "page": 36 }
         },
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقاط اختبارية من الميد والكويز",
-          "text": "احفظي جيداً: في ميد الطلاب (س14) «بناء النموذج يُستخدم لإنشاء تنبؤات أو حل مشكلات باستخدام البيانات». وفي الكويز يتكرر: الاسم الآخر لمراقبة النموذج هو **Operationalization**، والاعتبار الذي يسأل عن تحمل البيانات وحركة المرور الكبيرة هو **Scalability**.",
+          "title": "Midterm & Quiz Key Points",
+          "text": "Remember: Male Midterm (Q14) states that \"Model Building is used to make predictions or solve problems using data.\" Quizzes also frequently test that the alternative name for Model Monitoring is **Operationalization**, and the consideration addressing large volumes of data and traffic is **Scalability**.",
+          "ar": "احفظي جيداً: في ميد الطلاب (س14) «بناء النموذج يُستخدم لإنشاء تنبؤات أو حل مشكلات باستخدام البيانات». وفي الكويز يتكرر: الاسم الآخر لمراقبة النموذج هو **Operationalization**، والاعتبار الذي يسأل عن تحمل البيانات وحركة المرور الكبيرة هو **Scalability**.",
           "src": [
             { "file": "datascience-f39", "page": 4 },
             { "file": "datascience-f17", "page": 9 }
@@ -339,15 +449,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ما الاسم الآخر لخطوة مراقبة النموذج (Model Monitoring) حسب المحاضرة؟",
+          "q": "What is the alternative name for the Model Monitoring step according to the lecture?",
+          "qAr": "ما الاسم الآخر لخطوة مراقبة النموذج (Model Monitoring) حسب المحاضرة؟",
           "options": ["Operationalization", "Imputation", "Extraction", "Visualization"],
+          "optionsAr": ["Operationalization", "Imputation", "Extraction", "Visualization"],
           "answer": 0,
           "whyWrong": {
-            "1": "Imputation تعني تعويض القيم المفقودة في تنظيف البيانات.",
-            "2": "Extraction جزء من عملية ETL.",
-            "3": "Visualization تصوير البيانات في مرحلة التحليل."
+            "1": "Imputation means filling in missing values during data cleaning.",
+            "2": "Extraction is part of the ETL process.",
+            "3": "Visualization is used during data analysis."
           },
-          "explain": "ذكرت المحاضرة صراحةً أن خطوة مراقبة النموذج تُسمّى أيضاً التشغيل (Operationalization).",
+          "explain": "The lecture explicitly states that the Model Monitoring step is also referred to as Operationalization.",
+          "explainAr": "ذكرت المحاضرة صراحةً أن خطوة مراقبة النموذج تُسمّى أيضاً التشغيل (Operationalization).",
           "src": { "file": "datascience-f14", "page": 36 }
         },
         {
@@ -355,10 +468,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "اختبار النموذج بدقة غير ضروري قبل نشره في بيئة الإنتاج.",
+          "q": "Thoroughly testing a model is unnecessary before deploying it into production.",
+          "qAr": "اختبار النموذج بدقة غير ضروري قبل نشره في بيئة الإنتاج.",
           "answer": false,
-          "whyWrong": "تنص المحاضرة على أهمية اختبار النموذج بشكل شامل قبل نشره، ثم مراقبة أدائه بعد النشر.",
-          "explain": "العبارة خاطئة؛ يجب اختبار النموذج بدقة قبل النشر للتأكد من قدرته على التعامل مع بيانات العالم الحقيقي.",
+          "whyWrong": "The lecture emphasizes thoroughly testing the model before deployment and monitoring its performance afterward.",
+          "explain": "False. A model must be thoroughly tested before deployment to ensure it can handle real-world data.",
+          "explainAr": "العبارة خاطئة؛ يجب اختبار النموذج بدقة قبل النشر للتأكد من قدرته على التعامل مع بيانات العالم الحقيقي.",
           "src": { "file": "datascience-f14", "page": 34 }
         }
       ]
@@ -368,6 +483,14 @@
     {
       "type": "list",
       "items": [
+        "The **Data Science Life Cycle** is a series of interconnected steps for solving real-world problems with data and tools, where each step builds on the previous one.",
+        "The seven steps in order: **1. Problem Definition → 2. Data Collection → 3. Data Cleaning → 4. Data Analysis → 5. Model Building → 6. Model Deployment → 7. Model Monitoring**.",
+        "Collected data must be **accurate, complete, and unbiased**, and data cleaning addresses 5 issues and must be documented to reproduce results.",
+        "In **Data Analysis**, we use regression, clustering, decision trees, and data visualization (such as Anscombe's Quartet).",
+        "In **Model Building**, we train on one subset and evaluate on another to avoid **Overfitting** and **Underfitting**.",
+        "In **Model Deployment**, we consider thorough testing, **Scalability**, security & privacy, and a maintenance plan, followed by **Model Monitoring (Operationalization)** with automated alerts."
+      ],
+      "itemsAr": [
         "**دورة حياة علم البيانات** هي سلسلة من الخطوات المترابطة لحل المشكلات الواقعية بالبيانات والأدوات، وكل خطوة تُبنى على السابقة.",
         "الخطوات السبع بالترتيب: **1. تعريف المشكلة ← 2. جمع البيانات ← 3. تنظيف البيانات ← 4. تحليل البيانات ← 5. بناء النموذج ← 6. نشر النموذج ← 7. مراقبة النموذج**.",
         "البيانات المجموعة يجب أن تكون **دقيقة وكاملة وغير منحازة**، والتنظيف يعالج 5 مشكلات ويجب توثيقه لإعادة إنتاج النتائج.",
@@ -383,85 +506,100 @@
     {
       "type": "note",
       "variant": "tip",
-      "title": "أخطاء شائعة تجنبيها",
-      "text": "لا تظني أن عدد خطوات الدورة ثابت في كل المصادر، ولا تحذفي القيم الشاذة تلقائياً دون فحص، ولا تقيمي النموذج على بيانات التدريب نفسها، ولا تخلطي بين **التجميع (غير موجّه بدون تسميات)** و**التصنيف (موجّه بتسميات)**.",
+      "title": "Common Pitfalls to Avoid",
+      "text": "Do not assume the number of life cycle steps is fixed across all sources, do not automatically delete outliers without examining them, do not evaluate a model on the same training data, and do not confuse **Clustering (unsupervised, no labels)** with **Classification (supervised, with labels)**.",
+      "ar": "لا تظني أن عدد خطوات الدورة ثابت في كل المصادر، ولا تحذفي القيم الشاذة تلقائياً دون فحص، ولا تقيمي النموذج على بيانات التدريب نفسها، ولا تخلطي بين **التجميع (غير موجّه بدون تسميات)** و**التصنيف (موجّه بتسميات)**.",
       "src": { "file": "datascience-f32", "page": 15 }
     }
   ],
   "glossary": [
     {
-      "term": "دورة حياة علم البيانات (Data Science Life Cycle)",
-      "def": "عملية متسلسلة من الخطوات يستخدمها علماء البيانات لحل المشكلات الواقعية بالبيانات والأدوات المتنوعة.",
+      "term": "Data Science Life Cycle",
+      "def": "A sequential process of steps used by data scientists to solve real-world problems using data and various tools.",
+      "ar": "دورة حياة علم البيانات (Data Science Life Cycle): عملية متسلسلة من الخطوات يستخدمها علماء البيانات لحل المشكلات الواقعية بالبيانات والأدوات المتنوعة.",
       "src": { "file": "datascience-f14", "page": 22 }
     },
     {
-      "term": "تنظيف البيانات (Data Cleaning)",
-      "def": "تحديد وتصحيح الأخطاء والتناقضات في البيانات مثل القيم المفقودة والشاذة والمكررات.",
+      "term": "Data Cleaning",
+      "def": "Identifying and correcting errors and inconsistencies in data, such as missing values, outliers, and duplicates.",
+      "ar": "تنظيف البيانات (Data Cleaning): تحديد وتصحيح الأخطاء والتناقضات في البيانات مثل القيم المفقودة والشاذة والمكررات.",
       "src": { "file": "datascience-f14", "page": 28 }
     },
     {
-      "term": "القيم الشاذة (Outliers)",
-      "def": "نقاط بيانات غير عادية تختلف كثيراً عن بقية البيانات وقد تُحرّف نتائج التحليل.",
+      "term": "Outliers",
+      "def": "Unusual data points that differ significantly from the rest of the data and can skew analysis results.",
+      "ar": "القيم الشاذة (Outliers): نقاط بيانات غير عادية تختلف كثيراً عن بقية البيانات وقد تُحرّف نتائج التحليل.",
       "src": [
         { "file": "datascience-f14", "page": 28 },
         { "file": "datascience-f32", "page": 12 }
       ]
     },
     {
-      "term": "تحليل الانحدار (Regression Analysis)",
-      "def": "تقنية تحليل بيانات تُستخدم للتنبؤ بنتائج رقمية بناءً على متغيرات (مثل توقع أسعار المساكن).",
+      "term": "Regression Analysis",
+      "def": "A data analysis technique used to predict numerical outcomes based on variables (e.g., predicting housing prices).",
+      "ar": "تحليل الانحدار (Regression Analysis): تقنية تحليل بيانات تُستخدم للتنبؤ بنتائج رقمية بناءً على متغيرات (مثل توقع أسعار المساكن).",
       "src": [
         { "file": "datascience-f14", "page": 30 },
         { "file": "datascience-f32", "page": 12 }
       ]
     },
     {
-      "term": "التجميع / العنقَدة (Clustering)",
-      "def": "تقنية تعلّم غير موجّه لتجميع نقاط البيانات المتشابهة معاً بدون تسميات محددة مسبقاً.",
+      "term": "Clustering",
+      "def": "An unsupervised learning technique that groups similar data points together without predefined labels.",
+      "ar": "التجميع / العنقَدة (Clustering): تقنية تعلّم غير موجّه لتجميع نقاط البيانات المتشابهة معاً بدون تسميات محددة مسبقاً.",
       "src": { "file": "datascience-f32", "page": 12 }
     },
     {
-      "term": "نشر النموذج (Model Deployment)",
-      "def": "عملية إتاحة النموذج المدرَّب للاستخدام في بيئة الإنتاج ودمجه في النظام القائم.",
+      "term": "Model Deployment",
+      "def": "The process of making a trained model available for use in a production environment and integrating it into an existing system.",
+      "ar": "نشر النموذج (Model Deployment): عملية إتاحة النموذج المدرَّب للاستخدام في بيئة الإنتاج ودمجه في النظام القائم.",
       "src": { "file": "datascience-f14", "page": 34 }
     },
     {
-      "term": "قابلية التوسع (Scalability)",
-      "def": "قدرة النظام أو النموذج على التعامل مع كميات متزايدة من البيانات وحركة الاستخدام.",
+      "term": "Scalability",
+      "def": "The ability of a system or model to handle growing volumes of data and traffic.",
+      "ar": "قابلية التوسع (Scalability): قدرة النظام أو النموذج على التعامل مع كميات متزايدة من البيانات وحركة الاستخدام.",
       "src": [
         { "file": "datascience-f14", "page": 34 },
         { "file": "datascience-f32", "page": 12 }
       ]
     },
     {
-      "term": "مراقبة النموذج / التشغيل (Model Monitoring / Operationalization)",
-      "def": "متابعة أداء النموذج بعد نشره عبر تتبع المقاييس الرئيسية والتنبيهات الآلية لضمان بقائه دقيقاً ومفيداً.",
+      "term": "Model Monitoring / Operationalization",
+      "def": "Tracking a deployed model's performance via key metrics and automated alerts to ensure it remains accurate and useful.",
+      "ar": "مراقبة النموذج / التشغيل (Model Monitoring / Operationalization): متابعة أداء النموذج بعد نشره عبر تتبع المقاييس الرئيسية والتنبيهات الآلية لضمان بقائه دقيقاً ومفيداً.",
       "src": { "file": "datascience-f14", "page": 36 }
     }
   ],
   "dontForget": [
     {
-      "text": "الخطوة الأولى والحاسمة في دورة حياة علم البيانات هي **تعريف المشكلة (Problem Definition)** لمعالجة السبب الجذري.",
+      "text": "The first and most crucial step in the data science life cycle is **Problem Definition** to address the root cause.",
+      "ar": "الخطوة الأولى والحاسمة في دورة حياة علم البيانات هي **تعريف المشكلة (Problem Definition)** لمعالجة السبب الجذري.",
       "src": { "file": "datascience-f14", "page": 24 }
     },
     {
-      "text": "يجب أن تكون البيانات المجموعة **دقيقة (Accurate)**، **كاملة (Complete)**، و**غير منحازة (Unbiased)**.",
+      "text": "Collected data must be **Accurate**, **Complete**, and **Unbiased**.",
+      "ar": "يجب أن تكون البيانات المجموعة **دقيقة (Accurate)**، **كاملة (Complete)**، و**غير منحازة (Unbiased)**.",
       "src": { "file": "datascience-f14", "page": 26 }
     },
     {
-      "text": "تنظيف البيانات يعالج 5 مشكلات: **القيم المفقودة، القيم الشاذة، توحيد الصيغة، المكررات، والوحدات الصحيحة** — ويجب توثيق كل خطواته.",
+      "text": "Data cleaning addresses 5 issues: **missing values, outliers, standardizing format, duplicates, and correct units**—and all steps must be documented.",
+      "ar": "تنظيف البيانات يعالج 5 مشكلات: **القيم المفقودة، القيم الشاذة، توحيد الصيغة، المكررات، والوحدات الصحيحة** — ويجب توثيق كل خطواته.",
       "src": { "file": "datascience-f14", "page": 28 }
     },
     {
-      "text": "نُدرّب النموذج على جزء من البيانات ونُقيّمه على جزء آخر لضمان عدم حدوث **Overfitting** أو **Underfitting**.",
+      "text": "Train the model on one subset of data and evaluate it on another subset to prevent **Overfitting** or **Underfitting**.",
+      "ar": "نُدرّب النموذج على جزء من البيانات ونُقيّمه على جزء آخر لضمان عدم حدوث **Overfitting** أو **Underfitting**.",
       "src": { "file": "datascience-f14", "page": 32 }
     },
     {
-      "text": "عند **نشر النموذج** يجب مراعاة الاختبار الشامل، و**قابلية التوسع (Scalability)**، والأمان والخصوصية، وخطة الصيانة.",
+      "text": "During **Model Deployment**, consider thorough testing, **Scalability**, security & privacy, and a maintenance plan.",
+      "ar": "عند **نشر النموذج** يجب مراعاة الاختبار الشامل، و**قابلية التوسع (Scalability)**، والأمان والخصوصية، وخطة الصيانة.",
       "src": { "file": "datascience-f14", "page": 34 }
     },
     {
-      "text": "تُسمّى **مراقبة النموذج** أيضاً **التشغيل (Operationalization)**، ومن أبرز أساليبها إعداد **تنبيهات آلية** عند تجاوز العتبات.",
+      "text": "**Model Monitoring** is also called **Operationalization**, and a key technique is setting up **automated alerts** when thresholds are exceeded.",
+      "ar": "تُسمّى **مراقبة النموذج** أيضاً **التشغيل (Operationalization)**، ومن أبرز أساليبها إعداد **تنبيهات آلية** عند تجاوز العتبات.",
       "src": { "file": "datascience-f14", "page": 36 }
     }
   ],
@@ -472,15 +610,18 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "ما هي الخطوة الأولى في دورة حياة علم البيانات؟",
-      "options": ["تعريف المشكلة (Problem Definition)", "جمع البيانات (Data Collection)", "بناء النموذج (Model Building)", "جميع ما سبق"],
+      "q": "What is the first step in the data science life cycle?",
+      "qAr": "ما هي الخطوة الأولى في دورة حياة علم البيانات؟",
+      "options": ["Problem Definition", "Data Collection", "Model Building", "All of the above"],
+      "optionsAr": ["تعريف المشكلة (Problem Definition)", "جمع البيانات (Data Collection)", "بناء النموذج (Model Building)", "جميع ما سبق"],
       "answer": 0,
       "whyWrong": {
-        "1": "جمع البيانات هو الخطوة الثانية بعد تعريف المشكلة.",
-        "2": "بناء النموذج هو الخطوة الخامسة.",
-        "3": "الخطوة الأولى خطوة واحدة محددة هي تعريف المشكلة."
+        "1": "Data Collection is the second step, after Problem Definition.",
+        "2": "Model Building is the fifth step.",
+        "3": "The first step is specifically Problem Definition."
       },
-      "explain": "تبدأ دورة حياة علم البيانات بتعريف المشكلة كخطوة أولى وحاسمة لتحديد ما يجب حله ومعالجة سببه الجذري.",
+      "explain": "The data science life cycle starts with Problem Definition as the first and most crucial step to identify what must be solved and address its root cause.",
+      "explainAr": "تبدأ دورة حياة علم البيانات بتعريف المشكلة كخطوة أولى وحاسمة لتحديد ما يجب حله ومعالجة سببه الجذري.",
       "src": { "file": "datascience-f39", "page": 4 }
     },
     {
@@ -489,8 +630,15 @@
       "difficulty": 1,
       "skill": "understanding",
       "origin": "exam",
-      "q": "في علم البيانات، يُستخدم «بناء النموذج (Model Building)» من أجل:",
+      "q": "In data science, Model Building is used to:",
+      "qAr": "في علم البيانات، يُستخدم «بناء النموذج (Model Building)» من أجل:",
       "options": [
+        "Build houses",
+        "Write emails",
+        "Make predictions or solve problems using data",
+        "All of the above"
+      ],
+      "optionsAr": [
         "بناء المنازل",
         "كتابة رسائل البريد الإلكتروني",
         "إنشاء التنبؤات أو حل المشكلات باستخدام البيانات",
@@ -498,11 +646,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "بناء المنازل ليس له علاقة بعلم البيانات.",
-        "1": "كتابة البريد الإلكتروني ليست هدف بناء النموذج.",
-        "3": "الخياران الأول والثاني غير صحيحين."
+        "0": "Building houses is unrelated to data science.",
+        "1": "Writing emails is not the purpose of model building.",
+        "3": "The first two options are incorrect."
       },
-      "explain": "في خطوة بناء النموذج نستخدم البيانات المجموعة والنظيفة لإنشاء نموذج يُستخدم لإجراء التنبؤات أو حل المشكلات.",
+      "explain": "In the Model Building step, collected and cleaned data is used to create a model for making predictions or solving problems.",
+      "explainAr": "في خطوة بناء النموذج نستخدم البيانات المجموعة والنظيفة لإنشاء نموذج يُستخدم لإجراء التنبؤات أو حل المشكلات.",
       "src": { "file": "datascience-f39", "page": 4 }
     },
     {
@@ -511,8 +660,15 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "لماذا نقوم بتدريب النموذج على جزء فرعي من البيانات وتقييم أدائه على جزء فرعي آخر؟",
+      "q": "Why do we train a model on one subset of the data and evaluate its performance on another subset?",
+      "qAr": "لماذا نقوم بتدريب النموذج على جزء فرعي من البيانات وتقييم أدائه على جزء فرعي آخر؟",
       "options": [
+        "To speed up training only",
+        "To delete missing values",
+        "To ensure the model is neither overfitting nor underfitting",
+        "To collect additional data"
+      ],
+      "optionsAr": [
         "لتسريع التدريب فقط",
         "لحذف القيم المفقودة",
         "لضمان عدم وقوع النموذج في فرط التخصيص (Overfitting) أو ضعف التخصيص (Underfitting)",
@@ -520,11 +676,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "الغرض هو جودة التعميم وليس مجرد السرعة.",
-        "1": "القيم المفقودة تُعالج في خطوة تنظيف البيانات.",
-        "3": "جمع البيانات يتم في الخطوة الثانية."
+        "0": "The purpose is generalization quality, not merely speed.",
+        "1": "Missing values are handled during data cleaning.",
+        "3": "Data collection occurs in Step 2."
       },
-      "explain": "تقسيم البيانات للتدريب والتقييم يضمن قدرة النموذج على التعميم وعدم معاناته من Overfitting أو Underfitting.",
+      "explain": "Splitting data into training and evaluation subsets ensures the model generalizes well and avoids overfitting or underfitting.",
+      "explainAr": "تقسيم البيانات للتدريب والتقييم يضمن قدرة النموذج على التعميم وعدم معاناته من Overfitting أو Underfitting.",
       "src": { "file": "datascience-f17", "page": 9 }
     },
     {
@@ -533,15 +690,18 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "أي اعتبار أساسي عند نشر النموذج يجيب عن سؤال: «هل سيتحمل النموذج كميات كبيرة من البيانات وحركة الاستخدام؟»",
-      "options": ["قابلية التوسع (Scalability)", "التعويض (Imputation)", "التجميع (Clustering)", "خبرة المجال (Domain Expertise)"],
+      "q": "Which key consideration during Model Deployment answers the question: \"Will the model be able to handle large volumes of data and traffic?\"",
+      "qAr": "أي اعتبار أساسي عند نشر النموذج يجيب عن سؤال: «هل سيتحمل النموذج كميات كبيرة من البيانات وحركة الاستخدام؟»",
+      "options": ["Scalability", "Imputation", "Clustering", "Domain Expertise"],
+      "optionsAr": ["قابلية التوسع (Scalability)", "التعويض (Imputation)", "التجميع (Clustering)", "خبرة المجال (Domain Expertise)"],
       "answer": 0,
       "whyWrong": {
-        "1": "Imputation لتعويض القيم المفقودة في التنظيف.",
-        "2": "Clustering تقنية تحليل بيانات.",
-        "3": "خبرة المجال من عناصر علم البيانات."
+        "1": "Imputation fills in missing values during data cleaning.",
+        "2": "Clustering is a data analysis technique.",
+        "3": "Domain expertise is one of the pillars of data science."
       },
-      "explain": "قابلية التوسع (Scalability) هي قدرة النموذج والنظام على التعامل مع كميات كبيرة من البيانات وحركة الاستخدام.",
+      "explain": "Scalability is the ability of a model and system to handle large volumes of data and traffic.",
+      "explainAr": "قابلية التوسع (Scalability) هي قدرة النموذج والنظام على التعامل مع كميات كبيرة من البيانات وحركة الاستخدام.",
       "src": { "file": "datascience-f17", "page": 9 }
     },
     {
@@ -550,10 +710,12 @@
       "difficulty": 1,
       "skill": "understanding",
       "origin": "exam",
-      "q": "عند تنظيف البيانات، نتعامل فقط مع القيم الشاذة (Outliers).",
+      "q": "When cleaning data, we only deal with outliers.",
+      "qAr": "عند تنظيف البيانات، نتعامل فقط مع القيم الشاذة (Outliers).",
       "answer": false,
-      "whyWrong": "تنظيف البيانات يتعامل أيضاً مع القيم المفقودة وتوحيد الصيغة والمكررات والوحدات الصحيحة.",
-      "explain": "العبارة خاطئة؛ إذ يشمل تنظيف البيانات 5 مشكلات شائعة وليست القيم الشاذة وحدها.",
+      "whyWrong": "Data cleaning also handles missing values, format standardization, duplicates, and correct units.",
+      "explain": "False. Data cleaning addresses 5 common issues, not outliers alone.",
+      "explainAr": "العبارة خاطئة؛ إذ يشمل تنظيف البيانات 5 مشكلات شائعة وليست القيم الشاذة وحدها.",
       "src": { "file": "datascience-f39", "page": 1 }
     },
     {
@@ -562,10 +724,12 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "يُظهر المخطط الدائري لدورة حياة علم البيانات في الشرائح خطوة «مراقبة النموذج (Model Monitoring)» كإحدى خطواته المرسومة.",
+      "q": "The circular Data Science Life Cycle diagram in the slides depicts the \"Model Monitoring\" step as one of its drawn stages.",
+      "qAr": "يُظهر المخطط الدائري لدورة حياة علم البيانات في الشرائح خطوة «مراقبة النموذج (Model Monitoring)» كإحدى خطواته المرسومة.",
       "answer": false,
-      "whyWrong": "المخطط الدائري يحتوي على 6 خطوات تنتهي بنشر النموذج، بينما شُرحت مراقبة النموذج كخطوة سابعة في النص.",
-      "explain": "العبارة خاطئة؛ فالمخطط الدائري يرسم 6 خطوات فقط تنتهي بـ Model Deployment.",
+      "whyWrong": "The circular diagram shows 6 steps ending with Model Deployment, while Model Monitoring is explained as the 7th step in the text.",
+      "explain": "False. The circular diagram depicts only 6 steps ending with Model Deployment.",
+      "explainAr": "العبارة خاطئة؛ فالمخطط الدائري يرسم 6 خطوات فقط تنتهي بـ Model Deployment.",
       "src": { "file": "datascience-f17", "page": 9 }
     },
     {
@@ -574,10 +738,12 @@
       "difficulty": 1,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "يساعد تصوير البيانات (Data Visualization) على اكتشاف أنماط كامنة قد يصعب رؤيتها من الإحصاءات الملخصة وحدها.",
+      "q": "Data visualization helps uncover underlying patterns that may be difficult to see from summary statistics alone.",
+      "qAr": "يساعد تصوير البيانات (Data Visualization) على اكتشاف أنماط كامنة قد يصعب رؤيتها من الإحصاءات الملخصة وحدها.",
       "answer": true,
-      "whyWrong": "رباعية أنسكوم تثبت أن مجموعات بيانات لها نفس الإحصاءات الملخصة قد تبدو مختلفة تماماً عند تصويرها.",
-      "explain": "العبارة صحيحة؛ فالتصوير البياني يكشف الأنماط الكامنة التي لا تظهر من الإحصاءات الملخصة أو البيانات الخام وحدها.",
+      "whyWrong": "Anscombe's Quartet proves that datasets with identical summary statistics can look completely different when visualized.",
+      "explain": "True. Data visualization reveals hidden patterns that do not appear in summary statistics or raw data alone.",
+      "explainAr": "العبارة صحيحة؛ فالتصوير البياني يكشف الأنماط الكامنة التي لا تظهر من الإحصاءات الملخصة أو البيانات الخام وحدها.",
       "src": { "file": "datascience-f17", "page": 10 }
     },
     {
@@ -586,9 +752,11 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تُعرف الخطوة السابعة (مراقبة النموذج - Model Monitoring) أيضاً باسم ____.",
-      "answers": ["Operationalization", "التشغيل", "عملية التشغيل"],
-      "explain": "تُسمّى خطوة مراقبة النموذج أيضاً Operationalization أي التشغيل.",
+      "q": "The seventh step (Model Monitoring) is also known as ____.",
+      "qAr": "تُعرف الخطوة السابعة (مراقبة النموذج - Model Monitoring) أيضاً باسم ____.",
+      "answers": ["Operationalization", "Operationalisation"],
+      "explain": "The Model Monitoring step is also called Operationalization.",
+      "explainAr": "تُسمّى خطوة مراقبة النموذج أيضاً Operationalization أي التشغيل.",
       "src": { "file": "datascience-f17", "page": 9 }
     },
     {
@@ -597,9 +765,11 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "لضمان عدم حدوث مشكلات في التحليل، يجب أن تكون البيانات المجموعة دقيقة، وكاملة، و____.",
-      "answers": ["غير منحازة", "غير متحيزة", "unbiased"],
-      "explain": "الشروط الثلاثة للبيانات المجموعة هي أن تكون دقيقة (Accurate) وكاملة (Complete) وغير منحازة (Unbiased).",
+      "q": "To avoid problems during analysis, collected data must be accurate, complete, and ____.",
+      "qAr": "لضمان عدم حدوث مشكلات في التحليل، يجب أن تكون البيانات المجموعة دقيقة، وكاملة، و____.",
+      "answers": ["unbiased", "Unbiased"],
+      "explain": "The three requirements for collected data are that it must be accurate, complete, and unbiased.",
+      "explainAr": "الشروط الثلاثة للبيانات المجموعة هي أن تكون دقيقة (Accurate) وكاملة (Complete) وغير منحازة (Unbiased).",
       "src": { "file": "datascience-f17", "page": 8 }
     },
     {
@@ -607,14 +777,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "طابق بين الخطوة في دورة حياة علم البيانات والنشاط الرئيسي فيها:",
+      "q": "Match each stage of the data science life cycle with its primary activity:",
+      "qAr": "طابق بين الخطوة في دورة حياة علم البيانات والنشاط الرئيسي فيها:",
       "pairs": [
-        { "left": "تنظيف البيانات (Data Cleaning)", "right": "معالجة القيم المفقودة والشاذة وتوحيد الصيغة والمكررات" },
-        { "left": "تحليل البيانات (Data Analysis)", "right": "استخدام الانحدار والتجميع وأشجار القرار وتصوير البيانات" },
-        { "left": "نشر النموذج (Model Deployment)", "right": "دمج النموذج في بيئة الإنتاج ومراعاة قابلية التوسع والأمان" },
-        { "left": "مراقبة النموذج (Model Monitoring)", "right": "تتبع المقاييس الرئيسية وإعداد تنبيهات آلية عند تجاوز العتبات" }
+        { "left": "Data Cleaning", "right": "Handling missing values, outliers, format standardization, and duplicates" },
+        { "left": "Data Analysis", "right": "Using regression, clustering, decision trees, and data visualization" },
+        { "left": "Model Deployment", "right": "Integrating the model into production while considering scalability and security" },
+        { "left": "Model Monitoring", "right": "Tracking key metrics and setting up automated alerts when thresholds are exceeded" }
       ],
-      "explain": "توضح هذه المطابقة المهام الأساسية لكل مرحلة من المراحل الختامية في دورة حياة علم البيانات.",
+      "explain": "This matching summarizes the core tasks of the later stages of the data science life cycle.",
+      "explainAr": "توضح هذه المطابقة المهام الأساسية لكل مرحلة من المراحل الختامية في دورة حياة علم البيانات.",
       "src": [
         { "file": "datascience-f14", "page": 28 },
         { "file": "datascience-f14", "page": 34 },
@@ -626,14 +798,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "recall",
-      "q": "طابق بين مشكلة تنظيف البيانات أو المصطلح والحل أو المعنى المناسب:",
+      "q": "Match each data cleaning issue or concept with its appropriate solution or meaning:",
+      "qAr": "طابق بين مشكلة تنظيف البيانات أو المصطلح والحل أو المعنى المناسب:",
       "pairs": [
-        { "left": "القيم المفقودة (Missing Values)", "right": "حذف الصفوف أو تعويض القيم بطرق مناسبة (Imputing)" },
-        { "left": "القيم الشاذة (Outliers)", "right": "فحص كل قيمة بعناية لتقرير حذفها أو الإبقاء عليها" },
-        { "left": "توثيق خطوات التنظيف", "right": "تمكين الآخرين من إعادة إنتاج النتائج وفهم التحويلات" },
-        { "left": "رباعية أنسكوم (Anscombe's Quartet)", "right": "أربع مجموعات متطابقة إحصائياً ومختلفة عند التصوير البياني" }
+        { "left": "Missing Values", "right": "Removing rows or imputing values using appropriate methods" },
+        { "left": "Outliers", "right": "Examining each value carefully to decide whether to remove or keep it" },
+        { "left": "Documenting cleaning steps", "right": "Enabling others to reproduce results and understand data transformations" },
+        { "left": "Anscombe's Quartet", "right": "Four statistically identical datasets that look different when visualized" }
       ],
-      "explain": "تلخص هذه المطابقة أهم مفاهيم مرحلتي التنظيف والتحليل في المحاضرة الثالثة.",
+      "explain": "This matching summarizes key concepts from the Data Cleaning and Data Analysis stages in Lecture 3.",
+      "explainAr": "تلخص هذه المطابقة أهم مفاهيم مرحلتي التنظيف والتحليل في المحاضرة الثالثة.",
       "src": [
         { "file": "datascience-f14", "page": 28 },
         { "file": "datascience-f14", "page": 30 }
@@ -645,16 +819,18 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "رتّب الخطوات الست الأولى في دورة حياة علم البيانات بالترتيب الصحيح:",
+      "q": "Arrange the first six steps of the data science life cycle in the correct order:",
+      "qAr": "رتّب الخطوات الست الأولى في دورة حياة علم البيانات بالترتيب الصحيح:",
       "items": [
-        "تعريف المشكلة (Problem Definition)",
-        "جمع البيانات (Data Collection)",
-        "تنظيف البيانات (Data Cleaning)",
-        "تحليل البيانات (Data Analysis)",
-        "بناء النموذج (Model Building)",
-        "نشر النموذج (Model Deployment)"
+        "Problem Definition",
+        "Data Collection",
+        "Data Cleaning",
+        "Data Analysis",
+        "Model Building",
+        "Model Deployment"
       ],
-      "explain": "تتبع الدورة هذا الترتيب المنطقي حيث تُبنى كل خطوة على ما قبلها، وتليها الخطوة السابعة وهي مراقبة النموذج.",
+      "explain": "The life cycle follows this logical sequence where each step builds on the previous one, followed by Step 7: Model Monitoring.",
+      "explainAr": "تتبع الدورة هذا الترتيب المنطقي حيث تُبنى كل خطوة على ما قبلها، وتليها الخطوة السابعة وهي مراقبة النموذج.",
       "src": { "file": "datascience-f14", "page": 24 }
     },
     {
@@ -663,10 +839,13 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "لماذا من المهم توثيق جميع الخطوات المتَّخذة أثناء عملية تنظيف البيانات؟",
-      "answer": "حتى يتمكن الآخرون من إعادة إنتاج النتائج (Reproduce Results) وفهم كيفية تحويل البيانات.",
-      "keywords": ["إعادة إنتاج", "النتائج", "تحويل البيانات", "reproduce"],
-      "explain": "التوثيق يضمن الشفافية وإمكانية تكرار العمل والتحقق منه من قِبل أعضاء الفريق الآخرين.",
+      "q": "Why is it important to document all steps taken during the data cleaning process?",
+      "qAr": "لماذا من المهم توثيق جميع الخطوات المتَّخذة أثناء عملية تنظيف البيانات؟",
+      "answer": "So that others can reproduce the results and understand how the data has been transformed.",
+      "answerAr": "حتى يتمكن الآخرون من إعادة إنتاج النتائج (Reproduce Results) وفهم كيفية تحويل البيانات.",
+      "keywords": ["reproduce", "results", "transformed", "data transformation"],
+      "explain": "Documentation ensures transparency and allows other team members to replicate and verify the work.",
+      "explainAr": "التوثيق يضمن الشفافية وإمكانية تكرار العمل والتحقق منه من قِبل أعضاء الفريق الآخرين.",
       "src": { "file": "datascience-f14", "page": 28 }
     },
     {
@@ -675,10 +854,13 @@
       "difficulty": 3,
       "skill": "applied",
       "origin": "quiz",
-      "q": "ما الأسلوب الشائع لمراقبة النموذج بعد نشره، وما الفائدة منه للمؤسسة؟",
-      "answer": "إعداد تنبيهات آلية (Automated Alerts) تُبلغ الموظفين المعنيين عند تجاوز حدود/عتبات معينة أو اكتشاف أنماط غير متوقعة، مما يتيح التدخل السريع واتخاذ الإجراءات التصحيحية وتقليل أثر أي مشكلات على المؤسسة.",
-      "keywords": ["تنبيهات آلية", "عتبات", "حدود", "التدخل السريع", "إجراءات تصحيحية", "automated alerts"],
-      "explain": "التنبيهات الآلية جزء أساسي من مرحلة التشغيل والمراقبة لضمان استمرار دقة النموذج والحد من الأضرار.",
+      "q": "What is a common approach to monitoring a model after deployment, and how does it benefit the organization?",
+      "qAr": "ما الأسلوب الشائع لمراقبة النموذج بعد نشره، وما الفائدة منه للمؤسسة؟",
+      "answer": "Setting up automated alerts that notify relevant personnel when certain thresholds are exceeded or unexpected patterns are detected, enabling quick intervention and corrective action to minimize any negative impact on the organization.",
+      "answerAr": "إعداد تنبيهات آلية (Automated Alerts) تُبلغ الموظفين المعنيين عند تجاوز حدود/عتبات معينة أو اكتشاف أنماط غير متوقعة، مما يتيح التدخل السريع واتخاذ الإجراءات التصحيحية وتقليل أثر أي مشكلات على المؤسسة.",
+      "keywords": ["automated alerts", "thresholds", "unexpected patterns", "intervention", "corrective action"],
+      "explain": "Automated alerts are a key part of Operationalization and monitoring to maintain model accuracy and limit potential damage.",
+      "explainAr": "التنبيهات الآلية جزء أساسي من مرحلة التشغيل والمراقبة لضمان استمرار دقة النموذج والحد من الأضرار.",
       "src": { "file": "datascience-f14", "page": 36 }
     }
   ]

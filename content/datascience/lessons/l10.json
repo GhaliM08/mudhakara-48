@@ -1,11 +1,13 @@
 {
   "id": "l10",
   "subjectId": "datascience",
-  "title": "منصات علم البيانات - الجزء 1 - المحاضرة 10",
+  "title": "Lecture 10: Platforms for Data Science — Part 1",
+  "ar": "منصات علم البيانات - الجزء 1 - المحاضرة 10",
   "intro": [
     {
       "type": "p",
-      "text": "علم البيانات مجال متسارع يتطلب **منصة قوية (Robust Platform)** قادرة على دعم احتياجاته المتنوعة. تمكّن **منصة علم البيانات (Data Science Platform)** المؤسسات من **إدارة (Manage)** بياناتها و**تحليلها (Analyze)** و**تصويرها بيانيًا (Visualize)** بطريقة أكثر كفاءة وفعالية.",
+      "text": "Data science is a rapidly growing field that requires a **robust platform** capable of supporting its diverse needs. A **Data Science Platform** enables organizations to **manage**, **analyze**, and **visualize** their data more efficiently and effectively.",
+      "ar": "علم البيانات مجال متسارع يتطلب **منصة قوية (Robust Platform)** قادرة على دعم احتياجاته المتنوعة. تمكّن **منصة علم البيانات (Data Science Platform)** المؤسسات من **إدارة (Manage)** بياناتها و**تحليلها (Analyze)** و**تصويرها بيانيًا (Visualize)** بطريقة أكثر كفاءة وفعالية.",
       "src": [
         { "file": "datascience-f05", "page": 5 },
         { "file": "datascience-f26", "page": 1 }
@@ -13,7 +15,8 @@
     },
     {
       "type": "p",
-      "text": "مع تزايد تعقيد البيانات وحجمها، أصبح من الضروري توفر منصة قادرة على التعامل مع **البيانات الضخمة (Big Data)** وتقديم إمكانيات تحليل متقدمة. يتناول هذا الجزء الأول من منصات علم البيانات أداتين رئيسيتين هما لغة **بايثون (Python)** ومكتباتها الأساسية، ولغة **R** ومكتباتها الأساسية.",
+      "text": "With the increasing complexity and volume of data, it has become essential to have a platform capable of handling **Big Data** and providing advanced analytics capabilities. This first part on Data Science Platforms covers two primary tools: **Python** and its core libraries, and **R** and its core libraries.",
+      "ar": "مع تزايد تعقيد البيانات وحجمها، أصبح من الضروري توفر منصة قادرة على التعامل مع **البيانات الضخمة (Big Data)** وتقديم إمكانيات تحليل متقدمة. يتناول هذا الجزء الأول من منصات علم البيانات أداتين رئيسيتين هما لغة **بايثون (Python)** ومكتباتها الأساسية، ولغة **R** ومكتباتها الأساسية.",
       "src": [
         { "file": "datascience-f05", "page": 3 },
         { "file": "datascience-f05", "page": 5 }
@@ -23,12 +26,14 @@
   "sections": [
     {
       "id": "s1",
-      "title": "مفهوم منصات علم البيانات ومكوناتها",
+      "title": "Concept and Components of Data Science Platforms",
+      "ar": "مفهوم منصات علم البيانات ومكوناتها",
       "blocks": [
         {
           "type": "def",
-          "term": "منصة علم البيانات (Data Science Platform)",
-          "text": "أداة تمكّن المؤسسات من **إدارة (Manage)** و**تحليل (Analyze)** و**تصوير (Visualize)** بياناتها بطريقة أكثر كفاءة وفعالية، مع القدرة على التعامل مع البيانات الضخمة وتوفير إمكانيات تحليل متقدمة.",
+          "term": "Data Science Platform",
+          "text": "A tool that enables organizations to **manage**, **analyze**, and **visualize** their data more efficiently and effectively, with the ability to handle Big Data and provide advanced analytics capabilities.",
+          "ar": "أداة تمكّن المؤسسات من **إدارة (Manage)** و**تحليل (Analyze)** و**تصوير (Visualize)** بياناتها بطريقة أكثر كفاءة وفعالية، مع القدرة على التعامل مع البيانات الضخمة وتوفير إمكانيات تحليل متقدمة.",
           "src": [
             { "file": "datascience-f05", "page": 5 },
             { "file": "datascience-f05", "page": 6 }
@@ -37,6 +42,11 @@
         {
           "type": "list",
           "items": [
+            "**Manage Data:** Organizing and storing data in structured tables and files.",
+            "**Analyze Data:** Performing calculations and extracting results (such as computing average student grades).",
+            "**Visualize Data:** Representing data through visual charts and graphs (such as plotting a bar chart of grades)."
+          ],
+          "itemsAr": [
             "**إدارة البيانات (Manage):** تنظيم البيانات وتخزينها في جداول وملفات مرتبة.",
             "**تحليل البيانات (Analyze):** إجراء الحسابات واستخلاص النتائج (مثل حساب متوسط درجات الطلاب).",
             "**التصوير البياني (Visualize):** تمثيل البيانات برسوم ومخططات بصرية (مثل رسم أعمدة للدرجات)."
@@ -46,24 +56,29 @@
         {
           "type": "diagram",
           "kind": "mindmap",
-          "title": "مكونات مخطط منصة علم البيانات",
-          "center": "منصة علم البيانات (Data Science Platform)",
+          "title": "Components of the Data Science Platform Diagram",
+          "titleAr": "مكونات مخطط منصة علم البيانات",
+          "center": "Data Science Platform",
           "branches": [
             {
-              "label": "بايثون (Python)",
-              "detail": "لغة برمجة عامة الاستخدام وواسعة الانتشار في علم البيانات، تعتمد على مكتبات قوية مثل NumPy و Pandas و Scikit-learn."
+              "label": "Python",
+              "detail": "A general-purpose programming language widely used in data science, powered by strong libraries such as NumPy, Pandas, and Scikit-learn.",
+              "ar": "بايثون (Python): لغة برمجة عامة الاستخدام وواسعة الانتشار في علم البيانات، تعتمد على مكتبات قوية مثل NumPy و Pandas و Scikit-learn."
             },
             {
-              "label": "لغة R",
-              "detail": "لغة برمجة مفتوحة المصدر قوية ومرنة لتحليل البيانات والإحصاء والتعلم الآلي، وتضم مكتبات مثل ggplot2 و dplyr و tidyr."
+              "label": "R",
+              "detail": "A powerful, flexible open-source programming language for data analysis, statistics, and machine learning, featuring libraries such as ggplot2, dplyr, and tidyr.",
+              "ar": "لغة R: لغة برمجة مفتوحة المصدر قوية ومرنة لتحليل البيانات والإحصاء والتعلم الآلي، وتضم مكتبات مثل ggplot2 و dplyr و tidyr."
             },
             {
-              "label": "ماتلاب (MATLAB)",
-              "detail": "أحد مكونات منصة علم البيانات المذكورة في المخطط العام (ويُفصّل في الجزء الثاني – المحاضرة 11)."
+              "label": "MATLAB",
+              "detail": "One of the Data Science Platform components shown in the overview diagram (covered in detail in Part 2 — Lecture 11).",
+              "ar": "ماتلاب (MATLAB): أحد مكونات منصة علم البيانات المذكورة في المخطط العام (ويُفصّل في الجزء الثاني – المحاضرة 11)."
             },
             {
-              "label": "التصوير البياني (Visualization)",
-              "detail": "عنصر أساسي في المنصة لتحويل البيانات إلى رسوم ومخططات واضحة تدعم اتخاذ القرار."
+              "label": "Visualization",
+              "detail": "A core element of the platform for transforming data into clear charts and visuals that support decision-making.",
+              "ar": "التصوير البياني (Visualization): عنصر أساسي في المنصة لتحويل البيانات إلى رسوم ومخططات واضحة تدعم اتخاذ القرار."
             }
           ],
           "src": [
@@ -74,8 +89,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "تنبيه اختباري",
-          "text": "الوظائف الثلاث الأساسية لمنصة علم البيانات هي: **الإدارة (Manage)** و**التحليل (Analyze)** و**التصوير البياني (Visualize)**. والمكونات الأربعة الظاهرة في مخطط المنصة هي: **Python، R، MATLAB، Visualization**. كما ورد في الكويز والاختبار النهائي سؤال حول سبب ضرورة وجود منصة قوية، والإجابة هي **تزايد تعقيد وحجم البيانات (Increasing complexity and volume of data)**.",
+          "title": "Exam Alert",
+          "text": "The three core functions of a Data Science Platform are: **Manage**, **Analyze**, and **Visualize**. The four components shown in the platform diagram are: **Python, R, MATLAB, and Visualization**. Additionally, a quiz and final exam question asks why a robust platform is necessary, and the answer is the **increasing complexity and volume of data**.",
+          "ar": "الوظائف الثلاث الأساسية لمنصة علم البيانات هي: **الإدارة (Manage)** و**التحليل (Analyze)** و**التصوير البياني (Visualize)**. والمكونات الأربعة الظاهرة في مخطط المنصة هي: **Python، R، MATLAB، Visualization**. كما ورد في الكويز والاختبار النهائي سؤال حول سبب ضرورة وجود منصة قوية، والإجابة هي **تزايد تعقيد وحجم البيانات (Increasing complexity and volume of data)**.",
           "src": [
             { "file": "datascience-f26", "page": 1 },
             { "file": "datascience-f20", "page": 2 }
@@ -88,8 +104,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "ما الوظائف الثلاث التي تمكّن منصة علم البيانات المؤسسات من القيام بها بكفاءة وفعالية؟",
+          "q": "What are the three core functions that a Data Science Platform enables organizations to perform efficiently and effectively?",
+          "qAr": "ما الوظائف الثلاث التي تمكّن منصة علم البيانات المؤسسات من القيام بها بكفاءة وفعالية؟",
           "options": [
+            "Manage, analyze, and visualize data",
+            "Store and print data only",
+            "Completely replace data scientists",
+            "Write code without needing data"
+          ],
+          "optionsAr": [
             "إدارة البيانات وتحليلها وتصويرها بيانيًا",
             "تخزين البيانات وطباعتها فقط",
             "استبدال علماء البيانات بالكامل",
@@ -97,11 +120,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "المنصة لا تقتصر على التخزين والطباعة، بل تشمل التحليل والتصوير البياني.",
-            "2": "المنصة أداة تساعد المؤسسات وعلماء البيانات ولا تستبدلهم.",
-            "3": "الغرض الأساسي للمنصة هو التعامل مع البيانات وليس مجرد كتابة الكود."
+            "1": "The platform is not limited to storage and printing; it includes analysis and visualization.",
+            "2": "The platform is a tool that assists organizations and data scientists rather than replacing them.",
+            "3": "The primary purpose of the platform is working with data, not merely writing code."
           },
-          "explain": "بحسب تعريف المحاضرة، منصة علم البيانات أداة تمكّن المؤسسات من إدارة (manage) وتحليل (analyze) وتصوير (visualize) بياناتها بكفاءة وفعالية.",
+          "explain": "According to the lecture definition, a Data Science Platform is a tool that enables organizations to manage, analyze, and visualize their data more efficiently and effectively.",
+          "explainAr": "بحسب تعريف المحاضرة، منصة علم البيانات أداة تمكّن المؤسسات من إدارة (manage) وتحليل (analyze) وتصوير (visualize) بياناتها بكفاءة وفعالية.",
           "src": { "file": "datascience-f05", "page": 5 }
         },
         {
@@ -109,10 +133,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "تظهر لغة Java ضمن المكونات الأربعة في مخطط منصة علم البيانات في المحاضرة العاشرة.",
+          "q": "Java appears among the four components in the Data Science Platform diagram in Lecture 10.",
+          "qAr": "تظهر لغة Java ضمن المكونات الأربعة في مخطط منصة علم البيانات في المحاضرة العاشرة.",
           "answer": false,
-          "whyWrong": "المكونات الأربعة الظاهرة في المخطط هي Python و R و MATLAB و Visualization، ولا تشمل Java.",
-          "explain": "مخطط منصة علم البيانات في الشريحة 5 يضم فقط: Python و R و MATLAB و Visualization.",
+          "whyWrong": "The four components shown in the diagram are Python, R, MATLAB, and Visualization; Java is not included.",
+          "explain": "The Data Science Platform diagram on Slide 5 includes only: Python, R, MATLAB, and Visualization.",
+          "explainAr": "مخطط منصة علم البيانات في الشريحة 5 يضم فقط: Python و R و MATLAB و Visualization.",
           "src": [
             { "file": "datascience-f05", "page": 5 },
             { "file": "datascience-f26", "page": 10 }
@@ -122,11 +148,13 @@
     },
     {
       "id": "s2",
-      "title": "أداة علم البيانات: لغة بايثون (Python) ومكتباتها الأساسية",
+      "title": "Data Science Tool: Python and Its Core Libraries",
+      "ar": "أداة علم البيانات: لغة بايثون (Python) ومكتباتها الأساسية",
       "blocks": [
         {
           "type": "p",
-          "text": "تُعد **بايثون (Python)** أداة قوية في علم البيانات اكتسبت شعبية كبيرة في السنوات الأخيرة بفضل تنوع مكتباتها ومرونتها وبساطة قواعدها النحوية.",
+          "text": "**Python** is a powerful tool for data science that has gained immense popularity in recent years thanks to its extensive libraries, flexibility, and simple syntax.",
+          "ar": "تُعد **بايثون (Python)** أداة قوية في علم البيانات اكتسبت شعبية كبيرة في السنوات الأخيرة بفضل تنوع مكتباتها ومرونتها وبساطة قواعدها النحوية.",
           "src": [
             { "file": "datascience-f05", "page": 7 },
             { "file": "datascience-f05", "page": 8 }
@@ -135,6 +163,12 @@
         {
           "type": "list",
           "items": [
+            "**Extensive library of packages:** Includes `NumPy`, `Pandas`, and `Scikit-learn`, providing broad functionality for data manipulation, analysis, and modeling.",
+            "**Flexibility and ease of use:** Makes it easy to perform complex tasks and extract valuable insights.",
+            "**General-purpose programming language:** Can be used for a wide variety of tasks beyond data science, making it valuable for developers and researchers.",
+            "**Simple syntax:** Relatively easy to learn even for beginners who are new to programming."
+          ],
+          "itemsAr": [
             "**مكتبة واسعة من الحزم (Extensive library of packages):** تشمل `NumPy` و `Pandas` و `Scikit-learn` لتوفير وظائف واسعة لمعالجة البيانات وتحليلها ونمذجتها.",
             "**المرونة وسهولة الاستخدام (Flexibility and ease of use):** تسهل تنفيذ المهام المعقدة واستخلاص رؤى قيمة.",
             "**لغة برمجة عامة الاستخدام (General-purpose programming language):** يمكن استخدامها في مهام متنوعة تتجاوز علم البيانات، مما يجعلها قيمة للمطورين والباحثين.",
@@ -147,11 +181,13 @@
         },
         {
           "type": "example",
-          "title": "مثال كود بايثون من الشريحة (عرض الوقت الحالي)",
-          "text": "يعرض المثال البرمجي في الشريحة 7 دالة بسيطة باسم `gettime()` تستورد وحدة `datetime` وتعيد الوقت الحالي في صورة صف (`tuple`) يحتوي على الساعة والدقائق والثواني، مما يبرز بساطة ووضوح صيغة بايثون.",
+          "title": "Python Code Example from the Slide (Getting Current Time)",
+          "text": "The code example on Slide 7 shows a simple function named `gettime()` that imports the `datetime` module and returns the current time as a `tuple` containing hours, minutes, and seconds, highlighting Python's simplicity and readability.",
+          "ar": "يعرض المثال البرمجي في الشريحة 7 دالة بسيطة باسم `gettime()` تستورد وحدة `datetime` وتعيد الوقت الحالي في صورة صف (`tuple`) يحتوي على الساعة والدقائق والثواني، مما يبرز بساطة ووضوح صيغة بايثون.",
           "code": "import datetime\ndef gettime():\n    now = datetime.datetime.now()\n    return now.hour, now.minute, now.second + 1e-6 * now.microsecond",
           "lang": "python",
-          "explain": "يوضح هذا المثال المأخوذ من الشريحة كيف أن صيغة بايثون قريبة من اللغة الإنجليزية وسهلة القراءة والكتابة حتى للمبتدئين.",
+          "explain": "This slide example illustrates how Python's syntax reads closely like plain English and is easy to read and write even for beginners.",
+          "explainAr": "يوضح هذا المثال المأخوذ من الشريحة كيف أن صيغة بايثون قريبة من اللغة الإنجليزية وسهلة القراءة والكتابة حتى للمبتدئين.",
           "src": [
             { "file": "datascience-f05", "page": 8 },
             { "file": "datascience-f26", "page": 2 }
@@ -159,7 +195,8 @@
         },
         {
           "type": "p",
-          "text": "تستعرض شريحة أشهر مكتبات بايثون للتعلم الآلي والتعلم العميق شعارات المكتبات التالية: `NumPy` و `pandas` و `scikit-learn` (الثلاث المشروحة بالتفصيل)، بالإضافة إلى `matplotlib` (رسوم بيانية)، و `SciPy` (حسابات علمية)، و `TensorFlow` و `Keras` (التعلم العميق)، و `GENSIM` (نمذجة المواضيع للبشر — Topic Modelling for Humans). مع ملاحظة أن `python` الظاهر بين الشعارات هو اللغة نفسها وليس مكتبة.",
+          "text": "The slide on popular Python libraries for machine learning and deep learning displays the logos of: `NumPy`, `pandas`, and `scikit-learn` (the three explained in detail), along with `matplotlib` (plotting/visualization), `SciPy` (scientific computing), `TensorFlow` and `Keras` (deep learning), and `GENSIM` (Topic Modelling for Humans). Note that `python` shown among the logos is the language itself, not a library.",
+          "ar": "تستعرض شريحة أشهر مكتبات بايثون للتعلم الآلي والتعلم العميق شعارات المكتبات التالية: `NumPy` و `pandas` و `scikit-learn` (الثلاث المشروحة بالتفصيل)، بالإضافة إلى `matplotlib` (رسوم بيانية)، و `SciPy` (حسابات علمية)، و `TensorFlow` و `Keras` (التعلم العميق)، و `GENSIM` (نمذجة المواضيع للبشر — Topic Modelling for Humans). مع ملاحظة أن `python` الظاهر بين الشعارات هو اللغة نفسها وليس مكتبة.",
           "src": [
             { "file": "datascience-f05", "page": 10 },
             { "file": "datascience-f26", "page": 3 }
@@ -167,8 +204,9 @@
         },
         {
           "type": "def",
-          "term": "مكتبة NumPy",
-          "text": "مكتبة قوية لمعالجة وتحليل البيانات في بايثون تدعم **المصفوفات متعددة الأبعاد (Multi-dimensional arrays)**، و**الدوال الرياضية (Mathematical functions)**، و**عمليات المصفوفات (Matrix operations)**. تتميز بكفاءتها العالية في المعالجة السريعة لكميات كبيرة من البيانات (مثالية لمشاريع البيانات الضخمة)، وتتكامل جيدًا مع `Pandas` و `Scikit-learn`.",
+          "term": "NumPy",
+          "text": "A powerful Python library for data manipulation and analysis that supports **multi-dimensional arrays**, **mathematical functions**, and **matrix operations**. It is known for its high efficiency in quickly processing large amounts of data (ideal for Big Data projects) and integrates well with `Pandas` and `Scikit-learn`.",
+          "ar": "مكتبة قوية لمعالجة وتحليل البيانات في بايثون تدعم **المصفوفات متعددة الأبعاد (Multi-dimensional arrays)**، و**الدوال الرياضية (Mathematical functions)**، و**عمليات المصفوفات (Matrix operations)**. تتميز بكفاءتها العالية في المعالجة السريعة لكميات كبيرة من البيانات (مثالية لمشاريع البيانات الضخمة)، وتتكامل جيدًا مع `Pandas` و `Scikit-learn`.",
           "src": [
             { "file": "datascience-f05", "page": 11 },
             { "file": "datascience-f05", "page": 12 }
@@ -176,8 +214,9 @@
         },
         {
           "type": "def",
-          "term": "مكتبة Pandas",
-          "text": "مكتبة بايثون **مبنية فوق NumPy** توفر هياكل بيانات وأدوات تحليل عالية الأداء وسهلة الاستخدام للبيانات **الجدولية (Tabular)** أو **غير المتجانسة (Heterogeneous)**، مما يجعلها مثالية لتنظيف البيانات وتحضيرها. من أبرز ميزاتها التعامل مع **القيم المفقودة (Missing/Incomplete Data)** عبر ثلاث طرق: **التعبئة (Filling)**، و**حذف الصفوف أو الأعمدة (Dropping)**، و**الاستيفاء (Interpolating)** بناءً على نقاط البيانات المجاورة.",
+          "term": "Pandas",
+          "text": "A Python library **built on top of NumPy** that provides high-performance, easy-to-use data structures and analysis tools for **tabular** or **heterogeneous** data, making it ideal for data cleaning and preparation. One of its key features is handling **missing/incomplete data** in three ways: **filling**, **dropping** rows or columns, and **interpolating** based on neighboring data points.",
+          "ar": "مكتبة بايثون **مبنية فوق NumPy** توفر هياكل بيانات وأدوات تحليل عالية الأداء وسهلة الاستخدام للبيانات **الجدولية (Tabular)** أو **غير المتجانسة (Heterogeneous)**، مما يجعلها مثالية لتنظيف البيانات وتحضيرها. من أبرز ميزاتها التعامل مع **القيم المفقودة (Missing/Incomplete Data)** عبر ثلاث طرق: **التعبئة (Filling)**، و**حذف الصفوف أو الأعمدة (Dropping)**، و**الاستيفاء (Interpolating)** بناءً على نقاط البيانات المجاورة.",
           "src": [
             { "file": "datascience-f05", "page": 13 },
             { "file": "datascience-f05", "page": 14 }
@@ -185,8 +224,9 @@
         },
         {
           "type": "def",
-          "term": "مكتبة Scikit-learn",
-          "text": "مكتبة **تعلم آلي (Machine Learning)** توفر خوارزميات لـ **التصنيف (Classification)** و**الانحدار (Regression)** و**التجميع (Clustering)**، إضافةً إلى أدوات **اختيار النماذج وتقييمها (Model selection and evaluation)**. تتميز بسهولة الاستخدام بفضل واجهتها البرمجية البسيطة والبديهية (`API`)، وأدائها العالي لأنها **مبنية فوق NumPy و SciPy و matplotlib**، ودعمها المجتمعي القوي (وثائق، دروس، وأمثلة).",
+          "term": "Scikit-learn",
+          "text": "A **Machine Learning** library that provides algorithms for **classification**, **regression**, and **clustering**, as well as tools for **model selection and evaluation**. It is easy to use thanks to its simple and intuitive `API`, delivers high performance because it is **built on top of NumPy, SciPy, and matplotlib**, and has strong community support (documentation, tutorials, and examples).",
+          "ar": "مكتبة **تعلم آلي (Machine Learning)** توفر خوارزميات لـ **التصنيف (Classification)** و**الانحدار (Regression)** و**التجميع (Clustering)**، إضافةً إلى أدوات **اختيار النماذج وتقييمها (Model selection and evaluation)**. تتميز بسهولة الاستخدام بفضل واجهتها البرمجية البسيطة والبديهية (`API`)، وأدائها العالي لأنها **مبنية فوق NumPy و SciPy و matplotlib**، ودعمها المجتمعي القوي (وثائق، دروس، وأمثلة).",
           "src": [
             { "file": "datascience-f05", "page": 15 },
             { "file": "datascience-f05", "page": 16 }
@@ -195,8 +235,9 @@
         {
           "type": "note",
           "variant": "important",
-          "title": "سلاسل البناء بين مكتبات بايثون",
-          "text": "انتبهي لترتيب الاعتمادية (تُكرر كثيرًا في الاختبارات):\n- **Pandas** مبنية فوق **NumPy** (وليس العكس).\n- **Scikit-learn** مبنية فوق **NumPy و SciPy و matplotlib** (وليست فوق Pandas).\n- **الاستيفاء (Interpolating)** في Pandas يقدّر القيمة المفقودة بناءً على **النقاط المجاورة** وليس عشوائيًا.",
+          "title": "Dependency Chains Among Python Libraries",
+          "text": "Pay close attention to the dependency order (frequently tested in exams):\n- **Pandas** is built on top of **NumPy** (not the reverse).\n- **Scikit-learn** is built on top of **NumPy, SciPy, and matplotlib** (not on top of Pandas).\n- **Interpolating** in Pandas estimates missing values based on **neighboring data points**, not randomly.",
+          "ar": "انتبهي لترتيب الاعتمادية (تُكرر كثيرًا في الاختبارات):\n- **Pandas** مبنية فوق **NumPy** (وليس العكس).\n- **Scikit-learn** مبنية فوق **NumPy و SciPy و matplotlib** (وليست فوق Pandas).\n- **الاستيفاء (Interpolating)** في Pandas يقدّر القيمة المفقودة بناءً على **النقاط المجاورة** وليس عشوائيًا.",
           "src": { "file": "datascience-f26", "page": 9 }
         }
       ],
@@ -206,8 +247,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "recall",
-          "q": "على أي مكتبات بُنيت مكتبة Scikit-learn لتحقيق أدائها السريع؟",
+          "q": "Which libraries is Scikit-learn built on top of to achieve its fast performance?",
+          "qAr": "على أي مكتبات بُنيت مكتبة Scikit-learn لتحقيق أدائها السريع؟",
           "options": [
+            "NumPy, SciPy, and matplotlib",
+            "Pandas, dplyr, and tidyr",
+            "TensorFlow and Keras only",
+            "ggplot2 and NumPy only"
+          ],
+          "optionsAr": [
             "NumPy و SciPy و matplotlib",
             "Pandas و dplyr و tidyr",
             "TensorFlow و Keras فقط",
@@ -215,11 +263,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "dplyr و tidyr مكتبات خاصة بلغة R، كما أن الشريحة لا تذكر Pandas ضمن أساس بناء Scikit-learn.",
-            "2": "TensorFlow و Keras مكتبات تعلم عميق وليست الأساس الذي بُنيت عليه Scikit-learn.",
-            "3": "ggplot2 مكتبة تصوير بياني خاصة بلغة R."
+            "1": "dplyr and tidyr are R libraries, and the slide does not list Pandas as the foundation of Scikit-learn.",
+            "2": "TensorFlow and Keras are deep learning libraries, not the foundation on which Scikit-learn is built.",
+            "3": "ggplot2 is a data visualization library for R."
           },
-          "explain": "تنص الشريحة 15 على أن Scikit-learn مبنية فوق مكتبات الحوسبة العلمية السريعة والفعالة: NumPy و SciPy و matplotlib.",
+          "explain": "Slide 15 states that Scikit-learn is built on top of the fast and efficient scientific computing libraries NumPy, SciPy, and matplotlib.",
+          "explainAr": "تنص الشريحة 15 على أن Scikit-learn مبنية فوق مكتبات الحوسبة العلمية السريعة والفعالة: NumPy و SciPy و matplotlib.",
           "src": { "file": "datascience-f05", "page": 15 }
         },
         {
@@ -227,10 +276,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "تُستخدم مكتبة Scikit-learn بشكل أساسي لتنظيف البيانات ولا تدعم خوارزميات التعلم الآلي.",
+          "q": "Scikit-learn is primarily used for data cleaning and does not support machine learning algorithms.",
+          "qAr": "تُستخدم مكتبة Scikit-learn بشكل أساسي لتنظيف البيانات ولا تدعم خوارزميات التعلم الآلي.",
           "answer": false,
-          "whyWrong": "العكس تمامًا: Scikit-learn هي مكتبة تعلم آلي للتصنيف والانحدار والتجميع، بينما Pandas هي الأداة المثالية لتنظيف وتحضير البيانات.",
-          "explain": "ورد هذا السؤال في الاختبار النهائي؛ Scikit-learn مكتبة تعلم آلي وليست أداة تنظيف بيانات.",
+          "whyWrong": "It is the exact opposite: Scikit-learn is a machine learning library for classification, regression, and clustering, whereas Pandas is the ideal tool for data cleaning and preparation.",
+          "explain": "This question appeared on the final exam: Scikit-learn is a machine learning library, not a data cleaning tool.",
+          "explainAr": "ورد هذا السؤال في الاختبار النهائي؛ Scikit-learn مكتبة تعلم آلي وليست أداة تنظيف بيانات.",
           "src": { "file": "datascience-f15", "page": 1 },
           "origin": "exam"
         }
@@ -238,12 +289,14 @@
     },
     {
       "id": "s3",
-      "title": "أداة علم البيانات: لغة R ومكتباتها الأساسية",
+      "title": "Data Science Tool: R and Its Core Libraries",
+      "ar": "أداة علم البيانات: لغة R ومكتباتها الأساسية",
       "blocks": [
         {
           "type": "def",
-          "term": "لغة R",
-          "text": "لغة برمجة قوية **مفتوحة المصدر (Open-source)** تزداد شعبيتها بين علماء البيانات، وتتميز بالمرونة، ومكتبتها الواسعة من الحزم، ومجتمعها القوي الداعم للتطوير.",
+          "term": "R",
+          "text": "A powerful **open-source** programming language that has been gaining popularity among data scientists, distinguished by its flexibility, vast library of packages, and strong community-driven development.",
+          "ar": "لغة برمجة قوية **مفتوحة المصدر (Open-source)** تزداد شعبيتها بين علماء البيانات، وتتميز بالمرونة، ومكتبتها الواسعة من الحزم، ومجتمعها القوي الداعم للتطوير.",
           "src": [
             { "file": "datascience-f05", "page": 17 },
             { "file": "datascience-f05", "page": 18 }
@@ -252,6 +305,11 @@
         {
           "type": "list",
           "items": [
+            "**Flexibility:** Used for a wide range of tasks from data cleaning and manipulation to statistical analysis and machine learning.",
+            "**Vast library of packages:** Covers a wide variety of topics in data science.",
+            "**Strong community-driven approach:** Users contribute to developing the language and provide support through forums and online resources, leading to many useful tools and resources."
+          ],
+          "itemsAr": [
             "**المرونة (Flexibility):** تُستخدم لمجموعة واسعة من المهام بدءًا من تنظيف البيانات ومعالجتها وصولًا إلى التحليل الإحصائي والتعلم الآلي.",
             "**مكتبة واسعة من الحزم (Vast library of packages):** تغطي مواضيع متنوعة في علم البيانات.",
             "**نهج مجتمعي قوي (Strong community-driven approach):** يساهم المستخدمون في تطوير اللغة ويقدمون الدعم عبر المنتديات والموارد الإلكترونية، مما أنتج العديد من الأدوات والموارد المفيدة."
@@ -263,9 +321,26 @@
         },
         {
           "type": "table",
-          "caption": "مكتبات لغة R الأساسية في المحاضرة العاشرة",
-          "headers": ["المكتبة", "الوظيفة الرئيسية", "الميزات والعمليات الأساسية"],
+          "caption": "Core R Libraries Covered in Lecture 10",
+          "headers": ["Library", "Primary Role", "Key Features and Operations"],
           "rows": [
+            [
+              "`ggplot2`",
+              "Data Visualization",
+              "Creates complex and aesthetically pleasing visualizations such as `scatterplots`, `line charts`, and `histograms`; integrates with `dplyr` and `tidyr` to streamline the analysis workflow."
+            ],
+            [
+              "`dplyr`",
+              "Data Manipulation",
+              "Provides functions to `filter`, `arrange`, `group`, and `summarize` data; features an `intuitive syntax` and is optimized for speed, making it well-suited for large datasets."
+            ],
+            [
+              "`tidyr`",
+              "Data Cleaning & Transforming",
+              "Transforms `messy data` into a `structured/tidy format`, handles missing values and multiple columns, **separates and unites columns (`separate` & `unite`)** based on delimiters or patterns (such as dates and times), fills missing values, removes duplicates, and reshapes data."
+            ]
+          ],
+          "rowsAr": [
             [
               "`ggplot2`",
               "التصوير البياني (Visualization)",
@@ -290,19 +365,23 @@
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "سير العمل المتكامل بين مكتبات R الثلاث",
+          "title": "Integrated Workflow Across the Three R Libraries",
+          "titleAr": "سير العمل المتكامل بين مكتبات R الثلاث",
           "steps": [
             {
-              "label": "1. التنظيف والترتيب بـ tidyr",
-              "detail": "تحويل البيانات الفوضوية إلى صيغة مرتبة (tidy) عبر فصل/دمج الأعمدة، ملء القيم المفقودة، وإزالة التكرارات."
+              "label": "1. Clean & Tidy with tidyr",
+              "detail": "Transform messy data into a tidy format by separating/uniting columns, filling missing values, and removing duplicates.",
+              "ar": "1. التنظيف والترتيب بـ tidyr: تحويل البيانات الفوضوية إلى صيغة مرتبة (tidy) عبر فصل/دمج الأعمدة، ملء القيم المفقودة، وإزالة التكرارات."
             },
             {
-              "label": "2. المعالجة والتلخيص بـ dplyr",
-              "detail": "تصفية البيانات (filter)، وترتيبها (arrange)، وتجميعها (group)، وتلخيصها (summarize) بسرعة عالية."
+              "label": "2. Manipulate & Summarize with dplyr",
+              "detail": "Filter, arrange, group, and summarize data at high speed.",
+              "ar": "2. المعالجة والتلخيص بـ dplyr: تصفية البيانات (filter)، وترتيبها (arrange)، وتجميعها (group)، وتلخيصها (summarize) بسرعة عالية."
             },
             {
-              "label": "3. التصوير البياني بـ ggplot2",
-              "detail": "رسم مخططات تبعثر وخطوط ومدرجات تكرارية جذابة بعد تجهيز البيانات وتنظيفها بسهولة."
+              "label": "3. Visualize with ggplot2",
+              "detail": "Create attractive scatterplots, line charts, and histograms once data is cleanly prepared.",
+              "ar": "3. التصوير البياني بـ ggplot2: رسم مخططات تبعثر وخطوط ومدرجات تكرارية جذابة بعد تجهيز البيانات وتنظيفها بسهولة."
             }
           ],
           "src": [
@@ -317,15 +396,18 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي مكتبة في لغة R توفر دوال `filter` و `arrange` و `group` و `summarize`؟",
+          "q": "Which R library provides the functions `filter`, `arrange`, `group`, and `summarize`?",
+          "qAr": "أي مكتبة في لغة R توفر دوال `filter` و `arrange` و `group` و `summarize`؟",
           "options": ["dplyr", "ggplot2", "tidyr", "NumPy"],
+          "optionsAr": ["dplyr", "ggplot2", "tidyr", "NumPy"],
           "answer": 0,
           "whyWrong": {
-            "1": "ggplot2 مخصصة للتصوير البياني (الرسوم والمخططات).",
-            "2": "tidyr مخصصة لتنظيف البيانات وفصل ودمج الأعمدة وإعادة تشكيلها.",
-            "3": "NumPy مكتبة خاصة بلغة بايثون وليست من مكتبات R."
+            "1": "ggplot2 is dedicated to data visualization (charts and plots).",
+            "2": "tidyr is dedicated to data cleaning, separating/uniting columns, and reshaping data.",
+            "3": "NumPy is a Python library, not an R library."
           },
-          "explain": "مكتبة dplyr هي مكتبة معالجة البيانات في R وتوفر دوال التصفية والترتيب والتجميع والتلخيص.",
+          "explain": "dplyr is the data manipulation library in R that provides functions for filtering, arranging, grouping, and summarizing data.",
+          "explainAr": "مكتبة dplyr هي مكتبة معالجة البيانات في R وتوفر دوال التصفية والترتيب والتجميع والتلخيص.",
           "src": { "file": "datascience-f05", "page": 21 }
         },
         {
@@ -333,58 +415,67 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "تتيح مكتبة `tidyr` فصل الأعمدة ودمجها بناءً على فواصل أو أنماط معينة، مثل التواريخ والأوقات.",
+          "q": "The `tidyr` library allows separating and uniting columns based on specific delimiters or patterns, such as dates and times.",
+          "qAr": "تتيح مكتبة `tidyr` فصل الأعمدة ودمجها بناءً على فواصل أو أنماط معينة، مثل التواريخ والأوقات.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة؛ ميزة `separate` و `unite` وفق delimiters أو patterns هي إحدى الميزات المهمة في tidyr.",
-          "explain": "تذكر الشريحة 23 أن tidyr قادرة على فصل ودمج الأعمدة بناءً على محددات أو أنماط معينة، وهو مفيد للبيانات غير المعيارية مثل التواريخ والأوقات.",
+          "whyWrong": "The statement is true; the ability to `separate` and `unite` columns using delimiters or patterns is a key feature of tidyr.",
+          "explain": "Slide 23 notes that tidyr can separate and unite columns based on specific delimiters or patterns, which is useful for non-standard data like dates and times.",
+          "explainAr": "تذكر الشريحة 23 أن tidyr قادرة على فصل ودمج الأعمدة بناءً على محددات أو أنماط معينة، وهو مفيد للبيانات غير المعيارية مثل التواريخ والأوقات.",
           "src": { "file": "datascience-f05", "page": 23 }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "مقارنة شاملة بين بايثون (Python) و R",
+      "title": "Comprehensive Comparison Between Python and R",
+      "ar": "مقارنة شاملة بين بايثون (Python) و R",
       "blocks": [
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "مقارنة Python مقابل R في المحاضرة العاشرة",
+          "title": "Python vs. R Comparison in Lecture 10",
+          "titleAr": "مقارنة Python مقابل R في المحاضرة العاشرة",
           "columns": ["Python", "R"],
           "rows": [
             {
-              "label": "الطبيعة والمميزات المذكورة",
+              "label": "Nature & Key Characteristics",
               "cells": [
-                "لغة عامة الاستخدام (General-purpose)، مكتبات واسعة، مرونة وسهولة، قواعد نحوية بسيطة.",
-                "لغة مفتوحة المصدر (Open-source)، مرونة عالية، حزم ضخمة، مجتمع قوي (Community-driven)."
-              ]
+                "General-purpose language, extensive libraries, flexibility and ease of use, simple syntax.",
+                "Open-source language, high flexibility, vast packages, strong community-driven approach."
+              ],
+              "ar": "الطبيعة والمميزات المذكورة — Python: لغة عامة الاستخدام، مكتبات واسعة، مرونة وسهولة، قواعد نحوية بسيطة | R: لغة مفتوحة المصدر، مرونة عالية، حزم ضخمة، مجتمع قوي."
             },
             {
-              "label": "المعالجة والحساب",
+              "label": "Manipulation & Computation",
               "cells": [
-                "NumPy (مصفوفات متعددة الأبعاد وعمليات رياضية سريعة).",
-                "dplyr (تصفية، ترتيب، تجميع، تلخيص، وسرعة للبيانات الكبيرة)."
-              ]
+                "NumPy (multi-dimensional arrays and fast mathematical operations).",
+                "dplyr (filter, arrange, group, summarize, optimized for large datasets)."
+              ],
+              "ar": "المعالجة والحساب — Python: NumPy (مصفوفات متعددة الأبعاد وعمليات رياضية سريعة) | R: dplyr (تصفية، ترتيب، تجميع، تلخيص، وسرعة للبيانات الكبيرة)."
             },
             {
-              "label": "تنظيف البيانات",
+              "label": "Data Cleaning",
               "cells": [
-                "Pandas (بيانات جدولية/غير متجانسة؛ fill و drop و interpolate).",
-                "tidyr (تنظيف messy data، فصل ودمج الأعمدة، إزالة التكرارات، reshape)."
-              ]
+                "Pandas (tabular/heterogeneous data; fill, drop, and interpolate).",
+                "tidyr (cleaning messy data, separating/uniting columns, removing duplicates, reshaping)."
+              ],
+              "ar": "تنظيف البيانات — Python: Pandas (بيانات جدولية/غير متجانسة؛ fill و drop و interpolate) | R: tidyr (تنظيف messy data، فصل ودمج الأعمدة، إزالة التكرارات، reshape)."
             },
             {
-              "label": "التصوير البياني",
+              "label": "Data Visualization",
               "cells": [
-                "matplotlib (مذكورة في الشعارات وكأساس لـ Scikit-learn).",
-                "ggplot2 (مخططات تبعثر، خطية، هيستوجرام، وتتكامل مع dplyr و tidyr)."
-              ]
+                "matplotlib (shown in library logos and as a foundation for Scikit-learn).",
+                "ggplot2 (scatterplots, line charts, histograms; integrates with dplyr and tidyr)."
+              ],
+              "ar": "التصوير البياني — Python: matplotlib (مذكورة في الشعارات وكأساس لـ Scikit-learn) | R: ggplot2 (مخططات تبعثر، خطية، هيستوجرام، وتتكامل مع dplyr و tidyr)."
             },
             {
-              "label": "التعلم الآلي",
+              "label": "Machine Learning",
               "cells": [
-                "Scikit-learn (تصنيف، انحدار، تجميع، اختيار وتقييم النماذج).",
-                "لغة R نفسها تدعم التعلم الآلي والتحليل الإحصائي."
-              ]
+                "Scikit-learn (classification, regression, clustering, model selection and evaluation).",
+                "R itself supports machine learning and statistical analysis."
+              ],
+              "ar": "التعلم الآلي — Python: Scikit-learn (تصنيف، انحدار، تجميع، اختيار وتقييم النماذج) | R: لغة R نفسها تدعم التعلم الآلي والتحليل الإحصائي."
             }
           ],
           "src": { "file": "datascience-f26", "page": 9 }
@@ -392,8 +483,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "فروقات دقيقة متكررة في الاختبارات",
-          "text": "- صفة **المرونة (Flexibility)** مشتركة بين Python و R.\n- صفة **عامة الاستخدام (General-purpose)** تميّز وصف **Python** في الشريحة.\n- صفة **مفتوحة المصدر ومعتمدة على المجتمع (Open-source & Community-driven)** تميّز وصف **R** في الشريحة.\n- كل من **Pandas** و **tidyr** تتعاملان مع القيم المفقودة، لكن **فصل ودمج الأعمدة (`separate` / `unite`)** ميزة مذكورة لـ **tidyr**.",
+          "title": "Subtle Distinctions Frequently Tested in Exams",
+          "text": "- **Flexibility** is shared by both Python and R.\n- **General-purpose** characterizes **Python** in the slides.\n- **Open-source & Community-driven** characterizes **R** in the slides.\n- Both **Pandas** and **tidyr** handle missing values, but **separating and uniting columns (`separate` / `unite`)** is specifically highlighted for **tidyr**.",
+          "ar": "- صفة **المرونة (Flexibility)** مشتركة بين Python و R.\n- صفة **عامة الاستخدام (General-purpose)** تميّز وصف **Python** في الشريحة.\n- صفة **مفتوحة المصدر ومعتمدة على المجتمع (Open-source & Community-driven)** تميّز وصف **R** في الشريحة.\n- كل من **Pandas** و **tidyr** تتعاملان مع القيم المفقودة، لكن **فصل ودمج الأعمدة (`separate` / `unite`)** ميزة مذكورة لـ **tidyr**.",
           "src": [
             { "file": "datascience-f26", "page": 6 },
             { "file": "datascience-f26", "page": 8 },
@@ -407,8 +499,15 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "أي عبارة تفرّق بدقة بين وظائف مكتبات R الثلاث؟",
+          "q": "Which statement accurately distinguishes the roles of the three R libraries?",
+          "qAr": "أي عبارة تفرّق بدقة بين وظائف مكتبات R الثلاث؟",
           "options": [
+            "ggplot2 for visualization, dplyr for manipulation, tidyr for cleaning and reshaping",
+            "ggplot2 for cleaning, dplyr for visualization, tidyr for machine learning",
+            "dplyr for cleaning, tidyr for visualization, ggplot2 for arrays",
+            "All three are dedicated exclusively to data visualization"
+          ],
+          "optionsAr": [
             "ggplot2 للرسم، dplyr للمعالجة، tidyr للتنظيف وإعادة التشكيل",
             "ggplot2 للتنظيف، dplyr للرسم، tidyr للتعلم الآلي",
             "dplyr للتنظيف، tidyr للرسم، ggplot2 للمصفوفات",
@@ -416,11 +515,12 @@
           ],
           "answer": 0,
           "whyWrong": {
-            "1": "هذا خلط بين وظائف المكتبات الثلاث.",
-            "2": "المصفوفات وظيفة NumPy في بايثون، كما أن وظائف مكتبات R معكوسة هنا.",
-            "3": "فقط ggplot2 مخصصة للتصوير البياني."
+            "1": "This mixes up the roles of the three libraries.",
+            "2": "Arrays are the role of NumPy in Python, and the R library roles are reversed here.",
+            "3": "Only ggplot2 is dedicated to data visualization."
           },
-          "explain": "في لغة R: ggplot2 للتصوير البياني، dplyr لمعالجة البيانات، و tidyr لتنظيف البيانات وإعادة تشكيلها.",
+          "explain": "In R: ggplot2 is for visualization, dplyr is for data manipulation, and tidyr is for data cleaning and reshaping.",
+          "explainAr": "في لغة R: ggplot2 للتصوير البياني، dplyr لمعالجة البيانات، و tidyr لتنظيف البيانات وإعادة تشكيلها.",
           "src": { "file": "datascience-f26", "page": 9 }
         },
         {
@@ -428,10 +528,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "لغة Python ولغة R هما اللغتان الشائعتان والمذكورتان بكثرة لتقنيات تحليل البيانات.",
+          "q": "Python and R are the two commonly used programming languages frequently cited for data analysis techniques.",
+          "qAr": "لغة Python ولغة R هما اللغتان الشائعتان والمذكورتان بكثرة لتقنيات تحليل البيانات.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة؛ وقد جاءت في الاختبار النهائي كإجابة صحيحة لسؤال اللغات الشائعة في تحليل البيانات.",
-          "explain": "ورد في الاختبار النهائي أن R و Python هما لغتا البرمجة الشائعتان في تقنيات تحليل البيانات.",
+          "whyWrong": "The statement is true; it appeared on the final exam as the correct answer for common data analysis programming languages.",
+          "explain": "The final exam confirmed that R and Python are the two commonly used programming languages for data analysis techniques.",
+          "explainAr": "ورد في الاختبار النهائي أن R و Python هما لغتا البرمجة الشائعتان في تقنيات تحليل البيانات.",
           "src": { "file": "datascience-f15", "page": 3 },
           "origin": "exam"
         }
@@ -441,12 +543,17 @@
   "summary": [
     {
       "type": "p",
-      "text": "تُعد **منصة علم البيانات** ضرورية مع ازدياد حجم البيانات وتعقيدها لإدارتها وتحليلها وتصويرها بيانيًا بكفاءة. وقد ركز الجزء الأول على أداتين أساسيتين هما **Python** و **R**.",
+      "text": "A **Data Science Platform** is essential as data volume and complexity grow, enabling organizations to efficiently manage, analyze, and visualize data. Part 1 focused on two foundational tools: **Python** and **R**.",
+      "ar": "تُعد **منصة علم البيانات** ضرورية مع ازدياد حجم البيانات وتعقيدها لإدارتها وتحليلها وتصويرها بيانيًا بكفاءة. وقد ركز الجزء الأول على أداتين أساسيتين هما **Python** و **R**.",
       "src": { "file": "datascience-f26", "page": 9 }
     },
     {
       "type": "list",
       "items": [
+        "**Python:** A general-purpose language with simple syntax. Its key libraries covered are `NumPy` (multi-dimensional arrays and high efficiency), `Pandas` (tabular data, cleaning, and missing values; built on NumPy), and `Scikit-learn` (machine learning; built on NumPy, SciPy, and matplotlib).",
+        "**R:** A flexible, open-source language with a strong community. Its key libraries covered are `ggplot2` (visualization), `dplyr` (fast filtering, arranging, grouping, and summarizing), and `tidyr` (cleaning, separating/uniting columns, and reshaping)."
+      ],
+      "itemsAr": [
         "**Python:** لغة عامة الاستخدام وسهلة الصيغة، وأهم مكتباتها المشروحة: `NumPy` (مصفوفات وكفاءة)، و `Pandas` (جداول وتنظيف وقيم مفقودة فوق NumPy)، و `Scikit-learn` (تعلم آلي فوق NumPy و SciPy و matplotlib).",
         "**R:** لغة مفتوحة المصدر ومرنة ذات مجتمع قوي، وأهم مكتباتها المشروحة: `ggplot2` (تصوير بياني)، و `dplyr` (تصفية وترتيب وتجميع وتلخيص بسرعة)، و `tidyr` (تنظيف وفصل/دمج الأعمدة وإعادة التشكيل)."
       ],
@@ -458,74 +565,89 @@
   ],
   "glossary": [
     {
-      "term": "منصة علم البيانات (Data Science Platform)",
-      "def": "أداة تمكّن المؤسسات من إدارة بياناتها وتحليلها وتصويرها بيانيًا بكفاءة وفعالية، وتدعم البيانات الضخمة والتحليل المتقدم.",
+      "term": "Data Science Platform",
+      "def": "A tool that enables organizations to manage, analyze, and visualize their data efficiently and effectively, supporting Big Data and advanced analytics.",
+      "ar": "منصة علم البيانات: أداة تمكّن المؤسسات من إدارة بياناتها وتحليلها وتصويرها بيانيًا بكفاءة وفعالية، وتدعم البيانات الضخمة والتحليل المتقدم.",
       "src": { "file": "datascience-f05", "page": 5 }
     },
     {
-      "term": "لغة برمجة عامة الاستخدام (General-purpose Language)",
-      "def": "لغة مثل بايثون يمكن استخدامها لمجموعة متنوعة من المهام تتجاوز علم البيانات.",
+      "term": "General-purpose Language",
+      "def": "A programming language such as Python that can be used for a wide variety of tasks beyond data science.",
+      "ar": "لغة برمجة عامة الاستخدام: لغة مثل بايثون يمكن استخدامها لمجموعة متنوعة من المهام تتجاوز علم البيانات.",
       "src": { "file": "datascience-f05", "page": 7 }
     },
     {
       "term": "NumPy",
-      "def": "مكتبة بايثون تدعم المصفوفات متعددة الأبعاد والدوال الرياضية وعمليات المصفوفات بكفاءة عالية لمعالجة البيانات الضخمة.",
+      "def": "A Python library supporting multi-dimensional arrays, mathematical functions, and matrix operations with high efficiency for processing Big Data.",
+      "ar": "مكتبة بايثون تدعم المصفوفات متعددة الأبعاد والدوال الرياضية وعمليات المصفوفات بكفاءة عالية لمعالجة البيانات الضخمة.",
       "src": { "file": "datascience-f05", "page": 11 }
     },
     {
       "term": "Pandas",
-      "def": "مكتبة بايثون مبنية فوق NumPy للعمل مع البيانات الجدولية أو غير المتجانسة وتنظيفها ومعالجة القيم المفقودة.",
+      "def": "A Python library built on top of NumPy for working with tabular or heterogeneous data, cleaning it, and handling missing values.",
+      "ar": "مكتبة بايثون مبنية فوق NumPy للعمل مع البيانات الجدولية أو غير المتجانسة وتنظيفها ومعالجة القيم المفقودة.",
       "src": { "file": "datascience-f05", "page": 13 }
     },
     {
-      "term": "الاستيفاء (Interpolating)",
-      "def": "إحدى طرق Pandas للتعامل مع القيم المفقودة عن طريق تقديرها بناءً على نقاط البيانات المجاورة.",
+      "term": "Interpolating",
+      "def": "One of Pandas' methods for handling missing values by estimating them based on neighboring data points.",
+      "ar": "الاستيفاء: إحدى طرق Pandas للتعامل مع القيم المفقودة عن طريق تقديرها بناءً على نقاط البيانات المجاورة.",
       "src": { "file": "datascience-f05", "page": 13 }
     },
     {
       "term": "Scikit-learn",
-      "def": "مكتبة تعلم آلي في بايثون مبنية فوق NumPy و SciPy و matplotlib وتوفر خوارزميات التصنيف والانحدار والتجميع وتقييم النماذج.",
+      "def": "A Python machine learning library built on top of NumPy, SciPy, and matplotlib, providing algorithms for classification, regression, clustering, and model evaluation.",
+      "ar": "مكتبة تعلم آلي في بايثون مبنية فوق NumPy و SciPy و matplotlib وتوفر خوارزميات التصنيف والانحدار والتجميع وتقييم النماذج.",
       "src": { "file": "datascience-f05", "page": 15 }
     },
     {
       "term": "ggplot2",
-      "def": "مكتبة R قوية لإنشاء تصورات بيانية معقدة وجذابة مثل مخططات التبعثر والخطوط والمدرجات التكرارية.",
+      "def": "A powerful R library for creating complex and aesthetically pleasing visualizations such as scatterplots, line charts, and histograms.",
+      "ar": "مكتبة R قوية لإنشاء تصورات بيانية معقدة وجذابة مثل مخططات التبعثر والخطوط والمدرجات التكرارية.",
       "src": { "file": "datascience-f05", "page": 19 }
     },
     {
       "term": "dplyr",
-      "def": "مكتبة R سريعة وبديهية لمعالجة البيانات عبر دوال التصفية والترتيب والتجميع والتلخيص.",
+      "def": "A fast, intuitive R library for data manipulation via filtering, arranging, grouping, and summarizing functions.",
+      "ar": "مكتبة R سريعة وبديهية لمعالجة البيانات عبر دوال التصفية والترتيب والتجميع والتلخيص.",
       "src": { "file": "datascience-f05", "page": 21 }
     },
     {
       "term": "tidyr",
-      "def": "مكتبة R لتنظيف البيانات الفوضوية وتحويلها لصيغة منظمة وفصل ودمج الأعمدة بناءً على فواصل أو أنماط.",
+      "def": "An R library for cleaning messy data into a structured tidy format and separating/uniting columns based on delimiters or patterns.",
+      "ar": "مكتبة R لتنظيف البيانات الفوضوية وتحويلها لصيغة منظمة وفصل ودمج الأعمدة بناءً على فواصل أو أنماط.",
       "src": { "file": "datascience-f05", "page": 23 }
     }
   ],
   "dontForget": [
     {
-      "text": "الوظائف الثلاث لمنصة علم البيانات: **إدارة (Manage)** و**تحليل (Analyze)** و**تصوير (Visualize)** البيانات.",
+      "text": "The three core functions of a Data Science Platform: **Manage**, **Analyze**, and **Visualize** data.",
+      "ar": "الوظائف الثلاث لمنصة علم البيانات: **إدارة (Manage)** و**تحليل (Analyze)** و**تصوير (Visualize)** البيانات.",
       "src": { "file": "datascience-f26", "page": 1 }
     },
     {
-      "text": "**Pandas** مبنية فوق **NumPy** (وليس العكس)، و **Scikit-learn** مبنية فوق **NumPy و SciPy و matplotlib**.",
+      "text": "**Pandas** is built on top of **NumPy** (not the reverse), and **Scikit-learn** is built on top of **NumPy, SciPy, and matplotlib**.",
+      "ar": "**Pandas** مبنية فوق **NumPy** (وليس العكس)، و **Scikit-learn** مبنية فوق **NumPy و SciPy و matplotlib**.",
       "src": { "file": "datascience-f26", "page": 9 }
     },
     {
-      "text": "تتعامل **Pandas** مع القيم المفقودة بثلاث طرق: **Filling** (تعبئة)، **Dropping** (حذف)، **Interpolating** (استيفاء من النقاط المجاورة).",
+      "text": "**Pandas** handles missing values in three ways: **Filling**, **Dropping**, and **Interpolating** (from neighboring data points).",
+      "ar": "تتعامل **Pandas** مع القيم المفقودة بثلاث طرق: **Filling** (تعبئة)، **Dropping** (حذف)، **Interpolating** (استيفاء من النقاط المجاورة).",
       "src": { "file": "datascience-f05", "page": 13 }
     },
     {
-      "text": "في بايثون: **General-purpose** و**صيغة بسيطة**؛ وفي R: **Open-source** و**نهج مجتمعي قوي (Community-driven)**.",
+      "text": "For **Python**: **General-purpose** and **simple syntax**; for **R**: **Open-source** and **strong community-driven approach**.",
+      "ar": "في بايثون: **General-purpose** و**صيغة بسيطة**؛ وفي R: **Open-source** و**نهج مجتمعي قوي (Community-driven)**.",
       "src": { "file": "datascience-f26", "page": 6 }
     },
     {
-      "text": "وظائف مكتبات R: **`ggplot2`** للرسم، **`dplyr`** للمعالجة (`filter, arrange, group, summarize`)، **`tidyr`** للتنظيف وفصل/دمج الأعمدة.",
+      "text": "Roles of R libraries: **`ggplot2`** for visualization, **`dplyr`** for manipulation (`filter, arrange, group, summarize`), and **`tidyr`** for cleaning and separating/uniting columns.",
+      "ar": "وظائف مكتبات R: **`ggplot2`** للرسم، **`dplyr`** للمعالجة (`filter, arrange, group, summarize`)، **`tidyr`** للتنظيف وفصل/دمج الأعمدة.",
       "src": { "file": "datascience-f26", "page": 9 }
     },
     {
-      "text": "مكتبة **Gensim** المذكورة في شريحة الشعارات توصف بـ **نمذجة المواضيع للبشر (Topic modelling for humans)**.",
+      "text": "**Gensim**, shown on the library logos slide, is described as **Topic modelling for humans**.",
+      "ar": "مكتبة **Gensim** المذكورة في شريحة الشعارات توصف بـ **نمذجة المواضيع للبشر (Topic modelling for humans)**.",
       "src": { "file": "datascience-f26", "page": 3 }
     }
   ],
@@ -536,8 +658,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "منصة علم البيانات (Data Science Platform) هي أداة تمكّن المؤسسات من:",
+      "q": "A Data Science Platform is a tool that enables organizations to:",
+      "qAr": "منصة علم البيانات (Data Science Platform) هي أداة تمكّن المؤسسات من:",
       "options": [
+        "Manage, analyze, and visualize their data more efficiently",
+        "Replace all employees",
+        "Avoid working with Big Data",
+        "Print reports only"
+      ],
+      "optionsAr": [
         "إدارة وتحليل وتصوير بياناتها بكفاءة أكبر",
         "استبدال جميع الموظفين",
         "تجنب التعامل مع البيانات الضخمة",
@@ -545,11 +674,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "المنصة أداة مساعدة وليست بديلًا عن الموظفين.",
-        "2": "المنصة ضرورية للتعامل مع البيانات الضخمة لا لتجنبها.",
-        "3": "وظيفتها الإدارة والتحليل والتصوير البياني وليس الطباعة فقط."
+        "1": "The platform is an assisting tool, not a replacement for employees.",
+        "2": "The platform is needed to handle Big Data, not to avoid it.",
+        "3": "Its role is managing, analyzing, and visualizing data, not merely printing reports."
       },
-      "explain": "التعريف المباشر في المحاضرة والكويز: تمكّن المنظمات من manage, analyze, and visualize بياناتها بكفاءة وفعالية.",
+      "explain": "Direct definition from the lecture and quiz: it enables organizations to manage, analyze, and visualize their data more efficiently and effectively.",
+      "explainAr": "التعريف المباشر في المحاضرة والكويز: تمكّن المنظمات من manage, analyze, and visualize بياناتها بكفاءة وفعالية.",
       "src": { "file": "datascience-f20", "page": 2 }
     },
     {
@@ -558,8 +688,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "ما هما لغتا البرمجة الشائعتان المستخدمتان لتقنيات تحليل البيانات؟",
+      "q": "Which two programming languages are commonly used for data analysis techniques?",
+      "qAr": "ما هما لغتا البرمجة الشائعتان المستخدمتان لتقنيات تحليل البيانات؟",
       "options": [
+        "HTML and CSS",
+        "Java and C++",
+        "R and Python",
+        "Ruby and Swift"
+      ],
+      "optionsAr": [
         "HTML و CSS",
         "Java و C++",
         "R و Python",
@@ -567,11 +704,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "HTML و CSS لتصميم صفحات الويب.",
-        "1": "ليستا اللغتين المذكورتين كأدوات أساسية لتحليل البيانات في المقرر.",
-        "3": "Ruby و Swift غير مذكورتين في المحاضرة كأدوات تحليل بيانات."
+        "0": "HTML and CSS are used for designing web pages.",
+        "1": "They are not the primary data analysis languages covered in the course.",
+        "3": "Ruby and Swift are not mentioned in the lecture as data analysis tools."
       },
-      "explain": "سؤال مباشر من الاختبار النهائي: R و Python هما اللغتان الشائعتان لتقنيات تحليل البيانات.",
+      "explain": "Direct final exam question: R and Python are the two commonly used languages for data analysis techniques.",
+      "explainAr": "سؤال مباشر من الاختبار النهائي: R و Python هما اللغتان الشائعتان لتقنيات تحليل البيانات.",
       "src": { "file": "datascience-f15", "page": 3 }
     },
     {
@@ -580,8 +718,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "ما هي الميزة الرئيسية لمكتبة Pandas في بايثون؟",
+      "q": "What is a key feature of the Pandas library in Python?",
+      "qAr": "ما هي الميزة الرئيسية لمكتبة Pandas في بايثون؟",
       "options": [
+        "Handling numerical data only",
+        "Handles missing values",
+        "Deep learning",
+        "Working with structured data only"
+      ],
+      "optionsAr": [
         "التعامل مع البيانات العددية فقط",
         "التعامل مع القيم المفقودة (Handles missing values)",
         "التعلم العميق (Deep learning)",
@@ -589,11 +734,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "Pandas مصممة للبيانات الجدولية وغير المتجانسة وليس العددية فقط.",
-        "2": "التعلم العميق من اختصاص مكتبات مثل TensorFlow و Keras.",
-        "3": "Pandas تتعامل مع البيانات الجدولية أو غير المتجانسة وتنظيفها."
+        "0": "Pandas is designed for tabular and heterogeneous data, not only numerical data.",
+        "2": "Deep learning is the domain of libraries such as TensorFlow and Keras.",
+        "3": "Pandas handles tabular or heterogeneous data and data cleaning."
       },
-      "explain": "من أبرز ميزات Pandas قدرتها على التعامل مع القيم المفقودة عبر التعبئة والحذف والاستيفاء.",
+      "explain": "One of the standout features of Pandas is its ability to handle missing values via filling, dropping, and interpolating.",
+      "explainAr": "من أبرز ميزات Pandas قدرتها على التعامل مع القيم المفقودة عبر التعبئة والحذف والاستيفاء.",
       "src": { "file": "datascience-f15", "page": 4 }
     },
     {
@@ -602,15 +748,18 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "أي مكتبة في بايثون تُستخدم بشكل أساسي للتعلم الآلي (Machine Learning)؟",
+      "q": "Which Python library is primarily used for Machine Learning?",
+      "qAr": "أي مكتبة في بايثون تُستخدم بشكل أساسي للتعلم الآلي (Machine Learning)؟",
       "options": ["NumPy", "Pandas", "Scikit-learn", "Matplotlib"],
+      "optionsAr": ["NumPy", "Pandas", "Scikit-learn", "Matplotlib"],
       "answer": 2,
       "whyWrong": {
-        "0": "NumPy للمصفوفات متعددة الأبعاد والعمليات الرياضية.",
-        "1": "Pandas لتنظيف البيانات الجدولية وتحضيرها.",
-        "3": "Matplotlib للتصوير البياني."
+        "0": "NumPy is for multi-dimensional arrays and mathematical operations.",
+        "1": "Pandas is for tabular data cleaning and preparation.",
+        "3": "Matplotlib is for data visualization."
       },
-      "explain": "Scikit-learn هي مكتبة التعلم الآلي في بايثون وتوفر خوارزميات التصنيف والانحدار والتجميع.",
+      "explain": "Scikit-learn is the Python machine learning library providing algorithms for classification, regression, and clustering.",
+      "explainAr": "Scikit-learn هي مكتبة التعلم الآلي في بايثون وتوفر خوارزميات التصنيف والانحدار والتجميع.",
       "src": { "file": "datascience-f15", "page": 4 }
     },
     {
@@ -619,8 +768,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "فيمَ تُستخدم مكتبة `ggplot2` في لغة R؟",
+      "q": "What is the `ggplot2` library in R used for?",
+      "qAr": "فيمَ تُستخدم مكتبة `ggplot2` في لغة R؟",
       "options": [
+        "Data manipulation",
+        "Statistical analysis only",
+        "Creating complex visualizations",
+        "Machine learning"
+      ],
+      "optionsAr": [
         "معالجة البيانات (Data manipulation)",
         "التحليل الإحصائي فقط",
         "إنشاء تصورات بيانية معقدة وجذابة (Creating complex visualizations)",
@@ -628,11 +784,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "معالجة البيانات هي وظيفة مكتبة dplyr.",
-        "1": "ggplot2 مخصصة للرسم والتصوير البياني.",
-        "3": "ليست مكتبة تعلم آلي."
+        "0": "Data manipulation is the role of dplyr.",
+        "1": "ggplot2 is dedicated to plotting and data visualization.",
+        "3": "It is not a machine learning library."
       },
-      "explain": "مكتبة ggplot2 في R مخصصة لإنشاء تصورات بيانية معقدة وجذابة جماليًا.",
+      "explain": "ggplot2 in R is dedicated to creating complex and aesthetically pleasing visualizations.",
+      "explainAr": "مكتبة ggplot2 في R مخصصة لإنشاء تصورات بيانية معقدة وجذابة جماليًا.",
       "src": { "file": "datascience-f15", "page": 4 }
     },
     {
@@ -641,15 +798,18 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "أي مكتبة في لغة R تتيح فصل ودمج الأعمدة بناءً على فواصل أو أنماط معينة (Delimiters)؟",
+      "q": "Which R library allows separating and uniting columns based on specific delimiters or patterns?",
+      "qAr": "أي مكتبة في لغة R تتيح فصل ودمج الأعمدة بناءً على فواصل أو أنماط معينة (Delimiters)؟",
       "options": ["ggplot2", "dplyr", "NumPy", "tidyr"],
+      "optionsAr": ["ggplot2", "dplyr", "NumPy", "tidyr"],
       "answer": 3,
       "whyWrong": {
-        "0": "ggplot2 للتصوير البياني.",
-        "1": "dplyr للتصفية والترتيب والتجميع والتلخيص.",
-        "2": "NumPy مكتبة في بايثون وليست في R."
+        "0": "ggplot2 is for data visualization.",
+        "1": "dplyr is for filtering, arranging, grouping, and summarizing.",
+        "2": "NumPy is a Python library, not an R library."
       },
-      "explain": "من الميزات المهمة لمكتبة tidyr قدرتها على فصل (separate) ودمج (unite) الأعمدة بناءً على محددات أو أنماط.",
+      "explain": "A key feature of tidyr is its ability to separate and unite columns based on delimiters or patterns.",
+      "explainAr": "من الميزات المهمة لمكتبة tidyr قدرتها على فصل (separate) ودمج (unite) الأعمدة بناءً على محددات أو أنماط.",
       "src": { "file": "datascience-f20", "page": 3 }
     },
     {
@@ -658,10 +818,12 @@
       "difficulty": 1,
       "skill": "understanding",
       "origin": "exam",
-      "q": "لا تُعد بايثون لغة برمجة مناسبة لعلم البيانات بسبب تعقيدها.",
+      "q": "Python is not a suitable programming language for data science because of its complexity.",
+      "qAr": "لا تُعد بايثون لغة برمجة مناسبة لعلم البيانات بسبب تعقيدها.",
       "answer": false,
-      "whyWrong": "العكس صحيح: بايثون لغة قوية ومناسبة جدًا لعلم البيانات، وتتميز بقواعد نحوية بسيطة نسبيًا وسهلة التعلم حتى للمبتدئين.",
-      "explain": "ورد هذا السؤال في الاختبار النهائي؛ بايثون تتميز ببساطة صيغتها ومرونتها وسهولة تعلمها.",
+      "whyWrong": "The opposite is true: Python is a powerful and highly suitable language for data science, featuring relatively simple syntax that is easy to learn even for beginners.",
+      "explain": "This question appeared on the final exam: Python is known for its simple syntax, flexibility, and ease of learning.",
+      "explainAr": "ورد هذا السؤال في الاختبار النهائي؛ بايثون تتميز ببساطة صيغتها ومرونتها وسهولة تعلمها.",
       "src": { "file": "datascience-f15", "page": 1 }
     },
     {
@@ -670,10 +832,12 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تستطيع مكتبة Pandas استيفاء (Interpolate) القيم المفقودة بناءً على نقاط البيانات المجاورة.",
+      "q": "The Pandas library can interpolate missing values based on neighboring data points.",
+      "qAr": "تستطيع مكتبة Pandas استيفاء (Interpolate) القيم المفقودة بناءً على نقاط البيانات المجاورة.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة؛ الاستيفاء في Pandas يعتمد على نقاط البيانات المجاورة وليس عشوائيًا.",
-      "explain": "بحسب الشريحة 13 والكويز، توفر Pandas دوال لملء القيم المفقودة، وحذف الصفوف/الأعمدة، واستيفاء القيم المفقودة بناءً على النقاط المجاورة.",
+      "whyWrong": "The statement is true; interpolation in Pandas relies on neighboring data points rather than random estimation.",
+      "explain": "According to Slide 13 and the quiz, Pandas provides functions to fill missing values, drop rows/columns, and interpolate missing values based on neighboring points.",
+      "explainAr": "بحسب الشريحة 13 والكويز، توفر Pandas دوال لملء القيم المفقودة، وحذف الصفوف/الأعمدة، واستيفاء القيم المفقودة بناءً على النقاط المجاورة.",
       "src": { "file": "datascience-f20", "page": 3 }
     },
     {
@@ -682,10 +846,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تُعد مكتبة `dplyr` بطيئة وغير مناسبة لمجموعات البيانات الكبيرة.",
+      "q": "The `dplyr` library is slow and unsuitable for large datasets.",
+      "qAr": "تُعد مكتبة `dplyr` بطيئة وغير مناسبة لمجموعات البيانات الكبيرة.",
       "answer": false,
-      "whyWrong": "على العكس تمامًا، تم تحسين dplyr للسرعة (optimized for speed) مما يجعلها خيارًا ممتازًا للعمل مع مجموعات البيانات الكبيرة.",
-      "explain": "تؤكد الشريحة 21 والكويز أن dplyr محسّنة للسرعة ومناسبة لمجموعات البيانات الكبيرة.",
+      "whyWrong": "On the contrary, dplyr is optimized for speed, making it an excellent choice for working with large datasets.",
+      "explain": "Slide 21 and the quiz confirm that dplyr is optimized for speed and well-suited for large datasets.",
+      "explainAr": "تؤكد الشريحة 21 والكويز أن dplyr محسّنة للسرعة ومناسبة لمجموعات البيانات الكبيرة.",
       "src": { "file": "datascience-f20", "page": 3 }
     },
     {
@@ -694,9 +860,11 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "تُبنى مكتبة Pandas في بايثون فوق مكتبة ____ .",
-      "answers": ["NumPy", "numpy", "نومباي"],
-      "explain": "مكتبة Pandas مبنية فوق مكتبة NumPy ومصممة للعمل مع البيانات الجدولية أو غير المتجانسة.",
+      "q": "In Python, the Pandas library is built on top of ____.",
+      "qAr": "تُبنى مكتبة Pandas في بايثون فوق مكتبة ____ .",
+      "answers": ["NumPy", "numpy"],
+      "explain": "Pandas is built on top of NumPy and is designed for working with tabular or heterogeneous data.",
+      "explainAr": "مكتبة Pandas مبنية فوق مكتبة NumPy ومصممة للعمل مع البيانات الجدولية أو غير المتجانسة.",
       "src": { "file": "datascience-f20", "page": 2 }
     },
     {
@@ -705,9 +873,11 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "توصف بايثون بأنها لغة برمجة ____ يمكن استخدامها لمهام متنوعة تتجاوز علم البيانات.",
-      "answers": ["general-purpose", "عامة الاستخدام", "متعددة الأغراض"],
-      "explain": "تصف الشريحة 7 والكويز بايثون بأنها لغة برمجة عامة الاستخدام (general-purpose).",
+      "q": "Python is described as a ____ programming language that can be used for a variety of tasks beyond data science.",
+      "qAr": "توصف بايثون بأنها لغة برمجة ____ يمكن استخدامها لمهام متنوعة تتجاوز علم البيانات.",
+      "answers": ["general-purpose", "general purpose", "General-purpose"],
+      "explain": "Slide 7 and the quiz describe Python as a general-purpose programming language.",
+      "explainAr": "تصف الشريحة 7 والكويز بايثون بأنها لغة برمجة عامة الاستخدام (general-purpose).",
       "src": { "file": "datascience-f20", "page": 2 }
     },
     {
@@ -715,15 +885,17 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "طابقي كل مكتبة من مكتبات Python و R بوظيفتها الأساسية:",
+      "q": "Match each Python or R library with its primary role:",
+      "qAr": "طابقي كل مكتبة من مكتبات Python و R بوظيفتها الأساسية:",
       "pairs": [
-        { "left": "NumPy", "right": "المصفوفات متعددة الأبعاد والعمليات الرياضية السريعة" },
-        { "left": "Pandas", "right": "تنظيف البيانات الجدولية والتعامل مع القيم المفقودة" },
-        { "left": "Scikit-learn", "right": "خوارزميات التصنيف والانحدار والتجميع وتقييم النماذج" },
-        { "left": "ggplot2", "right": "إنشاء تصورات بيانية جذابة في لغة R" },
-        { "left": "tidyr", "right": "فصل ودمج الأعمدة وتحويل البيانات الفوضوية إلى tidy format" }
+        { "left": "NumPy", "right": "Multi-dimensional arrays and fast mathematical operations" },
+        { "left": "Pandas", "right": "Tabular data cleaning and handling missing values" },
+        { "left": "Scikit-learn", "right": "Classification, regression, clustering, and model evaluation" },
+        { "left": "ggplot2", "right": "Creating aesthetically pleasing visualizations in R" },
+        { "left": "tidyr", "right": "Separating/uniting columns and transforming messy data into tidy format" }
       ],
-      "explain": "لكل مكتبة دور محدد ضمن بيئتي Python و R كما هو موضح في المحاضرة العاشرة.",
+      "explain": "Each library plays a distinct role within the Python and R ecosystems as covered in Lecture 10.",
+      "explainAr": "لكل مكتبة دور محدد ضمن بيئتي Python و R كما هو موضح في المحاضرة العاشرة.",
       "src": { "file": "datascience-f26", "page": 9 }
     },
     {
@@ -731,13 +903,15 @@
       "type": "order",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "رتّبي مراحل سير العمل الطبيعي المتكامل بين مكتبات لغة R الثلاث من تجهيز البيانات حتى عرضها:",
+      "q": "Order the natural integrated workflow stages across the three R libraries from data preparation to presentation:",
+      "qAr": "رتّبي مراحل سير العمل الطبيعي المتكامل بين مكتبات لغة R الثلاث من تجهيز البيانات حتى عرضها:",
       "items": [
-        "تنظيف البيانات الفوضوية وترتيبها باستخدام tidyr",
-        "معالجة البيانات وتصفيتها وتجميعها باستخدام dplyr",
-        "إنشاء التصورات والرسوم البيانية باستخدام ggplot2"
+        "Clean and tidy messy data using tidyr",
+        "Manipulate, filter, and group data using dplyr",
+        "Create charts and visualizations using ggplot2"
       ],
-      "explain": "تتكامل ggplot2 مع tidyr و dplyr بحيث يتم تنظيف البيانات أولًا (tidyr) ثم معالجتها (dplyr) قبل رسمها (ggplot2).",
+      "explain": "ggplot2 integrates with tidyr and dplyr so data is cleaned first (tidyr), then manipulated (dplyr), before being visualized (ggplot2).",
+      "explainAr": "تتكامل ggplot2 مع tidyr و dplyr بحيث يتم تنظيف البيانات أولًا (tidyr) ثم معالجتها (dplyr) قبل رسمها (ggplot2).",
       "src": { "file": "datascience-f26", "page": 7 }
     },
     {
@@ -745,10 +919,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "applied",
-      "q": "اذكري الطرق الثلاث التي توفرها مكتبة Pandas للتعامل مع القيم المفقودة (Missing Values) في مجموعات البيانات الواقعية.",
-      "answer": "توفر Pandas ثلاث طرق: (1) تعبئة القيم المفقودة (Filling)، (2) حذف الصفوف أو الأعمدة التي تحتوي على قيم مفقودة (Dropping)، (3) استيفاء القيم المفقودة (Interpolating) بناءً على نقاط البيانات المجاورة.",
-      "keywords": ["تعبئة", "Filling", "حذف", "Dropping", "استيفاء", "Interpolating", "المجاورة"],
-      "explain": "تساعد هذه الطرق الثلاث على تجهيز البيانات الواقعية التي غالبًا ما تكون ناقصة أو غير مكتملة.",
+      "q": "List the three ways the Pandas library handles missing values in real-world datasets.",
+      "qAr": "اذكري الطرق الثلاث التي توفرها مكتبة Pandas للتعامل مع القيم المفقودة (Missing Values) في مجموعات البيانات الواقعية.",
+      "answer": "Pandas provides three methods: (1) Filling missing values, (2) Dropping rows or columns containing missing values, and (3) Interpolating missing values based on neighboring data points.",
+      "answerAr": "توفر Pandas ثلاث طرق: (1) تعبئة القيم المفقودة (Filling)، (2) حذف الصفوف أو الأعمدة التي تحتوي على قيم مفقودة (Dropping)، (3) استيفاء القيم المفقودة (Interpolating) بناءً على نقاط البيانات المجاورة.",
+      "keywords": ["filling", "dropping", "interpolating", "neighboring"],
+      "explain": "These three methods help prepare real-world datasets that are often incomplete or contain missing values.",
+      "explainAr": "تساعد هذه الطرق الثلاث على تجهيز البيانات الواقعية التي غالبًا ما تكون ناقصة أو غير مكتملة.",
       "src": { "file": "datascience-f05", "page": 13 }
     }
   ]

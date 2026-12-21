@@ -1,11 +1,13 @@
 {
   "id": "l07",
   "subjectId": "datascience",
-  "title": "تقنيات تحليل البيانات - المحاضرة 7",
+  "title": "Lecture 7: Data Analytics Techniques",
+  "ar": "تقنيات تحليل البيانات - المحاضرة 7",
   "intro": [
     {
       "type": "p",
-      "text": "في بيئة الأعمال السريعة اليوم، أصبحت القدرة على إدارة وتحليل كميات كبيرة من البيانات بفعالية ضرورة أساسية. وتُعد **نمذجة البيانات (Data Modeling)** و**تقنيات التحليل (Analytics Techniques)** أدوات جوهرية لتحقيق هذا الهدف، وبدمج هذين المجالين تحصل المؤسسات على رؤى قيّمة حول عملياتها وعملائها وأسواقها، مما يقود إلى اتخاذ قرارات أفضل وتحقيق نتائج محسّنة.",
+      "text": "In today's fast-paced business environment, the ability to manage and analyze large volumes of data effectively has become essential. **Data Modeling** and **Analytics Techniques** are fundamental tools for achieving this goal. By combining these two fields, organizations gain valuable insights into their operations, customers, and markets, leading to better decision-making and improved outcomes.",
+      "ar": "في بيئة الأعمال السريعة اليوم، أصبحت القدرة على إدارة وتحليل كميات كبيرة من البيانات بفعالية ضرورة أساسية. وتُعد **نمذجة البيانات (Data Modeling)** و**تقنيات التحليل (Analytics Techniques)** أدوات جوهرية لتحقيق هذا الهدف، وبدمج هذين المجالين تحصل المؤسسات على رؤى قيّمة حول عملياتها وعملائها وأسواقها، مما يقود إلى اتخاذ قرارات أفضل وتحقيق نتائج محسّنة.",
       "src": [
         { "file": "datascience-f03", "page": "5-6" },
         { "file": "datascience-f36", "page": 1 }
@@ -14,20 +16,23 @@
     {
       "type": "note",
       "variant": "info",
-      "title": "ماذا ستتعلم في هذه المحاضرة؟",
-      "text": "تغطي هذه المحاضرة الفرق بين نمذجة البيانات والتحليل، دور التحليل في علم البيانات، التقنيات الست الرئيسية لتحليل البيانات وأمثلتها، ثم التعمق في **تحليل الانحدار (Regression)** و**تحليل التجميع (Clustering)** و**مستودعات البيانات (Data Warehousing)** ودور **الإحصاء (Statistics)**.",
+      "title": "What You Will Learn in This Lecture",
+      "text": "This lecture covers the difference between Data Modeling and Analytics, the role of Analytics in Data Science, the six main Data Analytics techniques and their examples, followed by an in-depth look at **Regression Analysis**, **Clustering Analysis**, **Data Warehousing**, and the role of **Statistics**.",
+      "ar": "تغطي هذه المحاضرة الفرق بين نمذجة البيانات والتحليل، دور التحليل في علم البيانات، التقنيات الست الرئيسية لتحليل البيانات وأمثلتها، ثم التعمق في **تحليل الانحدار (Regression)** و**تحليل التجميع (Clustering)** و**مستودعات البيانات (Data Warehousing)** ودور **الإحصاء (Statistics)**.",
       "src": { "file": "datascience-f03", "page": "3-4" }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "مقدمة في نمذجة البيانات والتحليل في علم البيانات",
+      "title": "Introduction to Data Modeling and Analytics for Data Science",
+      "ar": "مقدمة في نمذجة البيانات والتحليل في علم البيانات",
       "blocks": [
         {
           "type": "def",
-          "term": "نمذجة البيانات (Data Modeling)",
-          "text": "عملية إنشاء **تمثيل تصوري/مفاهيمي (Conceptual Representation)** للبيانات وعلاقاتها، بهدف تنظيم البيانات وهيكلة الروابط بينها.",
+          "term": "Data Modeling",
+          "text": "The process of creating a **conceptual representation** of data and its relationships, aimed at organizing data and structuring the links between data elements.",
+          "ar": "عملية إنشاء **تمثيل تصوري/مفاهيمي (Conceptual Representation)** للبيانات وعلاقاتها، بهدف تنظيم البيانات وهيكلة الروابط بينها.",
           "src": [
             { "file": "datascience-f03", "page": "5-6" },
             { "file": "datascience-f36", "page": 10 }
@@ -35,8 +40,9 @@
         },
         {
           "type": "def",
-          "term": "التحليل (Analytics)",
-          "text": "عملية استخدام **الأساليب الإحصائية والحسابية (Statistical and Computational Methods)** لاستخلاص الرؤى (Insights) والمعنى من البيانات ودعم اتخاذ قرارات مستنيرة.",
+          "term": "Analytics",
+          "text": "The process of using **statistical and computational methods** to extract insights and meaning from data and support informed decision-making.",
+          "ar": "عملية استخدام **الأساليب الإحصائية والحسابية (Statistical and Computational Methods)** لاستخلاص الرؤى (Insights) والمعنى من البيانات ودعم اتخاذ قرارات مستنيرة.",
           "src": [
             { "file": "datascience-f03", "page": "5-8" },
             { "file": "datascience-f36", "page": 10 }
@@ -45,45 +51,56 @@
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "المقارنة بين نمذجة البيانات (Data Modeling) والتحليل (Analytics)",
-          "columns": ["نمذجة البيانات (Data Modeling)", "التحليل (Analytics)"],
+          "title": "Comparison Between Data Modeling and Analytics",
+          "titleAr": "المقارنة بين نمذجة البيانات (Data Modeling) والتحليل (Analytics)",
+          "columns": ["Data Modeling", "Analytics"],
           "rows": [
             {
-              "label": "التعريف",
+              "label": "Definition",
               "cells": [
-                "إنشاء تمثيل مفاهيمي للبيانات وعلاقاتها",
-                "استخدام طرق إحصائية وحسابية لاستخراج الرؤى (Insights)"
-              ]
+                "Creating a conceptual representation of data and its relationships",
+                "Using statistical and computational methods to extract insights"
+              ],
+              "ar": "التعريف: إنشاء تمثيل مفاهيمي للبيانات وعلاقاتها مقابل استخدام طرق إحصائية وحسابية لاستخراج الرؤى."
             },
             {
-              "label": "الدور الأساسي",
+              "label": "Primary Role",
               "cells": [
-                "تنظيم البيانات وهيكلة علاقاتها",
-                "تحليل البيانات واستخلاص المعلومات والأنماط"
-              ]
+                "Organizing data and structuring its relationships",
+                "Analyzing data and extracting information and patterns"
+              ],
+              "ar": "الدور الأساسي: تنظيم البيانات وهيكلة علاقاتها مقابل تحليل البيانات واستخلاص المعلومات والأنماط."
             },
             {
-              "label": "التشبيه التوضيحي",
+              "label": "Illustrative Analogy",
               "cells": [
-                "مخطط المكتبة (الأقسام والرفوف)",
-                "القراءة واستخراج الفوائد من الكتب"
-              ]
+                "Library blueprint (sections and shelves)",
+                "Reading and extracting insights from the books"
+              ],
+              "ar": "التشبيه التوضيحي: مخطط المكتبة (الأقسام والرفوف) مقابل القراءة واستخراج الفوائد من الكتب."
             }
           ],
           "src": { "file": "datascience-f36", "page": 1 }
         },
         {
           "type": "h",
-          "text": "التحليل في علم البيانات (Analytics for Data Science)"
+          "text": "Analytics for Data Science",
+          "ar": "التحليل في علم البيانات (Analytics for Data Science)"
         },
         {
           "type": "p",
-          "text": "في علم البيانات، يُستخدم التحليل لاستخراج المعنى من مجموعات البيانات الكبيرة والمعقدة، ويُعد مكونًا أساسيًا لأنه يمكّن المنظمات من اتخاذ **قرارات قائمة على البيانات (Data-Driven Decisions)**. ومن خلاله تستطيع الشركات تحديد فرص النمو، وتحسين عملياتها، وتعزيز تجارب العملاء.",
+          "text": "In Data Science, analytics is used to extract meaning from large and complex datasets. It is a critical component because it enables organizations to make **data-driven decisions**. Through analytics, companies can identify growth opportunities, optimize their operations, and enhance customer experiences.",
+          "ar": "في علم البيانات، يُستخدم التحليل لاستخراج المعنى من مجموعات البيانات الكبيرة والمعقدة، ويُعد مكونًا أساسيًا لأنه يمكّن المنظمات من اتخاذ **قرارات قائمة على البيانات (Data-Driven Decisions)**. ومن خلاله تستطيع الشركات تحديد فرص النمو، وتحسين عملياتها، وتعزيز تجارب العملاء.",
           "src": { "file": "datascience-f03", "page": "7-8" }
         },
         {
           "type": "list",
           "items": [
+            "**Statistical Techniques:** For numerical analysis, pattern discovery, and hypothesis testing.",
+            "**Machine Learning Algorithms:** For building models that learn from data and make predictions.",
+            "**Data Visualization Tools:** For creating charts and dashboards that reveal patterns and trends."
+          ],
+          "itemsAr": [
             "**التقنيات الإحصائية (Statistical Techniques):** للتحليل الرقمي وكشف الأنماط واختبار الفرضيات.",
             "**خوارزميات التعلم الآلي (Machine Learning Algorithms):** لبناء نماذج تتعلم من البيانات وتتنبأ.",
             "**أدوات تصور البيانات (Data Visualization Tools):** لإنشاء رسوم ولوحات توضّح الأنماط والاتجاهات."
@@ -96,8 +113,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقطة اختبار متكررة",
-          "text": "لا تخلط بين المجالين: **Data Modeling** = تمثيل مفاهيمي للبيانات وعلاقاتها (سؤال في الاختبار النهائي)، بينما **Analytics** = طرق إحصائية وحسابية لاستخراج الرؤى. كما يطوّر علماء البيانات نماذج تتنبأ بالنتائج المستقبلية بناءً على ==البيانات التاريخية (Historical Data)== لإعلام الاستراتيجيات التجارية.",
+          "title": "Recurring Exam Point",
+          "text": "Do not confuse the two fields: **Data Modeling** = conceptual representation of data and its relationships (final exam question), whereas **Analytics** = statistical and computational methods to extract insights. Data scientists also develop models that predict future outcomes based on ==historical data== to inform business strategies.",
+          "ar": "لا تخلط بين المجالين: **Data Modeling** = تمثيل مفاهيمي للبيانات وعلاقاتها (سؤال في الاختبار النهائي)، بينما **Analytics** = طرق إحصائية وحسابية لاستخراج الرؤى. كما يطوّر علماء البيانات نماذج تتنبأ بالنتائج المستقبلية بناءً على ==البيانات التاريخية (Historical Data)== لإعلام الاستراتيجيات التجارية.",
           "src": [
             { "file": "datascience-f15", "page": 3 },
             { "file": "datascience-f36", "page": "1-2" }
@@ -110,10 +128,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "تتضمن نمذجة البيانات (Data Modeling) إنشاء تمثيل مفاهيمي للبيانات وعلاقاتها.",
+          "q": "Data modeling involves creating a conceptual representation of data and its relationships.",
+          "qAr": "تتضمن نمذجة البيانات (Data Modeling) إنشاء تمثيل مفاهيمي للبيانات وعلاقاتها.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة؛ فهذا هو التعريف المباشر لنمذجة البيانات في المحاضرة.",
-          "explain": "نمذجة البيانات تنشئ تمثيلًا تصوريًا/مفاهيميًا للبيانات وعلاقاتها، بينما التحليل يستخلص الرؤى.",
+          "whyWrong": "This statement is true; it is the direct definition of data modeling given in the lecture.",
+          "explain": "Data modeling creates a conceptual representation of data and its relationships, while analytics extracts insights.",
+          "explainAr": "نمذجة البيانات تنشئ تمثيلًا تصوريًا/مفاهيميًا للبيانات وعلاقاتها، بينما التحليل يستخلص الرؤى.",
           "src": { "file": "datascience-f03", "page": "5-6" }
         },
         {
@@ -121,8 +141,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "بناءً على ماذا يطوّر علماء البيانات نماذج للتنبؤ بالنتائج المستقبلية؟",
+          "q": "Based on what do data scientists develop models to predict future outcomes?",
+          "qAr": "بناءً على ماذا يطوّر علماء البيانات نماذج للتنبؤ بالنتائج المستقبلية؟",
           "options": [
+            "Random numbers",
+            "Historical data",
+            "Personal guesswork",
+            "Future data only"
+          ],
+          "optionsAr": [
             "الأرقام العشوائية",
             "البيانات التاريخية (Historical Data)",
             "التخمين الشخصي",
@@ -130,52 +157,62 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "الأرقام العشوائية لا تعكس سلوكًا حقيقيًا يمكن التنبؤ منه.",
-            "2": "التحليل في علم البيانات يقوم على البيانات وليس التخمين.",
-            "3": "البيانات المستقبلية لم تحدث بعد ولا يمكن تدريب النماذج عليها."
+            "0": "Random numbers do not reflect real behavior that can be predicted.",
+            "2": "Analytics in data science relies on data rather than guesswork.",
+            "3": "Future data has not occurred yet and cannot be used to train models."
           },
-          "explain": "يستخدم علماء البيانات التحليل لتطوير نماذج تتنبأ بالنتائج المستقبلية استنادًا إلى البيانات التاريخية.",
+          "explain": "Data scientists use analytics to develop models that predict future outcomes based on historical data.",
+          "explainAr": "يستخدم علماء البيانات التحليل لتطوير نماذج تتنبأ بالنتائج المستقبلية استنادًا إلى البيانات التاريخية.",
           "src": { "file": "datascience-f03", "page": "7-8" }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "تقنيات تحليل البيانات الست وتطبيقاتها",
+      "title": "The Six Data Analytics Techniques and Their Applications",
+      "ar": "تقنيات تحليل البيانات الست وتطبيقاتها",
       "blocks": [
         {
           "type": "p",
-          "text": "تُستخدم تقنيات تحليل البيانات لاستخلاص الرؤى والمعلومات القيّمة من مجموعات البيانات الكبيرة، وتُطبّق باستخدام أدوات ولغات مختلفة مثل **R** و **Python** و **SQL**. ولكل تقنية نقاط قوة وضعف خاصة بها، لذا من المهم اختيار التقنية المناسبة للمشكلة المحددة.",
+          "text": "Data analytics techniques are used to extract valuable insights and information from large datasets, and they are implemented using various tools and languages such as **R**, **Python**, and **SQL**. Each technique has its own strengths and weaknesses, so it is important to choose the right technique for the specific problem.",
+          "ar": "تُستخدم تقنيات تحليل البيانات لاستخلاص الرؤى والمعلومات القيّمة من مجموعات البيانات الكبيرة، وتُطبّق باستخدام أدوات ولغات مختلفة مثل **R** و **Python** و **SQL**. ولكل تقنية نقاط قوة وضعف خاصة بها، لذا من المهم اختيار التقنية المناسبة للمشكلة المحددة.",
           "src": { "file": "datascience-f03", "page": "9-10" }
         },
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "تقنيات تحليل البيانات الست (اضغط على كل بطاقة للتفاصيل)",
+          "title": "The Six Data Analytics Techniques (Click each card for details)",
+          "titleAr": "تقنيات تحليل البيانات الست (اضغط على كل بطاقة للتفاصيل)",
           "items": [
             {
-              "label": "1. التجميع (Clustering)",
-              "detail": "تجميع نقاط البيانات المتشابهة معًا دون فئات محددة مسبقًا. مثال: تقسيم العملاء لشرائح بناءً على سلوكهم."
+              "label": "1. Clustering",
+              "detail": "Grouping similar data points together without predefined categories. Example: Segmenting customers based on their behavior.",
+              "ar": "1. التجميع (Clustering): تجميع نقاط البيانات المتشابهة معًا دون فئات محددة مسبقًا. مثال: تقسيم العملاء لشرائح بناءً على سلوكهم."
             },
             {
-              "label": "2. التصنيف (Classification)",
-              "detail": "التنبؤ بفئة أو تصنيف (Class/Category) نقطة بيانات جديدة. مثال: توقع هل سيترك العميل الخدمة (Churn) أم لا."
+              "label": "2. Classification",
+              "detail": "Predicting the class or category of a new data point. Example: Predicting whether a customer will churn or not.",
+              "ar": "2. التصنيف (Classification): التنبؤ بفئة أو تصنيف (Class/Category) نقطة بيانات جديدة. مثال: توقع هل سيترك العميل الخدمة (Churn) أم لا."
             },
             {
-              "label": "3. الانحدار (Regression)",
-              "detail": "تحديد علاقة بين متغيرين للتنبؤ بقيم عددية. مثال: توقع المبيعات استنادًا إلى الإنفاق على الإعلانات."
+              "label": "3. Regression",
+              "detail": "Identifying a relationship between two variables to predict numerical values. Example: Predicting sales based on advertising spend.",
+              "ar": "3. الانحدار (Regression): تحديد علاقة بين متغيرين للتنبؤ بقيم عددية. مثال: توقع المبيعات استنادًا إلى الإنفاق على الإعلانات."
             },
             {
-              "label": "4. قواعد الارتباط (Association Rules)",
-              "detail": "اكتشاف العلاقات بين عناصر مختلفة في مجموعة البيانات. مثال: توصية المنتجات استنادًا إلى سجل الشراء."
+              "label": "4. Association Rules",
+              "detail": "Discovering relationships between different items in a dataset. Example: Recommending products based on purchase history.",
+              "ar": "4. قواعد الارتباط (Association Rules): اكتشاف العلاقات بين عناصر مختلفة في مجموعة البيانات. مثال: توصية المنتجات استنادًا إلى سجل الشراء."
             },
             {
-              "label": "5. النمذجة التنبؤية (Predictive Modeling)",
-              "detail": "استخدام البيانات التاريخية لإجراء تنبؤات حول الأحداث أو السلوكيات المستقبلية. مثال: تحديد العملاء الأكثر احتمالًا لترك الخدمة لاتخاذ إجراءات للاحتفاظ بهم."
+              "label": "5. Predictive Modeling",
+              "detail": "Using historical data to make predictions about future events or behaviors. Example: Identifying customers most likely to churn so retention actions can be taken.",
+              "ar": "5. النمذجة التنبؤية (Predictive Modeling): استخدام البيانات التاريخية لإجراء تنبؤات حول الأحداث أو السلوكيات المستقبلية. مثال: تحديد العملاء الأكثر احتمالًا لترك الخدمة لاتخاذ إجراءات للاحتفاظ بهم."
             },
             {
-              "label": "6. تحليل المشاعر (Sentiment Analysis)",
-              "detail": "استخدام تقنيات معالجة اللغة الطبيعية (NLP) لتحليل النصوص وتحديد المشاعر المعبّر عنها (إيجابية، سلبية، أو محايدة). مثال: مراقبة ذكر العلامة التجارية في وسائل التواصل الاجتماعي."
+              "label": "6. Sentiment Analysis",
+              "detail": "Using Natural Language Processing (NLP) techniques to analyze text data and determine the expressed sentiment (positive, negative, or neutral). Example: Monitoring brand mentions on social media.",
+              "ar": "6. تحليل المشاعر (Sentiment Analysis): استخدام تقنيات معالجة اللغة الطبيعية (NLP) لتحليل النصوص وتحديد المشاعر المعبّر عنها (إيجابية، سلبية، أو محايدة). مثال: مراقبة ذكر العلامة التجارية في وسائل التواصل الاجتماعي."
             }
           ],
           "src": [
@@ -185,9 +222,17 @@
         },
         {
           "type": "table",
-          "caption": "ربط كل تقنية تحليل بسؤالها الرئيسي ومثالها في المحاضرة",
-          "headers": ["التقنية", "الوظيفة الأساسية", "مثال المحاضرة"],
+          "caption": "Mapping Each Analytics Technique to Its Core Function and Lecture Example",
+          "headers": ["Technique", "Core Function", "Lecture Example"],
           "rows": [
+            ["Clustering", "Grouping similar data points together", "Segmenting customers based on their behavior"],
+            ["Classification", "Predicting the class of a new data point", "Predicting whether a customer will churn or not"],
+            ["Regression", "Finding a relationship between two variables", "Predicting sales based on advertising spend"],
+            ["Association Rules", "Discovering relationships between items in a dataset", "Recommending products based on purchase history"],
+            ["Predictive Modeling", "Using historical data to predict future events", "Identifying customers most likely to churn for retention"],
+            ["Sentiment Analysis", "Analyzing text with NLP to determine sentiment", "Monitoring social media to classify opinions (positive/negative/neutral)"]
+          ],
+          "rowsAr": [
             ["Clustering (التجميع)", "تجميع النقاط المتشابهة معًا", "تقسيم العملاء بناءً على سلوكهم"],
             ["Classification (التصنيف)", "التنبؤ بفئة نقطة بيانات جديدة", "توقع هل سيترك العميل الخدمة (Churn) أم لا"],
             ["Regression (الانحدار)", "إيجاد علاقة بين متغيرين", "توقع المبيعات بناءً على الإنفاق الإعلاني"],
@@ -203,8 +248,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "انتبه لفخ الاختبار: التمييز بين التقنيات",
-          "text": "• إذا كان السؤال يتوقع **نعم/لا أو فئة** (مثل هل سيترك العميل؟) ← **Classification**.\n• إذا كان يتوقع **قيمة رقمية** من متغير آخر (مثل المبيعات من الإعلانات) ← **Regression**.\n• إذا كان **تقسيمًا لمجموعات متشابهة** بدون تصنيفات مسبقة ← **Clustering**.\n• كما ورد في الاختبار النهائي أن **R و Python** هما من أشهر لغات البرمجة المستخدمة في تقنيات تحليل البيانات، وأن **Sentiment Analysis** يعتمد على معالجة اللغة الطبيعية (NLP).",
+          "title": "Watch Out for the Exam Trap: Distinguishing Between Techniques",
+          "text": "• If the question predicts **Yes/No or a category** (e.g., will the customer churn?) → **Classification**.\n• If it predicts a **numerical value** from another variable (e.g., sales from advertising) → **Regression**.\n• If it **groups similar items** without predefined labels → **Clustering**.\n• Also noted in the final exam: **R and Python** are among the most common programming languages used for data analytics techniques, and **Sentiment Analysis** relies on Natural Language Processing (NLP).",
+          "ar": "• إذا كان السؤال يتوقع **نعم/لا أو فئة** (مثل هل سيترك العميل؟) ← **Classification**.\n• إذا كان يتوقع **قيمة رقمية** من متغير آخر (مثل المبيعات من الإعلانات) ← **Regression**.\n• إذا كان **تقسيمًا لمجموعات متشابهة** بدون تصنيفات مسبقة ← **Clustering**.\n• كما ورد في الاختبار النهائي أن **R و Python** هما من أشهر لغات البرمجة المستخدمة في تقنيات تحليل البيانات، وأن **Sentiment Analysis** يعتمد على معالجة اللغة الطبيعية (NLP).",
           "src": [
             { "file": "datascience-f15", "page": "1-3" },
             { "file": "datascience-f36", "page": "3-4" }
@@ -217,8 +263,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "applied",
-          "q": "توصية المنتجات للعملاء استنادًا إلى سجل المشتريات تُعد مثالًا على:",
+          "q": "Recommending products to customers based on their purchase history is an example of:",
+          "qAr": "توصية المنتجات للعملاء استنادًا إلى سجل المشتريات تُعد مثالًا على:",
           "options": [
+            "Clustering",
+            "Association Rules",
+            "Regression",
+            "Sentiment Analysis"
+          ],
+          "optionsAr": [
             "التجميع (Clustering)",
             "قواعد الارتباط (Association Rules)",
             "الانحدار (Regression)",
@@ -226,11 +279,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "التجميع يقسّم العملاء لشرائح متشابهة وليس لربط المنتجات المشتراة معًا.",
-            "2": "الانحدار يحدد علاقة بين متغيرين للتنبؤ بقيمة مثل المبيعات.",
-            "3": "تحليل المشاعر يتعامل مع النصوص لتحديد المشاعر."
+            "0": "Clustering segments customers into similar groups rather than linking products bought together.",
+            "2": "Regression identifies a relationship between two variables to predict a value such as sales.",
+            "3": "Sentiment analysis processes text to determine expressed sentiment."
           },
-          "explain": "قواعد الارتباط (Association Rules) تكتشف العلاقات بين العناصر المختلفة في مجموعة البيانات وتُستخدم لتوصية المنتجات بناءً على سجل الشراء.",
+          "explain": "Association Rules discover relationships between different items in a dataset and are used to recommend products based on purchase history.",
+          "explainAr": "قواعد الارتباط (Association Rules) تكتشف العلاقات بين العناصر المختلفة في مجموعة البيانات وتُستخدم لتوصية المنتجات بناءً على سجل الشراء.",
           "src": { "file": "datascience-f03", "page": "11-12" }
         },
         {
@@ -238,33 +292,43 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "تمتلك جميع تقنيات تحليل البيانات نفس نقاط القوة، لذا لا يهم أي تقنية نختار للمشكلة.",
+          "q": "All data analytics techniques have the exact same strengths, so it does not matter which technique we choose for a problem.",
+          "qAr": "تمتلك جميع تقنيات تحليل البيانات نفس نقاط القوة، لذا لا يهم أي تقنية نختار للمشكلة.",
           "answer": false,
-          "whyWrong": "لكل تقنية نقاط قوة وضعف خاصة بها، ويجب اختيار التقنية المناسبة للمشكلة المحددة.",
-          "explain": "تنص المحاضرة على أن لكل تقنية نقاط قوة وضعف، ومن المهم اختيار التقنية المناسبة للمشكلة قيد المعالجة.",
+          "whyWrong": "Each technique has its own strengths and weaknesses, so you must select the right technique for the specific problem.",
+          "explain": "The lecture states that each technique has its own strengths and weaknesses, and it is important to choose the appropriate technique for the problem at hand.",
+          "explainAr": "تنص المحاضرة على أن لكل تقنية نقاط قوة وضعف، ومن المهم اختيار التقنية المناسبة للمشكلة قيد المعالجة.",
           "src": { "file": "datascience-f03", "page": "9-10" }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "تحليل الانحدار وتحليل التجميع",
+      "title": "Regression Analysis and Clustering Analysis",
+      "ar": "تحليل الانحدار وتحليل التجميع",
       "blocks": [
         {
           "type": "h",
-          "text": "أولًا: تحليل الانحدار (Regression Analysis)"
+          "text": "1. Regression Analysis",
+          "ar": "أولًا: تحليل الانحدار (Regression Analysis)"
         },
         {
           "type": "def",
-          "term": "تحليل الانحدار (Regression Analysis)",
-          "text": "تقنية إحصائية تُستخدم لتحديد العلاقات بين المتغيرات، وتشمل **تركيب خط أو منحنى (Fitting a line or curve)** على مجموعة من نقاط البيانات بهدف إجراء التنبؤات أو تقدير قوة العلاقة بين المتغيرات وفهم كيفية تأثير العوامل المختلفة على النتائج.",
+          "term": "Regression Analysis",
+          "text": "A statistical technique used to identify relationships between variables, involving **fitting a line or curve** to a set of data points in order to make predictions, estimate the strength of the relationship between variables, and understand how different factors influence outcomes.",
+          "ar": "تقنية إحصائية تُستخدم لتحديد العلاقات بين المتغيرات، وتشمل **تركيب خط أو منحنى (Fitting a line or curve)** على مجموعة من نقاط البيانات بهدف إجراء التنبؤات أو تقدير قوة العلاقة بين المتغيرات وفهم كيفية تأثير العوامل المختلفة على النتائج.",
           "src": { "file": "datascience-f03", "page": "15-16" }
         },
         {
           "type": "table",
-          "caption": "أنواع تحليل الانحدار المذكورة في المحاضرة",
-          "headers": ["النوع", "الشكل التمثيلي", "الفكرة"],
+          "caption": "Types of Regression Analysis Mentioned in the Lecture",
+          "headers": ["Type", "Visual Shape", "Core Idea"],
           "rows": [
+            ["Linear Regression", "A straight line passing through the points", "Represents a linear relationship between variables"],
+            ["Logistic Regression", "An S-shaped curve", "Predicted value of Y lies between 0 and 1 (probability)"],
+            ["Polynomial Regression", "A curved line", "Represents a non-linear relationship between variables"]
+          ],
+          "rowsAr": [
             ["الانحدار الخطي (Linear Regression)", "خط مستقيم يمر بين النقاط", "يمثل علاقة خطية بين المتغيرات"],
             ["الانحدار اللوجستي (Logistic Regression)", "منحنى على شكل حرف S", "تقع القيمة المتوقعة لـ Y بين 0 و 1 (احتمال)"],
             ["الانحدار متعدد الحدود (Polynomial Regression)", "منحنى متعرّج (Curve)", "يمثل علاقة غير خطية بين المتغيرات"]
@@ -276,31 +340,37 @@
         },
         {
           "type": "p",
-          "text": "يُستخدم تحليل الانحدار غالبًا في مجالات مثل **التمويل (Finance)** و**الاقتصاد (Economics)** و**التسويق (Marketing)** للتنبؤ بالاتجاهات المستقبلية ودعم اتخاذ القرار، ويعتمد اختيار النوع المناسب على المشكلة المحددة.",
+          "text": "Regression analysis is often used in fields such as **Finance**, **Economics**, and **Marketing** to predict future trends and support decision-making. Choosing the right type depends on the specific problem.",
+          "ar": "يُستخدم تحليل الانحدار غالبًا في مجالات مثل **التمويل (Finance)** و**الاقتصاد (Economics)** و**التسويق (Marketing)** للتنبؤ بالاتجاهات المستقبلية ودعم اتخاذ القرار، ويعتمد اختيار النوع المناسب على المشكلة المحددة.",
           "src": { "file": "datascience-f03", "page": "15-16" }
         },
         {
           "type": "h",
-          "text": "ثانيًا: تحليل التجميع (Clustering Analysis)"
+          "text": "2. Clustering Analysis",
+          "ar": "ثانيًا: تحليل التجميع (Clustering Analysis)"
         },
         {
           "type": "def",
-          "term": "تحليل التجميع (Clustering Analysis)",
-          "text": "أسلوب لدمج النقاط المتشابهة معًا وتقسيم **البيانات غير المعنونة (Unlabeled Data)** إلى مجموعات (Clusters) مختلفة بحيث تقع نقاط البيانات المتشابهة في نفس المجموعة أكثر من النقاط التي تختلف عنها، لفهم الأنماط والعلاقات داخل البيانات.",
+          "term": "Clustering Analysis",
+          "text": "A method of grouping similar points together and partitioning **unlabeled data** into different groups (**clusters**) such that data points in the same cluster are more similar to each other than to points in other clusters, helping uncover patterns and relationships within the data.",
+          "ar": "أسلوب لدمج النقاط المتشابهة معًا وتقسيم **البيانات غير المعنونة (Unlabeled Data)** إلى مجموعات (Clusters) مختلفة بحيث تقع نقاط البيانات المتشابهة في نفس المجموعة أكثر من النقاط التي تختلف عنها، لفهم الأنماط والعلاقات داخل البيانات.",
           "src": { "file": "datascience-f03", "page": "17-18" }
         },
         {
           "type": "example",
-          "title": "مثال عملي: تقسيم عملاء التجارة الإلكترونية (E-commerce Customer Segmentation)",
-          "text": "الهدف: تحليل سلوك العملاء وتقسيم قاعدة العملاء لاستراتيجيات تسويق موجهة.\n**الخصائص المستخدمة (Features) لكل عميل:**\n1. **العمر (Age):** عمر العميل.\n2. **الدخل السنوي (Annual Income):** الدخل بالآلاف من الدولارات.\n3. **درجة الإنفاق (Spending Score):** درجة تُمنح بناءً على سلوك الشراء على مقياس من 1 إلى 100.",
-          "explain": "**النتائج المستفادة من التجميع:**\n1. تصميم **حملات تسويقية محددة** تستهدف كل شريحة بناءً على خصائصها.\n2. **تطوير المنتجات (Product Development):** تطوير منتجات تتوافق مع تفضيلات كل مجموعة.\n3. **الاحتفاظ بالعملاء (Customer Retention):** استخدام الرؤى لتحسين استراتيجيات الاحتفاظ بالعملاء للشرائح المختلفة، وتعزيز تفاعلهم وتحسين العروض.",
+          "title": "Practical Example: E-commerce Customer Segmentation",
+          "text": "Goal: Analyze customer behavior and segment the customer base for targeted marketing strategies.\n**Features used for each customer:**\n1. **Age:** The customer's age.\n2. **Annual Income:** Income in thousands of dollars.\n3. **Spending Score:** A score assigned based on purchasing behavior on a scale from 1 to 100.",
+          "ar": "الهدف: تحليل سلوك العملاء وتقسيم قاعدة العملاء لاستراتيجيات تسويق موجهة.\n**الخصائص المستخدمة (Features) لكل عميل:**\n1. **العمر (Age):** عمر العميل.\n2. **الدخل السنوي (Annual Income):** الدخل بالآلاف من الدولارات.\n3. **درجة الإنفاق (Spending Score):** درجة تُمنح بناءً على سلوك الشراء على مقياس من 1 إلى 100.",
+          "explain": "**Insights gained from clustering:**\n1. Designing **targeted marketing campaigns** tailored to each segment based on its characteristics.\n2. **Product Development:** Developing products aligned with each group's preferences.\n3. **Customer Retention:** Using insights to improve retention strategies for different segments, boost engagement, and enhance offers.",
+          "explainAr": "**النتائج المستفادة من التجميع:**\n1. تصميم **حملات تسويقية محددة** تستهدف كل شريحة بناءً على خصائصها.\n2. **تطوير المنتجات (Product Development):** تطوير منتجات تتوافق مع تفضيلات كل مجموعة.\n3. **الاحتفاظ بالعملاء (Customer Retention):** استخدام الرؤى لتحسين استراتيجيات الاحتفاظ بالعملاء للشرائح المختلفة، وتعزيز تفاعلهم وتحسين العروض.",
           "src": { "file": "datascience-f03", "page": "19-20" }
         },
         {
           "type": "note",
           "variant": "important",
-          "title": "تنبيه مهم حول التجميع والانحدار",
-          "text": "• التجميع يعمل على ==بيانات غير معنونة (Unlabeled Data)== دون فئات محددة مسبقًا.\n• تحليل الانحدار يُستخدم لتحديد العلاقات والتنبؤ، وليس لتصنيف البيانات داخل فئات (فالتصنيف وظيفة Classification).",
+          "title": "Important Note on Clustering and Regression",
+          "text": "• Clustering operates on ==unlabeled data== without predefined categories.\n• Regression analysis is used to identify relationships and make predictions, not to classify data into categories (classification is the role of Classification).",
+          "ar": "• التجميع يعمل على ==بيانات غير معنونة (Unlabeled Data)== دون فئات محددة مسبقًا.\n• تحليل الانحدار يُستخدم لتحديد العلاقات والتنبؤ، وليس لتصنيف البيانات داخل فئات (فالتصنيف وظيفة Classification).",
           "src": { "file": "datascience-f36", "page": "5-6" }
         }
       ],
@@ -310,8 +380,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي مما يلي يُعد من الخصائص (Features) المستخدمة في مثال تقسيم عملاء التجارة الإلكترونية؟",
+          "q": "Which of the following are the features used in the e-commerce customer segmentation example?",
+          "qAr": "أي مما يلي يُعد من الخصائص (Features) المستخدمة في مثال تقسيم عملاء التجارة الإلكترونية؟",
           "options": [
+            "Blood type and home address",
+            "Age, Annual Income, and Spending Score (1–100)",
+            "Favorite color and phone model",
+            "Number of social media friends"
+          ],
+          "optionsAr": [
             "فصيلة الدم والعنوان",
             "العمر، الدخل السنوي، ودرجة الإنفاق (1–100)",
             "اللون المفضل ونوع الهاتف",
@@ -319,11 +396,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "لم تُذكر فصيلة الدم أو العنوان في المثال.",
-            "2": "اللون المفضل ونوع الهاتف غير مذكورين في خصائص مثال المتجر.",
-            "3": "عدد الأصدقاء مرتبط بالتنبؤ بالروابط وليس بمثال التجميع هنا."
+            "0": "Blood type and address were not mentioned in the example.",
+            "2": "Favorite color and phone model were not part of the store example features.",
+            "3": "Number of friends relates to link prediction rather than this clustering example."
           },
-          "explain": "الميزات الثلاث المستخدمة في المثال هي: Age (العمر)، Annual Income (الدخل السنوي)، و Spending Score (درجة الإنفاق من 1 إلى 100).",
+          "explain": "The three features used in the example are: Age, Annual Income, and Spending Score (from 1 to 100).",
+          "explainAr": "الميزات الثلاث المستخدمة في المثال هي: Age (العمر)، Annual Income (الدخل السنوي)، و Spending Score (درجة الإنفاق من 1 إلى 100).",
           "src": { "file": "datascience-f03", "page": "19-20" }
         },
         {
@@ -331,44 +409,53 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "الانحدار اللوجستي (Logistic Regression) هو أحد أنواع تحليل التجميع (Clustering).",
+          "q": "Logistic Regression is a type of Clustering Analysis.",
+          "qAr": "الانحدار اللوجستي (Logistic Regression) هو أحد أنواع تحليل التجميع (Clustering).",
           "answer": false,
-          "whyWrong": "الانحدار اللوجستي هو نوع من أنواع تحليل الانحدار (Regression) وليس التجميع.",
-          "explain": "أنواع تحليل الانحدار المذكورة هي: الخطي (Linear)، واللوجستي (Logistic)، ومتعدد الحدود (Polynomial).",
+          "whyWrong": "Logistic Regression is a type of Regression Analysis, not Clustering.",
+          "explain": "The types of regression analysis mentioned are Linear, Logistic, and Polynomial Regression.",
+          "explainAr": "أنواع تحليل الانحدار المذكورة هي: الخطي (Linear)، واللوجستي (Logistic)، ومتعدد الحدود (Polynomial).",
           "src": { "file": "datascience-f03", "page": "15-16" }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "مستودعات البيانات (Data Warehousing) والإحصاء (Statistics)",
+      "title": "Data Warehousing and Statistics",
+      "ar": "مستودعات البيانات (Data Warehousing) والإحصاء (Statistics)",
       "blocks": [
         {
           "type": "h",
-          "text": "أولًا: مستودعات البيانات (Data Warehousing)"
+          "text": "1. Data Warehousing",
+          "ar": "أولًا: مستودعات البيانات (Data Warehousing)"
         },
         {
           "type": "def",
-          "term": "تخزين/مستودع البيانات (Data Warehousing)",
-          "text": "عملية **1. جمع (Collecting)**، و**2. تخزين (Storing)**، و**3. إدارة (Managing)** البيانات من مصادر مختلفة ودمجها في **مستودع مركزي واحد (Single Repository)** لدعم أنشطة ذكاء الأعمال (Business Intelligence) والتحليل وإعداد التقارير.",
+          "term": "Data Warehousing",
+          "text": "The process of **1. collecting**, **2. storing**, and **3. managing** data from various sources and integrating it into a **single central repository** to support Business Intelligence (BI) activities, analytics, and reporting.",
+          "ar": "عملية **1. جمع (Collecting)**، و**2. تخزين (Storing)**، و**3. إدارة (Managing)** البيانات من مصادر مختلفة ودمجها في **مستودع مركزي واحد (Single Repository)** لدعم أنشطة ذكاء الأعمال (Business Intelligence) والتحليل وإعداد التقارير.",
           "src": { "file": "datascience-f03", "page": "21-22" }
         },
         {
           "type": "diagram",
           "kind": "flow",
-          "title": "تقنية ETL في مستودعات البيانات",
+          "title": "The ETL Process in Data Warehousing",
+          "titleAr": "تقنية ETL في مستودعات البيانات",
           "steps": [
             {
-              "label": "1. الاستخراج (Extract)",
-              "detail": "استخراج البيانات من مصادرها المتعددة والمتنوعة."
+              "label": "1. Extract",
+              "detail": "Extracting data from multiple diverse sources.",
+              "ar": "1. الاستخراج (Extract): استخراج البيانات من مصادرها المتعددة والمتنوعة."
             },
             {
-              "label": "2. التحويل (Transform)",
-              "detail": "تحويل البيانات وتوحيدها إلى صيغة مشتركة وموحدة (Common Format)."
+              "label": "2. Transform",
+              "detail": "Transforming and standardizing data into a common format.",
+              "ar": "2. التحويل (Transform): تحويل البيانات وتوحيدها إلى صيغة مشتركة وموحدة (Common Format)."
             },
             {
-              "label": "3. التحميل (Load)",
-              "detail": "تحميل البيانات الموحدة داخل مستودع البيانات المركزي (Data Warehouse)."
+              "label": "3. Load",
+              "detail": "Loading the standardized data into the central Data Warehouse.",
+              "ar": "3. التحميل (Load): تحميل البيانات الموحدة داخل مستودع البيانات المركزي (Data Warehouse)."
             }
           ],
           "src": [
@@ -379,6 +466,11 @@
         {
           "type": "list",
           "items": [
+            "**ETL (Extract, Transform, Load):** Extracting data from different sources, transforming it into a common format, and loading it into the data warehouse.",
+            "**OLAP (Online Analytical Processing):** Enables users to analyze **multidimensional data interactively**.",
+            "**Data Mining:** The process of discovering patterns and relationships within large datasets."
+          ],
+          "itemsAr": [
             "**ETL (Extract, Transform, Load):** استخراج البيانات من مصادر مختلفة، وتحويلها لصيغة موحدة، وتحميلها في مستودع البيانات.",
             "**OLAP (Online Analytical Processing):** المعالجة التحليلية الفورية التي تمكّن المستخدمين من تحليل **البيانات متعددة الأبعاد (Multidimensional Data) بشكل تفاعلي**.",
             "**تنقيب البيانات (Data Mining):** عملية اكتشاف الأنماط والعلاقات داخل مجموعات البيانات الكبيرة."
@@ -387,25 +479,39 @@
         },
         {
           "type": "example",
-          "title": "مفتاح النجاح وأمثلة تطبيقية لمستودعات البيانات",
-          "text": "**مفتاح نجاح تخزين البيانات:** الفهم الواضح لـ ==المشكلة التجارية (Business Problem)== و==مصادر البيانات المعنية (Data Sources)==.",
-          "explain": "• **قطاع التجزئة (Retail):** تحليل بيانات المبيعات وسلوك العملاء ومستويات المخزون لاتخاذ قرارات أفضل.\n• **المؤسسات الصحية (Healthcare):** إدارة سجلات المرضى وتتبع الإجراءات الطبية وتحسين نتائج المرضى.",
+          "title": "Key to Success and Practical Applications of Data Warehousing",
+          "text": "**Key to successful data warehousing:** A clear understanding of the ==business problem== and the ==data sources involved==.",
+          "ar": "**مفتاح نجاح تخزين البيانات:** الفهم الواضح لـ ==المشكلة التجارية (Business Problem)== و==مصادر البيانات المعنية (Data Sources)==.",
+          "explain": "• **Retail:** Analyzing sales data, customer behavior, and inventory levels to make better decisions.\n• **Healthcare:** Managing patient records, tracking medical procedures, and improving patient outcomes.",
+          "explainAr": "• **قطاع التجزئة (Retail):** تحليل بيانات المبيعات وسلوك العملاء ومستويات المخزون لاتخاذ قرارات أفضل.\n• **المؤسسات الصحية (Healthcare):** إدارة سجلات المرضى وتتبع الإجراءات الطبية وتحسين نتائج المرضى.",
           "src": { "file": "datascience-f03", "page": "23-24" }
         },
         {
           "type": "h",
-          "text": "ثانيًا: دور الإحصاء (Statistics)"
+          "text": "2. The Role of Statistics",
+          "ar": "ثانيًا: دور الإحصاء (Statistics)"
         },
         {
           "type": "p",
-          "text": "يُعد **الإحصاء (Statistics)** مكونًا أساسيًا في نمذجة البيانات والتحليل؛ فهو يوفر الأدوات اللازمة لتحليل البيانات واستخراج استنتاجات ذات معنى منها. وباستخدام الطرق الإحصائية يمكننا: **1. تحديد الأنماط في البيانات**، و**2. إجراء التنبؤات**، و**3. اختبار الفرضيات (Test Hypotheses)**. وبدون الإحصاء، يصعب فهم مجموعات البيانات الكبيرة واستخلاص المعلومات القيمة منها.",
+          "text": "**Statistics** is a critical component of data modeling and analytics; it provides the tools needed to analyze data and draw meaningful conclusions from it. Using statistical methods, we can: **1. identify patterns in data**, **2. make predictions**, and **3. test hypotheses**. Without statistics, it is difficult to make sense of large datasets and extract valuable information from them.",
+          "ar": "يُعد **الإحصاء (Statistics)** مكونًا أساسيًا في نمذجة البيانات والتحليل؛ فهو يوفر الأدوات اللازمة لتحليل البيانات واستخراج استنتاجات ذات معنى منها. وباستخدام الطرق الإحصائية يمكننا: **1. تحديد الأنماط في البيانات**، و**2. إجراء التنبؤات**، و**3. اختبار الفرضيات (Test Hypotheses)**. وبدون الإحصاء، يصعب فهم مجموعات البيانات الكبيرة واستخلاص المعلومات القيمة منها.",
           "src": { "file": "datascience-f03", "page": "25-26" }
         },
         {
           "type": "table",
-          "caption": "استخدامات الإحصاء في نمذجة البيانات مقابل التحليل",
-          "headers": ["المجال", "استخدامات الإحصاء"],
+          "caption": "Uses of Statistics in Data Modeling vs. Analytics",
+          "headers": ["Area", "Uses of Statistics"],
           "rows": [
+            [
+              "In Data Modeling",
+              "1. Understanding data distribution\n2. Identifying outliers\n3. Determining relationships between variables"
+            ],
+            [
+              "In Analytics",
+              "1. Building models that can predict future outcomes\n2. Identifying trends in data"
+            ]
+          ],
+          "rowsAr": [
             [
               "في نمذجة البيانات (Data Modeling)",
               "1. فهم توزيع البيانات (Distribution)\n2. تحديد القيم الشاذة (Outliers)\n3. تحديد العلاقات بين المتغيرات"
@@ -427,8 +533,15 @@
           "type": "mcq",
           "difficulty": 1,
           "skill": "recall",
-          "q": "أي تقنية في مستودعات البيانات تمكّن المستخدمين من تحليل البيانات متعددة الأبعاد بشكل تفاعلي؟",
+          "q": "Which data warehousing technique enables users to analyze multidimensional data interactively?",
+          "qAr": "أي تقنية في مستودعات البيانات تمكّن المستخدمين من تحليل البيانات متعددة الأبعاد بشكل تفاعلي؟",
           "options": [
+            "ETL",
+            "OLAP",
+            "Regression Analysis",
+            "Sentiment Analysis"
+          ],
+          "optionsAr": [
             "ETL",
             "OLAP",
             "تحليل الانحدار",
@@ -436,11 +549,12 @@
           ],
           "answer": 1,
           "whyWrong": {
-            "0": "ETL تُستخدم للاستخراج والتحويل والتحميل داخل المستودع.",
-            "2": "تحليل الانحدار تقنية إحصائية لإيجاد العلاقة بين المتغيرات.",
-            "3": "تحليل المشاعر يعتمد على NLP لتحليل النصوص."
+            "0": "ETL is used to extract, transform, and load data into the warehouse.",
+            "2": "Regression analysis is a statistical technique for finding relationships between variables.",
+            "3": "Sentiment analysis relies on NLP to analyze text."
           },
-          "explain": "المعالجة التحليلية الفورية (OLAP - Online Analytical Processing) تتيح تحليل البيانات متعددة الأبعاد تفاعليًا.",
+          "explain": "Online Analytical Processing (OLAP) enables users to analyze multidimensional data interactively.",
+          "explainAr": "المعالجة التحليلية الفورية (OLAP - Online Analytical Processing) تتيح تحليل البيانات متعددة الأبعاد تفاعليًا.",
           "src": { "file": "datascience-f03", "page": "23-24" }
         },
         {
@@ -448,10 +562,12 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "recall",
-          "q": "يُستخدم الإحصاء في نمذجة البيانات لفهم توزيع البيانات، وتحديد القيم الشاذة، وتحديد العلاقات بين المتغيرات.",
+          "q": "Statistics is used in data modeling to understand data distribution, identify outliers, and determine relationships between variables.",
+          "qAr": "يُستخدم الإحصاء في نمذجة البيانات لفهم توزيع البيانات، وتحديد القيم الشاذة، وتحديد العلاقات بين المتغيرات.",
           "answer": true,
-          "whyWrong": "العبارة صحيحة وتطابق الاستخدامات الثلاثة للإحصاء في نمذجة البيانات.",
-          "explain": "في نمذجة البيانات يُستخدم الإحصاء لفهم التوزيع (Distribution)، اكتشاف القيم الشاذة (Outliers)، وتحديد العلاقات بين المتغيرات.",
+          "whyWrong": "This statement is true and matches the three uses of statistics in data modeling.",
+          "explain": "In data modeling, statistics is used to understand data distribution, detect outliers, and identify relationships between variables.",
+          "explainAr": "في نمذجة البيانات يُستخدم الإحصاء لفهم التوزيع (Distribution)، اكتشاف القيم الشاذة (Outliers)، وتحديد العلاقات بين المتغيرات.",
           "src": { "file": "datascience-f03", "page": "25-26" }
         }
       ]
@@ -460,7 +576,8 @@
   "summary": [
     {
       "type": "p",
-      "text": "استعرضنا في هذه المحاضرة عالم نمذجة البيانات وتقنيات التحليل، وكيف تتكامل **نمذجة البيانات** (التمثيل المفاهيمي) مع **التحليل** (استخلاص الرؤى بطرق إحصائية وحسابية) لدعم القرارات القائمة على البيانات، عبر ست تقنيات رئيسية تُطبّق بأدوات مثل **R** و **Python** و **SQL**.",
+      "text": "In this lecture, we explored data modeling and analytics techniques, and how **Data Modeling** (conceptual representation) complements **Analytics** (extracting insights via statistical and computational methods) to support data-driven decisions across six core techniques implemented with tools such as **R**, **Python**, and **SQL**.",
+      "ar": "استعرضنا في هذه المحاضرة عالم نمذجة البيانات وتقنيات التحليل، وكيف تتكامل **نمذجة البيانات** (التمثيل المفاهيمي) مع **التحليل** (استخلاص الرؤى بطرق إحصائية وحسابية) لدعم القرارات القائمة على البيانات، عبر ست تقنيات رئيسية تُطبّق بأدوات مثل **R** و **Python** و **SQL**.",
       "src": [
         { "file": "datascience-f03", "page": "27-28" },
         { "file": "datascience-f36", "page": 11 }
@@ -468,7 +585,8 @@
     },
     {
       "type": "p",
-      "text": "كما تعرّفنا على تفاصيل **تحليل الانحدار** بأنواعه الثلاثة، و**تحليل التجميع** للبيانات غير المعنونة ومثاله في التجارة الإلكترونية، و**مستودعات البيانات** وتقنياتها (ETL و OLAP و Data Mining)، إضافةً إلى الدور المحوري لـ **الإحصاء**؛ فباعتماد أفضل الممارسات ومواكبة التطورات تحقق الشركات ميزة تنافسية (Competitive Edge).",
+      "text": "We also examined **Regression Analysis** and its three types, **Clustering Analysis** for unlabeled data with its e-commerce example, **Data Warehousing** and its techniques (ETL, OLAP, Data Mining), and the central role of **Statistics**. By adopting best practices and staying up to date with developments, businesses gain a **competitive edge**.",
+      "ar": "كما تعرّفنا على تفاصيل **تحليل الانحدار** بأنواعه الثلاثة، و**تحليل التجميع** للبيانات غير المعنونة ومثاله في التجارة الإلكترونية، و**مستودعات البيانات** وتقنياتها (ETL و OLAP و Data Mining)، إضافةً إلى الدور المحوري لـ **الإحصاء**؛ فباعتماد أفضل الممارسات ومواكبة التطورات تحقق الشركات ميزة تنافسية (Competitive Edge).",
       "src": [
         { "file": "datascience-f03", "page": "27-28" },
         { "file": "datascience-f36", "page": 11 }
@@ -477,69 +595,83 @@
   ],
   "glossary": [
     {
-      "term": "Data Modeling (نمذجة البيانات)",
-      "def": "عملية إنشاء تمثيل منظم ومفاهيمي للبيانات وعلاقاتها.",
+      "term": "Data Modeling",
+      "def": "The process of creating an organized, conceptual representation of data and its relationships.",
+      "ar": "نمذجة البيانات: عملية إنشاء تمثيل منظم ومفاهيمي للبيانات وعلاقاتها.",
       "src": { "file": "datascience-f36", "page": 10 }
     },
     {
-      "term": "Analytics (التحليل)",
-      "def": "استخدام الأساليب الإحصائية والحسابية لاستخلاص الرؤى (Insights) من البيانات.",
+      "term": "Analytics",
+      "def": "Using statistical and computational methods to extract insights from data.",
+      "ar": "التحليل: استخدام الأساليب الإحصائية والحسابية لاستخلاص الرؤى (Insights) من البيانات.",
       "src": { "file": "datascience-f36", "page": 10 }
     },
     {
-      "term": "Clustering (التجميع)",
-      "def": "تجميع نقاط البيانات المتشابهة في مجموعات دون فئات محددة مسبقًا (بيانات غير معنونة).",
+      "term": "Clustering",
+      "def": "Grouping similar data points into clusters without predefined categories (unlabeled data).",
+      "ar": "التجميع: تجميع نقاط البيانات المتشابهة في مجموعات دون فئات محددة مسبقًا (بيانات غير معنونة).",
       "src": { "file": "datascience-f36", "page": 10 }
     },
     {
-      "term": "Classification (التصنيف)",
-      "def": "التنبؤ بفئة أو تصنيف (Class/Category) نقطة بيانات جديدة.",
+      "term": "Classification",
+      "def": "Predicting the class or category of a new data point.",
+      "ar": "التصنيف: التنبؤ بفئة أو تصنيف (Class/Category) نقطة بيانات جديدة.",
       "src": { "file": "datascience-f36", "page": 10 }
     },
     {
-      "term": "Regression (الانحدار)",
-      "def": "تقنية إحصائية لتحديد العلاقات بين المتغيرات عبر تركيب خط أو منحنى بهدف التنبؤ.",
+      "term": "Regression",
+      "def": "A statistical technique for identifying relationships between variables by fitting a line or curve to make predictions.",
+      "ar": "الانحدار: تقنية إحصائية لتحديد العلاقات بين المتغيرات عبر تركيب خط أو منحنى بهدف التنبؤ.",
       "src": { "file": "datascience-f03", "page": "15-16" }
     },
     {
-      "term": "Predictive Modeling (النمذجة التنبؤية)",
-      "def": "استخدام البيانات التاريخية لإجراء تنبؤات حول الأحداث أو السلوكيات المستقبلية.",
+      "term": "Predictive Modeling",
+      "def": "Using historical data to make predictions about future events or behaviors.",
+      "ar": "النمذجة التنبؤية: استخدام البيانات التاريخية لإجراء تنبؤات حول الأحداث أو السلوكيات المستقبلية.",
       "src": { "file": "datascience-f36", "page": 10 }
     },
     {
-      "term": "Sentiment Analysis (تحليل المشاعر)",
-      "def": "استخدام تقنيات معالجة اللغة الطبيعية (NLP) لتحليل النصوص وتحديد المشاعر المعبّر عنها (إيجابية، سلبية، محايدة).",
+      "term": "Sentiment Analysis",
+      "def": "Using Natural Language Processing (NLP) techniques to analyze text and determine the expressed sentiment (positive, negative, neutral).",
+      "ar": "تحليل المشاعر: استخدام تقنيات معالجة اللغة الطبيعية (NLP) لتحليل النصوص وتحديد المشاعر المعبّر عنها (إيجابية، سلبية، محايدة).",
       "src": { "file": "datascience-f03", "page": "13-14" }
     },
     {
-      "term": "Data Warehousing (مستودع البيانات)",
-      "def": "عملية جمع وتخزين وإدارة البيانات من مصادر متعددة في مستودع مركزي واحد لدعم ذكاء الأعمال (BI).",
+      "term": "Data Warehousing",
+      "def": "The process of collecting, storing, and managing data from multiple sources in a single central repository to support Business Intelligence (BI).",
+      "ar": "مستودع البيانات: عملية جمع وتخزين وإدارة البيانات من مصادر متعددة في مستودع مركزي واحد لدعم ذكاء الأعمال (BI).",
       "src": { "file": "datascience-f03", "page": "21-22" }
     }
   ],
   "dontForget": [
     {
-      "text": "**Data Modeling** ينظّم البيانات ويمثل علاقاتها مفاهيميًا، بينما **Analytics** يستخلص منها الرؤى بطرق إحصائية وحسابية.",
+      "text": "**Data Modeling** organizes data and conceptually represents its relationships, while **Analytics** extracts insights using statistical and computational methods.",
+      "ar": "**Data Modeling** ينظّم البيانات ويمثل علاقاتها مفاهيميًا، بينما **Analytics** يستخلص منها الرؤى بطرق إحصائية وحسابية.",
       "src": { "file": "datascience-f36", "page": 1 }
     },
     {
-      "text": "التجميع (**Clustering**) يعمل على بيانات **غير معنونة (Unlabeled)**، بينما التصنيف (**Classification**) يتنبأ بـ **فئة محددة**.",
+      "text": "**Clustering** works on **unlabeled** data, whereas **Classification** predicts a **predefined class/category**.",
+      "ar": "التجميع (**Clustering**) يعمل على بيانات **غير معنونة (Unlabeled)**، بينما التصنيف (**Classification**) يتنبأ بـ **فئة محددة**.",
       "src": { "file": "datascience-f36", "page": 11 }
     },
     {
-      "text": "توقع ترك العميل (نعم/لا) ← **Classification**، بينما توقع المبيعات من الإعلانات (قيمة رقمية) ← **Regression**.",
+      "text": "Predicting customer churn (Yes/No) → **Classification**, whereas predicting sales from advertising (numerical value) → **Regression**.",
+      "ar": "توقع ترك العميل (نعم/لا) ← **Classification**، بينما توقع المبيعات من الإعلانات (قيمة رقمية) ← **Regression**.",
       "src": { "file": "datascience-f36", "page": 4 }
     },
     {
-      "text": "أنواع الانحدار الثلاثة في المحاضرة: **Linear** (خط مستقيم)، **Logistic** (منحنى S بين 0 و 1)، **Polynomial** (منحنى غير خطي).",
+      "text": "The three regression types in the lecture: **Linear** (straight line), **Logistic** (S-curve between 0 and 1), and **Polynomial** (non-linear curve).",
+      "ar": "أنواع الانحدار الثلاثة في المحاضرة: **Linear** (خط مستقيم)، **Logistic** (منحنى S بين 0 و 1)، **Polynomial** (منحنى غير خطي).",
       "src": { "file": "datascience-f36", "page": 5 }
     },
     {
-      "text": "**ETL** تعني Extract, Transform, Load (استخراج، تحويل، تحميل للمستودع)، بينما **OLAP** للتحليل التفاعلي متعدد الأبعاد.",
+      "text": "**ETL** stands for Extract, Transform, Load (into the warehouse), while **OLAP** is for interactive multidimensional analysis.",
+      "ar": "**ETL** تعني Extract, Transform, Load (استخراج، تحويل، تحميل للمستودع)، بينما **OLAP** للتحليل التفاعلي متعدد الأبعاد.",
       "src": { "file": "datascience-f36", "page": 8 }
     },
     {
-      "text": "الإحصاء ليس مقتصرًا على الانحدار فقط؛ بل يوفر أدوات لتحديد الأنماط، وإجراء التنبؤات، واختبار الفرضيات.",
+      "text": "Statistics is not limited to regression alone; it provides tools for identifying patterns, making predictions, and testing hypotheses.",
+      "ar": "الإحصاء ليس مقتصرًا على الانحدار فقط؛ بل يوفر أدوات لتحديد الأنماط، وإجراء التنبؤات، واختبار الفرضيات.",
       "src": [
         { "file": "datascience-f03", "page": "25-26" },
         { "file": "datascience-f15", "page": 1 }
@@ -553,8 +685,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "ما الغرض الأساسي من نمذجة البيانات (Data Modeling) في علم البيانات؟",
+      "q": "What is the primary purpose of Data Modeling in Data Science?",
+      "qAr": "ما الغرض الأساسي من نمذجة البيانات (Data Modeling) في علم البيانات؟",
       "options": [
+        "Data cleaning only",
+        "Data visualization only",
+        "Generating random data",
+        "Creating a conceptual representation of data and its relationships"
+      ],
+      "optionsAr": [
         "تنظيف البيانات فقط",
         "تصوير البيانات بيانيًا فقط",
         "توليد بيانات عشوائية",
@@ -562,11 +701,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "تنظيف البيانات خطوة منفصلة وليست الغرض التعريفي لنمذجة البيانات.",
-        "1": "تصوير البيانات يتم بأدوات Data Visualization.",
-        "2": "نمذجة البيانات تنظم البيانات الحقيقية ولا تولد بيانات عشوائية."
+        "0": "Data cleaning is a separate step, not the defining purpose of data modeling.",
+        "1": "Visualizing data is done with Data Visualization tools.",
+        "2": "Data modeling organizes real data rather than generating random data."
       },
-      "explain": "نمذجة البيانات تهدف إلى إنشاء تمثيل مفاهيمي (Conceptual Representation) للبيانات وعلاقاتها.",
+      "explain": "Data modeling aims to create a conceptual representation of data and its relationships.",
+      "explainAr": "نمذجة البيانات تهدف إلى إنشاء تمثيل مفاهيمي (Conceptual Representation) للبيانات وعلاقاتها.",
       "src": { "file": "datascience-f15", "page": 3 }
     },
     {
@@ -575,8 +715,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "أي من التقنيات التالية تُستخدم للتنبؤ بالنتائج المستقبلية بناءً على البيانات التاريخية؟",
+      "q": "Which of the following techniques is used to predict future outcomes based on historical data?",
+      "qAr": "أي من التقنيات التالية تُستخدم للتنبؤ بالنتائج المستقبلية بناءً على البيانات التاريخية؟",
       "options": [
+        "Clustering",
+        "Predictive Modeling",
+        "Association Rules",
+        "Sentiment Analysis"
+      ],
+      "optionsAr": [
         "التجميع (Clustering)",
         "النمذجة التنبؤية (Predictive Modeling)",
         "قواعد الارتباط (Association Rules)",
@@ -584,11 +731,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "التجميع يجمع النقاط المتشابهة معًا ولا يختص بالتنبؤ الزمني من بيانات تاريخية.",
-        "2": "قواعد الارتباط تكتشف العلاقات بين العناصر في مجموعة البيانات.",
-        "3": "تحليل المشاعر يحلل النصوص بـ NLP لتحديد الشعور المعبر عنه."
+        "0": "Clustering groups similar data points together rather than focusing on forecasting from historical data.",
+        "2": "Association rules discover relationships between items in a dataset.",
+        "3": "Sentiment analysis analyzes text with NLP to determine expressed sentiment."
       },
-      "explain": "النمذجة التنبؤية (Predictive Modeling) تستخدم البيانات التاريخية لإجراء تنبؤات حول الأحداث أو السلوكيات المستقبلية.",
+      "explain": "Predictive Modeling uses historical data to make predictions about future events or behaviors.",
+      "explainAr": "النمذجة التنبؤية (Predictive Modeling) تستخدم البيانات التاريخية لإجراء تنبؤات حول الأحداث أو السلوكيات المستقبلية.",
       "src": { "file": "datascience-f15", "page": 3 }
     },
     {
@@ -597,8 +745,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "أي لغات برمجة تُستخدم بشكل شائع لتطبيق تقنيات تحليل البيانات؟",
+      "q": "Which programming languages are commonly used to implement data analytics techniques?",
+      "qAr": "أي لغات برمجة تُستخدم بشكل شائع لتطبيق تقنيات تحليل البيانات؟",
       "options": [
+        "HTML and CSS",
+        "Java and C++",
+        "R and Python",
+        "Ruby and Swift"
+      ],
+      "optionsAr": [
         "HTML و CSS",
         "Java و C++",
         "R و Python",
@@ -606,11 +761,12 @@
       ],
       "answer": 2,
       "whyWrong": {
-        "0": "HTML و CSS لغتان لتصميم صفحات الويب.",
-        "1": "ذُكرت Java و C++ مع النمذجة الكائنية (OOM) لا كتقنيات تحليل بيانات رئيسية هنا.",
-        "3": "لم تُذكر Ruby أو Swift في أدوات تحليل البيانات بالمحاضرة."
+        "0": "HTML and CSS are web design languages.",
+        "1": "Java and C++ were mentioned with Object-Oriented Modeling (OOM), not as primary data analytics languages here.",
+        "3": "Ruby and Swift were not listed among the data analytics tools in the lecture."
       },
-      "explain": "تُطبق تقنيات تحليل البيانات باستخدام أدوات ولغات مثل R و Python و SQL.",
+      "explain": "Data analytics techniques are implemented using tools and languages such as R, Python, and SQL.",
+      "explainAr": "تُطبق تقنيات تحليل البيانات باستخدام أدوات ولغات مثل R و Python و SQL.",
       "src": { "file": "datascience-f15", "page": 3 }
     },
     {
@@ -619,10 +775,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "يستخدم تحليل المشاعر (Sentiment Analysis) معالجة اللغة الطبيعية (NLP) لتحليل البيانات النصية وتحديد المشاعر المعبّر عنها فيها.",
+      "q": "Sentiment Analysis uses Natural Language Processing (NLP) to analyze text data and determine the sentiment expressed in it.",
+      "qAr": "يستخدم تحليل المشاعر (Sentiment Analysis) معالجة اللغة الطبيعية (NLP) لتحليل البيانات النصية وتحديد المشاعر المعبّر عنها فيها.",
       "answer": true,
-      "whyWrong": "العبارة صحيحة؛ فتحليل المشاعر يعتمد على NLP لتحديد ما إذا كانت المشاعر إيجابية أو سلبية أو محايدة.",
-      "explain": "ورد هذا التعريف نصًا في المحاضرة وفي الاختبار النهائي.",
+      "whyWrong": "This statement is true; Sentiment Analysis relies on NLP to determine whether sentiment is positive, negative, or neutral.",
+      "explain": "This exact definition appears in both the lecture and the final exam.",
+      "explainAr": "ورد هذا التعريف نصًا في المحاضرة وفي الاختبار النهائي.",
       "src": { "file": "datascience-f15", "page": 1 }
     },
     {
@@ -631,10 +789,12 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "exam",
-      "q": "التقنية الإحصائية الوحيدة المستخدمة في نمذجة البيانات هي تحليل الانحدار (Regression Analysis).",
+      "q": "The only statistical technique used in data modeling is Regression Analysis.",
+      "qAr": "التقنية الإحصائية الوحيدة المستخدمة في نمذجة البيانات هي تحليل الانحدار (Regression Analysis).",
       "answer": false,
-      "whyWrong": "تحليل الانحدار ليس التقنية الوحيدة؛ فالإحصاء يُستخدم أيضًا لفهم توزيع البيانات، اكتشاف القيم الشاذة، واختبار الفرضيات.",
-      "explain": "توجد تقنيات إحصائية متعددة في نمذجة البيانات والتحليل، وليس الانحدار فقط.",
+      "whyWrong": "Regression analysis is not the only technique; statistics is also used to understand data distribution, identify outliers, and test hypotheses.",
+      "explain": "Multiple statistical techniques are used in data modeling and analytics, not regression alone.",
+      "explainAr": "توجد تقنيات إحصائية متعددة في نمذجة البيانات والتحليل، وليس الانحدار فقط.",
       "src": { "file": "datascience-f15", "page": 1 }
     },
     {
@@ -643,8 +803,15 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "أي من التالي ليس من أنواع تحليل الانحدار (Regression) المذكورة في المحاضرة؟",
+      "q": "Which of the following is NOT one of the types of Regression Analysis mentioned in the lecture?",
+      "qAr": "أي من التالي ليس من أنواع تحليل الانحدار (Regression) المذكورة في المحاضرة؟",
       "options": [
+        "Linear Regression",
+        "Circular Regression",
+        "Logistic Regression",
+        "Polynomial Regression"
+      ],
+      "optionsAr": [
         "الانحدار الخطي (Linear Regression)",
         "الانحدار الدائري (Circular Regression)",
         "الانحدار اللوجستي (Logistic Regression)",
@@ -652,11 +819,12 @@
       ],
       "answer": 1,
       "whyWrong": {
-        "0": "الانحدار الخطي مذكور ضمن الأنواع الثلاثة.",
-        "2": "الانحدار اللوجستي مذكور ضمن الأنواع الثلاثة.",
-        "3": "الانحدار متعدد الحدود مذكور ضمن الأنواع الثلاثة."
+        "0": "Linear Regression is one of the three mentioned types.",
+        "2": "Logistic Regression is one of the three mentioned types.",
+        "3": "Polynomial Regression is one of the three mentioned types."
       },
-      "explain": "أنواع تحليل الانحدار المذكورة في المحاضرة هي: الخطي، اللوجستي، ومتعدد الحدود فقط.",
+      "explain": "The only types of regression analysis mentioned in the lecture are Linear, Logistic, and Polynomial Regression.",
+      "explainAr": "أنواع تحليل الانحدار المذكورة في المحاضرة هي: الخطي، اللوجستي، ومتعدد الحدود فقط.",
       "src": { "file": "datascience-f19", "page": 2 }
     },
     {
@@ -665,8 +833,15 @@
       "difficulty": 2,
       "skill": "applied",
       "origin": "quiz",
-      "q": "التنبؤ بالمبيعات استنادًا إلى الإنفاق على الإعلانات يُعد مثالًا على:",
+      "q": "Predicting sales based on advertising spend is an example of:",
+      "qAr": "التنبؤ بالمبيعات استنادًا إلى الإنفاق على الإعلانات يُعد مثالًا على:",
       "options": [
+        "Regression",
+        "Clustering",
+        "Classification",
+        "Sentiment Analysis"
+      ],
+      "optionsAr": [
         "الانحدار (Regression)",
         "التجميع (Clustering)",
         "التصنيف (Classification)",
@@ -674,11 +849,12 @@
       ],
       "answer": 0,
       "whyWrong": {
-        "1": "التجميع يقسّم البيانات غير المعنونة لمجموعات متشابهة.",
-        "2": "التصنيف يتنبأ بفئة محددة وليس بقيمة رقمية مستمرة مثل المبيعات.",
-        "3": "تحليل المشاعر يحلل النصوص فقط."
+        "1": "Clustering partitions unlabeled data into similar groups.",
+        "2": "Classification predicts a discrete class rather than a continuous numerical value like sales.",
+        "3": "Sentiment analysis analyzes text data only."
       },
-      "explain": "الانحدار يبني علاقة بين متغيرين (مثل الإنفاق الإعلاني والمبيعات) للتنبؤ بالقيم.",
+      "explain": "Regression models the relationship between two variables (such as advertising spend and sales) to predict values.",
+      "explainAr": "الانحدار يبني علاقة بين متغيرين (مثل الإنفاق الإعلاني والمبيعات) للتنبؤ بالقيم.",
       "src": { "file": "datascience-f19", "page": 2 }
     },
     {
@@ -687,8 +863,15 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "quiz",
-      "q": "ما مفتاح نجاح تخزين البيانات (Data Warehousing)؟",
+      "q": "What is the key to successful Data Warehousing?",
+      "qAr": "ما مفتاح نجاح تخزين البيانات (Data Warehousing)؟",
       "options": [
+        "Buying the most expensive tool on the market",
+        "Avoiding the use of ETL",
+        "Relying on a single data source only",
+        "A clear understanding of the business problem and the data sources involved"
+      ],
+      "optionsAr": [
         "شراء أغلى أداة في السوق",
         "تجنب استخدام تقنية ETL",
         "الاعتماد على مصدر بيانات واحد فقط",
@@ -696,11 +879,12 @@
       ],
       "answer": 3,
       "whyWrong": {
-        "0": "نجاح المستودع لا يرتبط بسعر الأداة.",
-        "1": "ETL تقنية أساسية لتحميل البيانات إلى المستودع.",
-        "2": "مستودع البيانات يجمع البيانات من مصادر متعددة وليس مصدرًا واحدًا."
+        "0": "Warehouse success does not depend on the price of the tool.",
+        "1": "ETL is an essential technique for loading data into the warehouse.",
+        "2": "A data warehouse integrates data from multiple sources, not just one."
       },
-      "explain": "يكمن مفتاح نجاح Data Warehousing في الفهم الواضح للمشكلة التجارية ومصادر البيانات المعنية.",
+      "explain": "The key to successful Data Warehousing is a clear understanding of the business problem and the data sources involved.",
+      "explainAr": "يكمن مفتاح نجاح Data Warehousing في الفهم الواضح للمشكلة التجارية ومصادر البيانات المعنية.",
       "src": { "file": "datascience-f19", "page": 3 }
     },
     {
@@ -709,10 +893,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "يحتفظ تخزين البيانات (Data Warehousing) بكل مصدر في مستودع منفصل ولا يدمجها أبدًا.",
+      "q": "Data Warehousing keeps every data source in a separate repository and never integrates them.",
+      "qAr": "يحتفظ تخزين البيانات (Data Warehousing) بكل مصدر في مستودع منفصل ولا يدمجها أبدًا.",
       "answer": false,
-      "whyWrong": "العكس هو الصحيح؛ فمستودع البيانات يدمج البيانات من مصادر مختلفة في مستودع مركزي واحد (Single Repository).",
-      "explain": "يقوم Data Warehousing بجمع وتخزين وإدارة البيانات من مصادر متعددة في مستودع واحد مركزي.",
+      "whyWrong": "The opposite is true; Data Warehousing integrates data from different sources into a single central repository.",
+      "explain": "Data Warehousing collects, stores, and manages data from multiple sources in one central repository.",
+      "explainAr": "يقوم Data Warehousing بجمع وتخزين وإدارة البيانات من مصادر متعددة في مستودع واحد مركزي.",
       "src": { "file": "datascience-f19", "page": 4 }
     },
     {
@@ -721,10 +907,12 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "quiz",
-      "q": "في مستودعات البيانات، يرمز الاختصار ETL إلى Evaluate, Test, Launch.",
+      "q": "In Data Warehousing, the acronym ETL stands for Evaluate, Test, Launch.",
+      "qAr": "في مستودعات البيانات، يرمز الاختصار ETL إلى Evaluate, Test, Launch.",
       "answer": false,
-      "whyWrong": "الاختصار الصحيح هو Extract, Transform, Load (استخراج، تحويل، تحميل).",
-      "explain": "ETL تعني Extract, Transform, Load لاستخراج البيانات وتحويلها لصيغة موحدة وتحميلها في المستودع.",
+      "whyWrong": "The correct expansion is Extract, Transform, Load.",
+      "explain": "ETL stands for Extract, Transform, Load—extracting data, transforming it into a common format, and loading it into the warehouse.",
+      "explainAr": "ETL تعني Extract, Transform, Load لاستخراج البيانات وتحويلها لصيغة موحدة وتحميلها في المستودع.",
       "src": { "file": "datascience-f19", "page": 4 }
     },
     {
@@ -733,9 +921,11 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "quiz",
-      "q": "يقوم تحليل التجميع (Clustering) بتقسيم البيانات ____ إلى مجموعات بحيث تقع النقاط المتشابهة في نفس المجموعة.",
-      "answers": ["غير المعنونة", "غير المصنفة", "غير الموسومة", "unlabeled", "Unlabeled"],
-      "explain": "يعمل التجميع على البيانات غير المعنونة (Unlabeled Data) دون وجود فئات محددة مسبقًا.",
+      "q": "Clustering analysis partitions ____ data into groups so that similar data points fall into the same cluster.",
+      "qAr": "يقوم تحليل التجميع (Clustering) بتقسيم البيانات ____ إلى مجموعات بحيث تقع النقاط المتشابهة في نفس المجموعة.",
+      "answers": ["unlabeled", "Unlabeled", "unlabelled", "Unlabelled", "غير المعنونة", "غير المصنفة", "غير الموسومة"],
+      "explain": "Clustering works on unlabeled data without predefined categories.",
+      "explainAr": "يعمل التجميع على البيانات غير المعنونة (Unlabeled Data) دون وجود فئات محددة مسبقًا.",
       "src": { "file": "datascience-f19", "page": 3 }
     },
     {
@@ -743,14 +933,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "طابق بين كل تقنية تحليل والمثال المناسب لها من المحاضرة:",
+      "q": "Match each analytics technique to its corresponding example from the lecture:",
+      "qAr": "طابق بين كل تقنية تحليل والمثال المناسب لها من المحاضرة:",
       "pairs": [
-        { "left": "Clustering (التجميع)", "right": "تقسيم العملاء إلى شرائح حسب سلوكهم" },
-        { "left": "Classification (التصنيف)", "right": "التنبؤ بما إذا كان العميل سيترك الخدمة أم لا" },
-        { "left": "Regression (الانحدار)", "right": "التنبؤ بالمبيعات بناءً على الإنفاق الإعلاني" },
-        { "left": "Association Rules (قواعد الارتباط)", "right": "توصية المنتجات استنادًا إلى سجل الشراء" }
+        { "left": "Clustering", "right": "Segmenting customers based on their behavior" },
+        { "left": "Classification", "right": "Predicting whether a customer will churn or not" },
+        { "left": "Regression", "right": "Predicting sales based on advertising spend" },
+        { "left": "Association Rules", "right": "Recommending products based on purchase history" }
       ],
-      "explain": "كل تقنية تُستخدم لحل نوع محدد من أسئلة الأعمال: التجميع للتقسيم، التصنيف للفئات (نعم/لا)، الانحدار للعلاقات العددية، وقواعد الارتباط لربط المنتجات.",
+      "explain": "Each technique solves a specific business question: clustering for segmentation, classification for categories (yes/no), regression for numerical relationships, and association rules for linking products.",
+      "explainAr": "كل تقنية تُستخدم لحل نوع محدد من أسئلة الأعمال: التجميع للتقسيم، التصنيف للفئات (نعم/لا)، الانحدار للعلاقات العددية، وقواعد الارتباط لربط المنتجات.",
       "src": { "file": "datascience-f03", "page": "11-12" }
     },
     {
@@ -758,13 +950,15 @@
       "type": "order",
       "difficulty": 1,
       "skill": "recall",
-      "q": "رتّب مراحل تقنية ETL في مستودعات البيانات بالترتيب الصحيح:",
+      "q": "Arrange the stages of the ETL process in Data Warehousing in the correct order:",
+      "qAr": "رتّب مراحل تقنية ETL في مستودعات البيانات بالترتيب الصحيح:",
       "items": [
-        "استخراج البيانات من مصادرها المختلفة (Extract)",
-        "تحويل البيانات إلى صيغة موحدة (Transform)",
-        "تحميل البيانات داخل مستودع البيانات (Load)"
+        "Extract data from its various sources",
+        "Transform data into a common format",
+        "Load data into the data warehouse"
       ],
-      "explain": "تبدأ عملية ETL باستخراج البيانات (Extract)، ثم تحويلها لصيغة موحدة (Transform)، وأخيرًا تحميلها في المستودع (Load).",
+      "explain": "The ETL process starts by extracting data (Extract), then transforming it into a unified format (Transform), and finally loading it into the warehouse (Load).",
+      "explainAr": "تبدأ عملية ETL باستخراج البيانات (Extract)، ثم تحويلها لصيغة موحدة (Transform)، وأخيرًا تحميلها في المستودع (Load).",
       "src": { "file": "datascience-f03", "page": "23-24" }
     },
     {
@@ -772,10 +966,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "وضّح دور الإحصاء (Statistics) في كلٍّ من نمذجة البيانات (Data Modeling) والتحليل (Analytics).",
-      "answer": "في نمذجة البيانات يُستخدم الإحصاء لفهم توزيع البيانات (Distribution)، وتحديد القيم الشاذة (Outliers)، وتحديد العلاقات بين المتغيرات. أما في التحليل فيُستخدم لبناء نماذج تتنبأ بالنتائج المستقبلية وتحديد الاتجاهات (Trends) في البيانات.",
-      "keywords": ["توزيع البيانات", "القيم الشاذة", "العلاقات بين المتغيرات", "التنبؤ", "الاتجاهات"],
-      "explain": "يُعد الإحصاء ركيزة أساسية في كلا المجالين لفهم البيانات الخام واستخلاص نتائج ذات معنى منها.",
+      "q": "Explain the role of Statistics in both Data Modeling and Analytics.",
+      "qAr": "وضّح دور الإحصاء (Statistics) في كلٍّ من نمذجة البيانات (Data Modeling) والتحليل (Analytics).",
+      "answer": "In Data Modeling, statistics is used to understand data distribution, identify outliers, and determine relationships between variables. In Analytics, it is used to build models that predict future outcomes and identify trends in data.",
+      "answerAr": "في نمذجة البيانات يُستخدم الإحصاء لفهم توزيع البيانات (Distribution)، وتحديد القيم الشاذة (Outliers)، وتحديد العلاقات بين المتغيرات. أما في التحليل فيُستخدم لبناء نماذج تتنبأ بالنتائج المستقبلية وتحديد الاتجاهات (Trends) في البيانات.",
+      "keywords": ["distribution", "outliers", "relationships", "predict", "trends"],
+      "explain": "Statistics is a foundational pillar in both areas for making sense of raw data and extracting meaningful conclusions.",
+      "explainAr": "يُعد الإحصاء ركيزة أساسية في كلا المجالين لفهم البيانات الخام واستخلاص نتائج ذات معنى منها.",
       "src": { "file": "datascience-f03", "page": "25-26" }
     }
   ]

@@ -1,10 +1,19 @@
 {
   "id": "l10",
   "unit": "u3",
-  "title": "مكتبة Pandas",
-  "subtitle": "معالجة وتحليل البيانات المنظمة: Series و DataFrame، الفهرسة والفلترة، CSV، البيانات المفقودة، والإحصاء الوصفي",
+  "title": "Pandas Library",
+  "ar": "مكتبة Pandas",
+  "subtitle": "Structured data manipulation and analysis: Series & DataFrame, indexing and filtering, CSV, missing data, and descriptive statistics",
+  "subtitleAr": "معالجة وتحليل البيانات المنظمة: Series و DataFrame، الفهرسة والفلترة، CSV، البيانات المفقودة، والإحصاء الوصفي",
   "estMinutes": 65,
   "objectives": [
+    "Explain what Pandas is, its relationship with NumPy, and how to install, import, and check its version",
+    "Create Series and DataFrame objects from multiple sources and distinguish between positional slicing and label-based slicing",
+    "Use indexing tools (loc and iloc) and apply single-condition or multi-condition filtering using & and |",
+    "Read and export CSV files and configure their parameters (sep, header, index_col, usecols, index, and columns)",
+    "Detect and handle missing values (isnull, fillna, dropna), modify tables, and compute descriptive statistics"
+  ],
+  "objectivesAr": [
     "توضيح ماهية مكتبة Pandas وعلاقتها بمكتبة NumPy وطرق تثبيتها واستيرادها والتحقق من إصدارها",
     "إنشاء كائنات Series و DataFrame من مصادر متعددة والتمييز بين التقطيع بالموقع والتقطيع بالـ Label",
     "استخدام أدوات الوصول والفهرسة (loc و iloc) وتطبيق الفلترة بشرط واحد أو عدة شروط باستخدام & و |",
@@ -14,27 +23,37 @@
   "intro": [
     {
       "type": "p",
-      "text": "مكتبة **Pandas** هي مكتبة بايثون مخصصة لمعالجة البيانات المنظمة (Data Manipulation) وتحليلها (Data Analysis)، وهي **مبنية فوق مكتبة NumPy** وتستفيد من مصفوفاتها عالية الأداء. تسهّل Pandas مهام تنظيف البيانات (Cleaning)، واستكشافها (Exploration)، وتحويلها (Transformation)، وتناسب مجموعات البيانات الصغيرة والكبيرة على حد سواء.",
+      "text": "**Pandas** is a Python library dedicated to structured **Data Manipulation** and **Data Analysis**. It is **built on top of NumPy** and leverages its high-performance arrays. Pandas simplifies data **cleaning**, **exploration**, and **transformation**, and is well-suited for both small and large datasets.",
+      "ar": "مكتبة **Pandas** هي مكتبة بايثون مخصصة لمعالجة البيانات المنظمة (Data Manipulation) وتحليلها (Data Analysis)، وهي **مبنية فوق مكتبة NumPy** وتستفيد من مصفوفاتها عالية الأداء. تسهّل Pandas مهام تنظيف البيانات (Cleaning)، واستكشافها (Exploration)، وتحويلها (Transformation)، وتناسب مجموعات البيانات الصغيرة والكبيرة على حد سواء.",
       "src": { "file": "python1-f12", "page": 1 }
     },
     {
       "type": "note",
       "variant": "important",
-      "title": "الفرق الجوهري بين NumPy و Pandas",
-      "text": "بينما تتعامل NumPy مع مصفوفات رقمية من نوع واحد وفهارس رقمية فقط (`0, 1, 2`)، توفّر Pandas جداول كاملة بأعمدة ذات أنواع بيانات مختلفة (نصوص، أرقام، تواريخ)، وعناوين مسمّاة (Labels) للصفوف والأعمدة، وأدوات جاهزة للتعامل مع القيم المفقودة (`NaN`).",
+      "title": "The Key Difference Between NumPy and Pandas",
+      "text": "While NumPy works with single-type numerical arrays and integer indices only (`0, 1, 2`), Pandas provides full tables with columns of different data types (strings, numbers, dates), named **Labels** for rows and columns, and built-in tools for handling missing values (`NaN`).",
+      "ar": "بينما تتعامل NumPy مع مصفوفات رقمية من نوع واحد وفهارس رقمية فقط (`0, 1, 2`)، توفّر Pandas جداول كاملة بأعمدة ذات أنواع بيانات مختلفة (نصوص، أرقام، تواريخ)، وعناوين مسمّاة (Labels) للصفوف والأعمدة، وأدوات جاهزة للتعامل مع القيم المفقودة (`NaN`).",
       "src": { "file": "python1-f12", "page": 1 }
     }
   ],
   "sections": [
     {
       "id": "s1",
-      "title": "تثبيت Pandas وهياكل البيانات الأساسية: Series",
+      "title": "Installing Pandas and Core Data Structures: Series",
+      "ar": "تثبيت Pandas وهياكل البيانات الأساسية: Series",
       "blocks": [
         {
           "type": "table",
-          "title": "تثبيت واستيراد والتحقق من مكتبة Pandas",
-          "headers": ["الخطوة", "الأمر / الكود", "ملاحظة"],
+          "title": "Installing, Importing, and Verifying Pandas",
+          "headers": ["Step", "Command / Code", "Note"],
           "rows": [
+            ["Standard install (pip)", "pip install pandas", "Most common method for standard Python installations"],
+            ["Install via Anaconda", "conda install pandas", "Recommended for data science environments (includes NumPy and SciPy)"],
+            ["Check Python version", "python --version", "Pandas works with Python 3.7 and above (per the slide)"],
+            ["Standard import", "import pandas as pd", "The conventional alias is pd"],
+            ["Verify installation & version", "print(pd.__version__)", "Double underscores before and after, no parentheses"]
+          ],
+          "rowsAr": [
             ["التثبيت العادي (pip)", "pip install pandas", "الطريقة الأشهر لتثبيتات بايثون العادية"],
             ["التثبيت عبر Anaconda", "conda install pandas", "موصى بها لبيئات علم البيانات (تشمل NumPy و SciPy)"],
             ["التحقق من إصدار بايثون", "python --version", "تعمل Pandas مع Python 3.7 فأعلى (حسب الشريحة)"],
@@ -45,14 +64,15 @@
         },
         {
           "type": "def",
-          "term": "السلسلة (Pandas Series)",
-          "text": "مصفوفة أحادية البُعد (1D) لها عناوين صفوف (Index Labels)، قادرة على تخزين أي نوع بيانات، وتشبه عموداً واحداً في DataFrame أو مصفوفة NumPy، وتدعم العمليات المتجهة عنصراً بعنصر (Vectorized Operations). ووجود قيمة مفقودة `np.nan` داخل أعداد صحيحة يحوّل نوعها إلى `float64`.",
+          "term": "Pandas Series",
+          "text": "A 1D labeled array with row index labels, capable of storing any data type. It resembles a single column in a DataFrame or a NumPy array, and supports element-wise vectorized operations. Having a missing value `np.nan` among integers converts its dtype to `float64`.",
+          "ar": "مصفوفة أحادية البُعد (1D) لها عناوين صفوف (Index Labels)، قادرة على تخزين أي نوع بيانات، وتشبه عموداً واحداً في DataFrame أو مصفوفة NumPy، وتدعم العمليات المتجهة عنصراً بعنصر (Vectorized Operations). ووجود قيمة مفقودة `np.nan` داخل أعداد صحيحة يحوّل نوعها إلى `float64`.",
           "src": { "file": "python1-f12", "page": 5 }
         },
         {
           "type": "code",
           "lang": "python",
-          "title": "طرق إنشاء Series (من قائمة، قاموس، فهرس مخصص، NumPy، قيمة مفردة)",
+          "title": "Ways to Create a Series (from List, Dict, Custom Index, NumPy, Scalar)",
           "code": "import pandas as pd\nimport numpy as np\n\ns1 = pd.Series([1, 2, 3, 4])                           # index افتراضي: 0, 1, 2, 3\ns2 = pd.Series({'a': 10, 'b': 20, 'c': 30})            # المفاتيح تصبح index\ns3 = pd.Series([1, 2, 3, 4], index=['a','b','c','d'])  # index مخصص\ns4 = pd.Series(np.array([1, 2, 3, 4]))                 # من مصفوفة NumPy\ns5 = pd.Series(5, index=[0, 1, 2, 3])                  # قيمة مفردة تتكرر لكل index\nprint(s2)",
           "output": "a    10\nb    20\nc    30\ndtype: int64",
           "src": { "file": "python1-f12", "page": 7 }
@@ -60,14 +80,15 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "أهم فرق في التقطيع (Slicing) داخل Series",
-          "text": "عند التقطيع **بالموقع الرقمي** مثل `s[1:4]` تُستبعد النهاية (يُرجع المواقع 1 و 2 و 3 فقط)، أما عند التقطيع **بالـ Label** مثل `s['a':'c']` فتكون النهاية **مشمولة (Inclusive)** فيُرجع `'a'` و `'b'` و `'c'`. كما يدعم التقطيع الخطوات مثل `s[0:5:2]` (كل عنصر ثانٍ من 0 إلى 4).",
+          "title": "Most Important Slicing Difference in a Series",
+          "text": "When slicing **by integer position** such as `s[1:4]`, the end is excluded (returns positions 1, 2, and 3 only). When slicing **by label** such as `s['a':'c']`, the end is **inclusive** (returns `'a'`, `'b'`, and `'c'`). Slicing also supports steps, such as `s[0:5:2]` (every second element from 0 to 4).",
+          "ar": "عند التقطيع **بالموقع الرقمي** مثل `s[1:4]` تُستبعد النهاية (يُرجع المواقع 1 و 2 و 3 فقط)، أما عند التقطيع **بالـ Label** مثل `s['a':'c']` فتكون النهاية **مشمولة (Inclusive)** فيُرجع `'a'` و `'b'` و `'c'`. كما يدعم التقطيع الخطوات مثل `s[0:5:2]` (كل عنصر ثانٍ من 0 إلى 4).",
           "src": { "file": "python1-f12", "page": 10 }
         },
         {
           "type": "code",
           "lang": "python",
-          "title": "الوصول والتقطيع في Series بالموقع والـ Label والخطوات",
+          "title": "Accessing and Slicing a Series by Position, Label, and Step",
           "code": "import pandas as pd\n\ns = pd.Series([10, 20, 30, 40, 50], index=['a', 'b', 'c', 'd', 'e'])\nprint(s['a'])       # بالـ label\nprint(s[1:4])       # بالموقع (1، 2، 3)\nprint(s['a':'c'])   # بالـ label (شامل c)\nprint(s[::2])       # بخطوة 2",
           "output": "10\nb    20\nc    30\nd    40\ndtype: int64\na    10\nb    20\nc    30\ndtype: int64\na    10\nc    30\ne    50\ndtype: int64",
           "src": { "file": "python1-f12", "page": 11 }
@@ -77,43 +98,50 @@
         {
           "id": "l10-c01",
           "type": "mcq",
-          "q": "في السلسلة `s = pd.Series([10, 20, 30, 40, 50], index=['a', 'b', 'c', 'd', 'e'])`، ما العناصر التي يُرجعها `s['a':'c']`؟",
-          "options": ["`a, b` فقط", "`a, b, c`", "`b, c` فقط", "`a, c` فقط"],
+          "q": "In `s = pd.Series([10, 20, 30, 40, 50], index=['a', 'b', 'c', 'd', 'e'])`, which elements does `s['a':'c']` return?",
+          "qAr": "في السلسلة `s = pd.Series([10, 20, 30, 40, 50], index=['a', 'b', 'c', 'd', 'e'])`، ما العناصر التي يُرجعها `s['a':'c']`؟",
+          "options": ["`a, b` only", "`a, b, c`", "`b, c` only", "`a, c` only"],
+          "optionsAr": ["`a, b` فقط", "`a, b, c`", "`b, c` فقط", "`a, c` فقط"],
           "answer": 1,
           "whyWrong": [
-            "التقطيع بالـ Label يشمل النهاية `'c'` ولا يستبعدها.",
+            "Label-based slicing includes the endpoint `'c'` rather than excluding it.",
             "",
-            "يبدأ التقطيع من `'a'` شاملةً إياها.",
-            "يأخذ جميع العناصر المتتابعة بين `'a'` و `'c'` وليس الطرفين فقط."
+            "Slicing starts at `'a'` inclusively.",
+            "It selects all contiguous elements between `'a'` and `'c'`, not just the endpoints."
           ],
-          "explain": "التقطيع بالـ Label في Pandas شامل للنهاية (Inclusive)، لذا `s['a':'c']` يُرجع `a, b, c`.",
+          "explain": "Label-based slicing in Pandas is inclusive of the endpoint, so `s['a':'c']` returns `a, b, c`.",
+          "explainAr": "التقطيع بالـ Label في Pandas شامل للنهاية (Inclusive)، لذا `s['a':'c']` يُرجع `a, b, c`.",
           "src": { "file": "python1-f12", "page": 10 }
         },
         {
           "id": "l10-c02",
           "type": "tf",
-          "q": "عند إنشاء `Series` من قاموس (Dictionary)، تصبح مفاتيح القاموس هي الفهرس (`index`) وتصبح قيمه هي بيانات السلسلة.",
+          "q": "When creating a `Series` from a dictionary, the dictionary's keys become the `index` and its values become the Series data.",
+          "qAr": "عند إنشاء `Series` من قاموس (Dictionary)، تصبح مفاتيح القاموس هي الفهرس (`index`) وتصبح قيمه هي بيانات السلسلة.",
           "answer": true,
-          "whyWrong": "في `pd.Series({'a': 10, 'b': 20})`, تُشتق عناوين الفهرس مباشرة من مفاتيح القاموس.",
-          "explain": "مفاتيح القاموس تتحول تلقائياً إلى `index` في `Series` (بينما تتحول إلى أسماء أعمدة في `DataFrame`).",
+          "whyWrong": "In `pd.Series({'a': 10, 'b': 20})`, the index labels are derived directly from the dictionary keys.",
+          "explain": "Dictionary keys automatically become the `index` in a `Series` (whereas they become column names in a `DataFrame`).",
+          "explainAr": "مفاتيح القاموس تتحول تلقائياً إلى `index` في `Series` (بينما تتحول إلى أسماء أعمدة في `DataFrame`).",
           "src": { "file": "python1-f12", "page": 6 }
         }
       ]
     },
     {
       "id": "s2",
-      "title": "إطار البيانات (DataFrame) والفهرسة (loc / iloc) والفلترة",
+      "title": "DataFrame, Indexing (loc / iloc), and Filtering",
+      "ar": "إطار البيانات (DataFrame) والفهرسة (loc / iloc) والفلترة",
       "blocks": [
         {
           "type": "def",
-          "term": "إطار البيانات (DataFrame)",
-          "text": "هيكل بيانات ثنائي البُعد (2D) ذو محاور مسمّاة: صفوف (`index`) وأعمدة (`columns`)، يشبه جدول قاعدة بيانات أو ورقة Excel. وهو عبارة عن مجموعة من كائنات `Series` تشترك في نفس الـ `index`. يتميز بأنه قابل لتغيير الحجم (`Size mutable`) ويدعم أنواع بيانات مختلفة عبر الأعمدة (`Heterogeneous`).",
+          "term": "DataFrame",
+          "text": "A 2D data structure with labeled axes: rows (`index`) and columns (`columns`), resembling a database table or an Excel spreadsheet. It is a collection of `Series` objects sharing the same `index`. It is **size mutable** and supports **heterogeneous** data types across columns.",
+          "ar": "هيكل بيانات ثنائي البُعد (2D) ذو محاور مسمّاة: صفوف (`index`) وأعمدة (`columns`)، يشبه جدول قاعدة بيانات أو ورقة Excel. وهو عبارة عن مجموعة من كائنات `Series` تشترك في نفس الـ `index`. يتميز بأنه قابل لتغيير الحجم (`Size mutable`) ويدعم أنواع بيانات مختلفة عبر الأعمدة (`Heterogeneous`).",
           "src": { "file": "python1-f12", "page": 12 }
         },
         {
           "type": "code",
           "lang": "python",
-          "title": "إنشاء DataFrame والوصول للأعمدة والصفوف",
+          "title": "Creating a DataFrame and Accessing Columns and Rows",
           "code": "import pandas as pd\n\ndata = {'Name': ['Alice', 'Bob', 'Charlie'],\n        'Age': [25, 30, 35],\n        'City': ['Riyadh', 'Jeddah', 'Dammam']}\ndf = pd.DataFrame(data, index=['row1', 'row2', 'row3'])\n\nprint(type(df['Name']))            # قوس واحد → Series\nprint(type(df[['Name', 'Age']]))   # قوسان → DataFrame\nprint(df.iloc[0]['Name'])          # أول صف بالموقع\nprint(df.loc['row2', 'City'])      # خلية محددة بالـ Label",
           "output": "<class 'pandas.core.series.Series'>\n<class 'pandas.core.frame.DataFrame'>\nAlice\nJeddah",
           "src": { "file": "python1-f12", "page": 15 }
@@ -121,20 +149,21 @@
         {
           "type": "diagram",
           "kind": "compare",
-          "title": "أهم مقارنة في Pandas: loc مقابل iloc",
+          "title": "The Most Important Comparison in Pandas: loc vs. iloc",
+          "titleAr": "أهم مقارنة في Pandas: loc مقابل iloc",
           "columns": ["df.loc[rows, cols]", "df.iloc[rows, cols]"],
           "rows": [
-            { "label": "أساس الفهرسة", "cells": ["يعتمد على الأسماء (Label-based)", "يعتمد على المواقع الرقمية (Integer-based من 0)"] },
-            { "label": "نهاية التقطيع", "cells": ["شاملة للنهاية: df.loc['row1':'row3'] يشمل row3", "مستبعدة: df.iloc[0:3, 1:3] يأخذ صفوف 0–2 وأعمدة 1–2"] },
-            { "label": "الفلترة بالشروط", "cells": ["يقبل الشروط: df.loc[df['Age'] > 25]", "لا يقبل الشروط المنطقية بالاسم مباشرة"] },
-            { "label": "مثال متقدم", "cells": ["df.loc[df['final'] > 25, ['student_id', 'name']]", "df.iloc[0:3, [0, 1, 5]] و df.iloc[1] (الصف الثاني)"] }
+            { "label": "Indexing Basis", "cells": ["Label-based (uses names/labels)", "Integer-position-based (0-based positions)"] },
+            { "label": "Slice Endpoint", "cells": ["Inclusive: df.loc['row1':'row3'] includes row3", "Exclusive: df.iloc[0:3, 1:3] selects rows 0–2 and columns 1–2"] },
+            { "label": "Conditional Filtering", "cells": ["Accepts boolean conditions: df.loc[df['Age'] > 25]", "Does not directly accept label-based boolean conditions"] },
+            { "label": "Advanced Example", "cells": ["df.loc[df['final'] > 25, ['student_id', 'name']]", "df.iloc[0:3, [0, 1, 5]] and df.iloc[1] (second row)"] }
           ],
           "src": { "file": "python1-f12", "page": 22 }
         },
         {
           "type": "code",
           "lang": "python",
-          "title": "الفلترة بشرط واحد وبشروط متعددة (& و |)",
+          "title": "Filtering with Single and Multiple Conditions (& and |)",
           "code": "import pandas as pd\n\ndf = pd.DataFrame({\n    'Name': ['Alice', 'Bob', 'Charlie', 'David', 'Eva'],\n    'Age': [28, 34, 29, 42, 31],\n    'Gender': ['Female', 'Male', 'Male', 'Male', 'Female'],\n    'Salary': [48000, 52000, 50000, 62000, 58000]\n})\n\n# شرطان بـ AND (&) مع وضع كل شرط داخل أقواس\nres = df[(df['Age'] > 30) & (df['Gender'] == 'Male')]\nprint(res[['Name', 'Age', 'Salary']])",
           "output": "    Name  Age  Salary\n1    Bob   34   52000\n3  David   42   62000",
           "src": { "file": "python1-f12", "page": 20 }
@@ -142,8 +171,9 @@
         {
           "type": "note",
           "variant": "warning",
-          "title": "قواعد الفلترة المتعددة وفحص القيم المفقودة",
-          "text": "عند دمج أكثر من شرط في Pandas، يجب استخدام **`&`** (لـ AND) و **`|`** (لـ OR) بدلاً من `and` و `or`، مع وضع **كل شرط داخل أقواس** `(...) & (...)`. وللفلترة على القيم المفقودة نستخدم `df[df['final'].isnull()]` ولا نستخدم `== np.nan` أبداً.",
+          "title": "Rules for Multi-Condition Filtering and Checking Missing Values",
+          "text": "When combining multiple conditions in Pandas, you must use **`&`** (for AND) and **`|`** (for OR) instead of `and` and `or`, and wrap **each condition in parentheses** `(...) & (...)`. To filter for missing values, use `df[df['final'].isnull()]`—never use `== np.nan`.",
+          "ar": "عند دمج أكثر من شرط في Pandas، يجب استخدام **`&`** (لـ AND) و **`|`** (لـ OR) بدلاً من `and` و `or`، مع وضع **كل شرط داخل أقواس** `(...) & (...)`. وللفلترة على القيم المفقودة نستخدم `df[df['final'].isnull()]` ولا نستخدم `== np.nan` أبداً.",
           "src": { "file": "python1-f12", "page": 29 }
         }
       ],
@@ -151,8 +181,15 @@
         {
           "id": "l10-c03",
           "type": "mcq",
-          "q": "ماذا يختار التعبير `df.iloc[0:3, 1:3]`؟",
+          "q": "What does the expression `df.iloc[0:3, 1:3]` select?",
+          "qAr": "ماذا يختار التعبير `df.iloc[0:3, 1:3]`؟",
           "options": [
+            "Rows 0 to 3 and columns 1 to 3",
+            "Rows 0 to 2 and columns 1 to 2",
+            "Rows 1 to 3 and columns 0 to 2",
+            "Row 3 and column 3 only"
+          ],
+          "optionsAr": [
             "الصفوف 0 إلى 3 والأعمدة 1 إلى 3",
             "الصفوف 0 إلى 2 والأعمدة 1 إلى 2",
             "الصفوف 1 إلى 3 والأعمدة 0 إلى 2",
@@ -160,39 +197,50 @@
           ],
           "answer": 1,
           "whyWrong": [
-            "`iloc` يستبعد النهاية في التقطيع مثل NumPy.",
+            "`iloc` excludes the endpoint in slicing, just like NumPy.",
             "",
-            "الأول للصفوف `0:3` والثاني للأعمدة `1:3`.",
-            "التعبير يحدد نطاقاً (Slice) وليس خلية واحدة."
+            "The first slice `0:3` is for rows and the second `1:3` is for columns.",
+            "The expression selects a slice range, not a single cell."
           ],
-          "explain": "في `iloc` تكون النهاية مستبعدة دائماً؛ لذا `0:3` تعني الصفوف 0 و 1 و 2، و `1:3` تعني العمودين 1 و 2.",
+          "explain": "In `iloc`, the stop index is always excluded; therefore `0:3` selects rows 0, 1, and 2, and `1:3` selects columns 1 and 2.",
+          "explainAr": "في `iloc` تكون النهاية مستبعدة دائماً؛ لذا `0:3` تعني الصفوف 0 و 1 و 2، و `1:3` تعني العمودين 1 و 2.",
           "src": { "file": "python1-f12", "page": 21 }
         },
         {
           "id": "l10-c04",
           "type": "tf",
-          "q": "التعبير `df[['Name', 'Age']]` يُرجع كائن `Series`.",
+          "q": "The expression `df[['Name', 'Age']]` returns a `Series` object.",
+          "qAr": "التعبير `df[['Name', 'Age']]` يُرجع كائن `Series`.",
           "answer": false,
-          "whyWrong": "اختيار عمود واحد بقوس واحد `df['Name']` يُرجع `Series`، أما اختيار أكثر من عمود بقوسين `df[['Name', 'Age']]` فيُرجع `DataFrame`.",
-          "explain": "تمرير قائمة أسماء أعمدة داخل قوسين مزدوجين `[[...]]` يُرجع دائماً `DataFrame`.",
+          "whyWrong": "Selecting a single column with single brackets `df['Name']` returns a `Series`, whereas selecting multiple columns with double brackets `df[['Name', 'Age']]` returns a `DataFrame`.",
+          "explain": "Passing a list of column names inside double brackets `[[...]]` always returns a `DataFrame`.",
+          "explainAr": "تمرير قائمة أسماء أعمدة داخل قوسين مزدوجين `[[...]]` يُرجع دائماً `DataFrame`.",
           "src": { "file": "python1-f12", "page": 14 }
         }
       ]
     },
     {
       "id": "s3",
-      "title": "قراءة البيانات وتصديرها (CSV & Excel)",
+      "title": "Reading and Exporting Data (CSV & Excel)",
+      "ar": "قراءة البيانات وتصديرها (CSV & Excel)",
       "blocks": [
         {
           "type": "p",
-          "text": "تُعد صيغة **CSV** (اختصار لـ **Comma-Separated Values** — قيم مفصولة بفواصل) من أشهر صيغ تخزين البيانات الجدولية. توفر Pandas الدالة `pd.read_csv()` لقراءة ملفات CSV (وكذلك `pd.read_excel()` لملفات Excel) إلى `DataFrame`، وتوفر الدالة `df.to_csv()` لتصدير `DataFrame` وحفظه في ملف CSV.",
+          "text": "**CSV** (short for **Comma-Separated Values**) is one of the most popular formats for storing tabular data. Pandas provides `pd.read_csv()` to read CSV files (as well as `pd.read_excel()` for Excel files) into a `DataFrame`, and `df.to_csv()` to export and save a `DataFrame` to a CSV file.",
+          "ar": "تُعد صيغة **CSV** (اختصار لـ **Comma-Separated Values** — قيم مفصولة بفواصل) من أشهر صيغ تخزين البيانات الجدولية. توفر Pandas الدالة `pd.read_csv()` لقراءة ملفات CSV (وكذلك `pd.read_excel()` لملفات Excel) إلى `DataFrame`، وتوفر الدالة `df.to_csv()` لتصدير `DataFrame` وحفظه في ملف CSV.",
           "src": { "file": "python1-f12", "page": 22 }
         },
         {
           "type": "table",
-          "title": "مقارنة معاملات القراءة pd.read_csv() والتصدير df.to_csv()",
-          "headers": ["الوظيفة", "في القراءة pd.read_csv()", "في التصدير df.to_csv()", "مثال / توضيح"],
+          "title": "Comparison of Parameters for pd.read_csv() and df.to_csv()",
+          "headers": ["Purpose", "Reading: pd.read_csv()", "Exporting: df.to_csv()", "Example / Note"],
           "rows": [
+            ["Specify delimiter", "sep=',' (comma by default)", "sep=',' (comma by default)", "sep='\\t' for Tab-separated TSV files"],
+            ["Column headers", "header=0 (header row number)", "header=True/False", "header=False to save without column names"],
+            ["Row index", "index_col='ID'", "index=True/False", "index=False to prevent writing an extra index column"],
+            ["Select specific columns", "usecols=['Name', 'Age']", "columns=['Name', 'Age']", "Note: usecols for reading, columns for writing"]
+          ],
+          "rowsAr": [
             ["تحديد الفاصل (Delimiter)", "sep=',' (الافتراضي فاصلة)", "sep=',' (الافتراضي فاصلة)", "sep='\\t' لملفات TSV المفصولة بـ Tab"],
             ["عناوين الأعمدة", "header=0 (رقم سطر العناوين)", "header=True/False", "header=False لحفظ الملف بدون أسماء الأعمدة"],
             ["فهرس الصفوف (Index)", "index_col='ID'", "index=True/False", "index=False لمنع كتابة عمود الفهرس الزائد"],
@@ -203,15 +251,16 @@
         {
           "type": "code",
           "lang": "python",
-          "title": "أمثلة عملية على قراءة وتصدير ملفات CSV",
+          "title": "Practical Examples of Reading and Exporting CSV Files",
           "code": "import pandas as pd\n\n# قراءة ملف CSV مع اختيار عمود الفهرس وأعمدة محددة\ndf = pd.read_csv('data.csv', index_col='ID', usecols=['ID', 'Name', 'Age'])\n\n# قراءة ملف مفصول بـ Tab (TSV)\ndf_tsv = pd.read_csv('data.tsv', sep='\\t')\n\n# تصدير إلى CSV بدون كتابة عمود الفهرس الافتراضي\ndf.to_csv('output.csv', index=False)\n\n# تصدير أعمدة محددة فقط بدون عناوين الأعمدة\ndf.to_csv('names_only.csv', columns=['Name'], header=False, index=False)",
           "src": { "file": "python1-f12", "page": 25 }
         },
         {
           "type": "note",
           "variant": "exam",
-          "title": "فخ اختبار شائع في القراءة والتصدير",
-          "text": "تُستدعى دالة القراءة على المكتبة **`pd.read_csv()`** وتستخدم المعامل **`usecols`** لاختيار أعمدة محددة، بينما تُستدعى دالة التصدير على الجدول نفسه **`df.to_csv()`** وتستخدم المعامل **`columns`** لتحديد الأعمدة المراد حفظها، ومعامل **`index=False`** لمنع إضافة عمود أرقام زائد (`Unnamed: 0`).",
+          "title": "Common Exam Trap in Reading vs. Exporting",
+          "text": "The read function is called on the library as **`pd.read_csv()`** and uses **`usecols`** to select specific columns, whereas the export method is called on the DataFrame as **`df.to_csv()`**, uses **`columns`** to choose which columns to save, and uses **`index=False`** to avoid adding an extra row-number column (`Unnamed: 0`).",
+          "ar": "تُستدعى دالة القراءة على المكتبة **`pd.read_csv()`** وتستخدم المعامل **`usecols`** لاختيار أعمدة محددة، بينما تُستدعى دالة التصدير على الجدول نفسه **`df.to_csv()`** وتستخدم المعامل **`columns`** لتحديد الأعمدة المراد حفظها، ومعامل **`index=False`** لمنع إضافة عمود أرقام زائد (`Unnamed: 0`).",
           "src": { "file": "python1-f12", "page": 25 }
         }
       ],
@@ -219,8 +268,15 @@
         {
           "id": "l10-c05",
           "type": "mcq",
-          "q": "ما وظيفة المعامل `index=False` في السطر `df.to_csv('output.csv', index=False)`؟",
+          "q": "What does the parameter `index=False` do in `df.to_csv('output.csv', index=False)`?",
+          "qAr": "ما وظيفة المعامل `index=False` في السطر `df.to_csv('output.csv', index=False)`؟",
           "options": [
+            "Removes column headers from the file",
+            "Saves the file without writing the row index column",
+            "Sets the first column as the index when reading",
+            "Ignores empty rows when saving"
+          ],
+          "optionsAr": [
             "حذف عناوين الأعمدة من الملف",
             "حفظ الملف دون كتابة عمود فهرس الصفوف (Row Index)",
             "تعيين العمود الأول كفهرس عند القراءة",
@@ -228,33 +284,43 @@
           ],
           "answer": 1,
           "whyWrong": [
-            "استبعاد عناوين الأعمدة يتم عبر `header=False`.",
+            "Omitting column headers is done via `header=False`.",
             "",
-            "تعيين عمود كفهرس عند القراءة يتم عبر `index_col` في `read_csv`.",
-            "`index=False` لا يحذف الصفوف بل يستبعد عمود الفهرس فقط."
+            "Setting a column as the index when reading is done via `index_col` in `read_csv`.",
+            "`index=False` does not drop rows; it only omits the index column."
           ],
-          "explain": "تحديد `index=False` يمنع كتابة أرقام الصفوف (0, 1, 2...) كعمود إضافي في ملف CSV.",
+          "explain": "Setting `index=False` prevents writing row numbers (0, 1, 2, ...) as an extra column in the CSV file.",
+          "explainAr": "تحديد `index=False` يمنع كتابة أرقام الصفوف (0, 1, 2...) كعمود إضافي في ملف CSV.",
           "src": { "file": "python1-f12", "page": 24 }
         },
         {
           "id": "l10-c06",
           "type": "tf",
-          "q": "الفاصل الافتراضي (Default Delimiter) في الدالة `pd.read_csv()` هو مسافة الجدولة `\\t` (Tab).",
+          "q": "The default delimiter in `pd.read_csv()` is the tab character `\\t`.",
+          "qAr": "الفاصل الافتراضي (Default Delimiter) في الدالة `pd.read_csv()` هو مسافة الجدولة `\\t` (Tab).",
           "answer": false,
-          "whyWrong": "الفاصل الافتراضي في `read_csv` هو الفاصلة `,` (Comma)، أما `sep='\\t'` فيُحدَّد يدوياً لقراءة ملفات TSV.",
-          "explain": "CSV تعني Comma-Separated Values، لذلك الفاصل الافتراضي هو الفاصلة `,`.",
+          "whyWrong": "The default delimiter in `read_csv` is the comma `,`, whereas `sep='\\t'` is specified manually for TSV files.",
+          "explain": "CSV stands for Comma-Separated Values, so the default delimiter is a comma `,`.",
+          "explainAr": "CSV تعني Comma-Separated Values، لذلك الفاصل الافتراضي هو الفاصلة `,`.",
           "src": { "file": "python1-f12", "page": 23 }
         }
       ]
     },
     {
       "id": "s4",
-      "title": "معالجة القيم المفقودة وتعديل الجداول (Data Cleaning & Manipulation)",
+      "title": "Handling Missing Data and Table Manipulation",
+      "ar": "معالجة القيم المفقودة وتعديل الجداول (Data Cleaning & Manipulation)",
       "blocks": [
         {
           "type": "list",
-          "title": "أهمية معالجة البيانات في علم البيانات (4 محاور رئيسية)",
+          "title": "Importance of Data Manipulation in Data Science (4 Key Pillars)",
           "items": [
+            "**Data Cleaning**: Preparing raw data by handling missing values (`NaN`), duplicates, and inconsistencies.",
+            "**Feature Selection**: Focusing on important variables/columns and excluding unnecessary ones.",
+            "**Data Transformation**: Reshaping, scaling, and preparing data for machine learning models.",
+            "**Improved Decision Making**: Producing more accurate insights based on clean, reliable data."
+          ],
+          "itemsAr": [
             "**تنظيف البيانات (Data Cleaning)**: تجهيز البيانات الخام بمعالجة القيم المفقودة (`NaN`) والتكرارات وعدم الاتساق.",
             "**اختيار الخصائص (Feature Selection)**: التركيز على المتغيرات والأعمدة المهمة واستبعاد غير الضروري.",
             "**تحويل البيانات (Data Transformation)**: إعادة تشكيل البيانات وتغيير مقاييسها وتجهيزها لنماذج تعلم الآلة.",
@@ -265,19 +331,23 @@
         {
           "type": "diagram",
           "kind": "cards",
-          "title": "البدائل الثلاثة الأساسية للتعامل مع القيم المفقودة (Missing Data)",
+          "title": "The Three Core Strategies for Handling Missing Data",
+          "titleAr": "البدائل الثلاثة الأساسية للتعامل مع القيم المفقودة (Missing Data)",
           "items": [
             {
-              "label": "1. الحذف (Drop — dropna)",
-              "detail": "يُستخدم عندما تكون القيم المفقودة قليلة أو غير حرجة؛ يقلل حجم البيانات لكنه يتجنب إدخال انحياز (Bias). يدعم axis=0 (صفوف)، axis=1 (أعمدة)، subset=[...]، و thresh=n (حد أدنى من القيم غير المفقودة)."
+              "label": "1. Drop — dropna",
+              "detail": "Used when missing values are few or non-critical; reduces dataset size but avoids introducing bias. Supports axis=0 (rows), axis=1 (columns), subset=[...], and thresh=n (minimum number of non-null values).",
+              "ar": "1. الحذف (Drop — dropna): يُستخدم عندما تكون القيم المفقودة قليلة أو غير حرجة؛ يقلل حجم البيانات لكنه يتجنب إدخال انحياز (Bias). يدعم axis=0 (صفوف)، axis=1 (أعمدة)، subset=[...]، و thresh=n (حد أدنى من القيم غير المفقودة)."
             },
             {
-              "label": "2. التعبئة (Imputation — fillna)",
-              "detail": "استبدال NaN بالمتوسط أو الوسيط أو قيمة ثابتة؛ يحافظ على جميع الصفوف، لكن يجب أن تكون الافتراضات صحيحة لتجنب الانحياز. مثال: df['major02'].fillna(df['major02'].mean(), inplace=True)."
+              "label": "2. Imputation — fillna",
+              "detail": "Replaces NaN with the mean, median, or a fixed value; preserves all rows, but assumptions must be valid to avoid bias. Example: df['major02'].fillna(df['major02'].mean(), inplace=True).",
+              "ar": "2. التعبئة (Imputation — fillna): استبدال NaN بالمتوسط أو الوسيط أو قيمة ثابتة؛ يحافظ على جميع الصفوف، لكن يجب أن تكون الافتراضات صحيحة لتجنب الانحياز. مثال: df['major02'].fillna(df['major02'].mean(), inplace=True)."
             },
             {
-              "label": "3. التعبئة للأمام/للخلف (ffill / bfill)",
-              "detail": "استخدام القيمة السابقة أو اللاحقة لملء الفراغ؛ وهي الأنسب للسلاسل الزمنية (Time Series) والبيانات المتسلسلة مثل درجات الحرارة اليومية أو المبيعات."
+              "label": "3. Forward / Backward Fill (ffill / bfill)",
+              "detail": "Uses the previous or next value to fill the gap; best suited for time series and sequential data such as daily temperatures or sales.",
+              "ar": "3. التعبئة للأمام/للخلف (ffill / bfill): استخدام القيمة السابقة أو اللاحقة لملء الفراغ؛ وهي الأنسب للسلاسل الزمنية (Time Series) والبيانات المتسلسلة مثل درجات الحرارة اليومية أو المبيعات."
             }
           ],
           "src": { "file": "python1-f12", "page": 33 }
@@ -285,16 +355,22 @@
         {
           "type": "code",
           "lang": "python",
-          "title": "اكتشاف القيم المفقودة ومعالجتها بـ isnull و fillna و dropna",
+          "title": "Detecting and Handling Missing Values with isnull, fillna, and dropna",
           "code": "import pandas as pd\n\ndf = pd.DataFrame({\n    'A': [1, 2, None, 4],\n    'B': [None, 2, 3, 4],\n    'C': [1, None, 3, 4]\n})\n\nprint(df.isnull().sum())          # عدد القيم المفقودة في كل عمود\nprint(df.dropna())                # حذف أي صف يحتوي على NaN\nprint(df.fillna(0))               # تعبئة كل NaN بالصفر\nprint(df.fillna(df.mean()))       # تعبئة كل عمود بمتوسطه الخاص",
           "output": "A    1\nB    1\nC    1\ndtype: int64\n     A    B    C\n3  4.0  4.0  4.0\n     A    B    C\n0  1.0  0.0  1.0\n1  2.0  2.0  0.0\n2  0.0  3.0  3.0\n3  4.0  4.0  4.0\n          A    B         C\n0  1.000000  3.0  1.000000\n1  2.000000  2.0  2.666667\n2  2.333333  3.0  3.000000\n3  4.000000  4.0  4.000000",
           "src": { "file": "python1-f12", "page": 40 }
         },
         {
           "type": "table",
-          "title": "عمليات تعديل وترتيب الجداول في Pandas",
-          "headers": ["العملية", "الكود", "التأثير / الملاحظة"],
+          "title": "Table Modification and Sorting Operations in Pandas",
+          "headers": ["Operation", "Code", "Effect / Note"],
           "rows": [
+            ["Add a new column", "df['total_score'] = df['project'] + df['final']", "Adds values row by row (NaN + number = NaN)"],
+            ["Drop a column by name", "df.drop(columns=['major02'], inplace=True)", "drop removes by name, whereas dropna removes missing values"],
+            ["Rename columns", "df.rename(columns={'student_id': 'ID'}, inplace=True)", "Takes a dictionary {old_name: new_name}"],
+            ["Sort rows", "df.sort_values(by='final', ascending=True)", "True = ascending (default), False = descending; NaNs go to the end"]
+          ],
+          "rowsAr": [
             ["إضافة عمود جديد", "df['total_score'] = df['project'] + df['final']", "يجمع القيم صفاً بصف (NaN + رقم = NaN)"],
             ["حذف عمود بالاسم", "df.drop(columns=['major02'], inplace=True)", "drop يحذف بالاسم، بينما dropna يحذف المفقود"],
             ["إعادة تسمية أعمدة", "df.rename(columns={'student_id': 'ID'}, inplace=True)", "يأخذ قاموس {القديم: الجديد}"],
@@ -305,8 +381,9 @@
         {
           "type": "note",
           "variant": "warning",
-          "title": "انتبه لمعامل inplace=True و thresh=",
-          "text": "تمرير `inplace=True` يعدّل الجدول الأصلي مباشرة ويُرجع `None`، بينما بدونه (`inplace=False` افتراضياً) يُرجع نسخة جديدة دون تعديل الأصل. وفي `dropna(thresh=n)` فإن `n` يمثل الحد الأدنى لعدد القيم **غير المفقودة (Non-null)** المطلوب للاحتفاظ بالصف أو العمود، وليس عدد القيم المفقودة!",
+          "title": "Watch Out for inplace=True and thresh=",
+          "text": "Passing `inplace=True` modifies the original DataFrame directly and returns `None`, whereas omitting it (`inplace=False` by default) returns a new copy without changing the original. In `dropna(thresh=n)`, `n` specifies the minimum number of **non-null** values required to keep a row or column—not the number of missing values!",
+          "ar": "تمرير `inplace=True` يعدّل الجدول الأصلي مباشرة ويُرجع `None`، بينما بدونه (`inplace=False` افتراضياً) يُرجع نسخة جديدة دون تعديل الأصل. وفي `dropna(thresh=n)` فإن `n` يمثل الحد الأدنى لعدد القيم **غير المفقودة (Non-null)** المطلوب للاحتفاظ بالصف أو العمود، وليس عدد القيم المفقودة!",
           "src": { "file": "python1-f12", "page": 39 }
         }
       ],
@@ -314,8 +391,15 @@
         {
           "id": "l10-c07",
           "type": "mcq",
-          "q": "ماذا تفعل الدالة `df.dropna(axis=1)`؟",
+          "q": "What does `df.dropna(axis=1)` do?",
+          "qAr": "ماذا تفعل الدالة `df.dropna(axis=1)`؟",
           "options": [
+            "Drops rows that contain missing values",
+            "Drops columns that contain missing values",
+            "Fills missing values with 1",
+            "Drops only the first row"
+          ],
+          "optionsAr": [
             "تحذف الصفوف التي تحتوي على قيم مفقودة",
             "تحذف الأعمدة التي تحتوي على قيم مفقودة",
             "تعبّئ القيم المفقودة بالرقم 1",
@@ -323,34 +407,46 @@
           ],
           "answer": 1,
           "whyWrong": [
-            "حذف الصفوف يتم عبر `axis=0` (الافتراضي).",
+            "Dropping rows is done with `axis=0` (the default).",
             "",
-            "`dropna` للحذف وليس للتعبئة.",
-            "`axis=1` يشير إلى محور الأعمدة وليس رقم الصف."
+            "`dropna` drops missing data rather than filling it.",
+            "`axis=1` refers to the columns axis, not a row index."
           ],
-          "explain": "في Pandas، `axis=0` يمثل الصفوف (الافتراضي) و `axis=1` يمثل الأعمدة.",
+          "explain": "In Pandas, `axis=0` represents rows (the default) and `axis=1` represents columns.",
+          "explainAr": "في Pandas، `axis=0` يمثل الصفوف (الافتراضي) و `axis=1` يمثل الأعمدة.",
           "src": { "file": "python1-f12", "page": 39 }
         },
         {
           "id": "l10-c08",
           "type": "tf",
-          "q": "المعامل `thresh=5` في `df.dropna(thresh=5)` يحتفظ بالصفوف التي تحتوي على 5 قيم مفقودة (`NaN`) على الأقل.",
+          "q": "The parameter `thresh=5` in `df.dropna(thresh=5)` keeps rows that have at least 5 missing (`NaN`) values.",
+          "qAr": "المعامل `thresh=5` في `df.dropna(thresh=5)` يحتفظ بالصفوف التي تحتوي على 5 قيم مفقودة (`NaN`) على الأقل.",
           "answer": false,
-          "whyWrong": "المعامل `thresh` يعدّ القيم **غير المفقودة (Non-null)**؛ لذا `thresh=5` يحتفظ بالصفوف التي فيها 5 قيم موجودة على الأقل.",
-          "explain": "`thresh=` يحدد الحد الأدنى لعدد القيم غير المفقودة (Non-null values) للاحتفاظ بالصف أو العمود.",
+          "whyWrong": "`thresh` counts **non-null** values; thus `thresh=5` keeps rows with at least 5 non-missing values.",
+          "explain": "`thresh=` specifies the minimum number of non-null values required to keep a row or column.",
+          "explainAr": "`thresh=` يحدد الحد الأدنى لعدد القيم غير المفقودة (Non-null values) للاحتفاظ بالصف أو العمود.",
           "src": { "file": "python1-f12", "page": 39 }
         }
       ]
     },
     {
       "id": "s5",
-      "title": "الإحصاء الوصفي واستكشاف البيانات (Descriptive Statistics)",
+      "title": "Descriptive Statistics and Data Exploration",
+      "ar": "الإحصاء الوصفي واستكشاف البيانات (Descriptive Statistics)",
       "blocks": [
         {
           "type": "table",
-          "title": "أدوات الإحصاء الوصفي واستكشاف البيانات في Pandas",
-          "headers": ["الدالة", "نوع البيانات", "ماذا تُرجع؟"],
+          "title": "Descriptive Statistics and Data Exploration Tools in Pandas",
+          "headers": ["Method", "Data Type", "What It Returns"],
           "rows": [
+            ["df.info()", "All columns", "Metadata: row and column counts, column dtypes, non-null counts, and memory usage"],
+            ["df.describe()", "Numeric columns only", "Statistical summary: count, mean, std, min, 25%, 50% (median), 75%, max"],
+            ["df['col'].mean()", "Numeric", "Arithmetic mean (single number; ignores NaN automatically; sensitive to outliers)"],
+            ["df['col'].median()", "Numeric", "Median — middle value after sorting (single number; robust against outliers)"],
+            ["df['col'].mode()", "Any type", "Mode — most frequent value (returns a Series since multiple modes may exist)"],
+            ["df['col'].value_counts()", "Categorical", "Frequency of each unique value in the column sorted in descending order"]
+          ],
+          "rowsAr": [
             ["df.info()", "جميع الأعمدة", "البيانات الوصفية (Metadata): عدد الصفوف والأعمدة، نوع كل عمود، عدد القيم غير المفقودة (non-null)، واستهلاك الذاكرة"],
             ["df.describe()", "الأعمدة الرقمية فقط", "ملخص إحصائي: count، mean، std، min، 25%، 50% (الوسيط)، 75%، max"],
             ["df['col'].mean()", "رقمية", "المتوسط الحسابي (رقم مفرد؛ يتجاهل NaN تلقائياً، ويتأثر بالقيم الشاذة)"],
@@ -363,7 +459,7 @@
         {
           "type": "code",
           "lang": "python",
-          "title": "مثال عملي على الإحصاء الوصفي (جدول 5 طلاب من المحاضرة)",
+          "title": "Practical Example of Descriptive Statistics (5-Student Lecture Table)",
           "code": "import pandas as pd\n\ndf = pd.DataFrame({\n    'gender': ['male', 'female', 'male', 'female', 'male'],\n    'major01': [0.25, 15.22, 13.25, 5.91, 11.00],\n    'final': [13.0, 27.0, 25.0, 7.0, 27.0]\n})\n\nprint('Mean final:', df['final'].mean())\nprint('Median major01:', df['major01'].median())\nprint('Mode final:\\n', df['final'].mode())\nprint('Gender counts:\\n', df['gender'].value_counts())",
           "output": "Mean final: 19.8\nMedian major01: 11.0\nMode final:\n 0    27.0\ndtype: float64\nGender counts:\n gender\nmale      3\nfemale    2\nName: count, dtype: int64",
           "src": { "file": "python1-f12", "page": 51 }
@@ -371,8 +467,9 @@
         {
           "type": "note",
           "variant": "exam",
-          "title": "نقاط اختبارية مهمة في الإحصاء الوصفي",
-          "text": "1) صف **`50%`** في `df.describe()` يمثل **الوسيط (Median)**. 2) الدالة `df.info()` تعرض عدد القيم **الموجودة (`non-null`)** وليس المفقودة، فعدد المفقود = إجمالي الصفوف − `non-null`. 3) الدالة `.mode()` تُرجع **`Series`** وليس رقماً مفرداً، بينما `value_counts()` تعرض كل قيمة فئوية مع عدد تكراراتها.",
+          "title": "Key Exam Points in Descriptive Statistics",
+          "text": "1) The **`50%`** row in `df.describe()` represents the **Median**. 2) `df.info()` displays the count of **non-null** values (not missing values), so missing count = total rows − `non-null`. 3) `.mode()` returns a **`Series`** rather than a single number, while `value_counts()` displays every categorical value along with its frequency.",
+          "ar": "1) صف **`50%`** في `df.describe()` يمثل **الوسيط (Median)**. 2) الدالة `df.info()` تعرض عدد القيم **الموجودة (`non-null`)** وليس المفقودة، فعدد المفقود = إجمالي الصفوف − `non-null`. 3) الدالة `.mode()` تُرجع **`Series`** وليس رقماً مفرداً، بينما `value_counts()` تعرض كل قيمة فئوية مع عدد تكراراتها.",
           "src": { "file": "python1-f12", "page": 50 }
         }
       ],
@@ -380,25 +477,30 @@
         {
           "id": "l10-c09",
           "type": "mcq",
-          "q": "في مخرجات `df.describe()`، ماذا يمثل الصف `50%`؟",
-          "options": ["المتوسط الحسابي (Mean)", "المنوال (Mode)", "الوسيط (Median)", "الانحراف المعياري (Std)"],
+          "q": "In the output of `df.describe()`, what does the `50%` row represent?",
+          "qAr": "في مخرجات `df.describe()`، ماذا يمثل الصف `50%`؟",
+          "options": ["Mean", "Mode", "Median", "Standard Deviation (Std)"],
+          "optionsAr": ["المتوسط الحسابي (Mean)", "المنوال (Mode)", "الوسيط (Median)", "الانحراف المعياري (Std)"],
           "answer": 2,
           "whyWrong": [
-            "المتوسط الحسابي له صف مستقل باسم `mean`.",
-            "المنوال لا يظهر في `describe()` للأعمدة الرقمية.",
+            "The mean has its own separate row labeled `mean`.",
+            "The mode does not appear in `describe()` for numeric columns.",
             "",
-            "الانحراف المعياري يظهر في الصف `std`."
+            "The standard deviation appears in the `std` row."
           ],
-          "explain": "المئين الخمسون (`50%`) في `df.describe()` هو القيمة التي تقع في المنتصف تماماً، أي الوسيط (Median).",
+          "explain": "The 50th percentile (`50%`) in `df.describe()` is the exact middle value—the Median.",
+          "explainAr": "المئين الخمسون (`50%`) في `df.describe()` هو القيمة التي تقع في المنتصف تماماً، أي الوسيط (Median).",
           "src": { "file": "python1-f12", "page": 48 }
         },
         {
           "id": "l10-c10",
           "type": "tf",
-          "q": "الدالة `value_counts()` تُرجع القيمة الأكثر تكراراً فقط مثل `mode()`.",
+          "q": "The `value_counts()` method returns only the single most frequent value, just like `mode()`.",
+          "qAr": "الدالة `value_counts()` تُرجع القيمة الأكثر تكراراً فقط مثل `mode()`.",
           "answer": false,
-          "whyWrong": "`value_counts()` تُرجع كل قيمة فريدة في العمود مع عدد مرات تكرارها مرتبة تنازلياً، أما `mode()` فتُرجع الأكثر تكراراً فقط.",
-          "explain": "تُستخدم `value_counts()` لتلخيص البيانات الفئوية بعرض جميع القيم وعدد تكرار كل منها.",
+          "whyWrong": "`value_counts()` returns every unique value in the column along with its frequency sorted in descending order, whereas `mode()` returns only the most frequent value(s).",
+          "explain": "`value_counts()` is used to summarize categorical data by showing all unique values and their counts.",
+          "explainAr": "تُستخدم `value_counts()` لتلخيص البيانات الفئوية بعرض جميع القيم وعدد تكرار كل منها.",
           "src": { "file": "python1-f12", "page": 51 }
         }
       ]
@@ -407,8 +509,15 @@
   "summary": [
     {
       "type": "list",
-      "title": "ملخص المحاضرة العاشرة — مكتبة Pandas",
+      "title": "Lecture 10 Summary — Pandas Library",
       "items": [
+        "Pandas is a structured data manipulation and analysis library built on top of NumPy; install it with `pip install pandas` or `conda install pandas`, import it with `import pandas as pd`, and verify it with `pd.__version__`.",
+        "Its two core structures are `Series` (1D with an `index`) and `DataFrame` (2D with `index` and `columns`, size-mutable, supporting heterogeneous column types).",
+        "`loc` selects by labels with inclusive slicing and accepts boolean conditions, whereas `iloc` selects by integer positions with exclusive slicing; compound filtering uses `&` and `|` with parentheses around each condition.",
+        "Read CSV files with `pd.read_csv()` (parameters: `sep`, `header`, `index_col`, `usecols`) and export them with `df.to_csv()` (parameters: `sep`, `header`, `index=False`, `columns`).",
+        "Handle missing values with `isnull()`, `isnull().sum()`, `fillna()`, and `dropna()` (`axis`, `subset`, `thresh`); modify tables by adding columns, `drop`, `rename`, or `sort_values`; and analyze data with `info()`, `describe()`, `mean()`, `median()`, `mode()`, and `value_counts()`."
+      ],
+      "itemsAr": [
         "Pandas مكتبة لمعالجة وتحليل البيانات المنظمة مبنية فوق NumPy؛ نثبتها بـ `pip install pandas` أو `conda install pandas` ونستوردها بـ `import pandas as pd` ونتحقق بـ `pd.__version__`.",
         "الهيكلان الأساسيان هما `Series` (أحادي البُعد مع `index`) و `DataFrame` (ثنائي البُعد مع `index` و `columns` وقابل لتغيير الحجم ويدعم أنواعاً مختلفة عبر الأعمدة).",
         "`loc` يختار بالأسماء (Labels) وتقطيعه شامل للنهاية ويقبل الشروط، بينما `iloc` يختار بالمواقع الرقمية وتقطيعه يستبعد النهاية؛ والفلترة المركبة تستخدم `&` و `|` مع أقواس لكل شرط.",
@@ -421,82 +530,99 @@
   "glossary": [
     {
       "term": "Pandas",
-      "def": "مكتبة بايثون مفتوحة المصدر لمعالجة وتحليل البيانات المنظمة، مبنية فوق مكتبة NumPy.",
+      "def": "An open-source Python library for structured data manipulation and analysis, built on top of NumPy.",
+      "ar": "مكتبة بايثون مفتوحة المصدر لمعالجة وتحليل البيانات المنظمة، مبنية فوق مكتبة NumPy.",
       "src": { "file": "python1-f12", "page": 1 }
     },
     {
       "term": "Series",
-      "def": "مصفوفة أحادية البُعد (1D) لها عناوين صفوف (Index Labels)، تشبه عموداً واحداً في DataFrame.",
+      "def": "A 1D labeled array with row index labels, similar to a single column in a DataFrame.",
+      "ar": "مصفوفة أحادية البُعد (1D) لها عناوين صفوف (Index Labels)، تشبه عموداً واحداً في DataFrame.",
       "src": { "file": "python1-f12", "page": 5 }
     },
     {
       "term": "DataFrame",
-      "def": "جدول ثنائي البُعد (2D) ذو صفوف (`index`) وأعمدة (`columns`) مسمّاة، قابل لتغيير الحجم ويدعم أنواع بيانات مختلفة بين الأعمدة.",
+      "def": "A 2D table with labeled rows (`index`) and columns (`columns`), size-mutable and supporting heterogeneous data types across columns.",
+      "ar": "جدول ثنائي البُعد (2D) ذو صفوف (`index`) وأعمدة (`columns`) مسمّاة، قابل لتغيير الحجم ويدعم أنواع بيانات مختلفة بين الأعمدة.",
       "src": { "file": "python1-f12", "page": 12 }
     },
     {
       "term": "loc / iloc",
-      "def": "أداتا فهرسة في Pandas: `loc` للوصول بالأسماء (Labels) والشروط (تقطيع شامل للنهاية)، و `iloc` للوصول بالمواقع الرقمية (تقطيع يستبعد النهاية).",
+      "def": "Two Pandas indexers: `loc` accesses by labels and conditions (inclusive slicing), and `iloc` accesses by integer positions (exclusive slicing).",
+      "ar": "أداتا فهرسة في Pandas: `loc` للوصول بالأسماء (Labels) والشروط (تقطيع شامل للنهاية)، و `iloc` للوصول بالمواقع الرقمية (تقطيع يستبعد النهاية).",
       "src": { "file": "python1-f12", "page": 22 }
     },
     {
       "term": "CSV (Comma-Separated Values)",
-      "def": "صيغة ملفات نصية شائعة لتخزين الجداول حيث تُفصل القيم بفواصل، تُقرأ بـ `pd.read_csv()` وتُحفظ بـ `df.to_csv()`.",
+      "def": "A popular text file format for storing tables where values are separated by commas, read with `pd.read_csv()` and saved with `df.to_csv()`.",
+      "ar": "صيغة ملفات نصية شائعة لتخزين الجداول حيث تُفصل القيم بفواصل، تُقرأ بـ `pd.read_csv()` وتُحفظ بـ `df.to_csv()`.",
       "src": { "file": "python1-f12", "page": 22 }
     },
     {
       "term": "NaN (Not a Number)",
-      "def": "التمثيل القياسي للقيمة المفقودة في Pandas؛ لا يُفحص بـ `==` بل بدوال مثل `isnull()`.",
+      "def": "The standard representation of a missing value in Pandas; never tested with `==`, but rather with methods like `isnull()`.",
+      "ar": "التمثيل القياسي للقيمة المفقودة في Pandas؛ لا يُفحص بـ `==` بل بدوال مثل `isnull()`.",
       "src": { "file": "python1-f12", "page": 29 }
     },
     {
-      "term": "Imputation (تعبئة المفقود)",
-      "def": "استبدال القيم المفقودة بقيمة ثابتة أو المتوسط أو الوسيط باستخدام `fillna()` للحفاظ على حجم البيانات.",
+      "term": "Imputation",
+      "def": "Replacing missing values with a constant, mean, or median using `fillna()` to preserve dataset size.",
+      "ar": "استبدال القيم المفقودة بقيمة ثابتة أو المتوسط أو الوسيط باستخدام `fillna()` للحفاظ على حجم البيانات.",
       "src": { "file": "python1-f12", "page": 33 }
     },
     {
       "term": "Forward / Backward Fill",
-      "def": "تعبئة القيم المفقودة بالقيمة السابقة (`ffill`) أو اللاحقة (`bfill`)، وهي الأنسب للسلاسل الزمنية.",
+      "def": "Filling missing values with the previous (`ffill`) or next (`bfill`) value, best suited for time series data.",
+      "ar": "تعبئة القيم المفقودة بالقيمة السابقة (`ffill`) أو اللاحقة (`bfill`)، وهي الأنسب للسلاسل الزمنية.",
       "src": { "file": "python1-f12", "page": 33 }
     },
     {
       "term": "df.info() / df.describe()",
-      "def": "`info()` يعرض البيانات الوصفية والأنواع وعدد القيم غير المفقودة والذاكرة؛ و `describe()` يعرض ملخصاً إحصائياً للأعمدة الرقمية.",
+      "def": "`info()` displays metadata, dtypes, non-null counts, and memory usage; `describe()` displays summary statistics for numeric columns.",
+      "ar": "`info()` يعرض البيانات الوصفية والأنواع وعدد القيم غير المفقودة والذاكرة؛ و `describe()` يعرض ملخصاً إحصائياً للأعمدة الرقمية.",
       "src": { "file": "python1-f12", "page": 48 }
     },
     {
       "term": "value_counts()",
-      "def": "دالة إحصائية للبيانات الفئوية تعرض كل قيمة فريدة وعدد مرات تكرارها مرتبة تنازلياً.",
+      "def": "A statistical method for categorical data that displays each unique value and its frequency sorted in descending order.",
+      "ar": "دالة إحصائية للبيانات الفئوية تعرض كل قيمة فريدة وعدد مرات تكرارها مرتبة تنازلياً.",
       "src": { "file": "python1-f12", "page": 51 }
     }
   ],
   "dontForget": [
     {
-      "text": "التقطيع بالـ Label (`s['a':'c']` أو `df.loc['row1':'row3']`) **شامل للنهاية**، أما التقطيع بالموقع (`s[1:4]` أو `df.iloc[0:3]`) فيستبعد النهاية.",
+      "text": "Label-based slicing (`s['a':'c']` or `df.loc['row1':'row3']`) is **inclusive** of the endpoint, while positional slicing (`s[1:4]` or `df.iloc[0:3]`) excludes the endpoint.",
+      "ar": "التقطيع بالـ Label (`s['a':'c']` أو `df.loc['row1':'row3']`) **شامل للنهاية**، أما التقطيع بالموقع (`s[1:4]` أو `df.iloc[0:3]`) فيستبعد النهاية.",
       "src": { "file": "python1-f12", "page": 53 }
     },
     {
-      "text": "عند الفلترة بأكثر من شرط، ضع كل شرط بين أقواس واستخدم `&` و `|` بدلاً من `and` و `or`.",
+      "text": "When filtering with multiple conditions, wrap each condition in parentheses and use `&` and `|` instead of `and` and `or`.",
+      "ar": "عند الفلترة بأكثر من شرط، ضع كل شرط بين أقواس واستخدم `&` و `|` بدلاً من `and` و `or`.",
       "src": { "file": "python1-f12", "page": 53 }
     },
     {
-      "text": "لا يمكن فحص القيم المفقودة بـ `== np.nan`؛ استخدم دائماً `.isnull()` ولعدّها لكل عمود استخدم `df.isnull().sum()`.",
+      "text": "Missing values cannot be checked with `== np.nan`; always use `.isnull()`, and use `df.isnull().sum()` to count them per column.",
+      "ar": "لا يمكن فحص القيم المفقودة بـ `== np.nan`؛ استخدم دائماً `.isnull()` ولعدّها لكل عمود استخدم `df.isnull().sum()`.",
       "src": { "file": "python1-f12", "page": 53 }
     },
     {
-      "text": "عمود واحد بقوس واحد `df['col']` يُرجع `Series`، بينما قوسان `df[['a', 'b']]` يُرجع `DataFrame`.",
+      "text": "Selecting one column with single brackets `df['col']` returns a `Series`, while double brackets `df[['a', 'b']]` returns a `DataFrame`.",
+      "ar": "عمود واحد بقوس واحد `df['col']` يُرجع `Series`، بينما قوسان `df[['a', 'b']]` يُرجع `DataFrame`.",
       "src": { "file": "python1-f12", "page": 52 }
     },
     {
-      "text": "تحديد أعمدة معينة يستخدم `usecols` في `pd.read_csv()`، ويستخدم `columns` في `df.to_csv()`.",
+      "text": "Selecting specific columns uses `usecols` in `pd.read_csv()`, and `columns` in `df.to_csv()`.",
+      "ar": "تحديد أعمدة معينة يستخدم `usecols` في `pd.read_csv()`، ويستخدم `columns` في `df.to_csv()`.",
       "src": { "file": "python1-f12", "page": 25 }
     },
     {
-      "text": "`df.dropna()` بدون `subset` يحذف أي صف يحتوي على أي `NaN`؛ و `thresh=n` يعدّ القيم **غير المفقودة**.",
+      "text": "`df.dropna()` without `subset` drops any row containing any `NaN`; and `thresh=n` counts **non-null** values.",
+      "ar": "`df.dropna()` بدون `subset` يحذف أي صف يحتوي على أي `NaN`؛ و `thresh=n` يعدّ القيم **غير المفقودة**.",
       "src": { "file": "python1-f12", "page": 53 }
     },
     {
-      "text": "في `df.describe()` يمثل صف `50%` الوسيط (`median`)، والدالة `.mode()` تُرجع دائماً `Series` وليس رقماً مفرداً.",
+      "text": "In `df.describe()`, the `50%` row represents the `median`, and `.mode()` always returns a `Series` rather than a single number.",
+      "ar": "في `df.describe()` يمثل صف `50%` الوسيط (`median`)، والدالة `.mode()` تُرجع دائماً `Series` وليس رقماً مفرداً.",
       "src": { "file": "python1-f12", "page": 53 }
     }
   ],
@@ -506,16 +632,19 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "فوق أي مكتبة بُنيت مكتبة Pandas؟",
+      "q": "Which library is Pandas built on top of?",
+      "qAr": "فوق أي مكتبة بُنيت مكتبة Pandas؟",
       "options": ["Matplotlib", "NumPy", "TensorFlow", "Excel"],
+      "optionsAr": ["Matplotlib", "NumPy", "TensorFlow", "Excel"],
       "answer": 1,
       "whyWrong": [
-        "Matplotlib مكتبة للرسم البياني وليست أساس Pandas.",
+        "Matplotlib is a plotting library, not the foundation of Pandas.",
         "",
-        "TensorFlow مكتبة لتعلم الآلة العميق.",
-        "Excel برنامج جداول وليس مكتبة بايثون."
+        "TensorFlow is a deep learning library.",
+        "Excel is a spreadsheet program, not a Python library."
       ],
-      "explain": "مكتبة Pandas مبنية فوق NumPy وتستفيد من مصفوفاتها عالية الأداء.",
+      "explain": "Pandas is built on top of NumPy and leverages its high-performance arrays.",
+      "explainAr": "مكتبة Pandas مبنية فوق NumPy وتستفيد من مصفوفاتها عالية الأداء.",
       "src": { "file": "python1-f12", "page": 1 }
     },
     {
@@ -523,8 +652,15 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "recall",
-      "q": "كيف نتحقق من رقم إصدار مكتبة Pandas المثبّتة في بايثون؟",
+      "q": "How do you check the installed version of Pandas in Python?",
+      "qAr": "كيف نتحقق من رقم إصدار مكتبة Pandas المثبّتة في بايثون؟",
       "options": [
+        "`print(pd.version())`",
+        "`print(pd.__version__)`",
+        "`pd.check()`",
+        "`python --pandas`"
+      ],
+      "optionsAr": [
         "`print(pd.version())`",
         "`print(pd.__version__)`",
         "`pd.check()`",
@@ -532,12 +668,13 @@
       ],
       "answer": 1,
       "whyWrong": [
-        "الخاصية تُكتب بشرطتين سفليتين قبل وبعد وبدون أقواس.",
+        "The attribute has double underscores before and after and takes no parentheses.",
         "",
-        "لا توجد دالة باسم `pd.check()`.",
-        "هذا ليس أمراً صحيحاً في بايثون."
+        "There is no `pd.check()` function.",
+        "This is not a valid Python command."
       ],
-      "explain": "نستخدم الخاصية `pd.__version__` (بشرطتين سفليتين من كل جهة وبدون أقواس).",
+      "explain": "We use the `pd.__version__` attribute (with double underscores on both sides and no parentheses).",
+      "explainAr": "نستخدم الخاصية `pd.__version__` (بشرطتين سفليتين من كل جهة وبدون أقواس).",
       "src": { "file": "python1-f12", "page": 3 }
     },
     {
@@ -545,8 +682,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "ما ناتج تنفيذ `pd.Series(5, index=[0, 1, 2, 3])`؟",
+      "q": "What is the result of executing `pd.Series(5, index=[0, 1, 2, 3])`?",
+      "qAr": "ما ناتج تنفيذ `pd.Series(5, index=[0, 1, 2, 3])`؟",
       "options": [
+        "A Series with only one element of value 5",
+        "A `ValueError` due to length mismatch",
+        "A Series with the value 5 repeated 4 times for indices 0, 1, 2, and 3",
+        "A Series with values 0, 1, 2, and 3"
+      ],
+      "optionsAr": [
         "سلسلة تحتوي على عنصر واحد فقط قيمته 5",
         "خطأ `ValueError` لعدم تطابق الطول",
         "سلسلة تحتوي على القيمة 5 مكررة 4 مرات للفهارس 0 و 1 و 2 و 3",
@@ -554,12 +698,13 @@
       ],
       "answer": 2,
       "whyWrong": [
-        "القيمة المفردة (Scalar) تتكرر بعدد عناصر الفهرس المحدد.",
-        "إنشاء Series من Scalar مع index صالح ولا يسبب خطأ.",
+        "A scalar value is repeated for each element in the specified index.",
+        "Creating a Series from a scalar with an index is valid and does not raise an error.",
         "",
-        "الأرقام 0–3 هي الفهرس (index) وليست القيم."
+        "The numbers 0–3 are the index, not the values."
       ],
-      "explain": "عند إنشاء `Series` من قيمة مفردة (Scalar)، تتكرر هذه القيمة تلقائياً لكل عنصر في الـ `index`.",
+      "explain": "When creating a `Series` from a scalar value, that value is automatically repeated for every label in the `index`.",
+      "explainAr": "عند إنشاء `Series` من قيمة مفردة (Scalar)، تتكرر هذه القيمة تلقائياً لكل عنصر في الـ `index`.",
       "src": { "file": "python1-f12", "page": 7 }
     },
     {
@@ -567,16 +712,19 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "للسلسلة `s = pd.Series([5, 10, 15, 20, 25, 30])`، ما القيم التي يُرجعها `s[0:5:2]`؟",
+      "q": "For `s = pd.Series([5, 10, 15, 20, 25, 30])`, which values does `s[0:5:2]` return?",
+      "qAr": "للسلسلة `s = pd.Series([5, 10, 15, 20, 25, 30])`، ما القيم التي يُرجعها `s[0:5:2]`؟",
       "options": ["`5, 10, 15`", "`5, 15, 25`", "`10, 20, 30`", "`5, 15, 25, 30`"],
+      "optionsAr": ["`5, 10, 15`", "`5, 15, 25`", "`10, 20, 30`", "`5, 15, 25, 30`"],
       "answer": 1,
       "whyWrong": [
-        "الخطوة 2 تتجاوز عنصراً في كل مرة.",
+        "A step of 2 skips every other element.",
         "",
-        "تبدأ السلسلة من الموقع 0 (القيمة 5) وليس 1.",
-        "الموقع 5 (القيمة 30) مستبعد من التقطيع بالموقع."
+        "The slice starts at position 0 (value 5), not position 1.",
+        "Position 5 (value 30) is excluded in positional slicing."
       ],
-      "explain": "`s[0:5:2]` يأخذ المواقع 0 و 2 و 4 (قبل 5 بخطوة 2)، فتكون القيم `5, 15, 25`.",
+      "explain": "`s[0:5:2]` selects positions 0, 2, and 4 (stopping before 5 with step 2), giving `5, 15, 25`.",
+      "explainAr": "`s[0:5:2]` يأخذ المواقع 0 و 2 و 4 (قبل 5 بخطوة 2)، فتكون القيم `5, 15, 25`.",
       "src": { "file": "python1-f12", "page": 10 }
     },
     {
@@ -584,8 +732,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "أي استراتيجية للتعامل مع القيم المفقودة تُعد الأنسب للسلاسل الزمنية (Time Series) والبيانات المتسلسلة؟",
+      "q": "Which strategy for handling missing values is best suited for time series and sequential data?",
+      "qAr": "أي استراتيجية للتعامل مع القيم المفقودة تُعد الأنسب للسلاسل الزمنية (Time Series) والبيانات المتسلسلة؟",
       "options": [
+        "Dropping all rows with `dropna()`",
+        "Forward or Backward Fill (`ffill` / `bfill`)",
+        "Renaming columns with `rename()`",
+        "Sorting data with `sort_values()`"
+      ],
+      "optionsAr": [
         "حذف جميع الصفوف بـ `dropna()`",
         "التعبئة للأمام أو للخلف (`Forward/Backward Fill`)",
         "إعادة تسمية الأعمدة بـ `rename()`",
@@ -593,12 +748,13 @@
       ],
       "answer": 1,
       "whyWrong": [
-        "حذف الصفوف قد يكسر التسلسل الزمني ويفقد بيانات مهمة.",
+        "Dropping rows can break the chronological sequence and lose important data.",
         "",
-        "`rename` لتغيير أسماء الأعمدة وليس لمعالجة المفقود.",
-        "`sort_values` للترتيب ولا يعالج القيم المفقودة."
+        "`rename()` changes column names and does not handle missing data.",
+        "`sort_values()` sorts rows and does not handle missing values."
       ],
-      "explain": "التعبئة للأمام/للخلف (`ffill` / `bfill`) تستخدم القيم السابقة أو اللاحقة، وهي الأنسب للبيانات الزمنية المتسلسلة.",
+      "explain": "Forward/backward fill (`ffill` / `bfill`) uses previous or subsequent values, making it ideal for sequential time-series data.",
+      "explainAr": "التعبئة للأمام/للخلف (`ffill` / `bfill`) تستخدم القيم السابقة أو اللاحقة، وهي الأنسب للبيانات الزمنية المتسلسلة.",
       "src": { "file": "python1-f12", "page": 33 }
     },
     {
@@ -606,8 +762,15 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "ما ناتج تنفيذ `df.isnull().sum()`؟",
+      "q": "What does `df.isnull().sum()` return?",
+      "qAr": "ما ناتج تنفيذ `df.isnull().sum()`؟",
       "options": [
+        "A table of `True` and `False` values with the same shape as `df`",
+        "The sum of all numbers in the DataFrame",
+        "The count of missing (`NaN`) values in each column",
+        "The mean of each numeric column"
+      ],
+      "optionsAr": [
         "جدول بقيم `True` و `False` بنفس شكل `df`",
         "مجموع جميع الأرقام في الجدول",
         "عدد القيم المفقودة (`NaN`) في كل عمود",
@@ -615,12 +778,13 @@
       ],
       "answer": 2,
       "whyWrong": [
-        "جدول `True`/`False` هو ناتج `df.isnull()` وحده دون `.sum()`.",
-        "`.sum()` هنا يجمع القيم المنطقية الناتجة من `isnull()` حيث `True = 1`.",
+        "A `True`/`False` table is the result of `df.isnull()` alone, without `.sum()`.",
+        "Here `.sum()` adds the boolean values from `isnull()`, where `True = 1`.",
         "",
-        "المتوسط يُحسب بـ `.mean()`."
+        "The mean is computed with `.mean()`."
       ],
-      "explain": "لأن `True = 1` و `False = 0` في بايثون، فإن جمع ناتج `df.isnull()` يعطي عدد القيم المفقودة في كل عمود.",
+      "explain": "Because `True = 1` and `False = 0` in Python, summing `df.isnull()` gives the number of missing values in each column.",
+      "explainAr": "لأن `True = 1` و `False = 0` في بايثون، فإن جمع ناتج `df.isnull()` يعطي عدد القيم المفقودة في كل عمود.",
       "src": { "file": "python1-f12", "page": 35 }
     },
     {
@@ -628,8 +792,15 @@
       "type": "mcq",
       "difficulty": 3,
       "skill": "applied",
-      "q": "ما الكود الصحيح لإعادة تسمية العمود `student_id` إلى `ID` في `DataFrame`؟",
+      "q": "Which code correctly renames the column `student_id` to `ID` in a `DataFrame`?",
+      "qAr": "ما الكود الصحيح لإعادة تسمية العمود `student_id` إلى `ID` في `DataFrame`؟",
       "options": [
+        "`df.drop(columns=['student_id'])`",
+        "`df.rename(columns={'student_id': 'ID'})`",
+        "`df.rename(columns={'ID': 'student_id'})`",
+        "`df['ID'] = df.index`"
+      ],
+      "optionsAr": [
         "`df.drop(columns=['student_id'])`",
         "`df.rename(columns={'student_id': 'ID'})`",
         "`df.rename(columns={'ID': 'student_id'})`",
@@ -637,12 +808,13 @@
       ],
       "answer": 1,
       "whyWrong": [
-        "`drop` يحذف العمود ولا يعيد تسميته.",
+        "`drop` removes the column rather than renaming it.",
         "",
-        "القاموس في `rename` يجب أن يكون بالترتيب `{الاسم القديم: الاسم الجديد}`.",
-        "هذا ينشئ عموداً جديداً بقيم الفهرس ولا يعيد تسمية `student_id`."
+        "The dictionary in `rename` must be ordered as `{old_name: new_name}`.",
+        "This creates a new column from the index without renaming `student_id`."
       ],
-      "explain": "الدالة `df.rename(columns={'old': 'new'})` تأخذ قاموساً مفتاحه الاسم القديم وقيمته الاسم الجديد.",
+      "explain": "`df.rename(columns={'old': 'new'})` takes a dictionary mapping the old column name to the new name.",
+      "explainAr": "الدالة `df.rename(columns={'old': 'new'})` تأخذ قاموساً مفتاحه الاسم القديم وقيمته الاسم الجديد.",
       "src": { "file": "python1-f12", "page": 43 }
     },
     {
@@ -650,10 +822,12 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "إطار البيانات (`DataFrame`) ذو حجم ثابت لا يمكن إضافة أو حذف صفوف أو أعمدة منه بعد إنشائه.",
+      "q": "A `DataFrame` has a fixed size, so rows or columns cannot be added or removed after it is created.",
+      "qAr": "إطار البيانات (`DataFrame`) ذو حجم ثابت لا يمكن إضافة أو حذف صفوف أو أعمدة منه بعد إنشائه.",
       "answer": false,
-      "whyWrong": "من الخصائص الأساسية لـ `DataFrame` أنه قابل لتغيير الحجم (`Size mutable`)؛ يمكن إضافة وحذف الصفوف والأعمدة.",
-      "explain": "`DataFrame` يتميز بخاصية `Size mutable` التي تتيح إضافة وحذف الأعمدة والصفوف بمرونة.",
+      "whyWrong": "A core property of `DataFrame` is that it is size-mutable (`Size mutable`); rows and columns can be added and removed.",
+      "explain": "`DataFrame` is size-mutable, allowing flexible addition and removal of columns and rows.",
+      "explainAr": "`DataFrame` يتميز بخاصية `Size mutable` التي تتيح إضافة وحذف الأعمدة والصفوف بمرونة.",
       "src": { "file": "python1-f12", "page": 12 }
     },
     {
@@ -661,10 +835,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "التعبير `df.iloc[1]` يُرجع الصف الأول في الـ `DataFrame`.",
+      "q": "The expression `df.iloc[1]` returns the first row of the `DataFrame`.",
+      "qAr": "التعبير `df.iloc[1]` يُرجع الصف الأول في الـ `DataFrame`.",
       "answer": false,
-      "whyWrong": "الفهرسة الرقمية في `iloc` تبدأ من الصفر (`0`)؛ لذا `df.iloc[0]` هو الصف الأول و `df.iloc[1]` هو الصف الثاني.",
-      "explain": "بسبب الترقيم الصفري (0-based)، يُرجع `df.iloc[1]` الصف الثاني.",
+      "whyWrong": "Integer indexing in `iloc` is zero-based (`0`); therefore `df.iloc[0]` is the first row and `df.iloc[1]` is the second row.",
+      "explain": "Because of 0-based indexing, `df.iloc[1]` returns the second row.",
+      "explainAr": "بسبب الترقيم الصفري (0-based)، يُرجع `df.iloc[1]` الصف الثاني.",
       "src": { "file": "python1-f12", "page": 32 }
     },
     {
@@ -672,10 +848,12 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "تعبئة القيم المفقودة (`Imputation`) تمنع حدوث أي انحياز (Bias) في النتائج دائماً.",
+      "q": "Imputing missing values (`Imputation`) always prevents any bias in the results.",
+      "qAr": "تعبئة القيم المفقودة (`Imputation`) تمنع حدوث أي انحياز (Bias) في النتائج دائماً.",
       "answer": false,
-      "whyWrong": "التعبئة تحافظ على جميع البيانات لكنها قد تُدخل انحيازاً إذا كانت الافتراضات غير صحيحة (مثل استبدال درجة ضائعة بالصفر).",
-      "explain": "لضمان عدم حدوث انحياز عند التعبئة يجب أن تكون الافتراضات المستخدمة صحيحة ومناسبة لطبيعة البيانات.",
+      "whyWrong": "Imputation preserves all rows, but it can introduce bias if the assumptions are wrong (such as replacing a missing exam score with 0).",
+      "explain": "To avoid introducing bias during imputation, the assumptions used must be valid and appropriate for the data.",
+      "explainAr": "لضمان عدم حدوث انحياز عند التعبئة يجب أن تكون الافتراضات المستخدمة صحيحة ومناسبة لطبيعة البيانات.",
       "src": { "file": "python1-f12", "page": 33 }
     },
     {
@@ -683,9 +861,11 @@
       "type": "fill",
       "difficulty": 1,
       "skill": "recall",
-      "q": "لقراءة أعمدة محددة فقط من ملف CSV نستخدم المعامل `____` داخل الدالة `pd.read_csv()`.",
+      "q": "To read only specific columns from a CSV file, we use the `____` parameter inside `pd.read_csv()`.",
+      "qAr": "لقراءة أعمدة محددة فقط من ملف CSV نستخدم المعامل `____` داخل الدالة `pd.read_csv()`.",
       "answers": ["usecols"],
-      "explain": "المعامل `usecols=['Name', 'Age']` يقرأ الأعمدة المحددة فقط مما يوفر الوقت والذاكرة (بينما في `to_csv` يُستخدم `columns`).",
+      "explain": "The `usecols=['Name', 'Age']` parameter reads only the specified columns to save time and memory (while `to_csv` uses `columns`).",
+      "explainAr": "المعامل `usecols=['Name', 'Age']` يقرأ الأعمدة المحددة فقط مما يوفر الوقت والذاكرة (بينما في `to_csv` يُستخدم `columns`).",
       "src": { "file": "python1-f12", "page": 23 }
     },
     {
@@ -693,9 +873,11 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "لدمج شرطين بمعنى (أو — OR) عند فلترة صفوف `DataFrame` في Pandas نستخدم العامل `____`.",
+      "q": "To combine two conditions with logical OR when filtering rows in a Pandas `DataFrame`, we use the `____` operator.",
+      "qAr": "لدمج شرطين بمعنى (أو — OR) عند فلترة صفوف `DataFrame` في Pandas نستخدم العامل `____`.",
       "answers": ["|"],
-      "explain": "في Pandas نستخدم `&` للربط بـ AND و `|` للربط بـ OR مع وضع كل شرط داخل أقواس.",
+      "explain": "In Pandas, we use `&` for AND and `|` for OR, wrapping each condition in parentheses.",
+      "explainAr": "في Pandas نستخدم `&` للربط بـ AND و `|` للربط بـ OR مع وضع كل شرط داخل أقواس.",
       "src": { "file": "python1-f12", "page": 20 }
     },
     {
@@ -703,14 +885,16 @@
       "type": "match",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "صل كل دالة في Pandas بوظيفتها الصحيحة:",
+      "q": "Match each Pandas method with its correct function:",
+      "qAr": "صل كل دالة في Pandas بوظيفتها الصحيحة:",
       "pairs": [
-        { "left": "`df.info()`", "right": "عرض البيانات الوصفية وأنواع الأعمدة وعدد القيم غير المفقودة والذاكرة" },
-        { "left": "`df.describe()`", "right": "عرض الإحصاءات الملخصة للأعمدة الرقمية (count, mean, std, min, 50%, max)" },
-        { "left": "`df['col'].value_counts()`", "right": "حساب تكرار كل قيمة فريدة في عمود فئوي مرتبة تنازلياً" },
-        { "left": "`df.dropna(subset=['final'])`", "right": "حذف الصفوف التي تكون قيمة `final` فيها مفقودة فقط" }
+        { "left": "`df.info()`", "right": "Displays metadata, column dtypes, non-null counts, and memory usage" },
+        { "left": "`df.describe()`", "right": "Displays summary statistics for numeric columns (count, mean, std, min, 50%, max)" },
+        { "left": "`df['col'].value_counts()`", "right": "Counts the frequency of each unique value in a categorical column sorted descending" },
+        { "left": "`df.dropna(subset=['final'])`", "right": "Drops only the rows where the `final` column value is missing" }
       ],
-      "explain": "هذه الدوال تمثل الأدوات الأساسية للاستكشاف والتنظيف والإحصاء الوصفي في Pandas.",
+      "explain": "These methods represent the core tools for exploration, cleaning, and descriptive statistics in Pandas.",
+      "explainAr": "هذه الدوال تمثل الأدوات الأساسية للاستكشاف والتنظيف والإحصاء الوصفي في Pandas.",
       "src": { "file": "python1-f12", "page": 48 }
     },
     {
@@ -718,14 +902,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "رتّب خطوات سير العمل النموذجية لتحليل وتنظيف ملف درجات طلاب CSV باستخدام Pandas:",
+      "q": "Order the typical workflow steps for cleaning and analyzing a student grades CSV file using Pandas:",
+      "qAr": "رتّب خطوات سير العمل النموذجية لتحليل وتنظيف ملف درجات طلاب CSV باستخدام Pandas:",
       "items": [
-        "استيراد المكتبة عبر `import pandas as pd` وقراءة الملف بـ `pd.read_csv()`",
-        "استكشاف البيانات الوصفية وعدد القيم المفقودة بـ `df.info()` و `df.isnull().sum()`",
-        "تنظيف القيم المفقودة باستخدام `fillna()` أو `dropna()` قبل الحسابات",
-        "إضافة أعمدة محسوبة مثل `total_score` وحساب الإحصاءات بـ `describe()` ثم التصدير بـ `df.to_csv(index=False)`"
+        "Import the library via `import pandas as pd` and read the file with `pd.read_csv()`",
+        "Explore metadata and missing value counts using `df.info()` and `df.isnull().sum()`",
+        "Clean missing values using `fillna()` or `dropna()` before calculations",
+        "Add computed columns such as `total_score`, compute statistics with `describe()`, and export with `df.to_csv(index=False)`"
       ],
-      "explain": "نبدأ بالقراءة ثم الاستكشاف، ثم تنظيف القيم المفقودة (لأن `NaN + رقم = NaN`)، وأخيراً التحويل والتحليل والتصدير.",
+      "explain": "We start by reading and exploring, then cleaning missing values (since `NaN + number = NaN`), and finally transforming, analyzing, and exporting.",
+      "explainAr": "نبدأ بالقراءة ثم الاستكشاف، ثم تنظيف القيم المفقودة (لأن `NaN + رقم = NaN`)، وأخيراً التحويل والتحليل والتصدير.",
       "src": { "file": "python1-f12", "page": 42 }
     },
     {
@@ -733,10 +919,13 @@
       "type": "short",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "ما الفرق بين `loc` و `iloc` في Pandas من حيث أساس الفهرسة وشمولية النهاية في التقطيع؟",
-      "answer": "`loc` تعتمد على الأسماء (Labels) وتقبل الشروط، ونهاية التقطيع فيها مشمولة (Inclusive)؛ بينما `iloc` تعتمد على المواقع الرقمية بدءاً من 0، ونهاية التقطيع فيها مستبعدة (Exclusive).",
-      "keywords": ["Labels", "مشمولة", "المواقع", "مستبعدة"],
-      "explain": "هذه المقارنة من أهم الفروقات في Pandas وتمنع أخطاء اختيار الصفوف والأعمدة.",
+      "q": "What is the difference between `loc` and `iloc` in Pandas regarding indexing basis and slice endpoint inclusivity?",
+      "qAr": "ما الفرق بين `loc` و `iloc` في Pandas من حيث أساس الفهرسة وشمولية النهاية في التقطيع؟",
+      "answer": "`loc` is label-based, accepts conditions, and its slice endpoint is inclusive; `iloc` is 0-based integer-position-based, and its slice endpoint is exclusive.",
+      "answerAr": "`loc` تعتمد على الأسماء (Labels) وتقبل الشروط، ونهاية التقطيع فيها مشمولة (Inclusive)؛ بينما `iloc` تعتمد على المواقع الرقمية بدءاً من 0، ونهاية التقطيع فيها مستبعدة (Exclusive).",
+      "keywords": ["Labels", "inclusive", "positions", "exclusive"],
+      "explain": "This comparison is one of the most important distinctions in Pandas and prevents row/column selection errors.",
+      "explainAr": "هذه المقارنة من أهم الفروقات في Pandas وتمنع أخطاء اختيار الصفوف والأعمدة.",
       "src": { "file": "python1-f12", "page": 22 }
     },
     {
@@ -744,10 +933,13 @@
       "type": "short",
       "difficulty": 3,
       "skill": "applied",
-      "q": "لماذا يُفضّل أحياناً استخدام الوسيط (`median`) بدلاً من المتوسط (`mean`) عند تحليل البيانات أو تعبئة القيم المفقودة، وما نوع الناتج الذي تُرجعه الدالة `.mode()`؟",
-      "answer": "يُفضّل الوسيط عند وجود قيم شاذة (Outliers) لأن المتوسط يتأثر بها بشدة بينما لا يتأثر الوسيط؛ أما الدالة `.mode()` فتُرجع كائن `Series` (وليس رقماً مفرداً) لاحتمال وجود أكثر من منوال في العمود.",
-      "keywords": ["شاذة", "يتأثر", "Series", "منوال"],
-      "explain": "كما ورد في مثال الرواتب ودرجات `major01`، القيمة الشاذة تسحب المتوسط بينما يبقى الوسيط ممثلاً للأغلبية.",
+      "q": "Why is the `median` sometimes preferred over the `mean` when analyzing data or imputing missing values, and what return type does `.mode()` produce?",
+      "qAr": "لماذا يُفضّل أحياناً استخدام الوسيط (`median`) بدلاً من المتوسط (`mean`) عند تحليل البيانات أو تعبئة القيم المفقودة، وما نوع الناتج الذي تُرجعه الدالة `.mode()`؟",
+      "answer": "The median is preferred when outliers are present because the mean is heavily affected by outliers while the median is not; `.mode()` returns a `Series` object (not a single number) because a column may have more than one mode.",
+      "answerAr": "يُفضّل الوسيط عند وجود قيم شاذة (Outliers) لأن المتوسط يتأثر بها بشدة بينما لا يتأثر الوسيط؛ أما الدالة `.mode()` فتُرجع كائن `Series` (وليس رقماً مفرداً) لاحتمال وجود أكثر من منوال في العمود.",
+      "keywords": ["outliers", "affected", "Series", "mode"],
+      "explain": "As shown in the salaries and `major01` grades examples, an outlier pulls the mean while the median stays representative of the majority.",
+      "explainAr": "كما ورد في مثال الرواتب ودرجات `major01`، القيمة الشاذة تسحب المتوسط بينما يبقى الوسيط ممثلاً للأغلبية.",
       "src": { "file": "python1-f12", "page": 50 }
     }
   ]

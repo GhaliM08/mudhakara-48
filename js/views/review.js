@@ -50,7 +50,7 @@ export async function renderReview(container, query = {}) {
               <div class="fc-face fc-back">
                 <div>
                   <div>${fmt(card.back)}</div>
-                  ${card.ar ? `<span class="tr">${fmt(card.ar)}</span>` : ''}
+                  ${store.data.settings?.enTranslate && card.ar ? `<span class="tr">${fmt(card.ar)}</span>` : ''}
                   ${card.src ? `<div style="margin-top:10px">${renderSrc(card.src, cardSubj)}</div>` : ''}
                 </div>
               </div>
@@ -171,7 +171,7 @@ export async function renderReview(container, query = {}) {
         const wrongKeys = Object.keys(store.data.wrong || {});
         const allQs = await collectQuestions({ subjectId: filterSubj || null, includeChecks: true });
         const wrongQs = allQs.filter((q) => wrongKeys.includes(q.qKey));
-        stopQuiz = mountQuiz(host, { questions: wrongQs, mode: 'practice', title: 'مراجعة الأخطاء', subject: s, shuffleOptions: true });
+        stopQuiz = mountQuiz(host, { questions: wrongQs, mode: 'practice', title: 'مراجعة الأخطاء', subject: s, showAr: !!store.data.settings?.enTranslate, shuffleOptions: true });
       }
     }
 
@@ -188,7 +188,7 @@ export async function renderReview(container, query = {}) {
       const host = container.querySelector('#quick-quiz');
       const pool = await collectQuestions({ subjectId: filterSubj || null, includeChecks: true });
       const sample = pool.sort(() => Math.random() - 0.5).slice(0, 7);
-      stopQuiz = mountQuiz(host, { questions: sample, mode: 'practice', title: 'مراجعة سريعة', subject: s, shuffleOptions: true, onRetake: () => draw() });
+      stopQuiz = mountQuiz(host, { questions: sample, mode: 'practice', title: 'مراجعة سريعة', subject: s, showAr: !!store.data.settings?.enTranslate, shuffleOptions: true, onRetake: () => draw() });
     }
   }
 

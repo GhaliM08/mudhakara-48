@@ -1,10 +1,12 @@
 {
   "id": "calculus1",
-  "title": "تفاضل وتكامل 1",
+  "title": "تفاضل وتكامل 1 — Calculus 1",
   "lang": "ar",
+  "bilingual": true,
   "icon": "sigma",
   "color": "#10b981",
-  "description": "منهج تفاضل وتكامل 1 المبني على ملفات المقرر: التمهيدات الجبرية والهندسة التحليلية، الدوال والدوال المثلثية، النهايات وخطوط التقارب والاتصال، قواعد الاشتقاق وقاعدة السلسلة والاشتقاق الضمني، تطبيقات الاشتقاق (القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة)، والدوال الأصلية والتكامل غير المحدود والمحدود والتعويض.",
+  "description": "University Calculus 1 curriculum built from the course files: algebraic preliminaries & analytic geometry, functions & trigonometry, limits, asymptotes & continuity, differentiation rules, the chain rule & implicit differentiation, applications of derivatives (extrema, monotonicity, concavity, MVT), and antiderivatives, indefinite/definite integrals & u-substitution.",
+  "descriptionAr": "منهج تفاضل وتكامل 1 المبني على ملفات المقرر: التمهيدات الجبرية والهندسة التحليلية، الدوال والدوال المثلثية، النهايات وخطوط التقارب والاتصال، قواعد الاشتقاق وقاعدة السلسلة والاشتقاق الضمني، تطبيقات الاشتقاق (القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة)، والدوال الأصلية والتكامل غير المحدود والمحدود والتعويض.",
   "driveFolder": "تفاضل وتكامل 1",
   "sources": [
     {
@@ -53,17 +55,20 @@
   "units": [
     {
       "id": "u1",
-      "title": "الوحدة 1: التمهيدات والدوال والنهايات",
+      "title": "Unit 1: Preliminaries, Functions & Limits",
+      "ar": "الوحدة 1: التمهيدات والدوال والنهايات",
       "lessons": ["l01", "l02", "l03"]
     },
     {
       "id": "u2",
-      "title": "الوحدة 2: الاشتقاق وقواعده",
+      "title": "Unit 2: Differentiation & Its Rules",
+      "ar": "الوحدة 2: الاشتقاق وقواعده",
       "lessons": ["l04", "l05"]
     },
     {
       "id": "u3",
-      "title": "الوحدة 3: تطبيقات الاشتقاق والتكامل",
+      "title": "Unit 3: Applications of Derivatives & Integration",
+      "ar": "الوحدة 3: تطبيقات الاشتقاق والتكامل",
       "lessons": ["l06", "l07"]
     }
   ],
@@ -71,50 +76,71 @@
     {
       "id": "l01",
       "unitId": "u1",
-      "title": "الأسس والجذور والمعادلات والمتباينات والهندسة التحليلية",
+      "title": "Exponents, Radicals, Equations, Inequalities & Analytic Geometry",
+      "ar": "الأسس والجذور والمعادلات والمتباينات والهندسة التحليلية",
+      "summary": "Laws of exponents and radicals, linear & quadratic equations, the discriminant, inequalities & absolute values, distance, circles, and lines.",
       "status": "ready",
+      "minutes": 35,
       "estimatedMinutes": 35
     },
     {
       "id": "l02",
       "unitId": "u1",
-      "title": "الدوال والمجال والتركيب والدوال المثلثية",
+      "title": "Functions, Natural Domain, Composition & Trigonometric Functions",
+      "ar": "الدوال والمجال والتركيب والدوال المثلثية",
+      "summary": "Functions, natural domain rules, even/odd symmetry, function composition, greatest integer function, graph translations, and trigonometric identities.",
       "status": "ready",
+      "minutes": 35,
       "estimatedMinutes": 35
     },
     {
       "id": "l03",
       "unitId": "u1",
-      "title": "النهايات وخطوط التقارب واتصال الدوال",
+      "title": "Limits, Asymptotes & Continuity of Functions",
+      "ar": "النهايات وخطوط التقارب واتصال الدوال",
+      "summary": "Evaluating limits, one-sided limits, trigonometric limits, limits at infinity, vertical/horizontal/oblique asymptotes, and continuity conditions.",
       "status": "ready",
+      "minutes": 40,
       "estimatedMinutes": 40
     },
     {
       "id": "l04",
       "unitId": "u2",
-      "title": "قواعد الاشتقاق الأساسية ومشتقات الدوال المثلثية",
+      "title": "Basic Differentiation Rules & Derivatives of Trigonometric Functions",
+      "ar": "قواعد الاشتقاق الأساسية ومشتقات الدوال المثلثية",
+      "summary": "Constant, power, sum/difference, product, and quotient rules, plus derivatives of all six trigonometric functions.",
       "status": "ready",
+      "minutes": 35,
       "estimatedMinutes": 35
     },
     {
       "id": "l05",
       "unitId": "u2",
-      "title": "قاعدة السلسلة والمشتقات العليا والاشتقاق الضمني",
+      "title": "The Chain Rule, Higher-Order Derivatives & Implicit Differentiation",
+      "ar": "قاعدة السلسلة والمشتقات العليا والاشتقاق الضمني",
+      "summary": "Differentiating composite functions with the chain rule, higher-order derivatives, and implicit differentiation of equations in x and y.",
       "status": "ready",
+      "minutes": 40,
       "estimatedMinutes": 40
     },
     {
       "id": "l06",
       "unitId": "u3",
-      "title": "تطبيقات الاشتقاق: القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة",
+      "title": "Applications of Derivatives: Extrema, Monotonicity, Concavity & MVT",
+      "ar": "تطبيقات الاشتقاق: القيم القصوى والاطراد والتقعر ونظرية القيمة المتوسطة",
+      "summary": "Critical points, absolute and local extrema, increasing/decreasing intervals, concavity, inflection points, and the Mean Value Theorem.",
       "status": "ready",
+      "minutes": 40,
       "estimatedMinutes": 40
     },
     {
       "id": "l07",
       "unitId": "u3",
-      "title": "الدوال الأصلية والتكامل غير المحدود والمحدود والتعويض",
+      "title": "Antiderivatives, Indefinite & Definite Integrals & u-Substitution",
+      "ar": "الدوال الأصلية والتكامل غير المحدود والمحدود والتعويض",
+      "summary": "Antiderivatives, indefinite integration rules, integration by u-substitution, Riemann sums, definite integrals, symmetry, and average value.",
       "status": "ready",
+      "minutes": 40,
       "estimatedMinutes": 40
     }
   ],
