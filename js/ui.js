@@ -22,21 +22,30 @@ export function fmt(str) {
   return s;
 }
 
-/** Lightweight Python / SQL / JS syntax highlighter. */
+/** Lightweight Python / SQL / JS syntax highlighter (single-pass, no placeholder collisions). */
 export function highlightCode(code, lang = 'python') {
   const s = esc(code || '');
-  if (!['python', 'py', 'js', 'javascript', 'sql'].includes((lang || '').toLowerCase())) return s;
-  const kw = lang === 'sql'
-    ? /\b(SELECT|FROM|WHERE|JOIN|INNER|LEFT|RIGHT|GROUP BY|ORDER BY|INSERT|INTO|VALUES|UPDATE|SET|DELETE|CREATE|TABLE|AND|OR|NOT|AS|DISTINCT|LIMIT|HAVING|COUNT|SUM|AVG|MAX|MIN)\b/gi
-    : /\b(def|return|if|elif|else|for|while|in|not|and|or|is|None|True|False|import|from|as|class|try|except|finally|with|open|break|continue|pass|lambda|yield|global|nonlocal|raise|assert|del|range|len|print|input|int|float|str|bool|list|dict|tuple|set|type|sum|min|max|sorted|enumerate|zip|map|filter|abs|round)\b/g;
-  const tokens = [];
-  const hold = (h) => { tokens.push(h); return `\u0001${tokens.length - 1}\u0001`; };
-  let out = s
-    .replace(/(#[^\n]*)/g, (m) => hold(`<span class="tok-c">${m}</span>`))
-    .replace(/(&quot;(?:\\.|[^&]|&(?!quot;))*?&quot;|&#39;(?:\\.|[^&]|&(?!#39;))*?&#39;)/g, (m) => hold(`<span class="tok-s">${m}</span>`))
-    .replace(kw, '<span class="tok-k">$1</span>')
-    .replace(/\b(\d+(?:\.\d+)?)\b/g, '<span class="tok-n">$1</span>');
-  return out.replace(/\u0001(\d+)\u0001/g, (_, i) => tokens[Number(i)]);
+  const l = (lang || '').toLowerCase();
+  if (!['python', 'py', 'js', 'javascript', 'sql'].includes(l)) return s;
+  const kwPattern = l === 'sql'
+    ? '\\b(?:SELECT|FROM|WHERE|JOIN|INNER|LEFT|RIGHT|GROUP BY|ORDER BY|INSERT|INTO|VALUES|UPDATE|SET|DELETE|CREATE|TABLE|AND|OR|NOT|AS|DISTINCT|LIMIT|HAVING|COUNT|SUM|AVG|MAX|MIN)\\b'
+    : '\\b(?:def|return|if|elif|else|for|while|in|not|and|or|is|None|True|False|import|from|as|class|try|except|finally|with|open|break|continue|pass|lambda|yield|global|nonlocal|raise|assert|del|range|len|print|input|int|float|str|bool|list|dict|tuple|set|type|sum|min|max|sorted|enumerate|zip|map|filter|abs|round)\\b';
+  const commentPattern = l === 'sql' ? '--[^\\n]*' : (l === 'js' || l === 'javascript') ? '\\/\\/[^\\n]*' : '#[^\\n]*';
+  const strPattern = '(?:&quot;(?:\\\\.|[^&]|&(?!quot;))*?&quot;|&#39;(?:\\\\.|[^&]|&(?!#39;))*?&#39;)';
+  const entityPattern = '&(?:#\\d+|#x[0-9a-fA-F]+|[a-zA-Z]+);';
+  const numPattern = '\\b\\d+(?:\\.\\d+)?\\b';
+  const rx = new RegExp(
+    `(${strPattern})|(${commentPattern})|(${entityPattern})|(${kwPattern})|(${numPattern})`,
+    l === 'sql' ? 'gi' : 'g'
+  );
+  return s.replace(rx, (m, str, com, ent, kw, num) => {
+    if (str) return `<span class="tok-s">${str}</span>`;
+    if (com) return `<span class="tok-c">${com}</span>`;
+    if (ent) return ent;
+    if (kw) return `<span class="tok-k">${kw}</span>`;
+    if (num) return `<span class="tok-n">${num}</span>`;
+    return m;
+  });
 }
 
 /** Render source citation badge(s). */
