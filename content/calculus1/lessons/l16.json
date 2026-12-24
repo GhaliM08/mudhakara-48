@@ -9,8 +9,14 @@
       "text": "Since the derivative f' of a function f is itself a function, we can differentiate it again to obtain the second derivative f'', third derivative f''', and in general the nth derivative f⁽ⁿ⁾. Section 2.6 covers higher-order derivative notations, polynomial/trigonometric/rational patterns, and motion along a line (velocity and acceleration).",
       "ar": "بما أن المشتقة f' لدالة f هي دالة بدورها، يمكننا اشتقاقها مرة ثانية للحصول على المشتقة الثانية f''، والثالثة f'''، وبوجه عام المشتقة من الرتبة n وهي f⁽ⁿ⁾. يغطي القسم 2.6 رموز المشتقات العليا، وأنماط كثيرات الحدود والدوال المثلثية والكسرية، وتطبيقات الحركة (السرعة والتسارع).",
       "src": [
-        { "file": "calculus1-f07", "page": 4 },
-        { "file": "calculus1-f03", "page": "123-127" }
+        {
+          "file": "calculus1-f07",
+          "page": 4
+        },
+        {
+          "file": "calculus1-f03",
+          "page": "123-127"
+        }
       ]
     },
     {
@@ -19,7 +25,10 @@
       "title": "Required Syllabus Scope (Section 2.6)",
       "text": "Required Textbook Examples: 1, 2, 3, and 4.\nRequired Exercises: 1, 3, 5, 7, 9, 11, and 19.",
       "ar": "الأمثلة المقررة من الكتاب: 1، 2، 3، 4.\nالتمارين المقررة: 1، 3، 5، 7، 9، 11، 19.",
-      "src": { "file": "calculus1-f07", "page": 4 }
+      "src": {
+        "file": "calculus1-f07",
+        "page": 4
+      }
     }
   ],
   "sections": [
@@ -33,34 +42,109 @@
           "term": "Higher-Order Derivatives",
           "text": "Differentiating f gives the first derivative f'. Differentiating f' gives the second derivative f'' = (f')'. Continuing this process n times yields the nth derivative, denoted f⁽ⁿ⁾(x), y⁽ⁿ⁾, D_xⁿ y, or dⁿy/dxⁿ.",
           "ar": "اشتقاق f يعطي المشتقة الأولى f'، واشتقاق f' يعطي المشتقة الثانية f'' = (f')'، وبتكرار العملية n مرة نحصل على المشتقة النونية التي يُرمز لها بـ f⁽ⁿ⁾(x) أو y⁽ⁿ⁾ أو D_xⁿ y أو dⁿy/dxⁿ.",
-          "src": { "file": "calculus1-f03", "page": 123 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 123
+          }
         },
         {
           "type": "table",
           "caption": "Standard Notations for Higher-Order Derivatives (Concepts Review #1)",
-          "headers": ["Order", "Prime Notation", "y' Notation", "D Notation", "Leibniz Notation"],
+          "headers": [
+            "Order",
+            "Prime Notation",
+            "y' Notation",
+            "D Notation",
+            "Leibniz Notation"
+          ],
           "rows": [
-            ["First", "f'(x)", "y'", "D_x y", "dy/dx"],
-            ["Second", "f''(x)", "y''", "D_x² y", "d²y/dx²"],
-            ["Third", "f'''(x)", "y'''", "D_x³ y", "d³y/dx³"],
-            ["Fourth", "f⁽⁴⁾(x)", "y⁽⁴⁾", "D_x⁴ y", "d⁴y/dx⁴"],
-            ["nth", "f⁽ⁿ⁾(x)", "y⁽ⁿ⁾", "D_xⁿ y", "dⁿy/dxⁿ"]
+            [
+              "First",
+              "f'(x)",
+              "y'",
+              "D_x y",
+              "dy/dx"
+            ],
+            [
+              "Second",
+              "f''(x)",
+              "y''",
+              "D_x² y",
+              "d²y/dx²"
+            ],
+            [
+              "Third",
+              "f'''(x)",
+              "y'''",
+              "D_x³ y",
+              "d³y/dx³"
+            ],
+            [
+              "Fourth",
+              "f⁽⁴⁾(x)",
+              "y⁽⁴⁾",
+              "D_x⁴ y",
+              "d⁴y/dx⁴"
+            ],
+            [
+              "nth",
+              "f⁽ⁿ⁾(x)",
+              "y⁽ⁿ⁾",
+              "D_xⁿ y",
+              "dⁿy/dxⁿ"
+            ]
           ],
           "rowsAr": [
-            ["الأولى", "f'(x)", "y'", "D_x y", "dy/dx"],
-            ["الثانية", "f''(x)", "y''", "D_x² y", "d²y/dx²"],
-            ["الثالثة", "f'''(x)", "y'''", "D_x³ y", "d³y/dx³"],
-            ["الرابعة", "f⁽⁴⁾(x)", "y⁽⁴⁾", "D_x⁴ y", "d⁴y/dx⁴"],
-            ["النونية", "f⁽ⁿ⁾(x)", "y⁽ⁿ⁾", "D_xⁿ y", "dⁿy/dxⁿ"]
+            [
+              "الأولى",
+              "f'(x)",
+              "y'",
+              "D_x y",
+              "dy/dx"
+            ],
+            [
+              "الثانية",
+              "f''(x)",
+              "y''",
+              "D_x² y",
+              "d²y/dx²"
+            ],
+            [
+              "الثالثة",
+              "f'''(x)",
+              "y'''",
+              "D_x³ y",
+              "d³y/dx³"
+            ],
+            [
+              "الرابعة",
+              "f⁽⁴⁾(x)",
+              "y⁽⁴⁾",
+              "D_x⁴ y",
+              "d⁴y/dx⁴"
+            ],
+            [
+              "النونية",
+              "f⁽ⁿ⁾(x)",
+              "y⁽ⁿ⁾",
+              "D_xⁿ y",
+              "dⁿy/dxⁿ"
+            ]
           ],
-          "src": { "file": "calculus1-f03", "page": 123 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 123
+          }
         },
         {
           "type": "example",
           "title": "Finding Third & Second Derivatives (Ex. 1–2; Exer. 1, 3, 9)",
           "text": "1) Exercise 1 — Find d³y/dx³ for y = x³ + 3x² + 6x:\ndy/dx = 3x² + 6x + 6\nd²y/dx² = 6x + 6\nd³y/dx³ = 6.\n\n2) Exercise 3 — Find d³y/dx³ for y = (3x + 5)³:\ndy/dx = 3(3x + 5)²(3) = 9(3x + 5)²\nd²y/dx² = 18(3x + 5)(3) = 162x + 270\nd³y/dx³ = 162.\n\n3) Exercise 9 — Find f''(2) for f(x) = x² + 1:\nf'(x) = 2x  ⇒  f''(x) = 2  ⇒  f''(2) = 2.",
           "ar": "1) تمرين 1: لـ y = x³ + 3x² + 6x نجد y' = 3x² + 6x + 6، ثم y'' = 6x + 6، ثم y''' = 6.\n2) تمرين 3: لـ y = (3x + 5)³ نجد y' = 9(3x + 5)²، ثم y'' = 162x + 270، ثم y''' = 162.\n3) تمرين 9: f'(x) = 2x، ثم f''(x) = 2، إذن f''(2) = 2.",
-          "src": { "file": "calculus1-f03", "page": "123-124" }
+          "src": {
+            "file": "calculus1-f03",
+            "page": "123-124"
+          }
         }
       ],
       "check": [
@@ -69,8 +153,18 @@
           "type": "mcq",
           "q": "Find d³y/dx³ for y = (3x + 5)³ (Exercise 3):",
           "qAr": "أوجد d³y/dx³ للدالة y = (3x + 5)³ (تمرين 3):",
-          "options": ["162", "54", "18", "27"],
-          "optionsAr": ["162", "54", "18", "27"],
+          "options": [
+            "162",
+            "54",
+            "18",
+            "27"
+          ],
+          "optionsAr": [
+            "162",
+            "54",
+            "18",
+            "27"
+          ],
           "answer": 0,
           "explain": "y' = 9(3x + 5)², y'' = 54(3x + 5) = 162x + 270, and y''' = 162.",
           "explainAr": "y' = 9(3x+5)²، و y'' = 54(3x+5) = 162x + 270، و y''' = 162.",
@@ -79,7 +173,10 @@
             "2": "Missing two factors of 3 from the Chain Rule.",
             "3": "27 = 3³, forgetting the 3! = 6 from differentiating the cube."
           },
-          "src": { "file": "calculus1-f03", "page": 123 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 123
+          }
         },
         {
           "id": "l16-s1-c2",
@@ -90,7 +187,10 @@
           "explain": "True; starting at order 4, superscripts in parentheses f⁽ⁿ⁾(x) denote the nth derivative to avoid confusion with powers.",
           "explainAr": "صحيح؛ بدءاً من الرتبة الرابعة تُوضع الرتبة بين قوسين f⁽ⁿ⁾(x) للتمييز بينها وبين الأسس.",
           "whyWrong": "Without parentheses, f⁴(x) means [f(x)]⁴.",
-          "src": { "file": "calculus1-f03", "page": 123 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 123
+          }
         }
       ]
     },
@@ -106,8 +206,14 @@
           "text": "For any polynomial P(x) of degree n, D_xⁿ(xⁿ) = n!, and EVERY derivative of order strictly greater than the degree n equals 0: if k > n, then P⁽ᵏ⁾(x) = 0.",
           "ar": "ملاحظة مهمة (ملخص الدروس ص 4 وتمرين 19): لأي كثير حدود درجته n، فإن D_xⁿ(xⁿ) = n!، وإذا كانت رتبة المشتقة المطلوبة k أكبر تماماً من درجة كثير الحدود n فإن قيمة المشتقة تساوي صفراً.",
           "src": [
-            { "file": "calculus1-f06", "page": 4 },
-            { "file": "calculus1-f03", "page": 124 }
+            {
+              "file": "calculus1-f06",
+              "page": 4
+            },
+            {
+              "file": "calculus1-f03",
+              "page": 124
+            }
           ]
         },
         {
@@ -116,19 +222,41 @@
           "title": "Four-Step Derivative Cycle of sin(x) and cos(x)",
           "titleAr": "الدورة الرباعية لمشتقات sin(x) و cos(x)",
           "steps": [
-            { "label": "sin(x)", "detail": "Differentiating sin(x) gives +cos(x).", "ar": "اشتقاق sin(x) يعطي +cos(x)." },
-            { "label": "cos(x)", "detail": "Differentiating cos(x) gives -sin(x).", "ar": "اشتقاق cos(x) يعطي -sin(x)." },
-            { "label": "-sin(x)", "detail": "Differentiating -sin(x) gives -cos(x).", "ar": "اشتقاق -sin(x) يعطي -cos(x)." },
-            { "label": "-cos(x)", "detail": "Differentiating -cos(x) returns to +sin(x) (period 4).", "ar": "اشتقاق -cos(x) يعيدنا إلى +sin(x) (دورة طولها 4)." }
+            {
+              "label": "sin(x)",
+              "detail": "Differentiating sin(x) gives +cos(x).",
+              "ar": "اشتقاق sin(x) يعطي +cos(x)."
+            },
+            {
+              "label": "cos(x)",
+              "detail": "Differentiating cos(x) gives -sin(x).",
+              "ar": "اشتقاق cos(x) يعطي -sin(x)."
+            },
+            {
+              "label": "-sin(x)",
+              "detail": "Differentiating -sin(x) gives -cos(x).",
+              "ar": "اشتقاق -sin(x) يعطي -cos(x)."
+            },
+            {
+              "label": "-cos(x)",
+              "detail": "Differentiating -cos(x) returns to +sin(x) (period 4).",
+              "ar": "اشتقاق -cos(x) يعيدنا إلى +sin(x) (دورة طولها 4)."
+            }
           ],
-          "src": { "file": "calculus1-f03", "page": 123 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 123
+          }
         },
         {
           "type": "example",
           "title": "Trig, Rational & Polynomial Degree Exercises (Ex. 3; Exer. 5, 7, 11, 19)",
           "text": "1) Exercise 5 — Find d³y/dx³ for y = sin(7x):\ndy/dx = 7 cos(7x)\nd²y/dx² = -7² sin(7x) = -49 sin(7x)\nd³y/dx³ = -7³ cos(7x) = -343 cos(7x).\n\n2) Exercise 7 — Find d³y/dx³ for y = 1 / (x - 1) = (x - 1)⁻¹:\ndy/dx = -1 / (x - 1)²\nd²y/dx² = 2 / (x - 1)³\nd³y/dx³ = -6 / (x - 1)⁴.\n\n3) Exercise 11 — Find f''(2) for f(t) = 2 / t:\nf'(t) = -2 / t²  ⇒  f''(t) = 4 / t³  ⇒  f''(2) = 4 / 8 = 1/2.\n\n4) Exercise 19 — Evaluate without expanding:\n(a) D_x⁴(3x³ + 2x - 19) = 0  (degree 3 < 4)\n(b) D_x¹²(100x¹¹ - 79x¹⁰) = 0  (degree 11 < 12)\n(c) D_x¹¹[(x² - 3)⁵] = 0  (expanded degree is 2 × 5 = 10 < 11).",
           "ar": "1) تمرين 5: لـ y = sin(7x) نجد y' = 7 cos(7x)، و y'' = -49 sin(7x)، و y''' = -343 cos(7x).\n2) تمرين 7: لـ y = 1/(x - 1) نجد y''' = -6/(x - 1)⁴.\n3) تمرين 11: لـ f(t) = 2/t نجد f''(t) = 4/t³، ومنه f''(2) = 4/8 = 1/2.\n4) تمرين 19: في (a) و (b) و (c) رتبة المشتقة أكبر من درجة كثير الحدود، لذا فالناتج في الثلاث جميعها = 0.",
-          "src": { "file": "calculus1-f03", "page": "123-124" }
+          "src": {
+            "file": "calculus1-f03",
+            "page": "123-124"
+          }
         }
       ],
       "check": [
@@ -157,17 +285,26 @@
             "2": "7³ = 343, not 49.",
             "3": "The third derivative of sin is -cos, not -sin."
           },
-          "src": { "file": "calculus1-f03", "page": 123 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 123
+          }
         },
         {
           "id": "l16-s2-c2",
           "type": "fill",
           "q": "What is D_x¹¹[(x² - 3)⁵] (Exercise 19c)? Answer: ____.",
           "qAr": "ما قيمة D_x¹¹[(x² - 3)⁵] (تمرين 19c)؟ الجواب: ____.",
-          "answers": ["0", "zero"],
+          "answers": [
+            "0",
+            "zero"
+          ],
           "explain": "(x² - 3)⁵ is a polynomial of degree 10, so its 11th derivative is 0.",
           "explainAr": "المقدار (x² - 3)⁵ كثير حدود من الدرجة 10، لذا فإن مشتقته الحادية عشرة تساوي 0.",
-          "src": { "file": "calculus1-f03", "page": 124 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 124
+          }
         }
       ]
     },
@@ -181,21 +318,30 @@
           "term": "Velocity, Speed, and Acceleration",
           "text": "If s = f(t) gives the position of an object moving along a straight line at time t, then its velocity is v(t) = ds/dt = f'(t), its speed is |v(t)|, and its acceleration is a(t) = dv/dt = d²s/dt² = f''(t).",
           "ar": "إذا كانت s = f(t) تمثل موضع جسم يتحرك على خط مستقيم عند الزمن t، فإن سرعته المتجهة هي v(t) = ds/dt = f'(t)، والسرعة القياسية هي |v(t)|، وتسارعه هو a(t) = dv/dt = d²s/dt² = f''(t).",
-          "src": { "file": "calculus1-f03", "page": "123, 125" }
+          "src": {
+            "file": "calculus1-f03",
+            "page": "123, 125"
+          }
         },
         {
           "type": "math",
           "text": "Position: s = f(t)\nVelocity: v(t) = ds/dt = f'(t)    (positive ⇒ moving forward/upward; negative ⇒ backward/downward)\nAcceleration: a(t) = dv/dt = d²s/dt² = f''(t)",
           "caption": "Kinematic relationships via first and second derivatives",
           "ar": "العلاقات الحركية عبر المشتقة الأولى والثانية",
-          "src": { "file": "calculus1-f03", "page": 123 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 123
+          }
         },
         {
           "type": "example",
           "title": "Position, Velocity & Acceleration Application (Ex. 4; Problem Set 2.6 #24, #33)",
           "text": "An object's height (in feet) after t seconds is s(t) = -16t² + 48t + 256:\n1) Velocity: v(t) = ds/dt = -32t + 48. Initial velocity is v(0) = 48 ft/s.\n2) Acceleration: a(t) = d²s/dt² = -32 ft/s² (constant downward gravity).\n3) Maximum height occurs when v(t) = 0: -32t + 48 = 0 ⇒ t = 3/2 = 1.5 s, giving s(1.5) = 292 ft.",
           "ar": "لجسم ارتفاعه s(t) = -16t² + 48t + 256 قدماً بعد t ثانية:\n1) السرعة: v(t) = -32t + 48، والسرعة الابتدائية v(0) = 48 ft/s.\n2) التسارع: a(t) = d²s/dt² = -32 ft/s² (ثابت بسبب الجاذبية).\n3) أقصى ارتفاع عند v(t) = 0 أي t = 1.5 ثانية، فيكون الارتفاع 292 قدماً.",
-          "src": { "file": "calculus1-f03", "page": 127 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 127
+          }
         }
       ],
       "check": [
@@ -204,8 +350,18 @@
           "type": "mcq",
           "q": "If position is s(t) = t³ - 6t² (Problem Set 2.6 #24), what is the acceleration a(t)?",
           "qAr": "إذا كانت دالة الموضع s(t) = t³ - 6t²، فما دالة التسارع a(t)؟",
-          "options": ["6t - 12", "3t² - 12t", "6t", "3t² - 6t"],
-          "optionsAr": ["6t - 12", "3t² - 12t", "6t", "3t² - 6t"],
+          "options": [
+            "6t - 12",
+            "3t² - 12t",
+            "6t",
+            "3t² - 6t"
+          ],
+          "optionsAr": [
+            "6t - 12",
+            "3t² - 12t",
+            "6t",
+            "3t² - 6t"
+          ],
           "answer": 0,
           "explain": "v(t) = ds/dt = 3t² - 12t, and a(t) = dv/dt = 6t - 12.",
           "explainAr": "السرعة v(t) = 3t² - 12t، والتسارع a(t) = v'(t) = 6t - 12.",
@@ -214,7 +370,10 @@
             "2": "Forgot to differentiate -12t to -12.",
             "3": "Error in the first derivative."
           },
-          "src": { "file": "calculus1-f03", "page": 125 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 125
+          }
         },
         {
           "id": "l16-s3-c2",
@@ -225,7 +384,10 @@
           "explain": "True; v(t) > 0 means s(t) is increasing (Concepts Review #3).",
           "explainAr": "صحيح؛ v(t) > 0 تعني أن الموضع s(t) يتزايد (مراجعة المفاهيم #3).",
           "whyWrong": "Positive velocity corresponds to motion in the positive direction.",
-          "src": { "file": "calculus1-f03", "page": 123 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 123
+          }
         }
       ]
     }
@@ -245,22 +407,101 @@
         "مشتقات sin(kx) و cos(kx) تتكرر كل 4 مرات مع الضرب في k عند كل اشتقاق.",
         "في الحركة الخطية: السرعة v = ds/dt، والسرعة القياسية |v|، والتسارع a = d²s/dt²."
       ],
-      "src": { "file": "calculus1-f03", "page": "123-127" }
+      "src": {
+        "file": "calculus1-f03",
+        "page": "123-127"
+      }
     }
   ],
   "glossary": [
-    { "term": "Second Derivative", "def": "The derivative of the first derivative, denoted f''(x), y'', or d²y/dx².", "ar": "المشتقة الثانية", "src": { "file": "calculus1-f03", "page": 123 } },
-    { "term": "nth Derivative", "def": "The result of differentiating a function n times, denoted f⁽ⁿ⁾(x) or dⁿy/dxⁿ.", "ar": "المشتقة من الرتبة n", "src": { "file": "calculus1-f03", "page": 123 } },
-    { "term": "Factorial (n!)", "def": "The product n(n - 1)(n - 2)···2·1; equals the nth derivative D_xⁿ(xⁿ).", "ar": "المضروب (n!)", "src": { "file": "calculus1-f03", "page": 124 } },
-    { "term": "Velocity", "def": "The first derivative of position with respect to time: v(t) = ds/dt.", "ar": "السرعة المتجهة", "src": { "file": "calculus1-f03", "page": 123 } },
-    { "term": "Speed", "def": "The absolute value of velocity: |v(t)| = |ds/dt|.", "ar": "السرعة القياسية", "src": { "file": "calculus1-f03", "page": 123 } },
-    { "term": "Acceleration", "def": "The second derivative of position with respect to time: a(t) = dv/dt = d²s/dt².", "ar": "التسارع", "src": { "file": "calculus1-f03", "page": 123 } }
+    {
+      "term": "Second Derivative",
+      "def": "The derivative of the first derivative, denoted f''(x), y'', or d²y/dx².",
+      "ar": "المشتقة الثانية",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
+    },
+    {
+      "term": "nth Derivative",
+      "def": "The result of differentiating a function n times, denoted f⁽ⁿ⁾(x) or dⁿy/dxⁿ.",
+      "ar": "المشتقة من الرتبة n",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
+    },
+    {
+      "term": "Factorial (n!)",
+      "def": "The product n(n - 1)(n - 2)···2·1; equals the nth derivative D_xⁿ(xⁿ).",
+      "ar": "المضروب (n!)",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 124
+      }
+    },
+    {
+      "term": "Velocity",
+      "def": "The first derivative of position with respect to time: v(t) = ds/dt.",
+      "ar": "السرعة المتجهة",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
+    },
+    {
+      "term": "Speed",
+      "def": "The absolute value of velocity: |v(t)| = |ds/dt|.",
+      "ar": "السرعة القياسية",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
+    },
+    {
+      "term": "Acceleration",
+      "def": "The second derivative of position with respect to time: a(t) = dv/dt = d²s/dt².",
+      "ar": "التسارع",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
+    }
   ],
   "dontForget": [
-    { "text": "If the requested derivative order k is greater than the degree of a polynomial, the answer is immediately 0.", "ar": "إذا كانت رتبة المشتقة المطلوبة k أكبر من درجة كثير الحدود، فالجواب فوراً = 0.", "src": { "file": "calculus1-f06", "page": 4 } },
-    { "text": "For D_xⁿ(xⁿ), the answer is n! (not 0), and D_xⁿ⁺¹(xⁿ) = 0.", "ar": "مشتقة xⁿ من الرتبة n تساوي n! (وليس صفراً)، أما من الرتبة n+1 فتساوي 0.", "src": { "file": "calculus1-f03", "page": 124 } },
-    { "text": "In Leibniz notation, the second derivative is d²y/dx² (the 2 is on d in the numerator and on x in the denominator).", "ar": "في ترميز لايبنتز تُكتب المشتقة الثانية d²y/dx² (التربيع على d في البسط وعلى x في المقام).", "src": { "file": "calculus1-f03", "page": 123 } },
-    { "text": "When computing higher derivatives of 1/(x - 1), rewrite it as (x - 1)⁻¹ so you only use the Power Rule.", "ar": "عند إيجاد مشتقات عليا لـ 1/(x - 1)، أعد كتابتها (x - 1)⁻¹ لاستخدام قاعدة القوة بسهولة.", "src": { "file": "calculus1-f03", "page": 123 } }
+    {
+      "text": "If the requested derivative order k is greater than the degree of a polynomial, the answer is immediately 0.",
+      "ar": "إذا كانت رتبة المشتقة المطلوبة k أكبر من درجة كثير الحدود، فالجواب فوراً = 0.",
+      "src": {
+        "file": "calculus1-f06",
+        "page": 4
+      }
+    },
+    {
+      "text": "For D_xⁿ(xⁿ), the answer is n! (not 0), and D_xⁿ⁺¹(xⁿ) = 0.",
+      "ar": "مشتقة xⁿ من الرتبة n تساوي n! (وليس صفراً)، أما من الرتبة n+1 فتساوي 0.",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 124
+      }
+    },
+    {
+      "text": "In Leibniz notation, the second derivative is d²y/dx² (the 2 is on d in the numerator and on x in the denominator).",
+      "ar": "في ترميز لايبنتز تُكتب المشتقة الثانية d²y/dx² (التربيع على d في البسط وعلى x في المقام).",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
+    },
+    {
+      "text": "When computing higher derivatives of 1/(x - 1), rewrite it as (x - 1)⁻¹ so you only use the Power Rule.",
+      "ar": "عند إيجاد مشتقات عليا لـ 1/(x - 1)، أعد كتابتها (x - 1)⁻¹ لاستخدام قاعدة القوة بسهولة.",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
+    }
   ],
   "questions": [
     {
@@ -271,8 +512,18 @@
       "origin": "exam",
       "q": "Find d³y/dx³ for y = x³ + 3x² + 6x (Exercise 1):",
       "qAr": "أوجد d³y/dx³ للدالة y = x³ + 3x² + 6x (تمرين 1):",
-      "options": ["6", "6x + 6", "3x² + 6x + 6", "0"],
-      "optionsAr": ["6", "6x + 6", "3x² + 6x + 6", "0"],
+      "options": [
+        "6",
+        "6x + 6",
+        "3x² + 6x + 6",
+        "0"
+      ],
+      "optionsAr": [
+        "6",
+        "6x + 6",
+        "3x² + 6x + 6",
+        "0"
+      ],
       "answer": 0,
       "explain": "y' = 3x² + 6x + 6, y'' = 6x + 6, y''' = 6.",
       "explainAr": "y' = 3x² + 6x + 6، و y'' = 6x + 6، و y''' = 6.",
@@ -282,8 +533,14 @@
         "3": "The 4th derivative is 0, while the 3rd derivative is 3! = 6."
       },
       "src": [
-        { "file": "calculus1-f03", "page": 123 },
-        { "file": "calculus1-f04", "page": 10 }
+        {
+          "file": "calculus1-f03",
+          "page": 123
+        },
+        {
+          "file": "calculus1-f04",
+          "page": 10
+        }
       ]
     },
     {
@@ -314,7 +571,10 @@
         "2": "That is -y'', not y'''.",
         "3": "The exponent in the denominator increases by 1 each time, reaching 4."
       },
-      "src": { "file": "calculus1-f03", "page": 123 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
     },
     {
       "id": "l16-q03",
@@ -323,8 +583,18 @@
       "skill": "applied",
       "q": "Find f''(2) for f(t) = 2 / t (Exercise 11):",
       "qAr": "أوجد f''(2) للدالة f(t) = 2 / t (تمرين 11):",
-      "options": ["1/2", "-1/2", "1/4", "4"],
-      "optionsAr": ["1/2", "-1/2", "1/4", "4"],
+      "options": [
+        "1/2",
+        "-1/2",
+        "1/4",
+        "4"
+      ],
+      "optionsAr": [
+        "1/2",
+        "-1/2",
+        "1/4",
+        "4"
+      ],
       "answer": 0,
       "explain": "f'(t) = -2t⁻², f''(t) = 4t⁻³ = 4/t³, so f''(2) = 4/8 = 1/2.",
       "explainAr": "f'(t) = -2/t²، و f''(t) = 4/t³، وعند t = 2 تصبح 4/8 = 1/2.",
@@ -333,7 +603,10 @@
         "2": "2³ = 8, and 4/8 = 1/2, not 1/4.",
         "3": "Forgot to divide by 2³ = 8."
       },
-      "src": { "file": "calculus1-f03", "page": 124 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 124
+      }
     },
     {
       "id": "l16-q04",
@@ -343,8 +616,18 @@
       "origin": "exam",
       "q": "Evaluate D_x¹²(100x¹¹ - 79x¹⁰) (Exercise 19b):",
       "qAr": "احسب D_x¹²(100x¹¹ - 79x¹⁰) (تمرين 19b):",
-      "options": ["0", "100!", "11!", "100 · 11!"],
-      "optionsAr": ["0", "100!", "11!", "100 · 11!"],
+      "options": [
+        "0",
+        "100!",
+        "11!",
+        "100 · 11!"
+      ],
+      "optionsAr": [
+        "0",
+        "100!",
+        "11!",
+        "100 · 11!"
+      ],
       "answer": 0,
       "explain": "The polynomial has degree 11, which is strictly less than the derivative order 12, so the derivative is 0.",
       "explainAr": "درجة كثير الحدود 11 وهي أصغر من رتبة المشتقة 12، لذا فالناتج 0.",
@@ -354,8 +637,14 @@
         "3": "100 · 11! is the 11th derivative; one more derivative makes it 0."
       },
       "src": [
-        { "file": "calculus1-f03", "page": 124 },
-        { "file": "calculus1-f06", "page": 4 }
+        {
+          "file": "calculus1-f03",
+          "page": 124
+        },
+        {
+          "file": "calculus1-f06",
+          "page": 4
+        }
       ]
     },
     {
@@ -365,8 +654,18 @@
       "skill": "applied",
       "q": "For y = sin(x), what is the 4th derivative d⁴y/dx⁴?",
       "qAr": "للدالة y = sin(x)، ما قيمة المشتقة الرابعة d⁴y/dx⁴؟",
-      "options": ["sin(x)", "-sin(x)", "cos(x)", "-cos(x)"],
-      "optionsAr": ["sin(x)", "-sin(x)", "cos(x)", "-cos(x)"],
+      "options": [
+        "sin(x)",
+        "-sin(x)",
+        "cos(x)",
+        "-cos(x)"
+      ],
+      "optionsAr": [
+        "sin(x)",
+        "-sin(x)",
+        "cos(x)",
+        "-cos(x)"
+      ],
       "answer": 0,
       "explain": "y' = cos x, y'' = -sin x, y''' = -cos x, y⁽⁴⁾ = sin x.",
       "explainAr": "المشتقات تتوالى: cos x ← -sin x ← -cos x ← sin x.",
@@ -375,7 +674,10 @@
         "2": "cos(x) is the 1st derivative.",
         "3": "-cos(x) is the 3rd derivative."
       },
-      "src": { "file": "calculus1-f03", "page": 123 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
     },
     {
       "id": "l16-q06",
@@ -388,7 +690,10 @@
       "explain": "True; the polynomial has degree 3 < 4, so its 4th derivative is 0.",
       "explainAr": "صحيح؛ درجة كثير الحدود 3 أقل من رتبة المشتقة 4.",
       "whyWrong": "The 3rd derivative is the constant 18, whose derivative is 0.",
-      "src": { "file": "calculus1-f03", "page": 124 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 124
+      }
     },
     {
       "id": "l16-q07",
@@ -401,7 +706,10 @@
       "explain": "False; |ds/dt| is the SPEED, whereas acceleration is the second derivative d²s/dt².",
       "explainAr": "خطأ؛ |ds/dt| هي السرعة القياسية (Speed)، أما التسارع فهو المشتقة الثانية d²s/dt².",
       "whyWrong": "Do not confuse speed |v(t)| with acceleration a(t) = v'(t) = s''(t).",
-      "src": { "file": "calculus1-f03", "page": 123 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
     },
     {
       "id": "l16-q08",
@@ -410,10 +718,16 @@
       "skill": "recall",
       "q": "For any positive integer n, the nth derivative D_xⁿ(xⁿ) equals ____ (Problem Set 2.6 #17).",
       "qAr": "لأي عدد صحيح موجب n، فإن المشتقة النونية D_xⁿ(xⁿ) تساوي ____.",
-      "answers": ["n!", "n factorial"],
+      "answers": [
+        "n!",
+        "n factorial"
+      ],
       "explain": "Differentiating xⁿ n times multiplies n(n-1)(n-2)···2·1 = n!.",
       "explainAr": "اشتقاق xⁿ عدد n من المرات يعطي n(n-1)···2·1 = n!.",
-      "src": { "file": "calculus1-f03", "page": 124 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 124
+      }
     },
     {
       "id": "l16-q09",
@@ -422,10 +736,15 @@
       "skill": "applied",
       "q": "If s(t) = -16t² + 48t + 256, the constant acceleration is a(t) = ____ ft/s².",
       "qAr": "إذا كانت s(t) = -16t² + 48t + 256، فإن التسارع الثابت هو a(t) = ____ ft/s².",
-      "answers": ["-32"],
+      "answers": [
+        "-32"
+      ],
       "explain": "v(t) = -32t + 48 and a(t) = v'(t) = -32.",
       "explainAr": "v(t) = -32t + 48 ومنه a(t) = -32.",
-      "src": { "file": "calculus1-f03", "page": 127 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 127
+      }
     },
     {
       "id": "l16-q10",
@@ -435,14 +754,29 @@
       "q": "Match each physical or mathematical quantity with its derivative representation:",
       "qAr": "طابق كل كمية فيزيائية أو رياضية بتمثيلها الاشتقاقي:",
       "pairs": [
-        { "left": "Velocity v(t)", "right": "ds/dt" },
-        { "left": "Speed", "right": "|ds/dt|" },
-        { "left": "Acceleration a(t)", "right": "d²s/dt²" },
-        { "left": "Third derivative", "right": "d³y/dx³" }
+        {
+          "left": "Velocity v(t)",
+          "right": "ds/dt"
+        },
+        {
+          "left": "Speed",
+          "right": "|ds/dt|"
+        },
+        {
+          "left": "Acceleration a(t)",
+          "right": "d²s/dt²"
+        },
+        {
+          "left": "Third derivative",
+          "right": "d³y/dx³"
+        }
       ],
       "explain": "These notations are tested directly in Concepts Review #1–#2 of Section 2.6.",
       "explainAr": "هذه الرموز واردة مباشرة في مراجعة المفاهيم #1–#2 من القسم 2.6.",
-      "src": { "file": "calculus1-f03", "page": 123 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
     },
     {
       "id": "l16-q11",
@@ -459,7 +793,10 @@
       ],
       "explain": "Each step applies the Chain Rule factor 7 and advances along the trig derivative cycle.",
       "explainAr": "كل خطوة تضرب في 7 وتنتقل في دورة مشتقات الدوال المثلثية.",
-      "src": { "file": "calculus1-f03", "page": 123 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 123
+      }
     },
     {
       "id": "l16-q12",
@@ -470,10 +807,278 @@
       "qAr": "لماذا تساوي D_x¹¹[(x² - 3)⁵] صفراً دون الحاجة لفك القوس؟ (تمرين 19c)",
       "answer": "When expanded, (x² - 3)⁵ is a polynomial whose highest-degree term is (x²)⁵ = x¹⁰, so its degree is 10. Because the 11th derivative order exceeds the degree 10, the derivative is identically 0.",
       "answerAr": "عند الفك يكون أعلى حد في (x² - 3)⁵ هو (x²)⁵ = x¹⁰، أي أن درجة كثير الحدود هي 10. وبما أن رتبة المشتقة 11 أكبر من الدرجة 10 فإن المشتقة تساوي صفراً.",
-      "keywords": ["degree", "10", "11", "polynomial", "zero"],
+      "keywords": [
+        "degree",
+        "10",
+        "11",
+        "polynomial",
+        "zero"
+      ],
       "explain": "Any derivative of order greater than a polynomial's degree vanishes.",
       "explainAr": "أي مشتقة رتبتها أكبر من درجة كثير الحدود تنعدم وتساوي صفراً.",
-      "src": { "file": "calculus1-f03", "page": 124 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 124
+      }
+    },
+    {
+      "id": "p52",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $f(x) = x³ + x²$, then $f''(x) =$",
+      "qAr": "إذا كانت $f(x) = x³ + x²$، فإن $f''(x) =$",
+      "options": [
+        "$6x + 2$",
+        "$3x$",
+        "$3x² + 2x$",
+        "$6x$"
+      ],
+      "optionsAr": [
+        "$6x + 2$",
+        "$3x$",
+        "$3x² + 2x$",
+        "$6x$"
+      ],
+      "answer": 0,
+      "explain": "$f'(x) = 3x² + 2x ⇒ f''(x) = 6x + 2$.",
+      "explainAr": "المشتقة الأولى $3x² + 2x$ والمشتقة الثانية $6x + 2$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 9
+      }
+    },
+    {
+      "id": "p53",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "The acceleration of the position function $S(t) = t⁴ − 6t²$ is:",
+      "qAr": "التسارع لدالة الموضع $S(t) = t⁴ − 6t²$ هو:",
+      "options": [
+        "$12t − 24$",
+        "$4t²$",
+        "$12t² − 12$",
+        "$24t$"
+      ],
+      "optionsAr": [
+        "$12t − 24$",
+        "$4t²$",
+        "$12t² − 12$",
+        "$24t$"
+      ],
+      "answer": 2,
+      "explain": "Velocity $v(t) = S'(t) = 4t³ − 12t$; acceleration $a(t) = S''(t) = 12t² − 12$.",
+      "explainAr": "السرعة $4t³ − 12t$ والتسارع هو المشتقة الثانية: $12t² − 12$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 9
+      }
+    },
+    {
+      "id": "p54",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "origin": "exam",
+      "q": "If $y = x²⁰ + x¹⁵$, then $d²¹y/dx²¹ =$",
+      "qAr": "إذا كانت $y = x²⁰ + x¹⁵$، فإن $d²¹y/dx²¹ =$",
+      "options": [
+        "$20x¹⁹ + 15x¹⁴$",
+        "$2²⁰$",
+        "$21x²⁰ + 16x¹⁵$",
+        "$0$"
+      ],
+      "optionsAr": [
+        "$20x¹⁹ + 15x¹⁴$",
+        "$2²⁰$",
+        "$21x²⁰ + 16x¹⁵$",
+        "$0$"
+      ],
+      "answer": 3,
+      "explain": "Any derivative of order strictly greater than the polynomial degree ($21 > 20$) is $0$.",
+      "explainAr": "أي مشتقة رتبتها أكبر من درجة كثيرة الحدود ($21 > 20$) تساوي $0$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 9
+      }
+    },
+    {
+      "id": "p55",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "understanding",
+      "origin": "exam",
+      "q": "If $y = sin x$, then $d²⁰y/dx²⁰ =$",
+      "qAr": "إذا كانت $y = sin x$، فإن $d²⁰y/dx²⁰ =$",
+      "options": [
+        "$−sin x$",
+        "$sin x$",
+        "$−cos x$",
+        "$cos x$"
+      ],
+      "optionsAr": [
+        "$−sin x$",
+        "$sin x$",
+        "$−cos x$",
+        "$cos x$"
+      ],
+      "answer": 1,
+      "explain": "Derivatives of $sin x$ repeat every 4 steps; since $20 = 4 × 5$ (remainder $0$), $y^{(20)} = sin x$.",
+      "explainAr": "مشتقات $sin x$ تتكرر كل 4 مرات؛ وبما أن 20 يقبل القسمة على 4 بلا باقٍ، فالمشتقة الـ 20 هي $sin x$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 9
+      }
+    },
+    {
+      "id": "p56",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $f(x) = sin(3x)$, then $f'''(x) =$",
+      "qAr": "إذا كانت $f(x) = sin(3x)$، فإن $f'''(x) =$",
+      "options": [
+        "$27 cos(3x)$",
+        "$−9 sin(3x)$",
+        "$−3 cos(3x)$",
+        "$−27 cos(3x)$"
+      ],
+      "optionsAr": [
+        "$27 cos(3x)$",
+        "$−9 sin(3x)$",
+        "$−3 cos(3x)$",
+        "$−27 cos(3x)$"
+      ],
+      "answer": 3,
+      "explain": "$f' = 3 cos(3x)$, $f'' = −9 sin(3x)$, $f''' = −27 cos(3x)$.",
+      "explainAr": "الأولى $3 cos(3x)$، الثانية $−9 sin(3x)$، الثالثة $−27 cos(3x)$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 10
+      }
+    },
+    {
+      "id": "p57",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "An object moves along a coordinate line so that its position at time $t$ is $s = t³ + 3t² − 9t$ ($s$ in feet, $t$ in seconds). Its velocity at $t = 2$ is:",
+      "qAr": "يتحرك جسم وفق دالة الموضع $s = t³ + 3t² − 9t$. سرعته عند $t = 2$ هي:",
+      "options": [
+        "13 ft/s",
+        "17 ft/s",
+        "15 ft/s",
+        "19 ft/s"
+      ],
+      "optionsAr": [
+        "13 ft/s",
+        "17 ft/s",
+        "15 ft/s",
+        "19 ft/s"
+      ],
+      "answer": 2,
+      "explain": "$v(t) = s'(t) = 3t² + 6t − 9 ⇒ v(2) = 3(4) + 6(2) − 9 = 12 + 12 − 9 = 15$ ft/s.",
+      "explainAr": "$v(t) = 3t² + 6t − 9$، وعند $t=2$: $12 + 12 − 9 = 15$ قدم/ث.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 10
+      }
+    },
+    {
+      "id": "p58",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "For the same motion $s = t³ + 3t² − 9t$, its acceleration at $t = 2$ is:",
+      "qAr": "لنفس الحركة $s = t³ + 3t² − 9t$، ما هو التسارع عند $t = 2$؟",
+      "options": [
+        "14 ft/s²",
+        "16 ft/s²",
+        "20 ft/s²",
+        "18 ft/s²"
+      ],
+      "optionsAr": [
+        "14 ft/s²",
+        "16 ft/s²",
+        "20 ft/s²",
+        "18 ft/s²"
+      ],
+      "answer": 3,
+      "explain": "$a(t) = v'(t) = 6t + 6 ⇒ a(2) = 6(2) + 6 = 18$ ft/s².",
+      "explainAr": "$a(t) = 6t + 6$، وعند $t=2$: $12 + 6 = 18$ قدم/ث².",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 10
+      }
+    },
+    {
+      "id": "p59",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "A ball is thrown upward so that its position at time $t$ is $s = −16t² + 96t$ ($s$ in feet, $t$ in seconds). When does it reach its maximum height?",
+      "qAr": "قُذفت كرة لأعلى بدالة موضع $s = −16t² + 96t$. متى تصل إلى أقصى ارتفاع؟",
+      "options": [
+        "$t = 0$ s",
+        "$t = 1$ s",
+        "$t = 3$ s",
+        "$t = 2$ s"
+      ],
+      "optionsAr": [
+        "$t = 0$ ث",
+        "$t = 1$ ث",
+        "$t = 3$ ث",
+        "$t = 2$ ث"
+      ],
+      "answer": 2,
+      "explain": "At maximum height $v(t) = 0$: $−32t + 96 = 0 ⇒ t = 3$ s.",
+      "explainAr": "عند أقصى ارتفاع تكون السرعة صفراً: $−32t + 96 = 0 ⇒ t = 3$ ثوانٍ.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 10
+      }
+    },
+    {
+      "id": "p60",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "A ball is thrown upward with position $s = −16t² + 96t$. What is the maximum height of the ball?",
+      "qAr": "للكرة ذات الموضع $s = −16t² + 96t$، ما هو أقصى ارتفاع تصل إليه؟",
+      "options": [
+        "96 ft",
+        "144 ft",
+        "160 ft",
+        "256 ft"
+      ],
+      "optionsAr": [
+        "96 قدم",
+        "144 قدم",
+        "160 قدم",
+        "256 قدم"
+      ],
+      "answer": 1,
+      "explain": "Substitute $t = 3$ into $s(t)$: $s(3) = −16(9) + 96(3) = −144 + 288 = 144$ ft.",
+      "explainAr": "نعوض $t = 3$ في دالة الموضع: $−16(9) + 96(3) = 144$ قدماً.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 10
+      }
+    }
+  ],
+  "videos": [
+    {
+      "title": "Chapter 2.6 — Higher-Order Derivatives",
+      "ar": "شرح المشتقات من الرتب العليا — شابتر 2.6",
+      "url": "https://www.youtube.com/watch?v=rlcM6lGP5Bs&list=PL6ldFrjMDPLigYbOXJ6PNyobDben3QRy7"
     }
   ]
 }

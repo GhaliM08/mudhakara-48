@@ -9,8 +9,14 @@
       "text": "Computing derivatives from the limit definition every time is slow and error-prone. Section 2.3 establishes algebraic differentiation rules—Constant, Identity, Power, Constant Multiple, Sum/Difference, Product, and Quotient Rules—so you can differentiate any polynomial or rational function quickly and accurately.",
       "ar": "حساب المشتقات من تعريف النهاية في كل مرة عملية بطيئة وعرضة للأخطاء. يقدّم القسم 2.3 قواعد الاشتقاق الجبرية — قاعدة الثابت، والمحايد، والقوة، والمعامل الثابت، والجمع والطرح، وحاصل الضرب، وخارج القسمة — لاشتقاق أي كثير حدود أو دالة كسرية بسرعة ودقة.",
       "src": [
-        { "file": "calculus1-f07", "page": 3 },
-        { "file": "calculus1-f03", "page": "107-111" }
+        {
+          "file": "calculus1-f07",
+          "page": 3
+        },
+        {
+          "file": "calculus1-f03",
+          "page": "107-111"
+        }
       ]
     },
     {
@@ -19,7 +25,10 @@
       "title": "Required Syllabus Scope (Section 2.3)",
       "text": "Required Textbook Examples: 1, 2, 3, 4, 5, and 6.\nRequired Exercises: 1, 5, 9, 11, 15, 27, 29, 39, and 43.",
       "ar": "الأمثلة المقررة من الكتاب: 1، 2، 3، 4، 5، 6.\nالتمارين المقررة: 1، 5، 9، 11، 15، 27، 29، 39، 43.",
-      "src": { "file": "calculus1-f07", "page": 3 }
+      "src": {
+        "file": "calculus1-f07",
+        "page": 3
+      }
     }
   ],
   "sections": [
@@ -34,31 +43,87 @@
           "text": "The differentiation operator D_x is a linear operator: it pulls out constant multiples, D_x[k·f(x)] = k·D_x[f(x)], and distributes across sums and differences, D_x[f(x) ± g(x)] = D_x[f(x)] ± D_x[g(x)].",
           "ar": "مؤثر الاشتقاق D_x مؤثر خطي: يُخرج الثابت المضروب خارج الاشتقاق D_x[k·f(x)] = k·D_x[f(x)]، ويتوزع على الجمع والطرح D_x[f(x) ± g(x)] = D_x[f(x)] ± D_x[g(x)].",
           "src": [
-            { "file": "calculus1-f03", "page": 107 },
-            { "file": "calculus1-f06", "page": 4 }
+            {
+              "file": "calculus1-f03",
+              "page": 107
+            },
+            {
+              "file": "calculus1-f06",
+              "page": 4
+            }
           ]
         },
         {
           "type": "table",
           "caption": "Basic Differentiation Rules (Theorems A–F)",
-          "headers": ["Rule", "Formula", "Note / Example"],
+          "headers": [
+            "Rule",
+            "Formula",
+            "Note / Example"
+          ],
           "rows": [
-            ["Constant Rule", "D_x(k) = 0", "Derivative of any constant (e.g., 7, π, π²) is 0"],
-            ["Identity Rule", "D_x(x) = 1", "Slope of y = x is always 1"],
-            ["Power Rule (integer n)", "D_x(xⁿ) = n·xⁿ⁻¹", "Works for positive AND negative integers n"],
-            ["Constant Multiple Rule", "D_x[k·f(x)] = k·D_x[f(x)]", "D_x(2x²) = 2·(2x) = 4x"],
-            ["Sum & Difference Rules", "D_x[f(x) ± g(x)] = f'(x) ± g'(x)", "Differentiate term-by-term"]
+            [
+              "Constant Rule",
+              "D_x(k) = 0",
+              "Derivative of any constant (e.g., 7, π, π²) is 0"
+            ],
+            [
+              "Identity Rule",
+              "D_x(x) = 1",
+              "Slope of y = x is always 1"
+            ],
+            [
+              "Power Rule (integer n)",
+              "D_x(xⁿ) = n·xⁿ⁻¹",
+              "Works for positive AND negative integers n"
+            ],
+            [
+              "Constant Multiple Rule",
+              "D_x[k·f(x)] = k·D_x[f(x)]",
+              "D_x(2x²) = 2·(2x) = 4x"
+            ],
+            [
+              "Sum & Difference Rules",
+              "D_x[f(x) ± g(x)] = f'(x) ± g'(x)",
+              "Differentiate term-by-term"
+            ]
           ],
           "rowsAr": [
-            ["قاعدة الثابت", "D_x(k) = 0", "مشتقة أي ثابت (مثل 7 أو π أو π²) تساوي صفراً"],
-            ["قاعدة الدالة المحايدة", "D_x(x) = 1", "ميل المستقيم y = x يساوي دائماً 1"],
-            ["قاعدة القوة (لأي عدد صحيح n)", "D_x(xⁿ) = n·xⁿ⁻¹", "تنطبق على الأسس الصحيحة الموجبة والسالبة"],
-            ["قاعدة الثابت في دالة", "D_x[k·f(x)] = k·D_x[f(x)]", "D_x(2x²) = 2·(2x) = 4x"],
-            ["قاعدة الجمع والطرح", "D_x[f(x) ± g(x)] = f'(x) ± g'(x)", "اشتق كل حد على حدة"]
+            [
+              "قاعدة الثابت",
+              "D_x(k) = 0",
+              "مشتقة أي ثابت (مثل 7 أو π أو π²) تساوي صفراً"
+            ],
+            [
+              "قاعدة الدالة المحايدة",
+              "D_x(x) = 1",
+              "ميل المستقيم y = x يساوي دائماً 1"
+            ],
+            [
+              "قاعدة القوة (لأي عدد صحيح n)",
+              "D_x(xⁿ) = n·xⁿ⁻¹",
+              "تنطبق على الأسس الصحيحة الموجبة والسالبة"
+            ],
+            [
+              "قاعدة الثابت في دالة",
+              "D_x[k·f(x)] = k·D_x[f(x)]",
+              "D_x(2x²) = 2·(2x) = 4x"
+            ],
+            [
+              "قاعدة الجمع والطرح",
+              "D_x[f(x) ± g(x)] = f'(x) ± g'(x)",
+              "اشتق كل حد على حدة"
+            ]
           ],
           "src": [
-            { "file": "calculus1-f03", "page": 107 },
-            { "file": "calculus1-f06", "page": 4 }
+            {
+              "file": "calculus1-f03",
+              "page": 107
+            },
+            {
+              "file": "calculus1-f06",
+              "page": 4
+            }
           ]
         },
         {
@@ -66,7 +131,10 @@
           "title": "Power, Negative Exponent & Linearity Exercises (Ex. 1, 5; Exer. 1, 5, 9, 11, 15)",
           "text": "1) Exercise 1 — D_x(2x²) = 2 · D_x(x²) = 2(2x) = 4x.\n\n2) Exercise 5 — D_x(2x⁻²) = 2 · (-2x⁻³) = -4x⁻³ = -4/x³.\n\n3) Exercise 9 — D_x(100 / x⁵) = 100 · D_x(x⁻⁵) = 100(-5x⁻⁶) = -500x⁻⁶ = -500 / x⁶.\n\n4) Exercise 11 — D_x(x² + 2x) = D_x(x²) + 2 D_x(x) = 2x + 2.\n\n5) Exercise 15 — D_x(πx⁷ - 2x⁵ - 5x⁻²) = π(7x⁶) - 2(5x⁴) - 5(-2x⁻³) = 7πx⁶ - 10x⁴ + 10x⁻³.",
           "ar": "1) تمرين 1: D_x(2x²) = 4x.\n2) تمرين 5: D_x(2x⁻²) = -4x⁻³.\n3) تمرين 9: نعيد كتابة 100/x⁵ = 100x⁻⁵ فتكون المشتقة -500x⁻⁶ = -500/x⁶.\n4) تمرين 11: D_x(x² + 2x) = 2x + 2.\n5) تمرين 15: D_x(πx⁷ - 2x⁵ - 5x⁻²) = 7πx⁶ - 10x⁴ + 10x⁻³.",
-          "src": { "file": "calculus1-f03", "page": 107 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 107
+          }
         },
         {
           "type": "note",
@@ -74,7 +142,10 @@
           "title": "Rewrite Fractions Like c/xⁿ Before Differentiating",
           "text": "Whenever a single term has a constant over a power of x (such as 100/x⁵), rewrite it as 100x⁻⁵ and use the Power Rule instead of the Quotient Rule—it is much faster and avoids sign errors.",
           "ar": "عندما يكون لديك ثابت مقسوم على قوة لـ x (مثل 100/x⁵)، أعد كتابته بالأس السالب 100x⁻⁵ واستخدم قاعدة القوة بدلاً من قاعدة القسمة؛ فهي أسرع وتقلل أخطاء الإشارة.",
-          "src": { "file": "calculus1-f03", "page": 107 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 107
+          }
         }
       ],
       "check": [
@@ -83,8 +154,18 @@
           "type": "mcq",
           "q": "Find D_x(100 / x⁵) (Exercise 9):",
           "qAr": "أوجد D_x(100 / x⁵) (تمرين 9):",
-          "options": ["-500 / x⁶", "-500 / x⁴", "500 / x⁶", "20 / x⁴"],
-          "optionsAr": ["-500 / x⁶", "-500 / x⁴", "500 / x⁶", "20 / x⁴"],
+          "options": [
+            "-500 / x⁶",
+            "-500 / x⁴",
+            "500 / x⁶",
+            "20 / x⁴"
+          ],
+          "optionsAr": [
+            "-500 / x⁶",
+            "-500 / x⁴",
+            "500 / x⁶",
+            "20 / x⁴"
+          ],
           "answer": 0,
           "explain": "Rewrite as 100x⁻⁵. By the Power Rule, 100(-5)x⁻⁵⁻¹ = -500x⁻⁶ = -500/x⁶.",
           "explainAr": "نكتبها 100x⁻⁵، ثم بقاعدة القوة: 100(-5)x⁻⁶ = -500/x⁶.",
@@ -93,17 +174,26 @@
             "2": "Missing the minus sign from multiplying by -5.",
             "3": "Multiply by the exponent -5, do not divide by 5."
           },
-          "src": { "file": "calculus1-f03", "page": 107 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 107
+          }
         },
         {
           "id": "l13-s1-c2",
           "type": "fill",
           "q": "For f(x) = πx⁷ - 2x⁵ - 5x⁻² (Exercise 15), the coefficient of x⁻³ in f'(x) is ____.",
           "qAr": "للدالة f(x) = πx⁷ - 2x⁵ - 5x⁻² (تمرين 15)، معامل x⁻³ في المشتقة f'(x) هو ____.",
-          "answers": ["10", "+10"],
+          "answers": [
+            "10",
+            "+10"
+          ],
           "explain": "D_x(-5x⁻²) = -5(-2x⁻³) = +10x⁻³.",
           "explainAr": "مشتقة -5x⁻² هي -5(-2x⁻³) = +10x⁻³.",
-          "src": { "file": "calculus1-f03", "page": 107 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 107
+          }
         }
       ]
     },
@@ -118,8 +208,14 @@
           "text": "The derivative of a product of two differentiable functions is the first function times the derivative of the second, PLUS the second function times the derivative of the first.",
           "ar": "مشتقة حاصل ضرب دالتين قابلتين للاشتقاق تساوي: الدالة الأولى × مشتقة الثانية + الدالة الثانية × مشتقة الأولى.",
           "src": [
-            { "file": "calculus1-f03", "page": 107 },
-            { "file": "calculus1-f06", "page": 4 }
+            {
+              "file": "calculus1-f03",
+              "page": 107
+            },
+            {
+              "file": "calculus1-f06",
+              "page": 4
+            }
           ]
         },
         {
@@ -127,7 +223,10 @@
           "text": "D_x[f(x) · g(x)] = f(x) · g'(x) + g(x) · f'(x)",
           "caption": "Product Rule formula",
           "ar": "صيغة قاعدة حاصل الضرب",
-          "src": { "file": "calculus1-f03", "page": 107 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 107
+          }
         },
         {
           "type": "note",
@@ -135,14 +234,20 @@
           "title": "Common Mistake: (f · g)' ≠ f' · g'",
           "text": "The derivative of a product is NOT the product of the derivatives! Always include both cross-terms f·g' + g·f'.",
           "ar": "مشتقة حاصل الضرب لا تساوي حاصل ضرب المشتقتين! يجب دائماً كتابة الحدين معاً: f·g' + g·f'.",
-          "src": { "file": "calculus1-f03", "page": 107 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 107
+          }
         },
         {
           "type": "example",
           "title": "Product Rule Worked Exercises (Ex. 2; Exer. 27, 29)",
           "text": "1) Exercise 27 — Find D_x[(x² + 2)(x³ + 1)]:\n= (x² + 2) · D_x(x³ + 1) + (x³ + 1) · D_x(x² + 2)\n= (x² + 2)(3x²) + (x³ + 1)(2x)\n= 3x⁴ + 6x² + 2x⁴ + 2x\n= 5x⁴ + 6x² + 2x.\n\n2) Exercise 29 — Find D_x[(x² + 17)(x³ - 3x + 1)]:\n= (x² + 17) · D_x(x³ - 3x + 1) + (x³ - 3x + 1) · D_x(x² + 17)\n= (x² + 17)(3x² - 3) + (x³ - 3x + 1)(2x)\n= (3x⁴ + 48x² - 51) + (2x⁴ - 6x² + 2x)\n= 5x⁴ + 42x² + 2x - 51.",
           "ar": "1) تمرين 27: بتطبيق قاعدة الضرب على (x² + 2)(x³ + 1) نحصل على (x² + 2)(3x²) + (x³ + 1)(2x) = 5x⁴ + 6x² + 2x.\n2) تمرين 29: بتطبيق قاعدة الضرب على (x² + 17)(x³ - 3x + 1) نحصل على 5x⁴ + 42x² + 2x - 51.",
-          "src": { "file": "calculus1-f03", "page": 108 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 108
+          }
         }
       ],
       "check": [
@@ -151,8 +256,18 @@
           "type": "mcq",
           "q": "Using the Product Rule (Exercise 27), what is D_x[(x² + 2)(x³ + 1)]?",
           "qAr": "باستخدام قاعدة الضرب (تمرين 27)، ما ناتج D_x[(x² + 2)(x³ + 1)]؟",
-          "options": ["5x⁴ + 6x² + 2x", "6x³", "5x⁴ + 2x", "3x⁴ + 6x² + 2x"],
-          "optionsAr": ["5x⁴ + 6x² + 2x", "6x³", "5x⁴ + 2x", "3x⁴ + 6x² + 2x"],
+          "options": [
+            "5x⁴ + 6x² + 2x",
+            "6x³",
+            "5x⁴ + 2x",
+            "3x⁴ + 6x² + 2x"
+          ],
+          "optionsAr": [
+            "5x⁴ + 6x² + 2x",
+            "6x³",
+            "5x⁴ + 2x",
+            "3x⁴ + 6x² + 2x"
+          ],
           "answer": 0,
           "explain": "(x² + 2)(3x²) + (x³ + 1)(2x) = 3x⁴ + 6x² + 2x⁴ + 2x = 5x⁴ + 6x² + 2x.",
           "explainAr": "(x² + 2)(3x²) + (x³ + 1)(2x) = 5x⁴ + 6x² + 2x.",
@@ -161,7 +276,10 @@
             "2": "Forgot to distribute 3x² to the +2 term.",
             "3": "Forgot to add 2x⁴ from the second product term."
           },
-          "src": { "file": "calculus1-f03", "page": 108 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 108
+          }
         },
         {
           "id": "l13-s2-c2",
@@ -172,7 +290,10 @@
           "explain": "False; by the Product Rule, D_x[f(x)g(x)] = f(x)g'(x) + g(x)f'(x).",
           "explainAr": "خطأ؛ حسب قاعدة الضرب فإن المشتقة هي f(x)g'(x) + g(x)f'(x).",
           "whyWrong": "Multiplying the two derivatives directly omits the cross-terms required by the limit proof.",
-          "src": { "file": "calculus1-f03", "page": 107 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 107
+          }
         }
       ]
     },
@@ -187,8 +308,14 @@
           "text": "If f and g are differentiable at x and g(x) ≠ 0, then the derivative of f(x)/g(x) is: (denominator × derivative of numerator − numerator × derivative of denominator) divided by the square of the denominator.",
           "ar": "إذا كانت f و g قابلتين للاشتقاق عند x وكان g(x) ≠ 0، فإن مشتقة f(x)/g(x) تساوي: (المقام × مشتقة البسط − البسط × مشتقة المقام) مقسوماً على مربع المقام.",
           "src": [
-            { "file": "calculus1-f03", "page": 107 },
-            { "file": "calculus1-f06", "page": 4 }
+            {
+              "file": "calculus1-f03",
+              "page": 107
+            },
+            {
+              "file": "calculus1-f06",
+              "page": 4
+            }
           ]
         },
         {
@@ -197,8 +324,14 @@
           "caption": "Quotient Rule and its constant-numerator shortcut (Summary p. 4)",
           "ar": "قاعدة القسمة والحالة الخاصة عندما يكون البسط ثابتاً (ملخص الدروس ص 4)",
           "src": [
-            { "file": "calculus1-f03", "page": 107 },
-            { "file": "calculus1-f06", "page": 4 }
+            {
+              "file": "calculus1-f03",
+              "page": 107
+            },
+            {
+              "file": "calculus1-f06",
+              "page": 4
+            }
           ]
         },
         {
@@ -206,20 +339,47 @@
           "title": "Quotient Rule Worked Exercises (Ex. 3–4; Exer. 39, 43)",
           "text": "1) Exercise 39 — Find D_x[ (2x² - 1) / (3x + 5) ]:\n= [ (3x + 5) · D_x(2x² - 1) - (2x² - 1) · D_x(3x + 5) ] / (3x + 5)²\n= [ (3x + 5)(4x) - (2x² - 1)(3) ] / (3x + 5)²\n= [ 12x² + 20x - 6x² + 3 ] / (3x + 5)²\n= (6x² + 20x + 3) / (3x + 5)².\n\n2) Exercise 43 — Find D_x[ (x² - x + 1) / (x² + 1) ]:\n= [ (x² + 1)(2x - 1) - (x² - x + 1)(2x) ] / (x² + 1)²\n= [ (2x³ - x² + 2x - 1) - (2x³ - 2x² + 2x) ] / (x² + 1)²\n= (x² - 1) / (x² + 1)².",
           "ar": "1) تمرين 39: مشتقة (2x² - 1)/(3x + 5) بقاعدة القسمة هي [(3x+5)(4x) - (2x²-1)(3)] / (3x+5)² = (6x² + 20x + 3)/(3x + 5)².\n2) تمرين 43: مشتقة (x² - x + 1)/(x² + 1) هي [(x²+1)(2x-1) - (x²-x+1)(2x)] / (x²+1)² = (x² - 1)/(x² + 1)².",
-          "src": { "file": "calculus1-f03", "page": "109-110" }
+          "src": {
+            "file": "calculus1-f03",
+            "page": "109-110"
+          }
         },
         {
           "type": "diagram",
           "kind": "compare",
           "title": "Product Rule vs. Quotient Rule Comparison",
           "titleAr": "مقارنة بين قاعدة الضرب وقاعدة القسمة",
-          "columns": ["Product Rule", "Quotient Rule"],
-          "rows": [
-            { "label": "Expression", "cells": ["f(x) · g(x)", "f(x) / g(x)"] },
-            { "label": "Sign in Numerator", "cells": ["PLUS (+): order of terms does not matter", "MINUS (−): MUST start with g(x)·f'(x)"] },
-            { "label": "Denominator", "cells": ["None (1)", "[g(x)]² (do NOT differentiate the denominator squared)"] }
+          "columns": [
+            "Product Rule",
+            "Quotient Rule"
           ],
-          "src": { "file": "calculus1-f03", "page": 107 }
+          "rows": [
+            {
+              "label": "Expression",
+              "cells": [
+                "f(x) · g(x)",
+                "f(x) / g(x)"
+              ]
+            },
+            {
+              "label": "Sign in Numerator",
+              "cells": [
+                "PLUS (+): order of terms does not matter",
+                "MINUS (−): MUST start with g(x)·f'(x)"
+              ]
+            },
+            {
+              "label": "Denominator",
+              "cells": [
+                "None (1)",
+                "[g(x)]² (do NOT differentiate the denominator squared)"
+              ]
+            }
+          ],
+          "src": {
+            "file": "calculus1-f03",
+            "page": 107
+          }
         }
       ],
       "check": [
@@ -248,17 +408,30 @@
             "2": "Never divide f'(x) by g'(x).",
             "3": "Sign error on the constant term -1."
           },
-          "src": { "file": "calculus1-f03", "page": 110 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 110
+          }
         },
         {
           "id": "l13-s3-c2",
           "type": "fill",
           "q": "In the Quotient Rule D_x[f/g], the denominator of the result is ____.",
           "qAr": "في قاعدة القسمة D_x[f/g]، يكون مقام الناتج هو ____.",
-          "answers": ["[g(x)]^2", "g(x)^2", "(g(x))^2", "g^2", "[g(x)]²", "g²(x)"],
+          "answers": [
+            "[g(x)]^2",
+            "g(x)^2",
+            "(g(x))^2",
+            "g^2",
+            "[g(x)]²",
+            "g²(x)"
+          ],
           "explain": "The Quotient Rule places the square of the original denominator, [g(x)]², in the denominator.",
           "explainAr": "تضع قاعدة القسمة مربع المقام الأصلي [g(x)]² في المقام.",
-          "src": { "file": "calculus1-f03", "page": 107 }
+          "src": {
+            "file": "calculus1-f03",
+            "page": 107
+          }
         }
       ]
     }
@@ -278,22 +451,101 @@
         "قاعدة الضرب: D_x[f·g] = f·g' + g·f'.",
         "قاعدة القسمة: D_x[f/g] = [g·f' - f·g'] / g² (الترتيب مهم بسبب إشارة الطرح)."
       ],
-      "src": { "file": "calculus1-f03", "page": "107-110" }
+      "src": {
+        "file": "calculus1-f03",
+        "page": "107-110"
+      }
     }
   ],
   "glossary": [
-    { "term": "Constant Rule", "def": "The derivative of any constant function f(x) = k is 0.", "ar": "قاعدة الثابت", "src": { "file": "calculus1-f03", "page": 107 } },
-    { "term": "Power Rule", "def": "For any integer n, D_x(xⁿ) = n·xⁿ⁻¹.", "ar": "قاعدة القوة", "src": { "file": "calculus1-f03", "page": 107 } },
-    { "term": "Linear Operator", "def": "An operator L satisfying L(kf) = kL(f) and L(f + g) = L(f) + L(g), such as D_x.", "ar": "مؤثر خطي", "src": { "file": "calculus1-f03", "page": 107 } },
-    { "term": "Product Rule", "def": "D_x[f(x)g(x)] = f(x)g'(x) + g(x)f'(x).", "ar": "قاعدة حاصل الضرب", "src": { "file": "calculus1-f03", "page": 107 } },
-    { "term": "Quotient Rule", "def": "D_x[f(x)/g(x)] = [g(x)f'(x) - f(x)g'(x)] / [g(x)]².", "ar": "قاعدة خارج القسمة", "src": { "file": "calculus1-f03", "page": 107 } },
-    { "term": "Horizontal Tangent", "def": "A tangent line with slope 0, occurring at points where f'(x) = 0.", "ar": "مماس أفقي", "src": { "file": "calculus1-f03", "page": 111 } }
+    {
+      "term": "Constant Rule",
+      "def": "The derivative of any constant function f(x) = k is 0.",
+      "ar": "قاعدة الثابت",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
+    },
+    {
+      "term": "Power Rule",
+      "def": "For any integer n, D_x(xⁿ) = n·xⁿ⁻¹.",
+      "ar": "قاعدة القوة",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
+    },
+    {
+      "term": "Linear Operator",
+      "def": "An operator L satisfying L(kf) = kL(f) and L(f + g) = L(f) + L(g), such as D_x.",
+      "ar": "مؤثر خطي",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
+    },
+    {
+      "term": "Product Rule",
+      "def": "D_x[f(x)g(x)] = f(x)g'(x) + g(x)f'(x).",
+      "ar": "قاعدة حاصل الضرب",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
+    },
+    {
+      "term": "Quotient Rule",
+      "def": "D_x[f(x)/g(x)] = [g(x)f'(x) - f(x)g'(x)] / [g(x)]².",
+      "ar": "قاعدة خارج القسمة",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
+    },
+    {
+      "term": "Horizontal Tangent",
+      "def": "A tangent line with slope 0, occurring at points where f'(x) = 0.",
+      "ar": "مماس أفقي",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 111
+      }
+    }
   ],
   "dontForget": [
-    { "text": "π and π² are constants, so D_x(π) = 0 and D_x(π²) = 0!", "ar": "العددان π و π² ثوابت، لذا فإن D_x(π) = 0 و D_x(π²) = 0!", "src": { "file": "calculus1-f03", "page": 107 } },
-    { "text": "For negative exponents, subtracting 1 makes the exponent MORE negative: D_x(x⁻⁵) = -5x⁻⁶, not -5x⁻⁴.", "ar": "في الأسس السالبة، طرح 1 يزيد سالبية الأس: مشتقة x⁻⁵ هي -5x⁻⁶ وليست -5x⁻⁴.", "src": { "file": "calculus1-f03", "page": 107 } },
-    { "text": "In the Quotient Rule, ALWAYS start with denominator × (numerator)' − numerator × (denominator)'.", "ar": "في قاعدة القسمة ابدأ دائماً بـ: المقام × مشتقة البسط − البسط × مشتقة المقام.", "src": { "file": "calculus1-f06", "page": 4 } },
-    { "text": "When differentiating c / g(x) with constant c, you can use the fast formula -c·g'(x) / [g(x)]².", "ar": "عند اشتقاق ثابت مقسوم على دالة c / g(x) يمكنك استخدام الصيغة السريعة -c·g'(x) / [g(x)]².", "src": { "file": "calculus1-f06", "page": 4 } }
+    {
+      "text": "π and π² are constants, so D_x(π) = 0 and D_x(π²) = 0!",
+      "ar": "العددان π و π² ثوابت، لذا فإن D_x(π) = 0 و D_x(π²) = 0!",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
+    },
+    {
+      "text": "For negative exponents, subtracting 1 makes the exponent MORE negative: D_x(x⁻⁵) = -5x⁻⁶, not -5x⁻⁴.",
+      "ar": "في الأسس السالبة، طرح 1 يزيد سالبية الأس: مشتقة x⁻⁵ هي -5x⁻⁶ وليست -5x⁻⁴.",
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
+    },
+    {
+      "text": "In the Quotient Rule, ALWAYS start with denominator × (numerator)' − numerator × (denominator)'.",
+      "ar": "في قاعدة القسمة ابدأ دائماً بـ: المقام × مشتقة البسط − البسط × مشتقة المقام.",
+      "src": {
+        "file": "calculus1-f06",
+        "page": 4
+      }
+    },
+    {
+      "text": "When differentiating c / g(x) with constant c, you can use the fast formula -c·g'(x) / [g(x)]².",
+      "ar": "عند اشتقاق ثابت مقسوم على دالة c / g(x) يمكنك استخدام الصيغة السريعة -c·g'(x) / [g(x)]².",
+      "src": {
+        "file": "calculus1-f06",
+        "page": 4
+      }
+    }
   ],
   "questions": [
     {
@@ -304,8 +556,18 @@
       "origin": "exam",
       "q": "Find D_x(2x⁻²) (Exercise 5):",
       "qAr": "أوجد D_x(2x⁻²) (تمرين 5):",
-      "options": ["-4x⁻³", "-4x⁻¹", "4x⁻³", "-2x⁻³"],
-      "optionsAr": ["-4x⁻³", "-4x⁻¹", "4x⁻³", "-2x⁻³"],
+      "options": [
+        "-4x⁻³",
+        "-4x⁻¹",
+        "4x⁻³",
+        "-2x⁻³"
+      ],
+      "optionsAr": [
+        "-4x⁻³",
+        "-4x⁻¹",
+        "4x⁻³",
+        "-2x⁻³"
+      ],
       "answer": 0,
       "explain": "D_x(2x⁻²) = 2(-2x⁻³) = -4x⁻³.",
       "explainAr": "D_x(2x⁻²) = 2(-2x⁻³) = -4x⁻³.",
@@ -315,8 +577,14 @@
         "3": "Multiply 2 by -2 to get -4."
       },
       "src": [
-        { "file": "calculus1-f03", "page": 107 },
-        { "file": "calculus1-f04", "page": 2 }
+        {
+          "file": "calculus1-f03",
+          "page": 107
+        },
+        {
+          "file": "calculus1-f04",
+          "page": 2
+        }
       ]
     },
     {
@@ -348,8 +616,14 @@
         "3": "Watch the double negative: -(-1)(3) = +3."
       },
       "src": [
-        { "file": "calculus1-f03", "page": 109 },
-        { "file": "calculus1-f04", "page": 3 }
+        {
+          "file": "calculus1-f03",
+          "page": 109
+        },
+        {
+          "file": "calculus1-f04",
+          "page": 3
+        }
       ]
     },
     {
@@ -379,7 +653,10 @@
         "2": "6x³ - 6x is the incorrect product f' · g'.",
         "3": "17 × (-3) = -51, not +51."
       },
-      "src": { "file": "calculus1-f03", "page": 108 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 108
+      }
     },
     {
       "id": "l13-q04",
@@ -389,8 +666,18 @@
       "origin": "exam",
       "q": "If f(0) = 4, f'(0) = -1, g(0) = -3, and g'(0) = 5, find (f · g)'(0) (Problem Set 2.3 #45a):",
       "qAr": "إذا كان f(0) = 4 و f'(0) = -1 و g(0) = -3 و g'(0) = 5، فأوجد (f · g)'(0):",
-      "options": ["23", "-5", "17", "-23"],
-      "optionsAr": ["23", "-5", "17", "-23"],
+      "options": [
+        "23",
+        "-5",
+        "17",
+        "-23"
+      ],
+      "optionsAr": [
+        "23",
+        "-5",
+        "17",
+        "-23"
+      ],
       "answer": 0,
       "explain": "(f · g)'(0) = f(0)g'(0) + g(0)f'(0) = (4)(5) + (-3)(-1) = 20 + 3 = 23.",
       "explainAr": "(f · g)'(0) = f(0)g'(0) + g(0)f'(0) = 4(5) + (-3)(-1) = 23.",
@@ -399,7 +686,10 @@
         "2": "(-3)(-1) = +3, not -3.",
         "3": "Sign error on both products."
       },
-      "src": { "file": "calculus1-f03", "page": 110 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 110
+      }
     },
     {
       "id": "l13-q05",
@@ -408,8 +698,18 @@
       "skill": "applied",
       "q": "Using the same values f(0) = 4, f'(0) = -1, g(0) = -3, g'(0) = 5, find (f / g)'(0) (Problem Set 2.3 #45c):",
       "qAr": "بنفس القيم f(0) = 4 و f'(0) = -1 و g(0) = -3 و g'(0) = 5، أوجد (f / g)'(0):",
-      "options": ["-17/9", "17/9", "-23/9", "-1/5"],
-      "optionsAr": ["-17/9", "17/9", "-23/9", "-1/5"],
+      "options": [
+        "-17/9",
+        "17/9",
+        "-23/9",
+        "-1/5"
+      ],
+      "optionsAr": [
+        "-17/9",
+        "17/9",
+        "-23/9",
+        "-1/5"
+      ],
       "answer": 0,
       "explain": "(f/g)'(0) = [g(0)f'(0) - f(0)g'(0)] / [g(0)]² = [(-3)(-1) - (4)(5)] / (-3)² = (3 - 20)/9 = -17/9.",
       "explainAr": "[(-3)(-1) - (4)(5)] / (-3)² = (3 - 20)/9 = -17/9.",
@@ -418,7 +718,10 @@
         "2": "(-3)(-1) = +3, not -3.",
         "3": "Never compute f'(0)/g'(0)."
       },
-      "src": { "file": "calculus1-f03", "page": 110 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 110
+      }
     },
     {
       "id": "l13-q06",
@@ -431,7 +734,10 @@
       "explain": "False; π² is a constant number, so D_x(π²) = 0.",
       "explainAr": "خطأ؛ π² عدد ثابت، لذلك فإن مشتقته D_x(π²) = 0.",
       "whyWrong": "The Power Rule applies to variables like x², not to constants like π².",
-      "src": { "file": "calculus1-f03", "page": 107 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
     },
     {
       "id": "l13-q07",
@@ -444,7 +750,10 @@
       "explain": "True; this combines the Constant Multiple Rule and the Sum Rule (Concepts Review #4).",
       "explainAr": "صحيح؛ هذا يجمع بين قاعدة المعامل الثابت وقاعدة الجمع.",
       "whyWrong": "Linearity is one of the fundamental properties of D_x.",
-      "src": { "file": "calculus1-f03", "page": 107 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
     },
     {
       "id": "l13-q08",
@@ -453,10 +762,16 @@
       "skill": "applied",
       "q": "By the Power and Sum Rules, D_x(x² + 2x) = ____ (Exercise 11).",
       "qAr": "بقاعدتي القوة والجمع، D_x(x² + 2x) = ____ (تمرين 11).",
-      "answers": ["2x + 2", "2x+2"],
+      "answers": [
+        "2x + 2",
+        "2x+2"
+      ],
       "explain": "D_x(x²) + 2 D_x(x) = 2x + 2.",
       "explainAr": "D_x(x²) + 2 D_x(x) = 2x + 2.",
-      "src": { "file": "calculus1-f03", "page": 107 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
     },
     {
       "id": "l13-q09",
@@ -465,10 +780,15 @@
       "skill": "applied",
       "q": "For y = x³ - x² (Problem Set 2.3 #51), the tangent line is horizontal when 3x² - 2x = 0, i.e., at x = 0 and x = ____.",
       "qAr": "للدالة y = x³ - x²، يكون المماس أفقياً عندما 3x² - 2x = 0، أي عند x = 0 وعند x = ____.",
-      "answers": ["2/3"],
+      "answers": [
+        "2/3"
+      ],
       "explain": "Factoring x(3x - 2) = 0 gives x = 0 and x = 2/3.",
       "explainAr": "بتحليل x(3x - 2) = 0 نجد x = 0 و x = 2/3.",
-      "src": { "file": "calculus1-f03", "page": 111 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 111
+      }
     },
     {
       "id": "l13-q10",
@@ -478,14 +798,29 @@
       "q": "Match each differentiation rule with its correct formula:",
       "qAr": "طابق كل قاعدة اشتقاق بصيغتها الصحيحة:",
       "pairs": [
-        { "left": "Constant Rule", "right": "D_x(k) = 0" },
-        { "left": "Power Rule", "right": "D_x(xⁿ) = n·xⁿ⁻¹" },
-        { "left": "Product Rule", "right": "f·g' + g·f'" },
-        { "left": "Quotient Rule", "right": "(g·f' - f·g') / g²" }
+        {
+          "left": "Constant Rule",
+          "right": "D_x(k) = 0"
+        },
+        {
+          "left": "Power Rule",
+          "right": "D_x(xⁿ) = n·xⁿ⁻¹"
+        },
+        {
+          "left": "Product Rule",
+          "right": "f·g' + g·f'"
+        },
+        {
+          "left": "Quotient Rule",
+          "right": "(g·f' - f·g') / g²"
+        }
       ],
       "explain": "These four rules form the algebraic core of Section 2.3.",
       "explainAr": "هذه القواعد الأربع تمثل الأساس الجبري للقسم 2.3.",
-      "src": { "file": "calculus1-f03", "page": 107 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
     },
     {
       "id": "l13-q11",
@@ -502,7 +837,10 @@
       ],
       "explain": "Always identify f, g, f', g' clearly before substituting into the Quotient Rule.",
       "explainAr": "حدّد البسط والمقام ومشتقتيهما أولاً ثم عوّض في قاعدة القسمة وبسّط البسط.",
-      "src": { "file": "calculus1-f03", "page": 109 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 109
+      }
     },
     {
       "id": "l13-q12",
@@ -513,10 +851,361 @@
       "qAr": "وضّح لماذا يُفضّل إعادة كتابة 100/x⁵ بصورة 100x⁻⁵ بدلاً من تطبيق قاعدة القسمة، ثم احسب مشتقتها.",
       "answer": "Because the numerator is a constant and the denominator is a single power of x, rewriting it as 100x⁻⁵ lets us apply the Constant Multiple and Power Rules directly in one step: 100(-5x⁻⁶) = -500/x⁶, avoiding unnecessary algebra.",
       "answerAr": "لأن البسط ثابت والمقام قوة واحدة لـ x، فإن إعادة كتابتها 100x⁻⁵ تسمح بتطبيق قاعدة القوة مباشرة في خطوة واحدة: 100(-5x⁻⁶) = -500/x⁶ دون خطوات جبرية إضافية.",
-      "keywords": ["100x⁻⁵", "Power Rule", "-500/x⁶", "constant"],
+      "keywords": [
+        "100x⁻⁵",
+        "Power Rule",
+        "-500/x⁶",
+        "constant"
+      ],
       "explain": "Always simplify algebraically before differentiating when a simpler rule applies.",
       "explainAr": "التبسيط الجبري قبل الاشتقاق يوفر الوقت ويقلل الأخطاء.",
-      "src": { "file": "calculus1-f03", "page": 107 }
+      "src": {
+        "file": "calculus1-f03",
+        "page": 107
+      }
+    },
+    {
+      "id": "p27",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = x⁴$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = x⁴$، أوجد $dy/dx$.",
+      "options": [
+        "$4x³$",
+        "$4x$",
+        "$x³$",
+        "$3x⁴$"
+      ],
+      "optionsAr": [
+        "$4x³$",
+        "$4x$",
+        "$x³$",
+        "$3x⁴$"
+      ],
+      "answer": 0,
+      "explain": "By the Power Rule: $d/dx(x⁴) = 4x^{4−1} = 4x³$.",
+      "explainAr": "بقاعدة القوى: $4x³$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 6
+      }
+    },
+    {
+      "id": "p28",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = 2x⁵$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = 2x⁵$، أوجد $dy/dx$.",
+      "options": [
+        "$5x⁴$",
+        "$x⁴$",
+        "$5x⁵$",
+        "$10x⁴$"
+      ],
+      "optionsAr": [
+        "$5x⁴$",
+        "$x⁴$",
+        "$5x⁵$",
+        "$10x⁴$"
+      ],
+      "answer": 3,
+      "explain": "$d/dx(2x⁵) = 2 · 5x⁴ = 10x⁴$.",
+      "explainAr": "نضرب الثابت في الأس: $2 × 5x⁴ = 10x⁴$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 6
+      }
+    },
+    {
+      "id": "p29",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = x⁻³$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = x⁻³$، أوجد $dy/dx$.",
+      "options": [
+        "$−4x$",
+        "$−3x⁻⁴$",
+        "$−3x⁻²$",
+        "$4x³$"
+      ],
+      "optionsAr": [
+        "$−4x$",
+        "$−3x⁻⁴$",
+        "$−3x⁻²$",
+        "$4x³$"
+      ],
+      "answer": 1,
+      "explain": "Power Rule: $−3 · x^{−3−1} = −3x⁻⁴$.",
+      "explainAr": "بقاعدة القوى: $−3x^{−3−1} = −3x⁻⁴$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 6
+      }
+    },
+    {
+      "id": "p30",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = x^{2/3}$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = x^{2/3}$، أوجد $dy/dx$.",
+      "options": [
+        "$x⁻²/³$",
+        "$(2/3)x^{2/3}$",
+        "$(2/3)x⁻¹/³$",
+        "$x⁻¹/³$"
+      ],
+      "optionsAr": [
+        "$x⁻²/³$",
+        "$(2/3)x^{2/3}$",
+        "$(2/3)x⁻¹/³$",
+        "$x⁻¹/³$"
+      ],
+      "answer": 2,
+      "explain": "Power Rule: $(2/3)x^{2/3 − 1} = (2/3)x⁻¹/³$.",
+      "explainAr": "بقاعدة القوى: $(2/3)x^{2/3 − 1} = (2/3)x⁻¹/³$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 6
+      }
+    },
+    {
+      "id": "p31",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = 1/x³$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = 1/x³$، أوجد $dy/dx$.",
+      "options": [
+        "$2x³$",
+        "$−3/x⁴$",
+        "$1/x²$",
+        "$1/x⁴$"
+      ],
+      "optionsAr": [
+        "$2x³$",
+        "$−3/x⁴$",
+        "$1/x²$",
+        "$1/x⁴$"
+      ],
+      "answer": 1,
+      "explain": "Rewrite as $y = x⁻³$, so $dy/dx = −3x⁻⁴ = −3/x⁴$.",
+      "explainAr": "نكتبها $x⁻³$ فتكون المشتقة $−3x⁻⁴ = −3/x⁴$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 6
+      }
+    },
+    {
+      "id": "p32",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = √x$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = √x$، أوجد $dy/dx$.",
+      "options": [
+        "$1/(2√x)$",
+        "$1/√x$",
+        "$√x/2$",
+        "$√x$"
+      ],
+      "optionsAr": [
+        "$1/(2√x)$",
+        "$1/√x$",
+        "$√x/2$",
+        "$√x$"
+      ],
+      "answer": 0,
+      "explain": "Rewrite as $x^{1/2}$: $dy/dx = (1/2)x⁻¹/² = 1/(2√x)$.",
+      "explainAr": "نكتبها $x^{1/2}$ فتكون المشتقة $1/(2√x)$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 6
+      }
+    },
+    {
+      "id": "p33",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = x³ − 3x² − 5x + 4$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = x³ − 3x² − 5x + 4$، أوجد $dy/dx$.",
+      "options": [
+        "$x² − 3x − 5$",
+        "$3x³ − 6x² − 5$",
+        "$3x² − 6x − 5$",
+        "$3x³ − 6x² − 5 + 4$"
+      ],
+      "optionsAr": [
+        "$x² − 3x − 5$",
+        "$3x³ − 6x² − 5$",
+        "$3x² − 6x − 5$",
+        "$3x³ − 6x² − 5 + 4$"
+      ],
+      "answer": 2,
+      "explain": "Differentiate term by term: $3x² − 6x − 5 + 0 = 3x² − 6x − 5$.",
+      "explainAr": "نشتق كل حد على حدة: $3x² − 6x − 5$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 6
+      }
+    },
+    {
+      "id": "p34",
+      "type": "mcq",
+      "difficulty": 1,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $u(t) = 2t³ − 5t$, find $u'(1)$.",
+      "qAr": "إذا كانت $u(t) = 2t³ − 5t$، أوجد $u'(1)$.",
+      "options": [
+        "−3",
+        "6",
+        "11",
+        "1"
+      ],
+      "optionsAr": [
+        "−3",
+        "6",
+        "11",
+        "1"
+      ],
+      "answer": 3,
+      "explain": "$u'(t) = 6t² − 5$, so $u'(1) = 6(1)² − 5 = 1$.",
+      "explainAr": "$u'(t) = 6t² − 5$ وبالتعويض عند $t=1$: $6 − 5 = 1$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 6
+      }
+    },
+    {
+      "id": "p35",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = (2x² − 2)(3x² + 4)$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = (2x² − 2)(3x² + 4)$، أوجد $dy/dx$.",
+      "options": [
+        "$24x³$",
+        "$30x² − 4x$",
+        "$−28x$",
+        "$24x³ + 4x$"
+      ],
+      "optionsAr": [
+        "$24x³$",
+        "$30x² − 4x$",
+        "$−28x$",
+        "$24x³ + 4x$"
+      ],
+      "answer": 3,
+      "explain": "Expand: $y = 6x⁴ + 2x² − 8 ⇒ dy/dx = 24x³ + 4x$ (or use Product Rule: $4x(3x²+4) + (2x²−2)(6x) = 24x³ + 4x$).",
+      "explainAr": "بفك الأقواس: $y = 6x⁴ + 2x² − 8$ فتكون المشتقة $24x³ + 4x$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 7
+      }
+    },
+    {
+      "id": "p36",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = (2x² + 2x) sin x$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = (2x² + 2x) sin x$، أوجد $dy/dx$.",
+      "options": [
+        "$(2x² + 2x) cos x − (4x + 2) sin x$",
+        "$(4x + 2) cos x$",
+        "$2x² sin x + 2x sin x$",
+        "$(2x² + 2x) cos x + (4x + 2) sin x$"
+      ],
+      "optionsAr": [
+        "$(2x² + 2x) cos x − (4x + 2) sin x$",
+        "$(4x + 2) cos x$",
+        "$2x² sin x + 2x sin x$",
+        "$(2x² + 2x) cos x + (4x + 2) sin x$"
+      ],
+      "answer": 3,
+      "explain": "By Product Rule: $(2x² + 2x)(cos x) + (4x + 2)(sin x)$.",
+      "explainAr": "بقاعدة الضرب: الأول × مشتقة الثاني + الثاني × مشتقة الأول = $(2x² + 2x) cos x + (4x + 2) sin x$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 7
+      }
+    },
+    {
+      "id": "p37",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $f(x) = x/(x − 3)$, find $f'(x)$.",
+      "qAr": "إذا كانت $f(x) = x/(x − 3)$، أوجد $f'(x)$.",
+      "options": [
+        "$3/(x − 3)²$",
+        "$−3/(x − 3)²$",
+        "$1/(x − 3)²$",
+        "$1/(x − 3)$"
+      ],
+      "optionsAr": [
+        "$3/(x − 3)²$",
+        "$−3/(x − 3)²$",
+        "$1/(x − 3)²$",
+        "$1/(x − 3)$"
+      ],
+      "answer": 1,
+      "explain": "Quotient Rule: $[(x − 3)(1) − x(1)]/(x − 3)² = −3/(x − 3)²$.",
+      "explainAr": "بقاعدة القسمة: $[(x − 3)(1) − x(1)]/(x − 3)² = −3/(x − 3)²$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 7
+      }
+    },
+    {
+      "id": "p38",
+      "type": "mcq",
+      "difficulty": 2,
+      "skill": "applied",
+      "origin": "exam",
+      "q": "If $y = (2x² − 2)/sin x$, find $dy/dx$.",
+      "qAr": "إذا كانت $y = (2x² − 2)/sin x$، أوجد $dy/dx$.",
+      "options": [
+        "$(4x cos x + (2x² − 2) sin x)/sin² x$",
+        "$(4x sin x − (2x² − 2) cos x)/sin² x$",
+        "$4x/cos x$",
+        "$((2x² − 2) cos x − 4x sin x)/cos x$"
+      ],
+      "optionsAr": [
+        "$(4x cos x + (2x² − 2) sin x)/sin² x$",
+        "$(4x sin x − (2x² − 2) cos x)/sin² x$",
+        "$4x/cos x$",
+        "$((2x² − 2) cos x − 4x sin x)/cos x$"
+      ],
+      "answer": 1,
+      "explain": "Quotient Rule: $[sin x · (4x) − (2x² − 2) · cos x]/sin² x$.",
+      "explainAr": "بقاعدة القسمة: $[4x sin x − (2x² − 2) cos x]/sin² x$.",
+      "src": {
+        "file": "calculus1-f08",
+        "page": 7
+      }
+    }
+  ],
+  "videos": [
+    {
+      "title": "Chapter 2.3 — Rules for Finding Derivatives",
+      "ar": "شرح قواعد إيجاد المشتقات — شابتر 2.3",
+      "url": "https://www.youtube.com/watch?v=OWwDaXaalm4&list=PL6ldFrjMDPLigYbOXJ6PNyobDben3QRy7"
     }
   ]
 }

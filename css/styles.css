@@ -712,3 +712,13 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: .94rem; }
   .sidebar, .topbar, .lesson-toc, .lesson-bottom-bar, .toasts { display: none !important; }
   .shell { display: block; }
 }
+
+/* ---------- Lesson Video Explanations ---------- */
+.video-card { border-inline-start: 4px solid var(--danger); }
+.video-list { display: grid; gap: 10px; }
+.video-item { padding: 12px 14px; border-radius: 12px; background: var(--surface-2); border: 1px solid var(--border); }
+.video-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.video-info { flex: 1; min-width: 200px; }
+.video-title { font-weight: 700; font-size: .95rem; }
+.video-embed { margin-top: 12px; position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; background: #000; }
+.video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }

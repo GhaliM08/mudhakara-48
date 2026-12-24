@@ -5,8 +5,8 @@
   "bilingual": true,
   "icon": "sigma",
   "color": "#10b981",
-  "description": "Complete Calculus 1 curriculum (MTH1101T / MTH1141T) aligned strictly with the 19 required sections, examples, and exercises: Fundamentals, Preliminaries, Limits & Continuity, Differentiation, and Integration.",
-  "descriptionAr": "منهج تفاضل وتكامل 1 الكامل (MTH1101T / MTH1141T) مطابقاً للخطة الدراسية بـ 19 درساً وأمثلتها وتمارينها المقررة فقط: الأساسيات والتمهيدات، النهايات والاتصال، الاشتقاق، والتكامل.",
+  "description": "Calculus 1 curriculum (MTH1141) aligned with your syllabus: Limits & Continuity, Differentiation, and Integration — with YouTube video explanations and all 80 MTH1141 Practice Exam questions.",
+  "descriptionAr": "منهج تفاضل وتكامل 1 (MTH1141) المطابق لخطتك الدراسية: النهايات والاتصال، الاشتقاق، والتكامل — مع روابط الشرح المرئي لكل درس وجميع أسئلة التدريبات والاختبارات (80 سؤالاً).",
   "driveFolder": "تفاضل وتكامل 1",
   "sources": [
     {
@@ -57,54 +57,55 @@
       "path": "تفاضل وتكامل 1/Calc1_MTH1101T_MTH1141T.pdf",
       "url": "https://drive.google.com/drive/folders/1PLzBE92FHqAdoZ4n6qbOKi6YQk-xQiSV",
       "kind": "book"
+    },
+    {
+      "id": "calculus1-f08",
+      "name": "Calculus 1 — Practice (MTH1141).pdf",
+      "path": "تفاضل وتكامل 1/Calculus 1 — Practice (MTH1141).pdf",
+      "url": "https://drive.google.com/drive/folders/1PLzBE92FHqAdoZ4n6qbOKi6YQk-xQiSV",
+      "kind": "exam"
+    },
+    {
+      "id": "calculus1-f09",
+      "name": "Calculus 1 YouTube Video Explanations Playlist",
+      "path": "تفاضل وتكامل 1/YouTube Playlist",
+      "url": "https://youtube.com/playlist?list=PL6ldFrjMDPLigYbOXJ6PNyobDben3QRy7",
+      "kind": "other"
     }
   ],
   "units": [
     {
       "id": "u1",
-      "title": "Unit 1: Fundamentals & Preliminaries (Weeks 1–6)",
-      "ar": "الوحدة 1: الأساسيات والتمهيدات (الأسابيع 1–6)",
-      "lessons": ["l01", "l02", "l03", "l04", "l05", "l06", "l07"]
-    },
-    {
-      "id": "u2",
-      "title": "Unit 2: Limits & Continuity (Weeks 6–8 · Midterm)",
-      "ar": "الوحدة 2: النهايات والاتصال (الأسابيع 6–8 · الميد)",
+      "title": "Unit 1: Limits & Continuity (Midterm)",
+      "ar": "الوحدة 1: النهايات والاتصال (الميد)",
       "lessons": ["l08", "l09", "l10", "l11"]
     },
     {
-      "id": "u3",
-      "title": "Unit 3: The Derivative (Weeks 10–14)",
-      "ar": "الوحدة 3: الاشتقاق وقواعده (الأسابيع 10–14)",
+      "id": "u2",
+      "title": "Unit 2: The Derivative (Differentiation)",
+      "ar": "الوحدة 2: الاشتقاق وقواعده",
       "lessons": ["l12", "l13", "l14", "l15", "l16", "l17"]
     },
     {
-      "id": "u4",
-      "title": "Unit 4: Integration (Week 15)",
-      "ar": "الوحدة 4: التكامل (الأسبوع 15)",
+      "id": "u3",
+      "title": "Unit 3: Integration & Final Review",
+      "ar": "الوحدة 3: التكامل والمراجعة النهائية",
       "lessons": ["l18", "l19"]
     }
   ],
   "lessons": [
-    { "id": "l01", "unitId": "u1", "title": "1.2 Exponents and Radicals", "ar": "1.2 الأسس والجذور", "minutes": 30, "summary": "Integer, zero, negative, and rational exponents, radicals, and rationalizing denominators (Examples 1,2,3,5,8,10).", "status": "ready" },
-    { "id": "l02", "unitId": "u1", "title": "1.5 Equations", "ar": "1.5 المعادلات", "minutes": 30, "summary": "Linear, quadratic (factoring, completing the square, quadratic formula), discriminant, and radical/fractional equations (Examples 1,4,5,6,7,8).", "status": "ready" },
-    { "id": "l03", "unitId": "u1", "title": "0.2 Inequalities and Absolute Values", "ar": "0.2 المتباينات والقيمة المطلقة", "minutes": 30, "summary": "Intervals, linear/quadratic/rational inequalities, and absolute value inequalities (Examples 1–5,8,9,13).", "status": "ready" },
-    { "id": "l04", "unitId": "u1", "title": "0.3 The Rectangular Coordinate System", "ar": "0.3 نظام الإحداثيات الديكارتية", "minutes": 30, "summary": "Distance formula, circle equation, midpoint, slope, equations of lines, parallel & perpendicular lines (Examples 1–3,5–7).", "status": "ready" },
-    { "id": "l05", "unitId": "u1", "title": "0.5 Functions and Their Graphs", "ar": "0.5 الدوال وتمثيلها البياني", "minutes": 25, "summary": "Function definition, domain & range, evaluating functions, even/odd symmetry, absolute value & greatest integer functions (Examples 1,2,4a,5).", "status": "ready" },
-    { "id": "l06", "unitId": "u1", "title": "0.6 Operations on Functions", "ar": "0.6 العمليات على الدوال", "minutes": 25, "summary": "Sum, difference, product, quotient, composition f∘g, and domains of combined functions (Examples 1–4).", "status": "ready" },
-    { "id": "l07", "unitId": "u1", "title": "0.7 Trigonometric Functions", "ar": "0.7 الدوال المثلثية", "minutes": 25, "summary": "Unit circle definitions, special angles, fundamental identities, and evaluating trigonometric functions (Examples 5,6).", "status": "ready" },
-    { "id": "l08", "unitId": "u2", "title": "1.1 Introduction to Limits", "ar": "1.1 مقدمة في النهايات", "minutes": 25, "summary": "Intuitive definition of limits, graphical/numerical evaluation, one-sided limits, and when limits fail to exist (Examples 1,2,5).", "status": "ready" },
-    { "id": "l09", "unitId": "u2", "title": "1.3 Limit Theorems", "ar": "1.3 نظريات النهايات", "minutes": 30, "summary": "Main Limit Theorem, substitution theorem, algebraic simplification (factoring/conjugates), and Squeeze Theorem (Examples 1–9).", "status": "ready" },
-    { "id": "l10", "unitId": "u2", "title": "1.5 Limits at Infinity and Infinite Limits", "ar": "1.5 النهايات عند اللانهاية والنهايات اللانهائية", "minutes": 30, "summary": "Limits as x→±∞, horizontal asymptotes, infinite limits, and vertical asymptotes (Examples 1–3,5–7).", "status": "ready" },
-    { "id": "l11", "unitId": "u2", "title": "1.6 Continuity of Functions", "ar": "1.6 اتصال الدوال", "minutes": 30, "summary": "Three conditions of continuity at a point, removable/non-removable discontinuities, continuity on intervals, and IVT (Examples 1–7).", "status": "ready" },
-    { "id": "l12", "unitId": "u3", "title": "2.2 The Derivative", "ar": "2.2 المشتقة", "minutes": 30, "summary": "Limit definition of the derivative f'(x), tangent line slope, equivalent forms, and differentiability implies continuity (Examples 1–6).", "status": "ready" },
-    { "id": "l13", "unitId": "u3", "title": "2.3 Rules for Finding Derivatives", "ar": "2.3 قواعد إيجاد المشتقات", "minutes": 30, "summary": "Constant, power, constant multiple, sum/difference, product, and quotient rules (Examples 1–6).", "status": "ready" },
-    { "id": "l14", "unitId": "u3", "title": "2.4 Derivatives of Trigonometric Functions", "ar": "2.4 مشتقات الدوال المثلثية", "minutes": 30, "summary": "Derivatives of sin x, cos x, tan x, cot x, sec x, csc x and combined product/quotient applications (Examples 1–8).", "status": "ready" },
-    { "id": "l15", "unitId": "u3", "title": "2.5 The Chain Rule", "ar": "2.5 قاعدة السلسلة", "minutes": 35, "summary": "Differentiating composite functions, generalized power rule, nested chain rule, and trigonometric compositions (Examples 1–10).", "status": "ready" },
-    { "id": "l16", "unitId": "u3", "title": "2.6 Higher-Order Derivatives", "ar": "2.6 المشتقات من الرتب العليا", "minutes": 25, "summary": "Second, third, and nth derivatives, notation (y'', d²y/dx²), and velocity/acceleration applications (Examples 1–4).", "status": "ready" },
-    { "id": "l17", "unitId": "u3", "title": "2.7 Implicit Differentiation", "ar": "2.7 الاشتقاق الضمني", "minutes": 30, "summary": "Differentiating equations where y is defined implicitly in terms of x, tangent lines to implicit curves, and rational power rule (Examples 1–4).", "status": "ready" },
-    { "id": "l18", "unitId": "u4", "title": "3.8 Antiderivatives", "ar": "3.8 الدوال الأصلية (التكامل غير المحدود)", "minutes": 30, "summary": "Definition of antiderivative F'(x)=f(x), Power Rule for integrals, trigonometric antiderivatives, linearity, and generalized power rule (Examples 1–6).", "status": "ready" },
-    { "id": "l19", "unitId": "u4", "title": "4.4 The Second Fundamental Theorem of Calculus & Substitution", "ar": "4.4 النظرية الأساسية الثانية للتكامل والتكامل بالتعويض", "minutes": 35, "summary": "Evaluating definite integrals via F(b)−F(a), linearity, and u-substitution for indefinite and definite integrals (Examples 1–5,7–10,12).", "status": "ready" }
+    { "id": "l08", "unitId": "u1", "title": "1.1 Introduction to Limits", "ar": "1.1 مقدمة في النهايات", "minutes": 25, "summary": "Intuitive definition of limits, graphical/numerical evaluation, one-sided limits, and when limits fail to exist (Examples 1,2,5) + Video Explanation.", "status": "ready" },
+    { "id": "l09", "unitId": "u1", "title": "1.3 Limit Theorems", "ar": "1.3 نظريات النهايات", "minutes": 30, "summary": "Main Limit Theorem, substitution theorem, algebraic simplification (factoring/conjugates), Squeeze Theorem + 3 Video Parts & Practice Q1–Q6.", "status": "ready" },
+    { "id": "l10", "unitId": "u1", "title": "1.5 Limits at Infinity and Infinite Limits", "ar": "1.5 النهايات عند اللانهاية والنهايات اللانهائية", "minutes": 30, "summary": "Limits as x→±∞, horizontal asymptotes, infinite limits, and vertical asymptotes + 2 Video Parts & Practice Q7–Q13.", "status": "ready" },
+    { "id": "l11", "unitId": "u1", "title": "1.6 Continuity of Functions", "ar": "1.6 اتصال الدوال", "minutes": 30, "summary": "Three conditions of continuity at a point, removable/non-removable discontinuities, continuity on intervals, and IVT + Video & Practice Q14–Q19.", "status": "ready" },
+    { "id": "l12", "unitId": "u2", "title": "2.2 The Derivative", "ar": "2.2 المشتقة", "minutes": 30, "summary": "Limit definition of the derivative f'(x), tangent line slope, equivalent forms, and differentiability implies continuity + Video & Practice Q20–Q26.", "status": "ready" },
+    { "id": "l13", "unitId": "u2", "title": "2.3 Rules for Finding Derivatives", "ar": "2.3 قواعد إيجاد المشتقات", "minutes": 30, "summary": "Constant, power, constant multiple, sum/difference, product, and quotient rules + Video & Practice Q27–Q38.", "status": "ready" },
+    { "id": "l14", "unitId": "u2", "title": "2.4 Derivatives of Trigonometric Functions", "ar": "2.4 مشتقات الدوال المثلثية", "minutes": 30, "summary": "Derivatives of sin x, cos x, tan x, cot x, sec x, csc x and combined product/quotient applications + Video & Practice Q39–Q45.", "status": "ready" },
+    { "id": "l15", "unitId": "u2", "title": "2.5 The Chain Rule", "ar": "2.5 قاعدة السلسلة", "minutes": 35, "summary": "Differentiating composite functions, generalized power rule, nested chain rule, and trigonometric compositions + 2 Video Parts & Practice Q46–Q51.", "status": "ready" },
+    { "id": "l16", "unitId": "u2", "title": "2.6 Higher-Order Derivatives", "ar": "2.6 المشتقات من الرتب العليا", "minutes": 30, "summary": "Second, third, and nth derivatives, notation (y'', d²y/dx²), and motion/velocity/acceleration applications + Video & Practice Q52–Q60.", "status": "ready" },
+    { "id": "l17", "unitId": "u2", "title": "2.7 Implicit Differentiation", "ar": "2.7 الاشتقاق الضمني", "minutes": 30, "summary": "Differentiating equations where y is defined implicitly in terms of x, tangent lines to implicit curves, and rational power rule + Practice Q61–Q64.", "status": "ready" },
+    { "id": "l18", "unitId": "u3", "title": "3.8 Antiderivatives", "ar": "3.8 الدوال الأصلية (التكامل غير المحدود)", "minutes": 35, "summary": "Definition of antiderivative F'(x)=f(x), Power Rule for integrals, trigonometric antiderivatives, linearity, and u-substitution + Video & Practice Q65–Q74.", "status": "ready" },
+    { "id": "l19", "unitId": "u3", "title": "4.4 The Second Fundamental Theorem of Calculus & Substitution", "ar": "4.4 النظرية الأساسية الثانية للتكامل والتكامل بالتعويض", "minutes": 40, "summary": "Evaluating definite integrals via F(b)−F(a), linearity, and u-substitution for definite integrals + 2 Video Parts, Final Review Videos & Practice Q75–Q80.", "status": "ready" }
   ],
   "conflicts": [
     {

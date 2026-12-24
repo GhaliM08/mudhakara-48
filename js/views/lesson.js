@@ -86,6 +86,39 @@ function renderCodeBlock(code, lang = 'python', output = null, caption = null) {
   </div>`;
 }
 
+function ytIdFromUrl(url) {
+  const m = String(url || '').match(/(?:v=|youtu\.be\/|embed\/)([A-Za-z0-9_-]{11})/);
+  return m ? m[1] : null;
+}
+
+function renderVideosSection(videos, showAr) {
+  if (!Array.isArray(videos) || !videos.length) return '';
+  const isEn = getLang() === 'en';
+  const heading = isEn ? 'Video Explanation' : 'شرح الفيديو للدرس';
+  const watchYt = isEn ? 'Open on YouTube' : 'فتح في يوتيوب';
+  const watchHere = isEn ? 'Watch Here' : 'تشغيل هنا';
+  const rows = videos.map((v, idx) => {
+    const vid = ytIdFromUrl(v.url);
+    return `<div class="video-item">
+      <div class="video-row">
+        <div class="video-info">
+          <div class="video-title">${esc(v.title || `Video ${idx + 1}`)}</div>
+          ${v.ar && (showAr || !isEn) ? `<div class="small muted">${esc(v.ar)}</div>` : ''}
+        </div>
+        <div class="row" style="gap:6px;flex-wrap:wrap">
+          ${vid ? `<button type="button" class="btn btn-soft btn-sm" data-yt-toggle="${esc(vid)}" data-yt-idx="${idx}">${icon('play')} ${watchHere}</button>` : ''}
+          <a class="btn btn-primary btn-sm" href="${esc(v.url)}" target="_blank" rel="noopener">${icon('external')} ${watchYt}</a>
+        </div>
+      </div>
+      ${vid ? `<div class="video-embed" id="yt-embed-${idx}" hidden></div>` : ''}
+    </div>`;
+  }).join('');
+  return `<section class="lesson-section" id="sec-videos"><div class="card video-card">
+    <div class="lesson-block-title" style="color:var(--danger)">${icon('play')} ${heading}</div>
+    <div class="video-list">${rows}</div>
+  </div></section>`;
+}
+
 export async function renderLesson(container, subjectId, lessonId, initialTab = 'lesson') {
   const s = getSubjectSync(subjectId);
   if (!s) { container.innerHTML = `<div class="empty">${icon('alert')}<h3>المادة غير موجودة</h3></div>`; return () => {}; }
@@ -123,6 +156,7 @@ export async function renderLesson(container, subjectId, lessonId, initialTab = 
     let bodyHtml = '';
     if (tab === 'lesson') {
       const toc = [
+        ...(L.videos?.length ? [{ id: 'sec-videos', title: getLang() === 'en' ? 'Video Explanation' : 'شرح الفيديو' }] : []),
         ...(L.intro?.length ? [{ id: 'sec-intro', title: t('intro') }] : []),
         ...(L.sections || []).map((sec) => ({ id: sec.id, title: sec.title })),
         ...(L.summary?.length ? [{ id: 'sec-summary', title: t('summary') }] : []),
@@ -132,6 +166,7 @@ export async function renderLesson(container, subjectId, lessonId, initialTab = 
 
       bodyHtml = `<div class="lesson-layout">
         <article class="lesson-article prose ${isEnContent ? 'en-content' : ''}">
+          ${renderVideosSection(L.videos, showAr)}
           ${L.intro?.length ? `<section class="lesson-section" id="sec-intro"><div class="card">
             <div class="lesson-block-title" style="color:var(--primary)">${icon('sparkles')} ${t('intro')}</div>
             ${L.intro.map((b) => renderBlock(b, s, showAr, lk)).join('')}
@@ -246,6 +281,23 @@ export async function renderLesson(container, subjectId, lessonId, initialTab = 
           const qs = sec.check.map((q) => ({ ...q, subjectId: s.id, lessonId: L.id, lessonTitle: L.title, qKey: questionKey(s.id, L.id, q.id) }));
           cleanups.push(mountQuiz(host, { questions: qs, mode: 'inline', subject: s, showAr, saveAttempt: false }));
         }
+      });
+
+      // Inline YouTube player toggle
+      container.querySelectorAll('[data-yt-toggle]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const vid = btn.dataset.ytToggle;
+          const idx = btn.dataset.ytIdx;
+          const host = container.querySelector(`#yt-embed-${idx}`);
+          if (!host) return;
+          if (host.hidden) {
+            host.hidden = false;
+            host.innerHTML = `<iframe src="https://www.youtube.com/embed/${esc(vid)}?rel=0" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>`;
+          } else {
+            host.hidden = true;
+            host.innerHTML = '';
+          }
+        });
       });
 
       // Smooth TOC anchor clicks (without changing hash route)
