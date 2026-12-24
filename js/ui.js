@@ -3,18 +3,20 @@ import { icon } from './icons.js';
 import { t, getLang } from './i18n.js';
 import { getSourceInfo } from './content.js';
 import { store } from './store.js';
+import { renderMath } from './math.js';
 
 export const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
 /** Inline markdown-lite: **bold**, `code`, ==highlight==, $math$, \n */
 export function fmt(str) {
   if (!str) return '';
-  let s = esc(str);
-  // Protect inline code & math first
+  // Protect inline code & math BEFORE escaping so math operators (<, >, &) pass cleanly to KaTeX
   const tokens = [];
   const hold = (html) => { tokens.push(html); return `\u0000${tokens.length - 1}\u0000`; };
-  s = s.replace(/`([^`]+)`/g, (_, c) => hold(`<code>${c}</code>`));
-  s = s.replace(/\$([^$\n]+)\$/g, (_, m) => hold(`<span class="m">${m}</span>`));
+  let s = String(str);
+  s = s.replace(/`([^`]+)`/g, (_, c) => hold(`<code>${esc(c)}</code>`));
+  s = s.replace(/\$([^$\n]+)\$/g, (_, m) => hold(renderMath(m, false)));
+  s = esc(s);
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>');
   s = s.replace(/==([^=]+)==/g, '<mark>$1</mark>');
   s = s.replace(/\n/g, '<br>');

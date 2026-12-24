@@ -40,8 +40,8 @@
         {
           "type": "def",
           "term": "Theorem A — Derivatives of sin x and cos x",
-          "text": "The functions f(x) = sin x and g(x) = cos x are both differentiable for all real x (in radians), with D_x(sin x) = cos x and D_x(cos x) = -sin x. Their proofs rely on the two fundamental trigonometric limits lim(h→0) (sin h)/h = 1 and lim(h→0) (1 - cos h)/h = 0.",
-          "ar": "الدالتان f(x) = sin x و g(x) = cos x قابلتان للاشتقاق لجميع قيم x الحقيقية (بالراديان)، حيث D_x(sin x) = cos x و D_x(cos x) = -sin x. ويعتمد برهانهما على النهايتين الأساسيتين lim(h→0) (sin h)/h = 1 و lim(h→0) (1 - cos h)/h = 0.",
+          "text": "The functions f(x) = sin x and g(x) = cos x are both differentiable for all real x (in radians), with $D_x(sin x)$ = cos x and $D_x(cos x)$ = -sin x. Their proofs rely on the two fundamental trigonometric limits $lim(h→0) (sin h)/h = 1 and lim(h→0) (1 - cos h)/h = 0$.",
+          "ar": "الدالتان f(x) = sin x و g(x) = cos x قابلتان للاشتقاق لجميع قيم x الحقيقية (بالراديان)، حيث $D_x(sin x)$ = cos x و $D_x(cos x)$ = -sin x. ويعتمد برهانهما على النهايتين الأساسيتين $lim(h→0) (sin h)/h = 1$ و $lim(h→0) (1 - cos h)/h = 0$.",
           "src": [
             {
               "file": "calculus1-f03",
@@ -66,8 +66,8 @@
         {
           "type": "example",
           "title": "Worked Exercises with sin x and cos x (Ex. 1–2; Exer. 1, 3, 19)",
-          "text": "1) Exercise 1 — Find D_x(2 sin x + 3 cos x):\n= 2 D_x(sin x) + 3 D_x(cos x) = 2 cos x - 3 sin x.\n\n2) Exercise 3 — Find D_x(sin²x + cos²x):\nUsing the Pythagorean identity sin²x + cos²x = 1:\nD_x(sin²x + cos²x) = D_x(1) = 0.\n\n3) Exercise 19 — Find the tangent line to y = cos x at x = 1:\nD_x(cos x) = -sin x.\nAt x = 1: slope m_tan = -sin(1) ≈ -0.8415, and y = cos(1) ≈ 0.5403.\nTangent line: y - 0.5403 = -0.8415(x - 1).",
-          "ar": "1) تمرين 1: D_x(2 sin x + 3 cos x) = 2 cos x - 3 sin x.\n2) تمرين 3: باستخدام المتطابقة sin²x + cos²x = 1 تكون المشتقة D_x(1) = 0.\n3) تمرين 19: لـ y = cos x عند x = 1، الميل m = -sin(1) ≈ -0.8415 و y = cos(1) ≈ 0.5403، فمعادلة المماس y - 0.5403 = -0.8415(x - 1).",
+          "text": "1) Exercise 1 — Find $D_x(2 sin x + 3 cos x)$:\n= 2 $D_x(sin x)$ + 3 $D_x(cos x)$ = 2 cos x - 3 sin x.\n\n2) Exercise 3 — Find $D_x(sin²x + cos²x)$:\nUsing the Pythagorean identity sin²x + cos²x = 1:\n$D_x(sin²x + cos²x)$ = $D_x(1)$ = 0.\n\n3) Exercise 19 — Find the tangent line to y = cos x at x = 1:\n$D_x(cos x)$ = -sin x.\nAt x = 1: slope m_tan = -sin(1) ≈ -0.8415, and y = cos(1) ≈ 0.5403.\nTangent line: y - 0.5403 = -0.8415(x - 1).",
+          "ar": "1) تمرين 1: $D_x(2 sin x + 3 cos x)$ = 2 cos x - 3 sin x.\n2) تمرين 3: باستخدام المتطابقة sin²x + cos²x = 1 تكون المشتقة $D_x(1)$ = 0.\n3) تمرين 19: لـ y = cos x عند x = 1، الميل m = -sin(1) ≈ -0.8415 و y = cos(1) ≈ 0.5403، فمعادلة المماس y - 0.5403 = -0.8415(x - 1).",
           "src": {
             "file": "calculus1-f03",
             "page": "112, 114"
@@ -78,8 +78,8 @@
         {
           "id": "l14-s1-c1",
           "type": "mcq",
-          "q": "Find D_x(2 sin x + 3 cos x) (Exercise 1):",
-          "qAr": "أوجد D_x(2 sin x + 3 cos x) (تمرين 1):",
+          "q": "Find $D_x(2 sin x + 3 cos x)$ (Exercise 1):",
+          "qAr": "أوجد $D_x(2 sin x + 3 cos x)$ (تمرين 1):",
           "options": [
             "2 cos x - 3 sin x",
             "2 cos x + 3 sin x",
@@ -93,11 +93,11 @@
             "-2 cos x + 3 sin x"
           ],
           "answer": 0,
-          "explain": "D_x(sin x) = cos x and D_x(cos x) = -sin x, giving 2 cos x - 3 sin x.",
+          "explain": "$D_x(sin x)$ = cos x and $D_x(cos x)$ = -sin x, giving 2 cos x - 3 sin x.",
           "explainAr": "مشتقة sin x هي +cos x ومشتقة cos x هي -sin x، فالناتج 2 cos x - 3 sin x.",
           "whyWrong": {
-            "1": "Forgot the minus sign in D_x(cos x) = -sin x.",
-            "2": "D_x(sin x) is positive +cos x.",
+            "1": "Forgot the minus sign in $D_x(cos x)$ = -sin x.",
+            "2": "$D_x(sin x) is positive +cos x.$",
             "3": "Both signs are inverted."
           },
           "src": {
@@ -108,13 +108,13 @@
         {
           "id": "l14-s1-c2",
           "type": "fill",
-          "q": "By the Pythagorean identity, D_x(sin²x + cos²x) = ____ (Exercise 3).",
-          "qAr": "باستخدام متطابقة فيثاغورس، D_x(sin²x + cos²x) = ____ (تمرين 3).",
+          "q": "By the Pythagorean identity, $D_x(sin²x + cos²x)$ = ____ (Exercise 3).",
+          "qAr": "باستخدام متطابقة فيثاغورس، $D_x(sin²x + cos²x)$ = ____ (تمرين 3).",
           "answers": [
             "0",
             "zero"
           ],
-          "explain": "Since sin²x + cos²x = 1 for all x, its derivative is D_x(1) = 0.",
+          "explain": "Since sin²x + cos²x = 1 for all x, its derivative is $D_x(1)$ = 0.",
           "explainAr": "لأن sin²x + cos²x = 1 دائماً، فإن مشتقة الثابت 1 تساوي 0.",
           "src": {
             "file": "calculus1-f03",
@@ -149,12 +149,12 @@
             ],
             [
               "tan x",
-              "+sec²x",
+              "$+sec²x$",
               "Positive (+)"
             ],
             [
               "cot x",
-              "-csc²x",
+              "$-csc²x$",
               "Negative (−) — starts with 'co-'"
             ],
             [
@@ -181,12 +181,12 @@
             ],
             [
               "tan x",
-              "+sec²x",
+              "$+sec²x$",
               "موجبة (+)"
             ],
             [
               "cot x",
-              "-csc²x",
+              "$-csc²x$",
               "سالبة (−) — تبدأ بـ co-"
             ],
             [
@@ -215,8 +215,8 @@
           "type": "note",
           "variant": "conflict",
           "title": "Important Source Conflict on D_x[sec(u)]",
-          "text": "The Formula Summary (ملخص لبعض القوانين, p. 3) writes D_x[sec(u)] = sec(u)·tan(u)·u'·u', erroneously repeating the factor u' twice. The official textbook (Calc1_MTH1101T_MTH1141T.pdf, p. 100), Post-Midterm Summary (ملخص تفاضل ما بعد الميد, p. 8), Lesson Summary (p. 4), and Notebook Solutions (p. 112) all confirm the correct formula: D_x[sec(u)] = sec(u)·tan(u)·u' (and for u = x: D_x[sec x] = sec x · tan x).",
-          "ar": "تعارض في المصادر: يكتب ملخص لبعض القوانين (ص 3) مشتقة sec(u) بالصيغة (sec u · tan u · u' · u') بتكرار u' خطأً، بينما الكتاب الرسمي (Calc1_MTH1101T_MTH1141T.pdf ص 100) وملخص ما بعد الميد (ص 8) وملخص الدروس (ص 4) وحل المذكرة (ص 112) تؤكد جميعاً الصيغة الصحيحة: D_x[sec(u)] = sec(u)·tan(u)·u'.",
+          "text": "The Formula Summary (ملخص لبعض القوانين, p. 3) writes $D_x[sec(u)$] = sec(u)·tan(u)·u'·u', erroneously repeating the factor u' twice. The official textbook (Calc1_MTH1101T_MTH1141T.pdf, p. 100), Post-Midterm Summary (ملخص تفاضل ما بعد الميد, p. 8), Lesson Summary (p. 4), and Notebook Solutions (p. 112) all confirm the correct formula: $D_x[sec(u)$] = sec(u)·tan(u)·u' (and for u = x: $D_x[sec x]$ = sec x · tan x).",
+          "ar": "تعارض في المصادر: يكتب ملخص لبعض القوانين (ص 3) مشتقة sec(u) بالصيغة (sec u · tan u · u' · u') بتكرار u' خطأً، بينما الكتاب الرسمي (Calc1_MTH1101T_MTH1141T.pdf ص 100) وملخص ما بعد الميد (ص 8) وملخص الدروس (ص 4) وحل المذكرة (ص 112) تؤكد جميعاً الصيغة الصحيحة: $D_x[sec(u)$] = sec(u)·tan(u)·u'.",
           "src": [
             {
               "file": "calculus1-f05",
@@ -244,12 +244,12 @@
           "items": [
             {
               "label": "Positive Pair: sin & tan & sec",
-              "detail": "D_x(sin x) = +cos x; D_x(tan x) = +sec²x; D_x(sec x) = +sec x tan x.",
+              "detail": "$D_x(sin x) = +cos x; D_x(tan x) = +sec²x; D_x(sec x) = +sec x tan x.$",
               "ar": "الدوال التي لا تبدأ بـ co مشتقاتها موجبة: sin ← +cos، و tan ← +sec²، و sec ← +sec·tan."
             },
             {
               "label": "Negative 'co-' Pair: cos & cot & csc",
-              "detail": "Every co-function has a MINUS sign: D_x(cos x) = -sin x; D_x(cot x) = -csc²x; D_x(csc x) = -csc x cot x.",
+              "detail": "Every co-function has a MINUS sign: $D_x(cos x)$ = -sin x; $D_x(cot x)$ = -csc²x; $D_x(csc x)$ = -csc x cot x.",
               "ar": "كل دالة تبدأ بـ co مشتقتها سالبة: cos ← -sin، و cot ← -csc²، و csc ← -csc·cot."
             }
           ],
@@ -261,8 +261,8 @@
         {
           "type": "example",
           "title": "Deriving D_x(sec x) and D_x(tan x) by the Quotient Rule (Ex. 5, 7; Exer. 5, 7)",
-          "text": "1) Exercise 5 — Prove D_x(sec x) = sec x · tan x:\nD_x(sec x) = D_x(1 / cos x) = [cos x · D_x(1) - 1 · D_x(cos x)] / cos²x\n           = [0 - (-sin x)] / cos²x = (1 / cos x) · (sin x / cos x) = sec x · tan x.\n\n2) Exercise 7 — Prove D_x(tan x) = sec²x:\nD_x(tan x) = D_x(sin x / cos x) = [cos x · cos x - sin x · (-sin x)] / cos²x\n           = (cos²x + sin²x) / cos²x = 1 / cos²x = sec²x.",
-          "ar": "1) تمرين 5: D_x(sec x) = D_x(1/cos x) = sin x / cos²x = sec x · tan x.\n2) تمرين 7: D_x(tan x) = D_x(sin x / cos x) = (cos²x + sin²x)/cos²x = 1/cos²x = sec²x.",
+          "text": "1) Exercise 5 — Prove $D_x(sec x)$ = sec x · tan x:\n$D_x(sec x)$ = $D_x(1 / cos x)$ = [cos x · $D_x(1)$ - 1 · $D_x(cos x)$] / cos²x\n           = [0 - (-sin x)] / cos²x = (1 / cos x) · (sin x / cos x) = sec x · tan x.\n\n2) Exercise 7 — Prove $D_x(tan x)$ = sec²x:\n$D_x(tan x)$ = $D_x(sin x / cos x)$ = [cos x · cos x - sin x · (-sin x)] / cos²x\n           = (cos²x + sin²x) / cos²x = 1 / cos²x = sec²x.",
+          "ar": "1) تمرين 5: $D_x(sec x)$ = $D_x(1/cos x)$ = sin x / cos²x = sec x · tan x.\n2) تمرين 7: $D_x(tan x)$ = $D_x(sin x / cos x)$ = (cos²x + sin²x)/cos²x = 1/cos²x = sec²x.",
           "src": {
             "file": "calculus1-f03",
             "page": "112-113"
@@ -273,23 +273,23 @@
         {
           "id": "l14-s2-c1",
           "type": "mcq",
-          "q": "What is the correct derivative D_x(sec x) (Exercise 5)?",
-          "qAr": "ما المشتقة الصحيحة لـ D_x(sec x) (تمرين 5)؟",
+          "q": "What is the correct derivative $D_x(sec x)$ (Exercise 5)?",
+          "qAr": "ما المشتقة الصحيحة لـ $D_x(sec x)$ (تمرين 5)؟",
           "options": [
             "sec x · tan x",
             "-sec x · tan x",
-            "sec²x",
+            "$sec²x$",
             "-csc x · cot x"
           ],
           "optionsAr": [
             "sec x · tan x",
             "-sec x · tan x",
-            "sec²x",
+            "$sec²x$",
             "-csc x · cot x"
           ],
           "answer": 0,
-          "explain": "D_x(1/cos x) = sin x / cos²x = sec x · tan x.",
-          "explainAr": "D_x(1/cos x) = sin x / cos²x = sec x · tan x.",
+          "explain": "$D_x(1/cos x) = sin x / cos²x = sec x · tan x.$",
+          "explainAr": "$D_x(1/cos x) = sin x / cos²x = sec x · tan x.$",
           "whyWrong": {
             "1": "sec x does not start with 'co-', so its derivative is positive.",
             "2": "sec²x is the derivative of tan x, not sec x.",
@@ -306,7 +306,7 @@
           "q": "The derivatives of cos x, cot x, and csc x all carry a negative sign.",
           "qAr": "مشتقات cos x و cot x و csc x تحمل جميعها إشارة سالبة.",
           "answer": true,
-          "explain": "True; D_x(cos x) = -sin x, D_x(cot x) = -csc²x, and D_x(csc x) = -csc x cot x.",
+          "explain": "True; $D_x(cos x)$ = -sin x, $D_x(cot x)$ = -csc²x, and $D_x(csc x)$ = -csc x cot x.",
           "explainAr": "صحيح؛ جميع الدوال المثلثية التي تبدأ بـ co مشتقاتها سالبة.",
           "whyWrong": "All three co-functions have negative derivatives.",
           "src": {
@@ -333,8 +333,8 @@
         {
           "type": "example",
           "title": "Required Combined Trig Exercises (Ex. 3–4, 6, 8; Exer. 9, 11, 13, 15, 17)",
-          "text": "1) Exercise 9 — Find D_x[ (sin x + cos x) / cos x ]:\nShortcut: (sin x + cos x)/cos x = tan x + 1, so D_x(tan x + 1) = sec²x. (Quotient Rule gives the same result: (cos²x + sin²x)/cos²x = sec²x.)\n\n2) Exercise 11 — Find D_x(sin x · cos x):\n= sin x · (-sin x) + cos x · (cos x) = cos²x - sin²x.\n\n3) Exercise 13 — Find D_x(sin x / x):\n= [x · D_x(sin x) - sin x · D_x(x)] / x² = (x cos x - sin x) / x².\n\n4) Exercise 15 — Find D_x(x² cos x):\n= x² · (-sin x) + cos x · (2x) = -x² sin x + 2x cos x.\n\n5) Exercise 17 — Find D_x(tan²x) using the Product Rule:\nWrite tan²x = (tan x)(tan x):\nD_x(tan²x) = tan x · sec²x + tan x · sec²x = 2 tan x sec²x.",
-          "ar": "1) تمرين 9: بتبسيط (sin x + cos x)/cos x = tan x + 1 نجد المشتقة sec²x.\n2) تمرين 11: D_x(sin x cos x) = cos²x - sin²x.\n3) تمرين 13: D_x(sin x / x) = (x cos x - sin x)/x².\n4) تمرين 15: D_x(x² cos x) = -x² sin x + 2x cos x.\n5) تمرين 17: بكتابة tan²x = tan x · tan x نجد D_x(tan²x) = 2 tan x sec²x.",
+          "text": "1) Exercise 9 — Find $D_x[ (sin x + cos x)$ / cos x ]:\nShortcut: (sin x + cos x)/cos x = tan x + 1, so $D_x(tan x + 1)$ = sec²x. (Quotient Rule gives the same result: (cos²x + sin²x)/cos²x = sec²x.)\n\n2) Exercise 11 — Find $D_x(sin x · cos x)$:\n= sin x · (-sin x) + cos x · (cos x) = cos²x - sin²x.\n\n3) Exercise 13 — Find $D_x(sin x / x)$:\n= [x · $D_x(sin x)$ - sin x · $D_x(x)$] / x² = (x cos x - sin x) / x².\n\n4) Exercise 15 — Find $D_x(x² cos x)$:\n= x² · (-sin x) + cos x · (2x) = -x² sin x + 2x cos x.\n\n5) Exercise 17 — Find $D_x(tan²x)$ using the Product Rule:\nWrite tan²x = (tan x)(tan x):\n$D_x(tan²x)$ = tan x · sec²x + tan x · sec²x = 2 tan x sec²x.",
+          "ar": "1) تمرين 9: بتبسيط (sin x + cos x)/cos x = tan x + 1 نجد المشتقة sec²x.\n2) تمرين 11: $D_x(sin x cos x)$ = cos²x - sin²x.\n3) تمرين 13: $D_x(sin x / x)$ = (x cos x - sin x)/x².\n4) تمرين 15: $D_x(x² cos x)$ = -x² sin x + 2x cos x.\n5) تمرين 17: بكتابة tan²x = tan x · tan x نجد $D_x(tan²x)$ = 2 tan x sec²x.",
           "src": {
             "file": "calculus1-f03",
             "page": "113-114"
@@ -345,25 +345,25 @@
         {
           "id": "l14-s3-c1",
           "type": "mcq",
-          "q": "Find D_x(x² cos x) (Exercise 15):",
-          "qAr": "أوجد D_x(x² cos x) (تمرين 15):",
+          "q": "Find $D_x(x² cos x)$ (Exercise 15):",
+          "qAr": "أوجد $D_x(x² cos x)$ (تمرين 15):",
           "options": [
-            "-x² sin x + 2x cos x",
-            "x² sin x + 2x cos x",
+            "$-x² sin x + 2x cos x$",
+            "$x² sin x + 2x cos x$",
             "-2x sin x",
-            "-x² sin x - 2x cos x"
+            "$-x² sin x - 2x cos x$"
           ],
           "optionsAr": [
-            "-x² sin x + 2x cos x",
-            "x² sin x + 2x cos x",
+            "$-x² sin x + 2x cos x$",
+            "$x² sin x + 2x cos x$",
             "-2x sin x",
-            "-x² sin x - 2x cos x"
+            "$-x² sin x - 2x cos x$"
           ],
           "answer": 0,
           "explain": "By the Product Rule: x²(-sin x) + (2x)(cos x) = -x² sin x + 2x cos x.",
           "explainAr": "بقاعدة الضرب: x²(-sin x) + 2x cos x = -x² sin x + 2x cos x.",
           "whyWrong": {
-            "1": "D_x(cos x) = -sin x, not +sin x.",
+            "1": "$D_x(cos x)$ = -sin x, not +sin x.",
             "2": "Incorrectly multiplied the two derivatives (2x)(-sin x).",
             "3": "The second term is +2x cos x."
           },
@@ -375,26 +375,26 @@
         {
           "id": "l14-s3-c2",
           "type": "mcq",
-          "q": "Find D_x(tan²x) (Exercise 17):",
-          "qAr": "أوجد D_x(tan²x) (تمرين 17):",
+          "q": "Find $D_x(tan²x)$ (Exercise 17):",
+          "qAr": "أوجد $D_x(tan²x)$ (تمرين 17):",
           "options": [
-            "2 tan x sec²x",
-            "sec⁴x",
+            "$2 tan x sec²x$",
+            "$sec⁴x$",
             "2 tan x",
-            "2 sec²x"
+            "$2 sec²x$"
           ],
           "optionsAr": [
-            "2 tan x sec²x",
-            "sec⁴x",
+            "$2 tan x sec²x$",
+            "$sec⁴x$",
             "2 tan x",
-            "2 sec²x"
+            "$2 sec²x$"
           ],
           "answer": 0,
           "explain": "Writing tan²x = tan x · tan x and using the Product Rule gives tan x sec²x + tan x sec²x = 2 tan x sec²x.",
           "explainAr": "بكتابة tan²x = tan x · tan x وتطبيق قاعدة الضرب نحصل على 2 tan x sec²x.",
           "whyWrong": {
             "1": "Do not square the derivative sec²x.",
-            "2": "Forgot to multiply by D_x(tan x) = sec²x.",
+            "2": "Forgot to multiply by $D_x(tan x)$ = sec²x.",
             "3": "Missing the factor tan x."
           },
           "src": {
@@ -409,15 +409,15 @@
     {
       "type": "list",
       "items": [
-        "D_x(sin x) = cos x, D_x(cos x) = -sin x, D_x(tan x) = sec²x, D_x(cot x) = -csc²x, D_x(sec x) = sec x tan x, D_x(csc x) = -csc x cot x.",
+        "$D_x(sin x)$ = cos x, $D_x(cos x)$ = -sin x, $D_x(tan x)$ = sec²x, $D_x(cot x)$ = -csc²x, $D_x(sec x)$ = sec x tan x, $D_x(csc x)$ = -csc x cot x.",
         "All three 'co-' functions (cos, cot, csc) have negative derivatives.",
-        "Watch out for the typo in Formula Summary p. 3: D_x[sec(u)] = sec(u)tan(u)u' (u' appears ONCE, not twice).",
+        "Watch out for the typo in Formula Summary p. 3: $D_x[sec(u)$] = sec(u)tan(u)u' (u' appears ONCE, not twice).",
         "Simplify with identities (such as sin²x + cos²x = 1 or (sin x + cos x)/cos x = tan x + 1) whenever possible before differentiating."
       ],
       "itemsAr": [
         "مشتقات الدوال المثلثية الست: sin→cos، cos→-sin، tan→sec²، cot→-csc²، sec→sec·tan، csc→-csc·cot.",
         "جميع الدوال التي تبدأ بـ co مشتقاتها سالبة.",
-        "انتبه للخطأ المطبعي في ملخص القوانين ص 3: الصحيح D_x[sec(u)] = sec(u)tan(u)u' (مرة واحدة لـ u').",
+        "انتبه للخطأ المطبعي في ملخص القوانين ص 3: الصحيح $D_x[sec(u)$] = sec(u)tan(u)u' (مرة واحدة لـ u').",
         "بسّط باستخدام المتطابقات المثلثية قبل الاشتقاق كلما أمكن ذلك."
       ],
       "src": [
@@ -435,7 +435,7 @@
   "glossary": [
     {
       "term": "Derivative of Sine",
-      "def": "D_x(sin x) = cos x (for x in radians).",
+      "def": "$D_x(sin x)$ = cos x (for x in radians).",
       "ar": "مشتقة الجيب",
       "src": {
         "file": "calculus1-f03",
@@ -444,7 +444,7 @@
     },
     {
       "term": "Derivative of Cosine",
-      "def": "D_x(cos x) = -sin x (for x in radians).",
+      "def": "$D_x(cos x)$ = -sin x (for x in radians).",
       "ar": "مشتقة جيب التمام",
       "src": {
         "file": "calculus1-f03",
@@ -453,7 +453,7 @@
     },
     {
       "term": "Derivative of Tangent",
-      "def": "D_x(tan x) = sec²x, derived via the Quotient Rule on sin x / cos x.",
+      "def": "$D_x(tan x)$ = sec²x, derived via the Quotient Rule on sin x / cos x.",
       "ar": "مشتقة الظل",
       "src": {
         "file": "calculus1-f03",
@@ -462,7 +462,7 @@
     },
     {
       "term": "Derivative of Cotangent",
-      "def": "D_x(cot x) = -csc²x, derived via the Quotient Rule on cos x / sin x.",
+      "def": "$D_x(cot x)$ = -csc²x, derived via the Quotient Rule on cos x / sin x.",
       "ar": "مشتقة ظل التمام",
       "src": {
         "file": "calculus1-f03",
@@ -471,7 +471,7 @@
     },
     {
       "term": "Derivative of Secant",
-      "def": "D_x(sec x) = sec x · tan x (note: with Chain Rule, D_x[sec(u)] = sec(u)tan(u)u').",
+      "def": "$D_x(sec x)$ = sec x · tan x (note: with Chain Rule, $D_x[sec(u)$] = sec(u)tan(u)u').",
       "ar": "مشتقة القاطع",
       "src": {
         "file": "calculus1-f03",
@@ -480,7 +480,7 @@
     },
     {
       "term": "Derivative of Cosecant",
-      "def": "D_x(csc x) = -csc x · cot x.",
+      "def": "$D_x(csc x) = -csc x · cot x.$",
       "ar": "مشتقة قاطع التمام",
       "src": {
         "file": "calculus1-f03",
@@ -498,7 +498,7 @@
       }
     },
     {
-      "text": "Co-functions (cos, cot, csc) → MINUS sign; non-co functions (sin, tan, sec) → PLUS sign.",
+      "text": "$Co-functions (cos, cot, csc) → MINUS sign; non-co functions (sin, tan, sec) → PLUS sign.$",
       "ar": "الدوال المبدوءة بـ co (cos, cot, csc) ← إشارة سالبة؛ والبقية (sin, tan, sec) ← إشارة موجبة.",
       "src": {
         "file": "calculus1-f06",
@@ -506,7 +506,7 @@
       }
     },
     {
-      "text": "Do NOT repeat u' in D_x[sec(u)]: the correct formula is sec(u)·tan(u)·u' (fixing Formula Summary p. 3).",
+      "text": "Do NOT repeat u' in $D_x[sec(u)$]: the correct formula is sec(u)·tan(u)·u' (fixing Formula Summary p. 3).",
       "ar": "لا تكرر u' في مشتقة sec(u): الصيغة الصحيحة هي sec(u)·tan(u)·u' (تصحيحاً لملخص القوانين ص 3).",
       "src": {
         "file": "calculus1-f04",
@@ -529,23 +529,23 @@
       "difficulty": 1,
       "skill": "recall",
       "origin": "exam",
-      "q": "What is D_x(tan x) (Exercise 7)?",
-      "qAr": "ما قيمة D_x(tan x) (تمرين 7)؟",
+      "q": "What is $D_x(tan x)$ (Exercise 7)?",
+      "qAr": "ما قيمة $D_x(tan x)$ (تمرين 7)؟",
       "options": [
-        "sec²x",
-        "-csc²x",
+        "$sec²x$",
+        "$-csc²x$",
         "sec x tan x",
-        "cos²x"
+        "$cos²x$"
       ],
       "optionsAr": [
-        "sec²x",
-        "-csc²x",
+        "$sec²x$",
+        "$-csc²x$",
         "sec x tan x",
-        "cos²x"
+        "$cos²x$"
       ],
       "answer": 0,
-      "explain": "D_x(sin x / cos x) = (cos²x + sin²x)/cos²x = 1/cos²x = sec²x.",
-      "explainAr": "D_x(tan x) = 1/cos²x = sec²x.",
+      "explain": "$D_x(sin x / cos x) = (cos²x + sin²x)/cos²x = 1/cos²x = sec²x.$",
+      "explainAr": "$D_x(tan x) = 1/cos²x = sec²x.$",
       "whyWrong": {
         "1": "-csc²x is the derivative of cot x.",
         "2": "sec x tan x is the derivative of sec x.",
@@ -568,18 +568,18 @@
       "difficulty": 2,
       "skill": "applied",
       "origin": "exam",
-      "q": "Find D_x[(sin x + cos x) / cos x] (Exercise 9):",
-      "qAr": "أوجد D_x[(sin x + cos x) / cos x] (تمرين 9):",
+      "q": "Find $D_x[(sin x + cos x)$ / cos x] (Exercise 9):",
+      "qAr": "أوجد $D_x[(sin x + cos x)$ / cos x] (تمرين 9):",
       "options": [
-        "sec²x",
-        "sec²x + 1",
-        "-csc²x",
+        "$sec²x$",
+        "$sec²x + 1$",
+        "$-csc²x$",
         "1"
       ],
       "optionsAr": [
-        "sec²x",
-        "sec²x + 1",
-        "-csc²x",
+        "$sec²x$",
+        "$sec²x + 1$",
+        "$-csc²x$",
         "1"
       ],
       "answer": 0,
@@ -600,17 +600,17 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Find D_x(sin x · cos x) (Exercise 11):",
-      "qAr": "أوجد D_x(sin x · cos x) (تمرين 11):",
+      "q": "Find $D_x(sin x · cos x)$ (Exercise 11):",
+      "qAr": "أوجد $D_x(sin x · cos x)$ (تمرين 11):",
       "options": [
-        "cos²x - sin²x",
-        "cos²x + sin²x",
+        "$cos²x - sin²x$",
+        "$cos²x + sin²x$",
         "-cos x sin x",
         "2 sin x cos x"
       ],
       "optionsAr": [
-        "cos²x - sin²x",
-        "cos²x + sin²x",
+        "$cos²x - sin²x$",
+        "$cos²x + sin²x$",
         "-cos x sin x",
         "2 sin x cos x"
       ],
@@ -618,9 +618,9 @@
       "explain": "Product Rule: sin x(-sin x) + cos x(cos x) = cos²x - sin²x (which also equals cos 2x).",
       "explainAr": "بقاعدة الضرب: sin x(-sin x) + cos x(cos x) = cos²x - sin²x.",
       "whyWrong": {
-        "1": "D_x(cos x) = -sin x produces a minus sign.",
+        "1": "$D_x(cos x) = -sin x produces a minus sign.$",
         "2": "That is f' · g', not the Product Rule.",
-        "3": "2 sin x cos x is D_x(sin²x), not D_x(sin x cos x)."
+        "3": "2 sin x cos x is $D_x(sin²x)$, not $D_x(sin x cos x)$."
       },
       "src": {
         "file": "calculus1-f03",
@@ -633,18 +633,18 @@
       "difficulty": 2,
       "skill": "applied",
       "origin": "exam",
-      "q": "Find D_x(sin x / x) (Exercise 13):",
-      "qAr": "أوجد D_x(sin x / x) (تمرين 13):",
+      "q": "Find $D_x(sin x / x)$ (Exercise 13):",
+      "qAr": "أوجد $D_x(sin x / x)$ (تمرين 13):",
       "options": [
-        "(x cos x - sin x) / x²",
-        "(x cos x + sin x) / x²",
-        "(sin x - x cos x) / x²",
+        "$(x cos x - sin x) / x²$",
+        "$(x cos x + sin x) / x²$",
+        "$(sin x - x cos x) / x²$",
         "cos x"
       ],
       "optionsAr": [
-        "(x cos x - sin x) / x²",
-        "(x cos x + sin x) / x²",
-        "(sin x - x cos x) / x²",
+        "$(x cos x - sin x) / x²$",
+        "$(x cos x + sin x) / x²$",
+        "$(sin x - x cos x) / x²$",
         "cos x"
       ],
       "answer": 0,
@@ -666,22 +666,22 @@
       "difficulty": 2,
       "skill": "recall",
       "origin": "exam",
-      "q": "Which formula correctly fixes the typo in Formula Summary p. 3 for D_x[sec(u)]?",
-      "qAr": "أي صيغة تصحّح الخطأ المطبعي في ملخص لبعض القوانين ص 3 لمشتقة D_x[sec(u)]؟",
+      "q": "Which formula correctly fixes the typo in Formula Summary p. 3 for $D_x[sec(u)$]?",
+      "qAr": "أي صيغة تصحّح الخطأ المطبعي في ملخص لبعض القوانين ص 3 لمشتقة $D_x[sec(u)$]؟",
       "options": [
         "sec(u) · tan(u) · u'",
         "sec(u) · tan(u) · u' · u'",
         "-sec(u) · tan(u) · u'",
-        "sec²(u) · u'"
+        "$sec²(u) · u'$"
       ],
       "optionsAr": [
         "sec(u) · tan(u) · u'",
         "sec(u) · tan(u) · u' · u'",
         "-sec(u) · tan(u) · u'",
-        "sec²(u) · u'"
+        "$sec²(u) · u'$"
       ],
       "answer": 0,
-      "explain": "By the Chain Rule, u' is multiplied once: D_x[sec(u)] = sec(u)·tan(u)·u'.",
+      "explain": "By the Chain Rule, u' is multiplied once: $D_x[sec(u)$] = sec(u)·tan(u)·u'.",
       "explainAr": "حسب قاعدة السلسلة نضرب في u' مرة واحدة فقط: sec(u)·tan(u)·u'.",
       "whyWrong": {
         "1": "Repeating u' twice is the documented typo in Formula Summary p. 3.",
@@ -708,11 +708,11 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "D_x(cot x) = -csc²x.",
-      "qAr": "مشتقة D_x(cot x) تساوي -csc²x.",
+      "q": "$D_x(cot x) = -csc²x.$",
+      "qAr": "مشتقة $D_x(cot x)$ تساوي -csc²x.",
       "answer": true,
-      "explain": "True; D_x(cos x / sin x) = -(sin²x + cos²x)/sin²x = -1/sin²x = -csc²x.",
-      "explainAr": "صحيح؛ D_x(cot x) = -csc²x.",
+      "explain": "True; $D_x(cos x / sin x)$ = -(sin²x + cos²x)/sin²x = -1/sin²x = -csc²x.",
+      "explainAr": "صحيح؛ $D_x(cot x)$ = -csc²x.",
       "whyWrong": "Both the minus sign and csc²x are correct.",
       "src": {
         "file": "calculus1-f03",
@@ -727,9 +727,9 @@
       "q": "The slope of the tangent line to y = cos x at x = 1 is +sin(1).",
       "qAr": "ميل المماس للمنحنى y = cos x عند x = 1 يساوي +sin(1).",
       "answer": false,
-      "explain": "False; since D_x(cos x) = -sin x, the slope at x = 1 is -sin(1) ≈ -0.8415 (Exercise 19).",
-      "explainAr": "خطأ؛ لأن D_x(cos x) = -sin x فإن الميل عند x = 1 هو -sin(1) ≈ -0.8415.",
-      "whyWrong": "Remember the minus sign in D_x(cos x) = -sin x.",
+      "explain": "False; since $D_x(cos x)$ = -sin x, the slope at x = 1 is -sin(1) ≈ -0.8415 (Exercise 19).",
+      "explainAr": "خطأ؛ لأن $D_x(cos x)$ = -sin x فإن الميل عند x = 1 هو -sin(1) ≈ -0.8415.",
+      "whyWrong": "Remember the minus sign in $D_x(cos x)$ = -sin x.",
       "src": {
         "file": "calculus1-f03",
         "page": 114
@@ -740,16 +740,16 @@
       "type": "fill",
       "difficulty": 1,
       "skill": "recall",
-      "q": "D_x(csc x) = ____.",
-      "qAr": "مشتقة D_x(csc x) = ____.",
+      "q": "$D_x(csc x) = ____.$",
+      "qAr": "مشتقة $D_x(csc x)$ = ____.",
       "answers": [
         "-csc x cot x",
         "-csc(x)cot(x)",
         "-csc x * cot x",
         "-csc x · cot x"
       ],
-      "explain": "By the Quotient Rule on 1/sin x, D_x(csc x) = -cos x / sin²x = -csc x cot x.",
-      "explainAr": "بقاعدة القسمة على 1/sin x نجد D_x(csc x) = -csc x cot x.",
+      "explain": "By the Quotient Rule on 1/sin x, $D_x(csc x)$ = -cos x / sin²x = -csc x cot x.",
+      "explainAr": "بقاعدة القسمة على 1/sin x نجد $D_x(csc x)$ = -csc x cot x.",
       "src": {
         "file": "calculus1-f03",
         "page": 113
@@ -760,14 +760,14 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "recall",
-      "q": "The proof of D_x(sin x) = cos x uses the two limits lim(h→0) (cos h - 1)/h = 0 and lim(h→0) (sin h)/h = ____.",
-      "qAr": "يعتمد إثبات D_x(sin x) = cos x على النهايتين lim(h→0) (cos h - 1)/h = 0 و lim(h→0) (sin h)/h = ____.",
+      "q": "The proof of $D_x(sin x)$ = cos x uses the two limits $lim(h→0) (cos h - 1)/h = 0 and lim(h→0) (sin h)/h =$ ____.",
+      "qAr": "يعتمد إثبات $D_x(sin x)$ = cos x على النهايتين $lim(h→0) (cos h - 1)/h = 0$ و $lim(h→0) (sin h)/h =$ ____.",
       "answers": [
         "1",
         "one"
       ],
-      "explain": "From Concepts Review #2 (p. 112), lim(h→0) (sin h)/h = 1.",
-      "explainAr": "النهاية الأساسية lim(h→0) (sin h)/h تساوي 1.",
+      "explain": "From Concepts Review #2 (p. 112), $lim(h→0) (sin h)/h = 1$.",
+      "explainAr": "النهاية الأساسية $lim(h→0) (sin h)/h$ تساوي 1.",
       "src": {
         "file": "calculus1-f03",
         "page": 112
@@ -791,11 +791,11 @@
         },
         {
           "left": "tan x",
-          "right": "sec²x"
+          "right": "$sec²x$"
         },
         {
           "left": "cot x",
-          "right": "-csc²x"
+          "right": "$-csc²x$"
         },
         {
           "left": "sec x",
@@ -818,13 +818,13 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Arrange the steps to prove D_x(tan x) = sec²x (Exercise 7):",
-      "qAr": "رتّب خطوات إثبات أن D_x(tan x) = sec²x (تمرين 7):",
+      "q": "Arrange the steps to prove $D_x(tan x)$ = sec²x (Exercise 7):",
+      "qAr": "رتّب خطوات إثبات أن $D_x(tan x)$ = sec²x (تمرين 7):",
       "items": [
         "Rewrite tan x as sin x / cos x",
-        "Apply the Quotient Rule: [cos x · D_x(sin x) - sin x · D_x(cos x)] / cos²x",
+        "Apply the Quotient Rule: [cos x · $D_x(sin x)$ - sin x · $D_x(cos x)$] / cos²x",
         "Simplify the numerator to cos²x + sin²x = 1",
-        "Rewrite 1 / cos²x as sec²x"
+        "$Rewrite 1 / cos²x as sec²x$"
       ],
       "explain": "Combining the Quotient Rule with the Pythagorean identity cos²x + sin²x = 1 yields sec²x.",
       "explainAr": "بتطبيق قاعدة القسمة ثم المتطابقة cos²x + sin²x = 1 نحصل على 1/cos²x = sec²x.",

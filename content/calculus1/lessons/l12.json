@@ -85,7 +85,7 @@
               "ar": "أخرج h عاملاً مشتركاً من البسط (أو وحّد المقامات/اضرب بالمرافق) واختصر h مع المقام."
             },
             {
-              "label": "4. Take lim(h→0)",
+              "label": "$4. Take lim(h→0)$",
               "detail": "Substitute h = 0 into the simplified expression to obtain f'(x).",
               "ar": "عوّض h = 0 في المقدار المبسط للحصول على المشتقة f'(x)."
             }
@@ -98,8 +98,8 @@
         {
           "type": "example",
           "title": "Worked Syllabus Examples & Exercises on Polynomials (Ex. 1–2; Exer. 1, 3, 5, 7, 11)",
-          "text": "1) Exercise 1 — Let f(x) = x². Find f'(1):\nf'(1) = lim(h→0) [(1 + h)² - 1²] / h = lim(h→0) (2h + h²) / h = lim(h→0) (2 + h) = 2.\n\n2) Exercise 3 — Let f(x) = x² - x. Find f'(3):\nf'(3) = lim(h→0) [((3 + h)² - (3 + h)) - (3² - 3)] / h = lim(h→0) (5h + h²) / h = lim(h→0) (5 + h) = 5.\n\n3) Exercise 5 — Let s(x) = 2x + 1. Find s'(x):\ns'(x) = lim(h→0) [[2(x + h) + 1] - (2x + 1)] / h = lim(h→0) (2h / h) = 2.\n\n4) Exercise 7 — Let r(x) = 3x² + 4. Find r'(x):\nr'(x) = lim(h→0) [[3(x + h)² + 4] - (3x² + 4)] / h = lim(h→0) (6xh + 3h²) / h = lim(h→0) (6x + 3h) = 6x.\n\n5) Exercise 11 — Let f(x) = x³ + 2x² + 1. Find f'(x):\nf'(x) = lim(h→0) [(x + h)³ + 2(x + h)² + 1 - (x³ + 2x² + 1)] / h\n      = lim(h→0) (3x²h + 3xh² + h³ + 4xh + 2h²) / h\n      = lim(h→0) (3x² + 3xh + h² + 4x + 2h) = 3x² + 4x.",
-          "ar": "1) تمرين 1: لـ f(x) = x²، نجد f'(1) = lim(h→0) (2h + h²)/h = 2.\n2) تمرين 3: لـ f(x) = x² - x، نجد f'(3) = lim(h→0) (5h + h²)/h = 5.\n3) تمرين 5: لـ s(x) = 2x + 1، نجد s'(x) = lim(h→0) 2h/h = 2.\n4) تمرين 7: لـ r(x) = 3x² + 4، نجد r'(x) = lim(h→0) (6x + 3h) = 6x.\n5) تمرين 11: لـ f(x) = x³ + 2x² + 1، نجد f'(x) = 3x² + 4x.",
+          "text": "1) Exercise 1 — Let f(x) = x². Find f'(1):\nf'(1) = $lim(h→0) [(1 + h)$² - 1²] / h = $lim(h→0) (2h + h$²) / h = $lim(h→0) (2 + h) = 2$.\n\n2) Exercise 3 — Let f(x) = x² - x. Find f'(3):\nf'(3) = $lim(h→0) [((3 + h)$² - (3 + h)) - (3² - 3)] / h = $lim(h→0) (5h + h$²) / h = $lim(h→0) (5 + h) = 5$.\n\n3) Exercise 5 — Let s(x) = 2x + 1. Find s'(x):\ns'(x) = $lim(h→0) [[2(x + h) + 1] - (2x + 1)] / h = lim(h→0) (2h / h) = 2$.\n\n4) Exercise 7 — Let r(x) = 3x² + 4. Find r'(x):\nr'(x) = $lim(h→0) [[3(x + h)$² + 4] - (3x² + 4)] / h = $lim(h→0) (6xh + 3h$²) / h = $lim(h→0) (6x + 3h) = 6x$.\n\n5) Exercise 11 — Let f(x) = x³ + 2x² + 1. Find f'(x):\nf'(x) = $lim(h→0) [(x + h)$³ + 2(x + h)² + 1 - (x³ + 2x² + 1)] / h\n      = $lim(h→0) (3x$²h + 3xh² + h³ + 4xh + 2h²) / h\n      = $lim(h→0) (3x$² + 3xh + h² + 4x + 2h) = 3x² + 4x.",
+          "ar": "1) تمرين 1: لـ f(x) = x²، نجد f'(1) = $lim(h→0) (2h + h$²)/h = 2.\n2) تمرين 3: لـ f(x) = x² - x، نجد f'(3) = $lim(h→0) (5h + h$²)/h = 5.\n3) تمرين 5: لـ s(x) = 2x + 1، نجد s'(x) = $lim(h→0) 2h/h = 2$.\n4) تمرين 7: لـ r(x) = 3x² + 4، نجد r'(x) = $lim(h→0) (6x + 3h) = 6x$.\n5) تمرين 11: لـ f(x) = x³ + 2x² + 1، نجد f'(x) = 3x² + 4x.",
           "src": {
             "file": "calculus1-f03",
             "page": "99-100"
@@ -125,8 +125,8 @@
             "4"
           ],
           "answer": 0,
-          "explain": "f'(3) = lim(h→0) [(9 + 6h + h² - 3 - h) - 6]/h = lim(h→0) (5 + h) = 5.",
-          "explainAr": "f'(3) = lim(h→0) (5h + h²)/h = lim(h→0) (5 + h) = 5.",
+          "explain": "$f'(3) = lim(h→0) [(9 + 6h + h² - 3 - h) - 6]/h = lim(h→0) (5 + h) = 5.$",
+          "explainAr": "$f'(3) = lim(h→0) (5h + h²)/h = lim(h→0) (5 + h) = 5.$",
           "whyWrong": {
             "1": "6 is f(3) = 3² - 3, not f'(3).",
             "2": "3 is the x-value where the derivative is evaluated.",
@@ -146,8 +146,8 @@
             "6x",
             "6*x"
           ],
-          "explain": "lim(h→0) [3(x+h)² + 4 - (3x² + 4)]/h = lim(h→0) (6x + 3h) = 6x.",
-          "explainAr": "lim(h→0) (6xh + 3h²)/h = lim(h→0) (6x + 3h) = 6x.",
+          "explain": "$lim(h→0) [3(x+h)² + 4 - (3x² + 4)]/h = lim(h→0) (6x + 3h) = 6x.$",
+          "explainAr": "$lim(h→0) (6xh + 3h²)/h = lim(h→0) (6x + 3h) = 6x.$",
           "src": {
             "file": "calculus1-f03",
             "page": 100
@@ -172,8 +172,8 @@
         {
           "type": "example",
           "title": "Rational & Radical Derivatives by Definition (Ex. 3–4; Exer. 13, 19)",
-          "text": "1) Exercise 13 — Find h'(x) for h(x) = 2 / x:\nh'(x) = lim(h→0) [2/(x + h) - 2/x] · (1/h)\n      = lim(h→0) [(2x - 2(x + h)) / (x(x + h))] · (1/h)\n      = lim(h→0) [-2h / (h · x(x + h))]\n      = lim(h→0) -2 / [x(x + h)] = -2 / x².\n\n2) Exercise 19 — Find g'(x) for g(x) = √(3x):\ng'(x) = lim(h→0) [√(3(x + h)) - √(3x)] / h\nMultiply by the conjugate [√(3x + 3h) + √(3x)] / [√(3x + 3h) + √(3x)]:\n      = lim(h→0) [(3x + 3h) - 3x] / [h (√(3x + 3h) + √(3x))]\n      = lim(h→0) 3 / [√(3x + 3h) + √(3x)] = 3 / (2√(3x)).",
-          "ar": "1) تمرين 13: للدالة h(x) = 2/x، نُوحّد المقامات فنجد h'(x) = lim(h→0) -2/[x(x + h)] = -2/x².\n2) تمرين 19: للدالة g(x) = √(3x)، نضرب في المرافق [√(3x + 3h) + √(3x)] فنجد g'(x) = 3 / (2√(3x)).",
+          "text": "1) Exercise 13 — Find h'(x) for h(x) = 2 / x:\nh'(x) = $lim(h→0) [2/(x + h) - 2/x] · (1/h)\n      = lim(h→0) [(2x - 2(x + h)) / (x(x + h))] · (1/h)\n      = lim(h→0) [-2h / (h · x(x + h))]\n      = lim(h→0) -2 / [x(x + h)] = -2 / x$².\n\n2) Exercise 19 — Find g'(x) for g(x) = $√(3x)$:\ng'(x) = $lim(h→0) [$√(3(x + h)$) - $√(3x)$] / h\nMultiply by the conjugate [$√(3x + 3h)$ + $√(3x)$] / [$√(3x + 3h)$ + $√(3x)$]$:\n      = $lim(h→0) [(3x + 3h) - 3x] / [h ($√(3x + 3h)$ + $√(3x)$)]\n      = lim(h→0) 3 / [$√(3x + 3h)$ + $√(3x)$] = 3 / (2$√(3x)$)$.",
+          "ar": "1) تمرين 13: للدالة h(x) = 2/x، نُوحّد المقامات فنجد h'(x) = $lim(h→0) -2/[x(x + h)] = -2/x$².\n2) تمرين 19: للدالة g(x) = $√(3x)$، نضرب في المرافق [$√(3x + 3h)$ + $√(3x)$] فنجد g'(x) = 3 / (2$√(3x)$).",
           "src": {
             "file": "calculus1-f03",
             "page": "100-101"
@@ -183,8 +183,8 @@
           "type": "note",
           "variant": "tip",
           "title": "Algebraic Strategy Checklist",
-          "text": "Polynomials → expand (x + h)ⁿ and cancel constant terms.\nRational functions → combine over a common denominator before dividing by h.\nSquare roots → multiply top and bottom by the conjugate (√A + √B) so (√A - √B)(√A + √B) = A - B.",
-          "ar": "كثيرات الحدود ← فك (x + h)ⁿ واختصر الحدود الثابتة.\nالدوال الكسرية ← وحّد المقامات قبل القسمة على h.\nالجذور التربيعية ← اضرب البسط والمقام في المرافق (√A + √B) فيتحول البسط إلى A - B.",
+          "text": "Polynomials → expand (x + h)ⁿ and cancel constant terms.\nRational functions → combine over a common denominator before dividing by h.\nSquare roots → multiply top and bottom by the conjugate ($√A$ + $√B$) so ($√A$ - $√B$)($√A$ + $√B$) = A - B.",
+          "ar": "كثيرات الحدود ← فك (x + h)ⁿ واختصر الحدود الثابتة.\nالدوال الكسرية ← وحّد المقامات قبل القسمة على h.\nالجذور التربيعية ← اضرب البسط والمقام في المرافق ($√A$ + $√B$) فيتحول البسط إلى A - B.",
           "src": {
             "file": "calculus1-f03",
             "page": "100-101"
@@ -198,15 +198,15 @@
           "q": "What is h'(x) for h(x) = 2/x (Exercise 13)?",
           "qAr": "ما قيمة h'(x) للدالة h(x) = 2/x (تمرين 13)؟",
           "options": [
-            "-2/x²",
-            "2/x²",
-            "-1/x²",
+            "$-2/x²$",
+            "$2/x²$",
+            "$-1/x²$",
             "-2/x"
           ],
           "optionsAr": [
-            "-2/x²",
-            "2/x²",
-            "-1/x²",
+            "$-2/x²$",
+            "$2/x²$",
+            "$-1/x²$",
             "-2/x"
           ],
           "answer": 0,
@@ -225,8 +225,8 @@
         {
           "id": "l12-s2-c2",
           "type": "tf",
-          "q": "To find g'(x) for g(x) = √(3x) using the limit definition, we multiply numerator and denominator by √(3x + 3h) + √(3x).",
-          "qAr": "لإيجاد g'(x) للدالة g(x) = √(3x) بالتعريف، نضرب البسط والمقام في المرافق √(3x + 3h) + √(3x).",
+          "q": "To find g'(x) for g(x) = $√(3x)$ using the limit definition, we multiply numerator and denominator by $√(3x + 3h)$ + $√(3x)$.",
+          "qAr": "لإيجاد g'(x) للدالة g(x) = $√(3x)$ بالتعريف، نضرب البسط والمقام في المرافق $√(3x + 3h)$ + $√(3x)$.",
           "answer": true,
           "explain": "True; multiplying by the conjugate eliminates the radicals in the numerator and reveals the factor 3h that cancels with h.",
           "explainAr": "صحيح؛ الضرب في المرافق يزيل الجذور من البسط ويُظهر العامل 3h الذي يختصر مع h.",
@@ -283,12 +283,12 @@
               "Derivative of y (dependent variable)"
             ],
             [
-              "dy/dx",
+              "$dy/dx$",
               "Leibniz notation",
               "Limit of Δy/Δx as Δx → 0 (not a simple fraction)"
             ],
             [
-              "D_x f(x) or D_x y",
+              "$D_x f(x) or D_x y$",
               "Operator notation",
               "Differentiation operator applied to f(x) with respect to x"
             ]
@@ -305,7 +305,7 @@
               "مشتقة المتغير التابع y"
             ],
             [
-              "dy/dx",
+              "$dy/dx$",
               "ترميز لايبنتز",
               "نهاية Δy/Δx عندما Δx → 0"
             ],
@@ -323,7 +323,7 @@
         {
           "type": "example",
           "title": "Using the Equivalent Form f'(x) = lim(t→x) [f(t) - f(x)] / (t - x) (Ex. 5)",
-          "text": "Find f'(x) for f(x) = x² - 3x:\nf'(x) = lim(t→x) [(t² - 3t) - (x² - 3x)] / (t - x)\n      = lim(t→x) [(t² - x²) - 3(t - x)] / (t - x)\n      = lim(t→x) [(t - x)(t + x - 3)] / (t - x)\n      = lim(t→x) (t + x - 3) = 2x - 3.",
+          "text": "Find f'(x) for f(x) = x² - 3x:\nf'(x) = $lim(t→x) [(t$² - 3t) - (x² - 3x)] / (t - x)\n      = $lim(t→x) [(t$² - x²) - 3(t - x)] / (t - x)\n      = $lim(t→x) [(t - x)(t + x - 3)] / (t - x)\n      = lim(t→x) (t + x - 3) = 2x - 3$.",
           "ar": "أوجد f'(x) للدالة f(x) = x² - 3x بالصيغة المكافئة:\nنحلل البسط إلى (t - x)(t + x - 3) ونختصر (t - x) ثم نعوّض t = x فنحصل على 2x - 3.",
           "src": {
             "file": "calculus1-f03",
@@ -335,8 +335,8 @@
         {
           "id": "l12-s3-c1",
           "type": "fill",
-          "q": "The equivalent limit form of f'(c) as t approaches c is lim(t→c) [f(t) - f(c)] / (____).",
-          "qAr": "الصيغة المكافئة للمشتقة f'(c) عندما t → c هي lim(t→c) [f(t) - f(c)] / (____).",
+          "q": "The equivalent limit form of f'(c) as t approaches c is $lim(t→c) [f(t) - f(c)] / ($____).",
+          "qAr": "الصيغة المكافئة للمشتقة f'(c) عندما t → c هي $lim(t→c) [f(t) - f(c)] / ($____).",
           "answers": [
             "t - c",
             "t-c"
@@ -354,20 +354,20 @@
           "q": "Which of the following is Leibniz notation for the derivative of y = f(x)?",
           "qAr": "أي مما يلي يمثل ترميز لايبنتز لمشتقة y = f(x)؟",
           "options": [
-            "dy/dx",
+            "$dy/dx$",
             "f'(x)",
             "Δy/Δx",
             "f(c + h)"
           ],
           "optionsAr": [
-            "dy/dx",
+            "$dy/dx$",
             "f'(x)",
             "Δy/Δx",
             "f(c + h)"
           ],
           "answer": 0,
-          "explain": "Leibniz introduced dy/dx = lim(Δx→0) Δy/Δx.",
-          "explainAr": "ترميز لايبنتز هو dy/dx = lim(Δx→0) Δy/Δx.",
+          "explain": "$Leibniz introduced dy/dx = lim(Δx→0) Δy/Δx.$",
+          "explainAr": "ترميز لايبنتز هو $dy/dx$ = $lim(Δx→0)$ Δy/Δx.",
           "whyWrong": {
             "1": "f'(x) is Lagrange's prime notation.",
             "2": "Δy/Δx is the average rate of change (difference quotient) before taking the limit.",
@@ -442,7 +442,7 @@
         {
           "type": "example",
           "title": "Showing f(x) = |x| Is Not Differentiable at x = 0 (Example 6)",
-          "text": "Compute the one-sided limits of [f(0 + h) - f(0)] / h = |h| / h:\n- From the right (h → 0⁺): |h|/h = h/h = +1.\n- From the left (h → 0⁻): |h|/h = (-h)/h = -1.\nSince +1 ≠ -1, lim(h→0) |h|/h does not exist, so f'(0) does not exist even though f(x) = |x| is continuous at x = 0.",
+          "text": "Compute the one-sided limits of [f(0 + h) - f(0)] / h = |h| / h:\n- From the right (h → 0⁺): |h|/h = h/h = +1.\n- From the left (h → 0⁻): |h|/h = (-h)/h = -1.\nSince +1 ≠ -1, $lim(h→0) |h|/h does not exist$, so f'(0) does not exist even though f(x) = |x| is continuous at x = 0.",
           "ar": "نحسب النهايتين الجانبيتين لـ |h|/h:\n- من اليمين (h → 0⁺): |h|/h = +1.\n- من اليسار (h → 0⁻): |h|/h = -1.\nبما أن +1 ≠ -1 فإن النهاية غير موجودة، أي أن f'(0) غير موجودة رغم اتصال |x| عند الصفر.",
           "src": {
             "file": "calculus1-f03",
@@ -474,13 +474,13 @@
             "f is continuous at x = 2",
             "f(2) = 5",
             "f has a corner at x = 2",
-            "lim(x→2) f(x) = 5"
+            "$lim(x→2) f(x) = 5$"
           ],
           "optionsAr": [
             "الدالة f متصلة عند x = 2",
             "f(2) = 5",
             "للدالة f زاوية حادة عند x = 2",
-            "lim(x→2) f(x) = 5"
+            "$lim(x→2) f(x) = 5$"
           ],
           "answer": 0,
           "explain": "By Theorem A, since f'(2) exists, f must be continuous at x = 2.",
@@ -502,14 +502,14 @@
     {
       "type": "list",
       "items": [
-        "The derivative f'(x) = lim(h→0) [f(x + h) - f(x)] / h represents both the tangent line slope and the instantaneous rate of change.",
-        "Equivalent form at a point c: f'(c) = lim(t→c) [f(t) - f(c)] / (t - c); Leibniz notation: dy/dx = lim(Δx→0) Δy/Δx.",
+        "The derivative f'(x) = $lim(h→0) [f(x + h) - f(x)] / h represents both the tangent line slope and the instantaneous rate of change$.",
+        "Equivalent form at a point c: f'(c) = $lim(t→c) [f(t) - f(c)] / (t - c)$; Leibniz notation: $dy/dx$ = $lim(Δx→0)$ Δy/Δx.",
         "To evaluate limit derivatives: expand polynomials, combine fractions for rational functions, and multiply by the conjugate for square roots.",
         "Theorem A: Differentiability at c implies continuity at c, but the converse is false (e.g., f(x) = |x| at x = 0)."
       ],
       "itemsAr": [
-        "المشتقة f'(x) = lim(h→0) [f(x + h) - f(x)] / h تمثل ميل المماس ومعدل التغير اللحظي.",
-        "الصيغة المكافئة عند c هي lim(t→c) [f(t) - f(c)] / (t - c)، وبترميز لايبنتز dy/dx = lim(Δx→0) Δy/Δx.",
+        "المشتقة f'(x) = $lim(h→0) [f(x + h) - f(x)] / h$ تمثل ميل المماس ومعدل التغير اللحظي.",
+        "الصيغة المكافئة عند c هي $lim(t→c) [f(t) - f(c)] / (t - c)$، وبترميز لايبنتز $dy/dx$ = $lim(Δx→0)$ Δy/Δx.",
         "لحساب المشتقة بالتعريف: فك كثيرات الحدود، وحّد المقامات في الكسور، واضرب بالمرافق في الجذور التربيعية.",
         "النظرية A: قابلية الاشتقاق عند c تستلزم الاتصال عند c، لكن العكس غير صحيح (مثل |x| عند 0)."
       ],
@@ -522,7 +522,7 @@
   "glossary": [
     {
       "term": "Derivative",
-      "def": "The function f'(x) = lim(h→0) [f(x + h) - f(x)] / h, giving the instantaneous rate of change and tangent slope.",
+      "def": "The function f'(x) = $lim(h→0) [f(x + h) - f(x)] / h$, giving the instantaneous rate of change and tangent slope.",
       "ar": "المشتقة",
       "src": {
         "file": "calculus1-f03",
@@ -558,7 +558,7 @@
     },
     {
       "term": "Leibniz Notation",
-      "def": "The derivative notation dy/dx = lim(Δx→0) Δy/Δx.",
+      "def": "The derivative notation $dy/dx$ = $lim(Δx→0)$ Δy/Δx.",
       "ar": "ترميز لايبنتز",
       "src": {
         "file": "calculus1-f03",
@@ -593,8 +593,8 @@
       }
     },
     {
-      "text": "For radical functions like √(3x), rationalize the numerator using the conjugate √(3x + 3h) + √(3x).",
-      "ar": "في الدوال الجذرية مثل √(3x)، اضرب البسط والمقام في المرافق √(3x + 3h) + √(3x).",
+      "text": "For radical functions like $√(3x)$, rationalize the numerator using the conjugate $√(3x + 3h)$ + $√(3x)$.",
+      "ar": "في الدوال الجذرية مثل $√(3x)$، اضرب البسط والمقام في المرافق $√(3x + 3h)$ + $√(3x)$.",
       "src": {
         "file": "calculus1-f03",
         "page": 101
@@ -631,8 +631,8 @@
         "4"
       ],
       "answer": 0,
-      "explain": "f'(1) = lim(h→0) [(1 + h)² - 1]/h = lim(h→0) (2h + h²)/h = lim(h→0) (2 + h) = 2.",
-      "explainAr": "f'(1) = lim(h→0) (2h + h²)/h = lim(h→0) (2 + h) = 2.",
+      "explain": "$f'(1) = lim(h→0) [(1 + h)² - 1]/h = lim(h→0) (2h + h²)/h = lim(h→0) (2 + h) = 2.$",
+      "explainAr": "$f'(1) = lim(h→0) (2h + h²)/h = lim(h→0) (2 + h) = 2.$",
       "whyWrong": {
         "1": "1 is f(1), not the slope f'(1).",
         "2": "The slope of y = x² is 0 only at x = 0.",
@@ -669,8 +669,8 @@
         "0"
       ],
       "answer": 0,
-      "explain": "s'(x) = lim(h→0) [(2(x + h) + 1) - (2x + 1)]/h = lim(h→0) (2h/h) = 2.",
-      "explainAr": "s'(x) = lim(h→0) (2h/h) = 2، وهو ميل الخط المستقيم.",
+      "explain": "$s'(x) = lim(h→0) [(2(x + h) + 1) - (2x + 1)]/h = lim(h→0) (2h/h) = 2.$",
+      "explainAr": "s'(x) = $lim(h→0) (2h/h) = 2$، وهو ميل الخط المستقيم.",
       "whyWrong": {
         "1": "The derivative of a linear function ax + b is the constant slope a.",
         "2": "1 is the y-intercept, whose derivative is 0.",
@@ -690,16 +690,16 @@
       "q": "Find f'(x) for f(x) = x³ + 2x² + 1 (Exercise 11):",
       "qAr": "أوجد f'(x) للدالة f(x) = x³ + 2x² + 1 (تمرين 11):",
       "options": [
-        "3x² + 4x",
-        "3x² + 2x",
-        "3x² + 4x + 1",
-        "x² + 4x"
+        "$3x² + 4x$",
+        "$3x² + 2x$",
+        "$3x² + 4x + 1$",
+        "$x² + 4x$"
       ],
       "optionsAr": [
-        "3x² + 4x",
-        "3x² + 2x",
-        "3x² + 4x + 1",
-        "x² + 4x"
+        "$3x² + 4x$",
+        "$3x² + 2x$",
+        "$3x² + 4x + 1$",
+        "$x² + 4x$"
       ],
       "answer": 0,
       "explain": "Expanding f(x + h) - f(x) and dividing by h leaves 3x² + 3xh + h² + 4x + 2h, which approaches 3x² + 4x as h → 0.",
@@ -725,27 +725,27 @@
       "type": "mcq",
       "difficulty": 3,
       "skill": "applied",
-      "q": "Using the limit definition (Exercise 19), what is g'(x) for g(x) = √(3x)?",
-      "qAr": "باستخدام تعريف النهاية (تمرين 19)، ما قيمة g'(x) للدالة g(x) = √(3x)؟",
+      "q": "Using the limit definition (Exercise 19), what is g'(x) for g(x) = $√(3x)$?",
+      "qAr": "باستخدام تعريف النهاية (تمرين 19)، ما قيمة g'(x) للدالة g(x) = $√(3x)$؟",
       "options": [
-        "3 / (2√(3x))",
-        "1 / (2√(3x))",
-        "3 / √(3x)",
-        "√3 / (2x)"
+        "$3 / (2√(3x))$",
+        "$1 / (2√(3x))$",
+        "$3 / √(3x)$",
+        "$√3 / (2x)$"
       ],
       "optionsAr": [
-        "3 / (2√(3x))",
-        "1 / (2√(3x))",
-        "3 / √(3x)",
-        "√3 / (2x)"
+        "$3 / (2√(3x))$",
+        "$1 / (2√(3x))$",
+        "$3 / √(3x)$",
+        "$√3 / (2x)$"
       ],
       "answer": 0,
-      "explain": "Multiplying by the conjugate gives lim(h→0) 3 / [√(3x + 3h) + √(3x)] = 3 / (2√(3x)).",
-      "explainAr": "بالضرب في المرافق نصل إلى lim(h→0) 3 / [√(3x + 3h) + √(3x)] = 3 / (2√(3x)).",
+      "explain": "Multiplying by the conjugate gives $lim(h→0) 3 / [$√(3x + 3h)$ + $√(3x)$] = 3 / (2$√(3x)$)$.",
+      "explainAr": "بالضرب في المرافق نصل إلى $lim(h→0) 3 / [$√(3x + 3h)$ + $√(3x)$] = 3 / (2$√(3x)$)$.",
       "whyWrong": {
         "1": "Missing the factor of 3 from (3x + 3h) - 3x = 3h.",
-        "2": "The denominator adds two copies of √(3x), giving 2√(3x).",
-        "3": "The denominator keeps the square root √(3x), not x."
+        "2": "The denominator adds two copies of $√(3x)$, giving 2$√(3x)$.",
+        "3": "The denominator keeps the square root $√(3x)$, not x."
       },
       "src": {
         "file": "calculus1-f03",
@@ -758,23 +758,23 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "exam",
-      "q": "The limit lim(h→0) [(x + h)³ - x³] / h represents the derivative of which function?",
-      "qAr": "النهاية lim(h→0) [(x + h)³ - x³] / h تمثل مشتقة أي دالة؟",
+      "q": "The limit $lim(h→0) [(x + h)$³ - x³] / h represents the derivative of which function?",
+      "qAr": "النهاية $lim(h→0) [(x + h)$³ - x³] / h تمثل مشتقة أي دالة؟",
       "options": [
-        "f(x) = x³",
-        "f(x) = 3x²",
-        "f(x) = x²",
-        "f(x) = (x + h)³"
+        "$f(x) = x³$",
+        "$f(x) = 3x²$",
+        "$f(x) = x²$",
+        "$f(x) = (x + h)³$"
       ],
       "optionsAr": [
-        "f(x) = x³",
-        "f(x) = 3x²",
-        "f(x) = x²",
-        "f(x) = (x + h)³"
+        "$f(x) = x³$",
+        "$f(x) = 3x²$",
+        "$f(x) = x²$",
+        "$f(x) = (x + h)³$"
       ],
       "answer": 0,
-      "explain": "Comparing with lim(h→0) [f(x + h) - f(x)] / h directly identifies f(x) = x³ (Problem Set 2.2 #32).",
-      "explainAr": "بالمقارنة مع صيغة التعريف lim(h→0) [f(x + h) - f(x)] / h نجد أن الدالة هي f(x) = x³.",
+      "explain": "Comparing with $lim(h→0) [f(x + h) - f(x)] / h directly identifies f(x) = x$³ (Problem Set 2.2 #32).",
+      "explainAr": "بالمقارنة مع صيغة التعريف $lim(h→0) [f(x + h) - f(x)] / h$ نجد أن الدالة هي f(x) = x³.",
       "whyWrong": {
         "1": "3x² is the value of the derivative f'(x), not the original function f(x).",
         "2": "The exponent in the limit is 3, not 2.",
@@ -848,7 +848,7 @@
         "-x^-2",
         "-x⁻²"
       ],
-      "explain": "lim(h→0) [1/(x+h) - 1/x]/h = lim(h→0) -1/[x(x+h)] = -1/x².",
+      "explain": "$lim(h→0) [1/(x+h) - 1/x]/h = lim(h→0) -1/[x(x+h)] = -1/x².$",
       "explainAr": "بتوحيد المقامات وأخذ النهاية h → 0 نحصل على -1/x².",
       "src": {
         "file": "calculus1-f03",
@@ -868,16 +868,16 @@
           "right": "2"
         },
         {
-          "left": "r(x) = 3x² + 4",
+          "left": "$r(x) = 3x² + 4$",
           "right": "6x"
         },
         {
           "left": "h(x) = 2/x",
-          "right": "-2/x²"
+          "right": "$-2/x²$"
         },
         {
-          "left": "g(x) = √(3x)",
-          "right": "3 / (2√(3x))"
+          "left": "$g(x) = √(3x)$",
+          "right": "$3 / (2√(3x))$"
         }
       ],
       "explain": "Each pair comes directly from the required exercises (5, 7, 13, 19) of Section 2.2.",
@@ -895,10 +895,10 @@
       "q": "Arrange the steps in the correct order to compute h'(x) for h(x) = 2/x using the limit definition:",
       "qAr": "رتّب خطوات إيجاد h'(x) للدالة h(x) = 2/x باستخدام تعريف النهاية:",
       "items": [
-        "Write h'(x) = lim(h→0) [2/(x + h) - 2/x] / h",
+        "$Write h'(x) = lim(h→0) [2/(x + h) - 2/x] / h$",
         "Combine the numerator fractions over the common denominator x(x + h)",
         "Simplify the numerator to -2h and cancel h with the denominator",
-        "Evaluate lim(h→0) -2 / [x(x + h)] = -2/x²"
+        "Evaluate $lim(h→0) -2 / [x(x + h)] = -2/x$²"
       ],
       "explain": "Combining fractions exposes the -2h factor that cancels the h in the denominator before taking h → 0.",
       "explainAr": "توحيد المقامات يُظهر العامل -2h الذي يختصر مع h في المقام قبل أخذ النهاية.",

@@ -6,8 +6,8 @@
   "intro": [
     {
       "type": "p",
-      "text": "Not every curve can be written explicitly as y = f(x). Equations such as 4x³ + 7xy² = 2y³ or sin(xy) = y define y implicitly as a function of x. Section 2.7 develops Implicit Differentiation—differentiating both sides with respect to x using the Chain Rule on every y-term—to find dy/dx, tangent lines to implicit curves, and to prove the Power Rule for Rational Exponents.",
-      "ar": "لا يمكن كتابة كل منحنى بصورة صريحة y = f(x)؛ فمعادلات مثل 4x³ + 7xy² = 2y³ أو sin(xy) = y تُعرّف y ضمنياً كدالة في x. يقدّم القسم 2.7 الاشتقاق الضمني — باشتقاق الطرفين بالنسبة إلى x وتطبيق قاعدة السلسلة على كل حد يحتوي على y — لإيجاد dy/dx، ومعادلات المماسات، وإثبات قاعدة القوة للأسس النسبية.",
+      "text": "Not every curve can be written explicitly as y = f(x). Equations such as 4x³ + 7xy² = 2y³ or sin(xy) = y define y implicitly as a function of x. Section 2.7 develops Implicit Differentiation—differentiating both sides with respect to x using the Chain Rule on every y-term—to find $dy/dx$, tangent lines to implicit curves, and to prove the Power Rule for Rational Exponents.",
+      "ar": "لا يمكن كتابة كل منحنى بصورة صريحة y = f(x)؛ فمعادلات مثل 4x³ + 7xy² = 2y³ أو sin(xy) = y تُعرّف y ضمنياً كدالة في x. يقدّم القسم 2.7 الاشتقاق الضمني — باشتقاق الطرفين بالنسبة إلى x وتطبيق قاعدة السلسلة على كل حد يحتوي على y — لإيجاد $dy/dx$، ومعادلات المماسات، وإثبات قاعدة القوة للأسس النسبية.",
       "src": [
         {
           "file": "calculus1-f07",
@@ -40,8 +40,8 @@
         {
           "type": "def",
           "term": "Implicit Differentiation",
-          "text": "When an equation relates x and y without isolating y, we treat y as a differentiable function of x and differentiate both sides with respect to x. By the Chain Rule, whenever we differentiate a function of y, we multiply by dy/dx (or y'): D_x(yⁿ) = n·yⁿ⁻¹·(dy/dx).",
-          "ar": "عندما تربط معادلة بين x و y دون فصل y في طرف مستقل، نعامل y كدالة قابلة للاشتقاق في x ونشتق الطرفين بالنسبة إلى x. وحسب قاعدة السلسلة، كلما اشتققنا حداً يحتوي على y نضرب في dy/dx (أو y'): فمثلاً D_x(yⁿ) = n·yⁿ⁻¹·(dy/dx).",
+          "text": "When an equation relates x and y without isolating y, we treat y as a differentiable function of x and differentiate both sides with respect to x. By the Chain Rule, whenever we differentiate a function of y, we multiply by $dy/dx$ (or y'): $D_x(yⁿ)$ = n·yⁿ⁻¹·($dy/dx$).",
+          "ar": "عندما تربط معادلة بين x و y دون فصل y في طرف مستقل، نعامل y كدالة قابلة للاشتقاق في x ونشتق الطرفين بالنسبة إلى x. وحسب قاعدة السلسلة، كلما اشتققنا حداً يحتوي على y نضرب في $dy/dx$ (أو y'): فمثلاً $D_x(yⁿ)$ = n·yⁿ⁻¹·($dy/dx$).",
           "src": {
             "file": "calculus1-f03",
             "page": 128
@@ -55,23 +55,23 @@
           "steps": [
             {
               "label": "1. Differentiate Both Sides w.r.t. x",
-              "detail": "Apply Product, Quotient, and Chain Rules; attach dy/dx whenever differentiating any y-term.",
-              "ar": "اشتق الطرفين بالنسبة إلى x؛ وأرفق dy/dx كلما اشتققت حداً يحتوي على y."
+              "detail": "Apply Product, Quotient, and Chain Rules; attach $dy/dx$ whenever differentiating any y-term.",
+              "ar": "اشتق الطرفين بالنسبة إلى x؛ وأرفق $dy/dx$ كلما اشتققت حداً يحتوي على y."
             },
             {
-              "label": "2. Collect dy/dx Terms",
-              "detail": "Move all terms containing dy/dx to one side of the equation and all other terms to the opposite side.",
-              "ar": "اجمع جميع الحدود التي تحتوي على dy/dx في طرف واحد، والبقية في الطرف الآخر."
+              "label": "$2. Collect dy/dx Terms$",
+              "detail": "Move all terms containing $dy/dx$ to one side of the equation and all other terms to the opposite side.",
+              "ar": "اجمع جميع الحدود التي تحتوي على $dy/dx$ في طرف واحد، والبقية في الطرف الآخر."
             },
             {
-              "label": "3. Factor Out dy/dx",
-              "detail": "Factor dy/dx out of the collected terms.",
-              "ar": "أخرج dy/dx عاملاً مشتركاً."
+              "label": "3. Factor Out $dy/dx$",
+              "detail": "Factor $dy/dx$ out of the collected terms.",
+              "ar": "أخرج $dy/dx$ عاملاً مشتركاً."
             },
             {
-              "label": "4. Solve for dy/dx",
-              "detail": "Divide both sides by the coefficient of dy/dx to express dy/dx in terms of x and y.",
-              "ar": "اقسم الطرفين على معامل dy/dx للحصول على dy/dx بدلالة x و y."
+              "label": "4. Solve for $dy/dx$",
+              "detail": "Divide both sides by the coefficient of $dy/dx$ to express $dy/dx$ in terms of x and y.",
+              "ar": "اقسم الطرفين على معامل $dy/dx$ للحصول على $dy/dx$ بدلالة x و y."
             }
           ],
           "src": {
@@ -83,8 +83,8 @@
           "type": "note",
           "variant": "warning",
           "title": "Watch Out for Products Like xy or 7xy²!",
-          "text": "A mixed term such as xy or 7xy² is a PRODUCT of a function of x and a function of y, so you MUST use the Product Rule: D_x(xy) = x(dy/dx) + y(1) = xy' + y, and D_x(7xy²) = 7x(2y y') + 7y² = 14xy y' + 7y².",
-          "ar": "انتبه للحدود المختلطة مثل xy أو 7xy²! فهي حاصل ضرب دالة في x بدالة في y، ويجب تطبيق قاعدة الضرب عليها: D_x(xy) = xy' + y و D_x(7xy²) = 14xy y' + 7y².",
+          "text": "A mixed term such as xy or 7xy² is a PRODUCT of a function of x and a function of y, so you MUST use the Product Rule: $D_x(xy)$ = x($dy/dx$) + y(1) = xy' + y, and $D_x(7xy²)$ = 7x(2y y') + 7y² = 14xy y' + 7y².",
+          "ar": "انتبه للحدود المختلطة مثل xy أو 7xy²! فهي حاصل ضرب دالة في x بدالة في y، ويجب تطبيق قاعدة الضرب عليها: $D_x(xy)$ = xy' + y و $D_x(7xy²)$ = 14xy y' + 7y².",
           "src": {
             "file": "calculus1-f03",
             "page": 128
@@ -93,8 +93,8 @@
         {
           "type": "example",
           "title": "Implicit Differentiation Worked Exercises (Ex. 1–2; Exer. 1, 3, 5, 7, 9, 11)",
-          "text": "1) Exercise 1 — x² - y² = 1:\n2x - 2y(dy/dx) = 0  ⇒  dy/dx = x / y.\n\n2) Exercise 3 — xy = 1:\nx(dy/dx) + y = 0  ⇒  dy/dx = -y / x.\n\n3) Exercise 5 — xy² = x - 8:\nx(2y y') + y² = 1  ⇒  2xy y' = 1 - y²  ⇒  dy/dx = (1 - y²) / (2xy).\n\n4) Exercise 7 — 4x³ + 7xy² = 2y³:\n12x² + 14xy y' + 7y² = 6y² y'\n12x² + 7y² = (6y² - 14xy) y'  ⇒  dy/dx = (12x² + 7y²) / (6y² - 14xy).\n\n5) Exercise 9 — √(5xy) + 2y = y² + xy³:\n[1 / (2√(5xy))](5xy' + 5y) + 2y' = 2yy' + 3xy²y' + y³\nSolving for y': dy/dx = [y³ - 5y/(2√(5xy))] / [5x/(2√(5xy)) + 2 - 2y - 3xy²].\n\n6) Exercise 11 — xy + sin(xy) = 1:\n(xy' + y) + cos(xy)·(xy' + y) = 0  ⇒  [1 + cos(xy)](xy' + y) = 0  ⇒  dy/dx = -y / x.",
-          "ar": "1) تمرين 1: x² - y² = 1 ← dy/dx = x/y.\n2) تمرين 3: xy = 1 ← dy/dx = -y/x.\n3) تمرين 5: xy² = x - 8 ← dy/dx = (1 - y²)/(2xy).\n4) تمرين 7: 4x³ + 7xy² = 2y³ ← dy/dx = (12x² + 7y²)/(6y² - 14xy).\n5) تمرين 9: √(5xy) + 2y = y² + xy³ ← نفصل حدود y' ونقسم على معاملها.\n6) تمرين 11: xy + sin(xy) = 1 ← [1 + cos(xy)](xy' + y) = 0 ومنه dy/dx = -y/x.",
+          "text": "1) Exercise 1 — x² - y² = 1:\n2x - 2y($dy/dx$) = 0  ⇒  $dy/dx$ = x / y.\n\n2) Exercise 3 — xy = 1:\nx($dy/dx$) + y = 0  ⇒  $dy/dx$ = -y / x.\n\n3) Exercise 5 — xy² = x - 8:\nx(2y y') + y² = 1  ⇒  2xy y' = 1 - y²  ⇒  $dy/dx$ = (1 - y²) / (2xy).\n\n4) Exercise 7 — 4x³ + 7xy² = 2y³:\n12x² + 14xy y' + 7y² = 6y² y'\n12x² + 7y² = (6y² - 14xy) y'  ⇒  $dy/dx$ = (12x² + 7y²) / (6y² - 14xy).\n\n5) Exercise 9 — $√(5xy)$ + 2y = y² + xy³:\n[1 / (2$√(5xy)$)](5xy' + 5y) + 2y' = 2yy' + 3xy²y' + y³\nSolving for y': $dy/dx$ = [y³ - 5y/(2$√(5xy)$)] / [5x/(2$√(5xy)$) + 2 - 2y - 3xy²].\n\n6) Exercise 11 — xy + sin(xy) = 1:\n(xy' + y) + cos(xy)·(xy' + y) = 0  ⇒  [1 + cos(xy)](xy' + y) = 0  ⇒  $dy/dx$ = -y / x.",
+          "ar": "1) تمرين 1: x² - y² = 1 ← $dy/dx$ = x/y.\n2) تمرين 3: xy = 1 ← $dy/dx$ = -y/x.\n3) تمرين 5: xy² = x - 8 ← $dy/dx$ = (1 - y²)/(2xy).\n4) تمرين 7: 4x³ + 7xy² = 2y³ ← $dy/dx$ = (12x² + 7y²)/(6y² - 14xy).\n5) تمرين 9: $√(5xy)$ + 2y = y² + xy³ ← نفصل حدود y' ونقسم على معاملها.\n6) تمرين 11: xy + sin(xy) = 1 ← [1 + cos(xy)](xy' + y) = 0 ومنه $dy/dx$ = -y/x.",
           "src": {
             "file": "calculus1-f03",
             "page": "128-129"
@@ -105,22 +105,22 @@
         {
           "id": "l17-s1-c1",
           "type": "mcq",
-          "q": "Find dy/dx for 4x³ + 7xy² = 2y³ (Exercise 7):",
-          "qAr": "أوجد dy/dx للمعادلة 4x³ + 7xy² = 2y³ (تمرين 7):",
+          "q": "Find $dy/dx$ for 4x³ + 7xy² = 2y³ (Exercise 7):",
+          "qAr": "أوجد $dy/dx$ للمعادلة 4x³ + 7xy² = 2y³ (تمرين 7):",
           "options": [
-            "(12x² + 7y²) / (6y² - 14xy)",
-            "(12x² + 7y²) / (6y² + 14xy)",
-            "12x² / (6y² - 14xy)",
-            "(6y² - 14xy) / (12x² + 7y²)"
+            "$(12x² + 7y²) / (6y² - 14xy)$",
+            "$(12x² + 7y²) / (6y² + 14xy)$",
+            "$12x² / (6y² - 14xy)$",
+            "$(6y² - 14xy) / (12x² + 7y²)$"
           ],
           "optionsAr": [
-            "(12x² + 7y²) / (6y² - 14xy)",
-            "(12x² + 7y²) / (6y² + 14xy)",
-            "12x² / (6y² - 14xy)",
-            "(6y² - 14xy) / (12x² + 7y²)"
+            "$(12x² + 7y²) / (6y² - 14xy)$",
+            "$(12x² + 7y²) / (6y² + 14xy)$",
+            "$12x² / (6y² - 14xy)$",
+            "$(6y² - 14xy) / (12x² + 7y²)$"
           ],
           "answer": 0,
-          "explain": "12x² + 14xy y' + 7y² = 6y² y' ⇒ (6y² - 14xy)y' = 12x² + 7y².",
+          "explain": "$12x² + 14xy y' + 7y² = 6y² y' ⇒ (6y² - 14xy)y' = 12x² + 7y².$",
           "explainAr": "12x² + 14xy y' + 7y² = 6y² y' ومنه y' = (12x² + 7y²)/(6y² - 14xy).",
           "whyWrong": {
             "1": "Moving 14xy y' to the right side changes its sign to -14xy y'.",
@@ -135,14 +135,14 @@
         {
           "id": "l17-s1-c2",
           "type": "fill",
-          "q": "By the Chain Rule, D_x(y³) = 3y² · (____) (Concepts Review #2).",
-          "qAr": "حسب قاعدة السلسلة، D_x(y³) = 3y² · (____).",
+          "q": "By the Chain Rule, $D_x(y³)$ = 3y² · (____) (Concepts Review #2).",
+          "qAr": "حسب قاعدة السلسلة، $D_x(y³)$ = 3y² · (____).",
           "answers": [
             "dy/dx",
             "y'"
           ],
-          "explain": "Because y is a function of x, differentiating y³ with respect to x multiplies by dy/dx.",
-          "explainAr": "لأن y دالة في x فإن اشتقاق y³ بالنسبة إلى x يضرب في dy/dx.",
+          "explain": "Because y is a function of x, differentiating y³ with respect to x multiplies by $dy/dx$.",
+          "explainAr": "لأن y دالة في x فإن اشتقاق y³ بالنسبة إلى x يضرب في $dy/dx$.",
           "src": {
             "file": "calculus1-f03",
             "page": 128
@@ -157,8 +157,8 @@
       "blocks": [
         {
           "type": "p",
-          "text": "To find the equation of the tangent line to an implicit curve at a given point (x₀, y₀), differentiate implicitly, substitute both x = x₀ and y = y₀ to evaluate the slope m = dy/dx, and write the point-slope equation y - y₀ = m(x - x₀).",
-          "ar": "لإيجاد معادلة المماس لمنحنى ضمني عند نقطة معطاة (x₀, y₀)، نشتق ضمنياً ثم نعوّض x = x₀ و y = y₀ لحساب الميل m = dy/dx، ثم نكتب معادلة المستقيم y - y₀ = m(x - x₀).",
+          "text": "To find the equation of the tangent line to an implicit curve at a given point (x₀, y₀), differentiate implicitly, substitute both x = x₀ and y = y₀ to evaluate the slope m = $dy/dx$, and write the point-slope equation y - y₀ = m(x - x₀).",
+          "ar": "لإيجاد معادلة المماس لمنحنى ضمني عند نقطة معطاة (x₀, y₀)، نشتق ضمنياً ثم نعوّض x = x₀ و y = y₀ لحساب الميل m = $dy/dx$، ثم نكتب معادلة المستقيم y - y₀ = m(x - x₀).",
           "src": {
             "file": "calculus1-f03",
             "page": 129
@@ -223,15 +223,15 @@
           "q": "Find the slope y' of x³y + y³x = 30 at the point (1, 3) (Exercise 13):",
           "qAr": "أوجد ميل المماس y' للمنحنى x³y + y³x = 30 عند النقطة (1, 3) (تمرين 13):",
           "options": [
-            "-9/7",
-            "9/7",
-            "-36/10",
+            "$-9/7$",
+            "$9/7$",
+            "$-36/10$",
             "-1"
           ],
           "optionsAr": [
-            "-9/7",
-            "9/7",
-            "-36/10",
+            "$-9/7$",
+            "$9/7$",
+            "$-36/10$",
             "-1"
           ],
           "answer": 0,
@@ -257,8 +257,8 @@
         {
           "type": "def",
           "term": "Theorem A — Power Rule for Rational Exponents",
-          "text": "Let r = p/q be any rational number (where p and q are integers and q ≠ 0). Then D_x(x^r) = r · x^(r - 1), and combined with the Chain Rule, D_x[u^r] = r · u^(r - 1) · u'.",
-          "ar": "لأي عدد نسبي r = p/q (حيث p و q عددان صحيحان و q ≠ 0)، فإن D_x(x^r) = r · x^(r - 1)، ومع قاعدة السلسلة D_x[u^r] = r · u^(r - 1) · u'.",
+          "text": "Let r = p/q be any rational number (where p and q are integers and q ≠ 0). Then $D_x(x^r)$ = r · x^(r - 1), and combined with the Chain Rule, $D_x[u^r]$ = r · u^(r - 1) · u'.",
+          "ar": "لأي عدد نسبي r = p/q (حيث p و q عددان صحيحان و q ≠ 0)، فإن $D_x(x^r)$ = r · x^(r - 1)، ومع قاعدة السلسلة $D_x[u^r]$ = r · u^(r - 1) · u'.",
           "src": {
             "file": "calculus1-f03",
             "page": "128-129"
@@ -284,36 +284,36 @@
           ],
           "rows": [
             [
-              "√x",
+              "$√x$",
               "x^(1/2)",
-              "(1/2)x^(-1/2) = 1 / (2√x)"
+              "$(1/2)x^(-1/2) = 1 / (2√x)$"
             ],
             [
-              "³√x",
+              "$³√x$",
               "x^(1/3)",
-              "(1/3)x^(-2/3) = 1 / (3 ³√(x²))"
+              "$(1/3)x^(-2/3) = 1 / (3 ³√(x²))$"
             ],
             [
-              "1 / ³√x",
+              "$1 / ³√x$",
               "x^(-1/3)",
-              "-(1/3)x^(-4/3) = -1 / (3 ³√(x⁴))"
+              "$-(1/3)x^(-4/3) = -1 / (3 ³√(x⁴))$"
             ]
           ],
           "rowsAr": [
             [
-              "√x",
+              "$√x$",
               "x^(1/2)",
-              "(1/2)x^(-1/2) = 1 / (2√x)"
+              "$(1/2)x^(-1/2) = 1 / (2√x)$"
             ],
             [
-              "³√x",
+              "$³√x$",
               "x^(1/3)",
-              "(1/3)x^(-2/3) = 1 / (3 ³√(x²))"
+              "$(1/3)x^(-2/3) = 1 / (3 ³√(x²))$"
             ],
             [
-              "1 / ³√x",
+              "$1 / ³√x$",
               "x^(-1/3)",
-              "-(1/3)x^(-4/3) = -1 / (3 ³√(x⁴))"
+              "$-(1/3)x^(-4/3) = -1 / (3 ³√(x⁴))$"
             ]
           ],
           "src": {
@@ -324,8 +324,8 @@
         {
           "type": "example",
           "title": "Rational Exponent Exercises (Ex. 4; Exer. 19, 21)",
-          "text": "1) Exercise 19 — Find dy/dx for y = 3x^(5/3) + √x = 3x^(5/3) + x^(1/2):\ndy/dx = 3(5/3)x^(2/3) + (1/2)x^(-1/2) = 5x^(2/3) + 1 / (2√x).\n\n2) Exercise 21 — Find dy/dx for y = ³√x + 1/³√x = x^(1/3) + x^(-1/3):\ndy/dx = (1/3)x^(-2/3) - (1/3)x^(-4/3) = 1 / (3 ³√(x²)) - 1 / (3 ³√(x⁴)).",
-          "ar": "1) تمرين 19: لـ y = 3x^(5/3) + √x نجد dy/dx = 5x^(2/3) + 1/(2√x).\n2) تمرين 21: لـ y = ³√x + 1/³√x = x^(1/3) + x^(-1/3) نجد dy/dx = 1/(3 ³√(x²)) - 1/(3 ³√(x⁴)).",
+          "text": "1) Exercise 19 — Find $dy/dx$ for y = 3x^(5/3) + $√x$ = 3x^(5/3) + x^(1/2):\n$dy/dx$ = 3(5/3)x^(2/3) + (1/2)x^(-1/2) = 5x^(2/3) + 1 / (2$√x$).\n\n2) Exercise 21 — Find $dy/dx$ for y = ³$√x$ + 1/³$√x$ = x^(1/3) + x^(-1/3):\n$dy/dx$ = (1/3)x^(-2/3) - (1/3)x^(-4/3) = 1 / (3 ³$√(x²)$) - 1 / (3 ³$√(x⁴)$).",
+          "ar": "1) تمرين 19: لـ y = 3x^(5/3) + $√x$ نجد $dy/dx$ = 5x^(2/3) + 1/(2$√x$).\n2) تمرين 21: لـ y = ³$√x$ + 1/³$√x$ = x^(1/3) + x^(-1/3) نجد $dy/dx$ = 1/(3 ³$√(x²)$) - 1/(3 ³$√(x⁴)$).",
           "src": {
             "file": "calculus1-f03",
             "page": 129
@@ -336,25 +336,25 @@
         {
           "id": "l17-s3-c1",
           "type": "mcq",
-          "q": "Find dy/dx for y = 3x^(5/3) + √x (Exercise 19):",
-          "qAr": "أوجد dy/dx للدالة y = 3x^(5/3) + √x (تمرين 19):",
+          "q": "Find $dy/dx$ for y = 3x^(5/3) + $√x$ (Exercise 19):",
+          "qAr": "أوجد $dy/dx$ للدالة y = 3x^(5/3) + $√x$ (تمرين 19):",
           "options": [
-            "5x^(2/3) + 1 / (2√x)",
-            "5x^(2/3) + √x / 2",
-            "3x^(2/3) + 1 / (2√x)",
-            "5x^(8/3) + 1 / (2√x)"
+            "$5x^(2/3) + 1 / (2√x)$",
+            "$5x^(2/3) + √x / 2$",
+            "$3x^(2/3) + 1 / (2√x)$",
+            "$5x^(8/3) + 1 / (2√x)$"
           ],
           "optionsAr": [
-            "5x^(2/3) + 1 / (2√x)",
-            "5x^(2/3) + √x / 2",
-            "3x^(2/3) + 1 / (2√x)",
-            "5x^(8/3) + 1 / (2√x)"
+            "$5x^(2/3) + 1 / (2√x)$",
+            "$5x^(2/3) + √x / 2$",
+            "$3x^(2/3) + 1 / (2√x)$",
+            "$5x^(8/3) + 1 / (2√x)$"
           ],
           "answer": 0,
-          "explain": "3(5/3)x^(5/3 - 1) + (1/2)x^(-1/2) = 5x^(2/3) + 1/(2√x).",
-          "explainAr": "3(5/3)x^(2/3) + 1/(2√x) = 5x^(2/3) + 1/(2√x).",
+          "explain": "$3(5/3)x^(5/3 - 1) + (1/2)x^(-1/2) = 5x^(2/3) + 1/(2√x).$",
+          "explainAr": "$3(5/3)x^(2/3) + 1/(2√x) = 5x^(2/3) + 1/(2√x).$",
           "whyWrong": {
-            "1": "x^(-1/2) = 1/√x, not √x.",
+            "1": "x^(-1/2) = 1/$√x$, not $√x$.",
             "2": "3 × (5/3) = 5, not 3.",
             "3": "Subtract 1 from 5/3 to get 2/3 (do not add 1)."
           },
@@ -385,16 +385,16 @@
     {
       "type": "list",
       "items": [
-        "Implicit differentiation differentiates both sides of an equation with respect to x, attaching dy/dx to every y-term via the Chain Rule.",
+        "Implicit differentiation differentiates both sides of an equation with respect to x, attaching $dy/dx$ to every y-term via the Chain Rule.",
         "Always apply the Product Rule to mixed terms like xy, x³y, and 7xy².",
-        "To find a tangent line at (x₀, y₀), evaluate dy/dx at (x₀, y₀) and use y - y₀ = m(x - x₀).",
-        "Implicit differentiation proves the Power Rule for Rational Exponents: D_x(x^(p/q)) = (p/q)x^(p/q - 1)."
+        "To find a tangent line at (x₀, y₀), evaluate $dy/dx$ at (x₀, y₀) and use y - y₀ = m(x - x₀).",
+        "Implicit differentiation proves the Power Rule for Rational Exponents: $D_x(x^(p/q)$) = (p/q)x^(p/q - 1)."
       ],
       "itemsAr": [
-        "الاشتقاق الضمني يشتق طرفي المعادلة بالنسبة إلى x مع إرفاق dy/dx لكل حد يحتوي على y حسب قاعدة السلسلة.",
+        "الاشتقاق الضمني يشتق طرفي المعادلة بالنسبة إلى x مع إرفاق $dy/dx$ لكل حد يحتوي على y حسب قاعدة السلسلة.",
         "طبّق قاعدة الضرب دائماً على الحدود المختلطة مثل xy و x³y و 7xy².",
-        "لإيجاد المماس عند (x₀, y₀)، احسب dy/dx عند النقطة ثم استخدم y - y₀ = m(x - x₀).",
-        "يُثبت الاشتقاق الضمني قاعدة القوة للأسس النسبية: D_x(x^(p/q)) = (p/q)x^(p/q - 1)."
+        "لإيجاد المماس عند (x₀, y₀)، احسب $dy/dx$ عند النقطة ثم استخدم y - y₀ = m(x - x₀).",
+        "يُثبت الاشتقاق الضمني قاعدة القوة للأسس النسبية: $D_x(x^(p/q)$) = (p/q)x^(p/q - 1)."
       ],
       "src": {
         "file": "calculus1-f03",
@@ -423,7 +423,7 @@
     },
     {
       "term": "Implicit Differentiation",
-      "def": "Differentiating both sides of an equation w.r.t. x (using the Chain Rule on y-terms) and solving for dy/dx.",
+      "def": "Differentiating both sides of an equation w.r.t. x (using the Chain Rule on y-terms) and solving for $dy/dx$.",
       "ar": "الاشتقاق الضمني",
       "src": {
         "file": "calculus1-f03",
@@ -432,7 +432,7 @@
     },
     {
       "term": "Rational Power Rule",
-      "def": "D_x(x^(p/q)) = (p/q)x^(p/q - 1) for any rational exponent p/q.",
+      "def": "$D_x(x^(p/q)$) = (p/q)x^(p/q - 1) for any rational exponent p/q.",
       "ar": "قاعدة القوة للأسس النسبية",
       "src": {
         "file": "calculus1-f03",
@@ -441,7 +441,7 @@
     },
     {
       "term": "Implicit Tangent Line",
-      "def": "The line y - y₀ = m(x - x₀) where m is the value of dy/dx evaluated at (x₀, y₀).",
+      "def": "The line y - y₀ = m(x - x₀) where m is the value of $dy/dx$ evaluated at (x₀, y₀).",
       "ar": "مماس المنحنى الضمني",
       "src": {
         "file": "calculus1-f03",
@@ -460,8 +460,8 @@
   ],
   "dontForget": [
     {
-      "text": "Never forget to multiply by dy/dx (or y') when differentiating any term containing y!",
-      "ar": "لا تنسَ أبداً الضرب في dy/dx (أو y') عند اشتقاق أي حد يحتوي على y!",
+      "text": "Never forget to multiply by $dy/dx$ (or y') when differentiating any term containing y!",
+      "ar": "لا تنسَ أبداً الضرب في $dy/dx$ (أو y') عند اشتقاق أي حد يحتوي على y!",
       "src": {
         "file": "calculus1-f03",
         "page": 128
@@ -476,16 +476,16 @@
       }
     },
     {
-      "text": "Mixed terms like xy and x³y require the Product Rule: D_x(xy) = xy' + y.",
-      "ar": "الحدود المختلطة مثل xy و x³y تتطلب قاعدة الضرب: D_x(xy) = xy' + y.",
+      "text": "Mixed terms like xy and x³y require the Product Rule: $D_x(xy)$ = xy' + y.",
+      "ar": "الحدود المختلطة مثل xy و x³y تتطلب قاعدة الضرب: $D_x(xy)$ = xy' + y.",
       "src": {
         "file": "calculus1-f03",
         "page": 128
       }
     },
     {
-      "text": "Convert roots like ³√x to x^(1/3) before applying the Rational Power Rule.",
-      "ar": "حوّل الجذور مثل ³√x إلى أسس نسبية x^(1/3) قبل تطبيق قاعدة القوة.",
+      "text": "Convert roots like ³$√x$ to x^(1/3) before applying the Rational Power Rule.",
+      "ar": "حوّل الجذور مثل ³$√x$ إلى أسس نسبية x^(1/3) قبل تطبيق قاعدة القوة.",
       "src": {
         "file": "calculus1-f03",
         "page": 129
@@ -499,8 +499,8 @@
       "difficulty": 1,
       "skill": "applied",
       "origin": "exam",
-      "q": "Find dy/dx for x² - y² = 1 (Exercise 1):",
-      "qAr": "أوجد dy/dx للمعادلة x² - y² = 1 (تمرين 1):",
+      "q": "Find $dy/dx$ for x² - y² = 1 (Exercise 1):",
+      "qAr": "أوجد $dy/dx$ للمعادلة x² - y² = 1 (تمرين 1):",
       "options": [
         "x / y",
         "-x / y",
@@ -538,8 +538,8 @@
       "difficulty": 1,
       "skill": "applied",
       "origin": "exam",
-      "q": "Find dy/dx for xy = 1 (Exercise 3):",
-      "qAr": "أوجد dy/dx للمعادلة xy = 1 (تمرين 3):",
+      "q": "Find $dy/dx$ for xy = 1 (Exercise 3):",
+      "qAr": "أوجد $dy/dx$ للمعادلة xy = 1 (تمرين 3):",
       "options": [
         "-y / x",
         "y / x",
@@ -570,22 +570,22 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Find dy/dx for xy² = x - 8 (Exercise 5):",
-      "qAr": "أوجد dy/dx للمعادلة xy² = x - 8 (تمرين 5):",
+      "q": "Find $dy/dx$ for xy² = x - 8 (Exercise 5):",
+      "qAr": "أوجد $dy/dx$ للمعادلة xy² = x - 8 (تمرين 5):",
       "options": [
-        "(1 - y²) / (2xy)",
-        "(1 + y²) / (2xy)",
+        "$(1 - y²) / (2xy)$",
+        "$(1 + y²) / (2xy)$",
         "1 / (2xy)",
-        "(y² - 1) / (2xy)"
+        "$(y² - 1) / (2xy)$"
       ],
       "optionsAr": [
-        "(1 - y²) / (2xy)",
-        "(1 + y²) / (2xy)",
+        "$(1 - y²) / (2xy)$",
+        "$(1 + y²) / (2xy)$",
         "1 / (2xy)",
-        "(y² - 1) / (2xy)"
+        "$(y² - 1) / (2xy)$"
       ],
       "answer": 0,
-      "explain": "x(2y y') + y² = 1 ⇒ 2xy y' = 1 - y² ⇒ y' = (1 - y²)/(2xy).",
+      "explain": "$x(2y y') + y² = 1 ⇒ 2xy y' = 1 - y² ⇒ y' = (1 - y²)/(2xy).$",
       "explainAr": "2xy y' + y² = 1 ومنه y' = (1 - y²)/(2xy).",
       "whyWrong": {
         "1": "Subtract y² from both sides.",
@@ -603,8 +603,8 @@
       "difficulty": 3,
       "skill": "applied",
       "origin": "exam",
-      "q": "Find dy/dx for xy + sin(xy) = 1 (Exercise 11):",
-      "qAr": "أوجد dy/dx للمعادلة xy + sin(xy) = 1 (تمرين 11):",
+      "q": "Find $dy/dx$ for xy + sin(xy) = 1 (Exercise 11):",
+      "qAr": "أوجد $dy/dx$ للمعادلة xy + sin(xy) = 1 (تمرين 11):",
       "options": [
         "-y / x",
         "y / x",
@@ -619,7 +619,7 @@
       ],
       "answer": 0,
       "explain": "[1 + cos(xy)](xy' + y) = 0 ⇒ y' = [-y(1 + cos(xy))] / [x(1 + cos(xy))] = -y/x.",
-      "explainAr": "بإخراج (1 + cos(xy)) عاملاً مشتركاً واختصاره نحصل على dy/dx = -y/x.",
+      "explainAr": "بإخراج (1 + cos(xy)) عاملاً مشتركاً واختصاره نحصل على $dy/dx$ = -y/x.",
       "whyWrong": {
         "1": "Missing the negative sign.",
         "2": "Forgot to differentiate the inner product xy.",
@@ -670,7 +670,7 @@
       "q": "When differentiating x² + y² = 25 implicitly with respect to x, the right-hand side becomes 0.",
       "qAr": "عند اشتقاق x² + y² = 25 ضمنياً بالنسبة إلى x، يصبح الطرف الأيمن مساوياً للصفر.",
       "answer": true,
-      "explain": "True; D_x(25) = 0 because 25 is a constant.",
+      "explain": "True; $D_x(25)$ = 0 because 25 is a constant.",
       "explainAr": "صحيح؛ لأن 25 عدد ثابت ومشتقته تساوي صفراً.",
       "whyWrong": "A common mistake is leaving 25 unchanged instead of differentiating it to 0.",
       "src": {
@@ -686,7 +686,7 @@
       "q": "Differentiating xy² + y³ = x with respect to x gives x(2y)y' + y² + 3y²y' = 1 (Concepts Review #3).",
       "qAr": "اشتقاق xy² + y³ = x بالنسبة إلى x يعطي x(2y)y' + y² + 3y²y' = 1.",
       "answer": true,
-      "explain": "True; D_x(xy²) = 2xy y' + y² by Product + Chain Rules, D_x(y³) = 3y²y', and D_x(x) = 1.",
+      "explain": "True; $D_x(xy²)$ = 2xy y' + y² by Product + Chain Rules, $D_x(y³)$ = 3y²y', and $D_x(x)$ = 1.",
       "explainAr": "صحيح؛ بتطبيق قاعدتي الضرب والسلسلة على xy² و y³ ومشتقة x تساوي 1.",
       "whyWrong": "Every term is differentiated accurately with respect to x.",
       "src": {
@@ -699,8 +699,8 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Using the Rational Power Rule (Concepts Review #4), D_x[(x² - 5x)^(2/3)] = (____)(x² - 5x)^(-1/3)(2x - 5).",
-      "qAr": "بقاعدة القوة للأسس النسبية، D_x[(x² - 5x)^(2/3)] = (____)(x² - 5x)^(-1/3)(2x - 5).",
+      "q": "Using the Rational Power Rule (Concepts Review #4), $D_x[(x² - 5x)$^(2/3)] = (____)(x² - 5x)^(-1/3)(2x - 5).",
+      "qAr": "بقاعدة القوة للأسس النسبية، $D_x[(x² - 5x)$^(2/3)] = (____)(x² - 5x)^(-1/3)(2x - 5).",
       "answers": [
         "2/3"
       ],
@@ -716,14 +716,14 @@
       "type": "fill",
       "difficulty": 1,
       "skill": "applied",
-      "q": "For the circle x² + y² = 25, implicit differentiation gives dy/dx = ____.",
-      "qAr": "للدائرة x² + y² = 25، يعطي الاشتقاق الضمني dy/dx = ____.",
+      "q": "For the circle x² + y² = 25, implicit differentiation gives $dy/dx$ = ____.",
+      "qAr": "للدائرة x² + y² = 25، يعطي الاشتقاق الضمني $dy/dx$ = ____.",
       "answers": [
         "-x/y",
         "-x / y"
       ],
-      "explain": "2x + 2y(dy/dx) = 0 ⇒ dy/dx = -x/y.",
-      "explainAr": "2x + 2y(dy/dx) = 0 ومنه dy/dx = -x/y.",
+      "explain": "$2x + 2y(dy/dx) = 0 ⇒ dy/dx = -x/y.$",
+      "explainAr": "2x + 2y($dy/dx$) = 0 ومنه $dy/dx$ = -x/y.",
       "src": {
         "file": "calculus1-f03",
         "page": 131
@@ -734,11 +734,11 @@
       "type": "match",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Match each implicit equation from Problem Set 2.7 with its derivative dy/dx:",
-      "qAr": "طابق كل معادلة ضمنية من تمارين القسم 2.7 مع مشتقتها dy/dx:",
+      "q": "Match each implicit equation from Problem Set 2.7 with its derivative $dy/dx$:",
+      "qAr": "طابق كل معادلة ضمنية من تمارين القسم 2.7 مع مشتقتها $dy/dx$:",
       "pairs": [
         {
-          "left": "x² - y² = 1",
+          "left": "$x² - y² = 1$",
           "right": "x / y"
         },
         {
@@ -746,16 +746,16 @@
           "right": "-y / x"
         },
         {
-          "left": "xy² = x - 8",
-          "right": "(1 - y²) / (2xy)"
+          "left": "$xy² = x - 8$",
+          "right": "$(1 - y²) / (2xy)$"
         },
         {
-          "left": "x² + y² = 25",
+          "left": "$x² + y² = 25$",
           "right": "-x / y"
         }
       ],
-      "explain": "Each result follows directly from differentiating both sides w.r.t. x and isolating dy/dx.",
-      "explainAr": "كل نتيجة ناتجة مباشرة عن اشتقاق الطرفين بالنسبة إلى x وعزل dy/dx.",
+      "explain": "Each result follows directly from differentiating both sides w.r.t. x and isolating $dy/dx$.",
+      "explainAr": "كل نتيجة ناتجة مباشرة عن اشتقاق الطرفين بالنسبة إلى x وعزل $dy/dx$.",
       "src": {
         "file": "calculus1-f03",
         "page": "128, 131"
@@ -766,13 +766,13 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Arrange the steps to find dy/dx for 4x³ + 7xy² = 2y³ (Exercise 7):",
-      "qAr": "رتّب خطوات إيجاد dy/dx للمعادلة 4x³ + 7xy² = 2y³ (تمرين 7):",
+      "q": "Arrange the steps to find $dy/dx$ for 4x³ + 7xy² = 2y³ (Exercise 7):",
+      "qAr": "رتّب خطوات إيجاد $dy/dx$ للمعادلة 4x³ + 7xy² = 2y³ (تمرين 7):",
       "items": [
         "Differentiate both sides w.r.t. x: 12x² + 14xy y' + 7y² = 6y² y'",
         "Collect all y' terms on one side: 12x² + 7y² = 6y² y' - 14xy y'",
         "Factor out y': 12x² + 7y² = (6y² - 14xy) y'",
-        "Divide to solve for y': dy/dx = (12x² + 7y²) / (6y² - 14xy)"
+        "Divide to solve for y': $dy/dx$ = (12x² + 7y²) / (6y² - 14xy)"
       ],
       "explain": "Differentiate, collect y' terms, factor out y', and divide.",
       "explainAr": "اشتق، اجمع حدود y'، أخرج y' عاملاً مشتركاً، ثم اقسم.",
@@ -788,8 +788,8 @@
       "skill": "understanding",
       "q": "Outline how implicit differentiation is used to prove the Power Rule for rational exponents y = x^(p/q).",
       "qAr": "لخّص كيف يُستخدم الاشتقاق الضمني لإثبات قاعدة القوة للأسس النسبية y = x^(p/q).",
-      "answer": "Raise both sides of y = x^(p/q) to the qth power to get y^q = x^p. Differentiate both sides implicitly with respect to x to get q·y^(q-1)·(dy/dx) = p·x^(p-1). Solving for dy/dx and substituting y = x^(p/q) yields dy/dx = (p/q)x^(p/q - 1).",
-      "answerAr": "نرفع طرفي المعادلة y = x^(p/q) للقوة q فنحصل على y^q = x^p، ثم نشتق الطرفين ضمنياً بالنسبة إلى x فنجد q·y^(q-1)·(dy/dx) = p·x^(p-1)، وبعزل dy/dx والتعويض عن y نصل إلى dy/dx = (p/q)x^(p/q - 1).",
+      "answer": "Raise both sides of y = x^(p/q) to the qth power to get y^q = x^p. Differentiate both sides implicitly with respect to x to get q·y^(q-1)·($dy/dx$) = p·x^(p-1). Solving for $dy/dx$ and substituting y = x^(p/q) yields $dy/dx$ = (p/q)x^(p/q - 1).",
+      "answerAr": "نرفع طرفي المعادلة y = x^(p/q) للقوة q فنحصل على y^q = x^p، ثم نشتق الطرفين ضمنياً بالنسبة إلى x فنجد q·y^(q-1)·($dy/dx$) = p·x^(p-1)، وبعزل $dy/dx$ والتعويض عن y نصل إلى $dy/dx$ = (p/q)x^(p/q - 1).",
       "keywords": [
         "y^q = x^p",
         "implicitly",

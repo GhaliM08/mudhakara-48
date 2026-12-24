@@ -65,94 +65,94 @@
             [
               "1",
               "Constant Rule",
-              "lim(x→c) k = k"
+              "$lim(x→c) k = k$"
             ],
             [
               "2",
               "Identity Rule",
-              "lim(x→c) x = c"
+              "$lim(x→c) x = c$"
             ],
             [
               "3",
               "Constant Multiple",
-              "lim(x→c) [k · f(x)] = k · lim(x→c) f(x)"
+              "$lim(x→c) [k · f(x)] = k · lim(x→c) f(x)$"
             ],
             [
               "4",
               "Sum Rule",
-              "lim(x→c) [f(x) + g(x)] = lim(x→c) f(x) + lim(x→c) g(x)"
+              "$lim(x→c) [f(x) + g(x)] = lim(x→c) f(x) + lim(x→c) g(x)$"
             ],
             [
               "5",
               "Difference Rule",
-              "lim(x→c) [f(x) - g(x)] = lim(x→c) f(x) - lim(x→c) g(x)"
+              "$lim(x→c) [f(x) - g(x)] = lim(x→c) f(x) - lim(x→c) g(x)$"
             ],
             [
               "6",
               "Product Rule",
-              "lim(x→c) [f(x) · g(x)] = lim(x→c) f(x) · lim(x→c) g(x)"
+              "$lim(x→c) [f(x) · g(x)] = lim(x→c) f(x) · lim(x→c) g(x)$"
             ],
             [
               "7",
               "Quotient Rule",
-              "lim(x→c) [f(x) / g(x)] = [lim f(x)] / [lim g(x)], provided lim g(x) ≠ 0"
+              "$lim(x→c) [f(x) / g(x)] = [lim f(x)] / [lim g(x)], provided lim g(x) ≠ 0$"
             ],
             [
               "8",
               "Power Rule",
-              "lim(x→c) [f(x)]ⁿ = [lim(x→c) f(x)]ⁿ"
+              "$lim(x→c) [f(x)]ⁿ = [lim(x→c) f(x)]ⁿ$"
             ],
             [
               "9",
               "Root Rule",
-              "lim(x→c) ⁿ√f(x) = ⁿ√[lim(x→c) f(x)] (provided lim f(x) > 0 if n is even)"
+              "$lim(x→c) ⁿ√f(x) = ⁿ√[lim(x→c) f(x)] (provided lim f(x) > 0 if n is even)$"
             ]
           ],
           "rowsAr": [
             [
               "1",
               "نهاية الثابت",
-              "lim(x→c) k = k"
+              "$lim(x→c) k = k$"
             ],
             [
               "2",
               "نهاية المتغير",
-              "lim(x→c) x = c"
+              "$lim(x→c) x = c$"
             ],
             [
               "3",
               "المعامل الثابت",
-              "lim(x→c) [k · f(x)] = k · lim(x→c) f(x)"
+              "$lim(x→c) [k · f(x)] = k · lim(x→c) f(x)$"
             ],
             [
               "4",
               "قاعدة الجمع",
-              "lim(x→c) [f(x) + g(x)] = lim(x→c) f(x) + lim(x→c) g(x)"
+              "$lim(x→c) [f(x) + g(x)] = lim(x→c) f(x) + lim(x→c) g(x)$"
             ],
             [
               "5",
               "قاعدة الطرح",
-              "lim(x→c) [f(x) - g(x)] = lim(x→c) f(x) - lim(x→c) g(x)"
+              "$lim(x→c) [f(x) - g(x)] = lim(x→c) f(x) - lim(x→c) g(x)$"
             ],
             [
               "6",
               "قاعدة الضرب",
-              "lim(x→c) [f(x) · g(x)] = lim(x→c) f(x) · lim(x→c) g(x)"
+              "$lim(x→c) [f(x) · g(x)] = lim(x→c) f(x) · lim(x→c) g(x)$"
             ],
             [
               "7",
               "قاعدة القسمة",
-              "lim(x→c) [f(x) / g(x)] = [lim f(x)] / [lim g(x)] بشرط lim g(x) ≠ 0"
+              "$lim(x→c) [f(x) / g(x)] = [lim f(x)] / [lim g(x)]$ بشرط lim g(x) ≠ 0"
             ],
             [
               "8",
               "قاعدة القوة",
-              "lim(x→c) [f(x)]ⁿ = [lim(x→c) f(x)]ⁿ"
+              "$lim(x→c) [f(x)]ⁿ = [lim(x→c) f(x)]ⁿ$"
             ],
             [
               "9",
               "قاعدة الجذر",
-              "lim(x→c) ⁿ√f(x) = ⁿ√[lim(x→c) f(x)] (بشرط lim f(x) > 0 إذا كان n زوجياً)"
+              "$lim(x→c)$ ⁿ$√f$(x) = ⁿ√[$lim(x→c) f(x)] ($بشرط lim f(x) > 0 إذا كان n زوجياً)"
             ]
           ],
           "src": {
@@ -184,8 +184,8 @@
           "origin": "exam",
           "difficulty": 2,
           "skill": "applied",
-          "q": "If lim(x→5) f(x) = 2 and lim(x→5) g(x) = 1, then lim(x→5) [f³(x) · √(g(x) + 3)] equals: (Midterm Q95)",
-          "qAr": "إذا كانت lim(x→5) f(x) = 2 و lim(x→5) g(x) = 1، فإن lim(x→5) [f³(x) · √(g(x) + 3)] تساوي: (سؤال ميد Q95)",
+          "q": "If $lim(x→5) f(x) = 2 and lim(x→5) g(x) = 1$, then $lim(x→5) [f$³(x) · $√(g(x)$ + 3)] equals: (Midterm Q95)",
+          "qAr": "إذا كانت $lim(x→5) f(x) = 2$ و $lim(x→5) g(x) = 1$، فإن $lim(x→5) [f$³(x) · $√(g(x)$ + 3)] تساوي: (سؤال ميد Q95)",
           "options": [
             "2",
             "4",
@@ -199,12 +199,12 @@
             "16"
           ],
           "answer": 3,
-          "explain": "Apply Product, Power, and Root rules: (2)³ · √(1 + 3) = 8 · √4 = 8 · 2 = 16.",
-          "explainAr": "بتطبيق قواعد الضرب والقوة والجذر: 2³ · √(1 + 3) = 8 · 2 = 16.",
+          "explain": "Apply Product, Power, and Root rules: (2)³ · $√(1 + 3)$ = 8 · $√4$ = 8 · 2 = 16.",
+          "explainAr": "بتطبيق قواعد الضرب والقوة والجذر: 2³ · $√(1 + 3)$ = 8 · 2 = 16.",
           "whyWrong": {
-            "0": "2 is only √(g(x) + 3), omitting f³(x).",
-            "1": "Forgot to cube f(x): 2 · 2 = 4 instead of 2³ · 2 = 16.",
-            "2": "8 is only f³(x), forgetting to multiply by √4 = 2."
+            "0": "2 is only $√(g(x)$ + 3), omitting f³(x).",
+            "1": "$Forgot to cube f(x): 2 · 2 = 4 instead of 2³ · 2 = 16.$",
+            "2": "8 is only f³(x), forgetting to multiply by $√4$ = 2."
           },
           "src": {
             "file": "calculus1-f02",
@@ -216,18 +216,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "Evaluate Exercise 9: lim(t→-2) (2t³ + 15)¹³",
-          "qAr": "احسب التمرين 9: lim(t→-2) (2t³ + 15)¹³",
+          "q": "Evaluate Exercise 9: $lim(t→-2) (2t$³ + 15)¹³",
+          "qAr": "احسب التمرين 9: $lim(t→-2) (2t$³ + 15)¹³",
           "options": [
             "1",
             "-1",
-            "31¹³",
+            "$31¹³$",
             "-13"
           ],
           "optionsAr": [
             "1",
             "-1",
-            "31¹³",
+            "$31¹³$",
             "-13"
           ],
           "answer": 1,
@@ -264,7 +264,7 @@
           "type": "diagram",
           "kind": "flow",
           "title": "Decision Flowchart for Evaluating lim(x→c) f(x) (Summary p. 3)",
-          "titleAr": "مخطط قرار حساب النهاية lim(x→c) f(x) (من الملخص ص 3)",
+          "titleAr": "مخطط قرار حساب النهاية $lim(x→c) f(x) ($من الملخص ص 3)",
           "steps": [
             {
               "label": "1. Direct Substitution",
@@ -279,7 +279,7 @@
               "detail": "Re-evaluate the simplified expression by direct substitution to obtain the finite limit L."
             },
             {
-              "label": "4. Denominator = 0, Numerator ≠ 0",
+              "label": "$4. Denominator = 0, Numerator ≠ 0$",
               "detail": "Zero in the denominator cannot be removed; the limit diverges to ±∞ (or does not exist)."
             }
           ],
@@ -312,8 +312,8 @@
           "origin": "exam",
           "difficulty": 2,
           "skill": "applied",
-          "q": "Find lim(x→4) (x - 4) / (√x - 2): (Midterm Q93)",
-          "qAr": "أوجد lim(x→4) (x - 4) / (√x - 2): (سؤال ميد Q93)",
+          "q": "Find $lim(x→4) (x - 4) / ($√x$ - 2)$: (Midterm Q93)",
+          "qAr": "أوجد $lim(x→4) (x - 4) / ($√x$ - 2)$: (سؤال ميد Q93)",
           "options": [
             "0",
             "2",
@@ -327,12 +327,12 @@
             "16"
           ],
           "answer": 2,
-          "explain": "Factor x - 4 = (√x - 2)(√x + 2), cancel (√x - 2), and substitute x = 4: √4 + 2 = 2 + 2 = 4.",
-          "explainAr": "نحلل البسط إلى (√x - 2)(√x + 2) ونختصر (√x - 2)، ثم نعوض x = 4: √4 + 2 = 4.",
+          "explain": "Factor x - 4 = ($√x$ - 2)($√x$ + 2), cancel ($√x$ - 2), and substitute x = 4: $√4$ + 2 = 2 + 2 = 4.",
+          "explainAr": "نحلل البسط إلى ($√x$ - 2)($√x$ + 2) ونختصر ($√x$ - 2)، ثم نعوض x = 4: $√4$ + 2 = 4.",
           "whyWrong": {
             "0": "0/0 is indeterminate, not 0.",
-            "1": "2 is √4 alone, forgetting + 2.",
-            "3": "16 is 4², not √4 + 2."
+            "1": "$2 is √4 alone, forgetting + 2.$",
+            "3": "16 is 4², not $√4$ + 2."
           },
           "src": {
             "file": "calculus1-f02",
@@ -344,18 +344,18 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "Evaluate Exercise 19: lim(x→1) (x² + x - 2) / (x² - 1)",
-          "qAr": "احسب التمرين 19: lim(x→1) (x² + x - 2) / (x² - 1)",
+          "q": "Evaluate Exercise 19: $lim(x→1) (x$² + x - 2) / (x² - 1)",
+          "qAr": "احسب التمرين 19: $lim(x→1) (x$² + x - 2) / (x² - 1)",
           "options": [
             "0",
-            "1/2",
-            "3/2",
+            "$1/2$",
+            "$3/2$",
             "3"
           ],
           "optionsAr": [
             "0",
-            "1/2",
-            "3/2",
+            "$1/2$",
+            "$3/2$",
             "3"
           ],
           "answer": 2,
@@ -438,18 +438,18 @@
           "origin": "exam",
           "difficulty": 2,
           "skill": "applied",
-          "q": "Find lim(x→0) (sin x) / [x(x + 2)]: (Midterm Q115)",
-          "qAr": "أوجد lim(x→0) (sin x) / [x(x + 2)]: (سؤال ميد Q115)",
+          "q": "Find $lim(x→0) (sin x) / [x(x + 2)]$: (Midterm Q115)",
+          "qAr": "أوجد $lim(x→0) (sin x) / [x(x + 2)]$: (سؤال ميد Q115)",
           "options": [
             "1",
             "2",
-            "1/2",
+            "$1/2$",
             "0"
           ],
           "optionsAr": [
             "1",
             "2",
-            "1/2",
+            "$1/2$",
             "0"
           ],
           "answer": 2,
@@ -471,11 +471,11 @@
           "origin": "exam",
           "difficulty": 1,
           "skill": "recall",
-          "q": "lim(x→1) (sin x) / x = 1. (Midterm Q114 trap)",
-          "qAr": "النهاية lim(x→1) (sin x) / x تساوي 1. (فخ سؤال ميد Q114)",
+          "q": "$lim(x→1) (sin x) / x = 1. (Midterm Q114 trap)$",
+          "qAr": "النهاية $lim(x→1) (sin x) / x$ تساوي 1. (فخ سؤال ميد Q114)",
           "answer": false,
-          "explain": "False; lim(x→0) (sin x)/x = 1, whereas lim(x→1) (sin x)/x = sin(1)/1 = sin(1) ≈ 0.8415.",
-          "explainAr": "خطأ؛ القاعدة هي lim(x→0) (sin x)/x = 1، أما عند x → 1 فالناتج هو sin(1) ≈ 0.8415.",
+          "explain": "False; $lim(x→0) (sin x)/x = 1$, whereas $lim(x→1) (sin x)/x = sin(1)/1 = sin(1)$ ≈ 0.8415.",
+          "explainAr": "خطأ؛ القاعدة هي $lim(x→0) (sin x)/x = 1$، أما عند x → 1 فالناتج هو sin(1) ≈ 0.8415.",
           "whyWrong": "Always check that x approaches 0 (not 1) before applying (sin x)/x → 1.",
           "src": {
             "file": "calculus1-f02",
@@ -524,7 +524,7 @@
     },
     {
       "term": "Substitution Theorem",
-      "def": "The theorem stating that for any polynomial or rational function f, lim(x→c) f(x) = f(c) whenever f(c) is defined (nonzero denominator).",
+      "def": "The theorem stating that for any polynomial or rational function f, $lim(x→c) f(x) = f(c) whenever f(c) is defined (nonzero denominator)$.",
       "ar": "نظرية التعويض: تنص على أن نهاية كثيرة الحدود أو الدالة الكسرية عند c تساوي f(c) بشرط عدم انعدام المقام.",
       "src": {
         "file": "calculus1-f03",
@@ -542,7 +542,7 @@
     },
     {
       "term": "Conjugate Rationalization",
-      "def": "Multiplying numerator and denominator by the conjugate (e.g., √x + 2 for √x - 2) to eliminate a 0/0 indeterminate form involving radicals.",
+      "def": "Multiplying numerator and denominator by the conjugate (e.g., $√x$ + 2 for $√x$ - 2) to eliminate a 0/0 indeterminate form involving radicals.",
       "ar": "الضرب في المرافق: طريقة جبرية للتخلص من الجذور وإزالة الصيغة غير المعينة 0/0.",
       "src": {
         "file": "calculus1-f02",
@@ -551,7 +551,7 @@
     },
     {
       "term": "Quotient Rule for Limits",
-      "def": "lim(x→c) [f(x)/g(x)] = [lim f(x)] / [lim g(x)], valid only when lim(x→c) g(x) ≠ 0.",
+      "def": "$lim(x→c) [f(x)/g(x)] = [lim f(x)] / [lim g(x)]$, valid only when $lim(x→c) g(x) ≠ 0$.",
       "ar": "قاعدة القسمة للنهايات: نهاية خارج القسمة تساوي خارج قسمة النهايتين بشرط أن نهاية المقام لا تساوي صفراً.",
       "src": {
         "file": "calculus1-f03",
@@ -560,8 +560,8 @@
     },
     {
       "term": "Special Trigonometric Limit",
-      "def": "The fundamental limit lim(x→0) (sin x)/x = 1 (with x in radians).",
-      "ar": "النهاية المثلثية الخاصة: النهاية الأساسية lim(x→0) (sin x)/x = 1.",
+      "def": "The fundamental limit $lim(x→0) (sin x)/x = 1 (with x in radians)$.",
+      "ar": "النهاية المثلثية الخاصة: النهاية الأساسية $lim(x→0) (sin x)/x = 1$.",
       "src": {
         "file": "calculus1-f02",
         "page": 19
@@ -570,8 +570,8 @@
   ],
   "dontForget": [
     {
-      "text": "Always try direct substitution FIRST: in lim(x→3) (x² - 9)/(x + 3) or Exercise 13, the denominator is nonzero, so the answer is immediately 0.",
-      "ar": "جرّب التعويض المباشر دائماً أولاً: في lim(x→3) (x² - 9)/(x + 3) أو التمرين 13، المقام غير صفري فالجواب فوراً 0.",
+      "text": "Always try direct substitution FIRST: in $lim(x→3) (x$² - 9)/(x + 3) or Exercise 13, the denominator is nonzero, so the answer is immediately 0.",
+      "ar": "جرّب التعويض المباشر دائماً أولاً: في $lim(x→3) (x$² - 9)/(x + 3) أو التمرين 13، المقام غير صفري فالجواب فوراً 0.",
       "src": [
         {
           "file": "calculus1-f03",
@@ -584,7 +584,7 @@
       ]
     },
     {
-      "text": "The Quotient Rule requires lim(x→c) g(x) ≠ 0; if the denominator approaches 0, you cannot split the limit directly.",
+      "text": "The Quotient Rule requires $lim(x→c) g(x) ≠ 0$; if the denominator approaches 0, you cannot split the limit directly.",
       "ar": "تشترط قاعدة القسمة أن تكون نهاية المقام ≠ 0؛ وإذا آلت نهاية المقام إلى صفر فلا يجوز توزيع النهاية مباشرة.",
       "src": {
         "file": "calculus1-f03",
@@ -592,16 +592,16 @@
       }
     },
     {
-      "text": "Remember lim(x→0) (sin x)/x = 1 ONLY when x → 0, never when x → 1 or x → ∞.",
-      "ar": "تذكّر أن lim(x→0) (sin x)/x = 1 تصح فقط عند x → 0، وليس عند x → 1 أو x → ∞.",
+      "text": "Remember $lim(x→0) (sin x)/x = 1 ONLY when x$ → 0, never when x → 1 or x → ∞.",
+      "ar": "تذكّر أن $lim(x→0) (sin x)/x = 1$ تصح فقط عند x → 0، وليس عند x → 1 أو x → ∞.",
       "src": {
         "file": "calculus1-f02",
         "page": 19
       }
     },
     {
-      "text": "When factoring x - a with √x in the denominator, treat x - a as a difference of squares: (√x - √a)(√x + √a).",
-      "ar": "عند وجود x - a مع √x في المقام، حلّل x - a كفرق بين مربعين: (√x - √a)(√x + √a).",
+      "text": "When factoring x - a with $√x$ in the denominator, treat x - a as a difference of squares: ($√x$ - $√a$)($√x$ + $√a$).",
+      "ar": "عند وجود x - a مع $√x$ في المقام، حلّل x - a كفرق بين مربعين: ($√x$ - $√a$)($√x$ + $√a$).",
       "src": {
         "file": "calculus1-f02",
         "page": 15
@@ -615,16 +615,16 @@
       "origin": "exam",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Find lim(x→3) (x² - 10x + 21) / (x² - 5x + 6): (Midterm Q94)",
-      "qAr": "أوجد lim(x→3) (x² - 10x + 21) / (x² - 5x + 6): (سؤال ميد Q94)",
+      "q": "Find $lim(x→3) (x$² - 10x + 21) / (x² - 5x + 6): (Midterm Q94)",
+      "qAr": "أوجد $lim(x→3) (x$² - 10x + 21) / (x² - 5x + 6): (سؤال ميد Q94)",
       "options": [
-        "21/6",
+        "$21/6$",
         "-7",
         "3",
         "-4"
       ],
       "optionsAr": [
-        "21/6",
+        "$21/6$",
         "-7",
         "3",
         "-4"
@@ -648,22 +648,22 @@
       "origin": "exam",
       "difficulty": 1,
       "skill": "applied",
-      "q": "Find lim(x→3) (x² - 9) / (x - 3): (Midterm Q98)",
-      "qAr": "أوجد lim(x→3) (x² - 9) / (x - 3): (سؤال ميد Q98)",
+      "q": "Find $lim(x→3) (x$² - 9) / (x - 3): (Midterm Q98)",
+      "qAr": "أوجد $lim(x→3) (x$² - 9) / (x - 3): (سؤال ميد Q98)",
       "options": [
         "6",
         "3",
-        "∞",
+        "$∞$",
         "0"
       ],
       "optionsAr": [
         "6",
         "3",
-        "∞",
+        "$∞$",
         "0"
       ],
       "answer": 0,
-      "explain": "Factor x² - 9 = (x - 3)(x + 3), cancel (x - 3), and evaluate lim(x→3) (x + 3) = 6.",
+      "explain": "Factor x² - 9 = (x - 3)(x + 3), cancel (x - 3), and evaluate $lim(x→3) (x + 3) = 6$.",
       "explainAr": "نحلل البسط إلى (x - 3)(x + 3) ونختصر (x - 3)، ثم نعوض x = 3 فنحصل على 6.",
       "whyWrong": {
         "1": "Forgot to add 3 + 3.",
@@ -681,18 +681,18 @@
       "origin": "exam",
       "difficulty": 1,
       "skill": "applied",
-      "q": "Find lim(x→3) (x² - 9) / (x + 3): (Midterm Q100)",
-      "qAr": "أوجد lim(x→3) (x² - 9) / (x + 3): (سؤال ميد Q100)",
+      "q": "Find $lim(x→3) (x$² - 9) / (x + 3): (Midterm Q100)",
+      "qAr": "أوجد $lim(x→3) (x$² - 9) / (x + 3): (سؤال ميد Q100)",
       "options": [
         "6",
         "3",
-        "∞",
+        "$∞$",
         "0"
       ],
       "optionsAr": [
         "6",
         "3",
-        "∞",
+        "$∞$",
         "0"
       ],
       "answer": 3,
@@ -714,18 +714,18 @@
       "origin": "exam",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Find lim(x→2) (x - 2) / (x² - 4): (Midterm Q101)",
-      "qAr": "أوجد lim(x→2) (x - 2) / (x² - 4): (سؤال ميد Q101)",
+      "q": "Find $lim(x→2) (x - 2) / (x$² - 4): (Midterm Q101)",
+      "qAr": "أوجد $lim(x→2) (x - 2) / (x$² - 4): (سؤال ميد Q101)",
       "options": [
         "4",
-        "1/4",
-        "∞",
+        "$1/4$",
+        "$∞$",
         "0"
       ],
       "optionsAr": [
         "4",
-        "1/4",
-        "∞",
+        "$1/4$",
+        "$∞$",
         "0"
       ],
       "answer": 1,
@@ -747,18 +747,18 @@
       "origin": "exam",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Find lim(x→2) (x² + x - 6) / [(x - 2)(x - 1)²]: (Midterm Q117)",
-      "qAr": "أوجد lim(x→2) (x² + x - 6) / [(x - 2)(x - 1)²]: (سؤال ميد Q117)",
+      "q": "Find $lim(x→2) (x$² + x - 6) / [(x - 2)(x - 1)²]: (Midterm Q117)",
+      "qAr": "أوجد $lim(x→2) (x$² + x - 6) / [(x - 2)(x - 1)²]: (سؤال ميد Q117)",
       "options": [
         "5",
-        "3/2",
-        "∞",
+        "$3/2$",
+        "$∞$",
         "0"
       ],
       "optionsAr": [
         "5",
-        "3/2",
-        "∞",
+        "$3/2$",
+        "$∞$",
         "0"
       ],
       "answer": 0,
@@ -779,8 +779,8 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Given lim(x→a) f(x) = 3 and lim(x→a) g(x) = -1, find Exercise 27: lim(x→a) g(x)[f(x) + 3]",
-      "qAr": "إذا كانت lim(x→a) f(x) = 3 و lim(x→a) g(x) = -1، أوجد التمرين 27: lim(x→a) g(x)[f(x) + 3]",
+      "q": "Given $lim(x→a) f(x) = 3 and lim(x→a) g(x) = -1$, find Exercise 27: $lim(x→a) g(x)[f(x) + 3]$",
+      "qAr": "إذا كانت $lim(x→a) f(x) = 3$ و $lim(x→a) g(x) = -1$، أوجد التمرين 27: $lim(x→a) g(x)[f(x) + 3]$",
       "options": [
         "6",
         "-6",
@@ -811,8 +811,8 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "By the Substitution Theorem, for any polynomial P(x), lim(x→c) P(x) = P(c) for every real number c.",
-      "qAr": "وفق نظرية التعويض، لأي كثيرة حدود P(x) فإن lim(x→c) P(x) = P(c) لكل عدد حقيقي c.",
+      "q": "By the Substitution Theorem, for any polynomial P(x), $lim(x→c) P(x) = P(c) for every real number c$.",
+      "qAr": "وفق نظرية التعويض، لأي كثيرة حدود P(x) فإن $lim(x→c) P(x) = P(c)$ لكل عدد حقيقي c.",
       "answer": true,
       "explain": "True; polynomials are defined for all real numbers and their limits can always be evaluated by direct substitution.",
       "explainAr": "صحيح؛ كثيرات الحدود معرّفة على جميع الأعداد الحقيقية وتُحسب نهاياتها دائماً بالتعويض المباشر.",
@@ -827,8 +827,8 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "If lim(x→c) [f(x) + g(x)] exists, then lim(x→c) f(x) and lim(x→c) g(x) must each exist individually.",
-      "qAr": "إذا وجدت النهاية lim(x→c) [f(x) + g(x)]، فيجب أن توجد كل من lim(x→c) f(x) و lim(x→c) g(x) على حدة.",
+      "q": "If $lim(x→c) [f(x) + g(x)]$ exists, then $lim(x→c) f(x) and lim(x→c) g(x) must each exist individually$.",
+      "qAr": "إذا وجدت النهاية $lim(x→c) [f(x) + g(x)]$، فيجب أن توجد كل من $lim(x→c) f(x)$ و $lim(x→c) g(x)$ على حدة.",
       "answer": false,
       "explain": "False; for example, f(x) = 1/(x - 2) and g(x) = -1/(x - 2) have no limits at x = 2, yet their sum is identically 0, whose limit exists and equals 0.",
       "explainAr": "خطأ؛ مثلاً f(x) = 1/(x-2) و g(x) = -1/(x-2) ليس لهما نهاية عند 2، ومع ذلك مجموعهما 0 وله نهاية تساوي 0.",
@@ -844,8 +844,8 @@
       "origin": "exam",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Find Midterm Q96: lim(x→7) (x² - 10x + 21) / (x - 7) = ____.",
-      "qAr": "أوجد سؤال ميد Q96: lim(x→7) (x² - 10x + 21) / (x - 7) = ____.",
+      "q": "Find Midterm Q96: $lim(x→7) (x$² - 10x + 21) / (x - 7) = ____.",
+      "qAr": "أوجد سؤال ميد Q96: $lim(x→7) (x$² - 10x + 21) / (x - 7) = ____.",
       "answers": [
         "4"
       ],
@@ -865,19 +865,19 @@
       "qAr": "طابق كل تمرين مقرر من القسم 1.3 بقيمته الدقيقة:",
       "pairs": [
         {
-          "left": "Exercise 1: lim(x→1) (2x + 1)",
+          "left": "Exercise 1: $lim(x→1) (2x + 1)$",
           "right": "3"
         },
         {
-          "left": "Exercise 5: lim(x→2) (2x + 1)/(5 - 3x)",
+          "left": "Exercise 5: $lim(x→2) (2x + 1)/(5 - 3x)$",
           "right": "-5"
         },
         {
-          "left": "Exercise 13: lim(x→2) (x² - 4)/(x² + 4)",
+          "left": "Exercise 13: $lim(x→2) (x$² - 4)/(x² + 4)",
           "right": "0"
         },
         {
-          "left": "Exercise 15: lim(x→-1) (x² - 2x - 3)/(x + 1)",
+          "left": "Exercise 15: $lim(x→-1) (x$² - 2x - 3)/(x + 1)",
           "right": "-4"
         }
       ],
@@ -893,16 +893,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Order the steps to evaluate Midterm Q93: lim(x→4) (x - 4) / (√x - 2):",
-      "qAr": "رتّب خطوات حل سؤال الميد Q93: lim(x→4) (x - 4) / (√x - 2):",
+      "q": "Order the steps to evaluate Midterm Q93: $lim(x→4) (x - 4) / ($√x$ - 2)$:",
+      "qAr": "رتّب خطوات حل سؤال الميد Q93: $lim(x→4) (x - 4) / ($√x$ - 2)$:",
       "items": [
         "Verify that direct substitution at x = 4 produces the indeterminate form 0/0",
-        "Rewrite the numerator x - 4 as (√x - 2)(√x + 2)",
-        "Cancel the common factor (√x - 2) from numerator and denominator",
-        "Substitute x = 4 into (√x + 2) to obtain √4 + 2 = 4"
+        "Rewrite the numerator x - 4 as ($√x$ - 2)($√x$ + 2)",
+        "Cancel the common factor ($√x$ - 2) from numerator and denominator",
+        "Substitute x = 4 into ($√x$ + 2) to obtain $√4$ + 2 = 4"
       ],
-      "explain": "Factoring x - 4 as a difference of squares in √x eliminates the 0/0 form cleanly.",
-      "explainAr": "تحليل x - 4 كفرق بين مربعين بدلالة √x يزيل الصيغة 0/0 بسهولة.",
+      "explain": "Factoring x - 4 as a difference of squares in $√x$ eliminates the 0/0 form cleanly.",
+      "explainAr": "تحليل x - 4 كفرق بين مربعين بدلالة $√x$ يزيل الصيغة 0/0 بسهولة.",
       "src": {
         "file": "calculus1-f02",
         "page": 15
@@ -915,8 +915,8 @@
       "skill": "recall",
       "q": "State the Squeeze Theorem (Theorem D) and give the famous trigonometric limit proved using it.",
       "qAr": "اذكر نص نظرية الساندويتش (الإحاطة) واذكر النهاية المثلثية الشهيرة التي تُثبت بها.",
-      "answer": "If f(x) ≤ g(x) ≤ h(x) for all x in an open interval containing c (except possibly at c), and lim(x→c) f(x) = lim(x→c) h(x) = L, then lim(x→c) g(x) = L. It is used to prove lim(x→0) (sin x)/x = 1.",
-      "answerAr": "إذا كان f(x) ≤ g(x) ≤ h(x) لكل x بالقرب من c، وكانت نهاية f ونهاية h عند c تساويان L، فإن نهاية g عند c تساوي L. وتُستخدم لإثبات أن lim(x→0) (sin x)/x = 1.",
+      "answer": "If f(x) ≤ g(x) ≤ h(x) for all x in an open interval containing c (except possibly at c), and $lim(x→c) f(x) = lim(x→c) h(x) = L$, then $lim(x→c) g(x) = L$. It is used to prove $lim(x→0) (sin x)/x = 1$.",
+      "answerAr": "إذا كان f(x) ≤ g(x) ≤ h(x) لكل x بالقرب من c، وكانت نهاية f ونهاية h عند c تساويان L، فإن نهاية g عند c تساوي L. وتُستخدم لإثبات أن $lim(x→0) (sin x)/x = 1$.",
       "keywords": [
         "f(x) ≤ g(x) ≤ h(x)",
         "L",
@@ -1086,13 +1086,13 @@
       "qAr": "احسب النهاية $lim(x→3) (x² − 9)/(x − 3)$.",
       "options": [
         "3",
-        "∞",
+        "$∞$",
         "6",
         "0"
       ],
       "optionsAr": [
         "3",
-        "∞",
+        "$∞$",
         "6",
         "0"
       ],

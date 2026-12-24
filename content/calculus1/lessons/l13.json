@@ -40,8 +40,8 @@
         {
           "type": "def",
           "term": "Linearity of the Differentiation Operator D_x",
-          "text": "The differentiation operator D_x is a linear operator: it pulls out constant multiples, D_x[k·f(x)] = k·D_x[f(x)], and distributes across sums and differences, D_x[f(x) ± g(x)] = D_x[f(x)] ± D_x[g(x)].",
-          "ar": "مؤثر الاشتقاق D_x مؤثر خطي: يُخرج الثابت المضروب خارج الاشتقاق D_x[k·f(x)] = k·D_x[f(x)]، ويتوزع على الجمع والطرح D_x[f(x) ± g(x)] = D_x[f(x)] ± D_x[g(x)].",
+          "text": "The differentiation operator D_x is a linear operator: it pulls out constant multiples, $D_x[k·f(x)$] = k·$D_x[f(x)$], and distributes across sums and differences, $D_x[f(x)$ ± g(x)] = $D_x[f(x)$] ± $D_x[g(x)$].",
+          "ar": "مؤثر الاشتقاق D_x مؤثر خطي: يُخرج الثابت المضروب خارج الاشتقاق $D_x[k·f(x)$] = k·$D_x[f(x)$]، ويتوزع على الجمع والطرح $D_x[f(x)$ ± g(x)] = $D_x[f(x)$] ± $D_x[g(x)$].",
           "src": [
             {
               "file": "calculus1-f03",
@@ -64,54 +64,54 @@
           "rows": [
             [
               "Constant Rule",
-              "D_x(k) = 0",
+              "$D_x(k) = 0$",
               "Derivative of any constant (e.g., 7, π, π²) is 0"
             ],
             [
               "Identity Rule",
-              "D_x(x) = 1",
+              "$D_x(x) = 1$",
               "Slope of y = x is always 1"
             ],
             [
               "Power Rule (integer n)",
-              "D_x(xⁿ) = n·xⁿ⁻¹",
+              "$D_x(xⁿ) = n·xⁿ⁻¹$",
               "Works for positive AND negative integers n"
             ],
             [
               "Constant Multiple Rule",
-              "D_x[k·f(x)] = k·D_x[f(x)]",
-              "D_x(2x²) = 2·(2x) = 4x"
+              "$D_x[k·f(x)] = k·D_x[f(x)]$",
+              "$D_x(2x²) = 2·(2x) = 4x$"
             ],
             [
               "Sum & Difference Rules",
-              "D_x[f(x) ± g(x)] = f'(x) ± g'(x)",
+              "$D_x[f(x) ± g(x)] = f'(x) ± g'(x)$",
               "Differentiate term-by-term"
             ]
           ],
           "rowsAr": [
             [
               "قاعدة الثابت",
-              "D_x(k) = 0",
+              "$D_x(k) = 0$",
               "مشتقة أي ثابت (مثل 7 أو π أو π²) تساوي صفراً"
             ],
             [
               "قاعدة الدالة المحايدة",
-              "D_x(x) = 1",
+              "$D_x(x) = 1$",
               "ميل المستقيم y = x يساوي دائماً 1"
             ],
             [
               "قاعدة القوة (لأي عدد صحيح n)",
-              "D_x(xⁿ) = n·xⁿ⁻¹",
+              "$D_x(xⁿ) = n·xⁿ⁻¹$",
               "تنطبق على الأسس الصحيحة الموجبة والسالبة"
             ],
             [
               "قاعدة الثابت في دالة",
-              "D_x[k·f(x)] = k·D_x[f(x)]",
-              "D_x(2x²) = 2·(2x) = 4x"
+              "$D_x[k·f(x)] = k·D_x[f(x)]$",
+              "$D_x(2x²) = 2·(2x) = 4x$"
             ],
             [
               "قاعدة الجمع والطرح",
-              "D_x[f(x) ± g(x)] = f'(x) ± g'(x)",
+              "$D_x[f(x) ± g(x)] = f'(x) ± g'(x)$",
               "اشتق كل حد على حدة"
             ]
           ],
@@ -129,8 +129,8 @@
         {
           "type": "example",
           "title": "Power, Negative Exponent & Linearity Exercises (Ex. 1, 5; Exer. 1, 5, 9, 11, 15)",
-          "text": "1) Exercise 1 — D_x(2x²) = 2 · D_x(x²) = 2(2x) = 4x.\n\n2) Exercise 5 — D_x(2x⁻²) = 2 · (-2x⁻³) = -4x⁻³ = -4/x³.\n\n3) Exercise 9 — D_x(100 / x⁵) = 100 · D_x(x⁻⁵) = 100(-5x⁻⁶) = -500x⁻⁶ = -500 / x⁶.\n\n4) Exercise 11 — D_x(x² + 2x) = D_x(x²) + 2 D_x(x) = 2x + 2.\n\n5) Exercise 15 — D_x(πx⁷ - 2x⁵ - 5x⁻²) = π(7x⁶) - 2(5x⁴) - 5(-2x⁻³) = 7πx⁶ - 10x⁴ + 10x⁻³.",
-          "ar": "1) تمرين 1: D_x(2x²) = 4x.\n2) تمرين 5: D_x(2x⁻²) = -4x⁻³.\n3) تمرين 9: نعيد كتابة 100/x⁵ = 100x⁻⁵ فتكون المشتقة -500x⁻⁶ = -500/x⁶.\n4) تمرين 11: D_x(x² + 2x) = 2x + 2.\n5) تمرين 15: D_x(πx⁷ - 2x⁵ - 5x⁻²) = 7πx⁶ - 10x⁴ + 10x⁻³.",
+          "text": "1) Exercise 1 — $D_x(2x²)$ = 2 · $D_x(x²)$ = 2(2x) = 4x.\n\n2) Exercise 5 — $D_x(2x⁻²)$ = 2 · (-2x⁻³) = -4x⁻³ = -4/x³.\n\n3) Exercise 9 — $D_x(100 / x⁵)$ = 100 · $D_x(x⁻⁵)$ = 100(-5x⁻⁶) = -500x⁻⁶ = -500 / x⁶.\n\n4) Exercise 11 — $D_x(x² + 2x)$ = $D_x(x²)$ + 2 $D_x(x)$ = 2x + 2.\n\n5) Exercise 15 — $D_x(πx⁷ - 2x⁵ - 5x⁻²)$ = π(7x⁶) - 2(5x⁴) - 5(-2x⁻³) = 7πx⁶ - 10x⁴ + 10x⁻³.",
+          "ar": "1) تمرين 1: $D_x(2x²)$ = 4x.\n2) تمرين 5: $D_x(2x⁻²)$ = -4x⁻³.\n3) تمرين 9: نعيد كتابة 100/x⁵ = 100x⁻⁵ فتكون المشتقة -500x⁻⁶ = -500/x⁶.\n4) تمرين 11: $D_x(x² + 2x)$ = 2x + 2.\n5) تمرين 15: $D_x(πx⁷ - 2x⁵ - 5x⁻²)$ = 7πx⁶ - 10x⁴ + 10x⁻³.",
           "src": {
             "file": "calculus1-f03",
             "page": 107
@@ -152,19 +152,19 @@
         {
           "id": "l13-s1-c1",
           "type": "mcq",
-          "q": "Find D_x(100 / x⁵) (Exercise 9):",
-          "qAr": "أوجد D_x(100 / x⁵) (تمرين 9):",
+          "q": "Find $D_x(100 / x⁵)$ (Exercise 9):",
+          "qAr": "أوجد $D_x(100 / x⁵)$ (تمرين 9):",
           "options": [
-            "-500 / x⁶",
-            "-500 / x⁴",
-            "500 / x⁶",
-            "20 / x⁴"
+            "$-500 / x⁶$",
+            "$-500 / x⁴$",
+            "$500 / x⁶$",
+            "$20 / x⁴$"
           ],
           "optionsAr": [
-            "-500 / x⁶",
-            "-500 / x⁴",
-            "500 / x⁶",
-            "20 / x⁴"
+            "$-500 / x⁶$",
+            "$-500 / x⁴$",
+            "$500 / x⁶$",
+            "$20 / x⁴$"
           ],
           "answer": 0,
           "explain": "Rewrite as 100x⁻⁵. By the Power Rule, 100(-5)x⁻⁵⁻¹ = -500x⁻⁶ = -500/x⁶.",
@@ -188,7 +188,7 @@
             "10",
             "+10"
           ],
-          "explain": "D_x(-5x⁻²) = -5(-2x⁻³) = +10x⁻³.",
+          "explain": "$D_x(-5x⁻²) = -5(-2x⁻³) = +10x⁻³.$",
           "explainAr": "مشتقة -5x⁻² هي -5(-2x⁻³) = +10x⁻³.",
           "src": {
             "file": "calculus1-f03",
@@ -242,7 +242,7 @@
         {
           "type": "example",
           "title": "Product Rule Worked Exercises (Ex. 2; Exer. 27, 29)",
-          "text": "1) Exercise 27 — Find D_x[(x² + 2)(x³ + 1)]:\n= (x² + 2) · D_x(x³ + 1) + (x³ + 1) · D_x(x² + 2)\n= (x² + 2)(3x²) + (x³ + 1)(2x)\n= 3x⁴ + 6x² + 2x⁴ + 2x\n= 5x⁴ + 6x² + 2x.\n\n2) Exercise 29 — Find D_x[(x² + 17)(x³ - 3x + 1)]:\n= (x² + 17) · D_x(x³ - 3x + 1) + (x³ - 3x + 1) · D_x(x² + 17)\n= (x² + 17)(3x² - 3) + (x³ - 3x + 1)(2x)\n= (3x⁴ + 48x² - 51) + (2x⁴ - 6x² + 2x)\n= 5x⁴ + 42x² + 2x - 51.",
+          "text": "1) Exercise 27 — Find $D_x[(x² + 2)$(x³ + 1)]:\n= (x² + 2) · $D_x(x³ + 1)$ + (x³ + 1) · $D_x(x² + 2)$\n= (x² + 2)(3x²) + (x³ + 1)(2x)\n= 3x⁴ + 6x² + 2x⁴ + 2x\n= 5x⁴ + 6x² + 2x.\n\n2) Exercise 29 — Find $D_x[(x² + 17)$(x³ - 3x + 1)]:\n= (x² + 17) · $D_x(x³ - 3x + 1)$ + (x³ - 3x + 1) · $D_x(x² + 17)$\n= (x² + 17)(3x² - 3) + (x³ - 3x + 1)(2x)\n= (3x⁴ + 48x² - 51) + (2x⁴ - 6x² + 2x)\n= 5x⁴ + 42x² + 2x - 51.",
           "ar": "1) تمرين 27: بتطبيق قاعدة الضرب على (x² + 2)(x³ + 1) نحصل على (x² + 2)(3x²) + (x³ + 1)(2x) = 5x⁴ + 6x² + 2x.\n2) تمرين 29: بتطبيق قاعدة الضرب على (x² + 17)(x³ - 3x + 1) نحصل على 5x⁴ + 42x² + 2x - 51.",
           "src": {
             "file": "calculus1-f03",
@@ -254,23 +254,23 @@
         {
           "id": "l13-s2-c1",
           "type": "mcq",
-          "q": "Using the Product Rule (Exercise 27), what is D_x[(x² + 2)(x³ + 1)]?",
-          "qAr": "باستخدام قاعدة الضرب (تمرين 27)، ما ناتج D_x[(x² + 2)(x³ + 1)]؟",
+          "q": "Using the Product Rule (Exercise 27), what is $D_x[(x² + 2)$(x³ + 1)]?",
+          "qAr": "باستخدام قاعدة الضرب (تمرين 27)، ما ناتج $D_x[(x² + 2)$(x³ + 1)]؟",
           "options": [
-            "5x⁴ + 6x² + 2x",
-            "6x³",
-            "5x⁴ + 2x",
-            "3x⁴ + 6x² + 2x"
+            "$5x⁴ + 6x² + 2x$",
+            "$6x³$",
+            "$5x⁴ + 2x$",
+            "$3x⁴ + 6x² + 2x$"
           ],
           "optionsAr": [
-            "5x⁴ + 6x² + 2x",
-            "6x³",
-            "5x⁴ + 2x",
-            "3x⁴ + 6x² + 2x"
+            "$5x⁴ + 6x² + 2x$",
+            "$6x³$",
+            "$5x⁴ + 2x$",
+            "$3x⁴ + 6x² + 2x$"
           ],
           "answer": 0,
-          "explain": "(x² + 2)(3x²) + (x³ + 1)(2x) = 3x⁴ + 6x² + 2x⁴ + 2x = 5x⁴ + 6x² + 2x.",
-          "explainAr": "(x² + 2)(3x²) + (x³ + 1)(2x) = 5x⁴ + 6x² + 2x.",
+          "explain": "$(x² + 2)(3x²) + (x³ + 1)(2x) = 3x⁴ + 6x² + 2x⁴ + 2x = 5x⁴ + 6x² + 2x.$",
+          "explainAr": "$(x² + 2)(3x²) + (x³ + 1)(2x) = 5x⁴ + 6x² + 2x.$",
           "whyWrong": {
             "1": "6x³ comes from mistakenly multiplying f' · g' = (2x)(3x²).",
             "2": "Forgot to distribute 3x² to the +2 term.",
@@ -287,7 +287,7 @@
           "q": "The derivative of the product f(x)·g(x) equals f'(x)·g'(x).",
           "qAr": "مشتقة حاصل الضرب f(x)·g(x) تساوي f'(x)·g'(x).",
           "answer": false,
-          "explain": "False; by the Product Rule, D_x[f(x)g(x)] = f(x)g'(x) + g(x)f'(x).",
+          "explain": "False; by the Product Rule, $D_x[f(x)$g(x)] = f(x)g'(x) + g(x)f'(x).",
           "explainAr": "خطأ؛ حسب قاعدة الضرب فإن المشتقة هي f(x)g'(x) + g(x)f'(x).",
           "whyWrong": "Multiplying the two derivatives directly omits the cross-terms required by the limit proof.",
           "src": {
@@ -337,7 +337,7 @@
         {
           "type": "example",
           "title": "Quotient Rule Worked Exercises (Ex. 3–4; Exer. 39, 43)",
-          "text": "1) Exercise 39 — Find D_x[ (2x² - 1) / (3x + 5) ]:\n= [ (3x + 5) · D_x(2x² - 1) - (2x² - 1) · D_x(3x + 5) ] / (3x + 5)²\n= [ (3x + 5)(4x) - (2x² - 1)(3) ] / (3x + 5)²\n= [ 12x² + 20x - 6x² + 3 ] / (3x + 5)²\n= (6x² + 20x + 3) / (3x + 5)².\n\n2) Exercise 43 — Find D_x[ (x² - x + 1) / (x² + 1) ]:\n= [ (x² + 1)(2x - 1) - (x² - x + 1)(2x) ] / (x² + 1)²\n= [ (2x³ - x² + 2x - 1) - (2x³ - 2x² + 2x) ] / (x² + 1)²\n= (x² - 1) / (x² + 1)².",
+          "text": "1) Exercise 39 — Find $D_x[ (2x² - 1)$ / (3x + 5) ]:\n= [ (3x + 5) · $D_x(2x² - 1)$ - (2x² - 1) · $D_x(3x + 5)$ ] / (3x + 5)²\n= [ (3x + 5)(4x) - (2x² - 1)(3) ] / (3x + 5)²\n= [ 12x² + 20x - 6x² + 3 ] / (3x + 5)²\n= (6x² + 20x + 3) / (3x + 5)².\n\n2) Exercise 43 — Find $D_x[ (x² - x + 1)$ / (x² + 1) ]:\n= [ (x² + 1)(2x - 1) - (x² - x + 1)(2x) ] / (x² + 1)²\n= [ (2x³ - x² + 2x - 1) - (2x³ - 2x² + 2x) ] / (x² + 1)²\n= (x² - 1) / (x² + 1)².",
           "ar": "1) تمرين 39: مشتقة (2x² - 1)/(3x + 5) بقاعدة القسمة هي [(3x+5)(4x) - (2x²-1)(3)] / (3x+5)² = (6x² + 20x + 3)/(3x + 5)².\n2) تمرين 43: مشتقة (x² - x + 1)/(x² + 1) هي [(x²+1)(2x-1) - (x²-x+1)(2x)] / (x²+1)² = (x² - 1)/(x² + 1)².",
           "src": {
             "file": "calculus1-f03",
@@ -386,22 +386,22 @@
         {
           "id": "l13-s3-c1",
           "type": "mcq",
-          "q": "Find D_x[(x² - x + 1)/(x² + 1)] (Exercise 43):",
-          "qAr": "أوجد D_x[(x² - x + 1)/(x² + 1)] (تمرين 43):",
+          "q": "Find $D_x[(x² - x + 1)$/(x² + 1)] (Exercise 43):",
+          "qAr": "أوجد $D_x[(x² - x + 1)$/(x² + 1)] (تمرين 43):",
           "options": [
-            "(x² - 1) / (x² + 1)²",
-            "(1 - x²) / (x² + 1)²",
+            "$(x² - 1) / (x² + 1)²$",
+            "$(1 - x²) / (x² + 1)²$",
             "(2x - 1) / (2x)",
-            "(x² + 1) / (x² + 1)²"
+            "$(x² + 1) / (x² + 1)²$"
           ],
           "optionsAr": [
-            "(x² - 1) / (x² + 1)²",
-            "(1 - x²) / (x² + 1)²",
+            "$(x² - 1) / (x² + 1)²$",
+            "$(1 - x²) / (x² + 1)²$",
             "(2x - 1) / (2x)",
-            "(x² + 1) / (x² + 1)²"
+            "$(x² + 1) / (x² + 1)²$"
           ],
           "answer": 0,
-          "explain": "[(x² + 1)(2x - 1) - (x² - x + 1)(2x)] / (x² + 1)² = (x² - 1) / (x² + 1)².",
+          "explain": "$[(x² + 1)(2x - 1) - (x² - x + 1)(2x)] / (x² + 1)² = (x² - 1) / (x² + 1)².$",
           "explainAr": "بتطبيق قاعدة القسمة وتبسيط البسط نحصل على (x² - 1) / (x² + 1)².",
           "whyWrong": {
             "1": "Reversed the subtraction order in the Quotient Rule numerator.",
@@ -416,8 +416,8 @@
         {
           "id": "l13-s3-c2",
           "type": "fill",
-          "q": "In the Quotient Rule D_x[f/g], the denominator of the result is ____.",
-          "qAr": "في قاعدة القسمة D_x[f/g]، يكون مقام الناتج هو ____.",
+          "q": "In the Quotient Rule $D_x[f/g]$, the denominator of the result is ____.",
+          "qAr": "في قاعدة القسمة $D_x[f/g]$، يكون مقام الناتج هو ____.",
           "answers": [
             "[g(x)]^2",
             "g(x)^2",
@@ -440,16 +440,16 @@
     {
       "type": "list",
       "items": [
-        "Constant Rule: D_x(k) = 0; Identity Rule: D_x(x) = 1; Power Rule: D_x(xⁿ) = n·xⁿ⁻¹ for all integers n.",
-        "Linearity: D_x[k·f(x) ± m·g(x)] = k·f'(x) ± m·g'(x).",
-        "Product Rule: D_x[f(x)g(x)] = f(x)g'(x) + g(x)f'(x).",
-        "Quotient Rule: D_x[f(x)/g(x)] = [g(x)f'(x) - f(x)g'(x)] / [g(x)]² (order matters because of the minus sign)."
+        "Constant Rule: $D_x(k)$ = 0; Identity Rule: $D_x(x)$ = 1; Power Rule: $D_x(xⁿ)$ = n·xⁿ⁻¹ for all integers n.",
+        "$Linearity: D_x[k·f(x) ± m·g(x)] = k·f'(x) ± m·g'(x).$",
+        "Product Rule: $D_x[f(x)$g(x)] = f(x)g'(x) + g(x)f'(x).",
+        "Quotient Rule: $D_x[f(x)$/g(x)] = [g(x)f'(x) - f(x)g'(x)] / [g(x)]² (order matters because of the minus sign)."
       ],
       "itemsAr": [
-        "قاعدة الثابت D_x(k)=0، والمحايد D_x(x)=1، والقوة D_x(xⁿ) = n·xⁿ⁻¹ لأي عدد صحيح n.",
-        "الخطية: D_x[k·f(x) ± m·g(x)] = k·f'(x) ± m·g'(x).",
-        "قاعدة الضرب: D_x[f·g] = f·g' + g·f'.",
-        "قاعدة القسمة: D_x[f/g] = [g·f' - f·g'] / g² (الترتيب مهم بسبب إشارة الطرح)."
+        "قاعدة الثابت $D_x(k)$=0، والمحايد $D_x(x)$=1، والقوة $D_x(xⁿ)$ = n·xⁿ⁻¹ لأي عدد صحيح n.",
+        "الخطية: $D_x[k·f(x)$ ± m·g(x)] = k·f'(x) ± m·g'(x).",
+        "قاعدة الضرب: $D_x[f·g]$ = f·g' + g·f'.",
+        "قاعدة القسمة: $D_x[f/g]$ = [g·f' - f·g'] / g² (الترتيب مهم بسبب إشارة الطرح)."
       ],
       "src": {
         "file": "calculus1-f03",
@@ -469,7 +469,7 @@
     },
     {
       "term": "Power Rule",
-      "def": "For any integer n, D_x(xⁿ) = n·xⁿ⁻¹.",
+      "def": "For any integer n, $D_x(xⁿ)$ = n·xⁿ⁻¹.",
       "ar": "قاعدة القوة",
       "src": {
         "file": "calculus1-f03",
@@ -487,7 +487,7 @@
     },
     {
       "term": "Product Rule",
-      "def": "D_x[f(x)g(x)] = f(x)g'(x) + g(x)f'(x).",
+      "def": "$D_x[f(x)g(x)] = f(x)g'(x) + g(x)f'(x).$",
       "ar": "قاعدة حاصل الضرب",
       "src": {
         "file": "calculus1-f03",
@@ -496,7 +496,7 @@
     },
     {
       "term": "Quotient Rule",
-      "def": "D_x[f(x)/g(x)] = [g(x)f'(x) - f(x)g'(x)] / [g(x)]².",
+      "def": "$D_x[f(x)/g(x)] = [g(x)f'(x) - f(x)g'(x)] / [g(x)]².$",
       "ar": "قاعدة خارج القسمة",
       "src": {
         "file": "calculus1-f03",
@@ -515,15 +515,15 @@
   ],
   "dontForget": [
     {
-      "text": "π and π² are constants, so D_x(π) = 0 and D_x(π²) = 0!",
-      "ar": "العددان π و π² ثوابت، لذا فإن D_x(π) = 0 و D_x(π²) = 0!",
+      "text": "π and π² are constants, so $D_x(π)$ = 0 and $D_x(π²)$ = 0!",
+      "ar": "العددان π و π² ثوابت، لذا فإن $D_x(π)$ = 0 و $D_x(π²)$ = 0!",
       "src": {
         "file": "calculus1-f03",
         "page": 107
       }
     },
     {
-      "text": "For negative exponents, subtracting 1 makes the exponent MORE negative: D_x(x⁻⁵) = -5x⁻⁶, not -5x⁻⁴.",
+      "text": "For negative exponents, subtracting 1 makes the exponent MORE negative: $D_x(x⁻⁵)$ = -5x⁻⁶, not -5x⁻⁴.",
       "ar": "في الأسس السالبة، طرح 1 يزيد سالبية الأس: مشتقة x⁻⁵ هي -5x⁻⁶ وليست -5x⁻⁴.",
       "src": {
         "file": "calculus1-f03",
@@ -554,23 +554,23 @@
       "difficulty": 1,
       "skill": "applied",
       "origin": "exam",
-      "q": "Find D_x(2x⁻²) (Exercise 5):",
-      "qAr": "أوجد D_x(2x⁻²) (تمرين 5):",
+      "q": "Find $D_x(2x⁻²)$ (Exercise 5):",
+      "qAr": "أوجد $D_x(2x⁻²)$ (تمرين 5):",
       "options": [
-        "-4x⁻³",
-        "-4x⁻¹",
-        "4x⁻³",
-        "-2x⁻³"
+        "$-4x⁻³$",
+        "$-4x⁻¹$",
+        "$4x⁻³$",
+        "$-2x⁻³$"
       ],
       "optionsAr": [
-        "-4x⁻³",
-        "-4x⁻¹",
-        "4x⁻³",
-        "-2x⁻³"
+        "$-4x⁻³$",
+        "$-4x⁻¹$",
+        "$4x⁻³$",
+        "$-2x⁻³$"
       ],
       "answer": 0,
-      "explain": "D_x(2x⁻²) = 2(-2x⁻³) = -4x⁻³.",
-      "explainAr": "D_x(2x⁻²) = 2(-2x⁻³) = -4x⁻³.",
+      "explain": "$D_x(2x⁻²) = 2(-2x⁻³) = -4x⁻³.$",
+      "explainAr": "$D_x(2x⁻²) = 2(-2x⁻³) = -4x⁻³.$",
       "whyWrong": {
         "1": "-2 - 1 = -3, not -1.",
         "2": "Missing the minus sign from -2.",
@@ -593,23 +593,23 @@
       "difficulty": 2,
       "skill": "applied",
       "origin": "exam",
-      "q": "Find D_x[(2x² - 1) / (3x + 5)] (Exercise 39):",
-      "qAr": "أوجد D_x[(2x² - 1) / (3x + 5)] (تمرين 39):",
+      "q": "Find $D_x[(2x² - 1)$ / (3x + 5)] (Exercise 39):",
+      "qAr": "أوجد $D_x[(2x² - 1)$ / (3x + 5)] (تمرين 39):",
       "options": [
-        "(6x² + 20x + 3) / (3x + 5)²",
-        "(18x² + 20x - 3) / (3x + 5)²",
+        "$(6x² + 20x + 3) / (3x + 5)²$",
+        "$(18x² + 20x - 3) / (3x + 5)²$",
         "(4x) / 3",
-        "(6x² + 20x - 3) / (3x + 5)²"
+        "$(6x² + 20x - 3) / (3x + 5)²$"
       ],
       "optionsAr": [
-        "(6x² + 20x + 3) / (3x + 5)²",
-        "(18x² + 20x - 3) / (3x + 5)²",
+        "$(6x² + 20x + 3) / (3x + 5)²$",
+        "$(18x² + 20x - 3) / (3x + 5)²$",
         "(4x) / 3",
-        "(6x² + 20x - 3) / (3x + 5)²"
+        "$(6x² + 20x - 3) / (3x + 5)²$"
       ],
       "answer": 0,
       "explain": "[(3x + 5)(4x) - (2x² - 1)(3)] / (3x + 5)² = (12x² + 20x - 6x² + 3) / (3x + 5)² = (6x² + 20x + 3) / (3x + 5)².",
-      "explainAr": "[(3x+5)(4x) - (2x²-1)(3)] / (3x+5)² = (6x² + 20x + 3) / (3x+5)².",
+      "explainAr": "$[(3x+5)(4x) - (2x²-1)(3)] / (3x+5)² = (6x² + 20x + 3) / (3x+5)².$",
       "whyWrong": {
         "1": "Subtract 6x² from 12x², do not add.",
         "2": "Do not take f'/g' directly.",
@@ -631,25 +631,25 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Find D_x[(x² + 17)(x³ - 3x + 1)] (Exercise 29):",
-      "qAr": "أوجد D_x[(x² + 17)(x³ - 3x + 1)] (تمرين 29):",
+      "q": "Find $D_x[(x² + 17)$(x³ - 3x + 1)] (Exercise 29):",
+      "qAr": "أوجد $D_x[(x² + 17)$(x³ - 3x + 1)] (تمرين 29):",
       "options": [
-        "5x⁴ + 42x² + 2x - 51",
-        "5x⁴ + 48x² + 2x - 51",
-        "6x³ - 6x",
-        "5x⁴ + 42x² + 2x + 51"
+        "$5x⁴ + 42x² + 2x - 51$",
+        "$5x⁴ + 48x² + 2x - 51$",
+        "$6x³ - 6x$",
+        "$5x⁴ + 42x² + 2x + 51$"
       ],
       "optionsAr": [
-        "5x⁴ + 42x² + 2x - 51",
-        "5x⁴ + 48x² + 2x - 51",
-        "6x³ - 6x",
-        "5x⁴ + 42x² + 2x + 51"
+        "$5x⁴ + 42x² + 2x - 51$",
+        "$5x⁴ + 48x² + 2x - 51$",
+        "$6x³ - 6x$",
+        "$5x⁴ + 42x² + 2x + 51$"
       ],
       "answer": 0,
       "explain": "(x² + 17)(3x² - 3) + (x³ - 3x + 1)(2x) = (3x⁴ + 48x² - 51) + (2x⁴ - 6x² + 2x) = 5x⁴ + 42x² + 2x - 51.",
       "explainAr": "بتطبيق قاعدة الضرب وجمع الحدود المتشابهة نحصل على 5x⁴ + 42x² + 2x - 51.",
       "whyWrong": {
-        "1": "48x² - 6x² = 42x².",
+        "1": "$48x² - 6x² = 42x².$",
         "2": "6x³ - 6x is the incorrect product f' · g'.",
         "3": "17 × (-3) = -51, not +51."
       },
@@ -699,20 +699,20 @@
       "q": "Using the same values f(0) = 4, f'(0) = -1, g(0) = -3, g'(0) = 5, find (f / g)'(0) (Problem Set 2.3 #45c):",
       "qAr": "بنفس القيم f(0) = 4 و f'(0) = -1 و g(0) = -3 و g'(0) = 5، أوجد (f / g)'(0):",
       "options": [
-        "-17/9",
-        "17/9",
-        "-23/9",
-        "-1/5"
+        "$-17/9$",
+        "$17/9$",
+        "$-23/9$",
+        "$-1/5$"
       ],
       "optionsAr": [
-        "-17/9",
-        "17/9",
-        "-23/9",
-        "-1/5"
+        "$-17/9$",
+        "$17/9$",
+        "$-23/9$",
+        "$-1/5$"
       ],
       "answer": 0,
       "explain": "(f/g)'(0) = [g(0)f'(0) - f(0)g'(0)] / [g(0)]² = [(-3)(-1) - (4)(5)] / (-3)² = (3 - 20)/9 = -17/9.",
-      "explainAr": "[(-3)(-1) - (4)(5)] / (-3)² = (3 - 20)/9 = -17/9.",
+      "explainAr": "$[(-3)(-1) - (4)(5)] / (-3)² = (3 - 20)/9 = -17/9.$",
       "whyWrong": {
         "1": "Reversed the subtraction in the numerator.",
         "2": "(-3)(-1) = +3, not -3.",
@@ -728,11 +728,11 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "The derivative D_x(π²) equals 2π.",
-      "qAr": "مشتقة D_x(π²) تساوي 2π.",
+      "q": "The derivative $D_x(π²)$ equals 2π.",
+      "qAr": "مشتقة $D_x(π²)$ تساوي 2π.",
       "answer": false,
-      "explain": "False; π² is a constant number, so D_x(π²) = 0.",
-      "explainAr": "خطأ؛ π² عدد ثابت، لذلك فإن مشتقته D_x(π²) = 0.",
+      "explain": "False; π² is a constant number, so $D_x(π²)$ = 0.",
+      "explainAr": "خطأ؛ π² عدد ثابت، لذلك فإن مشتقته $D_x(π²)$ = 0.",
       "whyWrong": "The Power Rule applies to variables like x², not to constants like π².",
       "src": {
         "file": "calculus1-f03",
@@ -744,8 +744,8 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "The differentiation operator D_x is linear: D_x[k·f(x) + g(x)] = k·D_x[f(x)] + D_x[g(x)].",
-      "qAr": "مؤثر الاشتقاق D_x خطي: D_x[k·f(x) + g(x)] = k·D_x[f(x)] + D_x[g(x)].",
+      "q": "The differentiation operator D_x is linear: $D_x[k·f(x)$ + g(x)] = k·$D_x[f(x)$] + $D_x[g(x)$].",
+      "qAr": "مؤثر الاشتقاق D_x خطي: $D_x[k·f(x)$ + g(x)] = k·$D_x[f(x)$] + $D_x[g(x)$].",
       "answer": true,
       "explain": "True; this combines the Constant Multiple Rule and the Sum Rule (Concepts Review #4).",
       "explainAr": "صحيح؛ هذا يجمع بين قاعدة المعامل الثابت وقاعدة الجمع.",
@@ -760,14 +760,14 @@
       "type": "fill",
       "difficulty": 1,
       "skill": "applied",
-      "q": "By the Power and Sum Rules, D_x(x² + 2x) = ____ (Exercise 11).",
-      "qAr": "بقاعدتي القوة والجمع، D_x(x² + 2x) = ____ (تمرين 11).",
+      "q": "By the Power and Sum Rules, $D_x(x² + 2x)$ = ____ (Exercise 11).",
+      "qAr": "بقاعدتي القوة والجمع، $D_x(x² + 2x)$ = ____ (تمرين 11).",
       "answers": [
         "2x + 2",
         "2x+2"
       ],
-      "explain": "D_x(x²) + 2 D_x(x) = 2x + 2.",
-      "explainAr": "D_x(x²) + 2 D_x(x) = 2x + 2.",
+      "explain": "$D_x(x²) + 2 D_x(x) = 2x + 2.$",
+      "explainAr": "$D_x(x²) + 2 D_x(x) = 2x + 2.$",
       "src": {
         "file": "calculus1-f03",
         "page": 107
@@ -800,11 +800,11 @@
       "pairs": [
         {
           "left": "Constant Rule",
-          "right": "D_x(k) = 0"
+          "right": "$D_x(k) = 0$"
         },
         {
           "left": "Power Rule",
-          "right": "D_x(xⁿ) = n·xⁿ⁻¹"
+          "right": "$D_x(xⁿ) = n·xⁿ⁻¹$"
         },
         {
           "left": "Product Rule",
@@ -812,7 +812,7 @@
         },
         {
           "left": "Quotient Rule",
-          "right": "(g·f' - f·g') / g²"
+          "right": "$(g·f' - f·g') / g²$"
         }
       ],
       "explain": "These four rules form the algebraic core of Section 2.3.",

@@ -5,6 +5,7 @@ import { t, getLang } from '../i18n.js';
 import { store, today, uid } from '../store.js';
 import { getSubjectSync, loadLesson, lessonKey, questionKey } from '../content.js';
 import { esc, fmt, highlightCode, renderSrc, toast, confetti, openModal } from '../ui.js';
+import { renderMath } from '../math.js';
 import { renderDiagram, bindDiagrams } from '../diagrams.js';
 import { mountQuiz } from '../quiz.js';
 import { awardXP } from '../gamify.js';
@@ -50,7 +51,20 @@ function renderBlock(b, subject, showAr, lk) {
     return `<div class="blk">${renderCodeBlock(b.code, b.lang || 'python', b.output, b.caption)}<div style="margin-top:4px">${srcHtml}</div></div>`;
   }
   if (b.type === 'math') {
-    const lines = String(b.text || '').split('\n').map((l) => `<div>${esc(l)}</div>`).join('');
+    const lines = String(b.text || '').split('\n').map((l) => {
+      const tLine = l.trim();
+      if (!tLine) return '';
+      // If a line starts with a prose label like "Step 1: ..." or "Note: ...", keep label as text and render math part
+      const labeled = tLine.match(/^([A-Za-z][A-Za-z0-9\s\-()\/]{2,32}:)\s+(.+)$/);
+      if (labeled && /[=→∫√^²³⁴⁵⁶⁷⁸⁹/]|lim\(/.test(labeled[2])) {
+        return `<div class="katex-labeled" dir="ltr"><span class="katex-label">${esc(labeled[1])}</span> ${renderMath(labeled[2], false)}</div>`;
+      }
+      // If line contains Arabic text or long English prose without math symbols, render via fmt
+      if (/[\u0600-\u06FF]/.test(tLine) || (!/[=→∫√^²³⁴⁵⁶⁷⁸⁹]|lim\(|dy\/dx|f'\(/.test(tLine) && tLine.split(' ').length > 6)) {
+        return `<div class="katex-prose">${fmt(tLine)}</div>`;
+      }
+      return renderMath(tLine, true);
+    }).join('');
     return `<div class="blk math-box">${lines}${b.caption ? `<span class="cap">${fmt(b.caption)} ${srcHtml}</span>` : srcHtml}</div>`;
   }
   if (b.type === 'note') {

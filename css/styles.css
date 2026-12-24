@@ -722,3 +722,13 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: .94rem; }
 .video-title { font-weight: 700; font-size: .95rem; }
 .video-embed { margin-top: 12px; position: relative; padding-bottom: 56.25%; height: 0; overflow: hidden; border-radius: 12px; background: #000; }
 .video-embed iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+
+/* ---------- KaTeX Math Rendering ---------- */
+.m-katex { display: inline-block; direction: ltr; unicode-bidi: isolate; padding: 0 3px; background: transparent; border: none; font-family: inherit; }
+.m-katex .katex { font-size: 1.08em; }
+.math-box .katex-line { margin: 8px 0; overflow-x: auto; padding: 2px 0; }
+.math-box .katex-line .katex-display { margin: 4px 0; }
+.math-box .katex-labeled { margin: 6px 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.math-box .katex-label { font-weight: 700; color: var(--primary); font-family: var(--font-en); font-size: .9rem; }
+.math-box .katex-prose { margin: 6px 0; font-family: inherit; }
+.opt .m-katex .katex { font-size: 1.05em; }
