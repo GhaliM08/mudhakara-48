@@ -350,7 +350,7 @@ export function mountQuiz(container, {
         ${!chk.ok ? `<div style="margin-bottom:6px"><strong>${t('correctAnswerIs')}</strong> <div>${renderCorrectAnswerText(q)}</div></div>` : ''}
         ${wrongReason ? `<div style="margin-bottom:6px"><strong>${t('whyWrong')}</strong> ${fmt(wrongReason)}</div>` : ''}
         ${renderBilingualExplain(q)}
-        ${!chk.ok ? renderVideoLinks(q) : ''}
+        ${renderVideoLinks(q)}
         ${q.src ? `<div style="margin-top:8px">${renderSrc(q.src, subj)}</div>` : ''}
       </div>`;
     }
@@ -366,9 +366,10 @@ export function mountQuiz(container, {
 
     const canCheck = !locked && mode !== 'exam' && q.type !== 'short' && ans !== undefined && ans !== '';
     const canHelp = !locked && (q.explain || q.explainAr || q.answer !== undefined);
+    const isArabicUi = document.documentElement.lang !== 'en';
     const helpLabel = isHelped
-      ? (isEn && !showAr ? 'Hide Explanation' : 'إخفاء الشرح · Hide Explanation')
-      : (isEn && !showAr ? "Don't know? Show Explanation" : 'لا أعرف الحل — اعرض الشرح');
+      ? (isArabicUi ? 'إخفاء الشرح · Hide Explanation' : 'Hide Explanation · إخفاء الشرح')
+      : (isArabicUi ? 'لا أعرف الحل — اعرض الشرح' : "Show Explanation · لا أعرف الحل");
 
     return `<div class="card q-card ${isEn ? 'en-content' : ''}" data-qcard="${i}">
       <div class="q-meta">
@@ -383,7 +384,7 @@ export function mountQuiz(container, {
       ${inputHtml}
       ${canCheck || canHelp ? `<div class="row" style="margin-top:14px;gap:8px;flex-wrap:wrap">
         ${canCheck ? `<button type="button" class="btn btn-primary btn-sm" data-check="${i}">${icon('check')} ${t('checkAnswer')}</button>` : ''}
-        ${canHelp ? `<button type="button" class="btn btn-ghost btn-sm" data-help="${i}">${icon('lightbulb')} ${helpLabel}</button>` : ''}
+        ${canHelp ? `<button type="button" class="btn btn-soft btn-sm" data-help="${i}">${icon('lightbulb')} ${helpLabel}</button>` : ''}
       </div>` : ''}
       ${helpHtml}
       ${feedbackHtml}
