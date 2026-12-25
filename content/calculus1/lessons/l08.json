@@ -112,11 +112,11 @@
             "-14"
           ],
           "answer": 3,
-          "explain": "Substitute x = -3 directly into the linear function: 4(-3) - 2 = -12 - 2 = -14.",
-          "explainAr": "نعوض مباشرة بـ x = -3 في الدالة الخطية: 4(-3) - 2 = -12 - 2 = -14.",
+          "explain": "Substitute $x = -3$ directly into the linear function: 4(-3) - 2 = -12 - 2 = -14.",
+          "explainAr": "نعوض مباشرة بـ $x = -3$ في الدالة الخطية: 4(-3) - 2 = -12 - 2 = -14.",
           "whyWrong": {
             "0": "4 is only the coefficient of x, not the value of the limit.",
-            "1": "-2 is the value at x = 0, not x = -3.",
+            "1": "-2 is the value at $x = 0$, not $x = -3$.",
             "2": "Sign error: 4(-3) = -12, not +12."
           },
           "src": {
@@ -129,11 +129,11 @@
           "type": "tf",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "For $lim(x→c) f(x) to exist$, the function f must be defined at x = c.",
-          "qAr": "لكي توجد النهاية $lim(x→c) f(x)$، يجب أن تكون الدالة f معرّفة عند x = c.",
+          "q": "For $lim(x→c) f(x)$ to exist, the function f must be defined at $x = c$.",
+          "qAr": "لكي توجد النهاية $lim(x→c) f(x)$، يجب أن تكون الدالة f معرّفة عند $x = c$.",
           "answer": false,
-          "explain": "False; the limit depends only on values of f(x) near c (for x ≠ c). A function can have a hole at x = c and still have a limit there.",
-          "explainAr": "خطأ؛ النهاية تعتمد فقط على قيم الدالة بالقرب من c (حيث x ≠ c)، فيمكن أن تكون الدالة غير معرّفة عند c وتوجد لها نهاية.",
+          "explain": "False; the limit depends only on values of f(x) near c (for $x ≠ c$). A function can have a hole at $x = c$ and still have a limit there.",
+          "explainAr": "خطأ؛ النهاية تعتمد فقط على قيم الدالة بالقرب من c (حيث $x ≠ c$)، فيمكن أن تكون الدالة غير معرّفة عند c وتوجد لها نهاية.",
           "whyWrong": "Confusing existence of a limit with continuity: continuity requires f(c) to exist, but a limit alone does not.",
           "src": {
             "file": "calculus1-f03",
@@ -164,19 +164,19 @@
           "steps": [
             {
               "label": "1. Test Direct Substitution",
-              "detail": "Substitute x = c into numerator and denominator. If denominator ≠ 0, you are done! If you get 0/0, proceed to Step 2."
+              "detail": "Substitute $x = c$ into numerator and denominator. If denominator ≠ 0, you are done! If you get 0/0, proceed to Step 2."
             },
             {
               "label": "2. Factor Numerator & Denominator",
-              "detail": "Use difference of squares a² - b² = (a - b)(a + b), quadratic factoring, or polynomial division to expose the common factor (x - c)."
+              "detail": "Use difference of squares $a² - b² = (a - b)(a + b)$, quadratic factoring, or polynomial division to expose the common factor (x - c)."
             },
             {
               "label": "3. Cancel the Common Factor",
-              "detail": "Since x ≠ c in the limit, divide out (x - c) / (x - c) = 1 to remove the zero in the denominator."
+              "detail": "Since $x ≠ c$ in the limit, divide out (x - c) / (x - c) = 1 to remove the zero in the denominator."
             },
             {
-              "label": "4. Substitute x = c",
-              "detail": "Evaluate the simplified expression at x = c to obtain the exact limit L."
+              "label": "4. Substitute $x = c$",
+              "detail": "Evaluate the simplified expression at $x = c$ to obtain the exact limit L."
             }
           ],
           "src": [
@@ -207,8 +207,8 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "Evaluate Exercise 8: $lim(t→-7) (t$² + 4t - 21) / (t + 7)",
-          "qAr": "احسب قيمة التمرين 8: $lim(t→-7) (t$² + 4t - 21) / (t + 7)",
+          "q": "Evaluate Exercise 8: $lim(t→-7) (t² + 4t - 21) / (t + 7)$",
+          "qAr": "احسب قيمة التمرين 8: $lim(t→-7) (t² + 4t - 21) / (t + 7)$",
           "options": [
             "4",
             "-4",
@@ -222,7 +222,7 @@
             "غير موجودة"
           ],
           "answer": 2,
-          "explain": "Factor t² + 4t - 21 = (t + 7)(t - 3). Cancel (t + 7) to get $lim(t→-7) (t - 3) = -7 - 3 = -10$.",
+          "explain": "Factor $t² + 4t - 21 = (t + 7)(t - 3)$. Cancel (t + 7) to get $lim(t→-7) (t - 3) = -7 - 3 = -10$.",
           "explainAr": "نحلل البسط إلى (t + 7)(t - 3) ثم نختصر (t + 7) فيبقى $lim(t→-7) (t - 3) = -7 - 3 = -10$.",
           "whyWrong": {
             "0": "Substituting +7 into (t - 3) instead of -7 gives 4.",
@@ -239,14 +239,14 @@
           "type": "fill",
           "difficulty": 2,
           "skill": "applied",
-          "q": "In Exercise 11, $lim(x→-t) (x$² - t²) / (x + t) equals ____.",
-          "qAr": "في التمرين 11، قيمة $lim(x→-t) (x$² - t²) / (x + t) تساوي ____.",
+          "q": "In Exercise 11, $lim(x→-t) (x² - t²) / (x + t)$ equals ____.",
+          "qAr": "في التمرين 11، قيمة $lim(x→-t) (x² - t²) / (x + t)$ تساوي ____.",
           "answers": [
             "-2t",
             "-2 t"
           ],
-          "explain": "Factor x² - t² = (x + t)(x - t), cancel (x + t), and substitute x = -t into (x - t) to get -t - t = -2t.",
-          "explainAr": "نحلل x² - t² = (x + t)(x - t) ونختصر (x + t)، ثم نعوض x = -t في (x - t) فنحصل على -2t.",
+          "explain": "Factor $x² - t² = (x + t)(x - t)$, cancel (x + t), and substitute $x = -t$ into (x - t) to get -t - $t = -2t$.",
+          "explainAr": "نحلل $x² - t² = (x + t)(x - t)$ ونختصر (x + t)، ثم نعوض $x = -t$ في (x - t) فنحصل على -2t.",
           "src": {
             "file": "calculus1-f03",
             "page": 63
@@ -295,34 +295,34 @@
               "Does not exist (3 ≠ 4)"
             ],
             [
-              "|x - 1| / (x - 1) at x = 1 (Ex. 43a,b & Q92)",
+              "$|x - 1|$ / (x - 1) at $x = 1$ (Ex. 43a,b & Q92)",
               "$lim(x→1⁻) = -1$",
               "$lim(x→1⁺) = +1$",
               "Does not exist (-1 ≠ 1)"
             ],
             [
               "$√x at x = 0 (Ex. 47)$",
-              "Undefined (x < 0 not in domain)",
+              "Undefined ($x < 0$ not in domain)",
               "$lim(x→0⁺) √x = 0$",
               "Does not exist"
             ]
           ],
           "rowsAr": [
             [
-              "دالة أكبر عدد صحيح ⟦x⟧ عند x = 4 (مثال 5 و Q91)",
+              "دالة أكبر عدد صحيح ⟦x⟧ عند $x = 4$ (مثال 5 و Q91)",
               "$lim(x→4⁻) ⟦x⟧ = 3$",
               "$lim(x→4⁺) ⟦x⟧ = 4$",
               "غير موجودة (3 ≠ 4)"
             ],
             [
-              "دالة |x - 1| / (x - 1) عند x = 1 (تمرين 43 و Q92)",
+              "دالة $|x - 1|$ / (x - 1) عند $x = 1$ (تمرين 43 و Q92)",
               "$lim(x→1⁻) = -1$",
               "$lim(x→1⁺) = +1$",
               "غير موجودة (-1 ≠ 1)"
             ],
             [
-              "الجذر التربيعي $√x$ عند x = 0 (تمرين 47)",
-              "غير معرّفة (x < 0 خارج المجال)",
+              "الجذر التربيعي $√x$ عند $x = 0$ (تمرين 47)",
+              "غير معرّفة ($x < 0$ خارج المجال)",
               "$lim(x→0⁺) √x = 0$",
               "غير موجودة"
             ]
@@ -409,11 +409,11 @@
             "غير موجودة"
           ],
           "answer": 1,
-          "explain": "As x → 1⁻, x < 1 so x - 1 < 0 and |x - 1| = -(x - 1). Dividing by (x - 1) yields -1.",
-          "explainAr": "عندما x → 1⁻ يكون x - 1 < 0 وبالتالي |x - 1| = -(x - 1)، وبقسمته على (x - 1) نحصل على -1.",
+          "explain": "As x → 1⁻, $x < 1$ so x - 1 < 0 and $|x - 1|$ = -(x - 1). Dividing by (x - 1) yields -1.",
+          "explainAr": "عندما x → 1⁻ يكون x - 1 < 0 وبالتالي $|x - 1|$ = -(x - 1)، وبقسمته على (x - 1) نحصل على -1.",
           "whyWrong": {
             "0": "+1 is the right-hand limit (as x → 1⁺), not the left-hand limit.",
-            "2": "The expression simplifies to a nonzero constant (-1) for all x < 1.",
+            "2": "The expression simplifies to a nonzero constant (-1) for all $x < 1$.",
             "3": "The two-sided limit does not exist, but the left-hand limit exists and equals -1."
           },
           "src": {
@@ -454,8 +454,8 @@
   "glossary": [
     {
       "term": "Limit",
-      "def": "The value L that f(x) approaches as x gets arbitrarily close to c from both sides (with x ≠ c), written $lim(x→c) f(x) = L$.",
-      "ar": "النهاية: القيمة L التي تقترب منها f(x) كلما اقترب x من c من الجهتين (مع x ≠ c).",
+      "def": "The value L that f(x) approaches as x gets arbitrarily close to c from both sides (with $x ≠ c$), written $lim(x→c) f(x) = L$.",
+      "ar": "النهاية: القيمة L التي تقترب منها f(x) كلما اقترب x من c من الجهتين (مع $x ≠ c$).",
       "src": {
         "file": "calculus1-f03",
         "page": 63
@@ -499,7 +499,7 @@
     },
     {
       "term": "One-Sided Limit Criterion",
-      "def": "The rule that $lim(x→c) f(x) = L if and only if lim(x→c⁻) f(x) = L and lim(x→c⁺) f(x) = L$.",
+      "def": "The rule that $lim(x→c) f(x) = L$ if and only if $lim(x→c⁻) f(x) = L$ and $lim(x→c⁺) f(x) = L$.",
       "ar": "معيار النهايتين من جهتين: توجد النهاية عند c وتساوي L إذا وفقط إذا تساوت النهاية من اليسار والنهاية من اليمين مع L.",
       "src": {
         "file": "calculus1-f03",
@@ -509,7 +509,7 @@
   ],
   "dontForget": [
     {
-      "text": "The limit $lim(x→c) f(x) NEVER depends on the value f(c) itself$ — only on values of f(x) for x near c (x ≠ c).",
+      "text": "The limit $lim(x→c) f(x)$ NEVER depends on the value f(c) itself — only on values of f(x) for x near c ($x ≠ c$).",
       "ar": "النهاية $lim(x→c) f(x)$ لا تعتمد أبداً على قيمة f(c) نفسها، بل فقط على قيم f(x) بالقرب من c.",
       "src": {
         "file": "calculus1-f03",
@@ -517,7 +517,7 @@
       }
     },
     {
-      "text": "When evaluating $lim(x→c) |x - c| / (x - c)$, always split into x → c⁺ (gives +1) and x → c⁻ (gives -1); the two-sided limit does not exist.",
+      "text": "When evaluating $lim(x→c) |x - c| / (x - c)$, always split into x → $c⁺$ (gives +1) and x → $c⁻$ (gives -1); the two-sided limit does not exist.",
       "ar": "عند حساب $lim(x→c) |x - c| / (x - c)$، افصل دائماً بين اليمين (+1) واليسار (-1)؛ النهاية الكلية غير موجودة.",
       "src": {
         "file": "calculus1-f03",
@@ -525,7 +525,7 @@
       }
     },
     {
-      "text": "For any integer n, $lim(x→n⁻) ⟦x⟧ = n - 1 while lim(x→n⁺) ⟦x⟧ = n$, so $lim(x→n) ⟦x⟧ does not exist$.",
+      "text": "For any integer n, $lim(x→n⁻) ⟦x⟧ = n - 1$ while $lim(x→n⁺) ⟦x⟧ = n$, so $lim(x→n) ⟦x⟧$ does not exist.",
       "ar": "لأي عدد صحيح n، فإن $lim(x→n⁻) ⟦x⟧ = n - 1$ بينما $lim(x→n⁺) ⟦x⟧ = n$، لذا النهاية عند n غير موجودة.",
       "src": {
         "file": "calculus1-f02",
@@ -566,8 +566,8 @@
       "explain": "Direct substitution gives 4(-3) - 2 = -12 - 2 = -14.",
       "explainAr": "بالتعويض المباشر: 4(-3) - 2 = -12 - 2 = -14.",
       "whyWrong": {
-        "0": "4 is the slope, not the limit at x = -3.",
-        "1": "-2 is the y-intercept (at x = 0).",
+        "0": "4 is the slope, not the limit at $x = -3$.",
+        "1": "-2 is the y-intercept (at $x = 0)$.",
         "2": "Sign error: 4(-3) = -12, not +12."
       },
       "src": {
@@ -580,8 +580,8 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "applied",
-      "q": "Evaluate Exercise 3: $lim(x→-2) (x$² + 2x - 1)",
-      "qAr": "احسب التمرين 3: $lim(x→-2) (x$² + 2x - 1)",
+      "q": "Evaluate Exercise 3: $lim(x→-2) (x² + 2x - 1)$",
+      "qAr": "احسب التمرين 3: $lim(x→-2) (x² + 2x - 1)$",
       "options": [
         "7",
         "-1",
@@ -595,8 +595,8 @@
         "1"
       ],
       "answer": 1,
-      "explain": "Substitute x = -2: (-2)² + 2(-2) - 1 = 4 - 4 - 1 = -1.",
-      "explainAr": "نعوض x = -2 فنحصل على: (-2)² + 2(-2) - 1 = 4 - 4 - 1 = -1.",
+      "explain": "Substitute $x = -2$: (-2)² + 2(-2) - 1 = 4 - 4 - 1 = -1.",
+      "explainAr": "نعوض $x = -2$ فنحصل على: (-2)² + 2(-2) - 1 = 4 - 4 - 1 = -1.",
       "whyWrong": {
         "0": "Computed 4 + 4 - 1 = 7 by forgetting the negative sign in 2(-2).",
         "2": "$Computed -4 - 4 - 1 = -9 by evaluating (-2)² as -4 instead of +4.$",
@@ -612,8 +612,8 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Evaluate Exercise 7: $lim(x→2) (x$² - 4) / (x - 2)",
-      "qAr": "احسب التمرين 7: $lim(x→2) (x$² - 4) / (x - 2)",
+      "q": "Evaluate Exercise 7: $lim(x→2) (x² - 4) / (x - 2)$",
+      "qAr": "احسب التمرين 7: $lim(x→2) (x² - 4) / (x - 2)$",
       "options": [
         "0",
         "2",
@@ -627,7 +627,7 @@
         "غير موجودة"
       ],
       "answer": 2,
-      "explain": "Factor x² - 4 = (x - 2)(x + 2), cancel (x - 2), and evaluate $lim(x→2) (x + 2) = 4$.",
+      "explain": "Factor $x² - 4 = (x - 2)(x + 2)$, cancel (x - 2), and evaluate $lim(x→2) (x + 2) = 4$.",
       "explainAr": "نحلل البسط إلى (x - 2)(x + 2) ونختصر (x - 2) فتصبح النهاية $lim(x→2) (x + 2) = 4$.",
       "whyWrong": {
         "0": "0/0 is indeterminate, not equal to 0.",
@@ -644,8 +644,8 @@
       "type": "mcq",
       "difficulty": 3,
       "skill": "applied",
-      "q": "Evaluate Exercise 9: $lim(x→-1) (x$³ - 4x² + x + 6) / (x + 1)",
-      "qAr": "احسب التمرين 9: $lim(x→-1) (x$³ - 4x² + x + 6) / (x + 1)",
+      "q": "Evaluate Exercise 9: $lim(x→-1) (x³ - 4x² + x + 6) / (x + 1)$",
+      "qAr": "احسب التمرين 9: $lim(x→-1) (x³ - 4x² + x + 6) / (x + 1)$",
       "options": [
         "2",
         "6",
@@ -659,8 +659,8 @@
         "-12"
       ],
       "answer": 2,
-      "explain": "Factor x³ - 4x² + x + 6 = (x + 1)(x² - 5x + 6), cancel (x + 1), and substitute x = -1: (-1)² - 5(-1) + 6 = 1 + 5 + 6 = 12.",
-      "explainAr": "نحلل البسط إلى (x + 1)(x² - 5x + 6) ونختصر (x + 1)، ثم نعوض x = -1: (-1)² - 5(-1) + 6 = 12.",
+      "explain": "Factor $x³ - 4x² + x + 6 = (x + 1)(x² - 5x + 6)$, cancel (x + 1), and substitute $x = -1$: (-1)² - 5(-1) + 6 = 1 + 5 + 6 = 12.",
+      "explainAr": "نحلل البسط إلى (x + 1)($x² - 5x + 6)$ ونختصر (x + 1)، ثم نعوض $x = -1$: (-1)² - 5(-1) + 6 = 12.",
       "whyWrong": {
         "0": "Computed 1 - 5 + 6 = 2 by using +1 instead of -1 in -5x.",
         "1": "Evaluated only the constant term 6.",
@@ -683,7 +683,7 @@
         "$lim(x→1⁻) |x - 1| / (x - 1) = -1$",
         "$lim(x→1⁺) |x - 1| / (x - 1) = 1$",
         "$lim(x→1) |x - 1| / (x - 1) = 1$",
-        "$lim(x→1) |x - 1| / (x - 1) does not exist$"
+        "$lim(x→1) |x - 1| / (x - 1)$ does not exist"
       ],
       "optionsAr": [
         "$lim(x→1⁻) |x - 1| / (x - 1) = -1$",
@@ -695,8 +695,8 @@
       "explain": "Because the left-hand limit (-1) and right-hand limit (+1) are unequal, the two-sided limit does not exist; claiming it equals 1 is false.",
       "explainAr": "لأن النهاية من اليسار (-1) لا تساوي النهاية من اليمين (+1)، فإن النهاية الكلية غير موجودة؛ لذا القول بأنها تساوي 1 خاطئ.",
       "whyWrong": {
-        "0": "This statement is true because |x - 1| = -(x - 1) for x < 1.",
-        "1": "This statement is true because |x - 1| = +(x - 1) for x > 1.",
+        "0": "This statement is true because $|x - 1|$ = -(x - 1) for $x < 1$.",
+        "1": "This statement is true because $|x - 1|$ = +(x - 1) for $x > 1$.",
         "3": "This statement is true because the one-sided limits disagree."
       },
       "src": [
@@ -731,8 +731,8 @@
         "غير موجودة"
       ],
       "answer": 0,
-      "explain": "For every x in [3, 4), ⟦x⟧ = 3, so as x approaches 4 from the left, the limit is 3.",
-      "explainAr": "لكل x في الفترة [3, 4) تكون ⟦x⟧ = 3، إذن النهاية عند الاقتراب من 4 من اليسار تساوي 3.",
+      "explain": "For every x in $[3, 4)$, ⟦x⟧ = 3, so as x approaches 4 from the left, the limit is 3.",
+      "explainAr": "لكل x في الفترة $[3, 4)$ تكون ⟦x⟧ = 3، إذن النهاية عند الاقتراب من 4 من اليسار تساوي 3.",
       "whyWrong": {
         "1": "4 is the right-hand limit $lim(x→4⁺) ⟦x⟧$, not the left-hand limit.",
         "2": "⟦x⟧ only outputs integers, never 3.9.",
@@ -748,7 +748,7 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "If $lim(x→c⁻) f(x) = L and lim(x→c⁺) f(x) = L$, then $lim(x→c) f(x) = L$.",
+      "q": "If $lim(x→c⁻) f(x) = L$ and $lim(x→c⁺) f(x) = L$, then $lim(x→c) f(x) = L$.",
       "qAr": "إذا كانت $lim(x→c⁻) f(x) = L$ و $lim(x→c⁺) f(x) = L$، فإن $lim(x→c) f(x) = L$.",
       "answer": true,
       "explain": "True; a two-sided limit exists and equals L if and only if both one-sided limits exist and equal L.",
@@ -764,11 +764,11 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "Changing the value of f(c) at the single point x = c changes the value of $lim(x→c) f(x)$.",
-      "qAr": "تغيير قيمة f(c) عند النقطة x = c وحدها يُغيّر قيمة النهاية $lim(x→c) f(x)$.",
+      "q": "Changing the value of f(c) at the single point $x = c$ changes the value of $lim(x→c) f(x)$.",
+      "qAr": "تغيير قيمة f(c) عند النقطة $x = c$ وحدها يُغيّر قيمة النهاية $lim(x→c) f(x)$.",
       "answer": false,
-      "explain": "False; by definition, $lim(x→c) f(x) only considers x ≠ c near c$, so altering f(c) has no effect on the limit.",
-      "explainAr": "خطأ؛ بالتعريف تعتمد النهاية فقط على قيم x القريبة من c مع x ≠ c، لذا لا يؤثر تغيير f(c) في قيمة النهاية.",
+      "explain": "False; by definition, $lim(x→c) f(x)$ only considers $x ≠ c$ near c, so altering f(c) has no effect on the limit.",
+      "explainAr": "خطأ؛ بالتعريف تعتمد النهاية فقط على قيم x القريبة من c مع $x ≠ c$، لذا لا يؤثر تغيير f(c) في قيمة النهاية.",
       "whyWrong": "Exercise 42 in Section 1.1 explicitly confirms that changing isolated point values does not change the limit.",
       "src": {
         "file": "calculus1-f03",
@@ -829,16 +829,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Arrange the steps to evaluate $lim(x→2) (x$² - 4) / (x - 2) in the correct order:",
-      "qAr": "رتّب خطوات حساب النهاية $lim(x→2) (x$² - 4) / (x - 2) بالترتيب الصحيح:",
+      "q": "Arrange the steps to evaluate $lim(x→2) (x² - 4) / (x - 2)$ in the correct order:",
+      "qAr": "رتّب خطوات حساب النهاية $lim(x→2) (x² - 4) / (x - 2)$ بالترتيب الصحيح:",
       "items": [
-        "Substitute x = 2 to verify that the limit has the indeterminate form 0/0",
+        "Substitute $x = 2$ to verify that the limit has the indeterminate form 0/0",
         "Factor the numerator as a difference of squares: (x - 2)(x + 2)",
-        "Cancel the nonzero common factor (x - 2) since x ≠ 2",
-        "Substitute x = 2 into the simplified expression (x + 2) to obtain 4"
+        "Cancel the nonzero common factor (x - 2) since $x ≠ 2$",
+        "Substitute $x = 2$ into the simplified expression (x + 2) to obtain 4"
       ],
       "explain": "Always check direct substitution first, then factor, cancel the common factor, and finally substitute.",
-      "explainAr": "نتحقق من التعويض المباشر أولاً (0/0)، ثم نحلل البسط، ثم نختصر العامل المشترك، وأخيراً نعوض بـ x = 2.",
+      "explainAr": "نتحقق من التعويض المباشر أولاً (0/0)، ثم نحلل البسط، ثم نختصر العامل المشترك، وأخيراً نعوض بـ $x = 2$.",
       "src": {
         "file": "calculus1-f03",
         "page": 63
@@ -849,10 +849,10 @@
       "type": "short",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "Explain why $lim(x→1) |x - 1| / (x - 1) does not exist (Exercise 43a)$.",
-      "qAr": "اشرح لماذا لا توجد النهاية $lim(x→1) |x - 1| / (x - 1) ($تمرين 43a).",
-      "answer": "As x approaches 1 from the right (x > 1), |x - 1| = x - 1 so the right-hand limit is +1. As x approaches 1 from the left (x < 1), |x - 1| = -(x - 1) so the left-hand limit is -1. Since the left-hand limit (-1) does not equal the right-hand limit (+1), the two-sided limit does not exist.",
-      "answerAr": "عندما يقترب x من 1 من اليمين (x > 1) يكون |x - 1| = x - 1 فتساوي النهاية اليمنى +1. وعندما يقترب من اليسار (x < 1) يكون |x - 1| = -(x - 1) فتساوي النهاية اليسرى -1. وبما أن النهاية اليمنى لا تساوي اليسرى، فالنهاية الكلية غير موجودة.",
+      "q": "Explain why $lim(x→1) |x - 1| / (x - 1)$ does not exist (Exercise 43a).",
+      "qAr": "اشرح لماذا لا توجد النهاية $lim(x→1) |x - 1| / (x - 1)$ (تمرين 43a).",
+      "answer": "As x approaches 1 from the right ($x > 1$), $|x - 1|$ = x - 1 so the right-hand limit is +1. As x approaches 1 from the left ($x < 1$), $|x - 1|$ = -(x - 1) so the left-hand limit is -1. Since the left-hand limit (-1) does not equal the right-hand limit (+1), the two-sided limit does not exist.",
+      "answerAr": "عندما يقترب x من 1 من اليمين ($x > 1$) يكون $|x - 1|$ = x - 1 فتساوي النهاية اليمنى +1. وعندما يقترب من اليسار ($x < 1$) يكون $|x - 1|$ = -(x - 1) فتساوي النهاية اليسرى -1. وبما أن النهاية اليمنى لا تساوي اليسرى، فالنهاية الكلية غير موجودة.",
       "keywords": [
         "right",
         "left",

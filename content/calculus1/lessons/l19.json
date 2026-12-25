@@ -107,7 +107,7 @@
           "explainAr": "$[2x² − 2x³]₋₁² = (8 − 16) − (2 + 2) = −8 − 4 = −12.$",
           "whyWrong": {
             "1": "Subtracted in the wrong order F(a) − F(b) instead of F(b) − F(a).",
-            "2": "At x = −1, −2(−1)³ = +2, so F(−1) = 2 + 2 = 4, not −4.",
+            "2": "At $x = −1$, −2(−1)³ = +2, so F(−1) = 2 + 2 = 4, not −4.",
             "3": "−8 is only F(2); you must still subtract F(−1) = 4."
           },
           "src": {
@@ -263,8 +263,8 @@
             "$(4/3)(x² + 4)^(3/2) + C$"
           ],
           "answer": 0,
-          "explain": "With u = x² + 4, du = 2x dx, so (1/2) $∫ u^(1/2) du$ = (1/2)(2/3)u^(3/2) + C = (1/3)(x² + 4)^(3/2) + C.",
-          "explainAr": "بوضع u = x² + 4 يكون du = 2x dx، إذن (1/2)(2/3)u^(3/2) + C = (1/3)(x² + 4)^(3/2) + C.",
+          "explain": "With u = $x² + 4$, du = 2x dx, so (1/2) $∫ u^(1/2) du$ = (1/2)(2/3)u^(3/2) + C = (1/3)($x² + 4)^(3/2) + C$.",
+          "explainAr": "بوضع u = $x² + 4$ يكون du = 2x dx، إذن (1/2)(2/3)u^(3/2) + C = (1/3)($x² + 4)^(3/2) + C$.",
           "whyWrong": {
             "1": "Forgot the compensating factor 1/2 from du = 2x dx.",
             "2": "Forgot to multiply by 2/3 when integrating u^(1/2).",
@@ -375,11 +375,11 @@
             "$∫₁² u⁴ du$"
           ],
           "answer": 0,
-          "explain": "du = 3x² dx gives the factor 1/3; when x = 0, u = 1; when x = 1, u = 2. So (1/3) $∫₁² u⁴ du$.",
-          "explainAr": "du = 3x² dx يعطي المعامل 1/3، وعند x = 0 تكون u = 1، وعند x = 1 تكون u = 2، فيصبح (1/3) $∫₁² u⁴ du$.",
+          "explain": "du = $3x² dx$ gives the factor 1/3; when $x = 0$, u = 1; when $x = 1$, u = 2. So (1/3) $∫₁² u⁴ du$.",
+          "explainAr": "du = $3x² dx$ يعطي المعامل 1/3، وعند $x = 0$ تكون u = 1، وعند $x = 1$ تكون u = 2، فيصبح (1/3) $∫₁² u⁴ du$.",
           "whyWrong": {
-            "1": "Forgot to change the limits of integration from x = 0, 1 to u = 1, 2.",
-            "2": "x² dx = (1/3) du, not 3 du.",
+            "1": "Forgot to change the limits of integration from $x = 0$, 1 to u = 1, 2.",
+            "2": "$x² dx = (1/3) du$, not 3 du.",
             "3": "Forgot the constant factor 1/3."
           },
           "src": [
@@ -413,8 +413,8 @@
             "$1/12$"
           ],
           "answer": 0,
-          "explain": "With u = x² + 2x + 6, du = 2(x + 1) dx, limits u = 6 to u = 9: (1/2) $∫₆⁹ u⁻² du$ = [−1/(2u)]₆⁹ = −1/18 + 1/12 = 1/36.",
-          "explainAr": "بوضع u = x² + 2x + 6 وdu = 2(x + 1) dx تتغير الحدود إلى 6 و9: [−1/(2u)]₆⁹ = −1/18 + 1/12 = 1/36.",
+          "explain": "With u = $x² + 2x + 6$, du = 2(x + 1) dx, limits u = 6 to u = 9: (1/2) $∫₆⁹ u⁻² du$ = [−1/(2u)]₆⁹ = −1/18 + 1/12 = 1/36.",
+          "explainAr": "بوضع u = $x² + 2x + 6$ وdu = 2(x + 1) dx تتغير الحدود إلى 6 و9: [−1/(2u)]₆⁹ = −1/18 + 1/12 = 1/36.",
           "whyWrong": {
             "1": "Forgot the factor 1/2 from du = 2(x + 1) dx.",
             "2": "$Sign error: ∫ u⁻² du = −u⁻¹, so −1/18 − (−1/12) = +1/36.$",
@@ -615,7 +615,7 @@
           "whyWrong": {
             "1": "Subtracted in reverse or dropped the negative sign in −1/w.",
             "2": "−1/4 − (−1) = −1/4 + 1 = 3/4, not 5/4.",
-            "3": "Used −1/w² instead of the antiderivative −1/w."
+            "3": "Used −$1/w²$ instead of the antiderivative −1/w."
           },
           "src": {
             "file": "calculus1-f03",
@@ -760,8 +760,8 @@
       }
     },
     {
-      "text": "To apply the 2nd FTC to $∫ₐᵇ xʳ dx$ when r < 0, verify that 0 is NOT inside [a, b].",
-      "ar": "لتطبيق النظرية الأساسية الثانية على $∫ₐᵇ xʳ dx$ عندما r < 0، تأكد أن الصفر لا يقع داخل الفترة [a, b].",
+      "text": "To apply the 2nd FTC to $∫ₐᵇ xʳ dx$ when $r < 0$, verify that 0 is NOT inside [a, b].",
+      "ar": "لتطبيق النظرية الأساسية الثانية على $∫ₐᵇ xʳ dx$ عندما $r < 0$، تأكد أن الصفر لا يقع داخل الفترة [a, b].",
       "src": {
         "file": "calculus1-f07",
         "page": 139
@@ -815,7 +815,7 @@
       "explainAr": "$∫₀² x³ dx = [x⁴/4]₀² = 16/4 − 0 = 4.$",
       "whyWrong": {
         "1": "$Evaluated x³ at 2 instead of integrating first.$",
-        "2": "Forgot to divide x⁴ by 4.",
+        "2": "Forgot to divide $x⁴$ by 4.",
         "3": "Divided by 8 instead of 4."
       },
       "src": {
@@ -972,7 +972,7 @@
       ],
       "answer": 0,
       "explain": "$Let u = x², du = 2x dx: (1/2) ∫ sin u du = −(1/2) cos(x²) + C.$",
-      "explainAr": "بوضع u = x² وdu = 2x dx يكون (1/2) $∫ sin u du$ = −(1/2) cos(x²) + C.",
+      "explainAr": "بوضع u = $x²$ وdu = 2x dx يكون (1/2) $∫ sin u du$ = −(1/2) cos($x²) + C$.",
       "whyWrong": {
         "1": "Forgot the minus sign in $∫ sin u du$ = −cos u.",
         "2": "x dx = (1/2) du, not 2 du.",
@@ -1003,10 +1003,10 @@
         "$(8/3)(x⁴ + 11)^(3/2) + C$"
       ],
       "answer": 0,
-      "explain": "With u = x⁴ + 11, du = 4x³ dx: (1/4) $∫ u^(1/2) du$ = (1/4)(2/3)u^(3/2) + C = (1/6)(x⁴ + 11)^(3/2) + C.",
-      "explainAr": "بوضع u = x⁴ + 11 وdu = 4x³ dx يكون (1/4)(2/3)u^(3/2) + C = (1/6)(x⁴ + 11)^(3/2) + C.",
+      "explain": "With u = $x⁴ + 11$, du = $4x³ dx$: (1/4) $∫ u^(1/2) du$ = (1/4)(2/3)u^(3/2) + C = (1/6)($x⁴ + 11)^(3/2) + C$.",
+      "explainAr": "بوضع u = $x⁴ + 11$ وdu = $4x³ dx$ يكون (1/4)(2/3)u^(3/2) + C = (1/6)($x⁴ + 11)^(3/2) + C$.",
       "whyWrong": {
-        "1": "Forgot the factor 1/4 from du = 4x³ dx.",
+        "1": "Forgot the factor 1/4 from du = $4x³ dx$.",
         "2": "Forgot to multiply by 2/3 when integrating u^(1/2).",
         "3": "Multiplied by 4 instead of 1/4."
       },
@@ -1045,8 +1045,8 @@
       "q": "The formula $∫ₐᵇ xʳ dx = bʳ⁺¹/(r + 1) − aʳ⁺¹/(r + 1)$ can be applied to $∫₋₁¹ x⁻² dx$ directly.",
       "qAr": "يمكن تطبيق الصيغة $∫ₐᵇ xʳ dx = bʳ⁺¹/(r + 1) − aʳ⁺¹/(r + 1)$ مباشرة على التكامل $∫₋₁¹ x⁻² dx$.",
       "answer": false,
-      "explain": "False; Example 3 explicitly warns that when r < 0, we require 0 ∉ [a, b] because xʳ is not continuous at x = 0.",
-      "explainAr": "خطأ؛ يحذّر مثال 3 صراحةً أنه عندما r < 0 يُشترط ألا ينتمي الصفر إلى [a, b] لأن xʳ غير متصلة عند x = 0.",
+      "explain": "False; Example 3 explicitly warns that when $r < 0$, we require 0 ∉ [a, b] because xʳ is not continuous at $x = 0$.",
+      "explainAr": "خطأ؛ يحذّر مثال 3 صراحةً أنه عندما $r < 0$ يُشترط ألا ينتمي الصفر إلى [a, b] لأن xʳ غير متصلة عند $x = 0$.",
       "whyWrong": "The 2nd FTC requires f to be continuous on the entire closed interval [a, b].",
       "src": {
         "file": "calculus1-f07",
@@ -1144,14 +1144,14 @@
       "q": "Arrange the steps to evaluate $∫₀¹ (x + 1) / (x² + 2x + 6)² dx$ using Theorem C (Example 12):",
       "qAr": "رتّب خطوات حساب $∫₀¹ (x + 1) / (x² + 2x + 6)² dx$ باستخدام النظرية C (مثال 12):",
       "items": [
-        "Set u = x² + 2x + 6 and compute du = 2(x + 1) dx",
-        "Change the limits of integration: x = 0 ⇒ u = 6, and x = 1 ⇒ u = 9",
+        "Set u = $x² + 2x + 6$ and compute du = 2(x + 1) dx",
+        "Change the limits of integration: $x = 0$ ⇒ u = 6, and $x = 1$ ⇒ u = 9",
         "Rewrite and integrate in u: (1/2) $∫₆⁹ u⁻² du$ = [−1/(2u)]₆⁹",
         "Evaluate at upper and lower u-limits: −1/18 − (−1/12) = 1/36"
       ],
       "itemsAr": [
-        "نفرض u = x² + 2x + 6 ونحسب du = 2(x + 1) dx",
-        "نغيّر حدّي التكامل: عند x = 0 تكون u = 6، وعند x = 1 تكون u = 9",
+        "نفرض u = $x² + 2x + 6$ ونحسب du = 2(x + 1) dx",
+        "نغيّر حدّي التكامل: عند $x = 0$ تكون u = 6، وعند $x = 1$ تكون u = 9",
         "نعيد الكتابة ونكامل بدلالة u: (1/2) $∫₆⁹ u⁻² du$ = [−1/(2u)]₆⁹",
         "نعوّض بالحد العلوي والسفلي: −1/18 − (−1/12) = 1/36"
       ],

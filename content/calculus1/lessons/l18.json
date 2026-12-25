@@ -153,8 +153,8 @@
           "q": "The Power Rule $∫ xʳ dx = xʳ⁺¹/(r + 1) + C$ holds for every rational number $r$, including $r = −1$.",
           "qAr": "تنطبق قاعدة القوة $∫ xʳ dx = xʳ⁺¹/(r + 1) + C$ على جميع الأعداد النسبية $r$ بما فيها $r = −1$.",
           "answer": false,
-          "explain": "False; Theorem A explicitly requires r ≠ −1 because r = −1 makes the denominator r + 1 equal to zero.",
-          "explainAr": "خطأ؛ تشترط النظرية A صراحةً أن يكون r ≠ −1 لأن التعويض بـ r = −1 يجعل المقام r + 1 مساوياً للصفر.",
+          "explain": "False; Theorem A explicitly requires $r ≠ −1$ because r = −1 makes the denominator r + 1 equal to zero.",
+          "explainAr": "خطأ؛ تشترط النظرية A صراحةً أن يكون $r ≠ −1$ لأن التعويض بـ r = −1 يجعل المقام r + 1 مساوياً للصفر.",
           "whyWrong": "When r = −1, dividing by r + 1 = 0 is undefined.",
           "src": {
             "file": "calculus1-f07",
@@ -221,7 +221,7 @@
               "$D_x(kx + C) = k$"
             ],
             [
-              "Power Rule (r ≠ −1)",
+              "Power Rule ($r ≠ −1$)",
               "$∫ xʳ dx = xʳ⁺¹ / (r + 1) + C$",
               "$D_x[xʳ⁺¹/(r+1) + C] = xʳ$"
             ],
@@ -248,7 +248,7 @@
               "$D_x(kx + C) = k$"
             ],
             [
-              "قاعدة القوة (r ≠ −1)",
+              "قاعدة القوة ($r ≠ −1$)",
               "$∫ xʳ dx = xʳ⁺¹ / (r + 1) + C$",
               "$D_x[xʳ⁺¹/(r+1) + C] = xʳ$"
             ],
@@ -361,12 +361,12 @@
             "$−6/x³ + 6/x⁴ + C$"
           ],
           "answer": 0,
-          "explain": "$Rewrite as ∫ (3x⁻² − 2x⁻³) dx = 3(x⁻¹/−1) − 2(x⁻²/−2) + C = −3/x + 1/x² + C.$",
-          "explainAr": "نعيد الكتابة بأسس سالبة: $∫ (3x⁻² − 2x⁻³) dx$ = 3(x⁻¹/−1) − 2(x⁻²/−2) + C = −3/x + 1/x² + C.",
+          "explain": "Rewrite as $∫ (3x⁻² − 2x⁻³) dx$ = 3($x⁻¹/−1) − 2(x⁻²/−2) + C = −3/x + 1/x² + C$.",
+          "explainAr": "نعيد الكتابة بأسس سالبة: $∫ (3x⁻² − 2x⁻³) dx$ = 3($x⁻¹/−1) − 2(x⁻²/−2) + C = −3/x + 1/x² + C$.",
           "whyWrong": {
             "1": "Dividing −2 by −2 gives +1, not −1.",
             "2": "Signs are inverted: 3/(−1) = −3 and (−2)/(−2) = +1.",
-            "3": "That is the derivative of 3/x² − 2/x³, not its integral."
+            "3": "That is the derivative of $3/x² − 2/x³$, not its integral."
           },
           "src": {
             "file": "calculus1-f03",
@@ -411,7 +411,7 @@
             },
             {
               "label": "4. Integrate uʳ du",
-              "detail": "Apply $∫ uʳ du$ = uʳ⁺¹ / (r + 1) + C (for r ≠ −1)."
+              "detail": "Apply $∫ uʳ du$ = uʳ⁺¹ / (r + 1) + C (for $r ≠ −1$)."
             },
             {
               "label": "5. Substitute Back",
@@ -473,10 +473,10 @@
             "$(3/2)(x³ + 4)^(3/2) + C$"
           ],
           "answer": 0,
-          "explain": "With u = x³ + 4, du = 3x² dx, so (1/3) $∫ u^(1/2) du$ = (1/3)·(2/3)u^(3/2) + C = (2/9)(x³ + 4)^(3/2) + C.",
-          "explainAr": "بوضع u = x³ + 4 يكون du = 3x² dx، ومن ثم (1/3) $∫ u^(1/2) du$ = (1/3)·(2/3)u^(3/2) + C = (2/9)(x³ + 4)^(3/2) + C.",
+          "explain": "With u = $x³ + 4$, du = $3x² dx$, so (1/3) $∫ u^(1/2) du$ = (1/3)·(2/3)u^(3/2) + C = (2/9)($x³ + 4)^(3/2) + C$.",
+          "explainAr": "بوضع u = $x³ + 4$ يكون du = $3x² dx$، ومن ثم (1/3) $∫ u^(1/2) du$ = (1/3)·(2/3)u^(3/2) + C = (2/9)($x³ + 4)^(3/2) + C$.",
           "whyWrong": {
-            "1": "Forgot the compensating factor 1/3 from du = 3x² dx.",
+            "1": "Forgot the compensating factor 1/3 from du = $3x² dx$.",
             "2": "Integrating u^(1/2) multiplies by 2/3, not 1/3.",
             "3": "Divide by 3/2 (multiply by 2/3) and include the factor 1/3."
           },
@@ -495,8 +495,8 @@
           "answers": [
             "11"
           ],
-          "explain": "With g(x) = sin x and g'(x) = cos x, the Generalized Power Rule raises the exponent from 10 to 11 and divides by 11.",
-          "explainAr": "بوضع g(x) = sin x ومشتقتها g'(x) = cos x، نزيد الأس من 10 إلى 11 ونقسم على 11.",
+          "explain": "With $g(x) = sin x$ and $g'(x) = cos x$, the Generalized Power Rule raises the exponent from 10 to 11 and divides by 11.",
+          "explainAr": "بوضع $g(x) = sin x$ ومشتقتها $g'(x) = cos x$، نزيد الأس من 10 إلى 11 ونقسم على 11.",
           "src": {
             "file": "calculus1-f07",
             "page": 135
@@ -518,7 +518,7 @@
           "branches": [
             {
               "label": "Power Rule (Theorem A)",
-              "detail": "$∫ xʳ dx$ = xʳ⁺¹/(r+1) + C for rational r ≠ −1; rewrite radicals and denominators as powers first.",
+              "detail": "$∫ xʳ dx$ = xʳ⁺¹/(r+1) + C for rational $r ≠ −1$; rewrite radicals and denominators as powers first.",
               "children": [
                 {
                   "label": "Constant Rule",
@@ -536,11 +536,11 @@
               "children": [
                 {
                   "label": "$∫ sin x dx = −cos x + C$",
-                  "detail": "Negative sign because $D_x(cos x)$ = −sin x"
+                  "detail": "Negative sign because $D_x(cos x) = −sin x$"
                 },
                 {
                   "label": "$∫ cos x dx = +sin x + C$",
-                  "detail": "Positive sign because $D_x(sin x)$ = +cos x"
+                  "detail": "Positive sign because $D_x(sin x) = +cos x$"
                 }
               ]
             },
@@ -614,8 +614,8 @@
             "$(x² + 4)¹¹ · x² / 22 + K$"
           ],
           "answer": 0,
-          "explain": "With u = x² + 4, du = 2x dx, so x dx = (1/2) du. Integrating gives (1/2)(u¹¹/11) + K = (x² + 4)¹¹/22 + K.",
-          "explainAr": "بوضع u = x² + 4 يكون du = 2x dx، أي x dx = (1/2) du، فيكون الناتج (1/2)(u¹¹/11) + K = (x² + 4)¹¹/22 + K.",
+          "explain": "With u = $x² + 4$, du = 2x dx, so x dx = (1/2) du. Integrating gives (1/2)($u¹¹/11) + K = (x² + 4)¹¹/22 + K$.",
+          "explainAr": "بوضع u = $x² + 4$ يكون du = 2x dx، أي x dx = (1/2) du، فيكون الناتج (1/2)($u¹¹/11) + K = (x² + 4)¹¹/22 + K$.",
           "whyWrong": {
             "1": "Forgot the factor 1/2 needed to form du = 2x dx.",
             "2": "You must divide by 2 (multiply by 1/2), not multiply by 2.",
@@ -674,7 +674,7 @@
     {
       "term": "Constant of Integration (C)",
       "ar": "ثابت التكامل",
-      "def": "The arbitrary constant C added to an antiderivative because $D_x(C)$ = 0.",
+      "def": "The arbitrary constant C added to an antiderivative because $D_x(C) = 0$.",
       "src": [
         {
           "file": "calculus1-f07",
@@ -716,7 +716,7 @@
     {
       "term": "Generalized Power Rule",
       "ar": "قاعدة القوة المعممة",
-      "def": "Theorem D: $∫ [g(x)]ʳ g'(x) dx$ = [g(x)]ʳ⁺¹ / (r + 1) + C for rational r ≠ −1.",
+      "def": "Theorem D: $∫ [g(x)]ʳ g'(x) dx$ = [g(x)]ʳ⁺¹ / (r + 1) + C for rational $r ≠ −1$.",
       "src": {
         "file": "calculus1-f07",
         "page": 134
@@ -734,7 +734,7 @@
     },
     {
       "text": "In the Power Rule $∫ xʳ dx$ = xʳ⁺¹/(r+1) + C, the exponent r cannot equal −1.",
-      "ar": "في قاعدة القوة $∫ xʳ dx$ = xʳ⁺¹/(r+1) + C، يجب أن يكون r ≠ −1.",
+      "ar": "في قاعدة القوة $∫ xʳ dx$ = xʳ⁺¹/(r+1) + C، يجب أن يكون $r ≠ −1$.",
       "src": {
         "file": "calculus1-f07",
         "page": 132
@@ -755,8 +755,8 @@
       ]
     },
     {
-      "text": "Rewrite radicals ($√t$ = t^(1/2)) and reciprocals (1/t² = t⁻²) as powers before applying the Power Rule.",
-      "ar": "حوّل الجذور ($√t$ = t^(1/2)) والمقامات (1/t² = t⁻²) إلى قوى قبل تطبيق قاعدة القوة.",
+      "text": "Rewrite radicals (√$t = t^(1/2))$ and reciprocals ($1/t² = t⁻²)$ as powers before applying the Power Rule.",
+      "ar": "حوّل الجذور (√$t = t^(1/2))$ والمقامات ($1/t² = t⁻²)$ إلى قوى قبل تطبيق قاعدة القوة.",
       "src": {
         "file": "calculus1-f07",
         "page": 134
@@ -795,7 +795,7 @@
       "explain": "$∫ (x − 4) dx = ∫ x dx − 4∫ 1 dx = x²/2 − 4x + C.$",
       "explainAr": "$∫ (x − 4) dx = ∫ x dx − 4∫ 1 dx = x²/2 − 4x + C.$",
       "whyWrong": {
-        "1": "Forgot to divide x² by the new exponent 2.",
+        "1": "Forgot to divide $x²$ by the new exponent 2.",
         "2": "1 is the derivative of x − 4, not its antiderivative.",
         "3": "The antiderivative of the constant −4 is −4x, not −4."
       },
@@ -859,7 +859,7 @@
       "explain": "$∫ (x² − x) dx = ∫ x² dx − ∫ x dx = x³/3 − x²/2 + C.$",
       "explainAr": "$∫ (x² − x) dx = x³/3 − x²/2 + C.$",
       "whyWrong": {
-        "1": "2x − 1 is the derivative of x² − x.",
+        "1": "2x − 1 is the derivative of $x² − x$.",
         "2": "The minus sign between terms must be preserved.",
         "3": "Forgot to divide by the new exponents 3 and 2."
       },
@@ -889,9 +889,9 @@
       ],
       "answer": 0,
       "explain": "$4(x⁶/6) − x⁴/4 + C simplifies to (2/3)x⁶ − x⁴/4 + C.$",
-      "explainAr": "4(x⁶/6) − x⁴/4 + C تُبسط إلى (2/3)x⁶ − x⁴/4 + C.",
+      "explainAr": "4($x⁶/6) − x⁴/4 + C$ تُبسط إلى (2/3)$x⁶ − x⁴/4 + C$.",
       "whyWrong": {
-        "1": "That is the derivative of 4x⁵ − x³.",
+        "1": "That is the derivative of $4x⁵ − x³$.",
         "2": "Forgot to divide by the new exponents 6 and 4.",
         "3": "Divided by the old exponents (5 and 3) instead of the new exponents (6 and 4)."
       },
@@ -923,7 +923,7 @@
       "explain": "$∫ (t⁻² + t^(1/2)) dt = t⁻¹/(−1) + t^(3/2)/(3/2) + C = −1/t + (2/3)t^(3/2) + C.$",
       "explainAr": "$∫ (t⁻² + t^(1/2)) dt = t⁻¹/(−1) + t^(3/2)/(3/2) + C = −1/t + (2/3)t^(3/2) + C.$",
       "whyWrong": {
-        "1": "Dividing t⁻¹ by −1 gives −1/t, not +1/t.",
+        "1": "Dividing $t⁻¹$ by −1 gives −1/t, not +1/t.",
         "2": "That differentiates the terms instead of integrating them.",
         "3": "Dividing by 3/2 multiplies by 2/3, not 3/2."
       },
@@ -952,8 +952,8 @@
         "$(5x³ + 3x − 8)⁷ / 3 + C$"
       ],
       "answer": 1,
-      "explain": "Let u = 5x³ + 3x − 8, then du = (15x² + 3) dx = 3(5x² + 1) dx. Thus (1/3) $∫ u⁶ du$ = (1/3)(u⁷/7) + C = (5x³ + 3x − 8)⁷ / 21 + C.",
-      "explainAr": "نضع u = 5x³ + 3x − 8 فيكون du = 3(5x² + 1) dx، ومن ثم (1/3) $∫ u⁶ du$ = (5x³ + 3x − 8)⁷ / 21 + C.",
+      "explain": "Let u = $5x³ + 3x − 8$, then du = ($15x² + 3) dx = 3(5x² + 1) dx$. Thus (1/3) $∫ u⁶ du$ = (1/3)($u⁷/7) + C = (5x³ + 3x − 8)⁷ / 21 + C$.",
+      "explainAr": "نضع u = $5x³ + 3x − 8$ فيكون du = 3($5x² + 1) dx$، ومن ثم (1/3) $∫ u⁶ du$ = ($5x³ + 3x − 8)⁷ / 21 + C$.",
       "whyWrong": {
         "0": "Forgot the compensating factor 1/3.",
         "2": "Multiply by 1/3, not by 3.",
@@ -984,10 +984,10 @@
         "$2(x³ + 6x)⁶ + K$"
       ],
       "answer": 0,
-      "explain": "With u = x³ + 6x, du = (3x² + 6) dx, so (6x² + 12) dx = 2 du. Then 2 $∫ u⁵ du$ = 2(u⁶/6) + K = u⁶/3 + K.",
-      "explainAr": "بوضع u = x³ + 6x يكون du = (3x² + 6) dx، وبالتالي (6x² + 12) dx = 2 du. إذن 2 $∫ u⁵ du$ = 2(u⁶/6) + K = (x³ + 6x)⁶ / 3 + K.",
+      "explain": "With u = $x³ + 6x$, du = ($3x² + 6) dx$, so ($6x² + 12) dx = 2 du$. Then 2 $∫ u⁵ du$ = 2($u⁶/6) + K = u⁶/3 + K$.",
+      "explainAr": "بوضع u = $x³ + 6x$ يكون du = ($3x² + 6) dx$، وبالتالي ($6x² + 12) dx = 2 du$. إذن 2 $∫ u⁵ du$ = 2($u⁶/6) + K = (x³ + 6x)⁶ / 3 + K$.",
       "whyWrong": {
-        "1": "Missed the factor of 2 since 6x² + 12 = 2(3x² + 6).",
+        "1": "Missed the factor of 2 since $6x² + 12 = 2(3x² + 6)$.",
         "2": "Divided by 2 instead of multiplying by 2.",
         "3": "Forgot to divide by the new exponent 6."
       },
@@ -1004,7 +1004,7 @@
       "q": "According to Theorem B and the Notebook Solutions, $∫ cos x dx = +sin x + C$.",
       "qAr": "وفقاً للنظرية B وحل المذكرة، فإن $∫ cos x dx = +sin x + C$.",
       "answer": true,
-      "explain": "True; because $D_x(sin x + C)$ = +cos x. The minus sign written in Formula Summary p. 1 is a documented typo.",
+      "explain": "True; because $D_x(sin x + C) = +cos x$. The minus sign written in Formula Summary p. 1 is a documented typo.",
       "explainAr": "صحيح؛ لأن مشتقة sin x + C هي +cos x. أما الإشارة السالبة في ملخص القوانين ص 1 فهي خطأ كتابي موثق.",
       "whyWrong": "Differentiating −sin x gives −cos x, not +cos x.",
       "src": [
@@ -1044,8 +1044,8 @@
       "answers": [
         "9"
       ],
-      "explain": "Let u = x⁴ + 3x² + 1, so du = (4x³ + 6x) dx. Then $∫ u⁸ du$ = u⁹/9 + C.",
-      "explainAr": "بوضع u = x⁴ + 3x² + 1 يكون du = (4x³ + 6x) dx، ومن ثم $∫ u⁸ du$ = u⁹/9 + C.",
+      "explain": "Let u = $x⁴ + 3x² + 1$, so du = ($4x³ + 6x) dx$. Then $∫ u⁸ du$ = $u⁹/9 + C$.",
+      "explainAr": "بوضع u = $x⁴ + 3x² + 1$ يكون du = ($4x³ + 6x) dx$، ومن ثم $∫ u⁸ du$ = $u⁹/9 + C$.",
       "src": [
         {
           "file": "calculus1-f07",
@@ -1114,16 +1114,16 @@
       "q": "Arrange the steps to evaluate $∫ x² √(x³ + 4) dx$ (Required Exercise 33):",
       "qAr": "رتّب خطوات حساب التكامل $∫ x² √(x³ + 4) dx$ (التمرين المقرر 33):",
       "items": [
-        "Set u = x³ + 4 and compute du = 3x² dx",
+        "Set u = $x³ + 4$ and compute du = $3x² dx$",
         "Multiply inside by 3 and outside by 1/3: (1/3) $∫ (x³ + 4)^(1/2) (3x² dx$)",
         "Rewrite and integrate in u: (1/3) $∫ u^(1/2) du$ = (1/3)(2/3) u^(3/2) + C",
-        "Substitute u = x³ + 4 back to get (2/9)(x³ + 4)^(3/2) + C"
+        "Substitute u = $x³ + 4$ back to get (2/9)($x³ + 4)^(3/2) + C$"
       ],
       "itemsAr": [
-        "نفرض u = x³ + 4 ونحسب du = 3x² dx",
+        "نفرض u = $x³ + 4$ ونحسب du = $3x² dx$",
         "نضرب الداخل في 3 والخارج في 1/3: (1/3) $∫ (x³ + 4)^(1/2) (3x² dx$)",
         "نكتب التكامل بدلالة u ونكامله: (1/3) $∫ u^(1/2) du$ = (1/3)(2/3) u^(3/2) + C",
-        "نعوّض u = x³ + 4 لنحصل على (2/9)(x³ + 4)^(3/2) + C"
+        "نعوّض u = $x³ + 4$ لنحصل على (2/9)($x³ + 4)^(3/2) + C$"
       ],
       "explain": "First choose u and find du, balance the constant factor 3 with 1/3, apply the Power Rule to u^(1/2), and substitute back.",
       "explainAr": "نختار u ونحسب du أولاً، ثم نوازن الثابت 3 بالضرب في 1/3، ونكامل u^(1/2) بقاعدة القوة، ثم نرجع إلى المتغير x.",
@@ -1139,8 +1139,8 @@
       "skill": "understanding",
       "q": "State the Generalized Power Rule (Theorem D) and explain why $∫ (x⁴ + 3x)³⁰ (4x³ + 3) dx$ (Example 5a) can be evaluated directly without adjusting any constant.",
       "qAr": "اذكر قاعدة القوة المعممة (النظرية D) وفسّر لماذا يُحسب التكامل $∫ (x⁴ + 3x)³⁰ (4x³ + 3) dx$ (مثال 5a) مباشرة دون تعديل أي ثابت.",
-      "answer": "Theorem D states that $∫ [g(x)]ʳ g'(x) dx$ = [g(x)]ʳ⁺¹ / (r + 1) + C for r ≠ −1. In Example 5(a), letting g(x) = x⁴ + 3x gives g'(x) = 4x³ + 3, which already matches the exact factor in the integrand, giving (x⁴ + 3x)³¹ / 31 + C.",
-      "answerAr": "تنص النظرية D على أن $∫ [g(x)]ʳ g'(x) dx$ = [g(x)]ʳ⁺¹ / (r + 1) + C بشرط r ≠ −1. وفي المثال 5(a)، بوضع g(x) = x⁴ + 3x نجد g'(x) = 4x³ + 3 وهي مطابقة تماماً للعامل المضروب في التكامل، فيكون الناتج (x⁴ + 3x)³¹ / 31 + C.",
+      "answer": "Theorem D states that $∫ [g(x)]ʳ g'(x) dx$ = [g(x)]ʳ⁺¹ / (r + 1) + C for $r ≠ −1$. In Example 5(a), letting $g(x) = x⁴ + 3x$ gives $g'(x) = 4x³ + 3$, which already matches the exact factor in the integrand, giving ($x⁴ + 3x)³¹ / 31 + C$.",
+      "answerAr": "تنص النظرية D على أن $∫ [g(x)]ʳ g'(x) dx$ = [g(x)]ʳ⁺¹ / (r + 1) + C بشرط $r ≠ −1$. وفي المثال 5(a)، بوضع $g(x) = x⁴ + 3x$ نجد $g'(x) = 4x³ + 3$ وهي مطابقة تماماً للعامل المضروب في التكامل، فيكون الناتج ($x⁴ + 3x)³¹ / 31 + C$.",
       "keywords": [
         "g(x)",
         "g'(x)",

@@ -45,7 +45,7 @@
       "blocks": [
         {
           "type": "def",
-          "term": "Continuity at a Point x = c",
+          "term": "Continuity at a Point $x = c$",
           "text": "A function $f$ is **continuous at $c$** if $lim(x→c) f(x) = f(c)$. This single equation requires **three conditions** to hold simultaneously:\n1. $f(c)$ is defined (exists).\n2. $lim(x→c) f(x)$ exists (left-hand limit = right-hand limit).\n3. $lim(x→c) f(x) = f(c)$.\nIf any one of these three conditions fails, $f$ is **discontinuous at $c$**.",
           "ar": "تكون الدالة $f$ **متصلة عند $c$** إذا كان $lim(x→c) f(x) = f(c)$. وتقتضي هذه المعادلة تحقق **ثلاثة شروط** معاً:\n1. أن تكون $f(c)$ معرّفة (موجودة).\n2. أن توجد النهاية $lim(x→c) f(x)$ (النهاية اليمنى = اليسرى).\n3. أن تتساوى النهاية مع قيمة الدالة: $lim(x→c) f(x) = f(c)$.\nإذا اختل أي شرط منها تكون الدالة **غير متصلة عند $c$**.",
           "src": {
@@ -57,7 +57,7 @@
           "type": "diagram",
           "kind": "flow",
           "title": "3-Step Continuity Test at x = c",
-          "titleAr": "اختبار الاتصال من 3 خطوات عند x = c",
+          "titleAr": "اختبار الاتصال من 3 خطوات عند $x = c$",
           "steps": [
             {
               "label": "1. Check if f(c) Exists",
@@ -65,11 +65,11 @@
             },
             {
               "label": "2. Check if $lim(x→c) f(x)$ Exists",
-              "detail": "Compute $lim(x→c⁻) f(x) and lim(x→c⁺) f(x)$. If they disagree (jump, as in Q127) or blow up to ±∞, the limit does not exist → discontinuous."
+              "detail": "Compute $lim(x→c⁻) f(x)$ and $lim(x→c⁺) f(x)$. If they disagree (jump, as in Q127) or blow up to ±∞, the limit does not exist → discontinuous."
             },
             {
-              "label": "3. Compare $lim(x→c) f(x) with f(c)$",
-              "detail": "If $lim(x→c) f(x) = f(c) (as in Exercises 1$, 11, 13, 15 and Q126), then f is CONTINUOUS at c! If they differ, it is a removable discontinuity."
+              "label": "3. Compare $lim(x→c) f(x)$ with f(c)",
+              "detail": "If $lim(x→c) f(x) = f(c)$ (as in Exercises 1, 11, 13, 15 and Q126), then f is CONTINUOUS at c! If they differ, it is a removable discontinuity."
             }
           ],
           "src": [
@@ -107,27 +107,27 @@
           "origin": "exam",
           "difficulty": 2,
           "skill": "applied",
-          "q": "If f(x) = { x + 1 for x < 5 ; 2x - 4 for x ≥ 5 }, then: (Midterm Q126)",
-          "qAr": "إذا كانت f(x) = { x + 1 عندما x < 5 ؛ 2x - 4 عندما x ≥ 5 }، فإن: (سؤال ميد Q126)",
+          "q": "If $f(x) = { x + 1 for x < 5 ; 2x - 4 for x ≥ 5 }$, then: (Midterm Q126)",
+          "qAr": "إذا كانت $f(x) = { x + 1 for x < 5 ; 2x - 4 for x ≥ 5 }$، فإن: (سؤال ميد Q126)",
           "options": [
-            "f(x) is continuous at x = 5",
-            "$lim(x→5) f(x) does not exist$",
+            "f(x) is continuous at $x = 5$",
+            "$lim(x→5) f(x)$ does not exist",
             "$lim(x→5) f(x) ≠ f(5)$",
-            "f(x) is not defined at x = 5"
+            "f(x) is not defined at $x = 5$"
           ],
           "optionsAr": [
-            "f(x) متصلة عند x = 5",
+            "f(x) متصلة عند $x = 5$",
             "$lim(x→5) f(x)$ غير موجودة",
             "$lim(x→5) f(x) ≠ f(5)$",
-            "f(x) غير معرّفة عند x = 5"
+            "f(x) غير معرّفة عند $x = 5$"
           ],
           "answer": 0,
-          "explain": "Left limit = 5 + 1 = 6, right limit = 2(5) - 4 = 6, and f(5) = 2(5) - 4 = 6. All three conditions hold, so f is continuous at x = 5.",
-          "explainAr": "النهاية اليسرى = 6، واليمنى = 6، و f(5) = 6؛ إذن الشروط الثلاثة متحققة والدالة متصلة عند x = 5.",
+          "explain": "Left limit = 5 + 1 = 6, right limit = 2(5) - 4 = 6, and $f(5) = 2(5) - 4 = 6$. All three conditions hold, so f is continuous at $x = 5$.",
+          "explainAr": "النهاية اليسرى = 6، واليمنى = 6، و $f(5) = 6$؛ إذن الشروط الثلاثة متحققة والدالة متصلة عند $x = 5$.",
           "whyWrong": {
             "1": "Both one-sided limits exist and equal 6.",
             "2": "Both the limit and f(5) equal 6.",
-            "3": "The second branch (x ≥ 5) defines f(5) = 6."
+            "3": "The second branch ($x ≥ 5$) defines $f(5) = 6$."
           },
           "src": {
             "file": "calculus1-f02",
@@ -140,27 +140,27 @@
           "origin": "exam",
           "difficulty": 2,
           "skill": "applied",
-          "q": "If f(x) = { 2x - 1 for x < 5 ; x + 3 for x ≥ 5 }, then: (Midterm Q127)",
-          "qAr": "إذا كانت f(x) = { 2x - 1 عندما x < 5 ؛ x + 3 عندما x ≥ 5 }، فإن: (سؤال ميد Q127)",
+          "q": "If $f(x) = { 2x - 1 for x < 5 ; x + 3 for x ≥ 5 }$, then: (Midterm Q127)",
+          "qAr": "إذا كانت $f(x) = { 2x - 1 for x < 5 ; x + 3 for x ≥ 5 }$، فإن: (سؤال ميد Q127)",
           "options": [
-            "f(x) is continuous at x = 5",
-            "$lim(x→5) f(x) does not exist$",
+            "f(x) is continuous at $x = 5$",
+            "$lim(x→5) f(x)$ does not exist",
             "$lim(x→5) f(x) = f(5)$",
-            "f(x) is not defined at x = 5"
+            "f(x) is not defined at $x = 5$"
           ],
           "optionsAr": [
-            "f(x) متصلة عند x = 5",
+            "f(x) متصلة عند $x = 5$",
             "$lim(x→5) f(x)$ غير موجودة",
             "$lim(x→5) f(x) = f(5)$",
-            "f(x) غير معرّفة عند x = 5"
+            "f(x) غير معرّفة عند $x = 5$"
           ],
           "answer": 1,
-          "explain": "Left limit = 2(5) - 1 = 9, whereas right limit = 5 + 3 = 8. Since 9 ≠ 8, $lim(x→5) f(x) does not exist$.",
+          "explain": "Left limit = 2(5) - 1 = 9, whereas right limit = 5 + 3 = 8. Since 9 ≠ 8, $lim(x→5) f(x)$ does not exist.",
           "explainAr": "النهاية من اليسار = 2(5) - 1 = 9، ومن اليمين = 5 + 3 = 8، وبما أن 9 ≠ 8 فالنهاية عند 5 غير موجودة.",
           "whyWrong": {
-            "0": "The function has a jump discontinuity from 9 to 8 at x = 5.",
+            "0": "The function has a jump discontinuity from 9 to 8 at $x = 5$.",
             "2": "The limit does not even exist.",
-            "3": "f(5) IS defined via the x ≥ 5 branch and equals 8."
+            "3": "f(5) IS defined via the $x ≥ 5$ branch and equals 8."
           },
           "src": {
             "file": "calculus1-f02",
@@ -204,13 +204,13 @@
               "Removable (Hole)",
               "Factor (x - c) cancels from num & den (0/0 form)",
               "$Yes — set f(c) = lim(x→c) f(x)$",
-              "f(x) = (x - 9)/[(x - 8)(x - 9)] at x = 9 (Q129)"
+              "$f(x) = (x - 9)/[(x - 8)(x - 9)]$ at $x = 9 (Q129)$"
             ],
             [
               "Non-Removable (Vertical Asymptote)",
               "Factor (x - c) remains in denominator (nonzero/0)",
               "No — limit is ±∞",
-              "f(x) = (x - 9)/[(x - 8)(x - 9)] at x = 8 (Q129)"
+              "$f(x) = (x - 9)/[(x - 8)(x - 9)]$ at $x = 8 (Q129)$"
             ],
             [
               "Non-Removable (Jump)",
@@ -224,13 +224,13 @@
               "قابل للإزالة (ثقب)",
               "العامل (x - c) يُختصر من البسط والمقام (0/0)",
               "نعم — نجعل f(c) = $lim(x→c) f(x)$",
-              "f(x) = (x - 9)/[(x - 8)(x - 9)] عند x = 9 (Q129)"
+              "$f(x) = (x - 9)/[(x - 8)(x - 9)]$ عند $x = 9 (Q129)$"
             ],
             [
               "غير قابل للإزالة (تقارب رأسي)",
               "العامل (x - c) يبقى في المقام (عدد/0)",
               "لا — النهاية تؤول إلى ±∞",
-              "f(x) = (x - 9)/[(x - 8)(x - 9)] عند x = 8 (Q129)"
+              "$f(x) = (x - 9)/[(x - 8)(x - 9)]$ عند $x = 8 (Q129)$"
             ],
             [
               "غير قابل للإزالة (قفزة)",
@@ -262,23 +262,23 @@
           "origin": "exam",
           "difficulty": 2,
           "skill": "applied",
-          "q": "Let f(x) = (x² - x - 6) / (x - 3) for x ≠ 3. How should f(3) be defined to make f continuous at x = 3? (Midterm Q121)",
-          "qAr": "لتكن f(x) = (x² - x - 6) / (x - 3) حيث x ≠ 3. كيف نعرّف f(3) لتصبح الدالة متصلة عند x = 3؟ (سؤال ميد Q121)",
+          "q": "Let $f(x) = (x² - x - 6) / (x - 3)$ for $x ≠ 3$. How should f(3) be defined to make f continuous at $x = 3$? (Midterm Q121)",
+          "qAr": "لتكن $f(x) = (x² - x - 6) / (x - 3)$ حيث $x ≠ 3$. كيف نعرّف f(3) لتصبح الدالة متصلة عند $x = 3$؟ (سؤال ميد Q121)",
           "options": [
-            "f(3) = 5",
-            "f(3) = 6",
-            "f(3) = 7",
-            "f(3) = 8"
+            "$f(3) = 5$",
+            "$f(3) = 6$",
+            "$f(3) = 7$",
+            "$f(3) = 8$"
           ],
           "optionsAr": [
-            "f(3) = 5",
-            "f(3) = 6",
-            "f(3) = 7",
-            "f(3) = 8"
+            "$f(3) = 5$",
+            "$f(3) = 6$",
+            "$f(3) = 7$",
+            "$f(3) = 8$"
           ],
           "answer": 0,
-          "explain": "Factor x² - x - 6 = (x - 3)(x + 2), cancel (x - 3), and evaluate $lim(x→3) (x + 2) = 5$. Set f(3) = 5.",
-          "explainAr": "نحلل البسط إلى (x - 3)(x + 2) ونختصر (x - 3) فنحصل على $lim(x→3) (x + 2) = 5$، لذا نعرّف f(3) = 5.",
+          "explain": "Factor $x² - x - 6 = (x - 3)(x + 2)$, cancel (x - 3), and evaluate $lim(x→3) (x + 2) = 5$. Set $f(3) = 5$.",
+          "explainAr": "نحلل البسط إلى (x - 3)(x + 2) ونختصر (x - 3) فنحصل على $lim(x→3) (x + 2) = 5$، لذا نعرّف $f(3) = 5$.",
           "whyWrong": {
             "1": "6 would be $lim(x→3) (x + 3)$, from wrong factoring.",
             "2": "Arithmetic error in 3 + 2.",
@@ -295,27 +295,27 @@
           "origin": "exam",
           "difficulty": 2,
           "skill": "understanding",
-          "q": "For f(x) = (x - 9) / [(x - 8)(x - 9)], which statement is TRUE? (Midterm Q129)",
-          "qAr": "للدالة f(x) = (x - 9) / [(x - 8)(x - 9)]، أي العبارات التالية صحيحة؟ (سؤال ميد Q129)",
+          "q": "For $f(x) = (x - 9) / [(x - 8)(x - 9)]$, which statement is TRUE? (Midterm Q129)",
+          "qAr": "للدالة $f(x) = (x - 9) / [(x - 8)(x - 9)]$، أي العبارات التالية صحيحة؟ (سؤال ميد Q129)",
           "options": [
             "f(x) is continuous at each real number",
-            "f(x) has a removable discontinuity at x = 8",
-            "f(x) has a non-removable discontinuity at x = 9",
-            "f(x) has a removable discontinuity at x = 9"
+            "f(x) has a removable discontinuity at $x = 8$",
+            "f(x) has a non-removable discontinuity at $x = 9$",
+            "f(x) has a removable discontinuity at $x = 9$"
           ],
           "optionsAr": [
             "f(x) متصلة عند كل عدد حقيقي",
-            "f(x) لها عدم اتصال قابل للإزالة عند x = 8",
-            "f(x) لها عدم اتصال غير قابل للإزالة عند x = 9",
-            "f(x) لها عدم اتصال قابل للإزالة عند x = 9"
+            "f(x) لها عدم اتصال قابل للإزالة عند $x = 8$",
+            "f(x) لها عدم اتصال غير قابل للإزالة عند $x = 9$",
+            "f(x) لها عدم اتصال قابل للإزالة عند $x = 9$"
           ],
           "answer": 3,
-          "explain": "The factor (x - 9) cancels out, so $lim(x→9) f(x) = 1/(9 - 8) = 1$ exists, making x = 9 a removable discontinuity.",
-          "explainAr": "العامل (x - 9) يُختصر من البسط والمقام فتوجد النهاية عند 9 وتساوي 1، لذا عدم الاتصال عند x = 9 قابل للإزالة.",
+          "explain": "The factor (x - 9) cancels out, so $lim(x→9) f(x) = 1/(9 - 8) = 1$ exists, making $x = 9$ a removable discontinuity.",
+          "explainAr": "العامل (x - 9) يُختصر من البسط والمقام فتوجد النهاية عند 9 وتساوي 1، لذا عدم الاتصال عند $x = 9$ قابل للإزالة.",
           "whyWrong": {
-            "0": "f is undefined at x = 8 and x = 9.",
-            "1": "(x - 8) does not cancel, so x = 8 is a non-removable (infinite) discontinuity.",
-            "2": "x = 9 is removable because the limit exists."
+            "0": "f is undefined at $x = 8$ and $x = 9$.",
+            "1": "(x - 8) does not cancel, so $x = 8$ is a non-removable (infinite) discontinuity.",
+            "2": "$x = 9$ is removable because the limit exists."
           },
           "src": {
             "file": "calculus1-f02",
@@ -360,13 +360,13 @@
           "rows": [
             [
               "Polynomials, sin x, cos x",
-              "All real numbers (-∞, ∞)",
-              "f(x) = (x - 3)(x - 4) (Exercise 1)"
+              "All real numbers $(-∞, ∞)$",
+              "$f(x) = (x - 3)(x - 4)$ (Exercise 1)"
             ],
             [
               "Rational functions P(x)/Q(x)",
               "All x where Q(x) ≠ 0",
-              "cos(x⁴+x²+4)/(x²+2x-3): all x ≠ -3, 1 (Q128)"
+              "cos($x⁴+x²+4)/(x²+2x-3)$: all $x ≠ -3$, 1 (Q128)"
             ],
             [
               "tan θ = sin θ / cos θ",
@@ -376,29 +376,29 @@
             [
               "$Even roots √g(x)$",
               "Where g(x) ≥ 0 (right-continuous at endpoints)",
-              "$√(x - 8)$: continuous on [8, ∞), right-cont. at 8 (Q122, Q124)"
+              "$√(x - 8)$: continuous on $[8, ∞)$, right-cont. at 8 (Q122, Q124)"
             ],
             [
               "$Odd roots ³√g(x)$",
               "Everywhere g(x) is continuous",
-              "³$√(x - 8)$: continuous on (-∞, ∞) (Q123)"
+              "$³√(x - 8)$: continuous on $(-∞, ∞)$ (Q123)"
             ],
             [
               "$Reciprocal square root 1/√g(x)$",
               "Where g(x) > 0 (strictly positive)",
-              "G(x) = 1/$√(4 - x²)$: continuous on (-2, 2) (Ex. 31)"
+              "$G(x) = 1/√(4 - x²)$: continuous on $(-2, 2)$ (Ex. 31)"
             ]
           ],
           "rowsAr": [
             [
               "كثيرات الحدود و sin x و cos x",
-              "جميع الأعداد الحقيقية (-∞, ∞)",
-              "f(x) = (x - 3)(x - 4) (تمرين 1)"
+              "جميع الأعداد الحقيقية $(-∞, ∞)$",
+              "$f(x) = (x - 3)(x - 4)$ (تمرين 1)"
             ],
             [
               "الدوال الكسرية P(x)/Q(x)",
               "جميع قيم x حيث Q(x) ≠ 0",
-              "cos(x⁴+x²+4)/(x²+2x-3): متصلة عدا -3 و 1 (Q128)"
+              "cos($x⁴+x²+4)/(x²+2x-3)$: متصلة عدا -3 و 1 (Q128)"
             ],
             [
               "الدالة tan θ = sin θ / cos θ",
@@ -408,17 +408,17 @@
             [
               "الجذور الزوجية $√g$(x)",
               "حيث g(x) ≥ 0 (متصلة من اليمين عند الطرف)",
-              "$√(x - 8)$: متصلة على [8, ∞) ومتصلة من اليمين عند 8 (Q122, Q124)"
+              "$√(x - 8)$: متصلة على $[8, ∞)$ ومتصلة من اليمين عند 8 (Q122, Q124)"
             ],
             [
-              "الجذور الفردية ³$√g$(x)",
+              "الجذور الفردية $³√g$(x)",
               "في كل مكان تتصل فيه g(x)",
-              "³$√(x - 8)$: متصلة على (-∞, ∞) (Q123)"
+              "$³√(x - 8)$: متصلة على $(-∞, ∞)$ (Q123)"
             ],
             [
               "مقلوب الجذر التربيعي 1/$√g$(x)",
               "حيث g(x) > 0 (موجب تماماً)",
-              "G(x) = 1/$√(4 - x²)$: متصلة على (-2, 2) (تمرين 31)"
+              "$G(x) = 1/√(4 - x²)$: متصلة على $(-2, 2)$ (تمرين 31)"
             ]
           ],
           "src": [
@@ -456,8 +456,8 @@
           "origin": "exam",
           "difficulty": 1,
           "skill": "understanding",
-          "q": "The function f(x) = ³$√(x - 8)$ is continuous on the interval: (Midterm Q123)",
-          "qAr": "الدالة f(x) = ³$√(x - 8)$ متصلة على الفترة: (سؤال ميد Q123)",
+          "q": "The function $f(x) = ³√(x - 8)$ is continuous on the interval: (Midterm Q123)",
+          "qAr": "الدالة $f(x) = ³√(x - 8)$ متصلة على الفترة: (سؤال ميد Q123)",
           "options": [
             "$(8, ∞)$",
             "$[8, ∞)$",
@@ -471,12 +471,12 @@
             "$(-∞, ∞)$"
           ],
           "answer": 3,
-          "explain": "A cube root (odd index 3) is defined and continuous for ALL real numbers, positive or negative, so it is continuous on (-∞, ∞).",
-          "explainAr": "الجذر التكعيبي (دليل فردي 3) معرّف ومتصل لجميع الأعداد الحقيقية الموجبة والسالبة، لذا فترته (-∞, ∞).",
+          "explain": "A cube root (odd index 3) is defined and continuous for ALL real numbers, positive or negative, so it is continuous on $(-∞, ∞)$.",
+          "explainAr": "الجذر التكعيبي (دليل فردي 3) معرّف ومتصل لجميع الأعداد الحقيقية الموجبة والسالبة، لذا فترته $(-∞, ∞)$.",
           "whyWrong": {
-            "0": "No restriction x > 8 is needed for an odd root.",
-            "1": "[8, ∞) is the continuity interval of $√(x - 8)$ (square root, Q122), not the cube root.",
-            "2": "Cube roots accept all real numbers, not just x ≤ 8."
+            "0": "No restriction $x > 8$ is needed for an odd root.",
+            "1": "$[8, ∞)$ is the continuity interval of $√(x - 8)$ (square root, Q122), not the cube root.",
+            "2": "Cube roots accept all real numbers, not just $x ≤ 8$."
           },
           "src": {
             "file": "calculus1-f02",
@@ -489,27 +489,27 @@
           "origin": "exam",
           "difficulty": 2,
           "skill": "applied",
-          "q": "For f(x) = cos(x⁴ + x² + 4) / (x² + 2x - 3), where is f continuous? (Midterm Q128)",
-          "qAr": "للدالة f(x) = cos(x⁴ + x² + 4) / (x² + 2x - 3)، أين تكون f متصلة؟ (سؤال ميد Q128)",
+          "q": "For $f(x) = cos(x⁴ + x² + 4) / (x² + 2x - 3)$, where is f continuous? (Midterm Q128)",
+          "qAr": "للدالة $f(x) = cos(x⁴ + x² + 4) / (x² + 2x - 3)$، أين تكون f متصلة؟ (سؤال ميد Q128)",
           "options": [
             "At each real number",
-            "Except at x = -3 and x = 1",
-            "Except at x = -1 and x = 3",
-            "Except at x = 4 and x = -3"
+            "Except at $x = -3$ and $x = 1$",
+            "Except at $x = -1$ and $x = 3$",
+            "Except at $x = 4$ and $x = -3$"
           ],
           "optionsAr": [
             "عند كل عدد حقيقي",
-            "في كل مكان باستثناء x = -3 و x = 1",
-            "في كل مكان باستثناء x = -1 و x = 3",
-            "في كل مكان باستثناء x = 4 و x = -3"
+            "في كل مكان باستثناء $x = -3$ و $x = 1$",
+            "في كل مكان باستثناء $x = -1$ و $x = 3$",
+            "في كل مكان باستثناء $x = 4$ و $x = -3$"
           ],
           "answer": 1,
-          "explain": "The numerator cos(x⁴ + x² + 4) is continuous everywhere; the denominator factors as (x + 3)(x - 1) = 0 at x = -3 and x = 1.",
-          "explainAr": "البسط متصل دائماً، والمقام يتحلل إلى (x + 3)(x - 1) = 0 عند x = -3 و x = 1.",
+          "explain": "The numerator cos($x⁴ + x² + 4)$ is continuous everywhere; the denominator factors as (x + 3)(x - 1) = 0 at $x = -3$ and $x = 1$.",
+          "explainAr": "البسط متصل دائماً، والمقام يتحلل إلى (x + 3)(x - 1) = 0 عند $x = -3$ و $x = 1$.",
           "whyWrong": {
-            "0": "The denominator vanishes at x = -3 and x = 1.",
-            "2": "Reversed the signs when factoring x² + 2x - 3.",
-            "3": "4 is not a root of x² + 2x - 3."
+            "0": "The denominator vanishes at $x = -3$ and $x = 1$.",
+            "2": "Reversed the signs when factoring $x² + 2x - 3$.",
+            "3": "4 is not a root of $x² + 2x - 3$."
           },
           "src": {
             "file": "calculus1-f02",
@@ -558,8 +558,8 @@
     },
     {
       "term": "Removable Discontinuity",
-      "def": "A discontinuity at c where $lim(x→c) f(x) = L exists finitely$, so redefining f(c) = L makes f continuous at c.",
-      "ar": "عدم اتصال قابل للإزالة: انقطاع عند c توجد عنده نهاية منتهية L ويمكن إصلاحه بتعريف f(c) = L.",
+      "def": "A discontinuity at c where $lim(x→c) f(x) = L$ exists finitely, so redefining $f(c) = L$ makes f continuous at c.",
+      "ar": "عدم اتصال قابل للإزالة: انقطاع عند c توجد عنده نهاية منتهية L ويمكن إصلاحه بتعريف $f(c) = L$.",
       "src": {
         "file": "calculus1-f03",
         "page": 85
@@ -567,7 +567,7 @@
     },
     {
       "term": "Non-Removable Discontinuity",
-      "def": "A discontinuity at c where $lim(x→c) f(x) does not exist (such as a jump or vertical asymptote)$.",
+      "def": "A discontinuity at c where $lim(x→c) f(x)$ does not exist (such as a jump or vertical asymptote).",
       "ar": "عدم اتصال غير قابل للإزالة: انقطاع لا توجد عنده نهاية (مثل القفزة أو خط التقارب الرأسي).",
       "src": {
         "file": "calculus1-f03",
@@ -594,8 +594,8 @@
     },
     {
       "term": "Intermediate Value Theorem (IVT)",
-      "def": "If f is continuous on [a, b] and W lies between f(a) and f(b), then f(c) = W for at least one c in (a, b).",
-      "ar": "نظرية القيمة المتوسطة: إذا كانت f متصلة على [a, b] وW بين f(a) وf(b)، فتوجد قيمة c في (a, b) تحقق f(c) = W.",
+      "def": "If f is continuous on [a, b] and W lies between f(a) and f(b), then $f(c) = W$ for at least one c in (a, b).",
+      "ar": "نظرية القيمة المتوسطة: إذا كانت f متصلة على [a, b] وW بين f(a) وf(b)، فتوجد قيمة c في (a, b) تحقق $f(c) = W$.",
       "src": {
         "file": "calculus1-f03",
         "page": 84
@@ -612,8 +612,8 @@
       }
     },
     {
-      "text": "Distinguish $√(x - 8)$ (continuous on [8, ∞), right-continuous at 8) from ³$√(x - 8)$ (continuous on all of ℝ).",
-      "ar": "فرّق بين $√(x - 8)$ (متصلة على [8, ∞) ومن اليمين عند 8) و ³$√(x - 8)$ (متصلة على جميع الأعداد الحقيقية ℝ).",
+      "text": "Distinguish $√(x - 8)$ (continuous on $[8, ∞)$, right-continuous at 8) from $³√(x - 8)$ (continuous on all of ℝ).",
+      "ar": "فرّق بين $√(x - 8)$ (متصلة على $[8, ∞)$ ومن اليمين عند 8) و $³√(x - 8)$ (متصلة على جميع الأعداد الحقيقية ℝ).",
       "src": {
         "file": "calculus1-f02",
         "page": 20
@@ -643,8 +643,8 @@
       "origin": "exam",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "The function f(x) = $√(x - 8)$ is continuous on the interval: (Midterm Q122)",
-      "qAr": "الدالة f(x) = $√(x - 8)$ متصلة على الفترة: (سؤال ميد Q122)",
+      "q": "The function $f(x) = √(x - 8)$ is continuous on the interval: (Midterm Q122)",
+      "qAr": "الدالة $f(x) = √(x - 8)$ متصلة على الفترة: (سؤال ميد Q122)",
       "options": [
         "$(8, ∞)$",
         "$[8, ∞)$",
@@ -658,12 +658,12 @@
         "$(-∞, ∞)$"
       ],
       "answer": 1,
-      "explain": "We require x - 8 ≥ 0 ⇒ x ≥ 8, and f is right-continuous at x = 8, so the continuity interval is [8, ∞).",
-      "explainAr": "يشترط أن يكون x - 8 ≥ 0 أي x ≥ 8، والدالة متصلة من اليمين عند 8، فالفترة [8, ∞).",
+      "explain": "We require x - 8 ≥ 0 ⇒ $x ≥ 8$, and f is right-continuous at $x = 8$, so the continuity interval is $[8, ∞)$.",
+      "explainAr": "يشترط أن يكون x - 8 ≥ 0 أي $x ≥ 8$، والدالة متصلة من اليمين عند 8، فالفترة $[8, ∞)$.",
       "whyWrong": {
-        "0": "The endpoint x = 8 is included because f(8) = 0 = $lim(x→8⁺) f(x)$.",
-        "2": "For x < 8, x - 8 is negative and the square root is not real.",
-        "3": "(-∞, ∞) applies to the cube root ³$√(x - 8)$, not the square root."
+        "0": "The endpoint $x = 8$ is included because $f(8) = 0 =$ $lim(x→8⁺) f(x)$.",
+        "2": "For $x < 8$, x - 8 is negative and the square root is not real.",
+        "3": "$(-∞, ∞)$ applies to the cube root $³√(x - 8)$, not the square root."
       },
       "src": {
         "file": "calculus1-f02",
@@ -676,27 +676,27 @@
       "origin": "exam",
       "difficulty": 1,
       "skill": "understanding",
-      "q": "If f(x) = $√(x - 8)$, which statement is TRUE? (Midterm Q124)",
-      "qAr": "إذا كانت f(x) = $√(x - 8)$، فأي العبارات التالية صحيحة؟ (سؤال ميد Q124)",
+      "q": "If $f(x) = √(x - 8)$, which statement is TRUE? (Midterm Q124)",
+      "qAr": "إذا كانت $f(x) = √(x - 8)$، فأي العبارات التالية صحيحة؟ (سؤال ميد Q124)",
       "options": [
         "f is continuous on ℝ",
         "f is right-continuous at 8",
         "f is left-continuous at 8",
-        "f is continuous on (-∞, 8]"
+        "f is continuous on $(-∞, 8]$"
       ],
       "optionsAr": [
         "f متصلة على ℝ",
         "f متصلة من اليمين عند 8",
         "f متصلة من اليسار عند 8",
-        "f متصلة على (-∞, 8]"
+        "f متصلة على $(-∞, 8]$"
       ],
       "answer": 1,
-      "explain": "$lim(x→8⁺) $√(x - 8)$ = 0 = f(8)$, so f is right-continuous at x = 8.",
-      "explainAr": "لأن $lim(x→8⁺) $√(x - 8)$ = 0 = f(8)$، فإن f متصلة من اليمين عند 8.",
+      "explain": "$lim(x→8⁺) √(x - 8) = 0 = f(8)$, so f is right-continuous at $x = 8$.",
+      "explainAr": "لأن $lim(x→8⁺) √(x - 8) = 0 = f(8)$، فإن f متصلة من اليمين عند 8.",
       "whyWrong": {
-        "0": "Not defined for x < 8.",
+        "0": "Not defined for $x < 8$.",
         "2": "Not defined to the left of 8.",
-        "3": "Defined for x ≥ 8, not x ≤ 8."
+        "3": "Defined for $x ≥ 8$, not $x ≤ 8$."
       },
       "src": {
         "file": "calculus1-f02",
@@ -709,23 +709,23 @@
       "origin": "exam",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "If f(x) = (x² - x - 6) / (x - 3), which of the following is TRUE? (Midterm Q120)",
-      "qAr": "إذا كانت f(x) = (x² - x - 6) / (x - 3)، فأي العبارات التالية صحيحة؟ (سؤال ميد Q120)",
+      "q": "If $f(x) = (x² - x - 6) / (x - 3)$, which of the following is TRUE? (Midterm Q120)",
+      "qAr": "إذا كانت $f(x) = (x² - x - 6) / (x - 3)$، فأي العبارات التالية صحيحة؟ (سؤال ميد Q120)",
       "options": [
-        "f(x) is continuous at x = 3",
-        "$lim(x→3) f(x) does not exist$",
-        "f(x) is defined at x = 3",
-        "f(x) is not defined at x = 3"
+        "f(x) is continuous at $x = 3$",
+        "$lim(x→3) f(x)$ does not exist",
+        "f(x) is defined at $x = 3$",
+        "f(x) is not defined at $x = 3$"
       ],
       "optionsAr": [
-        "f(x) متصلة عند x = 3",
+        "f(x) متصلة عند $x = 3$",
         "$lim(x→3) f(x)$ غير موجودة",
-        "f(x) معرّفة عند x = 3",
-        "f(x) غير معرّفة عند x = 3"
+        "f(x) معرّفة عند $x = 3$",
+        "f(x) غير معرّفة عند $x = 3$"
       ],
       "answer": 3,
-      "explain": "At x = 3, the denominator x - 3 = 0, so f(x) is not defined at x = 3 (even though $lim(x→3) f(x) = 5 exists)$.",
-      "explainAr": "عند x = 3 ينعدم المقام x - 3 = 0، فتكون الدالة غير معرّفة عند x = 3 (مع أن النهاية موجودة وتساوي 5).",
+      "explain": "At $x = 3$, the denominator x - 3 = 0, so f(x) is not defined at $x = 3$ (even though $lim(x→3) f(x) = 5$ exists).",
+      "explainAr": "عند $x = 3$ ينعدم المقام x - 3 = 0، فتكون الدالة غير معرّفة عند $x = 3$ (مع أن النهاية موجودة وتساوي 5).",
       "whyWrong": {
         "0": "Cannot be continuous where it is undefined.",
         "1": "The limit DOES exist and equals 5 after cancelling (x - 3).",
@@ -741,8 +741,8 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "In Exercise 11, r(t) = (t³ - 27)/(t - 3) for t ≠ 3. What value of r(3) makes r(t) continuous at t = 3?",
-      "qAr": "في التمرين 11، لتكن r(t) = (t³ - 27)/(t - 3) حيث t ≠ 3. ما قيمة r(3) التي تجعلها متصلة عند t = 3؟",
+      "q": "In Exercise 11, $r(t) = (t³ - 27)/(t - 3)$ for $t ≠ 3$. What value of r(3) makes r(t) continuous at $t = 3$?",
+      "qAr": "في التمرين 11، لتكن $r(t) = (t³ - 27)/(t - 3)$ حيث $t ≠ 3$. ما قيمة r(3) التي تجعلها متصلة عند $t = 3$؟",
       "options": [
         "9",
         "18",
@@ -756,10 +756,10 @@
         "0"
       ],
       "answer": 2,
-      "explain": "Factor t³ - 27 = (t - 3)(t² + 3t + 9), cancel (t - 3), and substitute t = 3: 3² + 3(3) + 9 = 27.",
-      "explainAr": "نحلل فرق المكعبين (t - 3)(t² + 3t + 9) ونختصر (t - 3)، ثم نعوض t = 3: 9 + 9 + 9 = 27.",
+      "explain": "Factor $t³ - 27 = (t - 3)(t² + 3t + 9)$, cancel (t - 3), and substitute $t = 3$: 3² + 3(3) + 9 = 27.",
+      "explainAr": "نحلل فرق المكعبين (t - 3)($t² + 3t + 9)$ ونختصر (t - 3)، ثم نعوض $t = 3$: 9 + 9 + 9 = 27.",
       "whyWrong": {
-        "0": "9 is only t² without + 3t + 9.",
+        "0": "9 is only $t²$ without + 3t + 9.",
         "1": "Missed one of the three terms of 9 + 9 + 9.",
         "3": "0/0 simplifies to 27, not 0."
       },
@@ -773,27 +773,27 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "In Exercise 31, where is G(x) = 1 / $√(4 - x²)$ discontinuous?",
-      "qAr": "في التمرين 31، أين تكون الدالة G(x) = 1 / $√(4 - x²)$ غير متصلة؟",
+      "q": "In Exercise 31, where is $G(x) = 1 / √(4 - x²)$ discontinuous?",
+      "qAr": "في التمرين 31، أين تكون الدالة $G(x) = 1 / √(4 - x²)$ غير متصلة؟",
       "options": [
-        "At x = 2 and x = -2 only",
-        "On (-2, 2)",
+        "At $x = 2$ and $x = -2$ only",
+        "On $(-2, 2)$",
         "$On (-∞, -2] ∪ [2, ∞)$",
         "Nowhere (continuous on ℝ)"
       ],
       "optionsAr": [
-        "عند x = 2 و x = -2 فقط",
-        "على الفترة (-2, 2)",
-        "على (-∞, -2] ∪ [2, ∞)",
+        "عند $x = 2$ و $x = -2$ فقط",
+        "على الفترة $(-2, 2)$",
+        "على $(-∞, -2]$ ∪ $[2, ∞)$",
         "لا يوجد (متصلة على ℝ)"
       ],
       "answer": 2,
-      "explain": "G(x) is defined and continuous only when 4 - x² > 0, i.e., on (-2, 2). Therefore it is discontinuous on (-∞, -2] ∪ [2, ∞).",
-      "explainAr": "الدالة معرّفة ومتصلة فقط عندما 4 - x² > 0 أي على (-2, 2)، إذن هي غير متصلة على (-∞, -2] ∪ [2, ∞).",
+      "explain": "G(x) is defined and continuous only when 4 - $x² > 0$, i.e., on $(-2, 2)$. Therefore it is discontinuous on $(-∞, -2]$ ∪ $[2, ∞)$.",
+      "explainAr": "الدالة معرّفة ومتصلة فقط عندما 4 - $x² > 0$ أي على $(-2, 2)$، إذن هي غير متصلة على $(-∞, -2]$ ∪ $[2, ∞)$.",
       "whyWrong": {
-        "0": "For |x| > 2, 4 - x² is negative, so $√(4 - x²)$ is not real.",
-        "1": "(-2, 2) is where G(x) IS continuous, not discontinuous.",
-        "3": "G(x) is undefined outside (-2, 2)."
+        "0": "For $|x|$ > 2, 4 - $x²$ is negative, so $√(4 - x²)$ is not real.",
+        "1": "$(-2, 2)$ is where G(x) IS continuous, not discontinuous.",
+        "3": "G(x) is undefined outside $(-2, 2)$."
       },
       "src": {
         "file": "calculus1-f03",
@@ -805,8 +805,8 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "recall",
-      "q": "In Exercise 27, at which values of θ is f(θ) = tan(θ) discontinuous?",
-      "qAr": "في التمرين 27، عند أي قيم للزاوية θ تكون الدالة f(θ) = tan(θ) غير متصلة؟",
+      "q": "In Exercise 27, at which values of θ is $f(θ) = tan(θ)$ discontinuous?",
+      "qAr": "في التمرين 27، عند أي قيم للزاوية θ تكون الدالة $f(θ) = tan(θ)$ غير متصلة؟",
       "options": [
         "θ = nπ (n ∈ ℤ)",
         "θ = nπ + π/2 (n ∈ ℤ)",
@@ -837,10 +837,10 @@
       "type": "tf",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "If $lim(x→c) f(x) exists and f(c) is defined$, then f is automatically continuous at x = c.",
-      "qAr": "إذا كانت النهاية $lim(x→c) f(x)$ موجودة وكانت f(c) معرّفة، فإن الدالة f متصلة تلقائياً عند x = c.",
+      "q": "If $lim(x→c) f(x)$ exists and f(c) is defined, then f is automatically continuous at $x = c$.",
+      "qAr": "إذا كانت النهاية $lim(x→c) f(x)$ موجودة وكانت f(c) معرّفة، فإن الدالة f متصلة تلقائياً عند $x = c$.",
       "answer": false,
-      "explain": "False; the third condition $lim(x→c) f(x) = f(c) must also hold$! If $lim(x→c) f(x) ≠ f(c)$, the function has a removable discontinuity.",
+      "explain": "False; the third condition $lim(x→c) f(x) = f(c)$ must also hold! If $lim(x→c) f(x) ≠ f(c)$, the function has a removable discontinuity.",
       "explainAr": "خطأ؛ لا بد أيضاً من تحقق الشرط الثالث $lim(x→c) f(x) = f(c)$، وإلا كان هناك عدم اتصال قابل للإزالة.",
       "whyWrong": "All three conditions are required; existence alone does not guarantee equality.",
       "src": {
@@ -853,11 +853,11 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "The function f(t) = |t - 3| (Exercise 13) is continuous at t = 3.",
-      "qAr": "الدالة f(t) = |t - 3| (تمرين 13) متصلة عند t = 3.",
+      "q": "The function $f(t) = |t - 3|$ (Exercise 13) is continuous at $t = 3$.",
+      "qAr": "الدالة $f(t) = |t - 3|$ (تمرين 13) متصلة عند $t = 3$.",
       "answer": true,
-      "explain": "True; $lim(t→3⁺) |t - 3| = 0 = lim(t→3⁻) |t - 3| = f(3)$, so all three continuity conditions hold.",
-      "explainAr": "صحيح؛ النهاية من اليمين واليسار تساوي 0 وتساوي f(3)، إذن الدالة متصلة عند t = 3.",
+      "explain": "True; $lim(t→3⁺) |t - 3| = 0 =$ $lim(t→3⁻) |t - 3| = f(3)$, so all three continuity conditions hold.",
+      "explainAr": "صحيح؛ النهاية من اليمين واليسار تساوي 0 وتساوي f(3)، إذن الدالة متصلة عند $t = 3$.",
       "whyWrong": "Absolute value functions are continuous everywhere (corners affect differentiability, not continuity).",
       "src": {
         "file": "calculus1-f03",
@@ -870,13 +870,13 @@
       "origin": "exam",
       "difficulty": 2,
       "skill": "applied",
-      "q": "To make f(x) = (x² - x - 6) / (x - 3) continuous at x = 3 (Midterm Q121), we must define f(3) = ____.",
-      "qAr": "لجعل الدالة f(x) = (x² - x - 6) / (x - 3) متصلة عند x = 3 (سؤال ميد Q121)، نعرّف f(3) = ____.",
+      "q": "To make $f(x) = (x² - x - 6) / (x - 3)$ continuous at $x = 3$ (Midterm Q121), we must define f(3) = ____.",
+      "qAr": "لجعل الدالة $f(x) = (x² - x - 6) / (x - 3)$ متصلة عند $x = 3$ (سؤال ميد Q121)، نعرّف f(3) = ____.",
       "answers": [
         "5"
       ],
       "explain": "$lim(x→3) [(x - 3)(x + 2)] / (x - 3) = 3 + 2 = 5, so define f(3) = 5.$",
-      "explainAr": "بالتحليل والاختصار نجد أن النهاية تساوي 3 + 2 = 5، لذا نعرّف f(3) = 5.",
+      "explainAr": "بالتحليل والاختصار نجد أن النهاية تساوي 3 + 2 = 5، لذا نعرّف $f(3) = 5$.",
       "src": {
         "file": "calculus1-f02",
         "page": 20
@@ -892,19 +892,19 @@
       "pairs": [
         {
           "left": "$f(x) = √(x - 8)$",
-          "right": "Continuous on [8, ∞), right-continuous at 8"
+          "right": "Continuous on $[8, ∞)$, right-continuous at 8"
         },
         {
           "left": "$f(x) = ³√(x - 8)$",
-          "right": "Continuous on (-∞, ∞)"
+          "right": "Continuous on $(-∞, ∞)$"
         },
         {
           "left": "$G(x) = 1 / √(4 - x²)$",
-          "right": "Continuous on (-2, 2)"
+          "right": "Continuous on $(-2, 2)$"
         },
         {
-          "left": "f(x) = (x - 9) / [(x - 8)(x - 9)]",
-          "right": "Removable discontinuity at x = 9"
+          "left": "$f(x) = (x - 9) / [(x - 8)(x - 9)]$",
+          "right": "Removable discontinuity at $x = 9$"
         }
       ],
       "explain": "Even roots require radicand ≥ 0 (or > 0 in a denominator), odd roots are continuous everywhere, and cancelled factors yield removable discontinuities.",
@@ -925,13 +925,13 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Order the steps to check whether a piecewise function f(x) is continuous at the boundary point x = c:",
-      "qAr": "رتّب خطوات التحقق من اتصال دالة متفرعة f(x) عند نقطة التفرع x = c:",
+      "q": "Order the steps to check whether a piecewise function f(x) is continuous at the boundary point $x = c$:",
+      "qAr": "رتّب خطوات التحقق من اتصال دالة متفرعة f(x) عند نقطة التفرع $x = c$:",
       "items": [
-        "Evaluate f(c) using the branch that includes x = c",
-        "Compute the left-hand limit $lim(x→c⁻) f(x) and right-hand limit lim(x→c⁺) f(x)$",
+        "Evaluate f(c) using the branch that includes $x = c$",
+        "Compute the left-hand limit $lim(x→c⁻) f(x)$ and right-hand limit $lim(x→c⁺) f(x)$",
         "Verify that the left-hand and right-hand limits are equal so $lim(x→c) f(x)$ exists",
-        "Confirm that $lim(x→c) f(x) = f(c) to conclude f is continuous at c$"
+        "Confirm that $lim(x→c) f(x) = f(c)$ to conclude f is continuous at c"
       ],
       "explain": "These steps directly verify the three conditions of continuity at a point.",
       "explainAr": "تتحقق هذه الخطوات بالترتيب من الشروط الثلاثة للاتصال عند نقطة.",
@@ -945,10 +945,10 @@
       "type": "short",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "Use the Intermediate Value Theorem (IVT) to explain why f(x) = x³ + 3x - 2 = 0 has at least one root between 0 and 1.",
-      "qAr": "استخدم نظرية القيمة المتوسطة (IVT) لشرح لماذا للمعادلة x³ + 3x - 2 = 0 جذر واحد على الأقل بين 0 و 1.",
-      "answer": "f(x) = x³ + 3x - 2 is a polynomial, so it is continuous on the closed interval [0, 1]. Evaluating at the endpoints gives f(0) = -2 < 0 and f(1) = 2 > 0. Since 0 lies strictly between f(0) = -2 and f(1) = 2, by the Intermediate Value Theorem there exists at least one number c in (0, 1) such that f(c) = 0.",
-      "answerAr": "الدالة f(x) = x³ + 3x - 2 كثيرة حدود فهي متصلة على الفترة المغلقة [0, 1]. وبالتعويض نجد f(0) = -2 < 0 و f(1) = 2 > 0. وبما أن الصفر يقع بين -2 و 2، فبنظرية القيمة المتوسطة يوجد عدد c في (0, 1) يحقق f(c) = 0.",
+      "q": "Use the Intermediate Value Theorem (IVT) to explain why $f(x) = x³ + 3x - 2 = 0$ has at least one root between 0 and 1.",
+      "qAr": "استخدم نظرية القيمة المتوسطة (IVT) لشرح لماذا للمعادلة $x³ + 3x - 2 = 0$ جذر واحد على الأقل بين 0 و 1.",
+      "answer": "$f(x) = x³ + 3x - 2$ is a polynomial, so it is continuous on the closed interval $[0, 1]$. Evaluating at the endpoints gives $f(0) = -2 < 0$ and $f(1) = 2 > 0$. Since 0 lies strictly between $f(0) = -2$ and $f(1) = 2$, by the Intermediate Value Theorem there exists at least one number c in $(0, 1)$ such that $f(c) = 0$.",
+      "answerAr": "الدالة $f(x) = x³ + 3x - 2$ كثيرة حدود فهي متصلة على الفترة المغلقة $[0, 1]$. وبالتعويض نجد $f(0) = -2 < 0$ و $f(1) = 2 > 0$. وبما أن الصفر يقع بين -2 و 2، فبنظرية القيمة المتوسطة يوجد عدد c في $(0, 1)$ يحقق $f(c) = 0$.",
       "keywords": [
         "continuous",
         "[0, 1]",

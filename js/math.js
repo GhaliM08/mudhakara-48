@@ -179,6 +179,18 @@ export function toLatex(raw) {
   // Normalize unicode minus
   s = s.replace(/−/g, '-');
 
+  // Piecewise braces: `{ expr1 for cond1 ; expr2 for cond2 }` -> `\begin{cases} ... \end{cases}`
+  s = s.replace(/\{\s*([^;؛{}]+(?:[;؛]\s*[^;؛{}]+)+)\s*\}/g, (match, body) => {
+    if (!/\b(?:for|if|when)\b|عندما|[<>≤≥≠=]/.test(body)) return match;
+    const rows = body.split(/[;؛]/).map((part) => {
+      const p = part.trim();
+      const m = p.match(/^(.+?)\s*(?:,\s*)?(?:\b(?:for|if|when)\b|عندما)\s+(.+)$/i);
+      if (m) return `${m[1].trim()}, & ${m[2].trim()}`;
+      return p;
+    });
+    return `\\begin{cases} ${rows.join(' \\\\ ')} \\end{cases}`;
+  });
+
   // Greatest integer function [[x]] or ⟦x⟧
   s = s.replace(/\[\[([^\]]+)\]\]/g, '[\\![$1]\\!]');
   s = s.replace(/⟦([^⟧]+)⟧/g, '[\\![$1]\\!]');
@@ -245,6 +257,8 @@ export function toLatex(raw) {
     .replace(/≥/g, '\\ge ')
     .replace(/≠/g, '\\ne ')
     .replace(/ℝ/g, '\\mathbb{R}')
+    .replace(/θ/g, '\\theta ')
+    .replace(/Δ/g, '\\Delta ')
     .replace(/∘/g, '\\circ ');
 
   // Trig & log functions (avoid double backslash)

@@ -6,8 +6,8 @@
   "intro": [
     {
       "type": "p",
-      "text": "Section 2.2 introduces the central concept of differential calculus: the derivative f'(x), defined as the limit of the difference quotient. Geometrically, f'(c) gives the slope of the tangent line to the curve y = f(x) at x = c, and physically it measures the instantaneous rate of change.",
-      "ar": "يقدّم القسم 2.2 المفهوم المحوري في حساب التفاضل وهو المشتقة f'(x)، المعرّفة كنهاية خارج قسمة الفروق. هندسياً تعطي f'(c) ميل المماس للمنحنى y = f(x) عند x = c، وفيزيائياً تقيس معدل التغير اللحظي.",
+      "text": "Section 2.2 introduces the central concept of differential calculus: the derivative f'(x), defined as the limit of the difference quotient. Geometrically, f'(c) gives the slope of the tangent line to the curve $y = f(x)$ at $x = c$, and physically it measures the instantaneous rate of change.",
+      "ar": "يقدّم القسم 2.2 المفهوم المحوري في حساب التفاضل وهو المشتقة f'(x)، المعرّفة كنهاية خارج قسمة الفروق. هندسياً تعطي f'(c) ميل المماس للمنحنى $y = f(x)$ عند $x = c$، وفيزيائياً تقيس معدل التغير اللحظي.",
       "src": [
         {
           "file": "calculus1-f07",
@@ -40,8 +40,8 @@
         {
           "type": "def",
           "term": "The Derivative f'(x)",
-          "text": "The derivative of a function f is another function f' whose value at any number x is given by the limit of the difference quotient, provided this limit exists. If the limit exists at x = c, we say f is differentiable at c.",
-          "ar": "مشتقة الدالة f هي دالة جديدة f' تُعطى قيمتها عند أي عدد x بنهاية خارج قسمة الفروق، بشرط وجود هذه النهاية. وإذا وُجدت النهاية عند x = c نقول إن الدالة f قابلة للاشتقاق (Differentiable) عند c.",
+          "text": "The derivative of a function f is another function f' whose value at any number x is given by the limit of the difference quotient, provided this limit exists. If the limit exists at $x = c$, we say f is differentiable at c.",
+          "ar": "مشتقة الدالة f هي دالة جديدة f' تُعطى قيمتها عند أي عدد x بنهاية خارج قسمة الفروق، بشرط وجود هذه النهاية. وإذا وُجدت النهاية عند $x = c$ نقول إن الدالة f قابلة للاشتقاق (Differentiable) عند c.",
           "src": [
             {
               "file": "calculus1-f03",
@@ -98,8 +98,8 @@
         {
           "type": "example",
           "title": "Worked Syllabus Examples & Exercises on Polynomials (Ex. 1–2; Exer. 1, 3, 5, 7, 11)",
-          "text": "1) Exercise 1 — Let f(x) = x². Find f'(1):\nf'(1) = $lim(h→0) [(1 + h)$² - 1²] / h = $lim(h→0) (2h + h$²) / h = $lim(h→0) (2 + h) = 2$.\n\n2) Exercise 3 — Let f(x) = x² - x. Find f'(3):\nf'(3) = $lim(h→0) [((3 + h)$² - (3 + h)) - (3² - 3)] / h = $lim(h→0) (5h + h$²) / h = $lim(h→0) (5 + h) = 5$.\n\n3) Exercise 5 — Let s(x) = 2x + 1. Find s'(x):\ns'(x) = $lim(h→0) [[2(x + h) + 1] - (2x + 1)] / h = lim(h→0) (2h / h) = 2$.\n\n4) Exercise 7 — Let r(x) = 3x² + 4. Find r'(x):\nr'(x) = $lim(h→0) [[3(x + h)$² + 4] - (3x² + 4)] / h = $lim(h→0) (6xh + 3h$²) / h = $lim(h→0) (6x + 3h) = 6x$.\n\n5) Exercise 11 — Let f(x) = x³ + 2x² + 1. Find f'(x):\nf'(x) = $lim(h→0) [(x + h)$³ + 2(x + h)² + 1 - (x³ + 2x² + 1)] / h\n      = $lim(h→0) (3x$²h + 3xh² + h³ + 4xh + 2h²) / h\n      = $lim(h→0) (3x$² + 3xh + h² + 4x + 2h) = 3x² + 4x.",
-          "ar": "1) تمرين 1: لـ f(x) = x²، نجد f'(1) = $lim(h→0) (2h + h$²)/h = 2.\n2) تمرين 3: لـ f(x) = x² - x، نجد f'(3) = $lim(h→0) (5h + h$²)/h = 5.\n3) تمرين 5: لـ s(x) = 2x + 1، نجد s'(x) = $lim(h→0) 2h/h = 2$.\n4) تمرين 7: لـ r(x) = 3x² + 4، نجد r'(x) = $lim(h→0) (6x + 3h) = 6x$.\n5) تمرين 11: لـ f(x) = x³ + 2x² + 1، نجد f'(x) = 3x² + 4x.",
+          "text": "1) Exercise 1 — Let $f(x) = x²$. Find f'(1):\nf'(1) = $lim(h→0) [(1 + h)² - 1²] / h =$ $lim(h→0) (2h + h²) / h =$ $lim(h→0) (2 + h) = 2$.\n\n2) Exercise 3 — Let $f(x) = x² - x$. Find f'(3):\nf'(3) = $lim(h→0) [((3 + h)² - (3 + h)) - (3² - 3)] / h =$ $lim(h→0) (5h + h²) / h =$ $lim(h→0) (5 + h) = 5$.\n\n3) Exercise 5 — Let $s(x) = 2x + 1$. Find s'(x):\ns'(x) = $lim(h→0) [[2(x + h) + 1] - (2x + 1)] / h =$ $lim(h→0) (2h / h) = 2$.\n\n4) Exercise 7 — Let $r(x) = 3x² + 4$. Find r'(x):\nr'(x) = $lim(h→0) [[3(x + h)² + 4] - (3x² + 4)] / h =$ $lim(h→0) (6$xh + $3h²) / h =$ $lim(h→0) (6x + 3h) = 6x$.\n\n5) Exercise 11 — Let $f(x) = x³ + 2x² + 1$. Find f'(x):\nf'(x) = $lim(h→0) [(x + h)³ + 2(x + h)² + 1 - (x³ + 2x² + 1)] / h$\n      = $lim(h→0) (3x²h + 3$xh² + $h³ + 4$xh + $2h²) / h$\n      = $lim(h→0) (3x² + 3$xh + $h² + 4x + 2h) = 3x² + 4x$.",
+          "ar": "1) تمرين 1: لـ $f(x) = x²$، نجد f'(1) = $lim(h→0) (2h + h²)/h = 2$.\n2) تمرين 3: لـ $f(x) = x² - x$، نجد f'(3) = $lim(h→0) (5h + h²)/h = 5$.\n3) تمرين 5: لـ $s(x) = 2x + 1$، نجد s'(x) = $lim(h→0) 2h/h = 2$.\n4) تمرين 7: لـ $r(x) = 3x² + 4$، نجد r'(x) = $lim(h→0) (6x + 3h) = 6x$.\n5) تمرين 11: لـ $f(x) = x³ + 2x² + 1$، نجد $f'(x) = 3x² + 4x$.",
           "src": {
             "file": "calculus1-f03",
             "page": "99-100"
@@ -110,8 +110,8 @@
         {
           "id": "l12-s1-c1",
           "type": "mcq",
-          "q": "Using the limit definition (Exercise 3), what is f'(3) for f(x) = x² - x?",
-          "qAr": "باستخدام تعريف النهاية (تمرين 3)، ما قيمة f'(3) للدالة f(x) = x² - x؟",
+          "q": "Using the limit definition (Exercise 3), what is f'(3) for $f(x) = x² - x$?",
+          "qAr": "باستخدام تعريف النهاية (تمرين 3)، ما قيمة f'(3) للدالة $f(x) = x² - x$؟",
           "options": [
             "5",
             "6",
@@ -128,7 +128,7 @@
           "explain": "$f'(3) = lim(h→0) [(9 + 6h + h² - 3 - h) - 6]/h = lim(h→0) (5 + h) = 5.$",
           "explainAr": "$f'(3) = lim(h→0) (5h + h²)/h = lim(h→0) (5 + h) = 5.$",
           "whyWrong": {
-            "1": "6 is f(3) = 3² - 3, not f'(3).",
+            "1": "6 is $f(3) = 3² - 3$, not f'(3).",
             "2": "3 is the x-value where the derivative is evaluated.",
             "3": "Remember to subtract h from 6h when expanding -(3 + h)."
           },
@@ -140,8 +140,8 @@
         {
           "id": "l12-s1-c2",
           "type": "fill",
-          "q": "For r(x) = 3x² + 4 (Exercise 7), the derivative by definition is r'(x) = ____.",
-          "qAr": "للدالة r(x) = 3x² + 4 (تمرين 7)، المشتقة بالتعريف هي r'(x) = ____.",
+          "q": "For $r(x) = 3x² + 4$ (Exercise 7), the derivative by definition is r'(x) = ____.",
+          "qAr": "للدالة $r(x) = 3x² + 4$ (تمرين 7)، المشتقة بالتعريف هي r'(x) = ____.",
           "answers": [
             "6x",
             "6*x"
@@ -172,8 +172,8 @@
         {
           "type": "example",
           "title": "Rational & Radical Derivatives by Definition (Ex. 3–4; Exer. 13, 19)",
-          "text": "1) Exercise 13 — Find h'(x) for h(x) = 2 / x:\nh'(x) = $lim(h→0) [2/(x + h) - 2/x] · (1/h)\n      = lim(h→0) [(2x - 2(x + h)) / (x(x + h))] · (1/h)\n      = lim(h→0) [-2h / (h · x(x + h))]\n      = lim(h→0) -2 / [x(x + h)] = -2 / x$².\n\n2) Exercise 19 — Find g'(x) for g(x) = $√(3x)$:\ng'(x) = $lim(h→0) [$√(3(x + h)$) - $√(3x)$] / h\nMultiply by the conjugate [$√(3x + 3h)$ + $√(3x)$] / [$√(3x + 3h)$ + $√(3x)$]$:\n      = $lim(h→0) [(3x + 3h) - 3x] / [h ($√(3x + 3h)$ + $√(3x)$)]\n      = lim(h→0) 3 / [$√(3x + 3h)$ + $√(3x)$] = 3 / (2$√(3x)$)$.",
-          "ar": "1) تمرين 13: للدالة h(x) = 2/x، نُوحّد المقامات فنجد h'(x) = $lim(h→0) -2/[x(x + h)] = -2/x$².\n2) تمرين 19: للدالة g(x) = $√(3x)$، نضرب في المرافق [$√(3x + 3h)$ + $√(3x)$] فنجد g'(x) = 3 / (2$√(3x)$).",
+          "text": "1) Exercise 13 — Find h'(x) for $h(x) = 2 / x$:\nh'(x) = $lim(h→0) [2/(x + h) - 2/x] · (1/h)$\n      = $lim(h→0) [(2x - 2(x + h)) / (x(x + h))] · (1/h)$\n      = $lim(h→0) [-2h / (h · x(x + h))]$\n      = $lim(h→0) -2 / [x(x + h)] = -2 / x²$.\n\n2) Exercise 19 — Find g'(x) for $g(x) = √(3x)$:\ng'(x) = $lim(h→0) [√(3(x + h)) - √(3x)] / h$\nMultiply by the conjugate [$√(3x + 3h)$ + $√(3x)$] / [$√(3x + 3h)$ + $√(3x)$]:\n      = $lim(h→0) [(3x + 3h) - 3x] / [h (√(3x + 3h) + √(3x))]$\n      = $lim(h→0) 3 / [√(3x + 3h) + √(3x)] = 3 / (2√(3x))$.",
+          "ar": "1) تمرين 13: للدالة $h(x) = 2/x$، نُوحّد المقامات فنجد h'(x) = $lim(h→0) -2/[x(x + h)] = -2/x²$.\n2) تمرين 19: للدالة $g(x) = √(3x)$، نضرب في المرافق [$√(3x + 3h)$ + $√(3x)$] فنجد $g'(x) = 3 / (2√(3x))$.",
           "src": {
             "file": "calculus1-f03",
             "page": "100-101"
@@ -195,8 +195,8 @@
         {
           "id": "l12-s2-c1",
           "type": "mcq",
-          "q": "What is h'(x) for h(x) = 2/x (Exercise 13)?",
-          "qAr": "ما قيمة h'(x) للدالة h(x) = 2/x (تمرين 13)؟",
+          "q": "What is h'(x) for $h(x) = 2/x$ (Exercise 13)?",
+          "qAr": "ما قيمة h'(x) للدالة $h(x) = 2/x$ (تمرين 13)؟",
           "options": [
             "$-2/x²$",
             "$2/x²$",
@@ -210,12 +210,12 @@
             "-2/x"
           ],
           "answer": 0,
-          "explain": "Using a common denominator, [2/(x+h) - 2/x]/h = -2/[x(x+h)] → -2/x² as h → 0.",
-          "explainAr": "بتوحيد المقامات نحصل على -2/[x(x+h)]، وعندما h → 0 تصبح -2/x².",
+          "explain": "Using a common denominator, [2/(x+h) - 2/x]/h = -2/[x(x+h)] → -$2/x²$ as h → 0.",
+          "explainAr": "بتوحيد المقامات نحصل على -2/[x(x+h)]، وعندما h → 0 تصبح -$2/x²$.",
           "whyWrong": {
             "1": "Missing the negative sign from 2x - 2(x + h) = -2h.",
             "2": "Forgot the factor of 2 in the numerator.",
-            "3": "The denominator approaches x · x = x², not x."
+            "3": "The denominator approaches x · $x = x²$, not x."
           },
           "src": {
             "file": "calculus1-f03",
@@ -225,8 +225,8 @@
         {
           "id": "l12-s2-c2",
           "type": "tf",
-          "q": "To find g'(x) for g(x) = $√(3x)$ using the limit definition, we multiply numerator and denominator by $√(3x + 3h)$ + $√(3x)$.",
-          "qAr": "لإيجاد g'(x) للدالة g(x) = $√(3x)$ بالتعريف، نضرب البسط والمقام في المرافق $√(3x + 3h)$ + $√(3x)$.",
+          "q": "To find g'(x) for $g(x) = √(3x)$ using the limit definition, we multiply numerator and denominator by $√(3x + 3h)$ + $√(3x)$.",
+          "qAr": "لإيجاد g'(x) للدالة $g(x) = √(3x)$ بالتعريف، نضرب البسط والمقام في المرافق $√(3x + 3h)$ + $√(3x)$.",
           "answer": true,
           "explain": "True; multiplying by the conjugate eliminates the radicals in the numerator and reveals the factor 3h that cancels with h.",
           "explainAr": "صحيح؛ الضرب في المرافق يزيل الجذور من البسط ويُظهر العامل 3h الذي يختصر مع h.",
@@ -246,8 +246,8 @@
         {
           "type": "def",
           "term": "Equivalent Form of the Derivative at c",
-          "text": "Setting t = c + h (so h = t - c and h → 0 corresponds to t → c) gives an alternative limit formula for f'(c), which is often cleaner for factoring.",
-          "ar": "بوضع t = c + h (أي h = t - c، وعندما h → 0 فإن t → c) نحصل على صيغة مكافئة لحساب f'(c) غالباً ما تكون أسهل في التحليل.",
+          "text": "Setting $t = c + h$ (so h = t - c and h → 0 corresponds to t → c) gives an alternative limit formula for f'(c), which is often cleaner for factoring.",
+          "ar": "بوضع $t = c + h$ (أي h = t - c، وعندما h → 0 فإن t → c) نحصل على صيغة مكافئة لحساب f'(c) غالباً ما تكون أسهل في التحليل.",
           "src": {
             "file": "calculus1-f03",
             "page": 99
@@ -265,7 +265,7 @@
         },
         {
           "type": "table",
-          "caption": "Standard Notations for the First Derivative of y = f(x)",
+          "caption": "Standard Notations for the First Derivative of $y = f(x)$",
           "headers": [
             "Notation",
             "Name",
@@ -323,8 +323,8 @@
         {
           "type": "example",
           "title": "Using the Equivalent Form f'(x) = lim(t→x) [f(t) - f(x)] / (t - x) (Ex. 5)",
-          "text": "Find f'(x) for f(x) = x² - 3x:\nf'(x) = $lim(t→x) [(t$² - 3t) - (x² - 3x)] / (t - x)\n      = $lim(t→x) [(t$² - x²) - 3(t - x)] / (t - x)\n      = $lim(t→x) [(t - x)(t + x - 3)] / (t - x)\n      = lim(t→x) (t + x - 3) = 2x - 3$.",
-          "ar": "أوجد f'(x) للدالة f(x) = x² - 3x بالصيغة المكافئة:\nنحلل البسط إلى (t - x)(t + x - 3) ونختصر (t - x) ثم نعوّض t = x فنحصل على 2x - 3.",
+          "text": "Find f'(x) for $f(x) = x² - 3x$:\nf'(x) = $lim(t→x) [(t² - 3t) - (x² - 3x)] / (t - x)$\n      = $lim(t→x) [(t² - x²) - 3(t - x)] / (t - x)$\n      = $lim(t→x) [(t - x)(t + x - 3)] / (t - x)$\n      = $lim(t→x) (t + x - 3) = 2x - 3$.",
+          "ar": "أوجد f'(x) للدالة $f(x) = x² - 3x$ بالصيغة المكافئة:\nنحلل البسط إلى (t - x)(t + x - 3) ونختصر (t - x) ثم نعوّض $t = x$ فنحصل على 2x - 3.",
           "src": {
             "file": "calculus1-f03",
             "page": 102
@@ -335,14 +335,14 @@
         {
           "id": "l12-s3-c1",
           "type": "fill",
-          "q": "The equivalent limit form of f'(c) as t approaches c is $lim(t→c) [f(t) - f(c)] / ($____).",
-          "qAr": "الصيغة المكافئة للمشتقة f'(c) عندما t → c هي $lim(t→c) [f(t) - f(c)] / ($____).",
+          "q": "The equivalent limit form of f'(c) as t approaches c is $lim(t→c) [f(t) - f(c)] /$ (____).",
+          "qAr": "الصيغة المكافئة للمشتقة f'(c) عندما t → c هي $lim(t→c) [f(t) - f(c)] /$ (____).",
           "answers": [
             "t - c",
             "t-c"
           ],
-          "explain": "Substituting t = c + h gives h = t - c in the denominator.",
-          "explainAr": "بالتعويض t = c + h يصبح المقام h مساوياً لـ t - c.",
+          "explain": "Substituting $t = c + h$ gives h = t - c in the denominator.",
+          "explainAr": "بالتعويض $t = c + h$ يصبح المقام h مساوياً لـ t - c.",
           "src": {
             "file": "calculus1-f03",
             "page": 99
@@ -351,8 +351,8 @@
         {
           "id": "l12-s3-c2",
           "type": "mcq",
-          "q": "Which of the following is Leibniz notation for the derivative of y = f(x)?",
-          "qAr": "أي مما يلي يمثل ترميز لايبنتز لمشتقة y = f(x)؟",
+          "q": "Which of the following is Leibniz notation for the derivative of $y = f(x)$?",
+          "qAr": "أي مما يلي يمثل ترميز لايبنتز لمشتقة $y = f(x)$؟",
           "options": [
             "$dy/dx$",
             "f'(x)",
@@ -367,7 +367,7 @@
           ],
           "answer": 0,
           "explain": "$Leibniz introduced dy/dx = lim(Δx→0) Δy/Δx.$",
-          "explainAr": "ترميز لايبنتز هو $dy/dx$ = $lim(Δx→0)$ Δy/Δx.",
+          "explainAr": "ترميز لايبنتز هو $dy/dx$ = $lim(Δx→0) Δy/Δx$.",
           "whyWrong": {
             "1": "f'(x) is Lagrange's prime notation.",
             "2": "Δy/Δx is the average rate of change (difference quotient) before taking the limit.",
@@ -405,8 +405,8 @@
           "type": "note",
           "variant": "warning",
           "title": "The Converse of Theorem A Is FALSE!",
-          "text": "Continuity at c does NOT guarantee differentiability at c. The classic counterexample (Example 6 & Concepts Review #3) is f(x) = |x|, which is continuous at x = 0 yet NOT differentiable at x = 0 because the left-hand derivative is -1 and the right-hand derivative is +1.",
-          "ar": "عكس النظرية A غير صحيح! الاتصال عند c لا يضمن قابلية الاشتقاق عند c. المثال المضاد الشهير (مثال 6 ومراجعة المفاهيم #3) هو f(x) = |x|؛ فهي متصلة عند x = 0 ولكنها غير قابلة للاشتقاق عند x = 0 لأن المشتقة اليسرى -1 واليمنى +1.",
+          "text": "Continuity at c does NOT guarantee differentiability at c. The classic counterexample (Example 6 & Concepts Review #3) is $f(x) = |x|$, which is continuous at $x = 0$ yet NOT differentiable at $x = 0$ because the left-hand derivative is -1 and the right-hand derivative is +1.",
+          "ar": "عكس النظرية A غير صحيح! الاتصال عند c لا يضمن قابلية الاشتقاق عند c. المثال المضاد الشهير (مثال 6 ومراجعة المفاهيم #3) هو $f(x) = |x|$؛ فهي متصلة عند $x = 0$ ولكنها غير قابلة للاشتقاق عند $x = 0$ لأن المشتقة اليسرى -1 واليمنى +1.",
           "src": {
             "file": "calculus1-f03",
             "page": 99
@@ -416,12 +416,12 @@
           "type": "diagram",
           "kind": "cards",
           "title": "Three Ways a Function Fails to Be Differentiable at x = c",
-          "titleAr": "ثلاث حالات تفشل فيها الدالة في أن تكون قابلة للاشتقاق عند x = c",
+          "titleAr": "ثلاث حالات تفشل فيها الدالة في أن تكون قابلة للاشتقاق عند $x = c$",
           "items": [
             {
               "label": "Corner or Cusp",
-              "detail": "The graph has a sharp turn (e.g., f(x) = |x| at x = 0); left and right slopes do not match.",
-              "ar": "زاوية حادة أو نتوء (مثل |x| عند 0)؛ الميل من اليسار لا يساوي الميل من اليمين."
+              "detail": "The graph has a sharp turn (e.g., $f(x) = |x|$ at $x = 0)$; left and right slopes do not match.",
+              "ar": "زاوية حادة أو نتوء (مثل $|x|$ عند 0)؛ الميل من اليسار لا يساوي الميل من اليمين."
             },
             {
               "label": "Discontinuity",
@@ -442,8 +442,8 @@
         {
           "type": "example",
           "title": "Showing f(x) = |x| Is Not Differentiable at x = 0 (Example 6)",
-          "text": "Compute the one-sided limits of [f(0 + h) - f(0)] / h = |h| / h:\n- From the right (h → 0⁺): |h|/h = h/h = +1.\n- From the left (h → 0⁻): |h|/h = (-h)/h = -1.\nSince +1 ≠ -1, $lim(h→0) |h|/h does not exist$, so f'(0) does not exist even though f(x) = |x| is continuous at x = 0.",
-          "ar": "نحسب النهايتين الجانبيتين لـ |h|/h:\n- من اليمين (h → 0⁺): |h|/h = +1.\n- من اليسار (h → 0⁻): |h|/h = -1.\nبما أن +1 ≠ -1 فإن النهاية غير موجودة، أي أن f'(0) غير موجودة رغم اتصال |x| عند الصفر.",
+          "text": "Compute the one-sided limits of [f(0 + h) - f(0)] / h = $|h|$ / h:\n- From the right (h → 0⁺): $|h|$/h = h/h = +1.\n- From the left (h → 0⁻): $|h|$/h = (-h)/h = -1.\nSince +1 ≠ -1, $lim(h→0) |h|/h$ does not exist, so f'(0) does not exist even though $f(x) = |x|$ is continuous at $x = 0$.",
+          "ar": "نحسب النهايتين الجانبيتين لـ $|h|$/h:\n- من اليمين (h → 0⁺): $|h|$/h = +1.\n- من اليسار (h → 0⁻): $|h|$/h = -1.\nبما أن +1 ≠ -1 فإن النهاية غير موجودة، أي أن f'(0) غير موجودة رغم اتصال $|x|$ عند الصفر.",
           "src": {
             "file": "calculus1-f03",
             "page": 99
@@ -454,12 +454,12 @@
         {
           "id": "l12-s4-c1",
           "type": "tf",
-          "q": "Every function that is continuous at x = c is also differentiable at x = c.",
-          "qAr": "كل دالة متصلة عند x = c تكون بالضرورة قابلة للاشتقاق عند x = c.",
+          "q": "Every function that is continuous at $x = c$ is also differentiable at $x = c$.",
+          "qAr": "كل دالة متصلة عند $x = c$ تكون بالضرورة قابلة للاشتقاق عند $x = c$.",
           "answer": false,
-          "explain": "False; differentiability implies continuity, but continuity does NOT imply differentiability (counterexample: f(x) = |x| at x = 0).",
-          "explainAr": "خطأ؛ قابلية الاشتقاق تستلزم الاتصال، لكن الاتصال لا يستلزم قابلية الاشتقاق (المثال المضاد: f(x) = |x| عند x = 0).",
-          "whyWrong": "Sharp corners like |x| at 0 are continuous without having a unique tangent slope.",
+          "explain": "False; differentiability implies continuity, but continuity does NOT imply differentiability (counterexample: $f(x) = |x|$ at $x = 0)$.",
+          "explainAr": "خطأ؛ قابلية الاشتقاق تستلزم الاتصال، لكن الاتصال لا يستلزم قابلية الاشتقاق (المثال المضاد: $f(x) = |x|$ عند $x = 0)$.",
+          "whyWrong": "Sharp corners like $|x|$ at 0 are continuous without having a unique tangent slope.",
           "src": {
             "file": "calculus1-f03",
             "page": 99
@@ -468,25 +468,25 @@
         {
           "id": "l12-s4-c2",
           "type": "mcq",
-          "q": "If f'(2) = 5, which statement MUST be true?",
-          "qAr": "إذا كان f'(2) = 5، فأي عبارة يجب أن تكون صحيحة حتماً؟",
+          "q": "If $f'(2) = 5$, which statement MUST be true?",
+          "qAr": "إذا كان $f'(2) = 5$، فأي عبارة يجب أن تكون صحيحة حتماً؟",
           "options": [
-            "f is continuous at x = 2",
-            "f(2) = 5",
-            "f has a corner at x = 2",
+            "f is continuous at $x = 2$",
+            "$f(2) = 5$",
+            "f has a corner at $x = 2$",
             "$lim(x→2) f(x) = 5$"
           ],
           "optionsAr": [
-            "الدالة f متصلة عند x = 2",
-            "f(2) = 5",
-            "للدالة f زاوية حادة عند x = 2",
+            "الدالة f متصلة عند $x = 2$",
+            "$f(2) = 5$",
+            "للدالة f زاوية حادة عند $x = 2$",
             "$lim(x→2) f(x) = 5$"
           ],
           "answer": 0,
-          "explain": "By Theorem A, since f'(2) exists, f must be continuous at x = 2.",
-          "explainAr": "حسب النظرية A، وجود المشتقة f'(2) يضمن اتصال الدالة f عند x = 2.",
+          "explain": "By Theorem A, since f'(2) exists, f must be continuous at $x = 2$.",
+          "explainAr": "حسب النظرية A، وجود المشتقة f'(2) يضمن اتصال الدالة f عند $x = 2$.",
           "whyWrong": {
-            "1": "f'(2) = 5 gives the slope at x = 2, not the function value f(2).",
+            "1": "$f'(2) = 5$ gives the slope at $x = 2$, not the function value f(2).",
             "2": "A corner means the derivative does not exist.",
             "3": "The limit of f(x) equals f(2), not f'(2)."
           },
@@ -502,16 +502,16 @@
     {
       "type": "list",
       "items": [
-        "The derivative f'(x) = $lim(h→0) [f(x + h) - f(x)] / h represents both the tangent line slope and the instantaneous rate of change$.",
-        "Equivalent form at a point c: f'(c) = $lim(t→c) [f(t) - f(c)] / (t - c)$; Leibniz notation: $dy/dx$ = $lim(Δx→0)$ Δy/Δx.",
+        "The derivative f'(x) = $lim(h→0) [f(x + h) - f(x)] / h$ represents both the tangent line slope and the instantaneous rate of change.",
+        "Equivalent form at a point c: f'(c) = $lim(t→c) [f(t) - f(c)] / (t - c)$; Leibniz notation: $dy/dx$ = $lim(Δx→0) Δy/Δx$.",
         "To evaluate limit derivatives: expand polynomials, combine fractions for rational functions, and multiply by the conjugate for square roots.",
-        "Theorem A: Differentiability at c implies continuity at c, but the converse is false (e.g., f(x) = |x| at x = 0)."
+        "Theorem A: Differentiability at c implies continuity at c, but the converse is false (e.g., $f(x) = |x|$ at $x = 0)$."
       ],
       "itemsAr": [
         "المشتقة f'(x) = $lim(h→0) [f(x + h) - f(x)] / h$ تمثل ميل المماس ومعدل التغير اللحظي.",
-        "الصيغة المكافئة عند c هي $lim(t→c) [f(t) - f(c)] / (t - c)$، وبترميز لايبنتز $dy/dx$ = $lim(Δx→0)$ Δy/Δx.",
+        "الصيغة المكافئة عند c هي $lim(t→c) [f(t) - f(c)] / (t - c)$، وبترميز لايبنتز $dy/dx$ = $lim(Δx→0) Δy/Δx$.",
         "لحساب المشتقة بالتعريف: فك كثيرات الحدود، وحّد المقامات في الكسور، واضرب بالمرافق في الجذور التربيعية.",
-        "النظرية A: قابلية الاشتقاق عند c تستلزم الاتصال عند c، لكن العكس غير صحيح (مثل |x| عند 0)."
+        "النظرية A: قابلية الاشتقاق عند c تستلزم الاتصال عند c، لكن العكس غير صحيح (مثل $|x|$ عند 0)."
       ],
       "src": {
         "file": "calculus1-f03",
@@ -549,7 +549,7 @@
     },
     {
       "term": "Tangent Line Slope",
-      "def": "The slope m_tan = f'(c) of the line tangent to y = f(x) at (c, f(c)).",
+      "def": "The slope m_tan = f'(c) of the line tangent to $y = f(x)$ at (c, f(c)).",
       "ar": "ميل المماس",
       "src": {
         "file": "calculus1-f03",
@@ -558,7 +558,7 @@
     },
     {
       "term": "Leibniz Notation",
-      "def": "The derivative notation $dy/dx$ = $lim(Δx→0)$ Δy/Δx.",
+      "def": "The derivative notation $dy/dx$ = $lim(Δx→0) Δy/Δx$.",
       "ar": "ترميز لايبنتز",
       "src": {
         "file": "calculus1-f03",
@@ -567,7 +567,7 @@
     },
     {
       "term": "Corner Point",
-      "def": "A point where left-hand and right-hand derivatives are finite but unequal (such as x = 0 for |x|), so f' does not exist.",
+      "def": "A point where left-hand and right-hand derivatives are finite but unequal (such as $x = 0$ for $|x|$), so f' does not exist.",
       "ar": "نقطة زاوية حادة",
       "src": {
         "file": "calculus1-f03",
@@ -585,8 +585,8 @@
       }
     },
     {
-      "text": "Differentiable ⇒ Continuous, but Continuous ⇏ Differentiable (always remember f(x) = |x| at x = 0).",
-      "ar": "قابلية الاشتقاق ⇒ الاتصال، لكن الاتصال ⇏ قابلية الاشتقاق (تذكر دائماً f(x) = |x| عند 0).",
+      "text": "Differentiable ⇒ Continuous, but Continuous ⇏ Differentiable (always remember $f(x) = |x|$ at $x = 0)$.",
+      "ar": "قابلية الاشتقاق ⇒ الاتصال، لكن الاتصال ⇏ قابلية الاشتقاق (تذكر دائماً $f(x) = |x|$ عند 0).",
       "src": {
         "file": "calculus1-f03",
         "page": 99
@@ -616,8 +616,8 @@
       "difficulty": 1,
       "skill": "applied",
       "origin": "exam",
-      "q": "Using the limit definition (Exercise 1), what is f'(1) for f(x) = x²?",
-      "qAr": "باستخدام تعريف النهاية (تمرين 1)، ما قيمة f'(1) للدالة f(x) = x²؟",
+      "q": "Using the limit definition (Exercise 1), what is f'(1) for $f(x) = x²$?",
+      "qAr": "باستخدام تعريف النهاية (تمرين 1)، ما قيمة f'(1) للدالة $f(x) = x²$؟",
       "options": [
         "2",
         "1",
@@ -635,7 +635,7 @@
       "explainAr": "$f'(1) = lim(h→0) (2h + h²)/h = lim(h→0) (2 + h) = 2.$",
       "whyWrong": {
         "1": "1 is f(1), not the slope f'(1).",
-        "2": "The slope of y = x² is 0 only at x = 0.",
+        "2": "The slope of $y = x²$ is 0 only at $x = 0$.",
         "3": "4 is f'(2), not f'(1)."
       },
       "src": [
@@ -654,8 +654,8 @@
       "type": "mcq",
       "difficulty": 1,
       "skill": "applied",
-      "q": "Find s'(x) by definition for s(x) = 2x + 1 (Exercise 5):",
-      "qAr": "أوجد s'(x) بالتعريف للدالة s(x) = 2x + 1 (تمرين 5):",
+      "q": "Find s'(x) by definition for $s(x) = 2x + 1$ (Exercise 5):",
+      "qAr": "أوجد s'(x) بالتعريف للدالة $s(x) = 2x + 1$ (تمرين 5):",
       "options": [
         "2",
         "2x",
@@ -687,8 +687,8 @@
       "difficulty": 2,
       "skill": "applied",
       "origin": "exam",
-      "q": "Find f'(x) for f(x) = x³ + 2x² + 1 (Exercise 11):",
-      "qAr": "أوجد f'(x) للدالة f(x) = x³ + 2x² + 1 (تمرين 11):",
+      "q": "Find f'(x) for $f(x) = x³ + 2x² + 1$ (Exercise 11):",
+      "qAr": "أوجد f'(x) للدالة $f(x) = x³ + 2x² + 1$ (تمرين 11):",
       "options": [
         "$3x² + 4x$",
         "$3x² + 2x$",
@@ -702,12 +702,12 @@
         "$x² + 4x$"
       ],
       "answer": 0,
-      "explain": "Expanding f(x + h) - f(x) and dividing by h leaves 3x² + 3xh + h² + 4x + 2h, which approaches 3x² + 4x as h → 0.",
-      "explainAr": "بعد فك f(x+h) - f(x) والقسمة على h وأخذ النهاية h → 0 نحصل على 3x² + 4x.",
+      "explain": "Expanding f(x + h) - f(x) and dividing by h leaves $3x² + 3$xh + $h² + 4x + 2h$, which approaches $3x² + 4x$ as h → 0.",
+      "explainAr": "بعد فك f(x+h) - f(x) والقسمة على h وأخذ النهاية h → 0 نحصل على $3x² + 4x$.",
       "whyWrong": {
-        "1": "The derivative of 2x² is 4x, not 2x.",
+        "1": "The derivative of $2x²$ is 4x, not 2x.",
         "2": "The constant term +1 cancels out when subtracting f(x).",
-        "3": "The derivative of x³ is 3x², not x²."
+        "3": "The derivative of $x³$ is $3x²$, not $x²$."
       },
       "src": [
         {
@@ -725,8 +725,8 @@
       "type": "mcq",
       "difficulty": 3,
       "skill": "applied",
-      "q": "Using the limit definition (Exercise 19), what is g'(x) for g(x) = $√(3x)$?",
-      "qAr": "باستخدام تعريف النهاية (تمرين 19)، ما قيمة g'(x) للدالة g(x) = $√(3x)$؟",
+      "q": "Using the limit definition (Exercise 19), what is g'(x) for $g(x) = √(3x)$?",
+      "qAr": "باستخدام تعريف النهاية (تمرين 19)، ما قيمة g'(x) للدالة $g(x) = √(3x)$؟",
       "options": [
         "$3 / (2√(3x))$",
         "$1 / (2√(3x))$",
@@ -740,8 +740,8 @@
         "$√3 / (2x)$"
       ],
       "answer": 0,
-      "explain": "Multiplying by the conjugate gives $lim(h→0) 3 / [$√(3x + 3h)$ + $√(3x)$] = 3 / (2$√(3x)$)$.",
-      "explainAr": "بالضرب في المرافق نصل إلى $lim(h→0) 3 / [$√(3x + 3h)$ + $√(3x)$] = 3 / (2$√(3x)$)$.",
+      "explain": "Multiplying by the conjugate gives $lim(h→0) 3 / [√(3x + 3h) + √(3x)] = 3 / (2√(3x))$.",
+      "explainAr": "بالضرب في المرافق نصل إلى $lim(h→0) 3 / [√(3x + 3h) + √(3x)] = 3 / (2√(3x))$.",
       "whyWrong": {
         "1": "Missing the factor of 3 from (3x + 3h) - 3x = 3h.",
         "2": "The denominator adds two copies of $√(3x)$, giving 2$√(3x)$.",
@@ -758,8 +758,8 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "exam",
-      "q": "The limit $lim(h→0) [(x + h)$³ - x³] / h represents the derivative of which function?",
-      "qAr": "النهاية $lim(h→0) [(x + h)$³ - x³] / h تمثل مشتقة أي دالة؟",
+      "q": "The limit $lim(h→0) [(x + h)³ - x³] / h$ represents the derivative of which function?",
+      "qAr": "النهاية $lim(h→0) [(x + h)³ - x³] / h$ تمثل مشتقة أي دالة؟",
       "options": [
         "$f(x) = x³$",
         "$f(x) = 3x²$",
@@ -773,10 +773,10 @@
         "$f(x) = (x + h)³$"
       ],
       "answer": 0,
-      "explain": "Comparing with $lim(h→0) [f(x + h) - f(x)] / h directly identifies f(x) = x$³ (Problem Set 2.2 #32).",
-      "explainAr": "بالمقارنة مع صيغة التعريف $lim(h→0) [f(x + h) - f(x)] / h$ نجد أن الدالة هي f(x) = x³.",
+      "explain": "Comparing with $lim(h→0) [f(x + h) - f(x)] / h$ directly identifies $f(x) = x³$ (Problem Set 2.2 #32).",
+      "explainAr": "بالمقارنة مع صيغة التعريف $lim(h→0) [f(x + h) - f(x)] / h$ نجد أن الدالة هي $f(x) = x³$.",
       "whyWrong": {
-        "1": "3x² is the value of the derivative f'(x), not the original function f(x).",
+        "1": "$3x²$ is the value of the derivative f'(x), not the original function f(x).",
         "2": "The exponent in the limit is 3, not 2.",
         "3": "h is the dummy limit variable, not part of f(x)."
       },
@@ -790,8 +790,8 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "If a function f is differentiable at x = c, then f is guaranteed to be continuous at x = c.",
-      "qAr": "إذا كانت الدالة f قابلة للاشتقاق عند x = c، فإنها تكون متصلة عند x = c بالضرورة.",
+      "q": "If a function f is differentiable at $x = c$, then f is guaranteed to be continuous at $x = c$.",
+      "qAr": "إذا كانت الدالة f قابلة للاشتقاق عند $x = c$، فإنها تكون متصلة عند $x = c$ بالضرورة.",
       "answer": true,
       "explain": "True; this is Theorem A (Differentiability Implies Continuity).",
       "explainAr": "صحيح؛ هذا هو نص النظرية A (قابلية الاشتقاق تستلزم الاتصال).",
@@ -807,11 +807,11 @@
       "difficulty": 2,
       "skill": "understanding",
       "origin": "exam",
-      "q": "The function f(x) = |x| is differentiable at x = 0 because it is continuous at x = 0.",
-      "qAr": "الدالة f(x) = |x| قابلة للاشتقاق عند x = 0 لأنها متصلة عند x = 0.",
+      "q": "The function $f(x) = |x|$ is differentiable at $x = 0$ because it is continuous at $x = 0$.",
+      "qAr": "الدالة $f(x) = |x|$ قابلة للاشتقاق عند $x = 0$ لأنها متصلة عند $x = 0$.",
       "answer": false,
-      "explain": "False; |x| has a sharp corner at x = 0 where the left-hand slope (-1) ≠ right-hand slope (+1).",
-      "explainAr": "خطأ؛ للدالة |x| زاوية حادة عند x = 0 حيث الميل من اليسار (-1) لا يساوي الميل من اليمين (+1).",
+      "explain": "False; $|x|$ has a sharp corner at $x = 0$ where the left-hand slope (-1) ≠ right-hand slope (+1).",
+      "explainAr": "خطأ؛ للدالة $|x|$ زاوية حادة عند $x = 0$ حيث الميل من اليسار (-1) لا يساوي الميل من اليمين (+1).",
       "whyWrong": "Continuity is necessary for differentiability, but NOT sufficient.",
       "src": {
         "file": "calculus1-f03",
@@ -840,8 +840,8 @@
       "type": "fill",
       "difficulty": 2,
       "skill": "applied",
-      "q": "For f(x) = 1/x (Example 3), the derivative is f'(x) = ____.",
-      "qAr": "للدالة f(x) = 1/x (مثال 3)، المشتقة هي f'(x) = ____.",
+      "q": "For $f(x) = 1/x$ (Example 3), the derivative is f'(x) = ____.",
+      "qAr": "للدالة $f(x) = 1/x$ (مثال 3)، المشتقة هي f'(x) = ____.",
       "answers": [
         "-1/x^2",
         "-1/x²",
@@ -849,7 +849,7 @@
         "-x⁻²"
       ],
       "explain": "$lim(h→0) [1/(x+h) - 1/x]/h = lim(h→0) -1/[x(x+h)] = -1/x².$",
-      "explainAr": "بتوحيد المقامات وأخذ النهاية h → 0 نحصل على -1/x².",
+      "explainAr": "بتوحيد المقامات وأخذ النهاية h → 0 نحصل على -$1/x²$.",
       "src": {
         "file": "calculus1-f03",
         "page": 100
@@ -864,7 +864,7 @@
       "qAr": "طابق كل دالة من تمارين القسم 2.2 مع مشتقتها:",
       "pairs": [
         {
-          "left": "s(x) = 2x + 1",
+          "left": "$s(x) = 2x + 1$",
           "right": "2"
         },
         {
@@ -872,7 +872,7 @@
           "right": "6x"
         },
         {
-          "left": "h(x) = 2/x",
+          "left": "$h(x) = 2/x$",
           "right": "$-2/x²$"
         },
         {
@@ -892,13 +892,13 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Arrange the steps in the correct order to compute h'(x) for h(x) = 2/x using the limit definition:",
-      "qAr": "رتّب خطوات إيجاد h'(x) للدالة h(x) = 2/x باستخدام تعريف النهاية:",
+      "q": "Arrange the steps in the correct order to compute h'(x) for $h(x) = 2/x$ using the limit definition:",
+      "qAr": "رتّب خطوات إيجاد h'(x) للدالة $h(x) = 2/x$ باستخدام تعريف النهاية:",
       "items": [
         "$Write h'(x) = lim(h→0) [2/(x + h) - 2/x] / h$",
         "Combine the numerator fractions over the common denominator x(x + h)",
         "Simplify the numerator to -2h and cancel h with the denominator",
-        "Evaluate $lim(h→0) -2 / [x(x + h)] = -2/x$²"
+        "Evaluate $lim(h→0) -2 / [x(x + h)] = -2/x²$"
       ],
       "explain": "Combining fractions exposes the -2h factor that cancels the h in the denominator before taking h → 0.",
       "explainAr": "توحيد المقامات يُظهر العامل -2h الذي يختصر مع h في المقام قبل أخذ النهاية.",
@@ -912,10 +912,10 @@
       "type": "short",
       "difficulty": 3,
       "skill": "understanding",
-      "q": "State Theorem A on differentiability and continuity, and explain using f(x) = |x| why its converse is false.",
-      "qAr": "اذكر نص النظرية A حول قابلية الاشتقاق والاتصال، ووضّح باستخدام f(x) = |x| لماذا عكسها غير صحيح.",
-      "answer": "Theorem A states that if f is differentiable at c, then f is continuous at c. Its converse is false because f(x) = |x| is continuous at x = 0, yet its left-hand derivative (-1) and right-hand derivative (+1) do not match, so f'(0) does not exist.",
-      "answerAr": "تنص النظرية A على أنه إذا كانت f قابلة للاشتقاق عند c فهي متصلة عند c. وعكسها غير صحيح لأن f(x) = |x| متصلة عند x = 0 لكن مشتقتها اليسرى (-1) لا تساوي اليمنى (+1)، فلا توجد f'(0).",
+      "q": "State Theorem A on differentiability and continuity, and explain using $f(x) = |x|$ why its converse is false.",
+      "qAr": "اذكر نص النظرية A حول قابلية الاشتقاق والاتصال، ووضّح باستخدام $f(x) = |x|$ لماذا عكسها غير صحيح.",
+      "answer": "Theorem A states that if f is differentiable at c, then f is continuous at c. Its converse is false because $f(x) = |x|$ is continuous at $x = 0$, yet its left-hand derivative (-1) and right-hand derivative (+1) do not match, so f'(0) does not exist.",
+      "answerAr": "تنص النظرية A على أنه إذا كانت f قابلة للاشتقاق عند c فهي متصلة عند c. وعكسها غير صحيح لأن $f(x) = |x|$ متصلة عند $x = 0$ لكن مشتقتها اليسرى (-1) لا تساوي اليمنى (+1)، فلا توجد f'(0).",
       "keywords": [
         "differentiable",
         "continuous",

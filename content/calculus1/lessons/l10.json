@@ -90,7 +90,7 @@
             {
               "label": "Horizontal Asymptote",
               "cells": [
-                "y = 0",
+                "$y = 0$",
                 "y = aₙ / bₙ",
                 "None (no horizontal asymptote)"
               ]
@@ -139,8 +139,8 @@
           "origin": "exam",
           "difficulty": 1,
           "skill": "applied",
-          "q": "Find $lim(x→-∞) (-7x$²) / (3x² - 5): (Midterm Q109)",
-          "qAr": "أوجد $lim(x→-∞) (-7x$²) / (3x² - 5): (سؤال ميد Q109)",
+          "q": "Find $lim(x→-∞) (-7x²) / (3x² - 5)$: (Midterm Q109)",
+          "qAr": "أوجد $lim(x→-∞) (-7x²) / (3x² - 5)$: (سؤال ميد Q109)",
           "options": [
             "$7/3$",
             "0",
@@ -154,10 +154,10 @@
             "$∞$"
           ],
           "answer": 2,
-          "explain": "Numerator and denominator have the same degree (2). Dividing by x² gives -7 / (3 - 5/x²) → -7/3.",
+          "explain": "Numerator and denominator have the same degree (2). Dividing by $x²$ gives -7 / (3 - $5/x²)$ → -7/3.",
           "explainAr": "درجة البسط تساوي درجة المقام (2)، إذن النهاية تساوي نسبة المعاملين الرئيسيين: -7/3.",
           "whyWrong": {
-            "0": "Dropped the negative sign on -7x².",
+            "0": "Dropped the negative sign on -$7x²$.",
             "1": "The limit is 0 only when degree(num) < degree(den).",
             "3": "The limit is infinite only when degree(num) > degree(den)."
           },
@@ -171,8 +171,8 @@
           "type": "mcq",
           "difficulty": 2,
           "skill": "applied",
-          "q": "Evaluate Exercise 3: $lim(t→-∞) t$² / (7 - t²)",
-          "qAr": "احسب التمرين 3: $lim(t→-∞) t$² / (7 - t²)",
+          "q": "Evaluate Exercise 3: $lim(t→-∞) t² / (7 - t²)$",
+          "qAr": "احسب التمرين 3: $lim(t→-∞) t² / (7 - t²)$",
           "options": [
             "1",
             "-1",
@@ -186,10 +186,10 @@
             "$-∞$"
           ],
           "answer": 1,
-          "explain": "Divide numerator and denominator by t²: $lim(t→-∞) 1 / (7/t$² - 1) = 1 / (0 - 1) = -1.",
-          "explainAr": "بقسمة البسط والمقام على t² نحصل على 1 / (7/t² - 1) → 1 / (-1) = -1.",
+          "explain": "Divide numerator and denominator by $t²$: $lim(t→-∞) 1 / (7/t² - 1) = 1 / (0 - 1) = -1$.",
+          "explainAr": "بقسمة البسط والمقام على $t²$ نحصل على 1 / ($7/t² - 1)$ → 1 / (-1) = -1.",
           "whyWrong": {
-            "0": "The leading term in the denominator is -t² (coefficient -1), not +t².",
+            "0": "The leading term in the denominator is -$t²$ (coefficient -1), not +$t²$.",
             "2": "Both numerator and denominator have degree 2, so the limit is nonzero.",
             "3": "Equal degrees yield a finite limit, not -∞."
           },
@@ -225,17 +225,17 @@
           ],
           "rows": [
             [
-              "(+) / 0⁺",
+              "$(+) / 0⁺$",
               "$+∞$",
               "$lim(x→4⁺) 1/(x - 4) = +∞  (Q103)$"
             ],
             [
-              "(+) / 0⁻",
+              "$(+) / 0⁻$",
               "$-∞$",
               "$lim(x→4⁺) 1/(4 - x) = -∞  (Q104)$"
             ],
             [
-              "(-) / 0⁻",
+              "$(-) / 0⁻$",
               "$+∞$",
               "$lim(x→4⁻) -1/(x - 4) = +∞  (Q105)$"
             ],
@@ -315,11 +315,11 @@
             "$lim(x→4) 1/(4 - x) = -∞$"
           ],
           "answer": 1,
-          "explain": "As x → 4⁺ (x > 4, e.g., 4.01), 4 - x is negative and approaches 0⁻, so 1/(4 - x) → -∞.",
-          "explainAr": "عندما x → 4⁺ (أي x > 4 مثل 4.01) يكون 4 - x سالباً ويؤول إلى 0⁻، إذن 1/(4 - x) → -∞.",
+          "explain": "As x → 4⁺ ($x > 4$, e.g., 4.01), 4 - x is negative and approaches 0⁻, so 1/(4 - x) → -∞.",
+          "explainAr": "عندما x → 4⁺ (أي $x > 4$ مثل 4.01) يكون 4 - x سالباً ويؤول إلى 0⁻، إذن 1/(4 - x) → -∞.",
           "whyWrong": {
-            "0": "For x → 4⁻ (x < 4), 4 - x > 0 so the limit is +∞, not -∞.",
-            "2": "Sign reversed: 4 - x is negative when x > 4.",
+            "0": "For x → 4⁻ ($x < 4$), 4 - $x > 0$ so the limit is +∞, not -∞.",
+            "2": "Sign reversed: 4 - x is negative when $x > 4$.",
             "3": "The two-sided limit does not exist because the left limit (+∞) ≠ right limit (-∞)."
           },
           "src": {
@@ -332,8 +332,8 @@
           "type": "mcq",
           "difficulty": 3,
           "skill": "applied",
-          "q": "Evaluate Exercise 31: $lim(x→5⁻) x$² / [(x - 5)(3 - x)]",
-          "qAr": "احسب التمرين 31: $lim(x→5⁻) x$² / [(x - 5)(3 - x)]",
+          "q": "Evaluate Exercise 31: $lim(x→5⁻) x² / [(x - 5)(3 - x)]$",
+          "qAr": "احسب التمرين 31: $lim(x→5⁻) x² / [(x - 5)(3 - x)]$",
           "options": [
             "$+∞$",
             "$-∞$",
@@ -347,10 +347,10 @@
             "$-25/2$"
           ],
           "answer": 0,
-          "explain": "As x → 5⁻, x² → 25 (+), x - 5 → 0⁻ (-), and 3 - x → -2 (-). Two negatives in the denominator give 0⁺, so the limit is +∞.",
+          "explain": "As x → 5⁻, $x²$ → 25 (+), x - 5 → 0⁻ (-), and 3 - x → -2 (-). Two negatives in the denominator give 0⁺, so the limit is +∞.",
           "explainAr": "عندما x → 5⁻ يكون البسط موجباً (25)، وفي المقام (x - 5) → 0⁻ و(3 - x) → -2، فحاصل ضربهما موجب (0⁺)، إذن النهاية +∞.",
           "whyWrong": {
-            "1": "Missed that 3 - x is ALSO negative near x = 5, so (-)(-) = (+).",
+            "1": "Missed that 3 - x is ALSO negative near $x = 5$, so (-)(-) = (+).",
             "2": "The numerator approaches 25 while the denominator approaches 0.",
             "3": "Ignored the (x - 5) factor approaching 0."
           },
@@ -385,7 +385,7 @@
         {
           "type": "math",
           "text": "Horizontal Asymptote (HA):  y = b   where b = lim(x→∞) f(x) or lim(x→-∞) f(x)\nVertical Asymptote (VA):    x = c   at uncancelled zeros of the denominator",
-          "caption": "Equations of horizontal and vertical asymptotes — note y = b vs. x = c!",
+          "caption": "Equations of horizontal and vertical asymptotes — note $y = b$ vs. $x = c$!",
           "src": {
             "file": "calculus1-f06",
             "page": 2
@@ -426,27 +426,27 @@
           "origin": "exam",
           "difficulty": 1,
           "skill": "applied",
-          "q": "Find the vertical asymptote of f(x) = 5x / (7 + x): (Midterm Q111)",
-          "qAr": "أوجد خط التقارب الرأسي للدالة f(x) = 5x / (7 + x): (سؤال ميد Q111)",
+          "q": "Find the vertical asymptote of $f(x) = 5x / (7 + x)$: (Midterm Q111)",
+          "qAr": "أوجد خط التقارب الرأسي للدالة $f(x) = 5x / (7 + x)$: (سؤال ميد Q111)",
           "options": [
-            "x = -7",
-            "x = 7",
-            "x = 5",
-            "y = 5"
+            "$x = -7$",
+            "$x = 7$",
+            "$x = 5$",
+            "$y = 5$"
           ],
           "optionsAr": [
-            "x = -7",
-            "x = 7",
-            "x = 5",
-            "y = 5"
+            "$x = -7$",
+            "$x = 7$",
+            "$x = 5$",
+            "$y = 5$"
           ],
           "answer": 0,
-          "explain": "Set the denominator 7 + x = 0 to get x = -7. Since 5(-7) ≠ 0, x = -7 is the vertical asymptote.",
-          "explainAr": "نساوي المقام بالصفر: 7 + x = 0 ⇒ x = -7، وبما أن البسط لا يساوي صفراً عند -7 فهو خط تقارب رأسي.",
+          "explain": "Set the denominator 7 + $x = 0$ to get $x = -7$. Since 5(-7) ≠ 0, $x = -7$ is the vertical asymptote.",
+          "explainAr": "نساوي المقام بالصفر: 7 + $x = 0$ ⇒ $x = -7$، وبما أن البسط لا يساوي صفراً عند -7 فهو خط تقارب رأسي.",
           "whyWrong": {
             "1": "$Sign error: 7 + 7 = 14 ≠ 0.$",
             "2": "5 is the leading coefficient of the numerator, not a zero of the denominator.",
-            "3": "y = 5 is the horizontal asymptote, not the vertical asymptote."
+            "3": "$y = 5$ is the horizontal asymptote, not the vertical asymptote."
           },
           "src": {
             "file": "calculus1-f02",
@@ -459,26 +459,26 @@
           "origin": "exam",
           "difficulty": 1,
           "skill": "applied",
-          "q": "Find the horizontal asymptote of f(x) = 8x / (2x - 2): (Midterm Q112)",
-          "qAr": "أوجد خط التقارب الأفقي للدالة f(x) = 8x / (2x - 2): (سؤال ميد Q112)",
+          "q": "Find the horizontal asymptote of $f(x) = 8x / (2x - 2)$: (Midterm Q112)",
+          "qAr": "أوجد خط التقارب الأفقي للدالة $f(x) = 8x / (2x - 2)$: (سؤال ميد Q112)",
           "options": [
-            "y = -4",
-            "y = 4",
-            "x = 1",
-            "y = -2"
+            "$y = -4$",
+            "$y = 4$",
+            "$x = 1$",
+            "$y = -2$"
           ],
           "optionsAr": [
-            "y = -4",
-            "y = 4",
-            "x = 1",
-            "y = -2"
+            "$y = -4$",
+            "$y = 4$",
+            "$x = 1$",
+            "$y = -2$"
           ],
           "answer": 1,
-          "explain": "$lim(x→±∞) 8x/(2x - 2) = 8/2 = 4$, so the horizontal asymptote is y = 4.",
-          "explainAr": "بأخذ النهاية عند اللانهاية: 8/2 = 4، إذن خط التقارب الأفقي هو y = 4.",
+          "explain": "$lim(x→±∞) 8x/(2x - 2) = 8/2 = 4$, so the horizontal asymptote is $y = 4$.",
+          "explainAr": "بأخذ النهاية عند اللانهاية: 8/2 = 4، إذن خط التقارب الأفقي هو $y = 4$.",
           "whyWrong": {
             "0": "Both leading coefficients are positive, so 8/2 = +4.",
-            "2": "x = 1 is the vertical asymptote, not the horizontal asymptote.",
+            "2": "$x = 1$ is the vertical asymptote, not the horizontal asymptote.",
             "3": "-2 is just the constant term in the denominator."
           },
           "src": {
@@ -537,8 +537,8 @@
     },
     {
       "term": "Horizontal Asymptote",
-      "def": "A horizontal line y = b such that $lim(x→∞) f(x) = b or lim(x→-∞) f(x) = b$.",
-      "ar": "خط التقارب الأفقي: مستقيم أفقي y = b تقترب منه الدالة عندما x → ∞ أو x → -∞.",
+      "def": "A horizontal line $y = b$ such that $lim(x→∞) f(x) = b$ or $lim(x→-∞) f(x) = b$.",
+      "ar": "خط التقارب الأفقي: مستقيم أفقي $y = b$ تقترب منه الدالة عندما x → ∞ أو x → -∞.",
       "src": {
         "file": "calculus1-f06",
         "page": 2
@@ -546,8 +546,8 @@
     },
     {
       "term": "Vertical Asymptote",
-      "def": "A vertical line x = c such that at least one one-sided limit of f(x) as x → c is +∞ or -∞.",
-      "ar": "خط التقارب الرأسي: مستقيم رأسي x = c تؤول عنده الدالة إلى +∞ أو -∞ من اليمين أو اليسار.",
+      "def": "A vertical line $x = c$ such that at least one one-sided limit of f(x) as x → c is +∞ or -∞.",
+      "ar": "خط التقارب الرأسي: مستقيم رأسي $x = c$ تؤول عنده الدالة إلى +∞ أو -∞ من اليمين أو اليسار.",
       "src": {
         "file": "calculus1-f06",
         "page": 2
@@ -574,15 +574,15 @@
   ],
   "dontForget": [
     {
-      "text": "When deg(Num) = deg(Den), the limit as x → ±∞ is the ratio of the leading coefficients — watch for minus signs like in 7 - t²!",
-      "ar": "عندما تتساوى درجتا البسط والمقام، النهاية عند ±∞ هي نسبة المعاملين الرئيسيين — انتبه للإشارات السالبة مثل 7 - t²!",
+      "text": "When deg(Num) = deg(Den), the limit as x → ±∞ is the ratio of the leading coefficients — watch for minus signs like in 7 - $t²$!",
+      "ar": "عندما تتساوى درجتا البسط والمقام، النهاية عند ±∞ هي نسبة المعاملين الرئيسيين — انتبه للإشارات السالبة مثل 7 - $t²$!",
       "src": {
         "file": "calculus1-f03",
         "page": 79
       }
     },
     {
-      "text": "Always test a concrete nearby number (like x = 4.01 for 4⁺ or x = 3.99 for 4⁻) to avoid sign mistakes in infinite limits.",
+      "text": "Always test a concrete nearby number (like $x = 4.01$ for 4⁺ or $x = 3.99$ for 4⁻) to avoid sign mistakes in infinite limits.",
       "ar": "اختبر دائماً عدداً قريباً (مثل 4.01 عند 4⁺ أو 3.99 عند 4⁻) لتجنب أخطاء الإشارة في النهايات اللانهائية.",
       "src": {
         "file": "calculus1-f02",
@@ -590,8 +590,8 @@
       }
     },
     {
-      "text": "Vertical asymptotes have equation x = c; horizontal asymptotes have equation y = b.",
-      "ar": "معادلة خط التقارب الرأسي هي x = c، ومعادلة خط التقارب الأفقي هي y = b.",
+      "text": "Vertical asymptotes have equation $x = c$; horizontal asymptotes have equation $y = b$.",
+      "ar": "معادلة خط التقارب الرأسي هي $x = c$، ومعادلة خط التقارب الأفقي هي $y = b$.",
       "src": {
         "file": "calculus1-f02",
         "page": 18
@@ -712,8 +712,8 @@
       "origin": "exam",
       "difficulty": 1,
       "skill": "applied",
-      "q": "Find $lim(x→∞) x$² / (5 - x³): (Midterm Q108)",
-      "qAr": "أوجد $lim(x→∞) x$² / (5 - x³): (سؤال ميد Q108)",
+      "q": "Find $lim(x→∞) x² / (5 - x³)$: (Midterm Q108)",
+      "qAr": "أوجد $lim(x→∞) x² / (5 - x³)$: (سؤال ميد Q108)",
       "options": [
         "$-∞$",
         "0",
@@ -732,7 +732,7 @@
       "whyWrong": {
         "0": "The denominator grows much faster than the numerator, driving the ratio to 0, not -∞.",
         "2": "The fraction shrinks to 0 rather than growing.",
-        "3": "2 is the exponent of x², not the limit."
+        "3": "2 is the exponent of $x²$, not the limit."
       },
       "src": {
         "file": "calculus1-f02",
@@ -745,8 +745,8 @@
       "origin": "exam",
       "difficulty": 1,
       "skill": "applied",
-      "q": "Find $lim(x→-∞) (x + 5) / x$²: (Midterm Q110)",
-      "qAr": "أوجد $lim(x→-∞) (x + 5) / x$²: (سؤال ميد Q110)",
+      "q": "Find $lim(x→-∞) (x + 5) / x²$: (Midterm Q110)",
+      "qAr": "أوجد $lim(x→-∞) (x + 5) / x²$: (سؤال ميد Q110)",
       "options": [
         "1",
         "0",
@@ -763,7 +763,7 @@
       "explain": "$Degree of numerator (1) < degree of denominator (2), so (1/x + 5/x²) → 0 as x → -∞.$",
       "explainAr": "درجة البسط (1) أصغر من درجة المقام (2)، لذا تؤول النهاية إلى 0.",
       "whyWrong": {
-        "0": "Would require equal degrees (e.g., x²/x²).",
+        "0": "Would require equal degrees (e.g., $x²/x²)$.",
         "2": "$5/x² approaches 0 as x → -∞.$",
         "3": "The denominator has higher degree, so the limit is 0."
       },
@@ -777,27 +777,27 @@
       "type": "mcq",
       "difficulty": 2,
       "skill": "applied",
-      "q": "What are the horizontal and vertical asymptotes of Exercise 45: f(x) = 2x / (x - 3)?",
-      "qAr": "ما خطا التقارب الأفقي والرأسي في التمرين 45: f(x) = 2x / (x - 3)؟",
+      "q": "What are the horizontal and vertical asymptotes of Exercise 45: $f(x) = 2x / (x - 3)$?",
+      "qAr": "ما خطا التقارب الأفقي والرأسي في التمرين 45: $f(x) = 2x / (x - 3)$؟",
       "options": [
-        "HA: y = 2, VA: x = 3",
-        "HA: y = 3, VA: x = 2",
-        "HA: y = 0, VA: x = 3",
-        "HA: y = 2, VA: x = -3"
+        "HA: $y = 2$, VA: $x = 3$",
+        "HA: $y = 3$, VA: $x = 2$",
+        "HA: $y = 0$, VA: $x = 3$",
+        "HA: $y = 2$, VA: $x = -3$"
       ],
       "optionsAr": [
-        "أفقي: y = 2، رأسي: x = 3",
-        "أفقي: y = 3، رأسي: x = 2",
-        "أفقي: y = 0، رأسي: x = 3",
-        "أفقي: y = 2، رأسي: x = -3"
+        "أفقي: $y = 2$، رأسي: $x = 3$",
+        "أفقي: $y = 3$، رأسي: $x = 2$",
+        "أفقي: $y = 0$، رأسي: $x = 3$",
+        "أفقي: $y = 2$، رأسي: $x = -3$"
       ],
       "answer": 0,
-      "explain": "$lim(x→±∞) 2x/(x - 3) = 2 gives HA y = 2$; setting x - 3 = 0 gives VA x = 3.",
-      "explainAr": "النهاية عند اللانهاية تساوي 2 فيكون الأفقي y = 2، وصفر المقام x = 3 هو الرأسي.",
+      "explain": "$lim(x→±∞) 2x/(x - 3) = 2$ gives HA $y = 2$; setting x - 3 = 0 gives VA $x = 3$.",
+      "explainAr": "النهاية عند اللانهاية تساوي 2 فيكون الأفقي $y = 2$، وصفر المقام $x = 3$ هو الرأسي.",
       "whyWrong": {
         "1": "Swapped the horizontal and vertical asymptote values.",
         "2": "Degrees are equal (both 1), so HA is 2/1 = 2, not 0.",
-        "3": "x - 3 = 0 gives x = +3, not -3."
+        "3": "x - 3 = 0 gives $x = +3$, not -3."
       },
       "src": {
         "file": "calculus1-f03",
@@ -810,12 +810,12 @@
       "origin": "exam",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "The two-sided limit $lim(x→2) 1 / (x - 2) equals +∞$. (Midterm Q107)",
+      "q": "The two-sided limit $lim(x→2) 1 / (x - 2)$ equals +∞. (Midterm Q107)",
       "qAr": "النهاية الكلية $lim(x→2) 1 / (x - 2)$ تساوي +∞. (سؤال ميد Q107)",
       "answer": false,
-      "explain": "False; $lim(x→2⁺) 1/(x - 2) = +∞ while lim(x→2⁻) 1/(x - 2) = -∞$, so the two-sided limit does not exist.",
+      "explain": "False; $lim(x→2⁺) 1/(x - 2) = +∞$ while $lim(x→2⁻) 1/(x - 2) = -∞$, so the two-sided limit does not exist.",
       "explainAr": "خطأ؛ النهاية من اليمين +∞ ومن اليسار -∞، لذا لا تساوي +∞ ولا توجد نهاية كلية.",
-      "whyWrong": "Unlike 1/(x - 2)², the odd power (x - 2)¹ changes sign across x = 2.",
+      "whyWrong": "Unlike 1/(x - 2)², the odd power (x - 2)¹ changes sign across $x = 2$.",
       "src": {
         "file": "calculus1-f02",
         "page": 17
@@ -826,11 +826,11 @@
       "type": "tf",
       "difficulty": 1,
       "skill": "recall",
-      "q": "If a rational function has deg(Numerator) < deg(Denominator), then y = 0 is its horizontal asymptote.",
-      "qAr": "إذا كانت درجة بسط الدالة الكسرية أصغر من درجة مقامها، فإن y = 0 هو خط تقاربها الأفقي.",
+      "q": "If a rational function has deg(Numerator) < deg(Denominator), then $y = 0$ is its horizontal asymptote.",
+      "qAr": "إذا كانت درجة بسط الدالة الكسرية أصغر من درجة مقامها، فإن $y = 0$ هو خط تقاربها الأفقي.",
       "answer": true,
-      "explain": "True; whenever deg(Num) < deg(Den), $lim(x→±∞) f(x) = 0$, making y = 0 the horizontal asymptote.",
-      "explainAr": "صحيح؛ كلما كانت درجة البسط أقل من درجة المقام، تؤول النهاية عند ±∞ إلى 0 فيكون y = 0 خط تقارب أفقياً.",
+      "explain": "True; whenever deg(Num) < deg(Den), $lim(x→±∞) f(x) = 0$, making $y = 0$ the horizontal asymptote.",
+      "explainAr": "صحيح؛ كلما كانت درجة البسط أقل من درجة المقام، تؤول النهاية عند ±∞ إلى 0 فيكون $y = 0$ خط تقارب أفقياً.",
       "whyWrong": "Dividing top and bottom by the highest power in the denominator leaves 0 in the numerator limit.",
       "src": {
         "file": "calculus1-f06",
@@ -843,12 +843,12 @@
       "origin": "exam",
       "difficulty": 1,
       "skill": "applied",
-      "q": "$By Midterm Q119, lim(x→∞) (x² + x - 6) / [(x - 2)(x - 1)²] = ____.$",
-      "qAr": "في سؤال الميد Q119، قيمة $lim(x→∞) (x$² + x - 6) / [(x - 2)(x - 1)²] = ____.",
+      "q": "By Midterm Q119, $lim(x→∞) (x² + x - 6) / [(x - 2)(x - 1)²] =$ ____.",
+      "qAr": "في سؤال الميد Q119، قيمة $lim(x→∞) (x² + x - 6) / [(x - 2)(x - 1)²] =$ ____.",
       "answers": [
         "0"
       ],
-      "explain": "The numerator has degree 2 and the denominator (x - 2)(x - 1)² = x³ - 4x² + 5x - 2 has degree 3, so the limit as x → ∞ is 0.",
+      "explain": "The numerator has degree 2 and the denominator (x - 2)(x - 1)² = $x³ - 4x² + 5x - 2$ has degree 3, so the limit as x → ∞ is 0.",
       "explainAr": "درجة البسط 2 ودرجة المقام 3، إذن النهاية عند اللانهاية تساوي 0.",
       "src": {
         "file": "calculus1-f02",
@@ -864,11 +864,11 @@
       "qAr": "طابق كل نهاية من القسم 1.5 بنتيجتها الصحيحة:",
       "pairs": [
         {
-          "left": "Exercise 2: $lim(x→∞) x / (5x$³ - 1)",
+          "left": "Exercise 2: $lim(x→∞) x / (5x³ - 1)$",
           "right": "0"
         },
         {
-          "left": "Exercise 3: $lim(t→-∞) t$² / (7 - t²)",
+          "left": "Exercise 3: $lim(t→-∞) t² / (7 - t²)$",
           "right": "-1"
         },
         {
@@ -876,7 +876,7 @@
           "right": "$+∞$"
         },
         {
-          "left": "$Midterm Q104: lim(x→4⁺) 1 / (4 - x)$",
+          "left": "Midterm Q104: $lim(x→4⁺) 1 / (4 - x)$",
           "right": "$-∞$"
         }
       ],
@@ -898,16 +898,16 @@
       "type": "order",
       "difficulty": 2,
       "skill": "applied",
-      "q": "Order the steps to find the horizontal asymptote of f(x) = 2x / (x - 3) (Exercise 45):",
-      "qAr": "رتّب خطوات إيجاد خط التقارب الأفقي للدالة f(x) = 2x / (x - 3) (تمرين 45):",
+      "q": "Order the steps to find the horizontal asymptote of $f(x) = 2x / (x - 3)$ (Exercise 45):",
+      "qAr": "رتّب خطوات إيجاد خط التقارب الأفقي للدالة $f(x) = 2x / (x - 3)$ (تمرين 45):",
       "items": [
         "Set up the limit at infinity: $lim(x→∞) 2x / (x - 3)$",
         "Divide numerator and denominator by the highest power of x in the denominator (x)",
-        "Simplify to $lim(x→∞) 2 / (1 - 3/x) and apply lim(x→∞) (3/x) = 0$",
-        "Conclude that the limit is 2 and write the horizontal asymptote as y = 2"
+        "Simplify to $lim(x→∞) 2 / (1 - 3/x)$ and apply $lim(x→∞) (3/x) = 0$",
+        "Conclude that the limit is 2 and write the horizontal asymptote as $y = 2$"
       ],
-      "explain": "Dividing by the highest denominator power isolates the leading coefficients and yields y = 2.",
-      "explainAr": "القسمة على أعلى قوة لـ x في المقام تُظهر المعاملين الرئيسيين وتنتج خط التقارب y = 2.",
+      "explain": "Dividing by the highest denominator power isolates the leading coefficients and yields $y = 2$.",
+      "explainAr": "القسمة على أعلى قوة لـ x في المقام تُظهر المعاملين الرئيسيين وتنتج خط التقارب $y = 2$.",
       "src": {
         "file": "calculus1-f03",
         "page": 81
@@ -918,10 +918,10 @@
       "type": "short",
       "difficulty": 2,
       "skill": "understanding",
-      "q": "Explain why $lim(t→3⁻) t$² / (9 - t²) = +∞ (Exercise 29).",
-      "qAr": "اشرح لماذا تساوي النهاية $lim(t→3⁻) t$² / (9 - t²) = +∞ (تمرين 29).",
-      "answer": "As t approaches 3 from the left (t < 3), the numerator t² approaches 9 (which is positive), while t² < 9 so the denominator 9 - t² is positive and approaches 0⁺. A positive number divided by 0⁺ increases without bound, giving +∞.",
-      "answerAr": "عندما يقترب t من 3 من اليسار (t < 3)، يقترب البسط t² من 9 (موجب)، ويكون t² < 9 فيكون المقام 9 - t² موجباً ويقترب من 0⁺. وقسمة عدد موجب على 0⁺ تعطي +∞.",
+      "q": "Explain why $lim(t→3⁻) t² / (9 - t²) = +∞$ (Exercise 29).",
+      "qAr": "اشرح لماذا تساوي النهاية $lim(t→3⁻) t² / (9 - t²) = +∞$ (تمرين 29).",
+      "answer": "As t approaches 3 from the left ($t < 3$), the numerator $t²$ approaches 9 (which is positive), while $t² < 9$ so the denominator 9 - $t²$ is positive and approaches 0⁺. A positive number divided by 0⁺ increases without bound, giving +∞.",
+      "answerAr": "عندما يقترب t من 3 من اليسار ($t < 3$)، يقترب البسط $t²$ من 9 (موجب)، ويكون $t² < 9$ فيكون المقام 9 - $t²$ موجباً ويقترب من 0⁺. وقسمة عدد موجب على 0⁺ تعطي +∞.",
       "keywords": [
         "t < 3",
         "9",
@@ -929,8 +929,8 @@
         "0⁺",
         "+∞"
       ],
-      "explain": "Both numerator (9) and denominator (9 - t² > 0) are positive as t → 3⁻.",
-      "explainAr": "كل من البسط (9) والمقام (9 - t² > 0) موجب عند اقتراب t من 3 من اليسار.",
+      "explain": "Both numerator (9) and denominator (9 - $t² > 0)$ are positive as t → 3⁻.",
+      "explainAr": "كل من البسط (9) والمقام (9 - $t² > 0)$ موجب عند اقتراب t من 3 من اليسار.",
       "src": {
         "file": "calculus1-f03",
         "page": 80
