@@ -80,6 +80,7 @@ export function mountQuiz(container, {
     viewAll: mode === 'inline',
     answers: new Map(),     // i -> user answer
     checked: new Map(),     // i -> { ok, detail }
+    helped: new Set(),      // i -> user clicked "Show Explanation"
     flags: new Set(),
     finished: false,
     startedAt: Date.now(),
@@ -217,6 +218,23 @@ export function mountQuiz(container, {
     return '';
   }
 
+  function renderVideoLinks(q) {
+    if (!Array.isArray(q.videos) || !q.videos.length) return '';
+    const links = q.videos.slice(0, 3).map((v) =>
+      `<a class="btn btn-soft btn-sm" href="${esc(v.url)}" target="_blank" rel="noopener">${icon('play')} ${esc(v.ar || v.title)}</a>`
+    ).join('');
+    return `<div class="help-videos">
+      <div class="small muted" style="font-weight:700;margin-bottom:6px">${icon('play')} شاهد شرح الدرس بالفيديو · Watch Lesson Video:</div>
+      <div class="row" style="gap:6px;flex-wrap:wrap">${links}</div>
+    </div>`;
+  }
+
+  function renderBilingualExplain(q) {
+    const enHtml = q.explain ? `<div class="exp-en" dir="ltr"><strong>Explanation (EN):</strong> ${fmt(q.explain)}</div>` : '';
+    const arHtml = q.explainAr ? `<div class="exp-ar" dir="rtl"><strong>الشرح (عربي):</strong> ${fmt(q.explainAr)}</div>` : '';
+    return enHtml + arHtml;
+  }
+
   function renderQuestionCard(i) {
     const q = prepared[i];
     const subj = subject || getSubjectSync(q.subjectId);
@@ -331,13 +349,26 @@ export function mountQuiz(container, {
         <div class="fb-title">${icon(chk.ok ? 'check' : 'x')} ${chk.ok ? t('correct') : t('incorrect')}</div>
         ${!chk.ok ? `<div style="margin-bottom:6px"><strong>${t('correctAnswerIs')}</strong> <div>${renderCorrectAnswerText(q)}</div></div>` : ''}
         ${wrongReason ? `<div style="margin-bottom:6px"><strong>${t('whyWrong')}</strong> ${fmt(wrongReason)}</div>` : ''}
-        ${q.explain ? `<div><strong>${t('whyCorrect')}</strong> ${fmt(q.explain)}</div>` : ''}
-        ${showAr && q.explainAr ? `<span class="tr">${esc(q.explainAr)}</span>` : ''}
+        ${renderBilingualExplain(q)}
+        ${!chk.ok ? renderVideoLinks(q) : ''}
         ${q.src ? `<div style="margin-top:8px">${renderSrc(q.src, subj)}</div>` : ''}
       </div>`;
     }
 
+    const isHelped = state.helped.has(i) && !locked;
+    const helpHtml = isHelped ? `<div class="help-box">
+      <div class="help-head">${icon('lightbulb')} <span>شرح الحل (عربي + English) · Step-by-Step Solution</span></div>
+      <div class="help-ans"><strong>${t('correctAnswerIs')}</strong> <div>${renderCorrectAnswerText(q)}</div></div>
+      ${renderBilingualExplain(q)}
+      ${renderVideoLinks(q)}
+      ${q.src ? `<div style="margin-top:8px">${renderSrc(q.src, subj)}</div>` : ''}
+    </div>` : '';
+
     const canCheck = !locked && mode !== 'exam' && q.type !== 'short' && ans !== undefined && ans !== '';
+    const canHelp = !locked && (q.explain || q.explainAr || q.answer !== undefined);
+    const helpLabel = isHelped
+      ? (isEn && !showAr ? 'Hide Explanation' : 'إخفاء الشرح · Hide Explanation')
+      : (isEn && !showAr ? "Don't know? Show Explanation" : 'لا أعرف الحل — اعرض الشرح');
 
     return `<div class="card q-card ${isEn ? 'en-content' : ''}" data-qcard="${i}">
       <div class="q-meta">
@@ -348,9 +379,13 @@ export function mountQuiz(container, {
         ${originBadge}
         ${mode === 'exam' ? `<button type="button" class="btn btn-ghost btn-sm" style="margin-inline-start:auto;height:28px" data-flag="${i}">${icon('flag')} ${state.flags.has(i) ? '★' : t('flagQuestion')}</button>` : ''}
       </div>
-      <div class="q-text">${fmt(q.q || t('matchHint'))}${showAr && q.qAr ? `<span class="tr">${esc(q.qAr)}</span>` : ''}</div>
+      <div class="q-text">${fmt(q.q || t('matchHint'))}${showAr && q.qAr ? `<span class="tr">${fmt(q.qAr)}</span>` : ''}</div>
       ${inputHtml}
-      ${canCheck ? `<div style="margin-top:14px"><button type="button" class="btn btn-primary btn-sm" data-check="${i}">${icon('check')} ${t('checkAnswer')}</button></div>` : ''}
+      ${canCheck || canHelp ? `<div class="row" style="margin-top:14px;gap:8px;flex-wrap:wrap">
+        ${canCheck ? `<button type="button" class="btn btn-primary btn-sm" data-check="${i}">${icon('check')} ${t('checkAnswer')}</button>` : ''}
+        ${canHelp ? `<button type="button" class="btn btn-ghost btn-sm" data-help="${i}">${icon('lightbulb')} ${helpLabel}</button>` : ''}
+      </div>` : ''}
+      ${helpHtml}
       ${feedbackHtml}
     </div>`;
   }
@@ -536,6 +571,13 @@ export function mountQuiz(container, {
     }
     const chk = e.target.closest('[data-check]');
     if (chk) { checkOne(Number(chk.dataset.check)); return; }
+    const helpBtn = e.target.closest('[data-help]');
+    if (helpBtn) {
+      const i = Number(helpBtn.dataset.help);
+      state.helped.has(i) ? state.helped.delete(i) : state.helped.add(i);
+      render();
+      return;
+    }
     const fl = e.target.closest('[data-flag]');
     if (fl) {
       const i = Number(fl.dataset.flag);

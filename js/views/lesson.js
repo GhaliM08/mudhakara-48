@@ -292,7 +292,7 @@ export async function renderLesson(container, subjectId, lessonId, initialTab = 
         if (!sec.check?.length) return;
         const host = container.querySelector(`[data-inline-check="${si}"]`);
         if (host) {
-          const qs = sec.check.map((q) => ({ ...q, subjectId: s.id, lessonId: L.id, lessonTitle: L.title, qKey: questionKey(s.id, L.id, q.id) }));
+          const qs = sec.check.map((q) => ({ ...q, subjectId: s.id, lessonId: L.id, lessonTitle: L.title, videos: L.videos || [], qKey: questionKey(s.id, L.id, q.id) }));
           cleanups.push(mountQuiz(host, { questions: qs, mode: 'inline', subject: s, showAr, saveAttempt: false }));
         }
       });
@@ -336,7 +336,7 @@ export async function renderLesson(container, subjectId, lessonId, initialTab = 
 
     if (tab === 'quiz') {
       const host = container.querySelector('#lesson-quiz-host');
-      const qs = (L.questions || []).map((q) => ({ ...q, subjectId: s.id, lessonId: L.id, lessonTitle: L.title, qKey: questionKey(s.id, L.id, q.id) }));
+      const qs = (L.questions || []).map((q) => ({ ...q, subjectId: s.id, lessonId: L.id, lessonTitle: L.title, videos: L.videos || [], qKey: questionKey(s.id, L.id, q.id) }));
       cleanups.push(mountQuiz(host, { questions: qs, mode: 'practice', title: L.title, subject: s, showAr, shuffleOptions: true }));
     }
 

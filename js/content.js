@@ -112,6 +112,7 @@ export async function collectQuestions({ subjectId = null, unitId = null, lesson
           unitTitle: u?.title || '',
           lessonId: lmeta.id,
           lessonTitle: lmeta.title,
+          videos: L.videos || [],
           qKey: questionKey(s.id, lmeta.id, q.id),
         });
       };

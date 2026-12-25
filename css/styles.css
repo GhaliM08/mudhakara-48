@@ -732,3 +732,50 @@ table.tbl { width: 100%; border-collapse: collapse; font-size: .94rem; }
 .math-box .katex-label { font-weight: 700; color: var(--primary); font-family: var(--font-en); font-size: .9rem; }
 .math-box .katex-prose { margin: 6px 0; font-family: inherit; }
 .opt .m-katex .katex { font-size: 1.05em; }
+
+/* ---------- Step-by-Step Help Box (Bilingual EN + AR + Video) ---------- */
+.help-box {
+  margin-top: 14px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  background: color-mix(in srgb, var(--primary) 10%, var(--surface-2));
+  border: 1px solid color-mix(in srgb, var(--primary) 35%, var(--border));
+  display: grid;
+  gap: 8px;
+}
+.help-head {
+  font-weight: 700;
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.help-head svg { width: 18px; height: 18px; }
+.help-ans {
+  padding: 8px 12px;
+  border-radius: 10px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+}
+.exp-en {
+  text-align: left;
+  font-family: var(--font-en);
+  line-height: 1.65;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--surface) 75%, transparent);
+}
+.exp-ar {
+  text-align: right;
+  font-family: var(--font-ar);
+  line-height: 1.75;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+  border-inline-start: 3px solid var(--accent);
+}
+.help-videos {
+  margin-top: 6px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--border);
+}
